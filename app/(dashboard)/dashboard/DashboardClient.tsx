@@ -11,10 +11,13 @@ import {
   MonitorCheck,
   BookOpenCheck,
   FileText,
-  BrainCircuit,
+  BookOpen,
   CalendarCheck,
   ArrowRight,
   TrendingUp,
+  BookMarked,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -46,11 +49,19 @@ export default function DashboardClient() {
 
   const [newTaskTitle, setNewTaskTitle] = useState('');
   const [newTaskSubject, setNewTaskSubject] = useState('Physics');
+  const [showCompleted, setShowCompleted] = useState(false);
 
   const displayName = authProfile?.full_name?.split(' ')[0] || user?.email?.split('@')[0] || profile.name;
   const doneTasks = tasks.filter((t) => t.done).length;
+  const pendingTasks = tasks.filter((t) => !t.done);
+  const completedTasks = tasks.filter((t) => t.done);
   const syllabusPct = Math.round((completedChapters.length / SYLLABUS_CHAPTERS.length) * 100);
   const latestCBT = cbtHistory[0];
+  const todayLabel = new Date().toLocaleDateString('en-IN', {
+    weekday: 'long',
+    day: 'numeric',
+    month: 'long',
+  });
 
   const chartData = [...cbtHistory]
     .reverse()
@@ -67,6 +78,43 @@ export default function DashboardClient() {
     setNewTaskTitle('');
   };
 
+  const renderTask = (task: (typeof tasks)[number]) => (
+    <div key={task.id} className="py-3 flex items-center justify-between gap-3">
+      <button
+        type="button"
+        onClick={() => toggleTask(task.id)}
+        className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
+        aria-pressed={task.done}
+      >
+        {task.done ? (
+          <CheckCircle2 className="w-5 h-5 shrink-0" style={{ color: 'var(--sage)' }} />
+        ) : (
+          <Circle className="w-5 h-5 shrink-0" style={{ color: 'var(--text-4)' }} />
+        )}
+        <div className="min-w-0">
+          <p
+            className={`text-sm font-medium truncate ${task.done ? 'line-through' : ''}`}
+            style={{ color: task.done ? 'var(--text-3)' : 'var(--text-1)' }}
+          >
+            {task.title}
+          </p>
+          <p className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
+            {task.subject} · {task.durationMin} min
+          </p>
+        </div>
+      </button>
+      <button
+        type="button"
+        onClick={() => deleteTask(task.id)}
+        className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+        style={{ color: 'var(--text-4)' }}
+        aria-label={`Delete ${task.title}`}
+      >
+        <Trash2 className="w-4 h-4" />
+      </button>
+    </div>
+  );
+
   return (
     <div className="page-container py-8 md:py-10 space-y-7">
       {/* Desk Header + Inline Stream/Class Controls */}
@@ -76,7 +124,7 @@ export default function DashboardClient() {
             Welcome back, <span style={{ color: 'var(--brand)' }}>{displayName}</span>
           </h1>
           <p className="text-sm" style={{ color: 'var(--text-3)' }}>
-            {profile.stream} · Class {profile.classGrade} · Target {profile.targetYear}
+            {todayLabel} · {profile.stream} · Class {profile.classGrade} · Target {profile.targetYear}
           </p>
         </div>
 
@@ -146,10 +194,36 @@ export default function DashboardClient() {
         </div>
       </div>
 
+      {/* Quick access tiles */}
+      <div className="grid grid-cols-3 lg:grid-cols-6 gap-3">
+        {[
+          { href: '/notes', label: 'Notes', icon: BookOpenCheck },
+          { href: '/ncert', label: 'NCERT Books', icon: BookOpen },
+          { href: '/pyqs', label: 'PYQ Bank', icon: FileText },
+          { href: '/cbt', label: 'CBT Mock', icon: MonitorCheck },
+          { href: '/planner', label: 'Planner', icon: CalendarCheck },
+          { href: '/blog', label: 'Study Guides', icon: BookMarked },
+        ].map(({ href, label, icon: Icon }) => (
+          <Link
+            key={href}
+            href={href}
+            className="surface-card p-4 flex flex-col items-center gap-2.5 text-center transition-colors hover:border-[var(--text-3)]"
+          >
+            <span
+              className="flex h-10 w-10 items-center justify-center rounded-full"
+              style={{ backgroundColor: 'var(--surface-inset)', color: 'var(--text-1)' }}
+            >
+              <Icon className="w-5 h-5" />
+            </span>
+            <span className="text-xs font-semibold" style={{ color: 'var(--text-1)' }}>{label}</span>
+          </Link>
+        ))}
+      </div>
+
       {/* Main Two-Column Workbench */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* Left 7 cols: Today's Study Targets + CBT Trend */}
-        <div className="lg:col-span-7 space-y-6">
+        {/* Left 8 cols: Today's Study Queue + CBT Trend */}
+        <div className="lg:col-span-8 space-y-6">
           <section className="surface-card p-5 sm:p-6 space-y-4">
             <div className="flex items-center justify-between gap-2">
               <div>
@@ -192,50 +266,43 @@ export default function DashboardClient() {
               </button>
             </form>
 
-            <div className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
-              {tasks.length === 0 ? (
-                <p className="py-6 text-center text-sm" style={{ color: 'var(--text-3)' }}>
-                  Your queue is clear. Add a focus block above to start.
-                </p>
-              ) : (
-                tasks.map((task) => (
-                  <div key={task.id} className="py-3 flex items-center justify-between gap-3">
-                    <button
-                      type="button"
-                      onClick={() => toggleTask(task.id)}
-                      className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
-                    >
-                      {task.done ? (
-                        <CheckCircle2 className="w-5 h-5 shrink-0" style={{ color: 'var(--sage)' }} />
-                      ) : (
-                        <Circle className="w-5 h-5 shrink-0" style={{ color: 'var(--text-4)' }} />
-                      )}
-                      <div className="min-w-0">
-                        <p
-                          className={`text-sm font-medium truncate ${task.done ? 'line-through' : ''}`}
-                          style={{ color: task.done ? 'var(--text-3)' : 'var(--text-1)' }}
-                        >
-                          {task.title}
-                        </p>
-                        <p className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
-                          {task.subject} · {task.durationMin} min
-                        </p>
-                      </div>
-                    </button>
+            {tasks.length === 0 ? (
+              <p className="py-6 text-center text-sm" style={{ color: 'var(--text-3)' }}>
+                Your queue is clear. Add a focus block above to start.
+              </p>
+            ) : (
+              <div>
+                <div className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
+                  {pendingTasks.length === 0 ? (
+                    <p className="py-4 text-center text-sm font-medium" style={{ color: 'var(--sage)' }}>
+                      All caught up — every target for today is done.
+                    </p>
+                  ) : (
+                    pendingTasks.map(renderTask)
+                  )}
+                </div>
 
+                {completedTasks.length > 0 && (
+                  <div className="pt-3 mt-1 border-t" style={{ borderColor: 'var(--border-1)' }}>
                     <button
                       type="button"
-                      onClick={() => deleteTask(task.id)}
-                      className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer"
-                      style={{ color: 'var(--text-4)' }}
-                      aria-label={`Delete ${task.title}`}
+                      onClick={() => setShowCompleted((v) => !v)}
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer hover:underline"
+                      style={{ color: 'var(--text-3)' }}
+                      aria-expanded={showCompleted}
                     >
-                      <Trash2 className="w-4 h-4" />
+                      {showCompleted ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+                      {showCompleted ? 'Hide' : 'Show'} completed ({completedTasks.length})
                     </button>
+                    {showCompleted && (
+                      <div className="divide-y opacity-70" style={{ borderColor: 'var(--border-1)' }}>
+                        {completedTasks.map(renderTask)}
+                      </div>
+                    )}
                   </div>
-                ))
-              )}
-            </div>
+                )}
+              </div>
+            )}
           </section>
 
           {/* CBT Accuracy Trend Chart */}
@@ -255,7 +322,20 @@ export default function DashboardClient() {
               </Link>
             </div>
 
-            <div className="h-56 w-full">
+            {chartData.length === 0 ? (
+              <div className="surface-inset rounded-xl p-6 text-center space-y-2.5">
+                <p className="text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
+                  No mock tests yet
+                </p>
+                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                  Attempt your first CBT mock and your accuracy trend will appear here after every submission.
+                </p>
+                <Link href="/cbt" className="btn btn-primary text-xs py-2 px-4 inline-flex">
+                  Take your first mock
+                </Link>
+              </div>
+            ) : (
+            <div className="h-52 w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <AreaChart data={chartData} margin={{ top: 8, right: 12, left: -18, bottom: 0 }}>
                   <defs>
@@ -288,11 +368,12 @@ export default function DashboardClient() {
                 </AreaChart>
               </ResponsiveContainer>
             </div>
+            )}
           </section>
         </div>
 
-        {/* Right 5 cols: Bookmarks + Quick Shortcuts */}
-        <div className="lg:col-span-5 space-y-6">
+        {/* Right 4 cols: Bookmarks + Syllabus Progress */}
+        <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
           <section className="surface-card p-5 sm:p-6 space-y-4">
             <div className="flex items-center justify-between">
               <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
@@ -331,47 +412,37 @@ export default function DashboardClient() {
             )}
           </section>
 
-          <section className="surface-card p-5 sm:p-6 space-y-3">
-            <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>
-              Workspace Shortcuts
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-2.5">
-              <Link href="/notes" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
-                <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
-                  <BookOpenCheck className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                  Chapter Notes
-                </span>
-                <ArrowRight className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-              </Link>
-              <Link href="/ncert" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
-                <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
-                  <BookOpenCheck className="w-4 h-4" style={{ color: 'var(--sage)' }} />
-                  NCERT Textbooks Hub
-                </span>
-                <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
-              </Link>
-              <Link href="/pyqs" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
-                <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
-                  <FileText className="w-4 h-4" style={{ color: 'var(--accent)' }} />
-                  PYQ Bank
-                </span>
-                <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
-              </Link>
-              <Link href="/doubts" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
-                <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
-                  <BrainCircuit className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                  Doubt Solver
-                </span>
-                <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
-              </Link>
-              <Link href="/planner" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
-                <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
-                  <CalendarCheck className="w-4 h-4" style={{ color: 'var(--amber)' }} />
-                  Syllabus Planner
-                </span>
-                <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
+          <section className="surface-card p-5 sm:p-6 space-y-3.5">
+            <div className="flex items-center justify-between">
+              <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+                <CalendarCheck className="w-4 h-4" style={{ color: 'var(--brand)' }} />
+                Syllabus Progress
+              </h2>
+              <Link href="/planner" className="text-xs font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+                Open planner →
               </Link>
             </div>
+            <div className="flex items-end gap-2">
+              <span className="font-mono-tabular text-3xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+                {syllabusPct}%
+              </span>
+              <span className="text-xs pb-0.5" style={{ color: 'var(--text-3)' }}>
+                {completedChapters.length} of {SYLLABUS_CHAPTERS.length} chapters done
+              </span>
+            </div>
+            <div className="h-2.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
+              <div
+                className="h-full rounded-full transition-all"
+                style={{ width: `${syllabusPct}%`, backgroundColor: 'var(--brand)' }}
+              />
+            </div>
+            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+              {syllabusPct === 0
+                ? 'Tick off chapters in the planner as you finish them — progress shows up here automatically.'
+                : syllabusPct >= 100
+                  ? 'Full syllabus covered. Shift focus to revision and mocks.'
+                  : 'Keep the streak going — open the planner to pick the next high-weightage chapter.'}
+            </p>
           </section>
         </div>
       </div>
