@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { CheckCircle2, Circle, HeartPulse, CalendarCheck, Clock, ShieldAlert, BookOpen } from 'lucide-react';
+import { CheckCircle2, Circle, HeartPulse, Clock, ShieldAlert, BookOpen } from 'lucide-react';
 import { SYLLABUS_CHAPTERS, SyllabusChapter } from '@/lib/catalog';
 import { useStudyStore } from '@/lib/study-store';
 
@@ -99,55 +99,38 @@ export default function PlannerPage() {
         </div>
       </div>
 
-      {/* Burnout Guardrail & Daily Focus Pacing */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-7 surface-card p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="flex items-start gap-3">
-            <div
-              className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-              style={{
-                backgroundColor: highBurnoutRisk ? 'var(--amber-soft)' : 'var(--sage-soft)',
-                color: highBurnoutRisk ? 'var(--amber)' : 'var(--sage)',
-              }}
-            >
-              {highBurnoutRisk ? <ShieldAlert className="w-5 h-5" /> : <HeartPulse className="w-5 h-5" />}
-            </div>
-            <div>
-              <h2 className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
-                {highBurnoutRisk ? 'Pacing Warning — Protect Recovery Time' : 'Sustainable Study Cadence'}
-              </h2>
-              <p className="text-xs mt-1 leading-relaxed" style={{ color: 'var(--text-3)' }}>
-                {profile.dailyHoursGoal > 9
-                  ? 'Targets above 9h/day often lead to steep drop-off after 2 weeks. Aim for 6–8 deep-focus hours plus 7.5h sleep.'
-                  : `You have ${plannedHours}h queued today against a ${profile.dailyHoursGoal}h sustainable cap.`}
-              </p>
-            </div>
-          </div>
-
-          <div className="shrink-0">
-            <label className="text-[11px] font-bold block mb-1" style={{ color: 'var(--text-3)' }}>
-              Daily Goal (hrs)
-            </label>
-            <input
-              type="number"
-              min={2}
-              max={14}
-              value={profile.dailyHoursGoal}
-              onChange={(e) => updateProfile({ dailyHoursGoal: Math.max(2, Math.min(14, Number(e.target.value) || 6)) })}
-              className="input-base w-24 font-mono-tabular text-center"
-            />
-          </div>
+      {/* Burnout guardrail + filter progress — one slim strip */}
+      <div className="surface-card px-5 py-4 flex flex-col md:flex-row md:items-center gap-4 justify-between">
+        <div className="flex items-start gap-3 min-w-0">
+          <span style={{ color: highBurnoutRisk ? 'var(--amber)' : 'var(--sage)' }} className="mt-0.5 shrink-0">
+            {highBurnoutRisk ? <ShieldAlert className="w-5 h-5" /> : <HeartPulse className="w-5 h-5" />}
+          </span>
+          <p className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+            <strong style={{ color: 'var(--text-1)' }}>
+              {highBurnoutRisk ? 'Pacing warning — protect recovery time. ' : 'Sustainable pace. '}
+            </strong>
+            {profile.dailyHoursGoal > 9
+              ? 'Targets above 9h/day usually collapse after 2 weeks. Aim for 6–8 deep-focus hours plus 7.5h sleep.'
+              : `${plannedHours}h queued today against your ${profile.dailyHoursGoal}h cap.`}
+            <span style={{ color: 'var(--text-3)' }}>
+              {' '}· {completedInView}/{filtered.length} chapters done in this filter.
+            </span>
+          </p>
         </div>
 
-        <div className="lg:col-span-5 surface-inset p-5 flex items-center justify-between gap-4">
-          <div>
-            <span className="text-xs font-semibold block" style={{ color: 'var(--text-3)' }}>Completed in Filter</span>
-            <p className="font-mono-tabular text-2xl font-bold mt-0.5" style={{ color: 'var(--text-1)' }}>
-              {completedInView} / {filtered.length} Chapters
-            </p>
-          </div>
-          <CalendarCheck className="w-7 h-7 shrink-0" style={{ color: 'var(--brand)' }} />
-        </div>
+        <label className="flex items-center gap-2 shrink-0 text-xs font-semibold" style={{ color: 'var(--text-3)' }}>
+          Daily goal
+          <input
+            type="number"
+            min={2}
+            max={14}
+            value={profile.dailyHoursGoal}
+            onChange={(e) => updateProfile({ dailyHoursGoal: Math.max(2, Math.min(14, Number(e.target.value) || 6)) })}
+            className="input-base w-20 font-mono-tabular text-center py-1.5"
+            aria-label="Daily study goal in hours"
+          />
+          hrs
+        </label>
       </div>
 
       {/* Subject Filter Tabs */}
@@ -199,15 +182,17 @@ export default function PlannerPage() {
                   <Circle className="w-5 h-5 shrink-0 mt-0.5" style={{ color: 'var(--text-4)' }} />
                 )}
                 <div className="min-w-0">
-                  <div className="flex flex-wrap items-center gap-1.5 mb-1">
-                    <span className="badge badge-neutral">{ch.subject} · Cl {ch.classGrade}</span>
-                    <span className={`badge ${weightageTone(ch.weightage)}`}>{ch.weightage} Weightage</span>
-                  </div>
                   <p
-                    className={`text-sm font-bold leading-snug ${done ? 'line-through' : ''}`}
+                    className={`text-sm font-semibold leading-snug ${done ? 'line-through' : ''}`}
                     style={{ color: 'var(--text-1)' }}
                   >
                     {ch.title}
+                  </p>
+                  <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+                    {ch.subject} · Class {ch.classGrade} ·{' '}
+                    <span className={weightageTone(ch.weightage) === 'badge-terracotta' ? 'font-semibold' : undefined} style={ch.weightage === 'High' ? { color: 'var(--amber)' } : undefined}>
+                      {ch.weightage} weightage
+                    </span>
                   </p>
                 </div>
               </button>

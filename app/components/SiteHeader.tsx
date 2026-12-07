@@ -65,20 +65,19 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
               <Logo size="md" subtitle="JEE · NEET · Class 9–12" />
             </Link>
 
-            <nav className="hidden xl:flex items-center gap-1" aria-label="Primary navigation">
-              {PRIMARY_NAV.map(({ label, href, icon: Icon }) => {
+            <nav className="hidden xl:flex items-center gap-0.5" aria-label="Primary navigation">
+              {PRIMARY_NAV.map(({ label, href }) => {
                 const active = isActive(href);
                 return (
                   <Link
                     key={href}
                     href={href}
-                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-[13px] font-semibold transition-colors whitespace-nowrap"
+                    className="px-2.5 py-2 rounded-lg text-[13px] font-medium transition-colors whitespace-nowrap hover:bg-[var(--surface-inset)]"
                     style={{
                       color: active ? 'var(--brand)' : 'var(--text-2)',
                       backgroundColor: active ? 'var(--brand-soft)' : 'transparent',
                     }}
                   >
-                    <Icon className="w-4 h-4 shrink-0" />
                     <span>{label}</span>
                   </Link>
                 );

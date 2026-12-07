@@ -458,7 +458,15 @@ export interface BlogPost {
   excerpt: string;
   date: string;
   readTime: string;
-  category: 'JEE Main' | 'NEET' | 'JEE Advanced' | 'Resources' | 'Study Plans';
+  category:
+    | 'JEE Main'
+    | 'NEET'
+    | 'JEE Advanced'
+    | 'Resources'
+    | 'Study Plans'
+    | 'Board Exams'
+    | 'Study Habits'
+    | 'Mindset & Future';
   tags: string[];
   featured: boolean;
   keyTakeaway: string;

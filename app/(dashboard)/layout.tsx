@@ -25,7 +25,7 @@ export default function DashboardLayout({ children }: { children: React.ReactNod
 
   return (
     <div className="min-h-dvh flex flex-col" style={{ backgroundColor: 'var(--surface-bg)' }}>
-      <SiteHeader showBulletin={true} />
+      <SiteHeader showBulletin={false} />
 
       <main className="flex-1">{children}</main>
 

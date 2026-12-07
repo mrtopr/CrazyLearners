@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/api/questions": ["./data/*.json"],
     "/pyqs": ["./data/*.json"],
+    // db/generated-blogs.json is read from disk by lib/blog-store at
+    // request time; the student guides are statically imported instead.
+    "/blog": ["./db/*.json"],
+    "/blog/[slug]": ["./db/*.json"],
+    "/sitemap.xml": ["./db/*.json"],
   },
   experimental: {
     cpus: 4,

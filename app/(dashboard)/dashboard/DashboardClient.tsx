@@ -27,7 +27,6 @@ import {
 } from 'recharts';
 import { useStudyStore, StreamType, ClassGrade } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
-import { CountdownTicker } from '@/app/components/CountdownTicker';
 import { useAuth } from '@/lib/auth-context';
 
 export default function DashboardClient() {
@@ -69,17 +68,15 @@ export default function DashboardClient() {
   };
 
   return (
-    <div className="page-container py-8 md:py-10 space-y-8">
+    <div className="page-container py-8 md:py-10 space-y-7">
       {/* Desk Header + Inline Stream/Class Controls */}
-      <div className="surface-card p-6 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-        <div className="space-y-2">
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+        <div className="space-y-1.5">
           <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
-            Welcome back, <span className="italic" style={{ color: 'var(--brand)' }}>{displayName}</span>
+            Welcome back, <span style={{ color: 'var(--brand)' }}>{displayName}</span>
           </h1>
           <p className="text-sm" style={{ color: 'var(--text-3)' }}>
-            Active Track: <strong style={{ color: 'var(--text-1)' }}>{profile.stream}</strong> · Class{' '}
-            <strong className="font-mono-tabular" style={{ color: 'var(--text-1)' }}>{profile.classGrade}</strong> · Target{' '}
-            <strong className="font-mono-tabular" style={{ color: 'var(--text-1)' }}>{profile.targetYear}</strong>
+            {profile.stream} · Class {profile.classGrade} · Target {profile.targetYear}
           </p>
         </div>
 
@@ -115,47 +112,37 @@ export default function DashboardClient() {
         </div>
       </div>
 
-      {/* Live 2027 Countdowns */}
-      <CountdownTicker />
-
-      {/* Operational KPI Strip */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div className="surface-card p-5 space-y-1">
-          <span className="text-xs font-semibold" style={{ color: 'var(--text-3)' }}>Daily Targets</span>
-          <p className="font-mono-tabular text-2xl font-bold" style={{ color: 'var(--text-1)' }}>
-            {doneTasks} / {tasks.length}
+      {/* Slim progress strip */}
+      <div className="surface-card px-2 py-4 grid grid-cols-2 lg:grid-cols-4">
+        <div className="px-4 py-1">
+          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
+            {doneTasks}<span style={{ color: 'var(--text-4)' }}> / {tasks.length}</span>
           </p>
-          <span className="text-xs" style={{ color: 'var(--sage)' }}>Completed today</span>
+          <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>Today&apos;s targets done</p>
         </div>
-
-        <div className="surface-card p-5 space-y-1">
-          <span className="text-xs font-semibold" style={{ color: 'var(--text-3)' }}>Syllabus Covered</span>
-          <p className="font-mono-tabular text-2xl font-bold" style={{ color: 'var(--brand)' }}>
+        <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
+          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--brand)' }}>
             {syllabusPct}%
           </p>
-          <span className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
-            {completedChapters.length} of {SYLLABUS_CHAPTERS.length} units
-          </span>
+          <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+            Syllabus · {completedChapters.length}/{SYLLABUS_CHAPTERS.length} chapters
+          </p>
         </div>
-
-        <div className="surface-card p-5 space-y-1">
-          <span className="text-xs font-semibold" style={{ color: 'var(--text-3)' }}>Latest CBT Accuracy</span>
-          <p className="font-mono-tabular text-2xl font-bold" style={{ color: 'var(--accent)' }}>
+        <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
+          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
             {latestCBT ? `${latestCBT.accuracy}%` : '—'}
           </p>
-          <span className="text-xs truncate block" style={{ color: 'var(--text-3)' }}>
-            {latestCBT ? latestCBT.paperTitle : 'No tests attempted yet'}
-          </span>
+          <p className="text-xs mt-0.5 truncate" style={{ color: 'var(--text-3)' }}>
+            Latest CBT accuracy{latestCBT ? ` · ${latestCBT.paperTitle}` : ''}
+          </p>
         </div>
-
-        <div className="surface-card p-5 space-y-1">
-          <span className="text-xs font-semibold" style={{ color: 'var(--text-3)' }}>Saved &amp; Doubts</span>
-          <p className="font-mono-tabular text-2xl font-bold" style={{ color: 'var(--text-1)' }}>
+        <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
+          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
             {bookmarks.length + doubts.length}
           </p>
-          <span className="text-xs" style={{ color: 'var(--text-3)' }}>
+          <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
             {bookmarks.length} bookmarks · {doubts.length} doubts
-          </span>
+          </p>
         </div>
       </div>
 
@@ -352,7 +339,7 @@ export default function DashboardClient() {
               <Link href="/notes" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
                 <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
                   <BookOpenCheck className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                  Readable Chapter Notes (157 Chs)
+                  Chapter Notes
                 </span>
                 <ArrowRight className="w-4 h-4" style={{ color: 'var(--brand)' }} />
               </Link>
@@ -366,21 +353,21 @@ export default function DashboardClient() {
               <Link href="/pyqs" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
                 <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
                   <FileText className="w-4 h-4" style={{ color: 'var(--accent)' }} />
-                  PYQ Bank &amp; DNA Weightage
+                  PYQ Bank
                 </span>
                 <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
               </Link>
               <Link href="/doubts" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
                 <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
                   <BrainCircuit className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                  Concept-Linked Doubt Solver
+                  Doubt Solver
                 </span>
                 <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
               </Link>
               <Link href="/planner" className="surface-inset p-3.5 flex items-center justify-between hover:border-[var(--brand)] transition-colors">
                 <span className="flex items-center gap-2.5 text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
                   <CalendarCheck className="w-4 h-4" style={{ color: 'var(--amber)' }} />
-                  Syllabus &amp; Burnout Guardrails
+                  Syllabus Planner
                 </span>
                 <ArrowRight className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
               </Link>
