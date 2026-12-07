@@ -15,6 +15,7 @@ const TAG_STYLES: Record<string, string> = {
   'Rapid recall': 'badge-sage',
   'NCERT trap': 'badge-amber',
   'Memory hook': 'badge-neutral',
+  'Exam favourite': 'badge-terracotta',
 };
 
 /**

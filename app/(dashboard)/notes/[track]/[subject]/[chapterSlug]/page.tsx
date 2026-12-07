@@ -318,6 +318,13 @@ export default async function ChapterNotesPage({
                     → Important Formulas ({note.formulas.length})
                   </a>
                 </li>
+                {(note.importantQuestions?.length ?? 0) > 0 && (
+                  <li>
+                    <a href="#important-questions" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+                      → Important Questions ({note.importantQuestions?.length})
+                    </a>
+                  </li>
+                )}
                 <li>
                   <a href="#rapid-revision" className="block font-semibold hover:underline" style={{ color: 'var(--sage)' }}>
                     → 5-Minute Rapid Revision

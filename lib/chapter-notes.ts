@@ -1,6 +1,9 @@
 import fs from 'fs';
 import path from 'path';
 import { TRACK_CONFIG, SUBJECT_BUNDLES, SUBJECT_LABELS, getAllManifestChapters } from '@/scripts/notes-manifest.mjs';
+// Statically imported so it is bundled into server output on every
+// platform (fs-read JSON would need explicit tracing on Vercel).
+import importantQuestionsJson from '../db/important-questions.json';
 
 export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet';
 export type SubjectSlug = 'science' | 'mathematics' | 'physics' | 'chemistry' | 'biology';
@@ -38,6 +41,15 @@ export interface ChapterFAQ {
   answer: string;
 }
 
+export interface ImportantQuestion {
+  question: string;
+  answer: string;
+  marks: number;
+  tag: string;
+}
+
+const IMPORTANT_QUESTIONS_MAP = importantQuestionsJson as Record<string, ImportantQuestion[]>;
+
 export interface AdditionalPdfLink {
   label: string;
   readerHref: string;
@@ -72,6 +84,8 @@ export interface ChapterNoteEntry extends ManifestChapterMeta {
   ncertHighlights: string[];
   faqs: ChapterFAQ[];
   updatedAt: string;
+  /** Exam-pattern questions with worked answers (from db/important-questions.json). */
+  importantQuestions?: ImportantQuestion[];
 }
 
 export interface TrackConfigItem {
@@ -150,7 +164,12 @@ export function getReadyNotesMapForTrackSubject(track: string, subject: string):
 
   for (const key of bundleKeys) {
     for (const note of readBundleFile(key)) {
-      if (note?.slug) map.set(note.slug, note);
+      if (note?.slug) {
+        map.set(note.slug, {
+          ...note,
+          importantQuestions: IMPORTANT_QUESTIONS_MAP[note.id] ?? [],
+        });
+      }
     }
   }
   return map;

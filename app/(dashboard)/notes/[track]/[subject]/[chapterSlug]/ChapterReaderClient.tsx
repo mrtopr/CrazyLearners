@@ -21,7 +21,7 @@ import { useStudyStore } from '@/lib/study-store';
 import { MathText } from '@/app/components/MathText';
 import { ChapterDiagram, FormulaCutoutCard, StickyNote } from '@/app/components/ChapterVisuals';
 import { FlashcardDeck, type Flashcard } from '@/app/components/FlashcardDeck';
-import { Printer, Route, Layers } from 'lucide-react';
+import { Printer, Route, Layers, ChevronDown, ListChecks } from 'lucide-react';
 
 type FocusView = 'all' | 'notes' | 'formulas' | 'revision' | 'flashcards';
 
@@ -33,6 +33,14 @@ export default function ChapterReaderClient({
   currentHref: string;
 }) {
   const [focusView, setFocusView] = useState<FocusView>('all');
+  const [openQuestions, setOpenQuestions] = useState<Set<number>>(new Set());
+  const toggleQuestion = (idx: number) =>
+    setOpenQuestions((prev) => {
+      const next = new Set(prev);
+      if (next.has(idx)) next.delete(idx);
+      else next.add(idx);
+      return next;
+    });
   const { bookmarks, toggleBookmark, completedChapters, toggleChapter } = useStudyStore();
 
   const isSaved = bookmarks.some((b) => b.id === note.id);
@@ -62,6 +70,11 @@ export default function ChapterReaderClient({
       front: 'Memory hook — recall it',
       back: m,
       tag: 'Memory hook',
+    })),
+    ...(note.importantQuestions ?? []).map((q) => ({
+      front: q.question,
+      back: q.answer,
+      tag: 'Exam favourite',
     })),
   ];
 
@@ -146,6 +159,9 @@ export default function ChapterReaderClient({
               <span className="badge badge-neutral">{note.sections.length} sections</span>
               <span className="badge badge-neutral">{note.formulas.length} formula cutouts</span>
               <span className="badge badge-neutral">{note.solvedExamples?.length ?? 0} worked examples</span>
+              {(note.importantQuestions?.length ?? 0) > 0 && (
+                <span className="badge badge-neutral">{note.importantQuestions?.length} important questions</span>
+              )}
               <span className="badge badge-neutral">{note.readTime} read</span>
             </div>
           </div>
@@ -268,6 +284,58 @@ export default function ChapterReaderClient({
                     </div>
                   </article>
                 ))}
+              </div>
+            </div>
+          )}
+
+          {/* Important exam questions with worked answers */}
+          {note.importantQuestions && note.importantQuestions.length > 0 && (
+            <div className="space-y-4 pt-4 border-t" style={{ borderColor: 'var(--border-1)' }}>
+              <div>
+                <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+                  <ListChecks className="w-5 h-5" style={{ color: 'var(--brand)' }} />
+                  Important Questions — Exam Favourites
+                </h2>
+                <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+                  {note.importantQuestions.length} must-practice questions from {note.title}, with worked answers.
+                  Attempt first, then reveal.
+                </p>
+              </div>
+
+              <div id="important-questions" className="space-y-3">
+                {note.importantQuestions.map((q, qIdx) => {
+                  const open = openQuestions.has(qIdx);
+                  return (
+                    <article key={qIdx} className="surface-card p-5 space-y-3">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="badge badge-neutral font-mono-tabular">Q{qIdx + 1}</span>
+                        <span className="badge badge-terracotta">{q.marks} mark{q.marks === 1 ? '' : 's'}</span>
+                        <span className="badge badge-cobalt">{q.tag}</span>
+                      </div>
+                      <p className="text-sm sm:text-base font-semibold leading-relaxed" style={{ color: 'var(--text-1)' }}>
+                        <MathText text={q.question} />
+                      </p>
+                      {open ? (
+                        <div className="surface-inset rounded-lg p-4 text-sm leading-relaxed space-y-2" style={{ color: 'var(--text-2)' }}>
+                          <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--sage)' }}>
+                            Worked answer
+                          </p>
+                          <MathText text={q.answer} />
+                        </div>
+                      ) : null}
+                      <button
+                        type="button"
+                        onClick={() => toggleQuestion(qIdx)}
+                        className="inline-flex items-center gap-1.5 text-xs font-bold hover:underline cursor-pointer"
+                        style={{ color: 'var(--brand)' }}
+                        aria-expanded={open}
+                      >
+                        <ChevronDown className={`w-3.5 h-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
+                        {open ? 'Hide answer' : 'Reveal answer'}
+                      </button>
+                    </article>
+                  );
+                })}
               </div>
             </div>
           )}
