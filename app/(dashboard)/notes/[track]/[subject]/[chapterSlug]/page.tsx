@@ -164,7 +164,7 @@ export default async function ChapterNotesPage({
       : null;
 
   return (
-    <div className="page-container py-8 md:py-12">
+    <div className="page-container paper-bg py-8 md:py-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(learningResourceJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       {faqJsonLd && (

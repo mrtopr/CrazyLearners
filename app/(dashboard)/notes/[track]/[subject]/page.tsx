@@ -68,7 +68,7 @@ export default async function SubjectNotesDirectoryPage({
   };
 
   return (
-    <div className="page-container py-8 md:py-10 space-y-8">
+    <div className="page-container paper-bg py-8 md:py-10 space-y-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}

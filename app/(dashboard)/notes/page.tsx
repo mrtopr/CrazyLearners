@@ -63,7 +63,7 @@ export default function NotesHubPage() {
   const { totalManifest, readyCount } = getNotesCoverageStats();
 
   return (
-    <div className="page-container py-8 md:py-12 space-y-10">
+    <div className="page-container paper-bg py-8 md:py-12 space-y-10">
       {/* Header */}
       <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-2.5 max-w-2xl">
