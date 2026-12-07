@@ -11,7 +11,7 @@ const MESSAGES = [
 
 const SESSION_KEY = 'cl-splash-shown';
 const MIN_DISPLAY_MS = 800;
-const MAX_DISPLAY_MS = 2600;
+const MAX_DISPLAY_MS = 2200;
 
 /**
  * Branded full-screen splash shown on first load of a tab session.
@@ -81,10 +81,22 @@ export function FullScreenLoader() {
 
   if (gone) return null;
 
+  const dismissNow = () => {
+    setVisible(false);
+    try {
+      window.sessionStorage.setItem(SESSION_KEY, '1');
+    } catch {
+      // ignore
+    }
+    window.setTimeout(() => setGone(true), 450);
+  };
+
   return (
     <div
       aria-hidden={!visible}
-      className="fixed inset-0 z-[100] flex flex-col items-center justify-center gap-7 transition-opacity duration-500"
+      onClick={dismissNow}
+      title="Click to enter"
+      className="cl-loader-autohide fixed inset-0 z-[100] flex flex-col items-center justify-center gap-7 transition-opacity duration-500 cursor-pointer"
       style={{
         backgroundColor: 'var(--surface-bg)',
         opacity: visible ? 1 : 0,

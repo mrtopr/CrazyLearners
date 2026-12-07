@@ -333,6 +333,15 @@
 .cl-loader-bar {
   animation: cl-loader-slide 1.15s ease-in-out infinite;
 }
+/* Safety net: if JS hydration is slow (far-away server region, weak
+   connection), the splash auto-hides via pure CSS after ~5s instead of
+   trapping the user on the loader. JS normally dismisses it long before. */
+@keyframes cl-loader-autohide {
+  to { opacity: 0; visibility: hidden; }
+}
+.cl-loader-autohide {
+  animation: cl-loader-autohide 0.5s ease 5s forwards;
+}
 @media (prefers-reduced-motion: reduce) {
   .cl-loader-bar { animation-duration: 2.5s; }
 }

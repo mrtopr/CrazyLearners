@@ -2,5 +2,6 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
   "installCommand": "npm install",
-  "buildCommand": "python3 scripts/export_pyqs.py && npm run build"
+  "buildCommand": "python3 scripts/export_pyqs.py && npm run build",
+  "regions": ["bom1"]
 }
