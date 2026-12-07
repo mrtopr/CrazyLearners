@@ -68,7 +68,10 @@ const CURATED_QUESTIONS: NormalizedQuestion[] = (
   id: `cur-${i}`,
   subject: q.subject,
   chapter: q.chapter,
-  examLabel: `${q.exam_type} ${q.exam_year}`,
+  // Authored practice questions — deliberately NOT labelled with an exam
+  // or year, so they are never mistaken for official previous-year papers
+  // (those live in /pyqs and the full shift papers below).
+  examLabel: 'Curated Practice',
   difficulty: q.difficulty,
   text: q.question_text,
   isNumerical: false,
@@ -609,7 +612,7 @@ function CBTInner() {
                   border: `1px solid ${active ? 'var(--brand)' : 'var(--border-1)'}`,
                 }}
               >
-                {m === 'ALL' ? `All (${CURATED_QUESTIONS.length})` : m}
+                {m === 'ALL' ? `Practice Bank (${CURATED_QUESTIONS.length})` : m}
               </button>
             );
           })}

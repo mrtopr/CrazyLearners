@@ -4,6 +4,7 @@ import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/lib/auth-context";
 import DPDPBanner from "@/app/components/DPDPBanner";
 import { NavigationLoader } from "@/app/components/NavigationLoader";
+import { FullScreenLoader } from "@/app/components/FullScreenLoader";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 
@@ -117,6 +118,7 @@ export default function RootLayout({
           storageKey="cl-theme"
         >
           <AuthProvider>
+            <FullScreenLoader />
             <NavigationLoader />
             {children}
             <DPDPBanner />

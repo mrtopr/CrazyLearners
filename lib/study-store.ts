@@ -70,86 +70,50 @@ export interface StudyState {
 
 const STORAGE_KEY = 'cl-study-state-v1';
 
+// Real-data only: a new student starts with an empty desk. Nothing here is
+// pre-filled — tasks, bookmarks, CBT history and doubts appear only when
+// the student actually creates them.
 const DEFAULT_STATE: StudyState = {
   profile: {
-    name: 'Scholar',
+    name: 'Student',
     stream: 'JEE',
     classGrade: '12',
     targetYear: '2027',
     dailyHoursGoal: 6,
   },
-  bookmarks: [
-    {
-      id: 'ncert-phy-11-1',
-      title: 'Physics Part I — Class 11 NCERT',
-      type: 'NCERT',
-      href: '/reader?book=keph1&ch=1&chapters=7&title=Physics%20Part%20I%20(Class%2011)',
-      subject: 'Physics',
-      savedAt: '2026-12-01',
-    },
-    {
-      id: 'blog-score-90',
-      title: 'How to Score 90%+ in JEE & NEET',
-      type: 'Blog',
-      href: '/blog/how-to-score-90-percent',
-      subject: 'Strategy',
-      savedAt: '2026-12-02',
-    },
-  ],
-  tasks: [
-    { id: 't-1', title: 'Rotational Motion — 25 PYQs (2020–2024)', subject: 'Physics', durationMin: 45, done: true },
-    { id: 't-2', title: 'NCERT Chemical Bonding Line-by-Line Revision', subject: 'Chemistry', durationMin: 40, done: false },
-    { id: 't-3', title: 'Definite Integration King Property Drills', subject: 'Maths', durationMin: 50, done: false },
-    { id: 't-4', title: '15-min Rest + Error Log Review', subject: 'Wellbeing', durationMin: 15, done: false },
-  ],
-  completedChapters: ['phy-kinematics', 'phy-laws', 'chem-atomic', 'math-quad'],
-  attemptedPapers: ['jee-2024-s1', 'cbse-12-phy-2023'],
-  cbtHistory: [
-    {
-      id: 'sample-1',
-      paperTitle: 'JEE Main 2024 — Diagnostic Drill',
-      examType: 'JEE Main',
-      score: 52,
-      maxScore: 80,
-      accuracy: 78,
-      correct: 14,
-      wrong: 4,
-      unanswered: 2,
-      avgSecondsPerQ: 68,
-      hesitationCount: 2,
-      completedAt: '2026-11-28',
-    },
-    {
-      id: 'sample-2',
-      paperTitle: 'Physics Mechanics & Optics Sprint',
-      examType: 'JEE Main',
-      score: 64,
-      maxScore: 80,
-      accuracy: 84,
-      correct: 17,
-      wrong: 4,
-      unanswered: 0,
-      avgSecondsPerQ: 54,
-      hesitationCount: 1,
-      completedAt: '2026-12-02',
-    },
-  ],
-  doubts: [
-    {
-      id: 'd-initial',
-      question: 'Why does pH of 10^-8 M HCl equal 6.98 instead of 8?',
-      subject: 'Chemistry',
-      chapter: 'Ionic Equilibrium',
-      answer:
-        'At extreme dilutions (10^-8 M), the auto-ionization of water contributes 10^-7 M of H+ ions. Solving the charge-balance quadratic [H+]^2 - 10^-8[H+] - 10^-14 = 0 yields [H+] ≈ 1.05 × 10^-7 M, so pH = -log(1.05 × 10^-7) ≈ 6.98.',
-      relatedPyqTitle: 'JEE Main 2023: pH of Dilute Acid',
-      relatedPyqHref: '/pyqs',
-      verified: true,
-      mentorName: 'Sachin Kumar · CrazyLearners Verified',
-      createdAt: '2026-12-01',
-    },
-  ],
+  bookmarks: [],
+  tasks: [],
+  completedChapters: [],
+  attemptedPapers: [],
+  cbtHistory: [],
+  doubts: [],
 };
+
+// IDs of the demo data that shipped in earlier versions. Strip them from
+// any already-saved browser state so existing users keep their own real
+// tasks/bookmarks/history, but lose the fake seeded entries.
+const SEED_IDS = new Set([
+  'ncert-phy-11-1',
+  'blog-score-90',
+  't-1',
+  't-2',
+  't-3',
+  't-4',
+  'sample-1',
+  'sample-2',
+  'd-initial',
+  'jee-2024-s1',
+  'cbse-12-phy-2023',
+  'phy-kinematics',
+  'phy-laws',
+  'chem-atomic',
+  'math-quad',
+]);
+
+function withoutSeeds<T extends { id: string }>(items: T[] | undefined): T[] {
+  if (!Array.isArray(items)) return [];
+  return items.filter((item) => !SEED_IDS.has(item.id));
+}
 
 function readStoredState(): StudyState {
   if (typeof window === 'undefined') return DEFAULT_STATE;
@@ -159,12 +123,16 @@ function readStoredState(): StudyState {
     const parsed = JSON.parse(raw) as Partial<StudyState>;
     return {
       profile: { ...DEFAULT_STATE.profile, ...(parsed.profile || {}) },
-      bookmarks: Array.isArray(parsed.bookmarks) ? parsed.bookmarks : DEFAULT_STATE.bookmarks,
-      tasks: Array.isArray(parsed.tasks) ? parsed.tasks : DEFAULT_STATE.tasks,
-      completedChapters: Array.isArray(parsed.completedChapters) ? parsed.completedChapters : DEFAULT_STATE.completedChapters,
-      attemptedPapers: Array.isArray(parsed.attemptedPapers) ? parsed.attemptedPapers : DEFAULT_STATE.attemptedPapers,
-      cbtHistory: Array.isArray(parsed.cbtHistory) ? parsed.cbtHistory : DEFAULT_STATE.cbtHistory,
-      doubts: Array.isArray(parsed.doubts) ? parsed.doubts : DEFAULT_STATE.doubts,
+      bookmarks: withoutSeeds(parsed.bookmarks),
+      tasks: withoutSeeds(parsed.tasks),
+      completedChapters: Array.isArray(parsed.completedChapters)
+        ? parsed.completedChapters.filter((id: string) => !SEED_IDS.has(id))
+        : [],
+      attemptedPapers: Array.isArray(parsed.attemptedPapers)
+        ? parsed.attemptedPapers.filter((id: string) => !SEED_IDS.has(id))
+        : [],
+      cbtHistory: withoutSeeds(parsed.cbtHistory),
+      doubts: withoutSeeds(parsed.doubts),
     };
   } catch {
     return DEFAULT_STATE;

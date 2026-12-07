@@ -23,83 +23,8 @@ interface Thread {
 
 const STORAGE_KEY = 'cl-discussion-threads-v1';
 
-const INITIAL_THREADS: Thread[] = [
-  {
-    id: 'th-1',
-    author: 'Aarav · Class 12',
-    stream: 'JEE Main',
-    title: 'Best sequence for revising Electrostatics & Capacitors in 4 days?',
-    body: 'Start with Gauss Law symmetry cases (line, sheet, spherical shell, solid non-conducting sphere), then electric potential & dipole torque, and finish with dielectrics + RC charging/discharging circuits from 2020–2024 JEE Main PYQs.',
-    votes: 24,
-    replies: [
-      {
-        id: 'r-1',
-        author: 'Rohan · NIT Aspirant',
-        body: 'Also keep 30 minutes specifically for spherical capacitor concentric shell earthing problems—they repeat almost every alternate shift.',
-        createdAt: '2d ago',
-      },
-    ],
-  },
-  {
-    id: 'th-2',
-    author: 'Diya · NEET Dropper',
-    stream: 'NEET UG',
-    title: 'How many times should I revise NCERT Plant Physiology before May?',
-    body: 'Focus on C3 vs C4 comparison tables, glycolysis/Krebs ATP balance, and mineral/PGR functions directly from NCERT lines. Four active-recall passes with statement-based questions beat ten passive reads.',
-    votes: 19,
-    replies: [
-      {
-        id: 'r-2',
-        author: 'Meera · AIIMS Target',
-        body: 'Make a single A4 comparison table for Auxin, Gibberellin, Cytokinin, Ethylene, and ABA bioassays—zero confusion on statement MCQs.',
-        createdAt: '1d ago',
-      },
-    ],
-  },
-  {
-    id: 'th-3',
-    author: 'Kabir · Class 11',
-    stream: 'Physics',
-    title: 'HC Verma solved examples vs coaching sheets for Rotational Motion?',
-    body: 'Always finish NCERT + HC Verma solved examples and first 35 exercise problems before jumping to advanced sheets. Visualizing instantaneous axis of rotation and angular momentum conservation about contact point clears 80% of rolling problems.',
-    votes: 17,
-    replies: [],
-  },
-  {
-    id: 'th-4',
-    author: 'Ananya · Class 12',
-    stream: 'Chemistry',
-    title: 'How to retain Organic Named Reactions without forgetting reagents?',
-    body: 'Group reactions by functional transformation instead of chapter order—e.g. put PCC, Jones, KMnO4, LiAlH4, and NaBH4 on one reagent contrast card so chemoselectivity stays sharp in multi-step conversions.',
-    votes: 22,
-    replies: [
-      {
-        id: 'r-4',
-        author: 'Vikram · JEE Adv',
-        body: 'Writing mechanisms for Aldol, Cannizzaro, and Reimer-Tiemann twice a week from blank paper locks them permanently.',
-        createdAt: '3d ago',
-      },
-    ],
-  },
-  {
-    id: 'th-5',
-    author: 'Sneha · Class 10',
-    stream: 'Class 9–10',
-    title: 'CBSE Class 10 Science: Best way to revise Chemical Equations & Ray Diagrams?',
-    body: 'Write all displacement, precipitation, and redox equations with physical states from NCERT Chapter 1, and redraw all 6 concave mirror + 6 convex lens cases checking Cartesian sign convention.',
-    votes: 14,
-    replies: [],
-  },
-  {
-    id: 'th-6',
-    author: 'Siddharth · Dropper',
-    stream: 'Strategy',
-    title: 'Cutting silly -1 negative marks in NTA CBT Physics & Maths',
-    body: 'After tracking 12 mocks, I noticed 60% of my errors were reading "incorrect statement" as "correct" or mixing up cm vs m. Doing a 2-second unit/word verification before clicking Save & Next saved +16 marks immediately.',
-    votes: 31,
-    replies: [],
-  },
-];
+// No seeded threads: the forum only ever shows discussions real students post.
+const INITIAL_THREADS: Thread[] = [];
 
 const STREAMS = ['All', 'JEE Main', 'NEET UG', 'Physics', 'Chemistry', 'Class 9–10', 'Strategy'] as const;
 
@@ -109,7 +34,7 @@ export default function DiscussionPage() {
   const [stream, setStream] = useState<string>('JEE Main');
   const [title, setTitle] = useState('');
   const [body, setBody] = useState('');
-  const [expandedId, setExpandedId] = useState<string | null>('th-1');
+  const [expandedId, setExpandedId] = useState<string | null>(null);
   const [replyDrafts, setReplyDrafts] = useState<Record<string, string>>({});
 
   useEffect(() => {
@@ -117,7 +42,7 @@ export default function DiscussionPage() {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) setThreads(parsed);
+        if (Array.isArray(parsed)) setThreads(parsed.filter((t: Thread) => !/^th-[1-6]$/.test(t.id)));
       }
     } catch {
       // ignore storage errors
@@ -257,6 +182,15 @@ export default function DiscussionPage() {
         </form>
 
         <div className="lg:col-span-7 space-y-4">
+          {visibleThreads.length === 0 && (
+            <div className="surface-card p-10 text-center space-y-2">
+              <MessageSquare className="w-8 h-8 mx-auto" style={{ color: 'var(--text-4)' }} />
+              <p className="text-base font-bold" style={{ color: 'var(--text-1)' }}>No discussions yet</p>
+              <p className="text-sm" style={{ color: 'var(--text-3)' }}>
+                Be the first to start a thread — ask how to revise a chapter, compare books, or share what worked in your last mock.
+              </p>
+            </div>
+          )}
           {visibleThreads.map((t) => {
             const isOpen = expandedId === t.id;
             return (

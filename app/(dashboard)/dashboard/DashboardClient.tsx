@@ -260,7 +260,7 @@ export default function DashboardClient() {
                 <AreaChart data={chartData} margin={{ top: 8, right: 12, left: -18, bottom: 0 }}>
                   <defs>
                     <linearGradient id="clAccuracyFill" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="5%" stopColor="#2563EB" stopOpacity={0.28} />
+                      <stop offset="5%" stopColor="#0D9488" stopOpacity={0.28} />
                       <stop offset="95%" stopColor="#2563EB" stopOpacity={0.02} />
                     </linearGradient>
                   </defs>
@@ -280,7 +280,7 @@ export default function DashboardClient() {
                     type="monotone"
                     dataKey="accuracy"
                     name="Accuracy %"
-                    stroke="#2563EB"
+                    stroke="#0D9488"
                     strokeWidth={2.5}
                     fillOpacity={1}
                     fill="url(#clAccuracyFill)"
