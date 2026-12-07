@@ -19,6 +19,8 @@ import {
 import { ChapterNoteEntry } from '@/lib/chapter-notes';
 import { useStudyStore } from '@/lib/study-store';
 import { MathText } from '@/app/components/MathText';
+import { ChapterDiagram, FormulaCutoutCard, StickyNote } from '@/app/components/ChapterVisuals';
+import { Printer, Route } from 'lucide-react';
 
 type FocusView = 'all' | 'notes' | 'formulas' | 'revision';
 
@@ -42,7 +44,7 @@ export default function ChapterReaderClient({
   return (
     <div className="space-y-8">
       {/* Study Controls & Section Switcher */}
-      <div className="surface-card p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+      <div className="surface-card p-4 flex flex-col md:flex-row md:items-center justify-between gap-3 no-print">
         <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Chapter study sections">
           {[
             { id: 'all', label: 'Complete Chapter (All-in-One)', icon: BookOpen },
@@ -106,6 +108,43 @@ export default function ChapterReaderClient({
         </div>
       </div>
 
+      {/* Visual hero: concept diagram + chapter roadmap */}
+      <div className="surface-card p-5 sm:p-6 grid gap-6 md:grid-cols-2 items-center no-print">
+        <ChapterDiagram subjectSlug={note.subjectSlug} title={note.title} />
+        <div className="space-y-4">
+          <div>
+            <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+              <Route className="w-4 h-4" style={{ color: 'var(--brand)' }} />
+              Chapter at a glance
+            </h2>
+            <div className="flex flex-wrap gap-1.5 mt-3">
+              <span className="badge badge-neutral">{note.sections.length} sections</span>
+              <span className="badge badge-neutral">{note.formulas.length} formula cutouts</span>
+              <span className="badge badge-neutral">{note.solvedExamples?.length ?? 0} worked examples</span>
+              <span className="badge badge-neutral">{note.readTime} read</span>
+            </div>
+          </div>
+          <ol className="space-y-1.5">
+            {note.sections.map((section, i) => (
+              <li key={i}>
+                <a href={`#section-${i}`} className="flex items-center gap-2.5 text-sm font-medium hover:underline" style={{ color: 'var(--text-2)' }}>
+                  <span
+                    className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold"
+                    style={{ backgroundColor: 'var(--brand)', color: 'var(--brand-contrast)' }}
+                  >
+                    {i + 1}
+                  </span>
+                  <span className="truncate">{section.heading}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+            Formula cutouts below are printable — tap <strong>Print handout</strong> in the formula sheet to stick them on your wall.
+          </p>
+        </div>
+      </div>
+
       {/* PILLAR 1: COMPLETE DETAILED READABLE TEXT NOTES */}
       {showNotes && (
         <section id="detailed-notes" className="space-y-6">
@@ -128,9 +167,14 @@ export default function ChapterReaderClient({
                   </ul>
                 )}
                 {section.callout && (
-                  <blockquote>
-                    <MathText text={section.callout} />
-                  </blockquote>
+                  <StickyNote className="my-5">
+                    <p className="text-xs font-bold uppercase tracking-wider mb-1" style={{ color: 'var(--amber)' }}>
+                      Remember this
+                    </p>
+                    <p className="text-sm leading-relaxed">
+                      <MathText text={section.callout} />
+                    </p>
+                  </StickyNote>
                 )}
                 {section.table && (
                   <div className="surface-card overflow-x-auto my-5">
@@ -186,8 +230,16 @@ export default function ChapterReaderClient({
                         </li>
                       ))}
                     </ol>
-                    <div className="pt-2 border-t text-xs font-bold" style={{ borderColor: 'var(--border-1)', color: 'var(--sage)' }}>
-                      Answer: <MathText text={ex.finalAnswer} />
+                    <div className="pt-3 border-t flex items-center gap-2.5 flex-wrap" style={{ borderColor: 'var(--border-1)' }}>
+                      <span
+                        className="inline-block -rotate-1 rounded-md border-2 px-2.5 py-1 text-xs font-bold uppercase tracking-wide"
+                        style={{ borderColor: 'var(--sage)', color: 'var(--sage)' }}
+                      >
+                        Answer
+                      </span>
+                      <span className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+                        <MathText text={ex.finalAnswer} />
+                      </span>
                     </div>
                   </article>
                 ))}
@@ -197,50 +249,34 @@ export default function ChapterReaderClient({
         </section>
       )}
 
-      {/* PILLAR 2: IMPORTANT FORMULAS & EQUATIONS SHEET */}
+      {/* PILLAR 2: IMPORTANT FORMULAS & EQUATIONS SHEET — printable cutouts */}
       {showFormulas && (
         <section id="formula-sheet" className="pt-6 border-t space-y-4" style={{ borderColor: 'var(--border-1)' }}>
-          <div className="flex items-center justify-between gap-2">
+          <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
                 <Sigma className="w-5 h-5" style={{ color: 'var(--accent)' }} />
-                Important Formulas, Equations &amp; Exam Traps
+                Formula Cutouts &amp; Exam Traps
               </h2>
               <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-                Readable mathematical reference with SI units and validity limits for {note.title}.
+                {note.formulas.length} must-know formulas for {note.title} — with SI units and the trap in each one.
+                Print this sheet and stick it above your desk.
               </p>
             </div>
+            <button
+              type="button"
+              onClick={() => window.print()}
+              className="btn btn-secondary text-xs py-2 px-3.5 no-print"
+            >
+              <Printer className="w-3.5 h-3.5" />
+              Print handout
+            </button>
           </div>
 
-          <div className="surface-card overflow-x-auto">
-            <table className="w-full text-left border-collapse text-sm">
-              <thead>
-                <tr style={{ backgroundColor: 'var(--surface-inset)', borderBottom: '1px solid var(--border-1)' }}>
-                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Law / Quantity</th>
-                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Formula / Expression</th>
-                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Variables &amp; Units</th>
-                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Condition / Trap</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
-                {note.formulas.map((item, fIdx) => (
-                  <tr key={fIdx}>
-                    <td className="py-3.5 px-4 font-semibold align-top" style={{ color: 'var(--text-1)' }}>
-                      {item.name}
-                    </td>
-                    <td className="py-3.5 px-4 align-top font-medium" style={{ color: 'var(--brand)' }}>
-                      <MathText text={item.formula} />
-                    </td>
-                    <td className="py-3.5 px-4 text-xs leading-relaxed align-top" style={{ color: 'var(--text-2)' }}>
-                      <MathText text={item.variablesAndUnits} />
-                    </td>
-                    <td className="py-3.5 px-4 text-xs leading-relaxed align-top" style={{ color: 'var(--text-3)' }}>
-                      <MathText text={item.trapOrCondition} />
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
+            {note.formulas.map((item, fIdx) => (
+              <FormulaCutoutCard key={fIdx} item={item} index={fIdx} />
+            ))}
           </div>
         </section>
       )}
@@ -278,10 +314,7 @@ export default function ChapterReaderClient({
 
             <div className="space-y-4">
               {note.ncertHighlights && note.ncertHighlights.length > 0 && (
-                <div
-                  className="surface-card p-5 space-y-2.5"
-                  style={{ backgroundColor: 'var(--amber-soft)', borderColor: 'rgba(217, 119, 6, 0.25)' }}
-                >
+                <StickyNote tilt="0.7deg" className="space-y-2.5">
                   <h3 className="text-sm font-bold flex items-center gap-1.5" style={{ color: 'var(--amber)' }}>
                     <AlertTriangle className="w-4 h-4" />
                     NCERT Key Lines &amp; Exam Traps
@@ -291,7 +324,7 @@ export default function ChapterReaderClient({
                       <li key={idx}>• <MathText text={hl} /></li>
                     ))}
                   </ul>
-                </div>
+                </StickyNote>
               )}
 
               {note.mnemonics && note.mnemonics.length > 0 && (

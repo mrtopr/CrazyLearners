@@ -219,11 +219,25 @@ export default async function ChapterNotesPage({
 
           {note ? (
             <>
-              <div className="surface-inset p-5 space-y-1.5" role="note" aria-label="Chapter Key Takeaway">
-                <p className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--brand)' }}>
+              <div
+                className="relative rounded-lg p-5 pt-6 space-y-1.5 shadow-sm no-print"
+                role="note"
+                aria-label="Chapter Key Takeaway"
+                style={{
+                  backgroundColor: 'var(--amber-soft)',
+                  border: '1px solid var(--border-1)',
+                  transform: 'rotate(-0.6deg)',
+                  color: 'var(--text-1)',
+                }}
+              >
+                <span
+                  aria-hidden="true"
+                  className="absolute -top-3 left-8 h-6 w-24 -rotate-2 rounded-sm bg-amber-200/70 shadow-sm dark:bg-amber-500/25"
+                />
+                <p className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--amber)' }}>
                   Quick Summary · Key Takeaway
                 </p>
-                <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: 'var(--text-1)' }}>
+                <p className="text-sm sm:text-base font-medium leading-relaxed">
                   {note.keyTakeaway}
                 </p>
               </div>

@@ -578,3 +578,27 @@
   background: #fff;
   color: #27272a;
 }
+
+/* ---- Print: formula handout sheet ---- */
+@media print {
+  header,
+  footer,
+  nav,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+  /* Printing yields the formula handout only */
+  #detailed-notes,
+  #rapid-revision {
+    display: none !important;
+  }
+  .formula-cutout {
+    break-inside: avoid;
+    transform: none !important;
+    box-shadow: none !important;
+  }
+}
