@@ -1,0 +1,29 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad17)"/>
+  <circle cx="150" cy="150" r="120" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="1050" cy="480" r="140" fill="rgba(255,255,255,0.1)"/>
+  <text x="600" y="140" font-size="56" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">NCERT Hub</text>
+  <text x="600" y="220" font-size="32" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="Arial">Complete Class 9-12 Books</text>
+  <rect x="100" y="300" width="1000" height="280" rx="15" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <g text-anchor="middle">
+    <text x="300" y="360" font-size="28" fill="white" font-family="Arial">📚</text>
+    <text x="300" y="410" font-size="18" font-weight="bold" fill="white" font-family="Arial">9-10 (Foundation)</text>
+    <text x="300" y="450" font-size="16" fill="rgba(255,255,255,0.8)" font-family="Arial">Science, Maths</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="600" y="360" font-size="28" fill="white" font-family="Arial">📖</text>
+    <text x="600" y="410" font-size="18" font-weight="bold" fill="white" font-family="Arial">11-12 (Advanced)</text>
+    <text x="600" y="450" font-size="16" fill="rgba(255,255,255,0.8)" font-family="Arial">Physics, Chemistry, Biology</text>
+  </g>
+  <g text-anchor="middle">
+    <text x="900" y="360" font-size="28" fill="white" font-family="Arial">✅</text>
+    <text x="900" y="410" font-size="18" font-weight="bold" fill="white" font-family="Arial">Free Download</text>
+    <text x="900" y="450" font-size="16" fill="rgba(255,255,255,0.8)" font-family="Arial">All formats</text>
+  </g>
+</svg>

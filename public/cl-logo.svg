@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="100%" height="100%">
+  <!-- CL Logo Vector representation of the user image -->
+  <!-- "C" Shape -->
+  <path d="M 660,96 C 498,96 366,228 366,390 C 366,444 380,494 406,538 L 476,468 C 452,434 442,408 442,390 C 442,270 540,172 660,172 L 660,96 Z" fill="#0b131f" />
+  
+  <!-- "L" Shape -->
+  <path d="M 526,356 L 402,580 L 794,580 L 734,480 L 526,480 L 626,356 Z" fill="#0b131f" />
+
+  <!-- Orange Triangle accent -->
+  <path d="M 272,580 L 420,580 L 420,480 Z" fill="#ea580c" />
+</svg>

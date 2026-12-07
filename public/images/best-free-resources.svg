@@ -1,0 +1,23 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad11" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06B6D4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0891B2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad11)"/>
+  <text x="600" y="100" font-size="56" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Free Resources</text>
+  <text x="600" y="170" font-size="40" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-family="Arial">Best Websites 2025</text>
+  <rect x="100" y="250" width="280" height="280" rx="15" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <rect x="460" y="250" width="280" height="280" rx="15" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <rect x="820" y="250" width="280" height="280" rx="15" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <text x="240" y="340" font-size="28" text-anchor="middle" fill="white" font-family="Arial">💻</text>
+  <text x="240" y="400" font-size="18" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Videos</text>
+  <text x="240" y="445" font-size="14" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">YouTube, Khan</text>
+  <text x="600" y="340" font-size="28" text-anchor="middle" fill="white" font-family="Arial">📚</text>
+  <text x="600" y="400" font-size="18" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Notes</text>
+  <text x="600" y="445" font-size="14" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">PW, Vedantu</text>
+  <text x="960" y="340" font-size="28" text-anchor="middle" fill="white" font-family="Arial">🎯</text>
+  <text x="960" y="400" font-size="18" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Tests</text>
+  <text x="960" y="445" font-size="14" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">Allen, Aakash</text>
+</svg>

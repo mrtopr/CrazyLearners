@@ -1,0 +1,2063 @@
+[
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-1-some-basic-concepts-of-chemistry",
+    "slug": "some-basic-concepts-of-chemistry",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 1,
+    "title": "Some Basic Concepts of Chemistry",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kech1)",
+        "readerHref": "/reader?book=kech1&ch=1&title=Class%2011%20Chemistry%20%E2%80%94%20Some%20Basic%20Concepts%20of%20Chemistry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Some Basic Concepts of Chemistry: NCERT, CBSE, JEE, NEET study notes covering mole concept, stoichiometry, and fundamental laws for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "This chapter establishes the foundation of chemistry through the mole concept, Avogadro's number, and stoichiometry. Understanding limiting reagents and molar mass calculations is crucial for success in CBSE, JEE, and NEET examinations.",
+    "sections": [
+      {
+        "heading": "What is the Mole Concept and How is it Related to Atomic Mass?",
+        "paragraphs": [
+          "The mole is the SI unit for the amount of substance, defined as the amount of substance that contains as many elementary entities (atoms, molecules, ions) as there are atoms in exactly 12 grams of the carbon-12 isotope. This fundamental concept bridges the microscopic world of atoms with the macroscopic world of measurable mass. Avogadro's number, $N_A = 6.022 \\times 10^{23} \\text{ mol}^{-1}$, dictates this equivalence, meaning one mole of any substance contains $6.022 \\times 10^{23}$ particles.",
+          "Molar mass ($M$) of a substance is numerically equal to its atomic or molecular mass but expressed in grams per mole ($\\text{g/mol}$). For example, the atomic mass of Carbon is approximately 12 u, and thus its molar mass is $12 \\text{ g/mol}$. This direct numerical correspondence simplifies stoichiometric calculations immensely, allowing us to convert between mass, moles, and the number of particles."
+        ],
+        "bullets": [
+          "1 mole = $6.022 \\times 10^{23}$ entities (Avogadro's Number).",
+          "Molar Mass ($M$) is in $\\text{g/mol}$, while atomic mass is in u."
+        ],
+        "table": {
+          "caption": "Relationship between Mass, Moles, and Particles",
+          "headers": [
+            "Quantity",
+            "Relation",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Number of Moles ($n$)",
+              "Mass ($m$) / Molar Mass ($M$)",
+              "$n = m/M$ ($\\text{mol}$)"
+            ],
+            [
+              "Number of Moles ($n$)",
+              "Number of Particles ($N$)",
+              "$n = N/N_A$ ($\\text{mol}$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How Do Fundamental Laws Guide Chemical Calculations?",
+        "paragraphs": [
+          "Chemical reactions adhere to fundamental laws, such as the Law of Conservation of Mass, which states that mass is neither created nor destroyed in a chemical reaction. This principle is the basis for balancing chemical equations. Furthermore, the Law of Definite Proportions dictates that a chemical compound always contains its component elements in a fixed ratio by mass, regardless of the source of the sample. These laws ensure that stoichiometry, the quantitative relationship between reactants and products, is universally predictable.",
+          "Stoichiometry involves using the mole ratios from a balanced equation to calculate the required mass of reactants or the expected mass of products. For instance, in the reaction $2\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O}$, the mole ratio is $2:1:2$. This means 2 moles of hydrogen react with 1 mole of oxygen to yield 2 moles of water, a ratio that must be maintained in any quantitative analysis."
+        ],
+        "bullets": [
+          "Law of Conservation of Mass: Total mass of reactants = Total mass of products.",
+          "Stoichiometric coefficients represent mole ratios, not mass ratios directly."
+        ],
+        "table": {
+          "caption": "Comparison of Laws in Chemistry",
+          "headers": [
+            "Law",
+            "Principle",
+            "Application"
+          ],
+          "rows": [
+            [
+              "Conservation of Mass",
+              "Mass is conserved in reactions.",
+              "Balancing chemical equations."
+            ],
+            [
+              "Definite Proportions",
+              "Fixed mass ratio of elements in a compound.",
+              "Determining empirical/molecular formulas."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What is Limiting Reactant and How is it Determined?",
+        "paragraphs": [
+          "In a chemical reaction involving two or more reactants, the limiting reactant is the reactant that is completely consumed first, thereby determining the maximum amount of product that can be formed. The other reactant(s) remaining are in excess. Identifying the limiting reactant is critical because it dictates the yield of the entire process. To find it, one must calculate the moles of product that could be formed from the initial quantity of each reactant, using the mole ratio from the balanced equation. The reactant yielding the smallest amount of product is the limiting reactant.",
+          "The calculation involves setting up a ratio based on the stoichiometry. If we have initial moles $n_{A,0}$ and $n_{B,0}$ for reactants A and B, and the balanced equation requires $a\\text{A} + b\\text{B} \\rightarrow \\text{Products}$, we compare $\\frac{n_{A,0}}{a}$ versus $\\frac{n_{B,0}}{b}$. The smaller ratio identifies the limiting reactant."
+        ],
+        "bullets": [
+          "The limiting reactant controls the theoretical yield.",
+          "Excess reactant is what remains after the reaction stops."
+        ]
+      },
+      {
+        "heading": "How is Percentage Composition and Empirical/Molecular Formula Determined?",
+        "paragraphs": [
+          "Percentage composition determines the mass percentage of each element in a compound. If a compound has a total mass $m_{\\text{total}}$, the percentage of element X is calculated as $\\text{\\% X} = \\frac{m_X}{m_{\\text{total}}} \\times 100$. From these percentages, we convert masses to moles by dividing by the respective atomic masses. The simplest whole-number ratio of these moles gives the empirical formula. If the molecular formula is a multiple ($n$) of the empirical formula, $M_{\\text{molecular}} = n \\times M_{\\text{empirical}}$, we find $n$ by dividing the actual molar mass by the empirical molar mass.",
+          "This process is vital in analytical chemistry. For example, if a compound is 40% C, 6.7% H, and 53.3% O, the mole ratios derived from these percentages lead directly to the empirical formula, which can then be compared against the known molecular formula to find the integer multiplier $n$."
+        ],
+        "bullets": [
+          "Empirical formula = Simplest whole-number ratio of atoms.",
+          "Molecular formula = Integer multiple ($n$) of the empirical formula."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Moles from Mass",
+        "formula": "$n = \\frac{m}{M}$",
+        "variablesAndUnits": "$n$: moles (mol); $m$: mass (g); $M$: molar mass (g/mol)",
+        "trapOrCondition": "Ensure $M$ is in $\\text{g/mol}$ when $m$ is in grams."
+      },
+      {
+        "name": "Number of Particles",
+        "formula": "$N = n \\times N_A$",
+        "variablesAndUnits": "$N$: number of particles (dimensionless); $n$: moles (mol); $N_A$: Avogadro's number ($6.022 \\times 10^{23} \\text{ mol}^{-1}$)",
+        "trapOrCondition": "Do not confuse $N_A$ with Avogadro's constant in other contexts."
+      },
+      {
+        "name": "Limiting Reactant Ratio Check",
+        "formula": "Compare $\\frac{n_{\\text{initial}}}{a}$ vs $\\frac{n_{\\text{initial}}}{b}$",
+        "variablesAndUnits": "$n_{\\text{initial}}$: initial moles; $a, b$: stoichiometric coefficients",
+        "trapOrCondition": "The smaller ratio identifies the limiting reactant."
+      },
+      {
+        "name": "Percentage Composition",
+        "formula": "$\\% X = \\frac{m_X}{m_{\\text{total}}} \\times 100$",
+        "variablesAndUnits": "$m_X$: mass of element X (g); $m_{\\text{total}}$: total mass of compound (g)",
+        "trapOrCondition": "The sum of all percentage compositions must equal 100\\%."
+      },
+      {
+        "name": "Molecular Formula Multiplier",
+        "formula": "$n = \\frac{M_{\\text{molecular}}}{M_{\\text{empirical}}}$",
+        "variablesAndUnits": "$M_{\\text{molecular}}$: actual molar mass (g/mol); $M_{\\text{empirical}}$: empirical molar mass (g/mol)",
+        "trapOrCondition": "n must be a positive integer."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Calculating Moles from Mass",
+        "problem": "Calculate the number of moles present in 44.0 g of carbon dioxide ($\\text{CO}_2$), given the atomic masses C=12.0 u and O=16.0 u.",
+        "solutionSteps": [
+          "Step 1: Calculate the molar mass of $\\text{CO}_2$: $M = 12.0 + 2(16.0) = 44.0 \\text{ g/mol}$.",
+          "Step 2: Use the mole formula: $n = m/M$.",
+          "Step 3: Substitute values: $n = 44.0 \\text{ g} / 44.0 \\text{ g/mol} = 1.0 \\text{ mol}$."
+        ],
+        "finalAnswer": "1.0 mole"
+      },
+      {
+        "title": "Example 2 — Limiting Reactant Identification",
+        "problem": "Consider the reaction $2\\text{Mg} + \\text{O}_2 \\rightarrow 2\\text{MgO}$. If 4.8 g of $\\text{Mg}$ and 32.0 g of $\\text{O}_2$ react, identify the limiting reactant.",
+        "solutionSteps": [
+          "Step 1: Convert masses to moles: $n_{\\text{Mg}} = 4.8/24.3 \\approx 0.20 \\text{ mol}$; $n_{\\text{O}_2} = 32.0/32.0 = 1.0 \\text{ mol}$.",
+          "Step 2: Check the ratio for $\\text{Mg}$: $\\frac{0.20}{2} = 0.10$.",
+          "Step 3: Check the ratio for $\\text{O}_2$: $\\frac{1.0}{1} = 1.0$.",
+          "Step 4: Since $0.10 < 1.0$, $\\text{Mg}$ is the limiting reactant."
+        ],
+        "finalAnswer": "Magnesium ($\\text{Mg}$)"
+      }
+    ],
+    "rapidRevision": [
+      "Mole is the SI unit for the amount of substance.",
+      "Avogadro's number $N_A$ is $6.022 \\times 10^{23} \\text{ mol}^{-1}$.",
+      "Molar mass units are $\\text{g/mol}$, not $\\text{g}$ or $\\text{u}$.",
+      "Stoichiometric coefficients are mole ratios.",
+      "The limiting reactant determines the theoretical yield.",
+      "Empirical formula is the simplest whole-number ratio of atoms."
+    ],
+    "mnemonics": [
+      "M-M-N: Mass $\\rightarrow$ Moles $\\rightarrow$ Number of particles.",
+      "L-R: Limiting Reactant is the one that runs out first."
+    ],
+    "ncertHighlights": [
+      "The definition of the mole is strictly tied to 12 g of Carbon-12, not just any carbon isotope.",
+      "The concept of 'stoichiometric coefficients' must be interpreted as mole ratios, not mass ratios.",
+      "Empirical formula determination requires converting mass percentages to mole ratios, not just using the percentages directly.",
+      "The Law of Conservation of Mass is the foundation for balancing chemical equations."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between molar mass and molecular mass?",
+        "answer": "Molecular mass is the mass of one molecule (in u), whereas molar mass is the mass of one mole of molecules (in $\\text{g/mol}$). They are numerically equal but have different units."
+      },
+      {
+        "question": "Why is identifying the limiting reactant important in exams?",
+        "answer": "It allows calculation of the maximum possible product yield (theoretical yield), which is the expected answer in stoichiometry problems. Ignoring it leads to incorrect yield calculations."
+      },
+      {
+        "question": "Can I use atomic mass directly in mole calculations?",
+        "answer": "No, you must use the molar mass ($M$) in $\\text{g/mol}$ when converting mass (g) to moles (mol). Atomic mass (u) is only used to calculate $M$."
+      },
+      {
+        "question": "What does the Law of Definite Proportions imply about compounds?",
+        "answer": "It implies that the composition of a pure compound is always constant; for example, water is always $8:1$ by mass ($\\text{H}:\\text{O}$), regardless of where it is sourced."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-2-structure-of-atom",
+    "slug": "structure-of-atom",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 2,
+    "title": "Structure of Atom",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kech1)",
+        "readerHref": "/reader?book=kech1&ch=2&title=Class%2011%20Chemistry%20%E2%80%94%20Structure%20of%20Atom",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Structure of Atom notes for CBSE, JEE, and NEET. Comprehensive coverage of Bohr's model, quantum numbers, and electronic configuration with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "The structure of the atom is described by quantum mechanical models, where electrons occupy quantized energy levels defined by four quantum numbers ($n, l, m_l, m_s$). Understanding these concepts is crucial for predicting atomic properties and solving advanced problems in JEE/NEET.",
+    "sections": [
+      {
+        "heading": "1. Historical Models and Limitations: From Dalton to Bohr",
+        "paragraphs": [
+          "The atomic theory evolved significantly, starting with Dalton's indivisible atom concept, which was later refined by Thomson's plum pudding model and Rutherford's nuclear model. Rutherford's gold foil experiment established the dense, positive nucleus, but his model failed because it predicted that orbiting electrons should continuously lose energy and spiral into the nucleus, which contradicts the stability of atoms. This instability was the primary motivation for developing quantum mechanical descriptions.",
+          "Niels Bohr successfully addressed this instability for the hydrogen atom by postulating that electrons exist only in specific, discrete, stationary orbits where angular momentum is quantized, given by $L = n\\hbar$. This quantization led to the derivation of discrete energy levels, successfully explaining the Balmer and Lyman series spectral lines, although it was limited to single-electron systems."
+        ],
+        "bullets": [
+          "Rutherford's model lacked stability explanation.",
+          "Bohr's quantization condition is $L = mvr = n\\frac{h}{2\\pi}$."
+        ],
+        "table": {
+          "caption": "Comparison of Atomic Models",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Rutherford Model",
+              "Planetary orbit, positive nucleus",
+              "Fails due to classical electrodynamics instability"
+            ],
+            [
+              "Bohr Model",
+              "Quantized orbits, $E_n = -\\frac{13.6}{n^2}\\text{ eV}$",
+              "Valid only for H-like species"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Quantum Mechanical Model and Quantum Numbers",
+        "paragraphs": [
+          "The modern understanding replaces fixed orbits with probability distributions (orbitals), described by wave functions ($\\psi$). The state of an electron in an atom is completely defined by a set of four quantum numbers: principal ($n$), azimuthal ($l$), magnetic ($m_l$), and spin ($m_s$). The principal quantum number $n$ dictates the energy level ($n=1, 2, 3, \\dots$), while $l$ determines the shape of the orbital (subshell, $l=0, 1, \\dots, n-1$).",
+          "The magnetic quantum number $m_l$ specifies the orientation of the orbital in space, taking values from $-l$ to $+l$. Finally, the spin quantum number $m_s$ accounts for the intrinsic angular momentum of the electron, which can only be $+\\frac{1}{2}$ or $-\\frac{1}{2}$. These numbers collectively define the allowed states within the atom, adhering strictly to the Pauli Exclusion Principle."
+        ],
+        "bullets": [
+          "Total number of orbitals in a subshell $l$ is $2l+1$.",
+          "Pauli Exclusion Principle: No two electrons in an atom can have the same set of four quantum numbers."
+        ],
+        "table": {
+          "caption": "Quantum Number Constraints",
+          "headers": [
+            "Quantum Number",
+            "Allowed Values",
+            "Physical Significance"
+          ],
+          "rows": [
+            [
+              "$n$",
+              "$1, 2, 3, \\dots$",
+              "Energy Level"
+            ],
+            [
+              "$l$",
+              "$0, 1, \\dots, n-1$",
+              "Orbital Shape (s, p, d, f)"
+            ],
+            [
+              "$m_l$",
+              "$-l, \\dots, 0, \\dots, +l$",
+              "Orbital Orientation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Electronic Configuration and Rules",
+        "paragraphs": [
+          "Electronic configuration describes how electrons fill atomic orbitals. The Aufbau principle dictates that electrons fill orbitals in increasing order of energy, often approximated by the $(n+l)$ rule. Hund's rule of maximum multiplicity states that electrons will singly occupy degenerate orbitals with parallel spins before pairing up. The Pauli principle ensures no two electrons share the same quantum state. For example, the configuration of Nitrogen ($Z=7$) is $1s^2 2s^2 2p^3$, adhering to all rules.",
+          "Understanding these rules is vital for predicting chemical behavior. For instance, the stability of half-filled ($p^3, d^5$) and fully-filled ($p^6, d^{10}$) subshells is a direct consequence of exchange energy stabilization, a quantum mechanical effect not covered by simple energy ordering alone. These rules govern the filling sequence up to the heaviest elements."
+        ],
+        "bullets": [
+          "Aufbau Principle: Fill lowest energy levels first.",
+          "Hund's Rule: Maximize parallel spins in degenerate orbitals."
+        ],
+        "table": {
+          "caption": "Orbital Capacity Summary",
+          "headers": [
+            "Subshell",
+            "Maximum Electrons",
+            "Example (n=3)"
+          ],
+          "rows": [
+            [
+              "$s$",
+              "2",
+              "$3s$"
+            ],
+            [
+              "$p$",
+              "6",
+              "$3p$"
+            ],
+            [
+              "$d$",
+              "10",
+              "$3d$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Wave Nature of Matter and De Broglie Hypothesis",
+        "paragraphs": [
+          "Louis de Broglie proposed that matter, like light, exhibits wave-particle duality. Every particle with momentum $p$ has an associated wavelength $\\lambda$, given by $\\lambda = \\frac{h}{p}$. This concept is fundamental to understanding electron behavior in atoms, where the electron's wave nature leads to the quantization of angular momentum, as seen in Bohr's model. For a particle of mass $m$ moving with velocity $v$, the de Broglie wavelength is $\\lambda = \\frac{h}{mv}$.",
+          "This wave nature explains why electrons are confined to discrete energy levels rather than spiraling into the nucleus. The standing wave condition within the atom requires that the circumference of the orbit be an integral multiple of the de Broglie wavelength, leading directly to the quantization condition $2\\pi r = n\\lambda$."
+        ],
+        "bullets": [
+          "Wave-particle duality applies to all matter.",
+          "The relationship $\\lambda = \\frac{h}{p}$ links momentum to wavelength."
+        ],
+        "table": {
+          "caption": "De Broglie Application",
+          "headers": [
+            "Quantity",
+            "Formula",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Momentum ($p$)",
+              "$mv$",
+              "kg· m/s"
+            ],
+            [
+              "Wavelength ($\\lambda$)",
+              "$\\frac{h}{mv}$",
+              "m"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Bohr Radius (for H-like species)",
+        "formula": "$a_0 = \\frac{4\\pi\\epsilon_0 h^2}{\\text{m}_e e^2}$",
+        "variablesAndUnits": "$a_0$: Bohr radius (m); $\\epsilon_0$: Permittivity of free space (C^2/(N· m^2)); $h$: Planck's constant (J· s); $\\text{m}_e$: Electron mass (kg); $e$: Elementary charge (C).",
+        "trapOrCondition": "This formula gives the radius only for hydrogenic ions (1 electron)."
+      },
+      {
+        "name": "Energy of Electron in Bohr Orbit",
+        "formula": "$E_n = -\\frac{13.6}{n^2}\\text{ eV}$",
+        "variablesAndUnits": "$E_n$: Energy of the $n$-th level (eV); $n$: Principal quantum number (integer $\\ge 1$).",
+        "trapOrCondition": "The negative sign indicates a bound state; $E_n$ approaches 0 as $n \\to \\infty$ (ionization limit)."
+      },
+      {
+        "name": "De Broglie Wavelength",
+        "formula": "$\\lambda = \\frac{h}{p} = \\frac{h}{mv}$",
+        "variablesAndUnits": "$\\lambda$: Wavelength (m); $h$: Planck's constant ($6.626 \\times 10^{-34}$ J· s); $m$: Mass (kg); $v$: Velocity (m/s).",
+        "trapOrCondition": "For macroscopic objects, $p$ is very large, making $\\lambda$ unmeasurably small."
+      },
+      {
+        "name": "Angular Momentum Quantization (Bohr)",
+        "formula": "$L = n\\frac{h}{2\\pi}$",
+        "variablesAndUnits": "$L$: Angular momentum (J· s); $n$: Principal quantum number (integer $\\ge 1$); $h$: Planck's constant (J· s).",
+        "trapOrCondition": "This condition is the basis for the quantization of energy levels."
+      },
+      {
+        "name": "Total Number of Electrons in a Shell $n$",
+        "formula": "$2n^2$",
+        "variablesAndUnits": "$n$: Principal quantum number (integer).",
+        "trapOrCondition": "This is the maximum capacity, not the actual number in a specific atom."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — De Broglie Wavelength Calculation",
+        "problem": "Calculate the de Broglie wavelength associated with an electron (mass $9.1 \\times 10^{-31}$ kg) moving with a velocity of $2.0 \\times 10^6$ m/s. Use $h = 6.626 \\times 10^{-34}$ J· s.",
+        "solutionSteps": [
+          "Step 1: Identify known values: $m = 9.1 \\times 10^{-31}$ kg, $v = 2.0 \\times 10^6$ m/s, $h = 6.626 \\times 10^{-34}$ J· s.",
+          "Step 2: Apply the de Broglie formula: $\\lambda = \\frac{h}{mv}$.",
+          "Step 3: Substitute values: $\\lambda = \\frac{6.626 \\times 10^{-34}}{(9.1 \\times 10^{-31}) \\times (2.0 \\times 10^6)}$"
+        ],
+        "finalAnswer": "$\\lambda \\approx 3.64 \\times 10^{-9}$ m"
+      },
+      {
+        "title": "Illustrative Example 2 — Energy Level Calculation",
+        "problem": "What is the energy of the electron in the third energy level ($n=3$) of a hydrogen atom? Use $E_n = -\\frac{13.6}{n^2}\\text{ eV}$.",
+        "solutionSteps": [
+          "Step 1: Identify $n=3$ for the hydrogen atom.",
+          "Step 2: Substitute $n$ into the energy formula: $E_3 = -\\frac{13.6}{3^2}\\text{ eV}$.",
+          "Step 3: Calculate the value: $E_3 = -\\frac{13.6}{9}\\text{ eV}$."
+        ],
+        "finalAnswer": "$E_3 \\approx -1.51 \\text{ eV}$"
+      }
+    ],
+    "rapidRevision": [
+      "Quantum numbers ($n, l, m_l, m_s$) define the state of an electron.",
+      "The Pauli Principle forbids identical sets of four quantum numbers.",
+      "Bohr's model is restricted to H-like species.",
+      "De Broglie wavelength $\\lambda$ is inversely proportional to momentum $p$.",
+      "Energy levels are quantized: $E_n \\propto -1/n^2$.",
+      "Maximum electrons in a shell $n$ is $2n^2$."
+    ],
+    "mnemonics": [
+      "For $l$: $s(l=0), p(l=1), d(l=2), f(l=3)$ - Simple alphabetical mapping.",
+      "For $m_l$: If $l=2$ (d-subshell), $m_l$ values are $-2, -1, 0, 1, 2$ (5 orbitals)."
+    ],
+    "ncertHighlights": [
+      "The concept of energy quantization is introduced via spectral series (Lyman, Balmer, Paschen).",
+      "The relationship between $l$ and the subshell type ($l=0 \\to s, l=1 \\to p$, etc.) is explicitly stated.",
+      "The de Broglie hypothesis is presented as a bridge between classical mechanics and quantum theory.",
+      "The Pauli Exclusion Principle is a fundamental constraint on electron occupancy, not just a rule for filling."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between an orbit and an orbital?",
+        "answer": "An orbit is a definite, classical path (Bohr model), whereas an orbital is a three-dimensional region of space where the probability of finding an electron is maximum (Quantum Mechanical Model)."
+      },
+      {
+        "question": "Why is the Bohr model not fully accurate?",
+        "answer": "It fails for multi-electron atoms because it does not account for electron-electron repulsion, and it cannot explain the fine structure of spectral lines."
+      },
+      {
+        "question": "What does $n=1$ imply for $l$ and $m_l$?",
+        "answer": "If $n=1$, then $l$ must be 0. Consequently, $m_l$ must be 0, meaning the $n=1$ shell only contains one $1s$ orbital."
+      },
+      {
+        "question": "How does the Aufbau principle relate to the $(n+l)$ rule?",
+        "answer": "The $(n+l)$ rule provides a heuristic guide for the energy ordering (e.g., $4s$ before $3d$), which is a consequence of the complex shielding and penetration effects in multi-electron atoms."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-3-classification-of-elements-and-periodicity",
+    "slug": "classification-of-elements-and-periodicity",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 3,
+    "title": "Classification of Elements and Periodicity",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kech1)",
+        "readerHref": "/reader?book=kech1&ch=3&title=Class%2011%20Chemistry%20%E2%80%94%20Classification%20of%20Elements%20and%20Periodicity",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Classification of Elements and Periodicity: NCERT, CBSE, JEE, NEET study notes covering trends, periodic laws, and essential formulas for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "The periodic law states that properties of elements are a periodic function of their atomic numbers, leading to trends in atomic radius, ionization enthalpy, and electronegativity across periods and groups. Understanding these trends is crucial for predicting chemical behavior and solving advanced problems in JEE/NEET.",
+    "sections": [
+      {
+        "heading": "1. Evolution of Periodic Law and Modern Periodic Table",
+        "paragraphs": [
+          "The early attempts to classify elements, such as those by Dobereiner (triads) and Newlands (octaves), were empirical and limited in scope. Mendeleev's periodic table was revolutionary because he arranged elements by increasing atomic mass and left gaps for undiscovered elements, successfully predicting their properties. However, the placement of isotopes and the anomalous behavior of elements like hydrogen posed challenges to his system.",
+          "Moseley's contribution in 1913, establishing that atomic number ($Z$) is the fundamental property determining an element's position, led to the modern periodic law. This system is organized into 18 vertical groups and 7 horizontal periods. Elements with $s^1$ or $s^2$ valence electrons belong to Group 1 and 2, while $p$-block elements (Groups 13-18) exhibit diverse chemical characteristics."
+        ],
+        "bullets": [
+          "Modern periodicity is based on increasing atomic number ($Z$).",
+          "Groups are vertical columns (1-18); Periods are horizontal rows (1-7)."
+        ],
+        "table": {
+          "caption": "Block Classification in the Modern Periodic Table",
+          "headers": [
+            "Block",
+            "Valence Electrons",
+            "Examples",
+            "Characteristic"
+          ],
+          "rows": [
+            [
+              "s-block",
+              "1 or 2",
+              "Li, Na, Mg",
+              "Electropositive, form +1/+2 ions"
+            ],
+            [
+              "p-block",
+              "1 to 6",
+              "C, O, Ne",
+              "Variable oxidation states, non-metals/metalloids"
+            ],
+            [
+              "d-block",
+              "2 to 10",
+              "Fe, Cu",
+              "Transition metals, variable oxidation states"
+            ],
+            [
+              "f-block",
+              "1 to 14",
+              "Ce, U",
+              "Inner transition metals, Lanthanides/Actinides"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Periodic Trends: Atomic Radius and Ionization Enthalpy",
+        "paragraphs": [
+          "Atomic radius generally decreases across a period (left to right) due to the increasing effective nuclear charge ($Z_{eff}$) pulling the electron cloud tighter, despite the addition of electrons. Conversely, it increases down a group because the principal quantum number ($n$) increases, adding new, larger electron shells. Ionization enthalpy ($IE_1, IE_2, ...$) is the energy required to remove the outermost electron; it generally increases across a period because of stronger nuclear attraction, but exhibits dips (e.g., Group 2 to 13, Group 15 to 16) due to stable half-filled or fully-filled subshells.",
+          "The trend for $IE$ down a group is decreasing because the valence electrons are further from the nucleus and experience greater shielding from inner electrons. NEET/JEE often test the exceptions, such as the higher $IE$ of Nitrogen ($Z=7$) compared to Oxygen ($Z=8$) due to the stability of the half-filled $2p^3$ configuration."
+        ],
+        "bullets": [
+          "Atomic Radius: Decreases across a period, Increases down a group.",
+          "Ionization Enthalpy: Increases across a period, Decreases down a group (with exceptions)."
+        ],
+        "table": {
+          "caption": "Comparison of Atomic Radius vs. Ionization Enthalpy Trends",
+          "headers": [
+            "Trend Direction",
+            "Atomic Radius",
+            "Ionization Enthalpy",
+            "Key Reason"
+          ],
+          "rows": [
+            [
+              "Across Period (L->R)",
+              "Decrease",
+              "Increase",
+              "Increasing $Z_{eff}$"
+            ],
+            [
+              "Down Group (Top->Bot)",
+              "Increase",
+              "Decrease",
+              "Increasing principal quantum number ($n$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Electronegativity and Electron Gain Enthalpy",
+        "paragraphs": [
+          "Electronegativity (EN), defined by Pauling, is the tendency of an atom in a molecule to attract shared electrons. It increases across a period and decreases down a group. Fluorine ($F$) is the most electronegative element ($\\text{EN} \\approx 3.98$). Electron Gain Enthalpy ($\\Delta_{eg}H$) is the energy change when an electron is added; it is generally negative (exothermic) for halogens. However, the second period elements (like $\\text{N}$) have less negative or even positive $\\Delta_{eg}H$ because the small size leads to inter-electronic repulsion in the $n=2$ shell.",
+          "The relationship between $IE$ and $\\Delta_{eg}H$ is complex; $IE$ is the energy to remove an electron, while $\\Delta_{eg}H$ is the energy to add one. For Group 17 elements, $\\Delta_{eg}H$ is highly negative, reflecting their strong tendency to achieve a stable noble gas configuration, which is the driving force behind their high electronegativity."
+        ],
+        "bullets": [
+          "Most Electronegative: Fluorine ($F$).",
+          "Most Electron Affine: Chlorine ($\\text{Cl}$)."
+        ],
+        "table": {
+          "caption": "Electronegativity vs. Electron Gain Enthalpy",
+          "headers": [
+            "Property",
+            "Trend Across Period",
+            "Trend Down Group",
+            "NTA Trap"
+          ],
+          "rows": [
+            [
+              "EN",
+              "Increase",
+              "Decrease",
+              "Noble gases have zero/undefined EN"
+            ],
+            [
+              "$\\Delta_{eg}H$",
+              "Generally more negative",
+              "Less negative",
+              "Period 2 elements show reduced $\\Delta_{eg}H$ due to repulsion"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Chemical Properties and Periodicity",
+        "paragraphs": [
+          "The periodic trends dictate chemical behavior. Alkali metals (Group 1) are highly electropositive, readily losing one electron to form $+1$ cations ($\\text{M}^+$). Halogens (Group 17) are highly electronegative and readily gain one electron to form $-1$ anions ($\\text{X}^-$). Transition metals (d-block) exhibit variable oxidation states due to the small energy difference between $(n-1)d$ and $ns$ electrons, allowing for complex coordination chemistry. The stability of half-filled ($d^5$) and fully-filled ($d^{10}$) subshells in transition metals is a key chemical feature.",
+          "Understanding these trends allows us to predict the relative stability of ions. For instance, $\\text{Li}^+$ is smaller than $\\text{Na}^+$, and $\\text{F}^-$ is smaller than $\\text{Cl}^-$ due to the size of the parent atom, illustrating that ionic size is related to atomic size."
+        ],
+        "bullets": [
+          "Group 1: Highly reactive metals, form $+1$ ions.",
+          "Group 17: Highly reactive non-metals, form $-1$ ions.",
+          "Transition Metals: Exhibit variable oxidation states."
+        ],
+        "table": {
+          "caption": "Reactivity Trend Summary",
+          "headers": [
+            "Group",
+            "Reactivity Trend",
+            "Reason",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Group 1",
+              "Increases down",
+              "Easier electron loss",
+              "Cs > Li"
+            ],
+            [
+              "Group 17",
+              "Decreases down",
+              "Decreasing electron affinity",
+              "F > I"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Effective Nuclear Charge ($Z_{eff}$)",
+        "formula": "$Z_{eff} \\approx Z - S$",
+        "variablesAndUnits": "$Z$: Atomic Number (dimensionless); $S$: Shielding Constant (dimensionless)",
+        "trapOrCondition": "Used qualitatively to explain periodic trends; $S$ is estimated, not precisely calculated in basic NCERT."
+      },
+      {
+        "name": "Atomic Radius Trend",
+        "formula": "Radius $\\propto \\frac{1}{n}$ (down group)",
+        "variablesAndUnits": "Radius: Picometers ($\\text{pm}$)",
+        "trapOrCondition": "The increase down a group is primarily due to the addition of new principal energy levels ($n$)."
+      },
+      {
+        "name": "Ionization Enthalpy Trend",
+        "formula": "$IE_1 < IE_2 < IE_3$ (for a given element)",
+        "variablesAndUnits": "$IE_n$: Energy in $\\text{kJ/mol}$",
+        "trapOrCondition": "The energy difference between successive $IE$ values increases significantly."
+      },
+      {
+        "name": "Electronegativity Scale",
+        "formula": "$EN (Pauling Scale)$",
+        "variablesAndUnits": "EN: Dimensionless unit",
+        "trapOrCondition": "Fluorine has the highest value ($\\approx 3.98$); Noble gases are excluded."
+      },
+      {
+        "name": "Electron Gain Enthalpy (General)",
+        "formula": "$\\Delta_{eg}H < 0$ (Exothermic)",
+        "variablesAndUnits": "$\\Delta_{eg}H$: Energy in $\\text{kJ/mol}$",
+        "trapOrCondition": "Period 2 elements (N, O) often show less negative or positive values due to small atomic size and repulsion."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Atomic Radius Comparison",
+        "problem": "Arrange the following elements in increasing order of atomic radius: $\\text{Na}$, $\\text{Mg}$, $\\text{Al}$.",
+        "solutionSteps": [
+          "Identify the elements: $\\text{Na}$ (Period 3, Group 1), $\\text{Mg}$ (Period 3, Group 2), $\\text{Al}$ (Period 3, Group 13).",
+          "All are in the same period (Period 3), so the trend is decreasing from left to right due to increasing $Z_{eff}$.",
+          "Therefore, the order of decreasing size is $\\text{Na} > \\text{Mg} > \\text{Al}$."
+        ],
+        "finalAnswer": "Increasing order: $\\text{Al} < \\text{Mg} < \\text{Na}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Ionization Enthalpy Exception",
+        "problem": "Explain why the first ionization enthalpy of Nitrogen ($\\text{N}$) is greater than that of Oxygen ($\\text{O}$), despite Oxygen being further to the right in the periodic table.",
+        "solutionSteps": [
+          "Nitrogen has the electronic configuration $1s^2 2s^2 2p^3$ (half-filled $2p$ subshell, stable).",
+          "Oxygen has the electronic configuration $1s^2 2s^2 2p^4$ (one paired electron in $2p$).",
+          "Removing an electron from the stable half-filled $2p^3$ configuration of $\\text{N}$ requires more energy than removing an electron from the slightly less stable $2p^4$ configuration of $\\text{O}$."
+        ],
+        "finalAnswer": "$\\text{IE}_1(\\text{N}) > \\text{IE}_1(\\text{O})$ due to the stability of the half-filled $2p^3$ configuration."
+      }
+    ],
+    "rapidRevision": [
+      "Atomic Number ($Z$) dictates position in the modern periodic table.",
+      "Across a period, $Z_{eff}$ increases, causing atomic size to shrink.",
+      "Down a group, the principal quantum number ($n$) increases, causing atomic size to grow.",
+      "Fluorine is the most electronegative element.",
+      "Group 1 elements are the most electropositive.",
+      "Transition metals show variable oxidation states due to $(n-1)d$ and $ns$ orbital energy overlap."
+    ],
+    "mnemonics": [
+      "Atomic Radius: 'Down is Big, Across is Small' (D-B, A-S).",
+      "IE Trend: 'Up is Harder to Remove' (Higher IE in upper periods)."
+    ],
+    "ncertHighlights": [
+      "Mendeleev's table was based on atomic mass, while the modern table uses atomic number ($Z$).",
+      "The $s, p, d, f$ block classification directly relates to the valence electron configuration.",
+      "Nitrogen ($\\text{N}$) has a higher first ionization enthalpy than Oxygen ($\\text{O}$) due to half-filled stability.",
+      "Group 1 elements ($\\text{Li}, \\text{Na}, \\text{K}, ...$) are highly reactive metals, while Group 17 elements ($\\text{F}, \\text{Cl}, \\text{Br}, ...$) are highly reactive non-metals."
+    ],
+    "faqs": [
+      {
+        "question": "What is the fundamental difference between the periodic law of Mendeleev and the modern periodic law?",
+        "answer": "Mendeleev arranged elements by increasing atomic mass, whereas the modern periodic law arranges elements strictly according to increasing atomic number ($Z$), which provides a more accurate and consistent basis for classification."
+      },
+      {
+        "question": "Why does atomic radius increase down a group?",
+        "answer": "As we move down a group, the principal quantum number ($n$) increases, meaning electrons occupy shells further away from the nucleus. This increased distance outweighs the slight increase in nuclear charge, leading to a larger atomic size."
+      },
+      {
+        "question": "Which element has the highest electronegativity?",
+        "answer": "Fluorine ($\\text{F}$) possesses the highest electronegativity ($\\approx 3.98$ on the Pauling scale). Electronegativity generally increases moving from left to right across a period."
+      },
+      {
+        "question": "What is the significance of the $d^5$ and $d^{10}$ configurations in transition metals?",
+        "answer": "These configurations represent half-filled and fully-filled $d$-subshells, respectively. They confer extra stability to the ions and atoms, influencing their chemical reactivity and magnetic properties."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-4-chemical-bonding-and-molecular-structure",
+    "slug": "chemical-bonding-and-molecular-structure",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 4,
+    "title": "Chemical Bonding and Molecular Structure",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kech1)",
+        "readerHref": "/reader?book=kech1&ch=4&title=Class%2011%20Chemistry%20%E2%80%94%20Chemical%20Bonding%20and%20Molecular%20Structure",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Chemical Bonding and Molecular Structure notes for CBSE, JEE, and NEET. Comprehensive guide with essential formulas and rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Chemical bonding arises from the tendency of atoms to achieve stable noble gas configurations, primarily through ionic and covalent interactions. Molecular geometry is predicted accurately using Valence Shell Electron Pair Repulsion (VSEPR) theory, which dictates bond angles and polarity.",
+    "sections": [
+      {
+        "heading": "1. What are the fundamental types of chemical bonds (Ionic vs. Covalent)?",
+        "paragraphs": [
+          "Chemical bonding is the force that holds atoms together in molecules and compounds, driven by the minimization of potential energy and maximization of stability, usually by achieving a noble gas configuration. Ionic bonds form predominantly between a metal (low ionization energy, large cation) and a non-metal (high electron affinity, large anion). This transfer of valence electrons results in strong electrostatic attraction between oppositely charged ions, such as in NaCl. The lattice energy, $E_{lattice}$, is a measure of the energy released when gaseous ions form a crystal.",
+          "Covalent bonds, conversely, involve the sharing of valence electrons between two or more non-metal atoms. The strength and nature of the covalent bond depend on the electronegativity difference ($\\Delta EN$); a small $\\Delta EN$ leads to pure covalent character, while a larger $\\Delta EN$ introduces partial ionic character. Polarity arises when electron sharing is unequal, leading to a net dipole moment ($\\mu$)."
+        ],
+        "bullets": [
+          "Ionic bonds are characterized by electron transfer and strong electrostatic forces.",
+          "Covalent bonds are characterized by electron sharing, leading to molecular structures.",
+          "Electronegativity difference ($\\Delta EN$) dictates the bond character."
+        ],
+        "table": {
+          "caption": "Comparison of Ionic and Covalent Bonding",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Ionic Compound (e.g., MgO)",
+              "High melting/boiling points, crystalline, conducts electricity in molten/aqueous state.",
+              "Lattice energy calculation is crucial for stability."
+            ],
+            [
+              "Covalent Molecule (e.g., $\\text{CH}_4$)",
+              "Low melting/boiling points, molecular nature, generally poor conductors.",
+              "Polarity depends on bond dipoles and molecular geometry."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How does Valence Shell Electron Pair Repulsion (VSEPR) theory predict molecular geometry?",
+        "paragraphs": [
+          "VSEPR theory postulates that electron pairs (both bonding pairs and lone pairs) around a central atom will arrange themselves in space to minimize the repulsion between them. Lone pair-lone pair repulsion ($LP-LP$) is stronger than lone pair-bonding pair ($LP-BP$), which is stronger than bonding pair-bonding pair ($BP-BP$). This hierarchy dictates the actual bond angles, often deviating from ideal values like $109.5^\\circ$ in $\\text{CH}_4$.",
+          "To apply VSEPR, one must first determine the steric number (SN) = (Number of $\\sigma$ bonds) + (Number of lone pairs) on the central atom. The geometry is determined by the SN, while the molecular shape is determined by the arrangement of only the atoms, ignoring lone pairs. For example, $\\text{NH}_3$ has 4 electron domains (3 BP, 1 LP), leading to a trigonal pyramidal shape, not tetrahedral."
+        ],
+        "bullets": [
+          "Minimize electron pair repulsion to achieve lowest energy state.",
+          "Steric Number (SN) determines electron domain geometry.",
+          "Molecular shape depends on the arrangement of atoms only."
+        ],
+        "table": {
+          "caption": "VSEPR Geometry Summary",
+          "headers": [
+            "Steric Number (SN)",
+            "Electron Geometry",
+            "Molecular Geometry (Example)"
+          ],
+          "rows": [
+            [
+              "4",
+              "Tetrahedral",
+              "$\\text{CH}_4$ (Tetrahedral)"
+            ],
+            [
+              "4",
+              "Tetrahedral",
+              "$\\text{NH}_3$ (Trigonal Pyramidal)"
+            ],
+            [
+              "5",
+              "Trigonal Bipyramidal",
+              "$\\text{PCl}_5$ (Trigonal Bipyramidal)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What is the significance of Molecular Orbital Theory (MOT) in bonding?",
+        "paragraphs": [
+          "MOT describes bonding by combining atomic orbitals (AOs) linearly to form new molecular orbitals (MOs) which can be bonding ($\\sigma, \\pi$) or antibonding ($\\sigma^, \\pi^$). The relative stability of the molecule is determined by the filling of these MOs according to the Aufbau principle, Hund's rule, and Pauli's exclusion principle. The bond order (BO) quantifies the net bonding strength.",
+          "The bond order is calculated using the formula $\\text{BO} = \\frac{1}{2} (\\text{Number of electrons in bonding MOs} - \\text{Number of electrons in antibonding MOs})$. A $\\text{BO} > 0$ indicates a stable molecule; $\\text{BO} = 0$ means no stable molecule can exist (e.g., $\\text{He}_2$). MOT successfully explains paramagnetism in $\\text{O}_2$ (two unpaired electrons), which simple Lewis structures fail to do."
+        ],
+        "bullets": [
+          "MOs are formed by the linear combination of atomic orbitals (LCAO).",
+          "Bond order determines stability: $\\text{BO} = \\frac{1}{2} (N_b - N_a)$.",
+          "MOT explains magnetic properties like paramagnetism."
+        ]
+      },
+      {
+        "heading": "4. How is hybridization related to molecular structure?",
+        "paragraphs": [
+          "Hybridization is the concept where atomic orbitals belonging to the same atom mix mathematically to form a new set of degenerate, equivalent hybrid orbitals. This mixing allows for the formation of stronger, more directional sigma ($\\sigma$) bonds, which is crucial for explaining observed geometries. For instance, $\\text{CH}_4$ uses $sp^3$ hybridization, resulting in a perfect tetrahedral geometry with bond angles of $109.5^\\circ$.",
+          "The type of hybridization ($sp, sp^2, sp^3$) is directly linked to the number of $\\sigma$ bonds and lone pairs around the central atom, as determined by VSEPR. $sp$ hybridization (linear, $180^\\circ$) occurs when there are two electron domains, $sp^2$ (trigonal planar, $120^\\circ$) when there are three, and $sp^3$ (tetrahedral, $109.5^\\circ$) when there are four. Note that $\\text{C}_2\\text{H}_4$ exhibits $sp^2$ hybridization in the double bond carbons."
+        ],
+        "bullets": [
+          "Hybridization explains observed bond angles deviating from pure AO overlap.",
+          "$sp^3$ corresponds to 4 electron domains (e.g., $\\text{CH}_4$).",
+          "$sp^2$ corresponds to 3 electron domains (e.g., $\\text{C}_2\\text{H}_4$).",
+          "$sp$ corresponds to 2 electron domains (e.g., $\\text{BeCl}_2$)."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Bond Order (MOT)",
+        "formula": "$BO = \\frac{1}{2} (N_b - N_a)$",
+        "variablesAndUnits": "$N_b$: electrons in bonding MOs; $N_a$: electrons in antibonding MOs. Unitless.",
+        "trapOrCondition": "BO must be greater than zero for a stable molecule. $\\text{He}_2$ has BO=0."
+      },
+      {
+        "name": "Dipole Moment",
+        "formula": "$\\mu = q \\cdot d$",
+        "variablesAndUnits": "$\\mu$: dipole moment (Debye, D); $q$: charge (Coulomb, C); $d$: distance (meter, m).",
+        "trapOrCondition": "Net dipole moment is zero for perfectly symmetrical molecules (e.g., $\\text{CO}_2$, $\\text{BF}_3$), even if individual bonds are polar."
+      },
+      {
+        "name": "Lattice Energy (Ionic)",
+        "formula": "$E_{lattice} \\propto \\frac{Q_1 Q_2}{r_0}$",
+        "variablesAndUnits": "$Q$: ionic charge; $r_0$: internuclear distance (m). Energy in Joules (J).",
+        "trapOrCondition": "Lattice energy is inversely proportional to the distance between ions; higher charge leads to higher stability."
+      },
+      {
+        "name": "Hybridization Relationship",
+        "formula": "$Number of hybrid orbitals = Steric Number (SN)$",
+        "variablesAndUnits": "SN = $\\sigma$ bonds + Lone pairs. Unitless.",
+        "trapOrCondition": "The number of hybrid orbitals must match the number of electron domains."
+      },
+      {
+        "name": "Electronegativity Difference",
+        "formula": "$\\Delta EN = |EN_{A} - EN_{B}|$",
+        "variablesAndUnits": "$EN$: Pauling scale value. Unitless.",
+        "trapOrCondition": "$\\Delta EN < 0.4$: Non-polar covalent; $0.4 < \\Delta EN < 1.7$: Polar covalent; $\\Delta EN > 1.7$: Ionic (approximate)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Determining Geometry and Polarity of $\\text{SF}_4$",
+        "problem": "Determine the hybridization, electron geometry, molecular geometry, and polarity of the sulfur tetrafluoride ($\\text{SF}_4$) molecule.",
+        "solutionSteps": [
+          "Step 1: Count valence electrons: S (6) + 4*F (7) = 34 electrons. Draw Lewis structure, placing 4 F atoms around S.",
+          "Step 2: Determine domains: S has 4 bonding pairs and 1 lone pair (Steric Number = 5).",
+          "Step 3: Determine geometry: SN=5 implies Trigonal Bipyramidal electron geometry. Molecular geometry is Seesaw.",
+          "Step 4: Determine hybridization: SN=5 implies $sp^3d$ hybridization. Check symmetry: Seesaw is asymmetric, hence the molecule is polar."
+        ],
+        "finalAnswer": "Hybridization: $sp^3d$; Geometry: Seesaw; Polarity: Polar"
+      }
+    ],
+    "rapidRevision": [
+      "VSEPR prioritizes LP-LP > LP-BP > BP-BP repulsion.",
+      "Bond Order must be positive for a stable diatomic species.",
+      "$\\text{CH}_4$ is $sp^3$ (Tetrahedral, $109.5^\\circ$); $\\text{C}_2\\text{H}_4$ is $sp^2$ (Trigonal Planar, $120^\\circ$).",
+      "Paramagnetism implies unpaired electrons, explained by MOT (e.g., $\\text{O}_2$).",
+      "Dipole moment is zero only for perfectly symmetrical molecules.",
+      "Ionic bonding strength is proportional to the product of ionic charges and inversely proportional to distance."
+    ],
+    "mnemonics": [
+      "VSEPR: Lone pairs take up more space than bonding pairs, hence the angle compression.",
+      "Hybridization sequence: $sp \\rightarrow sp^2 \\rightarrow sp^3$ corresponds to $180^\\circ \\rightarrow 120^\\circ \\rightarrow 109.5^\\circ$."
+    ],
+    "ncertHighlights": [
+      "The concept of bond polarity is directly linked to the difference in electronegativity ($\\Delta EN$).",
+      "MOT successfully explains the paramagnetic nature of $\\text{O}_2$ (2 unpaired electrons), a failure of simple Lewis theory.",
+      "Hybridization is a mathematical concept used to rationalize observed bond angles, not a physical mixing of orbitals.",
+      "Lattice energy is the energy released upon formation, making ionic compounds thermodynamically stable."
+    ],
+    "faqs": [
+      {
+        "question": "When is a molecule polar even if it has polar bonds?",
+        "answer": "A molecule is polar if the vector sum of its individual bond dipoles is non-zero. Symmetrical molecules like $\\text{CO}_2$ have opposing dipoles that cancel out, resulting in zero net dipole moment."
+      },
+      {
+        "question": "What is the difference between electron geometry and molecular geometry?",
+        "answer": "Electron geometry describes the arrangement of all electron domains (both bonding pairs and lone pairs) around the central atom. Molecular geometry describes only the arrangement of the atoms, ignoring the lone pairs."
+      },
+      {
+        "question": "Why is $\\text{NH}_3$ trigonal pyramidal and not tetrahedral?",
+        "answer": "Although $\\text{NH}_3$ has four electron domains (like $\\text{CH}_4$), one domain is a lone pair. The lone pair exerts greater repulsion, forcing the three bonding pairs into a pyramidal arrangement, lowering the bond angle from $109.5^\\circ$ to $\\approx 107^\\circ$."
+      },
+      {
+        "question": "How does bond order relate to bond strength?",
+        "answer": "Bond order directly correlates with bond strength and stability. A higher bond order (e.g., triple bond, BO=3) signifies a stronger, shorter bond compared to a single bond (BO=1)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-5-thermodynamics-chemistry",
+    "slug": "thermodynamics-chemistry",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 5,
+    "title": "Thermodynamics Chemistry",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kech1)",
+        "readerHref": "/reader?book=kech1&ch=5&title=Class%2011%20Chemistry%20%E2%80%94%20Thermodynamics%20Chemistry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Thermodynamics: NCERT, CBSE, JEE, NEET study notes covering First Law, Enthalpy, Entropy, and Gibbs Free Energy for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Thermodynamics studies energy changes in physical and chemical processes using state functions like enthalpy and entropy. The spontaneity of a process is determined by the Gibbs Free Energy, $\\Delta G < 0$ for spontaneous reactions.",
+    "sections": [
+      {
+        "heading": "1. What is Thermodynamics and the First Law of Thermodynamics?",
+        "paragraphs": [
+          "Thermodynamics is the branch of physical science that deals with heat, work, temperature, and their relation to energy. It primarily concerns macroscopic properties of systems rather than microscopic molecular behavior. A thermodynamic system can be isolated (no exchange with surroundings), closed (energy exchange, no matter), or open (both exchange). The First Law is essentially the law of conservation of energy, stating that energy can neither be created nor destroyed, only converted from one form to another.",
+          "Mathematically, the First Law for a closed system is expressed as $\\Delta U = Q + W$, where $\\Delta U$ is the change in internal energy, $Q$ is the heat absorbed by the system, and $W$ is the work done on the system. Conventionally, $W$ is positive when work is done on the system (e.g., compression), and $Q$ is positive when heat is absorbed by the system. This law forms the foundation for understanding energy balance in chemical reactions."
+        ],
+        "bullets": [
+          "Internal Energy ($U$) is a state function, meaning its change depends only on the initial and final states, not the path taken.",
+          "For an adiabatic process, $Q = 0$, so $\\Delta U = W$."
+        ],
+        "table": {
+          "caption": "Types of Thermodynamic Processes",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Isothermal",
+              "$\\Delta T = 0$, $\\Delta U = 0$ (for ideal gas)",
+              "Requires constant temperature reservoir."
+            ],
+            [
+              "Isobaric",
+              "$\\Delta P = 0$, $\\Delta H = Q_p$",
+              "Most common lab condition."
+            ],
+            [
+              "Isochoric",
+              "$\\Delta V = 0$, $W = 0$, $\\Delta U = Q_v$",
+              "Constant volume container."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Enthalpy and Heat of Reaction",
+        "paragraphs": [
+          "Enthalpy ($H$) is defined as $H = U + PV$. For processes occurring at constant pressure (isobaric), the heat absorbed or released ($Q_p$) is equal to the change in enthalpy, $\\Delta H = Q_p$. Enthalpy change ($\\Delta H$) is a crucial measure of the heat content change during a reaction. Exothermic reactions release heat ($\\Delta H < 0$), while endothermic reactions absorb heat ($\\Delta H > 0$).",
+          "Hess's Law of Constant Heat Summation is vital here; it states that the total enthalpy change for a chemical reaction is the same, regardless of the number of steps taken, provided the initial and final conditions are the same. This allows calculation of $\\Delta H$ for complex reactions from simpler, measurable ones, which is a frequent JEE Advanced topic."
+        ],
+        "bullets": [
+          "Standard Enthalpy of Formation ($\\Delta H_f^\\circ$): Enthalpy change when 1 mole of a compound is formed from its constituent elements in their standard states ($\\Delta H_f^\\circ = 0$ for elements).",
+          "$\\Delta H_{rxn}^\\circ = \\sum n\\Delta H_f^\\circ (products) - \\sum m\\Delta H_f^\\circ (reactants)$."
+        ],
+        "table": {
+          "caption": "Enthalpy Change Summary",
+          "headers": [
+            "Type",
+            "Sign of $\\Delta H$",
+            "Energy Flow"
+          ],
+          "rows": [
+            [
+              "Exothermic",
+              "Negative ($\\Delta H < 0$)",
+              "System releases heat to surroundings"
+            ],
+            [
+              "Endothermic",
+              "Positive ($\\Delta H > 0$)",
+              "System absorbs heat from surroundings"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Entropy and the Second Law of Thermodynamics",
+        "paragraphs": [
+          "Entropy ($S$) is a measure of the dispersal of energy or the degree of randomness/disorder in a system. The Second Law of Thermodynamics dictates the direction of spontaneous processes: the total entropy of the universe ($\\Delta S_{universe} = \\Delta S_{system} + \\Delta S_{surroundings}$) must increase for any spontaneous process ($\\Delta S_{universe} > 0$).",
+          "For a reversible process, $\\Delta S = \\frac{Q_{rev}}{T}$. Entropy generally increases when a solid turns to liquid, liquid to gas, or when the number of moles of gas increases. Temperature dependence is crucial; higher temperatures usually favor greater disorder."
+        ],
+        "bullets": [
+          "Entropy is a state function, just like internal energy.",
+          "The universe always moves towards maximum entropy (thermodynamic equilibrium)."
+        ]
+      },
+      {
+        "heading": "4. Gibbs Free Energy and Spontaneity",
+        "paragraphs": [
+          "Gibbs Free Energy ($G$) combines the enthalpy and entropy concepts into a single criterion for spontaneity at constant temperature and pressure: $\\Delta G = \\Delta H - T\\Delta S$. A process is spontaneous if $\\Delta G < 0$, non-spontaneous if $\\Delta G > 0$, and at equilibrium if $\\Delta G = 0$. This equation is the most practical tool for predicting chemical reaction feasibility.",
+          "The relationship between $\\Delta G$, $\\Delta H$, and $\\Delta S$ allows us to determine spontaneity under different temperature regimes. For example, an endothermic reaction ($\\Delta H > 0$) can be spontaneous only at high temperatures if $\\Delta S > 0$ (entropy-driven)."
+        ],
+        "bullets": [
+          "$\\Delta G = 0$ signifies thermodynamic equilibrium.",
+          "The relationship $\\Delta G = \\Delta H - T\\Delta S$ is valid only at constant $T$ and $P$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "First Law of Thermodynamics",
+        "formula": "$\\Delta U = Q + W$",
+        "variablesAndUnits": "$\\Delta U$: Change in Internal Energy (J); $Q$: Heat (J); $W$: Work (J)",
+        "trapOrCondition": "Remember the sign convention: $W$ is positive when work is done ON the system."
+      },
+      {
+        "name": "Enthalpy Definition",
+        "formula": "$H = U + PV$",
+        "variablesAndUnits": "$H$: Enthalpy (J); $U$: Internal Energy (J); $P$: Pressure (Pa); $V$: Volume ($m^3$)",
+        "trapOrCondition": "Use $\\Delta H = Q_p$ only for constant pressure processes."
+      },
+      {
+        "name": "Gibbs Free Energy Equation",
+        "formula": "$\\Delta G = \\Delta H - T\\Delta S$",
+        "variablesAndUnits": "$\\Delta G, \\Delta H, \\Delta S$: (J/mol); $T$: Absolute Temperature (K)",
+        "trapOrCondition": "Temperature $T$ must always be in Kelvin (K)."
+      },
+      {
+        "name": "Entropy Change (Reversible)",
+        "formula": "$\\Delta S = \\frac{Q_{rev}}{T}$",
+        "variablesAndUnits": "$\\Delta S$: Entropy change (J/K); $Q_{rev}$: Reversible Heat (J); $T$: Temperature (K)",
+        "trapOrCondition": "This formula applies strictly to reversible processes; for irreversible, use statistical definitions or $\\Delta S_{universe}$."
+      },
+      {
+        "name": "Standard Enthalpy Calculation",
+        "formula": "$\\Delta H_{rxn}^\\circ = \\sum n\\Delta H_f^\\circ (products) - \\sum m\\Delta H_f^\\circ (reactants)$",
+        "variablesAndUnits": "$\\Delta H_f^\\circ$: Standard Enthalpy of Formation (kJ/mol); $n, m$: Stoichiometric coefficients",
+        "trapOrCondition": "$\\Delta H_f^\\circ$ for any element in its standard state (e.g., O$_2$(g), C(graphite)) is zero."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Spontaneity Check",
+        "problem": "A reaction has $\\Delta H = -150 \\text{ kJ/mol}$ and $\\Delta S = -50 \\text{ J/K}$. Determine if the reaction is spontaneous at $298 \\text{ K}$ and $350 \\text{ K}$.",
+        "solutionSteps": [
+          "Convert $\\Delta S$ to $\\text{kJ/K}$: $\\Delta S = -0.050 \\text{ kJ/K}$.",
+          "At $298 \\text{ K}$: $\\Delta G = -150 - (298)(-0.050) = -150 + 14.9 = -135.1 \\text{ kJ/mol}$. Since $\\Delta G < 0$, it is spontaneous.",
+          "At $350 \\text{ K}$: $\\Delta G = -150 - (350)(-0.050) = -150 + 17.5 = -132.5 \\text{ kJ/mol}$. Since $\\Delta G < 0$, it is also spontaneous."
+        ],
+        "finalAnswer": "The reaction is spontaneous at both $298 \\text{ K}$ and $350 \\text{ K}$."
+      },
+      {
+        "title": "Illustrative Example 2 — Hess's Law Application",
+        "problem": "Given the following reactions: (1) $\\text{C}(s) + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g) \\quad \\Delta H_1 = -393.5 \\text{ kJ}$; (2) $\\text{C}(s) + \\frac{1}{2}\\text{O}_2(g) \\rightarrow \\text{CO}(g) \\quad \\Delta H_2 = -110.5 \\text{ kJ}$. Calculate $\\Delta H$ for the reaction: $\\text{CO}(g) + \\frac{1}{2}\\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$.",
+        "solutionSteps": [
+          "The target reaction is (1) - (2).",
+          "$\\Delta H_{target} = \\Delta H_1 - \\Delta H_2 = (-393.5 \\text{ kJ}) - (-110.5 \\text{ kJ}) = -393.5 + 110.5 = -283.0 \\text{ kJ}$.",
+          "This calculation adheres to Hess's Law, ensuring the enthalpy change is path-independent."
+        ],
+        "finalAnswer": "$\\Delta H$ for $\\text{CO}(g) + \\frac{1}{2}\\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$ is $-283.0 \\text{ kJ}$."
+      }
+    ],
+    "rapidRevision": [
+      "State functions depend only on initial and final states, not the path.",
+      "Spontaneity is governed by $\\Delta G < 0$ at constant $T$ and $P$.",
+      "The Second Law requires $\\Delta S_{universe} > 0$ for any spontaneous process.",
+      "$\\Delta H_f^\\circ$ of elements in standard state is zero.",
+      "Isochoric process implies $W=0$ and $\\Delta U = Q_v$.",
+      "High $T$ favors spontaneity for reactions with positive $\\Delta S$."
+    ],
+    "mnemonics": [
+      "U-Q-W: Internal Energy (U) is conserved: $\\Delta U = Q + W$.",
+      "G-H-S: Gibbs Free Energy ($\\Delta G$) balances Enthalpy ($\\Delta H$) and Entropy ($\\Delta S$) via $T$."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that $\\Delta H$ is measured at constant pressure, making $\\Delta H = Q_p$ the practical definition.",
+      "The concept of standard state (1 bar pressure, specified temperature) is critical for $\\Delta H_f^\\circ$ calculations.",
+      "The relationship between $\\Delta G$ and equilibrium constant $K$ is $\\Delta G^\\circ = -RT\\ln K$.",
+      "Entropy increases upon phase transitions: Solid $\\rightarrow$ Liquid $\\rightarrow$ Gas."
+    ],
+    "faqs": [
+      {
+        "question": "Is $\\Delta U$ always equal to $\\Delta H$?",
+        "answer": "No, they are only equal for reactions occurring at constant volume (isochoric). For constant pressure, $\\Delta H = \\Delta U + P\\Delta V$."
+      },
+      {
+        "question": "What is the condition for equilibrium in thermodynamics?",
+        "answer": "Thermodynamic equilibrium is achieved when the Gibbs Free Energy change is zero, i.e., $\\Delta G = 0$. At this point, the forward and reverse rates are equal."
+      },
+      {
+        "question": "Why must temperature $T$ be in Kelvin in thermodynamic equations?",
+        "answer": "The Kelvin scale is an absolute thermodynamic temperature scale, which is required for the entropy and Gibbs energy definitions to be physically meaningful and consistent with the Second Law."
+      },
+      {
+        "question": "How does increasing temperature affect spontaneity?",
+        "answer": "It depends on the signs of $\\Delta H$ and $\\Delta S$. If $\\Delta H > 0$ and $\\Delta S > 0$, increasing $T$ favors spontaneity ($\\Delta G$ becomes more negative). If $\\Delta H < 0$ and $\\Delta S < 0$, increasing $T$ disfavors spontaneity."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-6-equilibrium",
+    "slug": "equilibrium",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 6,
+    "title": "Equilibrium",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (kech1)",
+        "readerHref": "/reader?book=kech1&ch=6&title=Class%2011%20Chemistry%20%E2%80%94%20Equilibrium",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Equilibrium: Detailed NCERT notes covering concepts, $K_c$, $K_p$, Le Chatelier's principle, and essential JEE/NEET formulas for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Chemical equilibrium is a dynamic state where forward and reverse reaction rates are equal, characterized by a constant equilibrium constant $K$. Le Chatelier's principle predicts how a system at equilibrium responds to external stresses like concentration, temperature, or pressure.",
+    "sections": [
+      {
+        "heading": "1. Defining Chemical Equilibrium and the Equilibrium Constant",
+        "paragraphs": [
+          "Chemical equilibrium is not a static state but a dynamic one; the forward and reverse reaction rates are equal, meaning the macroscopic properties of the system (like concentration) remain constant over time. For a general reversible reaction $aA + bB \\rightleftharpoons cC + dD$, the equilibrium constant $K_c$ is defined based on the molar concentrations at equilibrium: $K_c = \\frac{[C]^c[D]^d}{[A]^a[B]^b}$. This constant is temperature-dependent but independent of initial concentrations.",
+          "The relationship between $K_p$ (based on partial pressures) and $K_c$ is crucial, especially for gaseous reactions. For an ideal gas mixture, $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g$ is the change in the total number of moles of gas ($\\sum \\text{moles products} - \\sum \\text{moles reactants}$). This conversion is vital for solving problems involving gas phase equilibria in JEE."
+        ],
+        "bullets": [
+          "Equilibrium is dynamic, not static.",
+          "The value of $K_c$ or $K_p$ is constant only at a specific temperature."
+        ],
+        "table": {
+          "caption": "Comparison of Equilibrium Constants",
+          "headers": [
+            "Constant",
+            "Basis",
+            "Applicability",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "$K_c$",
+              "Molar Concentration",
+              "Solution/Gas",
+              "Used when concentrations are known."
+            ],
+            [
+              "$K_p$",
+              "Partial Pressure",
+              "Gas Phase Only",
+              "Relates to $K_c$ via $RT^{\\Delta n_g}$."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Le Chatelier's Principle: Predicting System Response",
+        "paragraphs": [
+          "Le Chatelier's principle states that if a change of condition (stress) is applied to a system in equilibrium, the system will shift in a direction that counteracts the applied change, thereby establishing a new equilibrium. This principle governs how equilibrium responds to changes in concentration, pressure (volume), and temperature. Understanding the enthalpy change ($\\Delta H$) is key when temperature is varied.",
+          "Changes in concentration cause a shift towards the side with lower concentration. Changes in pressure (for gases) cause a shift towards the side with fewer moles of gas. Temperature changes are unique because they affect the value of $K$ itself; an endothermic reaction ($\\Delta H > 0$) favors products when temperature increases, while an exothermic reaction ($\\Delta H < 0$) favors products when temperature decreases."
+        ],
+        "bullets": [
+          "Stress counteracted: Shift opposes the change.",
+          "Pressure effect depends only on the total moles of gas ($\\Delta n_g$).",
+          "Temperature change alters $K$ according to $\\Delta H$."
+        ],
+        "table": {
+          "caption": "Effect of Stress on Equilibrium",
+          "headers": [
+            "Stress Applied",
+            "System Response",
+            "Effect on $K$"
+          ],
+          "rows": [
+            [
+              "Increase in Concentration of Reactant",
+              "Shift Right (Products)",
+              "No Change"
+            ],
+            [
+              "Increase in Pressure ($\\Delta n_g > 0$)",
+              "Shift Side with Fewer Moles",
+              "No Change"
+            ],
+            [
+              "Increase in Temperature ($\\Delta H > 0$)",
+              "Shift Right (Endothermic)",
+              "Increases"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Ionic Equilibrium and Solubility Product",
+        "paragraphs": [
+          "In aqueous solutions, the equilibrium of sparingly soluble salts is described by the Solubility Product Constant, $K_{sp}$. For a salt $A_mB_n$, $A_mB_n(s) \\rightleftharpoons mA^{n+}(aq) + nB^{m-}(aq)$, the $K_{sp}$ is defined as $K_{sp} = [A^{n+}]^m[B^{m-}]^n$. The molar solubility ($s$) of the salt is related to $K_{sp}$ by substituting $s$ for the ion concentrations. This concept is fundamental for precipitation reactions.",
+          "The common ion effect is a direct consequence of Le Chatelier's principle applied to $K_{sp}$. If a soluble salt containing one of the ions (e.g., $NaCl$ in a $AgCl$ solution) is added, the concentration of the common ion increases, shifting the dissolution equilibrium to the left, thereby decreasing the molar solubility of $AgCl$."
+        ],
+        "bullets": [
+          "Solubility is governed by $K_{sp}$.",
+          "Common ion effect reduces solubility.",
+          "$K_{sp}$ is temperature-dependent."
+        ],
+        "table": {
+          "caption": "Solubility vs. $K_{sp}$",
+          "headers": [
+            "Condition",
+            "Effect on Solubility",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Adding Common Ion",
+              "Decreases",
+              "Le Chatelier's Principle"
+            ],
+            [
+              "Increasing Temperature",
+              "Usually Increases",
+              "Endothermic dissolution"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Acid-Base Equilibria and pH",
+        "paragraphs": [
+          "Acids and bases establish equilibrium in water. For a weak acid $HA$, $HA(aq) \\rightleftharpoons H^+(aq) + A^-(aq)$, the acid dissociation constant is $K_a = \\frac{[H^+][A^-]}{[HA]}$. Similarly, for a weak base $B$, $K_b = \\frac{[H^+][B^+]}{[B]}$. The relationship $K_w = K_a \\times K_b = 1.0 \\times 10^{-14}$ at $25^\\circ C$ is vital. The pH is defined as $\\text{pH} = -\\log[H^+]$, and $\\text{pOH} = -\\log[OH^-]$, such that $\\text{pH} + \\text{pOH} = 14$ at $25^\\circ C$.",
+          "Strong acids/bases dissociate completely, so their concentrations are known, unlike weak electrolytes where equilibrium must be calculated using ICE tables. The $\\text{p}K_a$ is simply $-\\log K_a$, which simplifies calculations significantly in competitive exams."
+        ],
+        "bullets": [
+          "Strong acids/bases: Complete dissociation.",
+          "Weak acids/bases: Equilibrium calculation required.",
+          "$\\text{pH}$ scale is logarithmic."
+        ],
+        "table": {
+          "caption": "Acid-Base Constants Relationship",
+          "headers": [
+            "Constant",
+            "Definition",
+            "Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "$K_a$",
+              "Acid dissociation",
+              "$K_a = \\frac{[H^+][A^-]}{[HA]}$",
+              "Used for weak acids."
+            ],
+            [
+              "$K_b$",
+              "Base dissociation",
+              "$K_b = \\frac{[H^+][B^+]}{[B]}$",
+              "Used for weak bases."
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Equilibrium Constant ($K_c$)",
+        "formula": "$K_c = \\frac{[Products]^p}{[Reactants]^r}$",
+        "variablesAndUnits": "Concentrations in $mol/L$ (M). $p, r$ are stoichiometric coefficients.",
+        "trapOrCondition": "Must use equilibrium concentrations, not initial ones."
+      },
+      {
+        "name": "Gas Phase Equilibrium Constant ($K_p$)",
+        "formula": "$K_p = K_c(RT)^{\\Delta n_g}$",
+        "variablesAndUnits": "$R = 0.0821 \\ L\\cdot atm/mol\\cdot K$. $\\Delta n_g$ is change in moles of gas.",
+        "trapOrCondition": "Only valid for ideal gases; $\\Delta n_g = (\\text{moles products}) - (\\text{moles reactants})$."
+      },
+      {
+        "name": "Relationship between $K_a$ and $K_b$",
+        "formula": "$K_a K_b = K_w = 1.0 \\times 10^{-14}$ (at $25^\\circ C$)",
+        "variablesAndUnits": "$K_w$ is the ion product of water.",
+        "trapOrCondition": "This relationship is strictly valid only at $25^\\circ C$."
+      },
+      {
+        "name": "Solubility Product Constant ($K_{sp}$)",
+        "formula": "$K_{sp} = [A^{n+}]^m[B^{m-}]^n$",
+        "variablesAndUnits": "Ion concentrations in $mol/L$ (M). $m, n$ are stoichiometric coefficients.",
+        "trapOrCondition": "Pure solids are omitted from the $K_{sp}$ expression."
+      },
+      {
+        "name": "pH Definition",
+        "formula": "$\\text{pH} = -\\log[H^+]$",
+        "variablesAndUnits": "$[H^+]$ in $mol/L$ (M).",
+        "trapOrCondition": "$\\text{pOH} = 14 - \\text{pH}$ only at $25^\\circ C$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Calculating $K_p$ from $K_c$",
+        "problem": "For the reaction $N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$, if $K_c = 4.0 \\times 10^{-2}$ at $600 K$, calculate $K_p$. ($R = 0.0821 \\ L\\cdot atm/mol\\cdot K$)",
+        "solutionSteps": [
+          "Calculate $\\Delta n_g$: $(2) - (1 + 3) = -2$.",
+          "Use the relation: $K_p = K_c(RT)^{-2}$.",
+          "Substitute values: $K_p = (4.0 \\times 10^{-2}) (0.0821 \\times 600)^{-2}$"
+        ],
+        "finalAnswer": "$K_p \\approx 1.47 \\times 10^{-3}$ (unitless)"
+      },
+      {
+        "title": "Example 2 — Common Ion Effect and $K_{sp}$",
+        "problem": "The $K_{sp}$ of $AgCl$ is $1.8 \\times 10^{-10}$. If $0.01 \\ M$ $NaCl$ is added to a solution of $AgCl$, what is the new molar solubility of $AgCl$?",
+        "solutionSteps": [
+          "Set up equilibrium: $AgCl(s) \\rightleftharpoons Ag^+(aq) + Cl^-(aq)$. $K_{sp} = [Ag^+][Cl^-]$.",
+          "New $[Cl^-] = s + 0.01$. New $[Ag^+] = s$. $1.8 \\times 10^{-10} = s(s + 0.01)$.",
+          "Since $0.01 \\gg s$, approximate: $1.8 \\times 10^{-10} \\approx s(0.01)$. Solve for $s$."
+        ],
+        "finalAnswer": "$s \\approx 1.8 \\times 10^{-8} \\ M$"
+      }
+    ],
+    "rapidRevision": [
+      "Equilibrium is dynamic; rates are equal, not zero.",
+      "Le Chatelier's principle predicts the shift opposing stress.",
+      "For gases, $K_p = K_c(RT)^{\\Delta n_g}$.",
+      "$\\Delta n_g = (\\text{moles products}) - (\\text{moles reactants})$.",
+      "Common ion effect always decreases solubility.",
+      "$\\text{pH} + \\text{pOH} = 14$ only at $25^\\circ C$.",
+      "Pure solids and liquids are excluded from $K$ expressions."
+    ],
+    "mnemonics": [
+      "P-C-T (Pressure, Concentration, Temperature) are the three stresses governed by Le Chatelier's principle.",
+      "Exo-favors-low-T; Endo-favors-high-T (for products)."
+    ],
+    "ncertHighlights": [
+      "The distinction between strong and weak electrolytes regarding equilibrium calculation is explicitly detailed in the NCERT.",
+      "The relationship $K_p = K_c(RT)^{\\Delta n_g}$ is derived assuming ideal gas behavior, a key theoretical point.",
+      "The common ion effect is demonstrated using $K_{sp}$ calculations, not just qualitative statements.",
+      "The value of $K_w = 1.0 \\times 10^{-14}$ is strictly tied to $25^\\circ C$ in the NCERT context."
+    ],
+    "faqs": [
+      {
+        "question": "Does changing pressure always shift equilibrium in the direction of fewer moles?",
+        "answer": "If $\\Delta n_g = 0$ (equal moles on both sides), pressure change has no effect on the equilibrium position."
+      },
+      {
+        "question": "Is the equilibrium constant $K$ dependent on initial concentrations?",
+        "answer": "If the system is already at equilibrium, changing initial concentrations does not change $K$."
+      },
+      {
+        "question": "What is the difference between $K_a$ and $K_b$ for a conjugate acid-base pair?",
+        "answer": "If $K_a > 10^2$, the acid is considered strong, and $K_b$ is negligible."
+      },
+      {
+        "question": "When should I use $K_{sp}$ instead of $K_c$?",
+        "answer": "The $K_c$ expression for a solid is technically $K_c = [\\text{ions}]$, but $K_{sp}$ is the defined constant for solubility."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-7-redox-reactions",
+    "slug": "redox-reactions",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 7,
+    "title": "Redox Reactions",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (kech2)",
+        "readerHref": "/reader?book=kech2&ch=1&title=Class%2011%20Chemistry%20%E2%80%94%20Redox%20Reactions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech201.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Redox Reactions: Comprehensive NCERT notes for CBSE, JEE Main, and NEET UG. Essential formulas and rapid revision guide.",
+    "readTime": "11 min",
+    "keyTakeaway": "Redox reactions involve simultaneous oxidation (loss of electrons) and reduction (gain of electrons). Balancing these reactions, typically using the oxidation number method or half-reaction method, is crucial for quantitative analysis in exams.",
+    "sections": [
+      {
+        "heading": "1. What Defines a Redox Reaction and Oxidation States?",
+        "paragraphs": [
+          "A redox reaction is fundamentally a chemical process where the oxidation states of the reacting elements change. Oxidation is defined as the loss of electrons, leading to an increase in oxidation number, while reduction is the gain of electrons, resulting in a decrease in oxidation number. It is vital to remember that oxidation and reduction always occur together; one cannot happen without the other.",
+          "The oxidation number is a hypothetical charge an atom would have if all its bonds were purely ionic. For an element in its elemental state, the oxidation number is zero. Oxygen usually has an oxidation number of -2 (except in peroxides where it is -1), and hydrogen is typically +1 (except in metal hydrides where it is -1). Mastering these rules allows accurate identification of the oxidizing and reducing agents."
+        ],
+        "bullets": [
+          "Oxidation: Increase in O.N. (Loss of $e^-$)",
+          "Reduction: Decrease in O.N. (Gain of $e^-$)",
+          "Oxidizing Agent: Causes oxidation (gets reduced itself)",
+          "Reducing Agent: Causes reduction (gets oxidized itself)"
+        ],
+        "table": {
+          "caption": "Oxidation State Rules Summary",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Element in elemental form",
+              "O.N. = 0",
+              "Applies to $\\text{O}_2$, $\\text{Fe}$, etc."
+            ],
+            [
+              "Monoatomic ion",
+              "O.N. = Charge of ion",
+              "e.g., $\\text{Na}^+$ is +1"
+            ],
+            [
+              "Sum of O.N. in neutral molecule",
+              "Sum = 0",
+              "e.g., $\\text{CO}_2$: $x + 2(-2) = 0$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Balancing Redox Reactions: The Half-Reaction Method",
+        "paragraphs": [
+          "For complex reactions, especially in acidic or basic media, the half-reaction method is superior to the oxidation number method. This method involves separating the reaction into two half-reactions: one oxidation and one reduction. The key steps involve balancing atoms other than O and H, then balancing O atoms by adding water ($\\text{H}_2\\text{O}$), balancing H atoms by adding $\\text{H}^+$ (in acid) or $\\text{H}_2\\text{O}$ and $\\text{OH}^-$ (in base), and finally balancing the charge by adding electrons ($e^-$).",
+          "In acidic medium, the final step is equating electrons lost and gained by multiplying the half-reactions by appropriate stoichiometric coefficients. For example, if one half-reaction involves $2e^-$ and the other involves $3e^-$, both must be multiplied by 3 and 2, respectively, to achieve a common multiple of $6e^-$. This ensures mass and charge conservation in the overall balanced equation."
+        ],
+        "bullets": [
+          "Separate into oxidation and reduction half-reactions.",
+          "Balance atoms (except O and H).",
+          "Balance O using $\\text{H}_2\\text{O}$.",
+          "Balance H using $\\text{H}^+$ (acid) or $\\text{H}_2\\text{O}/\\text{OH}^-$ (base).",
+          "Balance charge using $e^-$.",
+          "Equalize electrons before summing."
+        ]
+      },
+      {
+        "heading": "3. Redox Reactions in Solution: Stoichiometry and Titration",
+        "paragraphs": [
+          "Redox reactions are often studied quantitatively using titration, particularly in analytical chemistry. The stoichiometry derived from the balanced half-reactions dictates the mole ratio between the reactants. For instance, if the balanced reaction requires $2$ moles of $\\text{KMnO}_4$ to react completely with $1$ mole of $\\text{FeSO}_4$, the titration calculation must reflect this $2:1$ ratio.",
+          "The concept of equivalence point in titration is reached when the moles of oxidizing agent exactly equal the moles of reducing agent, based on their balanced reaction stoichiometry. In NEET/JEE, questions often test the calculation of unknown concentrations using this stoichiometric relationship, rather than just identifying the redox nature."
+        ],
+        "bullets": [
+          "Mole ratio is determined by the balanced equation, not just the initial reactants.",
+          "Titration relies on the equivalence point defined by balanced stoichiometry.",
+          "Concentration calculations must use the stoichiometric coefficients.",
+          "$\\text{KMnO}_4$ and $\\text{K}_2\\text{Cr}_2\\text{O}_7$ are common primary redox titrants."
+        ]
+      },
+      {
+        "heading": "4. Types of Redox Reactions and Applications",
+        "paragraphs": [
+          "Redox reactions are ubiquitous in nature and industry. Examples include the corrosion of iron ($\\text{Fe} \\to \\text{Fe}^{2+} \\to \\text{Fe}^{3+}$), the respiration process in living cells, and industrial processes like the extraction of metals from their oxides. Understanding the role of the redox couple (e.g., $\\text{MnO}_4^- / \\text{Mn}^{2+}$) is key to predicting reaction outcomes in specific media.",
+          "In electrochemistry, redox reactions are directly linked to galvanic (voltaic) cells and electrolytic cells. The spontaneous redox reaction drives the flow of electrons, which is quantified by cell potential ($E_{\\text{cell}}$). The standard reduction potentials ($E^0$) tabulated in textbooks allow prediction of spontaneity using the Nernst equation."
+        ],
+        "bullets": [
+          "Corrosion is an oxidation process.",
+          "Cell potential $E_{\\text{cell}} = E_{\\text{cathode}}^0 - E_{\\text{anode}}^0$.",
+          "Spontaneity condition: $E_{\\text{cell}} > 0$.",
+          "Nernst equation accounts for non-standard conditions."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Oxidation State Definition",
+        "formula": "$Sum of O.N. in a compound = 0$",
+        "variablesAndUnits": "O.N. is a dimensionless integer.",
+        "trapOrCondition": "Rules for $\\text{H}$ (+1 except in hydrides) and $\\text{O}$ (-2 except in peroxides) must be strictly followed."
+      },
+      {
+        "name": "Cell Potential Calculation",
+        "formula": "$E_{\\text{cell}} = E_{\\text{cathode}}^0 - E_{\\text{anode}}^0$",
+        "variablesAndUnits": "$E^0$ is Standard Reduction Potential in Volts ($\\text{V}$)",
+        "trapOrCondition": "The reaction must be written such that reduction occurs at the cathode and oxidation at the anode."
+      },
+      {
+        "name": "Nernst Equation (General)",
+        "formula": "$E_{\\text{cell}} = E_{\\text{cell}}^0 - \\frac{RT}{nF} \\ln Q$",
+        "variablesAndUnits": "$R$ (Gas constant, $8.314 \\text{ J/mol}\\cdot\\text{K}$), $T$ (Temperature, $\\text{K}$), $n$ (moles of $e^-$ transferred), $F$ (Faraday constant, $96485 \\text{ C/mol}$)",
+        "trapOrCondition": "At $298 \\text{ K}$, the equation simplifies to $E_{\\text{cell}} = E_{\\text{cell}}^0 - \\frac{0.0592}{n} \\log Q$."
+      },
+      {
+        "name": "Stoichiometric Mole Ratio",
+        "formula": "$Moles of Reactant A / Moles of Reactant B = Coefficient A / Coefficient B$",
+        "variablesAndUnits": "Coefficients are dimensionless integers from the balanced equation.",
+        "trapOrCondition": "This ratio is absolute and must be derived from the fully balanced equation, not from initial mass/volume assumptions."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Determining Oxidizing/Reducing Agents",
+        "problem": "In the reaction $2 \\text{KMnO}_4 + 16 \\text{HCl} \\to 2 \\text{KCl} + 2 \\text{MnCl}_2 + 5 \\text{Cl}_2 + 8 \\text{H}_2\\text{O}$, identify the oxidizing and reducing agents.",
+        "solutionSteps": [
+          "Determine O.N. of Mn in $\\text{KMnO}_4$: $x + 4(-2) = 0 \\implies x = +7$.",
+          "Determine O.N. of Mn in $\\text{MnCl}_2$: $x + 2(-1) = 0 \\implies x = +2$. (Reduction: $+7 \\to +2$)",
+          "Determine O.N. of Cl in $\\text{HCl}$: $-1$. In $\\text{Cl}_2$: $0$. (Oxidation: $-1 \\to 0$)",
+          "Since $\\text{KMnO}_4$ is reduced, it is the oxidizing agent; $\\text{HCl}$ (or $\\text{Cl}^-$) is the reducing agent."
+        ],
+        "finalAnswer": "Oxidizing Agent: $\\text{KMnO}_4$; Reducing Agent: $\\text{HCl}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Balancing in Acidic Medium",
+        "problem": "Balance the reaction: $\\text{Cr}_2\\text{O}_7^{2-} + \\text{Fe}^{2+} \\to \\text{Cr}^{3+} + \\text{Fe}^{3+}$ in acidic medium.",
+        "solutionSteps": [
+          "Half-reactions: $\\text{Cr}_2\\text{O}_7^{2-} \\to \\text{Cr}^{3+}$ and $\\text{Fe}^{2+} \\to \\text{Fe}^{3+}$",
+          "Balance Cr: $\\text{Cr}_2\\text{O}_7^{2-} \\to 2\\text{Cr}^{3+}$",
+          "Balance O (add $\\text{H}_2\\text{O}$): $\\text{Cr}_2\\text{O}_7^{2-} \\to 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$",
+          "Balance H (add $\\text{H}^+$): $14\\text{H}^+ + \\text{Cr}_2\\text{O}_7^{2-} \\to 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$",
+          "Balance charge (add $e^-$): $6e^- + 14\\text{H}^+ + \\text{Cr}_2\\text{O}_7^{2-} \\to 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$. (Fe reaction also involves $1e^-$)",
+          "Multiply Fe reaction by 6 and sum: $6\\text{Fe}^{2+} + 6e^- + 14\\text{H}^+ + \\text{Cr}_2\\text{O}_7^{2-} \\to 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O} + 6\\text{Fe}^{3+}$"
+        ],
+        "finalAnswer": "Balanced Equation: $14\\text{H}^+ + \\text{Cr}_2\\text{O}_7^{2-} + 6\\text{Fe}^{2+} \\to 2\\text{Cr}^{3+} + 6\\text{Fe}^{3+} + 7\\text{H}_2\\text{O}$"
+      }
+    ],
+    "rapidRevision": [
+      "Oxidation number change is the definitive test for redox, not just electron transfer.",
+      "Oxidizing agents are reduced; reducing agents are oxidized.",
+      "Half-reaction method is preferred for complex reactions in acid/base.",
+      "Spontaneity requires $E_{\\text{cell}} > 0$.",
+      "The Nernst equation adjusts standard potentials for non-standard concentrations.",
+      "Stoichiometry in titration must match the balanced equation coefficients."
+    ],
+    "mnemonics": [
+      "OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons).",
+      "Oxidizing Agent takes electrons (gets reduced); Reducing Agent gives electrons (gets oxidized)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between oxidizing and reducing agents based on their change in O.N.",
+      "The standard reduction potentials ($E^0$) are tabulated and used to predict spontaneity.",
+      "Corrosion of iron is a classic example of an oxidation process in an aqueous environment.",
+      "The half-reaction method must explicitly account for $\\text{H}^+$ or $\\text{OH}^-$ depending on the medium."
+    ],
+    "faqs": [
+      {
+        "question": "Can a substance be both oxidizing and reducing?",
+        "answer": "Yes, if its oxidation state is intermediate. For example, $\\text{MnO}_4^-$ can act as an oxidizing agent (Mn goes from +7 to lower states) or a reducing agent (if it is itself reduced to a lower state, though typically it is studied as an oxidizer)."
+      },
+      {
+        "question": "What is the primary difference between the oxidation number method and the half-reaction method?",
+        "answer": "The O.N. method is quick for simple molecules but fails when balancing $\\text{H}$ and $\\text{O}$ in complex solutions. The half-reaction method systematically balances atoms and charge in acidic or basic media."
+      },
+      {
+        "question": "Why is the Nernst equation necessary if $E^0$ exists?",
+        "answer": "Standard potentials ($E^0$) are only valid at $1 \\text{ M}$ concentration and $298 \\text{ K}$. The Nernst equation allows calculation of cell potential under any real, non-standard concentration conditions."
+      },
+      {
+        "question": "What is the role of the Faraday constant ($F$) in redox calculations?",
+        "answer": "The Faraday constant ($F = 96485 \\text{ C/mol}$) links the amount of chemical change (moles of electrons, $n$) to the measurable electrical charge (Coulombs, $Q$) passed during electrolysis or titration."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-8-organic-chemistry-basic-principles-and-techniques",
+    "slug": "organic-chemistry-basic-principles-and-techniques",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 8,
+    "title": "Organic Chemistry Basic Principles and Techniques",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (kech2)",
+        "readerHref": "/reader?book=kech2&ch=2&title=Class%2011%20Chemistry%20%E2%80%94%20Organic%20Chemistry%20Basic%20Principles%20and%20Techniques",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech202.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Organic Chemistry Basic Principles and Techniques: Structure, Bonding, Isomerism, and Nomenclature for CBSE, JEE, and NEET success.",
+    "readTime": "11 min",
+    "keyTakeaway": "Organic chemistry fundamentally relies on carbon's tetravalency and catenation ability, leading to diverse structures like isomers. Understanding hybridization ($sp^3, sp^2, sp$) and electronic effects (inductive, resonance) is crucial for predicting reactivity.",
+    "sections": [
+      {
+        "heading": "1. What is Organic Chemistry and Why is Carbon Unique?",
+        "paragraphs": [
+          "Organic chemistry is the study of compounds containing carbon, primarily in various bonded forms. The uniqueness of carbon stems from its tetravalency, meaning it forms four covalent bonds, and its exceptional catenation ability—the capacity to form long chains and rings with other carbon atoms. This versatility allows for the creation of millions of structurally diverse compounds, forming the basis of life and industrial chemistry.",
+          "The bonding in organic molecules is predominantly covalent, involving sigma ($\\sigma$) and pi ($\\pi$) bonds. Hybridization ($sp^3, sp^2, sp$) dictates the geometry around the carbon atom, influencing bond angles and molecular shape. For instance, $sp^3$ hybridization yields tetrahedral geometry with bond angles near $109.5^\\circ$, while $sp^2$ yields trigonal planar geometry at $120^\\circ$."
+        ],
+        "bullets": [
+          "Carbon forms stable single, double, and triple bonds.",
+          "Catenation allows for infinite chain formation (e.g., alkanes, polymers)."
+        ],
+        "table": {
+          "caption": "Hybridization and Geometry Summary",
+          "headers": [
+            "Hybridization",
+            "Geometry",
+            "Example"
+          ],
+          "rows": [
+            [
+              "$sp^3$",
+              "Tetrahedral",
+              "Methane ($\\text{CH}_4$)"
+            ],
+            [
+              "$sp^2$",
+              "Trigonal Planar",
+              "Ethene ($\\text{C}_2\\text{H}_4$)"
+            ],
+            [
+              "$sp$",
+              "Linear",
+              "Ethyne ($\\text{C}_2\\text{H}_2$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How are Isomers Classified and Why is Structural Diversity Important?",
+        "paragraphs": [
+          "Isomers are compounds that possess the same molecular formula but differ in the arrangement of atoms in space or connectivity. Structural isomers (constitutional isomers) differ in the sequence in which atoms are bonded, such as $n$-butane and isobutane ($\\text{C}_4\\text{H}_{10}$). Stereoisomers, conversely, have the same connectivity but differ in the spatial orientation of atoms, like cis- and trans-2-butene.",
+          "The study of isomerism is vital because properties like boiling point, density, and chemical reactivity are highly dependent on molecular shape and structure, not just the count of atoms. For example, branching in alkanes decreases the boiling point due to reduced surface area for intermolecular van der Waals forces."
+        ],
+        "bullets": [
+          "Structural Isomers: Different connectivity (e.g., chain vs. position isomers).",
+          "Stereoisomers: Same connectivity, different spatial arrangement (e.g., geometric, optical)."
+        ],
+        "table": {
+          "caption": "Isomer Types Comparison",
+          "headers": [
+            "Type",
+            "Basis of Difference",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Structural",
+              "Connectivity",
+              "1-Butane vs 2-Methylpropane"
+            ],
+            [
+              "Stereo (Geometric)",
+              "Spatial Arrangement around double bond",
+              "cis-2-Butene vs trans-2-Butene"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What are Electronic Effects and How Do They Govern Reactivity?",
+        "paragraphs": [
+          "The reactivity of organic molecules is profoundly influenced by electronic effects. The Inductive Effect ($I$) describes the polarization of $\\sigma$ bonds due to the electronegativity difference along a chain (e.g., $-\\text{NO}_2$ is electron-withdrawing). The Resonance Effect ($R$) involves the delocalization of $\\pi$ electrons through adjacent $p$ orbitals, which stabilizes structures, such as in the carboxylate ion ($\\text{RCOO}^-$).",
+          "These effects determine acidity and basicity. Electron-withdrawing groups stabilize the conjugate base, increasing acidity. Conversely, electron-donating groups (like alkyl groups) stabilize the carbocation, favoring its formation. Understanding these subtle electronic influences is key to predicting reaction outcomes in JEE Advanced level problems."
+        ],
+        "bullets": [
+          "Inductive Effect ($I$): Transmission through $\\sigma$ bonds; decreases rapidly with distance.",
+          "Resonance Effect ($R$): Delocalization of $\\pi$ electrons; stabilizes charge distribution."
+        ],
+        "table": {
+          "caption": "Electronic Effect Summary",
+          "headers": [
+            "Effect",
+            "Nature",
+            "Impact on Stability"
+          ],
+          "rows": [
+            [
+              "Electron Withdrawing ($-\\text{I}, -\\text{R}$)",
+              "Decreases electron density",
+              "Stabilizes anions/Increases acidity"
+            ],
+            [
+              "Electron Donating ($+\\text{I}, +\\text{R}$)",
+              "Increases electron density",
+              "Stabilizes cations/Increases basicity"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How is Organic Structure Systematically Named and Represented?",
+        "paragraphs": [
+          "Nomenclature, primarily following IUPAC rules, provides a universal language for organic compounds. It involves identifying the longest carbon chain (parent chain), numbering it to give the lowest possible locants to substituents, and naming functional groups first. For example, a chain with a ketone group is named as a 'ketone' derivative, not just an alkane derivative.",
+          "Representations include structural formulas (showing all bonds), condensed formulas ($\\text{CH}_3\\text{CH}_2\\text{OH}$), and skeletal (or line-angle) formulas, where carbon atoms are represented by vertices and ends, and hydrogen atoms attached to carbons are implied. Skeletal structures are the most common in advanced organic chemistry texts due to their conciseness."
+        ],
+        "bullets": [
+          "Parent chain selection must yield the maximum number of substituents.",
+          "Functional group priority dictates the suffix of the name (e.g., -oic acid > -one > -amine)."
+        ],
+        "table": {
+          "caption": "IUPAC Naming Hierarchy (Simplified)",
+          "headers": [
+            "Priority",
+            "Functional Group",
+            "Suffix"
+          ],
+          "rows": [
+            [
+              "Highest",
+              "Carboxylic Acid",
+              "-oic acid"
+            ],
+            [
+              "Medium",
+              "Aldehyde",
+              "-al"
+            ],
+            [
+              "Lower",
+              "Alkane",
+              "-ane"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "General Alkane Formula",
+        "formula": "$C_nH_{2n+2}$",
+        "variablesAndUnits": "$n$ = number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Valid only for saturated acyclic alkanes; cyclic alkanes follow $C_nH_{2n}$."
+      },
+      {
+        "name": "General Alkene Formula",
+        "formula": "$C_nH_{2n}$",
+        "variablesAndUnits": "$n$ = number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Valid for acyclic alkenes (one double bond); cycloalkanes also fit this."
+      },
+      {
+        "name": "General Alkyne Formula",
+        "formula": "$C_nH_{2n-2}$",
+        "variablesAndUnits": "$n$ = number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Valid for acyclic alkynes (one triple bond)."
+      },
+      {
+        "name": "Hybridization Geometry Relation",
+        "formula": "Number of $\\sigma$ bonds + Number of lone pairs = Steric Number",
+        "variablesAndUnits": "Steric Number (dimensionless)",
+        "trapOrCondition": "Steric Number 4 implies $sp^3$ (Tetrahedral)."
+      },
+      {
+        "name": "Inductive Effect Strength",
+        "formula": "$I \\propto -\\chi$ (Electronegativity)",
+        "variablesAndUnits": "$\\chi$ = Electronegativity (Pauling scale)",
+        "trapOrCondition": "More electronegative atoms exert a stronger electron-withdrawing inductive effect."
+      },
+      {
+        "name": "Resonance Stability Rule",
+        "formula": "Stability $\\propto$ Number of contributing resonance structures",
+        "variablesAndUnits": "Dimensionless count",
+        "trapOrCondition": "Maximum stability is achieved when all involved atoms have complete octets."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Determining Hybridization",
+        "problem": "Determine the hybridization of the carbon atom in the central carbon of propene ($\\text{CH}_2=\\text{CH}-\\text{CH}_3$).",
+        "solutionSteps": [
+          "Identify the central carbon (C2) in $\\text{CH}_2=\\text{CH}-\\text{CH}_3$.",
+          "Count the electron domains around C2: one double bond (counts as one domain) and one single bond to $\\text{CH}_3$ (counts as one domain). Total domains = 2.",
+          "Steric Number = 2, which corresponds to $sp$ hybridization."
+        ],
+        "finalAnswer": "The hybridization of the central carbon (C2) in propene is $sp$."
+      },
+      {
+        "title": "Illustrative Example 2 — Isomer Identification",
+        "problem": "Given the formula $\\text{C}_4\\text{H}_{10}$, list all possible structural isomers and state their general formula type.",
+        "solutionSteps": [
+          "The general formula $\\text{C}_nH_{2n+2}$ indicates a saturated alkane.",
+          "Isomer 1: $n$-butane (straight chain).",
+          "Isomer 2: 2-methylpropane (branched chain)."
+        ],
+        "finalAnswer": "The isomers are $n$-butane and 2-methylpropane, both belonging to the alkane class."
+      }
+    ],
+    "rapidRevision": [
+      "Catenation is the ability of carbon to link with itself.",
+      "Hybridization dictates geometry: $sp^3 \\rightarrow 109.5^\\circ$, $sp^2 \\rightarrow 120^\\circ$, $sp \\rightarrow 180^\\circ$.",
+      "Inductive effect decreases rapidly with distance.",
+      "Resonance stabilization requires complete octets on all participating atoms.",
+      "IUPAC prioritizes functional groups over simple alkyl substituents.",
+      "Skeletal structures omit explicit H atoms attached to carbons."
+    ],
+    "mnemonics": [
+      "SP3 Tetrahedral: Think of a soccer ball shape (109.5 degrees).",
+      "SP2 Trigonal Planar: Think of a flat triangle (120 degrees) like benzene."
+    ],
+    "ncertHighlights": [
+      "The concept of hybridization is directly linked to the geometry of the molecule, not just the bond type.",
+      "The difference between structural and stereoisomers must be clearly defined; stereoisomerism requires fixed connectivity.",
+      "IUPAC naming follows a strict hierarchy, starting with the principal functional group.",
+      "Alkanes are saturated, meaning they contain only single $\\sigma$ bonds."
+    ],
+    "faqs": [
+      {
+        "question": "What is the primary reason carbon forms such diverse organic compounds?",
+        "answer": "Carbon's tetravalency allows it to form four stable covalent bonds, and its catenation ability permits the formation of long chains and rings, leading to vast structural diversity."
+      },
+      {
+        "question": "When is the inductive effect more significant than the resonance effect?",
+        "answer": "The inductive effect is dominant over longer distances, as it is transmitted through sigma bonds, whereas resonance requires adjacent p-orbitals for delocalization."
+      },
+      {
+        "question": "How do I distinguish between a structural isomer and a stereoisomer?",
+        "answer": "Structural isomers have different connectivity (e.g., butane vs. isobutane), while stereoisomers have the same connectivity but differ only in the 3D arrangement of atoms (e.g., cis vs. trans)."
+      },
+      {
+        "question": "What is the significance of the general formula $C_nH_{2n}$?",
+        "answer": "This formula applies to unsaturated acyclic hydrocarbons, specifically alkenes and cycloalkanes, indicating the presence of one degree of unsaturation (one double bond or one ring)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-chemistry",
+    "id": "c11-chemistry-9-hydrocarbons",
+    "slug": "hydrocarbons",
+    "classGrade": 11,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 9,
+    "title": "Hydrocarbons",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "kech2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (kech2)",
+        "readerHref": "/reader?book=kech2&ch=3&title=Class%2011%20Chemistry%20%E2%80%94%20Hydrocarbons",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kech203.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Chemistry Hydrocarbons: Detailed NCERT notes covering Alkanes, Alkenes, Alkynes, reactions, and essential JEE/NEET formulas for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Hydrocarbons are organic compounds containing only carbon and hydrogen, classified into alkanes (saturated), alkenes (unsaturated with one C=C), and alkynes (unsaturated with one C≡ C). Understanding their characteristic reactions—combustion, addition, and free-radical substitution—is crucial for CBSE, JEE, and NEET success.",
+    "sections": [
+      {
+        "heading": "1. Classification and Nomenclature of Hydrocarbons",
+        "paragraphs": [
+          "Hydrocarbons form the backbone of organic chemistry, categorized primarily based on the type of carbon-carbon bonding: alkanes (single bonds, saturated), alkenes (one double bond, unsaturated), and alkynes (one triple bond, unsaturated). IUPAC nomenclature follows systematic rules, where the parent chain length dictates the alkane/alkene/alkyne suffix (-ane, -ene, -yne) and substituents are named alphabetically. For example, propane is $\\text{C}_3\\text{H}_8$, while propene is $\\text{C}_3\\text{H}_6$.",
+          "The general formula for alkanes is $\\text{C}_n\\text{H}_{2n+2}$, alkenes is $\\text{C}_n\\text{H}_{2n}$, and alkynes is $\\text{C}_n\\text{H}_{2n-2}$. These formulas reflect the degree of saturation; the presence of $\\pi$ bonds in alkenes and alkynes allows for addition reactions, unlike the substitution-dominant reactions of alkanes."
+        ],
+        "bullets": [
+          "Alkanes are stable and undergo substitution reactions (e.g., halogenation) under UV light.",
+          "Alkenes and alkynes undergo electrophilic addition reactions, leading to saturation."
+        ],
+        "table": {
+          "caption": "Comparison of Hydrocarbon Classes",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Alkane",
+              "Saturated, $\\text{C}_n\\text{H}_{2n+2}$",
+              "Combustion is complete, high heat release."
+            ],
+            [
+              "Alkene",
+              "Unsaturated, $\\text{C}_n\\text{H}_{2n}$",
+              "Favors addition reactions (e.g., $\\text{H}_2$ addition)."
+            ],
+            [
+              "Alkyne",
+              "Unsaturated, $\\text{C}_n\\text{H}_{2n-2}$",
+              "Most reactive towards addition; terminal alkynes are acidic."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Reactions of Alkanes: Free Radical Substitution",
+        "paragraphs": [
+          "Alkanes are generally unreactive due to the strong $\\sigma$ bonds. Their primary reaction type is free-radical halogenation (e.g., chlorination or bromination), which requires high energy input, typically UV light. This reaction proceeds via initiation, propagation, and termination steps, involving highly reactive radical intermediates ($\\text{R}•$). The selectivity of substitution (primary vs. secondary vs. tertiary) is governed by the relative stability of the intermediate radicals, following the order $3^\\circ > 2^\\circ > 1^\\circ$.",
+          "Complete combustion of any hydrocarbon yields carbon dioxide and water, releasing substantial energy, described by the general equation $\\text{C}_x\\text{H}_y + (x+y/4)\\text{O}_2 \\rightarrow x\\text{CO}_2 + (y/2)\\text{H}_2\\text{O}$. In competitive exams, the ratio of $\\text{CO}_2$ to $\\text{H}_2\\text{O}$ is a direct test of the hydrocarbon's empirical formula."
+        ],
+        "bullets": [
+          "Reaction mechanism is radical chain, not ionic.",
+          "Bromination is more selective than chlorination due to the higher activation energy barrier."
+        ]
+      },
+      {
+        "heading": "3. Electrophilic Addition to Alkenes and Alkynes",
+        "paragraphs": [
+          "The $\\pi$ bond in alkenes and alkynes is electron-rich and acts as a nucleophile, attacking electron-deficient species (electrophiles, $\\text{E}^+$). The addition of $\\text{HBr}$ to an unsymmetrical alkene follows Markovnikov's rule: the hydrogen atom adds to the carbon atom of the double bond that already has more hydrogen atoms. This regioselectivity is dictated by the formation of the more stable carbocation intermediate.",
+          "For alkynes, the first addition yields an alkene, and a second addition yields an alkane. The addition of $\\text{H}_2$ across a double or triple bond is typically catalyzed by a transition metal (e.g., $\\text{Pd}/\\text{C}$) under mild pressure, a process known as hydrogenation."
+        ],
+        "bullets": [
+          "Markovnikov's Rule: $\\text{H}$ adds to the carbon with more $\\text{H}$ atoms.",
+          "Anti-Markovnikov addition (e.g., $\\text{HBr}$ in presence of peroxides) is a free-radical process."
+        ]
+      },
+      {
+        "heading": "4. Acidity in Hydrocarbons (Terminal Alkynes)",
+        "paragraphs": [
+          "While most hydrocarbons are non-acidic, terminal alkynes ($\\text{R}-\\text{C}\\equiv\\text{C}-\\text{H}$) possess a weakly acidic proton on the terminal carbon. This is because the resulting acetylide anion ($\\text{R}-\\text{C}\\equiv\\text{C}^-$) is stabilized by the $sp$ hybridization of the carbon atom, which has a higher percentage of $s$-character ($50\\%$), allowing for better orbital overlap and charge delocalization compared to $sp^2$ or $sp^3$ hybridized carbons.",
+          "Terminal alkynes react with strong bases like sodium amide ($\\text{NaNH}_2$) to form sodium acetylide, which is a strong nucleophile and can react with alkyl halides ($\\text{R}'-\\text{X}$) via an $S_N2$ mechanism to form new alkynes ($\\text{R}-\\text{C}\\equiv\\text{C}-\\text{R}'$). This is a key synthetic transformation tested in advanced exams."
+        ],
+        "bullets": [
+          "Acidity is due to $sp$ hybridization stabilization.",
+          "Reaction with $\\text{NaNH}_2$ is a deprotonation, not substitution."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "General Formula (Alkane)",
+        "formula": "$C_n H_{2n+2}$",
+        "variablesAndUnits": "$n$: number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Must be strictly followed for saturated acyclic alkanes; cyclic alkanes follow $C_n H_{2n}$."
+      },
+      {
+        "name": "General Formula (Alkene)",
+        "formula": "$C_n H_{2n}$",
+        "variablesAndUnits": "$n$: number of carbon atoms (dimensionless)",
+        "trapOrCondition": "This formula applies to mono-unsaturated acyclic alkenes."
+      },
+      {
+        "name": "Markovnikov's Rule Application",
+        "formula": "Addition of $\\text{HX}$ to $\\text{C}=\\text{C}$ favors the product where $\\text{H}$ adds to the carbon with more $\\text{H}$ atoms.",
+        "variablesAndUnits": "N/A (Rule based)",
+        "trapOrCondition": "Peroxide presence reverses this rule (Anti-Markovnikov)."
+      },
+      {
+        "name": "Combustion Equation (General)",
+        "formula": "$C_x H_y + (x+y/4)O_2 \\rightarrow xCO_2 + (y/2)H_2O$",
+        "variablesAndUnits": "$x, y$: coefficients (dimensionless); $\\text{O}_2, \\text{CO}_2, \\text{H}_2\\text{O}$: standard chemical species.",
+        "trapOrCondition": "Ensure the stoichiometric coefficients are balanced exactly for complete combustion."
+      },
+      {
+        "name": "Acidity of Terminal Alkyne",
+        "formula": "pKa $\\approx 25$ (for terminal alkynes)",
+        "variablesAndUnits": "pKa: negative logarithm of the acid dissociation constant (dimensionless)",
+        "trapOrCondition": "This pKa is significantly lower than alkanes (pKa $\\approx 50$) but higher than alcohols (pKa $\\approx 16$)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Markovnikov Addition",
+        "problem": "Propene reacts with $\\text{HBr}$. Determine the major organic product and justify its formation based on carbocation stability.",
+        "solutionSteps": [
+          "Propene is $\\text{CH}_3-\\text{CH}=\\text{CH}_2$. Electrophilic addition of $\\text{H}^+$ occurs at $\\text{C}_1$ to form the more stable secondary carbocation ($\\text{CH}_3-\\text{C}^+-\\text{CH}_3$).",
+          "The bromide ion ($\\text{Br}^-$) then attacks this secondary carbocation.",
+          "The major product is 2-bromopropane ($\\text{CH}_3-\\text{CH}(\\text{Br})-\\text{CH}_3$)."
+        ],
+        "finalAnswer": "2-Bromopropane"
+      },
+      {
+        "title": "Illustrative Example 2 — Combustion Stoichiometry",
+        "problem": "Calculate the mass of $\\text{CO}_2$ produced when 11.2 g of methane ($\\text{CH}_4$) is completely burned. (Atomic masses: $\\text{C}=12, \\text{H}=1$)",
+        "solutionSteps": [
+          "The balanced equation is $\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}$.",
+          "Molar mass of $\\text{CH}_4$ is $16 \\text{ g/mol}$. Moles of $\\text{CH}_4$ = $11.2/16 = 0.7 \\text{ mol}$.",
+          "From stoichiometry, 1 mole of $\\text{CH}_4$ yields 1 mole of $\\text{CO}_2$. Moles of $\\text{CO}_2$ = $0.7 \\text{ mol}$. Molar mass of $\\text{CO}_2$ is $44 \\text{ g/mol}$. Mass of $\\text{CO}_2 = 0.7 \\times 44 = 30.8 \\text{ g}$."
+        ],
+        "finalAnswer": "30.8 g $\\text{CO}_2$"
+      }
+    ],
+    "rapidRevision": [
+      "Alkanes react via substitution; Alkenes/Alkynes react via addition.",
+      "Markovnikov's rule favors the most stable carbocation ($3^\\circ > 2^\\circ > 1^\\circ$).",
+      "Terminal alkynes ($\\text{R}-\\text{C}\\equiv\\text{C}-\\text{H}$) are weakly acidic due to $sp$ hybridization.",
+      "Complete combustion always yields $\\text{CO}_2$ and $\\text{H}_2\\text{O}$.",
+      "Hydrogenation requires a metal catalyst (e.g., $\\text{Pd}/\\text{C}$).",
+      "Anti-Markovnikov addition of $\\text{HBr}$ requires peroxides."
+    ],
+    "mnemonics": [
+      "Saturated = Single bonds (Alkane); Unsaturated = Double/Triple bonds (Alkene/Alkyne).",
+      "For carbocation stability, think Tertiary is the strongest (3-degree)."
+    ],
+    "ncertHighlights": [
+      "The structure of $\\text{C}_2\\text{H}_2$ (ethyne) is the simplest alkyne, and its terminal proton is the first example of hydrocarbon acidity.",
+      "The reaction of alkenes with $\\text{H}_2$ over $\\text{Pd}/\\text{C}$ is a key industrial process (hydrogenation).",
+      "IUPAC rules dictate numbering to give the functional group (double/triple bond) the lowest possible locant.",
+      "Free-radical halogenation is initiated by UV light, not heat alone, to break the weak $\\text{X}-\\text{X}$ bond."
+    ],
+    "faqs": [
+      {
+        "question": "Can alkanes undergo addition reactions like alkenes?",
+        "answer": "No, alkanes are saturated and possess only strong $\\sigma$ bonds, making addition reactions energetically unfavorable. They primarily undergo substitution reactions under high energy input like UV light."
+      },
+      {
+        "question": "What is the difference between Markovnikov and Anti-Markovnikov addition?",
+        "answer": "Markovnikov's rule predicts $\\text{H}$ adds to the carbon with more existing $\\text{H}$ atoms, driven by carbocation stability. Anti-Markovnikov addition, typically with peroxides, proceeds via a free-radical mechanism."
+      },
+      {
+        "question": "Why are terminal alkynes more acidic than alkanes?",
+        "answer": "The negative charge formed on the acetylide anion ($\\text{R}-\\text{C}\\equiv\\text{C}^-$) is stabilized by the $sp$ hybridized carbon's high $s$-character ($50\\%$), leading to better orbital overlap and lower energy."
+      },
+      {
+        "question": "What is the general formula for a cyclic alkane?",
+        "answer": "The general formula for a saturated cyclic alkane is $\\text{C}_n\\text{H}_{2n}$, which is the same as the general formula for alkenes, reflecting the equivalent degree of unsaturation."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]

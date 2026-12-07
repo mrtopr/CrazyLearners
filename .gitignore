@@ -39,3 +39,35 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# allow committing an env template (actual .env* files stay ignored above)
+!.env.example
+
+# generated JEE PYQ dataset (exported JSON ~24 MB + downloaded pickle cache)
+# regenerate with: python scripts/export_pyqs.py  (see README)
+/data/*.json
+/.cache/
+*.pkl
+
+# python (dataset exporter)
+/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# testing extras
+/test-results/
+/playwright-report/
+.playwright/
+
+# OS / editor junk
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.log

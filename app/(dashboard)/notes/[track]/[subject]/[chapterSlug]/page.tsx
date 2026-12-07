@@ -1,0 +1,338 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import {
+  ArrowLeft,
+  ArrowRight,
+  Clock,
+  ShieldCheck,
+  MonitorCheck,
+  BookOpenCheck,
+} from 'lucide-react';
+import {
+  getTrackConfig,
+  getChapterNote,
+  getStaticChapterParams,
+  getManifestChaptersForTrackSubject,
+  getCanonicalChapterPath,
+  NOTES_SUBJECT_LABELS,
+  SubjectSlug,
+} from '@/lib/chapter-notes';
+import ChapterReaderClient from './ChapterReaderClient';
+
+export function generateStaticParams() {
+  return getStaticChapterParams();
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ track: string; subject: string; chapterSlug: string }>;
+}): Promise<Metadata> {
+  const { track, subject, chapterSlug } = await params;
+  const cfg = getTrackConfig(track);
+  const subLabel = NOTES_SUBJECT_LABELS[subject as SubjectSlug];
+  const res = getChapterNote(track, subject, chapterSlug);
+
+  if (!cfg || !subLabel || !res) return { title: 'Chapter Not Found' };
+  const { meta, note } = res;
+
+  const canonicalUrl = `https://crazylearners.in${getCanonicalChapterPath(meta)}`;
+  const title = `${meta.title} Class ${meta.classGrade} ${subLabel} Notes, Formulas & Rapid Revision | CrazyLearners`;
+  const description =
+    note?.excerpt ||
+    `Read complete readable Class ${meta.classGrade} ${subLabel} notes, KaTeX formula sheet, solved examples, and 5-minute rapid revision for ${meta.title}.`;
+
+  return {
+    title,
+    description,
+    keywords: [
+      `${meta.title} notes`,
+      `Class ${meta.classGrade} ${subLabel} Chapter ${meta.chapterNumber}`,
+      `${meta.title} formulas`,
+      `${meta.title} rapid revision`,
+      ...meta.examTags,
+    ],
+    authors: [{ name: 'Sachin Kumar', url: 'https://crazylearners.in' }],
+    alternates: {
+      canonical: canonicalUrl,
+    },
+    openGraph: {
+      type: 'article',
+      url: `https://crazylearners.in/notes/${cfg.slug}/${subject}/${meta.slug}`,
+      siteName: 'CrazyLearners',
+      locale: 'en_IN',
+      title,
+      description,
+      section: `${cfg.shortTitle} ${subLabel}`,
+      tags: meta.examTags,
+      authors: ['Sachin Kumar'],
+      images: [{ url: '/logo.png', width: 512, height: 512, alt: meta.title }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: ['/logo.png'],
+    },
+  };
+}
+
+function estimateWordCount(note: NonNullable<ReturnType<typeof getChapterNote>>['note']): number {
+  if (!note) return 0;
+  const chunks = [
+    note.title,
+    note.excerpt,
+    note.keyTakeaway,
+    ...note.sections.flatMap((s) => [s.heading, ...s.paragraphs, ...(s.bullets || [])]),
+    ...note.formulas.flatMap((f) => [f.name, f.variablesAndUnits, f.trapOrCondition]),
+    ...note.rapidRevision,
+    ...note.ncertHighlights,
+    ...note.faqs.flatMap((q) => [q.question, q.answer]),
+  ];
+  return chunks.join(' ').trim().split(/\s+/).length;
+}
+
+export default async function ChapterNotesPage({
+  params,
+}: {
+  params: Promise<{ track: string; subject: string; chapterSlug: string }>;
+}) {
+  const { track, subject, chapterSlug } = await params;
+  const cfg = getTrackConfig(track);
+  const subLabel = NOTES_SUBJECT_LABELS[subject as SubjectSlug];
+  const res = getChapterNote(track, subject, chapterSlug);
+
+  if (!cfg || !subLabel || !res) notFound();
+  const { meta, note } = res;
+
+  const allSubjectChapters = getManifestChaptersForTrackSubject(track, subject);
+  const currentIdx = allSubjectChapters.findIndex((c) => c.slug === meta.slug);
+  const prevChapter = currentIdx > 0 ? allSubjectChapters[currentIdx - 1] : null;
+  const nextChapter = currentIdx < allSubjectChapters.length - 1 ? allSubjectChapters[currentIdx + 1] : null;
+
+  const currentPath = `/notes/${cfg.slug}/${subject}/${meta.slug}`;
+  const canonicalUrl = `https://crazylearners.in${getCanonicalChapterPath(meta)}`;
+  const wordCount = estimateWordCount(note);
+
+  const learningResourceJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': ['LearningResource', 'Article'],
+    mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+    headline: `${meta.title} — Class ${meta.classGrade} ${subLabel} Detailed Notes, Formulas & Rapid Revision`,
+    name: meta.title,
+    description: note?.excerpt || `Detailed text notes and formulas for ${meta.title}.`,
+    educationalLevel: `Class ${meta.classGrade} / ${meta.examTags.join(', ')}`,
+    learningResourceType: 'Study Notes & Formula Sheet',
+    teaches: meta.title,
+    inLanguage: 'en-IN',
+    ...(wordCount > 0 ? { wordCount } : {}),
+    datePublished: note?.updatedAt || '2026-12-06',
+    dateModified: note?.updatedAt || '2026-12-06',
+    author: { '@type': 'Person', name: 'Sachin Kumar', url: 'https://crazylearners.in' },
+    publisher: {
+      '@type': 'Organization',
+      name: 'CrazyLearners',
+      url: 'https://crazylearners.in',
+      logo: { '@type': 'ImageObject', url: 'https://crazylearners.in/logo.png' },
+    },
+  };
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazylearners.in' },
+      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazylearners.in/notes' },
+      { '@type': 'ListItem', position: 3, name: cfg.shortTitle, item: `https://crazylearners.in/notes/${cfg.slug}` },
+      { '@type': 'ListItem', position: 4, name: subLabel, item: `https://crazylearners.in/notes/${cfg.slug}/${subject}` },
+      { '@type': 'ListItem', position: 5, name: meta.title, item: `https://crazylearners.in${currentPath}` },
+    ],
+  };
+
+  const faqJsonLd =
+    note && note.faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: note.faqs.map((faq) => ({
+            '@type': 'Question',
+            name: faq.question,
+            acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+          })),
+        }
+      : null;
+
+  return (
+    <div className="page-container py-8 md:py-12">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(learningResourceJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      {faqJsonLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      )}
+
+      {/* Breadcrumb */}
+      <nav className="mb-6 flex flex-wrap items-center gap-2 text-xs" aria-label="Breadcrumb" style={{ color: 'var(--text-3)' }}>
+        <Link href={`/notes/${cfg.slug}/${subject}`} className="inline-flex items-center gap-1.5 font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+          <ArrowLeft className="w-3.5 h-3.5" />
+          {cfg.shortTitle} {subLabel}
+        </Link>
+        <span>/</span>
+        <span>Chapter {meta.chapterNumber}</span>
+      </nav>
+
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <main className="lg:col-span-8 space-y-6">
+          <header className="space-y-3.5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="badge badge-cobalt font-mono-tabular">
+                Class {meta.classGrade} · Ch {meta.chapterNumber}
+              </span>
+              <span className={`badge ${meta.weightage === 'High' ? 'badge-terracotta' : 'badge-neutral'}`}>
+                {meta.weightage} Exam Weightage
+              </span>
+              <span className="badge badge-sage">
+                <ShieldCheck className="w-3 h-3" />
+                NCERT &amp; Exam Aligned
+              </span>
+            </div>
+
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-[2.65rem] leading-[1.12] tracking-tight" style={{ color: 'var(--text-1)' }}>
+              {meta.title} — Detailed Notes, Formulas &amp; Rapid Revision
+            </h1>
+
+            {note && (
+              <>
+                <p className="text-base leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                  {note.excerpt}
+                </p>
+                <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular pt-1" style={{ color: 'var(--text-3)' }}>
+                  <span className="inline-flex items-center gap-1.5">
+                    <Clock className="w-3.5 h-3.5" />
+                    {note.readTime} read · ~{wordCount} words
+                  </span>
+                  <span>Exams: {meta.examTags.join(' · ')}</span>
+                </div>
+              </>
+            )}
+          </header>
+
+          {note ? (
+            <>
+              <div className="surface-inset p-5 space-y-1.5" role="note" aria-label="Chapter Key Takeaway">
+                <p className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--brand)' }}>
+                  Quick Summary · Key Takeaway
+                </p>
+                <p className="text-sm sm:text-base font-medium leading-relaxed" style={{ color: 'var(--text-1)' }}>
+                  {note.keyTakeaway}
+                </p>
+              </div>
+
+              <ChapterReaderClient note={note} currentHref={currentPath} />
+            </>
+          ) : (
+            <div className="surface-card p-8 space-y-4">
+              <h2 className="text-xl font-bold" style={{ color: 'var(--text-1)' }}>
+                Chapter {meta.chapterNumber}: {meta.title}
+              </h2>
+              <p className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                Full readable web text notes, formula tables, solved examples, and 5-minute revision summaries for this chapter are queued in the current authoring batch.
+              </p>
+              {meta.additionalPdfs.length > 0 && (
+                <div className="pt-2 flex flex-wrap gap-2">
+                  {meta.additionalPdfs.map((pdf) => (
+                    <Link key={pdf.label} href={pdf.readerHref} className="btn btn-primary text-xs py-2 px-4">
+                      {pdf.label}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* Prev / Next Chapter Nav */}
+          <nav className="pt-8 border-t grid grid-cols-1 sm:grid-cols-2 gap-4" style={{ borderColor: 'var(--border-1)' }}>
+            {prevChapter ? (
+              <Link
+                href={`/notes/${cfg.slug}/${subject}/${prevChapter.slug}`}
+                className="surface-card p-4 hover:border-[var(--brand)] transition-colors"
+              >
+                <span className="text-[11px] font-semibold block mb-1" style={{ color: 'var(--text-3)' }}>
+                  ← Previous Chapter (Ch {prevChapter.chapterNumber})
+                </span>
+                <span className="text-sm font-bold line-clamp-2" style={{ color: 'var(--text-1)' }}>
+                  {prevChapter.title}
+                </span>
+              </Link>
+            ) : (
+              <div />
+            )}
+
+            {nextChapter && (
+              <Link
+                href={`/notes/${cfg.slug}/${subject}/${nextChapter.slug}`}
+                className="surface-card p-4 text-right hover:border-[var(--brand)] transition-colors"
+              >
+                <span className="text-[11px] font-semibold block mb-1" style={{ color: 'var(--text-3)' }}>
+                  Next Chapter (Ch {nextChapter.chapterNumber}) →
+                </span>
+                <span className="text-sm font-bold line-clamp-2" style={{ color: 'var(--text-1)' }}>
+                  {nextChapter.title}
+                </span>
+              </Link>
+            )}
+          </nav>
+        </main>
+
+        {/* Right Sticky Outline Rail */}
+        <aside className="lg:col-span-4 space-y-5 lg:sticky lg:top-24">
+          {note && (
+            <div className="surface-card p-5 space-y-3">
+              <h2 className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
+                Chapter Sections
+              </h2>
+              <ul className="space-y-2 text-sm">
+                {note.sections.map((section, i) => (
+                  <li key={i}>
+                    <a href={`#section-${i}`} className="block font-medium hover:underline" style={{ color: 'var(--text-2)' }}>
+                      {section.heading}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a href="#formula-sheet" className="block font-semibold hover:underline" style={{ color: 'var(--accent)' }}>
+                    → Important Formulas ({note.formulas.length})
+                  </a>
+                </li>
+                <li>
+                  <a href="#rapid-revision" className="block font-semibold hover:underline" style={{ color: 'var(--sage)' }}>
+                    → 5-Minute Rapid Revision
+                  </a>
+                </li>
+              </ul>
+            </div>
+          )}
+
+          <div className="surface-inset p-5 space-y-3">
+            <h2 className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+              Test Yourself Now
+            </h2>
+            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+              Convert reading into exam marks with timed NTA-pattern PYQs and formula sheets.
+            </p>
+            <div className="flex flex-col gap-2">
+              <Link href="/cbt" className="btn btn-primary text-xs py-2 justify-between">
+                <span className="inline-flex items-center gap-2"><MonitorCheck className="w-3.5 h-3.5" /> Practice in CBT</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+              <Link href={`/notes/${cfg.slug}/${subject}`} className="btn btn-secondary text-xs py-2 justify-between">
+                <span className="inline-flex items-center gap-2"><BookOpenCheck className="w-3.5 h-3.5" /> All {subLabel} Chapters</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  );
+}

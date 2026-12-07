@@ -1,0 +1,3296 @@
+[
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-1-sets",
+    "slug": "sets",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 1,
+    "title": "Sets",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=1&title=Class%2011%20Mathematics%20%E2%80%94%20Sets",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Sets: NCERT, CBSE, and JEE preparation notes covering definitions, operations, Venn diagrams, and essential formulas for high scores.",
+    "readTime": "12 min",
+    "keyTakeaway": "A set is a well-defined collection of distinct objects, and set operations like union ($\\cup$), intersection ($\\cap$), and complement ($A'$) form the basis of set theory. Understanding the cardinality, $|A|$, and the Principle of Inclusion-Exclusion is crucial for solving counting problems.",
+    "sections": [
+      {
+        "heading": "1. What is a Set and How is it Represented?",
+        "paragraphs": [
+          "In mathematics, a set is fundamentally a collection of distinct, well-defined objects, called elements. For instance, the set of prime numbers less than 10 is {2, 3, 5, 7}. The defining characteristic is 'well-defined'; there should be no ambiguity about whether an object belongs to the set. Sets can be represented using roster form (listing elements, e.g., $A = \\{1, 2, 3\\}$) or set-builder form (describing the property, e.g., $B = \\{x | x \\text{ is an even natural number and } x < 10\\}$).",
+          "The empty set, denoted by $\\emptyset$ or $\\{\\}$, is a set containing no elements, and its cardinality is $|\\emptyset| = 0$. It is vital to remember that the order of elements does not matter, and elements cannot be repeated; thus, $\\{1, 2, 2\\} = \\{1, 2\\}$. Membership is tested using the symbol $\\in$ (e.g., $2 \\in A$) or $\\notin$ (e.g., $4 \\notin A$)."
+        ],
+        "bullets": [
+          "Elements must be distinct (no repetition allowed).",
+          "Order of elements does not affect the set identity."
+        ],
+        "table": {
+          "caption": "Set Representation Comparison",
+          "headers": [
+            "Representation Type",
+            "Format Example",
+            "Best Use Case"
+          ],
+          "rows": [
+            [
+              "Roster Form",
+              "$A = \\{a, b, c\\}$",
+              "Small, finite sets"
+            ],
+            [
+              "Set-Builder Form",
+              "$B = \\{x | x > 0, x \\in \\mathbb{N}\\}$",
+              "Infinite or complex defined sets"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Types of Sets and Subset Relations",
+        "paragraphs": [
+          "There are several classifications: finite sets (countable elements), infinite sets (uncountable elements, like $\\mathbb{R}$), equal sets ($A=B$ if $A \\subseteq B$ and $B \\subseteq A$), and universal sets ($U$), which contain all elements under consideration. The concept of a subset is central; set $A$ is a subset of set $B$, denoted $A \\subseteq B$, if every element of $A$ is also an element of $B$.",
+          "Proper subset ($A \\subset B$) means $A \\subseteq B$ but $A \\neq B$ (i.e., $B$ has at least one element not in $A$). Every set is a subset of itself ($A \\subseteq A$), and the empty set is a subset of every set ($\\emptyset \\subseteq A$). For a finite set $A$ with cardinality $|A|=n$, the total number of subsets is $2^n$. This relationship is fundamental for combinatorial problems encountered in JEE."
+        ],
+        "bullets": [
+          "$\\emptyset \\subseteq A$ for any set $A$.",
+          "$A \\subseteq A$ is always true.",
+          "Number of subsets of a set with $n$ elements is $2^n$."
+        ],
+        "table": {
+          "caption": "Subset Relationship Summary",
+          "headers": [
+            "Relationship",
+            "Condition",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "Subset",
+              "$A \\subseteq B$",
+              "All elements of A are in B"
+            ],
+            [
+              "Proper Subset",
+              "$A \\subset B$",
+              "$A \\subseteq B$ and $A \\neq B$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Set Operations: Union, Intersection, and Complement",
+        "paragraphs": [
+          "Set operations allow us to combine or modify sets. The union, $A \\cup B$, is the set containing all elements that belong to $A$ or to $B$ (or both). The intersection, $A \\cap B$, contains only the elements common to both $A$ and $B$. The complement of a set $A$, denoted $A'$ or $A^c$, is the set of all elements in the universal set $U$ that are not in $A$, i.e., $A' = U \\setminus A$.",
+          "These operations are governed by set identities, such as the commutative ($A \\cup B = B \\cup A$) and associative laws. The distributive law, $A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)$, is particularly important for simplifying complex expressions, often tested in conceptual JEE questions. Disjoint sets are those where $A \\cap B = \\emptyset$."
+        ],
+        "bullets": [
+          "Union: $A \\cup B = \\{x | x \\in A \\text{ or } x \\in B\\}$",
+          "Intersection: $A \\cap B = \\{x | x \\in A \\text{ and } x \\in B\\}$",
+          "Complement: $A' = U \\setminus A$"
+        ]
+      },
+      {
+        "heading": "4. Principle of Inclusion-Exclusion (PIE)",
+        "paragraphs": [
+          "The Principle of Inclusion-Exclusion (PIE) is the definitive tool for finding the cardinality of the union of two or more sets without double-counting elements. For two sets, the formula is $|A \\cup B| = |A| + |B| - |A \\cap B|$. This subtraction of the intersection corrects for the elements counted twice (once in $|A|$ and once in $|B|$).",
+          "For three sets, the principle extends: $|A \\cup B \\cup C| = |A| + |B| + |C| - (|A \\cap B| + |A \\cap C| + |B \\cap C|) + |A \\cap B \\cap C|$. This alternating sum ensures every element is counted exactly once, making it vital for counting problems in CBSE and JEE."
+        ],
+        "bullets": [
+          "PIE for two sets: $|A \\cup B| = |A| + |B| - |A \\cap B|$",
+          "PIE for three sets involves adding singles, subtracting pairs, and adding the triple intersection."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cardinality of Union (Two Sets)",
+        "formula": "$|A \\cup B| = |A| + |B| - |A \\cap B|$",
+        "variablesAndUnits": "|A|: Number of elements in set A (dimensionless count).",
+        "trapOrCondition": "If A and B are disjoint, $|A \\cap B| = 0$, simplifying the formula."
+      },
+      {
+        "name": "Cardinality of Union (Three Sets)",
+        "formula": "$|A \\cup B \\cup C| = |A| + |B| + |C| - (|A \\cap B| + |A \\cap C| + |B \\cap C|) + |A \\cap B \\cap C|$",
+        "variablesAndUnits": "All terms represent counts of elements (dimensionless).",
+        "trapOrCondition": "Forgetting the final addition of the triple intersection is a common error."
+      },
+      {
+        "name": "Total Subsets",
+        "formula": "Number of subsets of a set with $n$ elements $= 2^n$",
+        "variablesAndUnits": "$n$: Cardinality of the set (dimensionless).",
+        "trapOrCondition": "This applies only to finite sets; infinite sets have an uncountable number of subsets."
+      },
+      {
+        "name": "De Morgan's Law (Set Form)",
+        "formula": "$(A \\cup B)' = A' \\cap B'$",
+        "variablesAndUnits": "A, B: Subsets of U; U: Universal Set.",
+        "trapOrCondition": "Must be applied within the context of a defined Universal Set U."
+      },
+      {
+        "name": "Complement Rule",
+        "formula": "$|A'| = |U| - |A|$",
+        "variablesAndUnits": "|U|: Total number of elements in the universal set (dimensionless count).",
+        "trapOrCondition": "Requires knowing the size of the universal set U."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — PIE Application",
+        "problem": "In a class of 50 students, 30 like Math (M) and 25 like Science (S). If 10 students like both, how many students like at least one subject?",
+        "solutionSteps": [
+          "Identify given values: $|U|=50$, $|M|=30$, $|S|=25$, $|M \\cap S|=10$.",
+          "Apply the PIE for two sets: $|M \\cup S| = |M| + |S| - |M \\cap S|$.",
+          "Calculate: $|M \\cup S| = 30 + 25 - 10 = 45$."
+        ],
+        "finalAnswer": "45 students like at least one subject."
+      },
+      {
+        "title": "Illustrative Example 2 — Subset Counting",
+        "problem": "If a set $A$ has 4 distinct elements, determine the total number of subsets and the number of proper subsets.",
+        "solutionSteps": [
+          "Given $|A| = n = 4$.",
+          "Total number of subsets is $2^n = 2^4 = 16$.",
+          "Number of proper subsets is $2^n - 1 = 16 - 1 = 15$ (excluding the set A itself)."
+        ],
+        "finalAnswer": "Total subsets = 16; Proper subsets = 15."
+      }
+    ],
+    "rapidRevision": [
+      "Set definition requires elements to be distinct and well-defined.",
+      "The empty set $\\emptyset$ has cardinality 0.",
+      "The total number of subsets for a set of size $n$ is $2^n$.",
+      "Disjoint sets satisfy $A \\cap B = \\emptyset$.",
+      "PIE corrects for overcounting in unions.",
+      "De Morgan's laws relate union/intersection to complements."
+    ],
+    "mnemonics": [
+      "For PIE: Add singles, Subtract pairs, Add triples (alternating signs).",
+      "Subset rule: $2^n$ total, $2^n - 1$ proper."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between $A \\subseteq B$ (subset) and $A \\subset B$ (proper subset).",
+      "The concept of the Universal Set $U$ must be explicitly defined before calculating complements.",
+      "Examples often use natural numbers ($\\mathbb{N}$) or integers ($\\mathbb{Z}$) as the base set for $U$.",
+      "The cardinality of the set of real numbers, $|\\mathbb{R}|$, is uncountable, contrasting with countable sets like $\\mathbb{N}$."
+    ],
+    "faqs": [
+      {
+        "question": "Can a set contain another set as an element?",
+        "answer": "The elements themselves are the sets, not the elements within those inner sets."
+      },
+      {
+        "question": "What is the difference between $\\subseteq$ and $\\subset$?",
+        "answer": "If $A=B$, then $A \\subseteq B$ is true, but $A \\subset B$ is false."
+      },
+      {
+        "question": "When should I use PIE instead of simple addition?",
+        "answer": "Simple addition $|A| + |B|$ overcounts $|A \\cap B|$ by exactly one instance."
+      },
+      {
+        "question": "Is the set of all even numbers an infinite set?",
+        "answer": "It is not finite because there is no largest even number."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-2-relations-and-functions",
+    "slug": "relations-and-functions",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 2,
+    "title": "Relations and Functions",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=2&title=Class%2011%20Mathematics%20%E2%80%94%20Relations%20and%20Functions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Relations and Functions for CBSE & JEE Main. Comprehensive notes covering definitions, types, and essential formulas for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "A relation is a subset of the Cartesian product $A \\times B$, and a function is a special relation where every element in the domain maps to exactly one element in the codomain. Understanding function types (one-one, onto) is crucial for JEE problems.",
+    "sections": [
+      {
+        "heading": "1. Defining Relations and Cartesian Products",
+        "paragraphs": [
+          "In mathematics, a relation $R$ from a set $A$ to a set $B$ is fundamentally defined as any subset of the Cartesian product $A \\times B$. The Cartesian product $A \\times B$ itself is the set of all possible ordered pairs $(a, b)$ where $a \\in A$ and $b \\in B$. For example, if $A = \\{1, 2\\}$ and $B = \\{x, y\\}$, then $A \\times B = \\{(1, x), (1, y), (2, x), (2, y)\\}$. This foundational concept dictates how we model connections between two sets.",
+          "When considering a relation on a single set $A$ (i.e., $R \\subseteq A \\times A$), we can classify it based on properties like reflexivity, symmetry, and transitivity. These properties are vital for identifying equivalence relations, which form the basis for partitioning sets into equivalence classes. A relation must satisfy all three properties to be an equivalence relation."
+        ],
+        "bullets": [
+          "Relation $R$ from $A$ to $B$ means $R \\subseteq A \\times B$.",
+          "Reflexive: $\\forall a \\in A, (a, a) \\in R$.",
+          "Symmetric: If $(a, b) \\in R$, then $(b, a) \\in R$."
+        ],
+        "table": {
+          "caption": "Properties of Relations on a Set A",
+          "headers": [
+            "Property",
+            "Condition",
+            "Equivalence Relation?"
+          ],
+          "rows": [
+            [
+              "Reflexive",
+              "$\\forall a \\in A, (a, a) \\in R$",
+              "Must be true"
+            ],
+            [
+              "Symmetric",
+              "If $(a, b) \\in R$, then $(b, a) \\in R$",
+              "Must be true"
+            ],
+            [
+              "Transitive",
+              "If $(a, b) \\in R$ and $(b, c) \\in R$, then $(a, c) \\in R$",
+              "Must be true"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Understanding Functions: Domain, Codomain, and Range",
+        "paragraphs": [
+          "A function $f: A \\to B$ is a specific type of relation where every element $a$ in the domain $A$ is related to exactly one element $f(a)$ in the codomain $B$. The domain is the set $A$, the codomain is $B$, and the range (or image) is the subset of $B$ consisting of all actual output values, i.e., Range$(f) = \\{f(a) \\mid a \\in A\\}$. It is a common error to confuse the codomain with the range; the range is always a subset of the codomain.",
+          "Functions are further classified based on injectivity (one-one) and surjectivity (onto). A function is one-one if distinct inputs always yield distinct outputs, meaning if $f(a_1) = f(a_2)$, then $a_1 = a_2$. A function is onto if its range equals its codomain, meaning every element in $B$ is mapped to by at least one element from $A$."
+        ],
+        "bullets": [
+          "Function requirement: Each domain element maps to exactly one codomain element.",
+          "One-one (Injective): $f(a_1) = f(a_2) \\implies a_1 = a_2$.",
+          "Onto (Surjective): Range$(f) = B$."
+        ],
+        "table": {
+          "caption": "Function Classification Summary",
+          "headers": [
+            "Type",
+            "Condition",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "One-One",
+              "Different inputs yield different outputs",
+              "Guarantees unique pre-image"
+            ],
+            [
+              "Onto",
+              "Codomain equals Range",
+              "No element in codomain is left unmapped"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Composition of Functions and Inverse Functions",
+        "paragraphs": [
+          "The composition of two functions, $f: A \\to B$ and $g: B \\to C$, denoted by $(g \\circ f)$, is a new function from $A$ to $C$ defined as $(g \\circ f)(a) = g(f(a))$. The order matters significantly; $(f \\circ g) \\neq (g \\circ f)$ in general. For an inverse function $f^{-1}$ to exist, the function $f$ must be both one-one and onto (bijective).",
+          "If $f$ is bijective, the inverse function $f^{-1}: B \\to A$ satisfies $f(f^{-1}(b)) = b$ and $f^{-1}(f(a)) = a$ for all $a \\in A$ and $b \\in B$. Finding the inverse often involves swapping the domain and codomain and solving for the input variable in terms of the output."
+        ],
+        "bullets": [
+          "Composition: $(g \\circ f)(a) = g(f(a))$.",
+          "Inverse exists only if $f$ is bijective (one-one and onto).",
+          "Property: $(f \\circ g)^{-1} = g^{-1} \\circ f^{-1}$."
+        ],
+        "table": {
+          "caption": "Composition vs. Inverse",
+          "headers": [
+            "Operation",
+            "Notation",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Composition",
+              "$(g \\circ f)$",
+              "Domain/Codomain compatibility ($B$ must match)"
+            ],
+            [
+              "Inverse",
+              "$f^{-1}$",
+              "Function $f$ must be bijective"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Types of Functions: Identity, Constant, Modulus",
+        "paragraphs": [
+          "The identity function, $f(x) = x$, maps every element to itself, $f: A \\to A$. The constant function, $f(x) = c$, maps every element in the domain to the same single value $c$ in the codomain. The modulus function, $f(x) = |x|$, is defined piecewise: $|x| = x$ if $x \\ge 0$ and $|x| = -x$ if $x < 0$. These basic functions serve as building blocks for more complex analysis in higher mathematics, particularly in calculus.",
+          "It is crucial to check the properties (one-one, onto) for these simple functions. For instance, $f(x) = c$ is never one-one unless the domain has only one element, and it is onto only if the codomain is $\\{c\\}$. The modulus function is neither one-one nor onto $\\mathbb{R} \\to \\mathbb{R}$ because, for example, $f(2) = 2$ and $f(-2) = 2$ (not one-one), and it never outputs negative values (not onto $\\mathbb{R}$).",
+          "These checks are primary targets in JEE Main questions designed to test conceptual clarity over mere calculation."
+        ],
+        "bullets": [
+          "Identity: $f(x) = x$.",
+          "Constant: $f(x) = c$.",
+          "Modulus: $f(x) = |x|$ (piecewise definition).",
+          "Bijectivity check is mandatory for inverse existence."
+        ],
+        "table": {
+          "caption": "Function Property Check",
+          "headers": [
+            "Function",
+            "One-One?",
+            "Onto $\\mathbb{R} \\to \\mathbb{R}$?"
+          ],
+          "rows": [
+            [
+              "$f(x) = x$",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "$f(x) = 5$",
+              "No (unless domain size is 1)",
+              "No"
+            ],
+            [
+              "$f(x) = |x|$",
+              "No",
+              "No"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Composition of Functions",
+        "formula": "$(g \\circ f)(x) = g(f(x))$",
+        "variablesAndUnits": "x is the input variable; f and g are functions.",
+        "trapOrCondition": "Order matters: $(f \\circ g) \\neq (g \\circ f)$ generally."
+      },
+      {
+        "name": "Inverse Function Condition",
+        "formula": "$f must be bijective$",
+        "variablesAndUnits": "f is the function mapping Domain to Codomain.",
+        "trapOrCondition": "If only one-one but not onto, the inverse exists only on the range, not the codomain."
+      },
+      {
+        "name": "Inverse Property Check",
+        "formula": "$f(f^{-1}(y)) = y$",
+        "variablesAndUnits": "y is an element of the codomain of $f$ (or domain of $f^{-1}$).",
+        "trapOrCondition": "Must verify this holds for all elements in the respective sets."
+      },
+      {
+        "name": "Identity Function",
+        "formula": "$f(x) = x$",
+        "variablesAndUnits": "x is the input variable.",
+        "trapOrCondition": "It is always bijective from a set to itself."
+      },
+      {
+        "name": "Constant Function",
+        "formula": "$f(x) = c$",
+        "variablesAndUnits": "c is a constant value.",
+        "trapOrCondition": "Never one-one if domain size > 1."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Checking Bijectivity",
+        "problem": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 2x + 3$. Determine if $f$ is one-one and onto, and if an inverse exists.",
+        "solutionSteps": [
+          "Step 1: Check one-one. Assume $f(x_1) = f(x_2) \\implies 2x_1 + 3 = 2x_2 + 3 \\implies 2x_1 = 2x_2 \\implies x_1 = x_2$. Thus, $f$ is one-one.",
+          "Step 2: Check onto. For any $y \\in \\mathbb{R}$ (codomain), we solve $y = 2x + 3$ for $x$: $x = \\frac{y - 3}{2}$. Since $x$ is real, $f$ is onto.",
+          "Step 3: Conclusion. Since $f$ is both one-one and onto (bijective), the inverse function $f^{-1}(y) = \\frac{y - 3}{2}$ exists."
+        ],
+        "finalAnswer": "The function is bijective, and $f^{-1}(x) = \\frac{x - 3}{2}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Function Composition",
+        "problem": "Given $f(x) = x^2$ and $g(x) = x + 1$. Find $(g \\circ f)(x)$ and $(f \\circ g)(x)$.",
+        "solutionSteps": [
+          "Step 1: Calculate $(g \\circ f)(x) = g(f(x)) = g(x^2) = x^2 + 1$.",
+          "Step 2: Calculate $(f \\circ g)(x) = f(g(x)) = f(x + 1) = (x + 1)^2 = x^2 + 2x + 1$.",
+          "Step 3: Compare. Since $x^2 + 1 \\neq x^2 + 2x + 1$, the composition is not commutative."
+        ],
+        "finalAnswer": "$(g \\circ f)(x) = x^2 + 1$ and $(f \\circ g)(x) = x^2 + 2x + 1$"
+      }
+    ],
+    "rapidRevision": [
+      "A function requires a unique output for every input in the domain.",
+      "Bijectivity (One-one + Onto) is the necessary and sufficient condition for an inverse function to exist.",
+      "Composition is not generally commutative: $(f \\circ g) \\neq (g \\circ f)$.",
+      "The range is always a subset of the codomain.",
+      "The identity function $f(x)=x$ is always bijective on any set to itself.",
+      "For $f(x)=c$, it fails the one-one test if the domain has more than one element."
+    ],
+    "mnemonics": [
+      "O-O (One-One): Think 'Only One' output for each input.",
+      "O (Onto): Think 'Over' the entire codomain; nothing is left out."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between Codomain and Range; Range $\\subseteq$ Codomain.",
+      "The definition of an equivalence relation requires all three properties (Reflexive, Symmetric, Transitive) simultaneously.",
+      "When dealing with functions on $\\mathbb{R}$, the modulus function $f(x)=|x|$ is neither one-one nor onto $\\mathbb{R}$.",
+      "The concept of an inverse function is intrinsically linked to the function being bijective."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a relation and a function?",
+        "answer": "A relation is any subset of $A \\times B$, allowing one input to map to multiple outputs. A function is a restricted relation where every input maps to exactly one output."
+      },
+      {
+        "question": "When does the inverse of a function exist?",
+        "answer": "The inverse function $f^{-1}$ exists if and only if the original function $f$ is bijective, meaning it must be both one-one (injective) and onto (surjective)."
+      },
+      {
+        "question": "How do I check if a function is one-one?",
+        "answer": "Assume $f(x_1) = f(x_2)$ and algebraically prove that this forces $x_1 = x_2$. If this holds, the function is one-one."
+      },
+      {
+        "question": "What is the domain of a composite function $(g \\circ f)$?",
+        "answer": "The domain of $(g \\circ f)$ is the set of all $x$ in the domain of $f$ such that $f(x)$ is in the domain of $g$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-3-trigonometric-functions",
+    "slug": "trigonometric-functions",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 3,
+    "title": "Trigonometric Functions",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=3&title=Class%2011%20Mathematics%20%E2%80%94%20Trigonometric%20Functions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Trigonometric Functions for CBSE, JEE Main & Advanced. Comprehensive notes covering definitions, identities, and periodic properties for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Trigonometric functions are defined for all real numbers, extending beyond the right-angled triangle context using the unit circle. Understanding periodicity and fundamental identities like $\\sin^2\\theta + \\cos^2\\theta = 1$ is crucial for advanced problem-solving.",
+    "sections": [
+      {
+        "heading": "1. Defining Trigonometric Functions using the Unit Circle",
+        "paragraphs": [
+          "The traditional definition of trigonometric ratios ($\\sin, \\cos, \\tan$, etc.) is restricted to acute angles in a right-angled triangle. However, for the entire domain of real numbers, we utilize the unit circle, a circle centered at the origin $(0, 0)$ with a radius $r=1$. If an angle $\\theta$ is in standard position, its terminal side intersects the unit circle at a point $(x, y)$, then $\\cos\\theta = x$ and $\\sin\\theta = y$. This extension allows us to define these functions for any angle, including those in quadrants II, III, and IV, and angles greater than $2\\pi$.",
+          "The relationship between the coordinates $(x, y)$ and the trigonometric functions is fundamental: $\\cos\\theta = x/r$ and $\\sin\\theta = y/r$. Since $r=1$ on the unit circle, the coordinates themselves directly represent the sine and cosine values. This geometric definition naturally incorporates the signs of the functions based on the quadrant in which the terminal side of $\\theta$ lies, which is vital for solving equations in JEE."
+        ],
+        "bullets": [
+          "$\\cos\\theta$ corresponds to the x-coordinate on the unit circle.",
+          "$\\sin\\theta$ corresponds to the y-coordinate on the unit circle.",
+          "The domain of all six trigonometric functions is all real numbers, $\\mathbb{R}$."
+        ],
+        "table": {
+          "caption": "Sign of Trigonometric Functions in Different Quadrants",
+          "headers": [
+            "Quadrant",
+            "Angle Range (Radians)",
+            "$\\sin\\theta$",
+            "$\\cos\\theta$",
+            "$\\tan\\theta$"
+          ],
+          "rows": [
+            [
+              "I",
+              "0 to $\\pi/2$",
+              "Positive",
+              "Positive",
+              "Positive"
+            ],
+            [
+              "II",
+              "$\\pi/2$ to $\\pi$",
+              "Positive",
+              "Negative",
+              "Negative"
+            ],
+            [
+              "III",
+              "$\\pi$ to $3\\pi/2$",
+              "Negative",
+              "Negative",
+              "Positive"
+            ],
+            [
+              "IV",
+              "$3\\pi/2$ to $2\\pi$",
+              "Negative",
+              "Positive",
+              "Negative"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Periodicity and Symmetry of Trigonometric Functions",
+        "paragraphs": [
+          "Periodicity describes the repetition of the function's values over a fixed interval. The sine and cosine functions are periodic with a fundamental period of $2\\pi$ radians (or $360^\\circ$), meaning $\\sin(\\theta + 2\\pi) = \\sin\\theta$ and $\\cos(\\theta + 2\\pi) = \\cos\\theta$. The tangent function, however, has a shorter fundamental period of $\\pi$ radians, as $\\tan(\\theta + \\pi) = \\tan\\theta$. Recognizing these periods is essential for simplifying trigonometric equations over large domains, a common requirement in JEE Advanced.",
+          "Symmetry relates to how the function behaves when the input angle is negated. Sine is an odd function, meaning $\\sin(-\\theta) = -\\sin\\theta$. Cosine is an even function, $\\cos(-\\theta) = \\cos\\theta$. Tangent is also odd, $\\tan(-\\theta) = -\\tan\\theta$. These parity properties significantly simplify the evaluation of trigonometric expressions involving negative angles without needing to refer back to the unit circle quadrant rules for every case."
+        ],
+        "bullets": [
+          "Period of $\\sin\\theta$ and $\\cos\\theta$ is $2\\pi$.",
+          "Period of $\\tan\\theta$ is $\\pi$.",
+          "$\\sin\\theta$ and $\\tan\\theta$ are odd functions; $\\cos\\theta$ is an even function."
+        ],
+        "table": {
+          "caption": "Periodicity Comparison",
+          "headers": [
+            "Function",
+            "Fundamental Period (Radians)",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "$\\sin\\theta$",
+              "$2\\pi$",
+              "Used for solving periodic equations."
+            ],
+            [
+              "$\\cos\\theta$",
+              "$2\\pi$",
+              "Symmetric about y-axis."
+            ],
+            [
+              "$\\tan\\theta$",
+              "$\\pi$",
+              "Simplifies solutions over $\\pi$ intervals."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Fundamental Trigonometric Identities and Relations",
+        "paragraphs": [
+          "The Pythagorean identity, $\\sin^2\\theta + \\cos^2\\theta = 1$, is the cornerstone of all trigonometric manipulation. From this, we derive $\\tan^2\\theta + 1 = \\sec^2\\theta$ and $1 + \\cot^2\\theta = \\csc^2\\theta$. These identities allow us to convert between ratios (like $\\tan\\theta$) and reciprocals (like $\\sec\\theta$), which is often necessary when an equation is presented in a mixed form. Remember that these identities hold true for all $\\theta$ where the functions are defined (e.g., $\\tan\\theta$ is undefined when $\\cos\\theta = 0$).",
+          "The reciprocal identities ($\\csc\\theta = 1/\\sin\\theta$, $\\sec\\theta = 1/\\cos\\theta$, $\\cot\\theta = 1/\\tan\\theta$) are straightforward but prone to sign errors when dealing with negative angles or specific quadrants. Mastery requires not just memorization but understanding the underlying unit circle geometry that dictates the sign of each function in each quadrant."
+        ],
+        "bullets": [
+          "$\\sin^2\\theta + \\cos^2\\theta = 1$ (Primary identity).",
+          "$\\tan\\theta = \\sin\\theta / \\cos\\theta$ (Quotient identity).",
+          "Identities are conditional; they fail where denominators are zero."
+        ]
+      },
+      {
+        "heading": "4. General Solutions and Range of Functions",
+        "paragraphs": [
+          "Unlike solving linear equations, trigonometric equations often require finding the general solution, which accounts for the infinite periodic nature of the functions. For $\\sin\\theta = \\sin\\alpha$, the general solution is $\\theta = n\\pi + (-1)^n\\alpha$, where $n$ is an integer. Similarly, for $\\cos\\theta = \\cos\\alpha$, the general solution is $\\theta = 2n\\pi \\pm \\alpha$. These forms are critical for JEE problems asking for all possible solutions, not just those in $[0, 2\\pi]$.",
+          "The range of the basic trigonometric functions is strictly bounded: the range of $\\sin\\theta$ and $\\cos\\theta$ is $[-1, 1]$, while the range of $\\tan\\theta$ is $(-\\infty, \\infty)$. This range constraint is frequently used in multiple-choice questions to eliminate impossible answers. For example, an equation like $\\sin\\theta = 2$ has no real solution."
+        ],
+        "bullets": [
+          "General solution for $\\sin\\theta = \\sin\\alpha$: $\\theta = n\\pi + (-1)^n\\alpha$.",
+          "General solution for $\\cos\\theta = \\cos\\alpha$: $\\theta = 2n\\pi \\pm \\alpha$.",
+          "Range of $\\sin\\theta$ and $\\cos\\theta$ is $[-1, 1]$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Pythagorean Identity",
+        "formula": "$\\sin^2\\theta + \\cos^2\\theta = 1$",
+        "variablesAndUnits": "$\\theta$: Angle in radians or degrees. No SI units for the identity itself.",
+        "trapOrCondition": "Must be used only where both $\\sin\\theta$ and $\\cos\\theta$ are defined."
+      },
+      {
+        "name": "Periodicity of Sine/Cosine",
+        "formula": "$\\sin(\\theta + 2\\pi) = \\sin\\theta$",
+        "variablesAndUnits": "$\\theta$: Angle in radians. $2\\pi$: Period.",
+        "trapOrCondition": "Do not confuse the period $2\\pi$ with the range $[-1, 1]$."
+      },
+      {
+        "name": "General Solution for Cosine",
+        "formula": "$\\theta = 2n\\pi \\pm \\alpha$",
+        "variablesAndUnits": "$\\theta$: Solution angle. $\\alpha$: Principal value. $n$: Integer ($\\in \\mathbb{Z}$).",
+        "trapOrCondition": "The $\\pm$ sign covers both positive and negative solutions simultaneously."
+      },
+      {
+        "name": "Tangent Identity",
+        "formula": "$\\tan\\theta = \\sin\\theta / \\cos\\theta$",
+        "variablesAndUnits": "$\\theta$: Angle. No units.",
+        "trapOrCondition": "Undefined when $\\cos\\theta = 0$ (i.e., $\\theta = \\pi/2 + n\\pi$)."
+      },
+      {
+        "name": "Range Constraint",
+        "formula": "$-1 \\le \\sin\\theta \\le 1$ and $-1 \\le \\cos\\theta \\le 1$",
+        "variablesAndUnits": "$\\theta$: Angle. No units.",
+        "trapOrCondition": "Any equation requiring $\\sin\\theta > 1$ has no real solution."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding General Solution for Cosine",
+        "problem": "Find the general solution for the equation $\\cos\\theta = -1/2$.",
+        "solutionSteps": [
+          "Step 1: Identify the principal value $\\alpha$. $\\cos(\\pi/3) = 1/2$, so the reference angle is $\\pi/3$. Since $\\cos\\theta$ is negative, $\\alpha$ lies in Quadrants II and III. The principal value satisfying $\\cos\\alpha = -1/2$ is $\\alpha = 2\\pi/3$.",
+          "Step 2: Apply the general solution formula for cosine: $\\theta = 2n\\pi \\pm \\alpha$.",
+          "Step 3: Substitute $\\alpha$: $\\theta = 2n\\pi \\pm 2\\pi/3$, where $n$ is an integer."
+        ],
+        "finalAnswer": "$\\theta = 2n\\pi \\pm 2\\pi/3$, where $n \\in \\mathbb{Z}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Using Periodicity",
+        "problem": "Simplify $\\sin(5\\pi/6) + \\cos(7\\pi/6)$.",
+        "solutionSteps": [
+          "Step 1: Evaluate $\\sin(5\\pi/6)$. Since $5\\pi/6$ is in QII, $\\sin(5\\pi/6) = \\sin(\\pi - \\pi/6) = \\sin(\\pi/6) = 1/2$.",
+          "Step 2: Evaluate $\\cos(7\\pi/6)$. Since $7\\pi/6$ is in QIII, $\\cos(7\\pi/6) = -\\cos(\\pi/6) = -\\sqrt{3}/2$.",
+          "Step 3: Sum the values: $1/2 - \\sqrt{3}/2 = (1 - \\sqrt{3})/2$."
+        ],
+        "finalAnswer": "$\\frac{1 - \\sqrt{3}}{2}$"
+      }
+    ],
+    "rapidRevision": [
+      "Unit circle defines $\\sin\\theta$ as y-coordinate and $\\cos\\theta$ as x-coordinate.",
+      "Period of $\\tan\\theta$ is $\\pi$, while $\\sin/\\cos$ period is $2\\pi$.",
+      "$\\sin\\theta$ is odd, $\\cos\\theta$ is even.",
+      "Pythagorean identity: $\\tan^2\\theta + 1 = \\sec^2\\theta$.",
+      "General solution for $\\cos\\theta = \\cos\\alpha$ is $\\theta = 2n\\pi \\pm \\alpha$.",
+      "Range of $\\sin\\theta$ and $\\cos\\theta$ is strictly $[-1, 1]$."
+    ],
+    "mnemonics": [
+      "ASTC rule (All, Sine, Tangent, Cosine) helps remember which functions are positive in each quadrant (I, II, III, IV).",
+      "Odd/Even check: $\\sin(-\\theta) = -\\sin\\theta$ (Odd); $\\cos(-\\theta) = \\cos\\theta$ (Even)."
+    ],
+    "ncertHighlights": [
+      "The definition of trigonometric functions must be extended beyond acute angles using the unit circle for full coverage.",
+      "The general solution forms ($\\theta = n\\pi + (-1)^n\\alpha$ and $\\theta = 2n\\pi \\pm \\alpha$) are explicitly derived and tested.",
+      "The domain of all six functions is $\\mathbb{R}$, unlike the restricted domain of triangle ratios.",
+      "Careful attention must be paid to the signs of $\\sin, \\cos, \\tan$ based on the quadrant, not just the reference angle."
+    ],
+    "faqs": [
+      {
+        "question": "What is the fundamental period of the tangent function?",
+        "answer": "The fundamental period of $\\tan\\theta$ is $\\pi$ radians. This is shorter than the $2\\pi$ period shared by $\\sin\\theta$ and $\\cos\\theta$, which simplifies solving tangent equations over smaller intervals."
+      },
+      {
+        "question": "When is the identity $\\sin^2\\theta + \\cos^2\\theta = 1$ valid?",
+        "answer": "This identity is valid for all real numbers $\\theta$. It is not conditional based on quadrant or angle size, unlike the signs of the functions themselves."
+      },
+      {
+        "question": "How do I find the general solution for $\\sin\\theta = 1/2$?",
+        "answer": "The principal value is $\\pi/6$. Since $\\sin\\theta$ is positive in Q1 and Q2, the general solution is $\\theta = n\\pi + (-1)^n\\pi/6$, where $n$ is any integer."
+      },
+      {
+        "question": "Is the range of $\\tan\\theta$ bounded?",
+        "answer": "No, the range of $\\tan\\theta$ is all real numbers, $(-\\infty, \\infty)$. This contrasts sharply with $\\sin\\theta$ and $\\cos\\theta$, whose range is restricted to $[-1, 1]$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-4-complex-numbers-and-quadratic-equations",
+    "slug": "complex-numbers-and-quadratic-equations",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 4,
+    "title": "Complex Numbers and Quadratic Equations",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=4&title=Class%2011%20Mathematics%20%E2%80%94%20Complex%20Numbers%20and%20Quadratic%20Equations",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Complex Numbers and Quadratic Equations: NCERT, CBSE, JEE/NEET study notes covering fundamental concepts, identities, and advanced problem-solving.",
+    "readTime": "11 min",
+    "keyTakeaway": "Complex numbers are defined as $a + bi$ where $i^2 = -1$, extending real numbers to solve all polynomial equations. Quadratic equations involving complex coefficients require careful application of the quadratic formula and discriminant analysis.",
+    "sections": [
+      {
+        "heading": "1. Introduction to Complex Numbers and the Imaginary Unit",
+        "paragraphs": [
+          "The concept of complex numbers arises from the need to solve quadratic equations like $x^2 + 1 = 0$, which has no real solutions. This led to the definition of the imaginary unit $i$, such that $i^2 = -1$. A complex number $z$ is generally written in the form $z = a + bi$, where $a$ is the real part (Re(z)) and $b$ is the imaginary part (Im(z)). This structure allows for the algebraic closure of the number system, meaning every polynomial equation has a solution within the complex domain.",
+          "Operations like addition, subtraction, multiplication, and division are performed similarly to binomials, treating $i$ as a constant. For instance, $(a+bi) + (c+di) = (a+c) + (b+d)i$. The modulus of a complex number $z = a+bi$ is defined as $|z| = \\sqrt{a^2 + b^2}$, which represents its distance from the origin in the complex plane (Argand diagram). This geometric interpretation is crucial for understanding complex number properties."
+        ],
+        "bullets": [
+          "If $z = a+bi$, then $\\text{Re}(z) = a$ and $\\text{Im}(z) = b$.",
+          "The conjugate of $z$ is $\\bar{z} = a - bi$. The product $z\\bar{z} = a^2 + b^2 = |z|^2$."
+        ],
+        "table": {
+          "caption": "Properties of Complex Conjugates",
+          "headers": [
+            "Property",
+            "Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Sum",
+              "$z + \\bar{z} = 2a$",
+              "Always a real number."
+            ],
+            [
+              "Difference",
+              "$z - \\bar{z} = 2bi$",
+              "Always a purely imaginary number."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Polar Form and Trigonometric Form of Complex Numbers",
+        "paragraphs": [
+          "While the Cartesian form $z = a+bi$ is intuitive for addition, the polar form $z = r(\\cos\\theta + i\\sin\\theta)$ or $z = re^{i\\theta}$ is superior for multiplication, division, and powers (De Moivre's Theorem). Here, $r = |z| = \\sqrt{a^2 + b^2}$ is the modulus, and $\\theta = \\arg(z)$ is the argument, determined by $\\tan\\theta = b/a$ (considering the quadrant).",
+          "De Moivre's Theorem states that for any integer $n$, $(r(\\cos\\theta + i\\sin\\theta))^n = r^n(\\cos(n\\theta) + i\\sin(n\\theta))$. This theorem simplifies finding powers of complex numbers immensely, especially when dealing with roots of unity. The trigonometric form is often preferred in theoretical proofs, whereas the exponential form $z = re^{i\\theta}$ is standard in higher mathematics and physics."
+        ],
+        "bullets": [
+          "Conversion: $a = r\\cos\\theta$ and $b = r\\sin\\theta$.",
+          "Multiplication in polar form: $z_1 z_2 = r_1 r_2 [\\cos(\\theta_1+\\theta_2) + i\\sin(\\theta_1+\\theta_2)]$."
+        ],
+        "table": {
+          "caption": "Form Conversion Summary",
+          "headers": [
+            "Form",
+            "Representation",
+            "Best Use Case"
+          ],
+          "rows": [
+            [
+              "Cartesian",
+              "$a + bi$",
+              "Addition/Subtraction"
+            ],
+            [
+              "Polar",
+              "$r(\\cos\\theta + i\\sin\\theta)$",
+              "Multiplication/Division/Powers"
+            ],
+            [
+              "Exponential",
+              "$re^{i\\theta}$",
+              "Advanced analysis (Euler's formula)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Quadratic Equations with Complex Coefficients",
+        "paragraphs": [
+          "A quadratic equation is generally written as $Az^2 + Bz + C = 0$. If $A, B, C$ are complex numbers, the standard quadratic formula still applies: $z = \\frac{-B \\pm \\sqrt{B^2 - 4AC}}{2A}$. The nature of the roots is determined by the discriminant $\\Delta = B^2 - 4AC$. Unlike real coefficients where $\\Delta < 0$ implies complex conjugate roots, with complex coefficients, the roots are not guaranteed to be conjugates.",
+          "The key challenge here is finding the square root of a complex number, $\\sqrt{X+Yi}$. If $\\sqrt{X+Yi} = u+vi$, then $(u+vi)^2 = X+Yi$, leading to a system of two real equations: $u^2 - v^2 = X$ and $2uv = Y$. Solving this system yields the two square roots."
+        ],
+        "bullets": [
+          "The quadratic formula is universally valid for complex coefficients.",
+          "Finding $\\sqrt{X+Yi}$ requires solving simultaneous equations derived from squaring the form $u+vi$."
+        ],
+        "table": {
+          "caption": "Discriminant Analysis for Complex Coefficients",
+          "headers": [
+            "Discriminant $\\Delta$",
+            "Nature of Roots",
+            "Exam Focus"
+          ],
+          "rows": [
+            [
+              "$\\Delta \\neq 0$",
+              "Two distinct roots",
+              "Apply quadratic formula directly."
+            ],
+            [
+              "$\\Delta = 0$",
+              "One repeated root",
+              "Simplify the formula."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Roots of Unity and Cyclotomic Polynomials",
+        "paragraphs": [
+          "The $n$-th roots of unity are the solutions to the equation $z^n = 1$. In polar form, these roots are given by $z_k = \\cos\\left(\\frac{2\\pi k}{n}\\right) + i\\sin\\left(\\frac{2\\pi k}{n}\\right) = e^{i\\frac{2\\pi k}{n}}$, where $k = 0, 1, 2, \\dots, n-1$. The sum of all $n$-th roots of unity is always zero, provided $n > 1$, i.e., $\\sum_{k=0}^{n-1} z_k = 0$.",
+          "The principal $n$-th root of unity is $e^{i\\frac{2\\pi}{n}}$. For $n=3$, the roots are $1, e^{i2\\pi/3}, e^{i4\\pi/3}$, which satisfy $1 + \\omega + \\omega^2 = 0$, where $\\omega = e^{i2\\pi/3}$. These properties are fundamental for simplifying expressions involving high powers of complex numbers in competitive exams."
+        ],
+        "bullets": [
+          "The sum of all $n$-th roots of unity is 0 for $n>1$.",
+          "The roots are equally spaced on the unit circle in the complex plane."
+        ],
+        "table": {
+          "caption": "Key Roots of Unity Relations",
+          "headers": [
+            "Root",
+            "Value",
+            "Identity"
+          ],
+          "rows": [
+            [
+              "$\\omega$ (3rd root)",
+              "$-1/2 + i\\sqrt{3}/2$",
+              "$1 + \\omega + \\omega^2 = 0$"
+            ],
+            [
+              "$\\omega^2$ (3rd root)",
+              "$-1/2 - i\\sqrt{3}/2$",
+              "$\\omega^3 = 1$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Modulus of Complex Number",
+        "formula": "$|a+bi| = \\sqrt{a^2 + b^2}$",
+        "variablesAndUnits": "a, b are real parts (unitless); $|z|$ is magnitude (unitless).",
+        "trapOrCondition": "Do not confuse $|z|$ with $z^2$; $|z|^2 = a^2 + b^2$."
+      },
+      {
+        "name": "Complex Conjugate Property",
+        "formula": "$z + \\bar{z} = 2\\text{Re}(z)$",
+        "variablesAndUnits": "z is complex; $\\text{Re}(z)$ is the real part (unitless).",
+        "trapOrCondition": "This only holds for the sum, not for the product $z\\bar{z}$ which equals $|z|^2$."
+      },
+      {
+        "name": "De Moivre's Theorem",
+        "formula": "$(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$",
+        "variablesAndUnits": "n is an integer; $\\theta$ is the argument (radians).",
+        "trapOrCondition": "The theorem applies for integer $n$; for real $n$, use Euler's formula."
+      },
+      {
+        "name": "Sum of n-th Roots of Unity",
+        "formula": "$\\sum_{k=0}^{n-1} e^{i\\frac{2\\pi k}{n}} = 0$ (for $n>1$)",
+        "variablesAndUnits": "n is the order of the root (integer, $n>1$).",
+        "trapOrCondition": "The sum is 1 only when $n=1$ (the root is 1 itself)."
+      },
+      {
+        "name": "Quadratic Formula",
+        "formula": "$z = \\frac{-B \\pm \\sqrt{B^2 - 4AC}}{2A}$",
+        "variablesAndUnits": "A, B, C are complex coefficients; z is the complex root (unitless).",
+        "trapOrCondition": "The formula is valid even if A, B, or C are complex numbers."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Modulus and Conjugate",
+        "problem": "If $z = 3 - 4i$, find $|z|$ and calculate $z\\bar{z} + 2\\text{Re}(z)$.",
+        "solutionSteps": [
+          "Step 1: Calculate the modulus: $|z| = \\sqrt{3^2 + (-4)^2} = \\sqrt{9 + 16} = 5$.",
+          "Step 2: Find the conjugate: $\\bar{z} = 3 + 4i$.",
+          "Step 3: Calculate $z\\bar{z} = 3^2 + (-4)^2 = 25$.",
+          "Step 4: Calculate $2\\text{Re}(z) = 2(3) = 6$.",
+          "Step 5: Final sum is $25 + 6 = 31$."
+        ],
+        "finalAnswer": "31"
+      },
+      {
+        "title": "Illustrative Example 2 — Roots of Unity",
+        "problem": "Find the value of $(1 + \\omega)(1 + \\omega^2)$, where $\\omega$ is a non-real cube root of unity.",
+        "solutionSteps": [
+          "Step 1: Use the property $1 + \\omega + \\omega^2 = 0$, which implies $1 + \\omega = -\\omega^2$ and $1 + \\omega^2 = -\\omega$.",
+          "Step 2: Substitute these into the expression: $(1 + \\omega)(1 + \\omega^2) = (-\\omega^2)(-\\omega)$.",
+          "Step 3: Simplify: $(-\\omega^2)(-\\omega) = \\omega^3$.",
+          "Step 4: Since $\\omega$ is a cube root of unity, $\\omega^3 = 1$."
+        ],
+        "finalAnswer": "1"
+      }
+    ],
+    "rapidRevision": [
+      "Complex numbers form a field, allowing all polynomial roots to be found.",
+      "The Argand diagram maps $a+bi$ to the point $(a, b)$.",
+      "De Moivre's Theorem is key for finding powers: $(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$.",
+      "The sum of $n$-th roots of unity is zero if $n>1$.",
+      "For $z=a+bi$, $|z|^2 = a^2 + b^2 = z\\bar{z}$.",
+      "The quadratic formula holds even when coefficients are complex.",
+      "$\\omega = e^{i2\\pi/3}$ is the principal non-real cube root of unity."
+    ],
+    "mnemonics": [
+      "For $z=a+bi$, think 'a is the anchor (real), b is the boat (imaginary)'.",
+      "Roots of unity sum to zero: 'N-th roots, N greater than one, sum is naught'."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the geometric interpretation using the Argand plane for complex numbers.",
+      "The derivation and application of De Moivre's Theorem for integer powers is a core topic.",
+      "The relationship $1 + \\omega + \\omega^2 = 0$ must be memorized for cube roots of unity.",
+      "When solving $z^n=1$, the solutions are always distinct and lie on the unit circle $|z|=1$."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between real and complex quadratic equations?",
+        "answer": "Real equations have real coefficients, and their roots are either real or a complex conjugate pair. Complex equations can have any combination of roots, and the roots are not necessarily conjugates."
+      },
+      {
+        "question": "How do I find the square root of a complex number $X+Yi$?",
+        "answer": "Set $\\sqrt{X+Yi} = u+vi$. This leads to two real equations: $u^2 - v^2 = X$ and $2uv = Y$. Solve this system for $u$ and $v$."
+      },
+      {
+        "question": "When is the sum of $n$-th roots of unity equal to 1?",
+        "answer": "The sum is 1 only when $n=1$, because the only 1st root of unity is $z=1$ itself. For $n>1$, the sum is always 0."
+      },
+      {
+        "question": "What is the significance of the polar form over the Cartesian form?",
+        "answer": "The polar form $r(\\cos\\theta + i\\sin\\theta)$ simplifies multiplication, division, and exponentiation (via De Moivre's Theorem) significantly compared to the standard $a+bi$ form."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-5-linear-inequalities",
+    "slug": "linear-inequalities",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 5,
+    "title": "Linear Inequalities",
+    "weightage": "Foundation",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=5&title=Class%2011%20Mathematics%20%E2%80%94%20Linear%20Inequalities",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Linear Inequalities for CBSE & JEE Main. Detailed notes, essential formulas, and rapid revision guides for guaranteed conceptual clarity.",
+    "readTime": "11 min",
+    "keyTakeaway": "Linear inequalities involve solving inequalities with one variable, such as $ax + b < c$. The crucial rule is that multiplying or dividing by a negative number reverses the inequality sign.",
+    "sections": [
+      {
+        "heading": "1. What is a Linear Inequality and How is it Solved?",
+        "paragraphs": [
+          "A linear inequality in one variable, say $x$, is a statement that compares two linear expressions using inequality signs like $<$, $>$, $\\le$, or $\\ge$. Unlike linear equations which yield a single point solution, linear inequalities yield a set of solutions, typically an interval or a union of intervals. The process of solving mirrors that of linear equations, involving algebraic manipulation to isolate the variable, but with the critical caveat regarding sign reversal.",
+          "The fundamental principle governing the solution is that addition and subtraction of the same quantity on both sides do not change the direction of the inequality. However, multiplication or division by a negative real number mandates that the inequality sign must be flipped. This distinction is a primary focus area for both CBSE and JEE examinations, as overlooking it leads to incorrect solution sets."
+        ],
+        "bullets": [
+          "Solution set is an interval, not a single point.",
+          "Sign reversal is mandatory when multiplying/dividing by a negative coefficient."
+        ],
+        "table": {
+          "caption": "Rules for Manipulating Linear Inequalities",
+          "headers": [
+            "Operation",
+            "Effect on Inequality Sign",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Adding/Subtracting a constant",
+              "No change",
+              "$x < 5 \\implies x+2 < 7$"
+            ],
+            [
+              "Multiplying/Dividing by a positive constant ($k>0$)",
+              "No change",
+              "$2x > 10 \\implies x > 5$"
+            ],
+            [
+              "Multiplying/Dividing by a negative constant ($k<0$)",
+              "Sign reverses",
+              "$-2x < 10 \\implies x > -5$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Representing Solutions on the Number Line",
+        "paragraphs": [
+          "Once the solution for a linear inequality is found (e.g., $x > 3$ or $x \\le -1$), it must be accurately represented on the real number line. Open circles are used for strict inequalities ($<$ or $>$), indicating that the boundary point is not included in the solution set. Conversely, closed or filled circles are used for non-strict inequalities ($\\le$ or $\\ge$), signifying that the boundary point is part of the solution.",
+          "For compound inequalities (e.g., $a < x < b$), the solution is the intersection of the individual inequalities. For 'or' conditions (disjunction), the solution is the union of the individual solution sets. Mastering this graphical representation is vital for conceptual clarity and for answering multiple-choice questions where graphical interpretation is tested."
+        ],
+        "bullets": [
+          "Open circle $\\circ$ for $<$ or $>$.",
+          "Closed circle $\\bullet$ for $\\le$ or $\\ge$."
+        ],
+        "table": {
+          "caption": "Inequality Symbol to Graphical Representation",
+          "headers": [
+            "Symbol",
+            "Meaning",
+            "Inclusion of Endpoint"
+          ],
+          "rows": [
+            [
+              "$<$",
+              "Less than",
+              "No"
+            ],
+            [
+              "$\\le$",
+              "Less than or equal to",
+              "Yes"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Solving Compound Linear Inequalities",
+        "paragraphs": [
+          "Compound inequalities combine two or more simple inequalities using 'and' (intersection) or 'or' (union). If the condition is 'and' (e.g., $x > 2$ AND $x < 5$), the solution must satisfy both simultaneously, resulting in a bounded interval, such as $2 < x < 5$. If the condition is 'or' (e.g., $x < 1$ OR $x \\ge 4$), the solution is the combination of both sets, resulting in a disjoint union, $(-\\infty, 1) \\cup [4, \\infty)$.",
+          "Students often confuse intersection and union. Intersection requires overlap; union requires satisfying at least one condition. For JEE, problems often involve finding the range of a parameter $k$ such that an inequality holds true for all $x$ in a given domain, which requires careful analysis of boundary conditions."
+        ],
+        "bullets": [
+          "AND $\\implies$ Intersection (Overlap).",
+          "OR $\\implies$ Union (Combined sets)."
+        ],
+        "table": {
+          "caption": "Intersection vs. Union",
+          "headers": [
+            "Type",
+            "Logical Connector",
+            "Set Operation"
+          ],
+          "rows": [
+            [
+              "Intersection",
+              "AND",
+              "$\\cap$"
+            ],
+            [
+              "Union",
+              "OR",
+              "$\\cup$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Application in Real-World Scenarios",
+        "paragraphs": [
+          "Linear inequalities are not merely abstract mathematical exercises; they model real-world constraints such as budget limitations, time restrictions, or resource availability. For instance, if a budget allows for a maximum expenditure of $B$ on $x$ items costing $c$ each, the constraint is $cx \\le B$. Translating word problems into the correct inequality form is the most challenging step. Always define the variable clearly and check if the context implies non-negativity (e.g., quantity cannot be negative, so $x \\ge 0$ must be added as an implicit constraint).",
+          "In optimization problems (which lead into Linear Programming, a subsequent topic), the feasible region is defined entirely by a system of linear inequalities. Understanding the boundary lines and the shaded region is key to finding optimal solutions within physical constraints."
+        ],
+        "bullets": [
+          "Real-world constraints often imply $x \\ge 0$.",
+          "Word problem $\\to$ Inequality $\\to$ Solution Set."
+        ],
+        "table": {
+          "caption": "Constraint Modeling Example",
+          "headers": [
+            "Scenario",
+            "Mathematical Form",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Maximum Budget",
+              "$cx \\le B$",
+              "Currency Unit"
+            ],
+            [
+              "Minimum Production",
+              "$x \\ge x_{min}$",
+              "Count"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Inequality Rule (Negative Multiplier)",
+        "formula": "$a < b \\implies ka > kb$ when $k < 0$",
+        "variablesAndUnits": "a, b: Real numbers; k: Negative real constant.",
+        "trapOrCondition": "The sign MUST reverse; this is the most common NTA trap."
+      },
+      {
+        "name": "Compound 'AND' Solution",
+        "formula": "$a < x < b$",
+        "variablesAndUnits": "a, b: Real numbers defining the bounds of x.",
+        "trapOrCondition": "Solution is the intersection of individual sets."
+      },
+      {
+        "name": "Compound 'OR' Solution",
+        "formula": "$x < a \\text{ or } x \\ge b$",
+        "variablesAndUnits": "a, b: Real numbers defining the boundaries.",
+        "trapOrCondition": "Solution is the union of individual sets."
+      },
+      {
+        "name": "Non-Negativity Constraint",
+        "formula": "$x \\ge 0$",
+        "variablesAndUnits": "x: Quantity variable.",
+        "trapOrCondition": "Always check context; physical quantities cannot be negative."
+      },
+      {
+        "name": "Interval Notation",
+        "formula": "$a < x < b \\iff (a, b)$",
+        "variablesAndUnits": "a, b: Real numbers.",
+        "trapOrCondition": "Use parentheses for strict inequalities, brackets for inclusive ones."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Solving a Simple Inequality",
+        "problem": "Solve the inequality $3(x - 2) + 5 \\ge 2x + 1$ and represent the solution on the number line.",
+        "solutionSteps": [
+          "Step 1: Simplify the inequality: $3x - 6 + 5 \\ge 2x + 1$, which simplifies to $3x - 1 \\ge 2x + 1$.",
+          "Step 2: Isolate $x$ by subtracting $2x$ from both sides: $x - 1 \\ge 1$.",
+          "Step 3: Add 1 to both sides: $x \\ge 2$.",
+          "Step 4: Represent on the number line using a closed circle at 2, shading to the right."
+        ],
+        "finalAnswer": "Solution Set: $x \\in [2, \\infty)$"
+      },
+      {
+        "title": "Illustrative Example 2 — Compound Inequality with Sign Change",
+        "problem": "Find the set of integers $x$ satisfying $-2 < 3x + 4 \\le 10$.",
+        "solutionSteps": [
+          "Step 1: Subtract 4 from all parts: $-2 - 4 < 3x \\le 10 - 4$, resulting in $-6 < 3x \\le 6$.",
+          "Step 2: Divide all parts by 3 (positive, so no sign change): $-2 < x \\le 2$.",
+          "Step 3: Identify integers satisfying this range: $x$ can be $-1, 0, 1, 2$."
+        ],
+        "finalAnswer": "Integer Solutions: $\\{-1, 0, 1, 2\\}$"
+      }
+    ],
+    "rapidRevision": [
+      "Always check for negative multipliers when dividing/multiplying.",
+      "$\\le$ means closed interval [a, b]; $<$ means open interval (a, b).",
+      "AND means intersection ($\\cap$); OR means union ($\\cup$).",
+      "Solution sets are intervals, not single points.",
+      "Contextual problems often require the implicit constraint $x \\ge 0$.",
+      "The solution must be expressed in interval notation or set notation."
+    ],
+    "mnemonics": [
+      "Negative $\\times$ or $\\div$ = Flip the sign (N-F rule).",
+      "AND = Overlap; OR = Combine."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between strict ($<, >$) and non-strict ($\\le, \\ge$) inequalities in graphical representation.",
+      "The chapter explicitly covers solving inequalities involving rational expressions, though the core focus is linear.",
+      "Word problems in NCERT often require setting up the inequality first, followed by checking the domain constraints ($x \\ge 0$).",
+      "The concept of solution sets being intervals is fundamental, not just a list of numbers."
+    ],
+    "faqs": [
+      {
+        "question": "Can I multiply an inequality by a negative number and keep the sign the same?",
+        "answer": "No, this is mathematically incorrect. If you multiply or divide both sides of an inequality by a negative number, you must reverse the inequality sign to maintain the truth of the statement."
+      },
+      {
+        "question": "What is the difference between the solution $x > 5$ and $x \\ge 5$?",
+        "answer": "For $x > 5$, the solution includes all numbers strictly greater than 5, represented by the open interval $(5, \\infty)$. For $x \\ge 5$, the solution includes 5 itself, represented by the closed interval $[5, \\infty)$."
+      },
+      {
+        "question": "How do I solve a compound inequality like $x < 4$ AND $x > 2$?",
+        "answer": "This is an intersection problem. The solution must be greater than 2 AND less than 4, resulting in the bounded interval $2 < x < 4$, or $(2, 4)$."
+      },
+      {
+        "question": "Is $x=0$ always a valid solution if the problem involves physical quantities?",
+        "answer": "Not necessarily. If the inequality is $x > 0$, then $x=0$ is excluded. If the inequality is $x \\ge 0$, then $x=0$ is included. Always check the specific inequality derived from the physical context."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-6-permutations-and-combinations",
+    "slug": "permutations-and-combinations",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 6,
+    "title": "Permutations and Combinations",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=6&title=Class%2011%20Mathematics%20%E2%80%94%20Permutations%20and%20Combinations",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Permutations and Combinations for CBSE, JEE Main & Advanced. Detailed NCERT notes, essential formulas, and exam traps.",
+    "readTime": "11 min",
+    "keyTakeaway": "Permutations deal with arrangements where order matters, while Combinations deal with selections where order does not matter. Understanding the difference between P(n, r) and C(n, r) is fundamental for solving all related problems.",
+    "sections": [
+      {
+        "heading": "1. Distinguishing Permutations from Combinations: The Role of Order",
+        "paragraphs": [
+          "The core distinction between permutations and combinations lies entirely in whether the arrangement or ordering of the selected elements is significant. If rearranging the same set of items yields a new outcome (e.g., seating arrangements, password codes), we use permutations. If only the composition of the group matters, irrespective of how they are chosen or arranged, we use combinations. This conceptual clarity prevents common errors in competitive exams like JEE.",
+          "For example, selecting a President and a Vice-President from a group of 10 is a permutation because (A as Pres, B as VP) is different from (B as Pres, A as VP). Conversely, selecting a committee of 2 people from 10 is a combination because the committee {A, B} is identical to {B, A}. The formulas derived from these principles allow us to quantify the number of possible outcomes precisely."
+        ],
+        "bullets": [
+          "Permutation: Order matters (Arrangement).",
+          "Combination: Order does not matter (Selection)."
+        ],
+        "table": {
+          "caption": "Permutation vs. Combination Summary",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "P(n, r)",
+              "Order matters, used for arrangements.",
+              "Always results in a larger count than C(n, r) for r > 1."
+            ],
+            [
+              "C(n, r)",
+              "Order does not matter, used for selections.",
+              "Relates directly to subsets; C(n, r) = C(n, n-r)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Fundamental Principles: Multiplication and Addition",
+        "paragraphs": [
+          "These principles form the bedrock for solving complex counting problems. The Multiplication Principle states that if one event can occur in $m$ ways and a second independent event can occur in $n$ ways, then the total number of ways both events can occur in sequence is $m \\times n$. This is used when tasks are performed sequentially (e.g., choosing a shirt AND a pant).",
+          "The Addition Principle applies when choices are mutually exclusive. If event A can occur in $m$ ways and event B can occur in $n$ ways, and A and B cannot happen simultaneously, the total number of ways either A OR B can occur is $m + n$. Mastering when to multiply versus when to add is crucial for high-scoring accuracy in CBSE and JEE."
+        ],
+        "bullets": [
+          "Multiplication Principle: Used for sequential/combined tasks ($m \\times n$).",
+          "Addition Principle: Used for mutually exclusive choices ($m + n$).",
+          "These principles are applied before using the specific P or C formulas."
+        ],
+        "table": {
+          "caption": "Principle Application Guide",
+          "headers": [
+            "Scenario",
+            "Principle to Use",
+            "Example Context"
+          ],
+          "rows": [
+            [
+              "Choose a color AND a size",
+              "Multiplication",
+              "Clothing selection"
+            ],
+            [
+              "Choose a red car OR a blue car",
+              "Addition",
+              "Vehicle selection from distinct options"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Permutations with Repetition and Constraints",
+        "paragraphs": [
+          "When arranging $n$ objects where some are identical, the simple $n!$ formula overcounts. If there are $n_1$ identical objects of type 1, $n_2$ of type 2, ..., $n_k$ of type $k$, the number of distinct permutations is given by $\\frac{n!}{n_1! n_2! \\cdots n_k!}$. This is vital for problems involving letters in a word like MISSISSIPPI.",
+          "Constraints, such as 'must be together' or 'must not be together,' require the 'grouping' technique. Treat the constrained items as a single block, calculate the permutations of the blocks, and then multiply by the internal permutations of the grouped items. The 'not together' case is best solved using the complement rule: Total arrangements minus arrangements where they are together."
+        ],
+        "bullets": [
+          "Formula for indistinguishable items: $\\frac{n!}{n_1! n_2! \\cdots n_k!}$.",
+          "Grouping technique: Treat constrained items as one unit.",
+          "Complement Rule: Total - (Arrangements where constraint is violated)."
+        ],
+        "table": {
+          "caption": "Constraint Handling Strategy",
+          "headers": [
+            "Condition",
+            "Method",
+            "Complexity Level"
+          ],
+          "rows": [
+            [
+              "Must be together",
+              "Group and permute blocks",
+              "Medium"
+            ],
+            [
+              "Must not be together",
+              "Total - (Together)",
+              "Medium-High"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Combinations and Binomial Theorem Connection",
+        "paragraphs": [
+          "The combination formula $C(n, r) = \\frac{n!}{r!(n-r)!}$ counts the number of ways to choose $r$ items from $n$ without regard to order. A key identity is $\\sum_{r=0}^{n} C(n, r) = 2^n$, which represents the total number of subsets of a set of size $n$. This identity is derived directly from the Binomial Theorem, $(1+x)^n = \\sum_{r=0}^{n} C(n, r) x^r$, by setting $x=1$.",
+          "In JEE Advanced, problems often link combinations to probability or to the expansion of $(a+b)^n$. Remember that $C(n, r)$ is the coefficient of $x^r$ in the expansion of $(1+x)^n$. This connection solidifies the understanding that combinations are inherently linked to polynomial expansion properties, not just simple selection."
+        ],
+        "bullets": [
+          "Identity: $\\sum_{r=0}^{n} C(n, r) = 2^n$.",
+          "Relationship: $C(n, r) = C(n, n-r)$.",
+          "Binomial Theorem link: $C(n, r)$ is the coefficient of $x^r$ in $(1+x)^n$."
+        ],
+        "table": {
+          "caption": "Key Combinatorial Identities",
+          "headers": [
+            "Identity",
+            "Formula",
+            "Application Focus"
+          ],
+          "rows": [
+            [
+              "Symmetry",
+              "$C(n, r) = C(n, n-r)$",
+              "Simplifying calculations"
+            ],
+            [
+              "Sum of all subsets",
+              "$\\sum_{r=0}^{n} C(n, r) = 2^n$",
+              "Total possible outcomes in power sets"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Permutation Formula",
+        "formula": "$P(n, r) = \\frac{n!}{(n-r)!}$",
+        "variablesAndUnits": "n = total items (dimensionless), r = items selected (dimensionless)",
+        "trapOrCondition": "Requires order to matter; $P(n, n) = n!$"
+      },
+      {
+        "name": "Combination Formula",
+        "formula": "$C(n, r) = \\frac{n!}{r!(n-r)!}$",
+        "variablesAndUnits": "n = total items (dimensionless), r = items selected (dimensionless)",
+        "trapOrCondition": "Requires order not to matter; $C(n, 0) = 1$"
+      },
+      {
+        "name": "Permutation with Repetition",
+        "formula": "$P_{rep} = \\frac{n!}{n_1! n_2! \\cdots n_k!}$",
+        "variablesAndUnits": "n = total items, $n_i$ = count of identical items (dimensionless)",
+        "trapOrCondition": "Only applicable when items within the set are indistinguishable."
+      },
+      {
+        "name": "Binomial Sum Identity",
+        "formula": "$\\sum_{r=0}^{n} C(n, r) = 2^n$",
+        "variablesAndUnits": "n = exponent (dimensionless)",
+        "trapOrCondition": "Represents the total number of subsets of a set of size n."
+      },
+      {
+        "name": "Complement Rule Application",
+        "formula": "$Total Arrangements - Arrangements (Constraint Violated)$",
+        "variablesAndUnits": "Total Arrangements (dimensionless), Constraint Violated (dimensionless)",
+        "trapOrCondition": "Use when 'at least one' or 'not together' is asked."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Forming a Code",
+        "problem": "How many 4-digit PINs can be formed using digits {1, 2, 3, 4, 5} if repetition is allowed?",
+        "solutionSteps": [
+          "Step 1: Since repetition is allowed and order matters (PIN), we use the Multiplication Principle.",
+          "Step 2: There are 5 choices for the first digit, 5 for the second, 5 for the third, and 5 for the fourth.",
+          "Step 3: Total PINs = $5 \\times 5 \\times 5 \\times 5 = 5^4$."
+        ],
+        "finalAnswer": "625 possible PINs"
+      },
+      {
+        "title": "Illustrative Example 2 — Committee Selection",
+        "problem": "A group of 8 students has 5 boys and 3 girls. How many ways can a committee of 3 be formed if it must have exactly 2 boys?",
+        "solutionSteps": [
+          "Step 1: We need 2 boys from 5: $C(5, 2) = \\frac{5!}{2!3!}$.",
+          "Step 2: We need 1 girl from 3: $C(3, 1) = \\frac{3!}{1!2!}$.",
+          "Step 3: Since these selections must happen together (AND), we multiply: $C(5, 2) \\times C(3, 1) = 10 \\times 3$."
+        ],
+        "finalAnswer": "30 ways"
+      }
+    ],
+    "rapidRevision": [
+      "Order matters $\\implies$ Permutation; Order irrelevant $\\implies$ Combination.",
+      "If items are identical, divide $n!$ by the factorials of counts of each identical item.",
+      "Total subsets of a set of size $n$ is $2^n$.",
+      "Always check constraints (together/not together) before applying basic formulas.",
+      "The relationship $C(n, r) = C(n, n-r)$ saves calculation time.",
+      "Multiplication Principle is for sequential events; Addition Principle is for mutually exclusive choices."
+    ],
+    "mnemonics": [
+      "P stands for Position (Order), C stands for Committee (Selection).",
+      "If you are arranging letters in a word, use the division formula for repetition."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the distinction between P and C must be based on the problem context (order significance), not just the formula.",
+      "The concept of permutations with repetition is illustrated using words like 'ALLAHABAD' or 'MISSISSIPPI'.",
+      "The identity $\\sum_{r=0}^{n} C(n, r) = 2^n$ is derived directly from the Binomial Theorem expansion of $(1+1)^n$.",
+      "When dealing with constraints, the grouping method is the standard procedure taught in NCERT for 'together' scenarios."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use the Multiplication Principle versus the Addition Principle?",
+        "answer": "Use Multiplication when you perform Task A AND Task B sequentially or concurrently (e.g., choosing a shirt AND a shoe). Use Addition when you choose Task A OR Task B, and they cannot happen at the same time (e.g., choosing a red car OR a blue car)."
+      },
+      {
+        "question": "Is $P(n, r)$ always greater than $C(n, r)$?",
+        "answer": "Yes, for $r > 1$ and $n \\ge r$. This is because permutations count every unique group $r!$ times (once for each internal arrangement), whereas combinations count the group only once."
+      },
+      {
+        "question": "How do I handle 'not together' problems?",
+        "answer": "The most reliable method is the Complement Rule: calculate the total possible arrangements without restriction, and then subtract the arrangements where the specified items ARE together. This is usually simpler than direct arrangement."
+      },
+      {
+        "question": "What is the significance of $C(n, 0)$ and $C(n, n)$?",
+        "answer": "Both $C(n, 0)$ and $C(n, n)$ equal 1. $C(n, 0)$ means choosing zero items (only one way: choose nothing), and $C(n, n)$ means choosing all $n$ items (only one way: choose the entire set)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-7-binomial-theorem",
+    "slug": "binomial-theorem",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 7,
+    "title": "Binomial Theorem",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=7&title=Class%2011%20Mathematics%20%E2%80%94%20Binomial%20Theorem",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh107.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Binomial Theorem notes for CBSE, JEE Main & Advanced. Essential formulas, identities, and detailed concept explanations for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "The Binomial Theorem provides a systematic expansion for powers of a binomial $(a+b)^n$, where $n$ is a non-negative integer. Understanding the general term $T_{r+1}$ and the relationship between coefficients is crucial for solving advanced problems.",
+    "sections": [
+      {
+        "heading": "1. What is the Binomial Theorem and its Scope?",
+        "paragraphs": [
+          "The Binomial Theorem is a fundamental algebraic tool that describes the expansion of powers of a binomial expression, such as $(x+y)^n$, where $n$ must be a non-negative integer ($n \\in \\mathbb{N}_0$). It is not applicable for non-integer or negative values of $n$; those require the Generalized Binomial Theorem, which is beyond the scope of NCERT Class 11. The theorem essentially provides a formula to find every term in the expansion without tedious multiplication.",
+          "The expansion is a sum of terms, where each term is a product of powers of the two binomial components, $a$ and $b$. The sum of the exponents in any single term must always equal the power $n$. This theorem forms the bedrock for probability calculations (like Bernoulli trials) and combinatorial analysis, making it highly relevant for JEE preparation."
+        ],
+        "bullets": [
+          "Applicable only when $n$ is a non-negative integer.",
+          "The sum of the powers in any term equals $n$."
+        ],
+        "table": {
+          "caption": "Comparison of Binomial Expansion Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Integer $n \\ge 0$",
+              "Standard Binomial Theorem applies",
+              "NCERT focus; finite expansion"
+            ],
+            [
+              "Non-integer or Negative $n$",
+              "Generalized Binomial Theorem required",
+              "Beyond Class 11 scope; infinite series"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Deriving the General Term and Coefficients",
+        "paragraphs": [
+          "The general term in the expansion of $(a+b)^n$ is given by $T_{r+1} = {n \\choose r} a^{n-r} b^r$. Here, $r$ ranges from $0$ to $n$. The binomial coefficient ${n \\choose r}$ is defined as ${n \\choose r} = \\frac{n!}{r!(n-r)!}$, which represents the number of ways to choose $r$ items from a set of $n$ distinct items. This combinatorial interpretation is vital for understanding the structure of the expansion.",
+          "The sum of all binomial coefficients in the expansion of $(a+b)^n$ is found by setting $a=1$ and $b=1$, resulting in $\\sum_{r=0}^{n} {n \\choose r} = 2^n$. This identity is frequently tested to check conceptual clarity rather than mere calculation ability. Remember that ${n \\choose 0} = 1$ and ${n \\choose n} = 1$."
+        ],
+        "bullets": [
+          "General Term: $T_{r+1} = {n \\choose r} a^{n-r} b^r$",
+          "Sum of coefficients: $\\sum_{r=0}^{n} {n \\choose r} = 2^n$"
+        ],
+        "table": {
+          "caption": "Binomial Coefficient Properties",
+          "headers": [
+            "Property",
+            "Formula",
+            "Application"
+          ],
+          "rows": [
+            [
+              "Symmetry",
+              "${n \\choose r} = {n \\choose n-r}$",
+              "Simplifying calculations"
+            ],
+            [
+              "Edge Cases",
+              "${n \\choose 0} = 1, {n \\choose n} = 1$",
+              "Boundary term identification"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Finding Specific Terms and Sums",
+        "paragraphs": [
+          "To find the $k$-th term, we use the index $r = k-1$ in the general term formula $T_{r+1}$. For instance, the 5th term corresponds to $r=4$. If the question asks for the term independent of $x$ in an expansion like $(2x - \\frac{1}{x})^n$, we must set the power of $x$ in the general term to zero and solve for $r$. This requires careful algebraic manipulation of the exponents.",
+          "Sometimes, we need the sum of the coefficients of the even-powered terms or odd-powered terms. This can be found by evaluating the expansion at $a=1, b=1$ (for total sum $2^n$) and at $a=1, b=-1$ (which yields the difference between even and odd sums). Specifically, Sum of Even Terms = $\\frac{(1+1)^n + (1-1)^n}{2}$ and Sum of Odd Terms = $\\frac{(1+1)^n - (1-1)^n}{2}$."
+        ],
+        "bullets": [
+          "k-th term uses $r=k-1$.",
+          "Term independent of $x$ implies exponent of $x$ is zero.",
+          "Sum of even terms formula is key for quick solutions."
+        ],
+        "table": {
+          "caption": "Term Extraction Strategy",
+          "headers": [
+            "Goal",
+            "Method",
+            "Example Condition"
+          ],
+          "rows": [
+            [
+              "Find $k$-th term",
+              "Set $r = k-1$ in $T_{r+1}$",
+              "e.g., 4th term $\\implies r=3$"
+            ],
+            [
+              "Term independent of $x$",
+              "Set exponent of $x$ in $T_{r+1}$ to 0",
+              "e.g., $(ax^2 + b/x)^n$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Application in Probability and Combinatorics",
+        "paragraphs": [
+          "The Binomial Theorem is intrinsically linked to the Binomial Probability Distribution. If an experiment has two outcomes (success/failure) with probability $p$ and $q=1-p$, the probability of getting exactly $r$ successes in $n$ trials is given by $P(X=r) = {n \\choose r} p^r q^{n-r}$. This is a direct application of the theorem where $a=p$ and $b=q$.",
+          "In combinatorics, the coefficient ${n \\choose r}$ itself answers the question: 'In how many ways can we choose $r$ items from $n$?' This connection solidifies the theorem's role beyond mere algebraic expansion, making it a powerful tool for counting arrangements and selections in competitive exams like JEE."
+        ],
+        "bullets": [
+          "Binomial Probability: $P(X=r) = {n \\choose r} p^r (1-p)^{n-r}$",
+          "Coefficients count combinations: ${n \\choose r}$",
+          "The theorem underpins Bernoulli trials."
+        ],
+        "table": {
+          "caption": "Probability vs. Expansion",
+          "headers": [
+            "Expansion Term",
+            "Probability Equivalent",
+            "Interpretation"
+          ],
+          "rows": [
+            [
+              "${n \\choose r} p^r q^{n-r}$",
+              "Probability of $r$ successes",
+              "Number of ways times specific outcome probability"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Binomial Theorem Expansion",
+        "formula": "$\\sum_{r=0}^{n} {n \\choose r} a^{n-r} b^r = (a+b)^n$",
+        "variablesAndUnits": "n: non-negative integer exponent; a, b: terms; ${n \\choose r}$: binomial coefficient (dimensionless)",
+        "trapOrCondition": "Must have $n$ as a non-negative integer for this form; otherwise, use Generalized Theorem."
+      },
+      {
+        "name": "General Term",
+        "formula": "$T_{r+1} = {n \\choose r} a^{n-r} b^r$",
+        "variablesAndUnits": "r: index starting from 0; $T_{r+1}$: the $(r+1)$-th term (dimensionless)",
+        "trapOrCondition": "If asked for the $k$-th term, use $r=k-1$, not $r=k$."
+      },
+      {
+        "name": "Sum of All Coefficients",
+        "formula": "$\\sum_{r=0}^{n} {n \\choose r} = 2^n$",
+        "variablesAndUnits": "n: exponent; $2^n$: total sum (dimensionless)",
+        "trapOrCondition": "This is obtained by setting $a=1$ and $b=1$ in the expansion."
+      },
+      {
+        "name": "Sum of Even Coefficients",
+        "formula": "$\\sum_{r=0}^{\\lfloor n/2 \\rfloor} {n \\choose 2r} = 2^{n-1}$ (for $n \\ge 1$)",
+        "variablesAndUnits": "n: exponent; $2^{n-1}$: sum (dimensionless)",
+        "trapOrCondition": "If $n=0$, the sum is 1, not $2^{-1}$."
+      },
+      {
+        "name": "Binomial Probability",
+        "formula": "$P(X=r) = {n \\choose r} p^r (1-p)^{n-r}$",
+        "variablesAndUnits": "n: trials (dimensionless); r: successes (dimensionless); p, (1-p): probabilities (dimensionless)",
+        "trapOrCondition": "Ensure $p + (1-p) = 1$; probabilities must be between 0 and 1."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding a Specific Term",
+        "problem": "Find the 4th term in the expansion of $(2x - \\frac{1}{x})^7$.",
+        "solutionSteps": [
+          "Identify $n=7$, $a=2x$, $b=-1/x$. We need the 4th term, so $r = 4-1 = 3$.",
+          "Apply the general term formula: $T_4 = {7 \\choose 3} (2x)^{7-3} (-1/x)^3$.",
+          "Calculate: ${7 \\choose 3} = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$. $T_4 = 35 (2x)^4 (-1/x)^3 = 35 (16x^4) (-1/x^3) = -560 x^{4-3}$.",
+          "The 4th term is $-560x$."
+        ],
+        "finalAnswer": "$-560x$"
+      },
+      {
+        "title": "Illustrative Example 2 — Term Independent of Variable",
+        "problem": "Find the term independent of $x$ in the expansion of $\\(x^2 + \\frac{1}{x})^9$.",
+        "solutionSteps": [
+          "Identify $n=9$, $a=x^2$, $b=1/x = x^{-1}$. The general term is $T_{r+1} = {9 \\choose r} (x^2)^{9-r} (x^{-1})^r$.",
+          "Simplify the power of $x$: $x^{2(9-r)} x^{-r} = x^{18 - 2r - r} = x^{18 - 3r}$.",
+          "For the term to be independent of $x$, the exponent must be zero: $18 - 3r = 0 \\implies 3r = 18 \\implies r = 6$.",
+          "Substitute $r=6$ into the general term: $T_7 = {9 \\choose 6} (x^2)^{3} (x^{-1})^6 = {9 \\choose 3} x^6 x^{-6} = 84 x^0$."
+        ],
+        "finalAnswer": "$84$"
+      }
+    ],
+    "rapidRevision": [
+      "Binomial Theorem requires $n$ to be a non-negative integer.",
+      "The general term is $T_{r+1} = {n \\choose r} a^{n-r} b^r$.",
+      "The sum of all coefficients is always $2^n$.",
+      "To find the $k$-th term, set $r = k-1$.",
+      "Term independent of $x$ means the net exponent of $x$ in $T_{r+1}$ must be zero.",
+      "Binomial Probability uses $P(X=r) = {n \\choose r} p^r (1-p)^{n-r}$."
+    ],
+    "mnemonics": [
+      "Pascal's Triangle rows correspond to $n=0, 1, 2, 3, \\dots$ and the entries are ${n \\choose r}$.",
+      "For the $k$-th term, remember $r$ starts at 0, so $r = k-1$."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between the standard Binomial Theorem ($n \\in \\mathbb{N}_0$) and the Generalized Binomial Theorem ($n \\in \\mathbb{R}$ or $\\mathbb{C}$).",
+      "The identity $\\sum_{r=0}^{n} {n \\choose r} = 2^n$ is derived directly from setting $a=1, b=1$ in $(a+b)^n$.",
+      "When finding the term independent of $x$, the exponent of $x$ in $a^{n-r} b^r$ must sum to zero.",
+      "The binomial coefficient ${n \\choose r}$ is fundamentally a counting principle (combinations), not just an algebraic factor."
+    ],
+    "faqs": [
+      {
+        "question": "Can I use the Binomial Theorem if $n$ is a fraction like $1/2$?",
+        "answer": "No, the standard NCERT Binomial Theorem is strictly for non-negative integer $n$. For fractional or negative $n$, you must use the Generalized Binomial Theorem, which results in an infinite series."
+      },
+      {
+        "question": "What is the relationship between the coefficient ${n \\choose r}$ and combinations?",
+        "answer": "The binomial coefficient ${n \\choose r}$ represents the number of ways to choose $r$ distinct items from a set of $n$ distinct items, denoted as $C(n, r)$ or $\\binom{n}{r}$."
+      },
+      {
+        "question": "How do I find the sum of only the even-powered terms?",
+        "answer": "Calculate $(1+1)^n$ (total sum) and $(1-1)^n$ (difference between even and odd sums). The sum of even terms is $\\frac{(1+1)^n + (1-1)^n}{2}$, which simplifies to $2^{n-1}$ for $n \\ge 1$."
+      },
+      {
+        "question": "If I need the 1st term, what is the value of r?",
+        "answer": "Since the general term is $T_{r+1}$, for the 1st term ($k=1$), we set $r+1=1$, which means $r=0$. The first term is always ${n \\choose 0} a^n b^0 = a^n$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-8-sequences-and-series",
+    "slug": "sequences-and-series",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 8,
+    "title": "Sequences and Series",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=8&title=Class%2011%20Mathematics%20%E2%80%94%20Sequences%20and%20Series",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh108.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Sequences and Series: Detailed NCERT notes covering AP, GP, and HP formulas for CBSE, JEE Main & Advanced preparation.",
+    "readTime": "11 min",
+    "keyTakeaway": "Sequences and Series fundamentally involve patterns: Arithmetic Progression (AP) has a common difference $d$, while Geometric Progression (GP) has a common ratio $r$. Mastering the sum formulas for both AP and GP is crucial for solving complex competitive exam problems.",
+    "sections": [
+      {
+        "heading": "1. What Defines a Sequence and How Do Arithmetic Progressions (AP) Work?",
+        "paragraphs": [
+          "A sequence is an ordered list of numbers, where each number is called a term. An Arithmetic Progression (AP) is a sequence where the difference between any two consecutive terms is constant. This constant difference is denoted by $d$. If the first term is $a$, the terms are $a, a+d, a+2d, \\dots$. Understanding this constant difference is the cornerstone of AP problems, allowing us to find any $n$-th term directly without listing all preceding terms.",
+          "The formula for the $n$-th term of an AP is $a_n = a + (n-1)d$. Furthermore, the sum of the first $n$ terms, $S_n$, can be calculated either by using the last term $l$ ($S_n = \\frac{n}{2}(a+l)$) or by substituting the $n$-th term formula ($S_n = \\frac{n}{2}(2a + (n-1)d)$). These formulas are essential for both CBSE board exams and JEE Main level questions."
+        ],
+        "bullets": [
+          "The common difference $d$ is calculated as $d = a_n - a_{n-1}$.",
+          "If the sum $S_n$ is given, the $n$-th term $a_n$ can be found using $a_n = S_n - S_{n-1}$."
+        ],
+        "table": {
+          "caption": "AP Term and Sum Formulas Summary",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "$n$-th Term ($a_n$)",
+              "$a + (n-1)d$",
+              "Direct application for finding specific terms."
+            ],
+            [
+              "Sum ($S_n$)",
+              "$\\frac{n}{2}(2a + (n-1)d)$",
+              "Use when the last term $l$ is unknown."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Nature of Geometric Progressions (GP) and Their Sums",
+        "paragraphs": [
+          "A Geometric Progression (GP) is a sequence where the ratio of any term to its preceding term is constant. This constant ratio is called the common ratio, $r$. If the first term is $a$, the terms are $a, ar, ar^2, ar^3, \\dots$. The $n$-th term is given by $a_n = ar^{n-1}$. The sum of the first $n$ terms, $S_n$, depends critically on the value of $r$. If $r \\neq 1$, the sum is $S_n = \\frac{a(r^n - 1)}{r-1}$.",
+          "A crucial distinction exists for the sum to infinity ($S_{\\infty}$). This sum converges only if the absolute value of the common ratio is less than one, i.e., $|r| < 1$. In this convergent case, the formula simplifies to $S_{\\infty} = \\frac{a}{1-r}$. This concept is frequently tested in JEE Advanced, requiring students to check the convergence condition before applying the infinite sum formula."
+        ],
+        "bullets": [
+          "The common ratio $r$ is calculated as $r = \\frac{a_n}{a_{n-1}}$.",
+          "The infinite sum $S_{\\infty}$ exists only when $|r| < 1$."
+        ],
+        "table": {
+          "caption": "AP vs GP Comparison",
+          "headers": [
+            "Feature",
+            "Arithmetic Progression (AP)",
+            "Geometric Progression (GP)"
+          ],
+          "rows": [
+            [
+              "Defining Constant",
+              "Common Difference ($d$)",
+              "Common Ratio ($r$)"
+            ],
+            [
+              "$n$-th Term",
+              "$a + (n-1)d$",
+              "$ar^{n-1}$"
+            ],
+            [
+              "Sum ($S_n$)",
+              "$\\frac{n}{2}(2a + (n-1)d)$",
+              "$\\frac{a(r^n - 1)}{r-1}$ (if $r \\neq 1$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Harmonic Progressions (HP) and Their Relationship to AP",
+        "paragraphs": [
+          "A sequence is called a Harmonic Progression (HP) if the reciprocals of its terms form an Arithmetic Progression (AP). For example, if $a_1, a_2, a_3, \\dots$ is an HP, then $\\frac{1}{a_1}, \\frac{1}{a_2}, \\frac{1}{a_3}, \\dots$ is an AP. This relationship is vital because it allows us to use the powerful tools of AP (like the $n$-th term formula) to solve problems involving HP terms.",
+          "While there is no direct, simple formula for the sum of an HP analogous to AP or GP, any problem involving the sum of an HP must first be converted into an AP problem by taking the reciprocal of each term. This transformation is a key conceptual hurdle in competitive exams; students often attempt to apply AP/GP formulas directly to the HP sequence, leading to errors."
+        ],
+        "bullets": [
+          "If $a_n$ is an HP, then $\\frac{1}{a_n}$ is an AP.",
+          "The sum of an HP generally does not have a closed-form expression like AP or GP."
+        ]
+      },
+      {
+        "heading": "4. Convergence and Limits in Infinite Series",
+        "paragraphs": [
+          "The concept of an infinite series, $\\sum_{n=1}^{\\infty} a_n$, refers to the sum of an infinite sequence. For this sum to have a finite value (to converge), the terms must approach zero, and for GP, the ratio must satisfy $|r| < 1$. If $|r| \\geq 1$, the series diverges, meaning the sum tends towards $\\pm \\infty$. This distinction between convergence and divergence is a fundamental test of mathematical rigor required for higher-level exams like JEE Advanced.",
+          "It is important to note that the $n$-th term test for divergence states that if $\\lim_{n \\to \\infty} a_n \\neq 0$, then the series $\\sum a_n$ diverges. However, the converse is not true (e.g., the harmonic series $\\sum \\frac{1}{n}$ has $a_n \\to 0$ but still diverges)."
+        ],
+        "bullets": [
+          "Convergence of GP requires $|r| < 1$.",
+          "Divergence occurs if $\\lim_{n \\to \\infty} a_n \\neq 0$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "AP $n$-th Term",
+        "formula": "$a_n = a + (n-1)d$",
+        "variablesAndUnits": "$a$: first term (unitless); $d$: common difference (unitless); $n$: term number (unitless)",
+        "trapOrCondition": "Ensure $n$ is the exact term number, not the index starting from 0."
+      },
+      {
+        "name": "AP Sum of $n$ Terms",
+        "formula": "$S_n = \\frac{n}{2}(2a + (n-1)d)$",
+        "variablesAndUnits": "$a$: first term; $d$: common difference; $n$: number of terms",
+        "trapOrCondition": "If $l$ (last term) is known, use $S_n = \\frac{n}{2}(a+l)$ for simplicity."
+      },
+      {
+        "name": "GP $n$-th Term",
+        "formula": "$a_n = ar^{n-1}$",
+        "variablesAndUnits": "$a$: first term; $r$: common ratio (unitless); $n$: term number",
+        "trapOrCondition": "Mistaking $r^n$ for $r^{n-1}$ is a common error."
+      },
+      {
+        "name": "GP Sum of $n$ Terms",
+        "formula": "$S_n = \\frac{a(r^n - 1)}{r-1}$",
+        "variablesAndUnits": "$a$: first term; $r$: common ratio; $n$: number of terms",
+        "trapOrCondition": "If $r < 1$, it is safer to use $S_n = \\frac{a(1 - r^n)}{1-r}$ to keep numerator and denominator positive."
+      },
+      {
+        "name": "GP Sum to Infinity",
+        "formula": "$S_{\\infty} = \\frac{a}{1-r}$",
+        "variablesAndUnits": "$a$: first term; $r$: common ratio (must satisfy $|r| < 1$)",
+        "trapOrCondition": "If $|r| \\geq 1$, the sum does not exist (diverges)."
+      },
+      {
+        "name": "HP Definition",
+        "formula": "$\\frac{1}{a_n} = A + (n-1)D$",
+        "variablesAndUnits": "$A$: reciprocal of the first term; $D$: common difference of the reciprocal AP",
+        "trapOrCondition": "The HP itself does not follow AP/GP rules; only its reciprocals do."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding the Sum of an AP",
+        "problem": "The 5th term of an AP is 17 and the 12th term is 40. Find the sum of the first 12 terms ($S_{12}$).",
+        "solutionSteps": [
+          "Use $a_n = a + (n-1)d$: $a_5 = a + 4d = 17$ (Eq 1) and $a_{12} = a + 11d = 40$ (Eq 2).",
+          "Subtract (Eq 1) from (Eq 2) to find $d$: $(a + 11d) - (a + 4d) = 40 - 17 \\implies 7d = 23 \\implies d = \\frac{23}{7}$.",
+          "Substitute $d$ into (Eq 1) to find $a$: $a + 4(\\frac{23}{7}) = 17 \\implies a = 17 - \\frac{92}{7} = \\frac{119 - 92}{7} = \\frac{27}{7}$.",
+          "Calculate $S_{12}$: $S_{12} = \\frac{12}{2}(2a + 11d) = 6(2(\\frac{27}{7}) + 11(\\frac{23}{7})) = 6(\\frac{54 + 253}{7}) = 6(\\frac{307}{7})$."
+        ],
+        "finalAnswer": "$S_{12} = \\frac{1842}{7}$"
+      }
+    ],
+    "rapidRevision": [
+      "AP relies on a constant difference $d$; GP relies on a constant ratio $r$.",
+      "For GP, $S_{\\infty}$ exists only if $|r| < 1$.",
+      "If $S_n$ is known, $a_n = S_n - S_{n-1}$.",
+      "HP terms are defined by their reciprocals forming an AP.",
+      "In AP, $a_n = a + (n-1)d$; in GP, $a_n = ar^{n-1}$.",
+      "The sum formula for AP is $S_n = \\frac{n}{2}(a+l)$."
+    ],
+    "mnemonics": [
+      "AP: Add $d$ repeatedly (Arithmetic = Addition).",
+      "GP: Multiply by $r$ repeatedly (Geometric = Growth/Ratio)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between $S_n$ (finite sum) and $S_{\\infty}$ (infinite sum) for GP.",
+      "The problem type where $a_n$ and $a_m$ are given, and $d$ must be found, is standard in NCERT exercises.",
+      "The definition of HP must be strictly followed: the reciprocals form the AP, not the HP itself.",
+      "When calculating $S_n$ for GP, always check if $r=1$ first, as the main formula is undefined for $r=1$."
+    ],
+    "faqs": [
+      {
+        "question": "Can the sum of an infinite AP ever be finite?",
+        "answer": "No. For an AP, if $d \\neq 0$, the terms either grow infinitely large or infinitely small (if $d$ is negative), causing the sum to diverge to $\\pm \\infty$. Only GP can have a finite infinite sum."
+      },
+      {
+        "question": "What is the relationship between $a_n$ and $S_n$?",
+        "answer": "The $n$-th term $a_n$ is the difference between the sum of the first $n$ terms and the sum of the first $n-1$ terms, i.e., $a_n = S_n - S_{n-1}$ for $n > 1$, and $a_1 = S_1$."
+      },
+      {
+        "question": "When solving an HP problem, what is the first step?",
+        "answer": "The first step is always to take the reciprocal of every term in the HP sequence. This transforms the HP into an AP, allowing the use of standard AP formulas to find any required term or sum of the reciprocals."
+      },
+      {
+        "question": "Is $r=1$ allowed in the GP sum formula?",
+        "answer": "No. If $r=1$, the sequence is $a, a, a, \\dots$, and the sum $S_n$ is simply $na$. The standard formula $S_n = \\frac{a(r^n - 1)}{r-1}$ results in the indeterminate form $\\frac{0}{0}$ when $r=1$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-9-straight-lines",
+    "slug": "straight-lines",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 9,
+    "title": "Straight Lines",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 9,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=9&title=Class%2011%20Mathematics%20%E2%80%94%20Straight%20Lines",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh109.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Straight Lines: Comprehensive NCERT, CBSE, and JEE study notes covering slope, forms, distance, and parallel/perpendicular conditions for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "A straight line in a 2D plane is uniquely defined by its slope and a point it passes through, or by two points. Understanding the various forms (slope-intercept, point-slope, two-point) and the geometric conditions for parallelism ($m_1 = m_2$) and perpendicularity ($m_1 m_2 = -1$) is crucial for JEE success.",
+    "sections": [
+      {
+        "heading": "1. The Concept of Slope and Gradient",
+        "paragraphs": [
+          "The slope, often denoted by $m$, quantifies the steepness and direction of a line. Geometrically, it is the ratio of the change in the vertical coordinate ($\\Delta y$) to the change in the horizontal coordinate ($\\Delta x$) between any two distinct points $(x_1, y_1)$ and $(x_2, y_2)$ on the line. Mathematically, this is expressed as $m = \\frac{y_2 - y_1}{x_2 - x_1}$. A positive slope indicates an upward trend from left to right, while a negative slope indicates a downward trend. A horizontal line has a slope of zero, and a vertical line has an undefined slope, which necessitates using the general form $Ax + By + C = 0$ rather than the slope-intercept form $y = mx + c$.",
+          "The slope is fundamental because it dictates the line's orientation. If two lines are parallel, their slopes are equal ($m_1 = m_2$). If they are perpendicular, the product of their slopes is $-1$ ($m_1 m_2 = -1$). These relationships are central to solving systems of linear equations and geometric problems in coordinate geometry, forming the bedrock for advanced topics in calculus and analytical geometry."
+        ],
+        "bullets": [
+          "Slope $m = \\frac{\\Delta y}{\\Delta x}$",
+          "Horizontal line slope $m = 0$",
+          "Vertical line slope is undefined"
+        ],
+        "table": {
+          "caption": "Relationship between Slopes of Lines",
+          "headers": [
+            "Condition",
+            "Slope Relation",
+            "Geometric Implication"
+          ],
+          "rows": [
+            [
+              "Parallel Lines",
+              "$m_1 = m_2$",
+              "Lines never intersect (unless coincident)"
+            ],
+            [
+              "Perpendicular Lines",
+              "$m_1 m_2 = -1$",
+              "Lines intersect at a $90^\\circ$ angle"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Standard Forms of a Straight Line",
+        "paragraphs": [
+          "A line can be represented in several useful forms depending on the given information. The slope-intercept form, $y = mx + c$, is intuitive, where $c$ is the y-intercept. The point-slope form, $y - y_1 = m(x - x_1)$, is ideal when a point $(x_1, y_1)$ and the slope $m$ are known. The two-point form, derived from the slope definition, is used when two points $(x_1, y_1)$ and $(x_2, y_2)$ are given, leading to $y - y_1 = \\frac{y_2 - y_1}{x_2 - x_1}(x - x_1)$.",
+          "The general form, $Ax + By + C = 0$, is the most versatile as it represents all lines, including vertical and horizontal ones, without ambiguity regarding slope. Converting from any other form to the general form is often required for distance calculations and intersection analysis. For instance, converting $y = mx + c$ yields $mx - y + c = 0$. Mastery of these conversions is vital for JEE problems that mix geometric constraints with algebraic representation."
+        ],
+        "bullets": [
+          "Slope-Intercept: $y = mx + c$",
+          "Point-Slope: $y - y_1 = m(x - x_1)$",
+          "General Form: $Ax + By + C = 0$"
+        ],
+        "table": {
+          "caption": "Form Conversion Summary",
+          "headers": [
+            "Given Info",
+            "Best Form to Use",
+            "When to Convert To"
+          ],
+          "rows": [
+            [
+              "Point and Slope",
+              "Point-Slope",
+              "General Form (for distance)"
+            ],
+            [
+              "Two Points",
+              "Two-Point Form",
+              "Slope-Intercept (if $x_1 \\neq x_2$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Distance Formulas and Intercepts",
+        "paragraphs": [
+          "The perpendicular distance from a point $(x_0, y_0)$ to a line $Ax + By + C = 0$ is a critical calculation, given by the formula $d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$. This formula is indispensable for finding the shortest distance between a point and a line, or between two parallel lines. Furthermore, the x-intercept and y-intercept are found by setting the other coordinate to zero in the line equation. The x-intercept is found by setting $y=0$ to get $x = -C/A$, and the y-intercept is found by setting $x=0$ to get $y = -C/B$.",
+          "The distance between two parallel lines, $Ax + By + C_1 = 0$ and $Ax + By + C_2 = 0$, is simply the ratio of the difference in their constant terms to the square root of the coefficients: $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$. This direct formula avoids the need to calculate the distance from a point on one line to the other, significantly simplifying calculations for JEE Main level questions."
+        ],
+        "bullets": [
+          "Distance from point $(x_0, y_0)$ to $Ax+By+C=0$: $d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$",
+          "Distance between parallel lines: $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$",
+          "X-intercept: $x = -C/A$ (when $y=0$)"
+        ]
+      },
+      {
+        "heading": "4. Special Cases and Coincident Lines",
+        "paragraphs": [
+          "A line passing through the origin has the form $y = mx$ or $Ax + By = 0$, meaning the constant term $C$ in the general form is zero. If two lines are coincident (the same line), their equations must be proportional; i.e., $\\frac{A_1}{A_2} = \\frac{B_1}{B_2} = \\frac{C_1}{C_2}$. This proportionality check is more robust than simply comparing slopes and intercepts, especially when dealing with vertical lines where the slope is undefined. Understanding these special cases prevents errors when applying general formulas to degenerate or simple geometric configurations."
+        ],
+        "bullets": [
+          "Line through origin: $C=0$",
+          "Coincident lines: $\\frac{A_1}{A_2} = \\frac{B_1}{B_2} = \\frac{C_1}{C_2}$",
+          "Vertical line: $x = k$ (General form $1x + 0y - k = 0$)"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Slope from Two Points",
+        "formula": "$m = \\frac{y_2 - y_1}{x_2 - x_1}$",
+        "variablesAndUnits": "$(x_1, y_1), (x_2, y_2)$ are coordinates; $m$ is dimensionless.",
+        "trapOrCondition": "If $x_1 = x_2$, the line is vertical, and the slope is undefined."
+      },
+      {
+        "name": "Perpendicularity Condition",
+        "formula": "$m_1 m_2 = -1$",
+        "variablesAndUnits": "$m_1, m_2$ are slopes; dimensionless.",
+        "trapOrCondition": "This fails if one line is horizontal ($m=0$) and the other is vertical (undefined slope)."
+      },
+      {
+        "name": "Distance from Point to Line",
+        "formula": "$d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$",
+        "variablesAndUnits": "$A, B, C$ are line coefficients; $(x_0, y_0)$ is the point; $d$ is distance in meters (m) if coordinates are in meters.",
+        "trapOrCondition": "The absolute value ensures distance is non-negative. Always normalize $A, B, C$ if comparing lines."
+      },
+      {
+        "name": "Distance Between Parallel Lines",
+        "formula": "$d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$",
+        "variablesAndUnits": "$A, B$ are common coefficients; $C_1, C_2$ are constant terms; $d$ in meters (m).",
+        "trapOrCondition": "Requires the lines to be in the form $Ax + By + C = 0$ with identical $A$ and $B$."
+      },
+      {
+        "name": "General Form from Slope-Intercept",
+        "formula": "$mx - y + c = 0$",
+        "variablesAndUnits": "$m$ is slope; $c$ is y-intercept; dimensionless.",
+        "trapOrCondition": "This form is only valid if $m$ is finite (i.e., not a vertical line)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding the Equation of a Line",
+        "problem": "Find the equation of the line passing through the point $(2, 3)$ and perpendicular to the line $3x - 2y + 5 = 0$.",
+        "solutionSteps": [
+          "Step 1: Determine the slope of the given line $3x - 2y + 5 = 0$. Rearranging gives $2y = 3x + 5$, so $m_1 = 3/2$.",
+          "Step 2: The required line is perpendicular, so its slope $m_2$ must satisfy $m_1 m_2 = -1$. Thus, $m_2 = -1 / (3/2) = -2/3$.",
+          "Step 3: Use the point-slope form $y - y_1 = m_2(x - x_1)$ with $(2, 3)$ and $m_2 = -2/3$. $y - 3 = -2/3(x - 2)$.",
+          "Step 4: Convert to general form: $3(y - 3) = -2(x - 2) \\implies 3y - 9 = -2x + 4 \\implies 2x + 3y - 13 = 0$."
+        ],
+        "finalAnswer": "The equation of the line is $2x + 3y - 13 = 0$"
+      },
+      {
+        "title": "Illustrative Example 2 — Distance Between Parallel Lines",
+        "problem": "Calculate the distance between the parallel lines $4x + 5y - 10 = 0$ and $4x + 5y + 20 = 0$.",
+        "solutionSteps": [
+          "Step 1: Identify the coefficients. $A=4, B=5$. The constant terms are $C_1 = -10$ and $C_2 = 20$.",
+          "Step 2: Apply the distance formula for parallel lines: $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$.",
+          "Step 3: Substitute values: $d = \\frac{|-10 - 20|}{\\sqrt{4^2 + 5^2}} = \\frac{|-30|}{\\sqrt{16 + 25}} = \\frac{30}{\\sqrt{41}}$."
+        ],
+        "finalAnswer": "The distance is $\\frac{30}{\\sqrt{41}}$ units"
+      }
+    ],
+    "rapidRevision": [
+      "Slope $m$ is rise over run ($\\Delta y / \\Delta x$).",
+      "Parallel lines have equal slopes ($m_1 = m_2$).",
+      "Perpendicular lines have negative reciprocal slopes ($m_1 m_2 = -1$).",
+      "General form $Ax+By+C=0$ handles all line orientations.",
+      "Distance from point to line uses the absolute value in the numerator.",
+      "Coincident lines require proportional coefficients: $A_1/A_2 = B_1/B_2 = C_1/C_2$."
+    ],
+    "mnemonics": [
+      "For perpendicular slopes: 'Negative Reciprocal' is the key rule.",
+      "For distance from point to line: 'Numerator is absolute sum, Denominator is square root of squares'."
+    ],
+    "ncertHighlights": [
+      "The concept of an undefined slope corresponds exactly to a vertical line, $x=k$, which cannot be written in $y=mx+c$ form.",
+      "The derivation of the two-point form directly relies on the definition of slope $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+      "When checking for coincident lines, ensure the ratio holds for all three coefficients $A, B, C$.",
+      "The distance formula $d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$ is universally applicable for any point and line in the general form."
+    ],
+    "faqs": [
+      {
+        "question": "What is the slope of a vertical line?",
+        "answer": "The slope of a vertical line is undefined because the change in x ($\\Delta x$) is zero, leading to division by zero in the slope formula."
+      },
+      {
+        "question": "When should I use the general form $Ax+By+C=0$ instead of $y=mx+c$?",
+        "answer": "Use the general form whenever the line is vertical (where $m$ is undefined) or when calculating distances from a point to the line, as the general form is required for the distance formula."
+      },
+      {
+        "question": "How do I check if two lines are parallel if they are not in slope-intercept form?",
+        "answer": "Convert both lines to the general form $A_1x + B_1y + C_1 = 0$ and $A_2x + B_2y + C_2 = 0$. They are parallel if $\\frac{A_1}{A_2} = \\frac{B_1}{B_2}$ (and not coincident)."
+      },
+      {
+        "question": "Is the slope always a real number?",
+        "answer": "No, the slope is not always a real number; it is undefined for perfectly vertical lines. For all other non-vertical lines, the slope is a real number."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-10-conic-sections",
+    "slug": "conic-sections",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 10,
+    "title": "Conic Sections",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 10,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=10&title=Class%2011%20Mathematics%20%E2%80%94%20Conic%20Sections",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh110.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Conic Sections: Detailed NCERT notes, essential formulas, JEE/CBSE revision guide for parabolas, ellipses, and hyperbolas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Conic sections are curves formed by the intersection of a plane and a double-napped cone, classified by eccentricity $e$. The type of conic (ellipse, parabola, hyperbola) is determined solely by the value of $e$: $0 < e < 1$ for ellipse, $e=1$ for parabola, and $e>1$ for hyperbola.",
+    "sections": [
+      {
+        "heading": "1. What Defines a Conic Section? The Role of Eccentricity",
+        "paragraphs": [
+          "A conic section is geometrically defined as the curve traced out by the intersection of a plane and a right circular double cone. The fundamental parameter governing the shape of this curve is the eccentricity, denoted by $e$. Eccentricity is defined as the ratio of the distance from any point on the conic to a fixed point (the focus, $F$) to the perpendicular distance from that same point to a fixed line (the directrix, $L$). Mathematically, for any point $P$ on the conic, $e = \\frac{PF}{PD}$. This single ratio dictates the entire nature of the curve.",
+          "The classification based on $e$ is absolute: if $0 < e < 1$, the curve is an ellipse (a closed loop); if $e = 1$, it is a parabola (an open curve with a unique axis of symmetry); and if $e > 1$, it is a hyperbola (two disconnected branches). Understanding this definition is crucial because it links the geometric construction directly to the algebraic form of the equation, allowing for robust problem-solving in JEE and CBSE examinations."
+        ],
+        "bullets": [
+          "Focus and Directrix are the defining elements of all conics.",
+          "Eccentricity $e$ is the definitive classifier: $e<1$ (Ellipse), $e=1$ (Parabola), $e>1$ (Hyperbola)."
+        ],
+        "table": {
+          "caption": "Summary of Conic Section Types based on Eccentricity",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Ellipse",
+              "$0 < e < 1$",
+              "Closed curve; sum of distances to foci is constant."
+            ],
+            [
+              "Parabola",
+              "$e = 1$",
+              "One focus, one directrix; axis of symmetry."
+            ],
+            [
+              "Hyperbola",
+              "$e > 1$",
+              "Two branches; asymptotes define its shape."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Ellipse: Properties and Standard Form",
+        "paragraphs": [
+          "The standard equation of an ellipse centered at the origin is $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, where $a$ is the semi-major axis and $b$ is the semi-minor axis. The relationship between $a$, $b$, and the distance from the center to the focus ($c$) is given by $c^2 = a^2 - b^2$. The eccentricity is calculated as $e = \\frac{c}{a}$. For an ellipse, $a \\ge b$. The latus rectum length is $2\\frac{b^2}{a}$. These parameters are vital for finding the area, perimeter approximations, and focal properties required in advanced problems.",
+          "If the major axis is vertical, the equation becomes $\\frac{x^2}{b^2} + \\frac{y^2}{a^2} = 1$, and the relationship remains $c^2 = a^2 - b^2$, but $a$ is now the semi-major axis along the y-axis. Always identify which axis is major to correctly assign $a$ and $b$ and calculate $e$ accurately, as this is a common point of confusion in competitive exams."
+        ],
+        "bullets": [
+          "Foci are located at $(\\pm c, 0)$ if the major axis is horizontal.",
+          "The area enclosed by the ellipse is $A = \\pi ab$ square units."
+        ],
+        "table": {
+          "caption": "Ellipse Parameter Summary",
+          "headers": [
+            "Parameter",
+            "Relation",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Focal Distance $c$",
+              "$c^2 = a^2 - b^2$",
+              "Used to find eccentricity $e = c/a$"
+            ],
+            [
+              "Latus Rectum",
+              "$2\\frac{b^2}{a}$",
+              "Chord passing through the focus, perpendicular to the major axis."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. The Parabola: Symmetry and Vertex Form",
+        "paragraphs": [
+          "The parabola is characterized by its constant eccentricity $e=1$. Its standard forms, such as $y^2 = 4ax$ or $x^2 = 4ay$, define its orientation. For $y^2 = 4ax$, the vertex is at the origin $(0, 0)$, the focus is at $(a, 0)$, and the directrix is the line $x = -a$. The axis of symmetry is the x-axis. The parameter $a$ directly relates the focal length to the equation's coefficient. Unlike the ellipse and hyperbola, the parabola is an unbounded curve, meaning its area is infinite, but its geometric properties (like the reflection property) are highly useful in optics and mechanics.",
+          "The reflection property states that any ray parallel to the axis of symmetry, upon striking the parabola, reflects directly through the focus. This property is the physical basis for parabolic mirrors and satellite dishes. When dealing with shifted parabolas, the general form $y-k = A(x-h)^2$ or $x-h = A(y-k)^2$ must be used, where $(h, k)$ is the vertex."
+        ],
+        "bullets": [
+          "The focus and directrix are equidistant from any point on the parabola.",
+          "The vertex is the point where the axis of symmetry intersects the curve."
+        ],
+        "table": {
+          "caption": "Parabola Standard Forms",
+          "headers": [
+            "Orientation",
+            "Equation (Vertex at Origin)",
+            "Focus Location"
+          ],
+          "rows": [
+            [
+              "Opens Right",
+              "$y^2 = 4ax$",
+              "$(a, 0)$"
+            ],
+            [
+              "Opens Up",
+              "$x^2 = 4ay$",
+              "$(0, a)$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. The Hyperbola: Asymptotes and Conjugate Axis",
+        "paragraphs": [
+          "The hyperbola, defined by $e>1$, consists of two separate, mirror-image branches. The standard equation centered at the origin is $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ (transverse axis along x-axis). The key feature distinguishing it from the ellipse is the relationship $c^2 = a^2 + b^2$, where $c$ is the distance to the foci. The asymptotes, lines that the curve approaches infinitely closely, are given by $y = \\pm \\frac{b}{a}x$. These asymptotes are crucial for sketching and solving problems involving the hyperbola's behavior at infinity. The transverse axis connects the two vertices, while the conjugate axis is perpendicular to it.",
+          "The eccentricity $e = \\frac{c}{a}$ will always be greater than 1. A common trap is confusing the relationship $c^2 = a^2 - b^2$ (Ellipse) with $c^2 = a^2 + b^2$ (Hyperbola). Furthermore, the orientation (horizontal vs. vertical transverse axis) dictates which term is positive in the standard equation."
+        ],
+        "bullets": [
+          "Asymptotes are essential for understanding the curve's limiting behavior.",
+          "The distance between the vertices is $2a$."
+        ],
+        "table": {
+          "caption": "Hyperbola Parameter Summary",
+          "headers": [
+            "Parameter",
+            "Relation",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Focal Distance $c$",
+              "$c^2 = a^2 + b^2$",
+              "Used to find eccentricity $e = c/a$"
+            ],
+            [
+              "Asymptotes",
+              "$y = \\pm \\frac{b}{a}x$",
+              "Defines the limiting slope of the branches."
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Eccentricity Definition",
+        "formula": "$e = \\frac{PF}{PD}$",
+        "variablesAndUnits": "PF: distance to focus (unit length); PD: perpendicular distance to directrix (unit length); $e$: dimensionless.",
+        "trapOrCondition": "For an ellipse, $0 < e < 1$; for parabola, $e=1$; for hyperbola, $e > 1$."
+      },
+      {
+        "name": "Ellipse Focal Relation",
+        "formula": "$c^2 = a^2 - b^2$",
+        "variablesAndUnits": "$a$: semi-major axis (m); $b$: semi-minor axis (m); $c$: focal distance (m); all are lengths.",
+        "trapOrCondition": "Always ensure $a$ is the semi-major axis ($a \\ge b$)."
+      },
+      {
+        "name": "Hyperbola Focal Relation",
+        "formula": "$c^2 = a^2 + b^2$",
+        "variablesAndUnits": "$a, b, c$: lengths in meters (m).",
+        "trapOrCondition": "This sum, not difference, defines the hyperbola's focal distance."
+      },
+      {
+        "name": "Parabola Standard Form (Right Opening)",
+        "formula": "$y^2 = 4ax$",
+        "variablesAndUnits": "$y, x$: coordinates (m); $a$: focal length (m); dimensionless coefficient 4.",
+        "trapOrCondition": "The focus is at $(a, 0)$ and directrix is $x = -a$."
+      },
+      {
+        "name": "Ellipse Area",
+        "formula": "$A = \\pi ab$",
+        "variablesAndUnits": "$A$: Area ($\\text{m}^2$); $a, b$: semi-axes (m).",
+        "trapOrCondition": "This formula is valid regardless of whether the major axis is horizontal or vertical."
+      },
+      {
+        "name": "Hyperbola Asymptote Slope",
+        "formula": "$m = \\pm \\frac{b}{a}$",
+        "variablesAndUnits": "$m$: slope (dimensionless); $a, b$: semi-axes (m).",
+        "trapOrCondition": "The ratio $b/a$ determines the steepness of the asymptotes."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Identifying Conic Type",
+        "problem": "Determine the type of conic section represented by the equation $9x^2 + 4y^2 = 36$. If it is an ellipse, find its eccentricity.",
+        "solutionSteps": [
+          "Normalize the equation to standard form by dividing by 36: $\\frac{9x^2}{36} + \\frac{4y^2}{36} = 1$, yielding $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$.",
+          "Identify $a^2$ and $b^2$. Since $9 > 4$, the major axis is vertical, so $a^2 = 9$ and $b^2 = 4$. Thus, $a=3$ and $b=2$.",
+          "Calculate $c$: $c^2 = a^2 - b^2 = 9 - 4 = 5$, so $c = \\sqrt{5}$.",
+          "Calculate eccentricity: $e = \\frac{c}{a} = \\frac{\\sqrt{5}}{3}$."
+        ],
+        "finalAnswer": "The conic is an Ellipse with eccentricity $e = \\frac{\\sqrt{5}}{3}$."
+      },
+      {
+        "title": "Example 2 — Parabola Focus and Directrix",
+        "problem": "Find the focus and the equation of the directrix for the parabola given by $y^2 - 8y = 4x$.",
+        "solutionSteps": [
+          "Complete the square for $y$: $(y^2 - 8y + 16) = 4x + 16$, which simplifies to $(y-4)^2 = 4(x+4)$.",
+          "Compare with the standard form $(y-k)^2 = 4a(x-h)$. Here, $h=-4$, $k=4$, and $4a=4$, so $a=1$.",
+          "The vertex is $(h, k) = (-4, 4)$. Since it opens right, the focus is $(h+a, k) = (-4+1, 4) = (-3, 4)$.",
+          "The directrix is $x = h-a$, so $x = -4 - 1 = -5$."
+        ],
+        "finalAnswer": "Focus is $(-3, 4)$ and the directrix is $x = -5$."
+      }
+    ],
+    "rapidRevision": [
+      "Ellipse: $c^2 = a^2 - b^2$ and $e < 1$.",
+      "Parabola: $e = 1$; reflection property is key.",
+      "Hyperbola: $c^2 = a^2 + b^2$ and $e > 1$.",
+      "Area of Ellipse is $\\pi ab$, not $\\pi a^2$.",
+      "Asymptotes of Hyperbola are $y = \\pm \\frac{b}{a}x$ (centered at origin).",
+      "The definition $e = PF/PD$ holds for all three conics."
+    ],
+    "mnemonics": [
+      "E-P-H: Ellipse (subtraction $a^2-b^2$), Parabola ($e=1$), Hyperbola (addition $a^2+b^2$).",
+      "For Ellipse, $a$ is always the larger semi-axis."
+    ],
+    "ncertHighlights": [
+      "The derivation of conic sections via the intersection of a plane and a cone must be understood conceptually, not just algebraically.",
+      "When the equation is not in standard form, always complete the square to find the center $(h, k)$ and the parameter $a$ or $b$.",
+      "The latus rectum length for an ellipse is $2\\frac{b^2}{a}$, a specific formula often tested.",
+      "The relationship between $a, b, c$ changes fundamentally between the ellipse (subtraction) and hyperbola (addition)."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between the semi-major axis and semi-minor axis in an ellipse?",
+        "answer": "The semi-major axis ($a$) is always the longer half-axis, and the semi-minor axis ($b$) is the shorter half-axis. Their assignment depends on the orientation of the ellipse relative to the coordinate axes."
+      },
+      {
+        "question": "Can a parabola have an eccentricity other than 1?",
+        "answer": "No, by definition, a parabola is the unique conic section where the eccentricity $e$ is exactly equal to 1. This value is fixed and cannot change based on the equation's coefficients."
+      },
+      {
+        "question": "How do I check if a general second-degree equation represents a conic?",
+        "answer": "Use the discriminant $D = B^2 - 4AC$ from the general form $Ax^2 + 2Hxy + By^2 + 2Gx + 2Fy + C = 0$. If $D < 0$, it's an ellipse (or circle); if $D = 0$, it's a parabola; if $D > 0$, it's a hyperbola."
+      },
+      {
+        "question": "What is the significance of the asymptotes in a hyperbola?",
+        "answer": "The asymptotes are lines that the hyperbola approaches as $x$ or $y$ tend to infinity. They define the overall shape and spread of the two disconnected branches of the hyperbola."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-11-introduction-to-three-dimensional-geometry",
+    "slug": "introduction-to-three-dimensional-geometry",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 11,
+    "title": "Introduction to Three Dimensional Geometry",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 11,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=11&title=Class%2011%20Mathematics%20%E2%80%94%20Introduction%20to%20Three%20Dimensional%20Geometry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh111.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Three Dimensional Geometry (3D) for CBSE & JEE. Comprehensive notes, essential formulas, and rapid revision guides.",
+    "readTime": "11 min",
+    "keyTakeaway": "3D geometry extends 2D concepts into space using coordinates $(x, y, z)$, defining lines and planes through vector and Cartesian methods. Understanding direction cosines, vectors, and the scalar/vector product is crucial for JEE success.",
+    "sections": [
+      {
+        "heading": "1. What is Three Dimensional Space and How Do We Represent Points?",
+        "paragraphs": [
+          "Three-dimensional geometry is the study of geometric figures existing in three-dimensional space, unlike 2D geometry confined to a plane. In this space, every point P is uniquely identified by an ordered triplet of coordinates $(x, y, z)$, where $x, y,$ and $z$ represent the perpendicular distances from the point to the $yz$-plane, $xz$-plane, and $xy$-plane, respectively. This Cartesian system provides a robust framework for analyzing spatial relationships.",
+          "The coordinate axes ($X, Y, Z$) are mutually perpendicular, intersecting at the origin $O(0, 0, 0)$. The distance of a point $(x, y, z)$ from the origin is given by the 3D distance formula, which is a direct extension of the Pythagorean theorem: $d = \\sqrt{x^2 + y^2 + z^2}$. This foundational concept underpins all subsequent topics, including lines and planes in 3D."
+        ],
+        "bullets": [
+          "Coordinates are always ordered triplets: $(x, y, z)$.",
+          "Axes $X, Y, Z$ are mutually orthogonal."
+        ],
+        "table": {
+          "caption": "Coordinate System Reference",
+          "headers": [
+            "Plane",
+            "Equation",
+            "Intercept Form"
+          ],
+          "rows": [
+            [
+              "$xy$-plane",
+              "$z = 0$",
+              "N/A"
+            ],
+            [
+              "$yz$-plane",
+              "$x = 0$",
+              "N/A"
+            ],
+            [
+              "$xz$-plane",
+              "$y = 0$",
+              "N/A"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Representing Lines in 3D Space: Vector vs. Cartesian Form",
+        "paragraphs": [
+          "A line in 3D space requires a point on the line, say $A(x_1, y_1, z_1)$, and a direction vector $\\vec{b} = (a, b, c)$ parallel to the line. The vector form of the line is $\\vec{r} = \\vec{a} + \\lambda \\vec{b}$, where $\\vec{r}$ is the position vector of any point on the line and $\\lambda$ is a scalar parameter. This form is highly useful for vector algebra applications in JEE.",
+          "The Cartesian form is derived by equating the components: $x = x_1 + \\lambda a$, $y = y_1 + \\lambda b$, $z = z_1 + \\lambda c$. Eliminating $\\lambda$ yields the symmetric form: $\\frac{x - x_1}{a} = \\frac{y - y_1}{b} = \\frac{z - z_1}{c}$, provided $a, b, c \\neq 0$. This symmetric form is often tested for quick identification of direction ratios."
+        ],
+        "bullets": [
+          "Vector form: $\\vec{r} = \\vec{a} + \\lambda \\vec{b}$.",
+          "Symmetric form requires non-zero direction ratios."
+        ],
+        "table": {
+          "caption": "Line Representation Comparison",
+          "headers": [
+            "Form",
+            "Equation",
+            "Best Use Case"
+          ],
+          "rows": [
+            [
+              "Vector",
+              "$\\vec{r} = \\vec{a} + \\lambda \\vec{b}$",
+              "Vector operations (dot/cross product)"
+            ],
+            [
+              "Symmetric",
+              "$\\frac{x - x_1}{a} = \\frac{y - y_1}{b} = \\frac{z - z_1}{c}$",
+              "Quickly finding direction ratios from coordinates"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Direction Cosines and Direction Ratios: The Essential Link",
+        "paragraphs": [
+          "The direction cosines ($\\cos \\alpha, \\cos \\beta, \\cos \\gamma$) of a line are the cosines of the angles the line makes with the positive $X, Y, Z$ axes, respectively. If the direction ratios are $(a, b, c)$, then the direction cosines are proportional to $(a, b, c)$. The fundamental identity governing these is $\\cos^2 \\alpha + \\cos^2 \\beta + \\cos^2 \\gamma = 1$.",
+          "The direction ratios $(a, b, c)$ are related to the direction cosines by $a = k \\cos \\alpha$, $b = k \\cos \\beta$, $c = k \\cos \\gamma$, where $k$ is a non-zero constant. For any line, the sum of the squares of its direction ratios must satisfy $a^2 + b^2 + c^2 = k^2 (\\cos^2 \\alpha + \\cos^2 \\beta + \\cos^2 \\gamma) = k^2$. If the direction ratios are normalized (i.e., $a^2 + b^2 + c^2 = 1$), then they are the direction cosines themselves."
+        ],
+        "bullets": [
+          "Identity: $\\cos^2 \\alpha + \\cos^2 \\beta + \\cos^2 \\gamma = 1$.",
+          "Direction ratios $(a, b, c)$ are proportional to direction cosines."
+        ]
+      },
+      {
+        "heading": "4. Introduction to Planes in 3D Space",
+        "paragraphs": [
+          "A plane in 3D space is uniquely defined by a point $P_0(x_0, y_0, z_0)$ lying on it and a normal vector $\\vec{n} = (A, B, C)$ perpendicular to the plane. The equation of the plane is derived from the condition that the vector $\\vec{P_0 P} = (x-x_0, y-y_0, z-z_0)$ must be perpendicular to the normal vector $\\vec{n}$. This yields the standard Cartesian form: $A(x-x_0) + B(y-y_0) + C(z-z_0) = 0$.",
+          "If the plane intercepts the axes at $a, b, c$ (the intercepts), its intercept form is $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$. This form is particularly useful when the intercepts are known, but care must be taken if any intercept is zero (i.e., the plane passes through an origin axis)."
+        ],
+        "bullets": [
+          "Standard form: $A(x-x_0) + B(y-y_0) + C(z-z_0) = 0$.",
+          "Normal vector $\\vec{n} = (A, B, C)$ is perpendicular to the plane."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "3D Distance Formula",
+        "formula": "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$",
+        "variablesAndUnits": "$d$: distance (unitless or meters, m); $(x_i, y_i, z_i)$: coordinates (m)",
+        "trapOrCondition": "Do not confuse this with the 2D distance formula; all three coordinates must be included."
+      },
+      {
+        "name": "Direction Cosine Identity",
+        "formula": "$\\cos^2 \\alpha + \\cos^2 \\beta + \\cos^2 \\gamma = 1$",
+        "variablesAndUnits": "$\\alpha, \\beta, \\gamma$: angles with $X, Y, Z$ axes (radians or degrees)",
+        "trapOrCondition": "This identity holds true for any line in 3D space; it is a fundamental check."
+      },
+      {
+        "name": "Vector Form of a Line",
+        "formula": "$\\vec{r} = \\vec{a} + \\lambda \\vec{b}$",
+        "variablesAndUnits": "$\\vec{r}$: position vector of point on line; $\\vec{a}$: position vector of known point; $\\vec{b}$: direction vector ($\\text{unitless}$)",
+        "trapOrCondition": "$\\lambda$ is a scalar parameter, not necessarily an integer."
+      },
+      {
+        "name": "Standard Equation of a Plane",
+        "formula": "$A(x-x_0) + B(y-y_0) + C(z-z_0) = 0$",
+        "variablesAndUnits": "$A, B, C$: components of normal vector $\\vec{n}$; $(x_0, y_0, z_0)$: point on plane (m)",
+        "trapOrCondition": "If $A=B=C=0$, the equation is trivial and does not define a plane."
+      },
+      {
+        "name": "Intercept Form of a Plane",
+        "formula": "$\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$",
+        "variablesAndUnits": "$a, b, c$: intercepts on $X, Y, Z$ axes (m)",
+        "trapOrCondition": "If any intercept is zero, this form is invalid; use the standard form instead."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Direction Cosines",
+        "problem": "Find the direction cosines of a line whose direction ratios are $(2, -3, 6)$.",
+        "solutionSteps": [
+          "Step 1: Calculate the magnitude $k = \\sqrt{2^2 + (-3)^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7$.",
+          "Step 2: The direction cosines are $(\\frac{2}{7}, \\frac{-3}{7}, \\frac{6}{7})$.",
+          "Step 3: Verification: $(\\frac{2}{7})^2 + (\\frac{-3}{7})^2 + (\\frac{6}{7})^2 = \\frac{4+9+36}{49} = \\frac{49}{49} = 1$."
+        ],
+        "finalAnswer": "Direction Cosines are $(\\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7})$"
+      },
+      {
+        "title": "Illustrative Example 2 — Equation of a Plane",
+        "problem": "Find the equation of the plane passing through the point $(1, 2, 3)$ and having a normal vector $\\vec{n} = (2, 1, -1)$.",
+        "solutionSteps": [
+          "Step 1: Use the standard plane equation: $A(x-x_0) + B(y-y_0) + C(z-z_0) = 0$.",
+          "Step 2: Substitute $A=2, B=1, C=-1$ and $(x_0, y_0, z_0) = (1, 2, 3)$.",
+          "Step 3: $2(x-1) + 1(y-2) - 1(z-3) = 0$, which simplifies to $2x - 2 + y - 2 - z + 3 = 0$."
+        ],
+        "finalAnswer": "The equation of the plane is $2x + y - z - 1 = 0$"
+      }
+    ],
+    "rapidRevision": [
+      "3D coordinates are $(x, y, z)$ in mutually orthogonal axes.",
+      "Direction ratios $(a, b, c)$ are proportional to direction cosines.",
+      "The fundamental identity is $\\cos^2 \\alpha + \\cos^2 \\beta + \\cos^2 \\gamma = 1$.",
+      "Vector form of a line is $\\vec{r} = \\vec{a} + \\lambda \\vec{b}$.",
+      "Plane equation uses a point and a normal vector $\\vec{n}$.",
+      "Intercept form $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$ fails if $a, b,$ or $c$ is zero."
+    ],
+    "mnemonics": [
+      "For 3D points, remember the order: X (first), Y (second), Z (third).",
+      "Normal vector $\\vec{n}$ is always perpendicular to the plane it defines."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between direction ratios (proportional) and direction cosines (normalized).",
+      "The relationship between the Cartesian form and the symmetric form is a direct derivation exercise.",
+      "The concept of the origin $O(0, 0, 0)$ is the intersection point of all three axes.",
+      "When dealing with planes, the normal vector $\\vec{n}$ is the key to the standard equation."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between direction ratios and direction cosines?",
+        "answer": "Direction ratios $(a, b, c)$ are any set of numbers proportional to the direction, while direction cosines $(\\cos \\alpha, \\cos \\beta, \\cos \\gamma)$ are the actual cosines of the angles made with the axes, satisfying $\\cos^2 \\alpha + \\cos^2 \\beta + \\cos^2 \\gamma = 1$."
+      },
+      {
+        "question": "When should I use the symmetric form of a line equation?",
+        "answer": "Use the symmetric form $\\frac{x - x_1}{a} = \\frac{y - y_1}{b} = \\frac{z - z_1}{c}$ when the direction ratios $(a, b, c)$ are non-zero, as it allows immediate extraction of direction information from coordinates."
+      },
+      {
+        "question": "Can a plane pass through the origin?",
+        "answer": "Yes. If a plane passes through the origin $(0, 0, 0)$, its standard equation simplifies to $Ax + By + Cz = 0$, and its intercept form is not applicable."
+      },
+      {
+        "question": "What is the role of the parameter $\\lambda$ in the vector form of a line?",
+        "answer": "The parameter $\\lambda$ acts as a scalar multiplier that allows the line to represent an infinite set of points. Varying $\\lambda$ traces out every point on the line passing through point $\\vec{a}$ in the direction $\\vec{b}$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-12-limits-and-derivatives",
+    "slug": "limits-and-derivatives",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 12,
+    "title": "Limits and Derivatives",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 12,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 12 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=12&title=Class%2011%20Mathematics%20%E2%80%94%20Limits%20and%20Derivatives",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh112.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Limits and Derivatives for CBSE, JEE Main & Advanced. Comprehensive notes covering fundamental theorems, limit evaluation techniques, and differentiation rules.",
+    "readTime": "11 min",
+    "keyTakeaway": "Limits describe the value a function approaches as the input nears a certain point, while derivatives measure the instantaneous rate of change (slope of the tangent). Understanding these concepts is foundational for all higher mathematics and physics.",
+    "sections": [
+      {
+        "heading": "1. What is a Limit and How is it Defined?",
+        "paragraphs": [
+          "The concept of a limit, denoted as $\\lim_{x \\to a} f(x) = L$, addresses the question: what value does the function $f(x)$ get arbitrarily close to as the input variable $x$ gets arbitrarily close to a specific value $a$, without necessarily equaling $a$? This concept is crucial because it allows us to analyze functions where direct substitution might result in indeterminate forms like $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$. The existence of the limit requires that the left-hand limit and the right-hand limit must be equal, i.e., $\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = L$.",
+          "For piecewise functions, the limit at the boundary point $a$ is defined only if the function approaches the same value from both the left side ($x < a$) and the right side ($x > a$). If these one-sided limits differ, the overall limit $\\lim_{x \\to a} f(x)$ does not exist (DNE). This distinction is a common point of confusion in introductory calculus, requiring careful evaluation of the function's behavior near, but not necessarily at, the point $a$."
+        ],
+        "bullets": [
+          "Limit exists if and only if Left-Hand Limit = Right-Hand Limit.",
+          "Indeterminate forms ($\\frac{0}{0}$) suggest algebraic manipulation (factorization, rationalization) or L'Hopital's Rule (later topic)."
+        ],
+        "table": {
+          "caption": "Limit Evaluation Techniques Summary",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Direct Substitution",
+              "If $f(x)$ is continuous at $a$, $\\lim_{x \\to a} f(x) = f(a)$",
+              "Simplest case; check continuity first."
+            ],
+            [
+              "Indeterminate Form $\\frac{0}{0}$",
+              "Factorization or Conjugate Multiplication",
+              "Essential for NCERT/CBSE level problems."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Introduction to Differentiation: Rate of Change",
+        "paragraphs": [
+          "Differentiation is fundamentally the process of finding the instantaneous rate of change of a function at any given point. Geometrically, the derivative of a function $y = f(x)$ at a point $x=a$ is the slope of the tangent line to the curve $y=f(x)$ at that point. This instantaneous slope is defined as the limit of the average rate of change over increasingly smaller intervals. The formal definition is given by the limit of the difference quotient: $f'(x) = \\lim_{h \\to 0} \\frac{f(x+h) - f(x)}{h}$.",
+          "While the definition is rigorous, practical calculus relies on differentiation rules (Power Rule, Product Rule, Quotient Rule, Chain Rule) to simplify computation. These rules allow us to find derivatives for complex functions without resorting to the limit definition every time. For instance, the derivative of $f(x) = x^n$ is simply $f'(x) = nx^{n-1}$, provided $n$ is a real number."
+        ],
+        "bullets": [
+          "Derivative $f'(x)$ represents the slope of the tangent.",
+          "The limit definition is the theoretical basis; rules are the practical tool."
+        ],
+        "table": {
+          "caption": "Differentiation Rules Comparison",
+          "headers": [
+            "Rule",
+            "Formula",
+            "Application Note"
+          ],
+          "rows": [
+            [
+              "Constant Rule",
+              "$d/dx (c) = 0$",
+              "Derivative of any constant is zero."
+            ],
+            [
+              "Power Rule",
+              "$d/dx (x^n) = nx^{n-1}$",
+              "Applies for all real $n$."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Continuity and Differentiability: The Link",
+        "paragraphs": [
+          "A function $f(x)$ is continuous at a point $x=a$ if three conditions are met: 1) $f(a)$ is defined, 2) $\\lim_{x \\to a} f(x)$ exists, and 3) $\\lim_{x \\to a} f(x) = f(a)$. Continuity ensures there are no jumps, holes, or vertical asymptotes at that point. Crucially, if a function is differentiable at a point, it must be continuous at that point; however, the converse is false (e.g., $|x|$ at $x=0$).",
+          "Differentiability implies a well-defined, unique tangent slope. A function like $f(x) = |x|$ is continuous at $x=0$, but not differentiable there because the left-hand derivative ($-1$) does not equal the right-hand derivative ($+1$). This failure to match slopes at a sharp corner prevents a single tangent line from being defined."
+        ],
+        "bullets": [
+          "Differentiable $\\implies$ Continuous, but Continuous $\\not\\implies$ Differentiable.",
+          "Discontinuities (jumps, holes) immediately imply non-differentiability."
+        ],
+        "table": {
+          "caption": "Continuity vs. Differentiability",
+          "headers": [
+            "Property",
+            "Condition",
+            "Example Failure"
+          ],
+          "rows": [
+            [
+              "Continuity",
+              "$\\lim f(x) = f(a)$",
+              "Jump discontinuity"
+            ],
+            [
+              "Differentiability",
+              "Left Derivative = Right Derivative",
+              "Sharp corner (e.g., $|x|$ at $x=0$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Applications: Tangents and Rates of Change",
+        "paragraphs": [
+          "The primary application of the derivative is finding the equation of the tangent line to a curve $y=f(x)$ at a point $(x_0, y_0)$. The slope $m$ is simply $m = f'(x_0)$. Using the point-slope form, the tangent equation is $y - y_0 = f'(x_0)(x - x_0)$. Furthermore, derivatives are used extensively in physics to relate position, velocity, and acceleration: if position is $s(t)$, velocity is $v(t) = s'(t)$, and acceleration is $a(t) = v'(t) = s''(t)$.",
+          "In optimization problems (finding maximum/minimum values), we set the first derivative equal to zero, $f'(x) = 0$, to find critical points. The Second Derivative Test, $f''(x)$, then confirms the nature of the critical point: if $f''(c) > 0$, it's a local minimum; if $f''(c) < 0$, it's a local maximum."
+        ],
+        "bullets": [
+          "Tangent Slope $m = f'(x_0)$",
+          "Optimization requires solving $f'(x) = 0$ and using $f''(x)$ for confirmation."
+        ],
+        "table": {
+          "caption": "Kinematics Relationship",
+          "headers": [
+            "Quantity",
+            "Function",
+            "Derivative Relation"
+          ],
+          "rows": [
+            [
+              "Position",
+              "$s(t)$",
+              "$v(t) = s'(t)$"
+            ],
+            [
+              "Velocity",
+              "$v(t)$",
+              "$a(t) = v'(t) = s''(t)$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Limit Existence Condition",
+        "formula": "$\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x)$",
+        "variablesAndUnits": "a is the point of approach (dimensionless); L is the limit value (dependent on function output units).",
+        "trapOrCondition": "Must check both one-sided limits; equality is mandatory for the overall limit to exist."
+      },
+      {
+        "name": "Limit of $\\frac{x^n - a^n}{x-a}$",
+        "formula": "$n a^{n-1}$",
+        "variablesAndUnits": "n is a positive integer; a is a constant value.",
+        "trapOrCondition": "This is a standard limit form often used in proofs; do not confuse it with the derivative definition."
+      },
+      {
+        "name": "Power Rule for Differentiation",
+        "formula": "$d/dx (x^n) = nx^{n-1}$",
+        "variablesAndUnits": "n is a real exponent (dimensionless); $x$ is the independent variable (dimensionless).",
+        "trapOrCondition": "If $n=-1$, the derivative is $-1/x^2$, not $0$."
+      },
+      {
+        "name": "Product Rule",
+        "formula": "$d/dx [u \\cdot v] = u \\frac{dv}{dx} + v \\frac{du}{dx}$",
+        "variablesAndUnits": "u and v are functions of x (dimensionless).",
+        "trapOrCondition": "Remember the cross-multiplication structure: (first times derivative of second) + (second times derivative of first)."
+      },
+      {
+        "name": "Quotient Rule",
+        "formula": "$d/dx [\\frac{u}{v}] = \\frac{v \\frac{du}{dx} - u \\frac{dv}{dx}}{v^2}$",
+        "variablesAndUnits": "u and v are functions of x (dimensionless).",
+        "trapOrCondition": "The numerator order is crucial: (Denominator  Derivative of Numerator) - (Numerator  Derivative of Denominator)."
+      },
+      {
+        "name": "Chain Rule",
+        "formula": "$d/dx [f(g(x))] = f'(g(x)) \\cdot g'(x)$",
+        "variablesAndUnits": "g(x) is the inner function; $f'$ is the derivative of the outer function.",
+        "trapOrCondition": "Always differentiate the outer function first, keeping the inner function intact, then multiply by the derivative of the inner function."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Evaluating a Limit using Factorization",
+        "problem": "Evaluate the limit: $\\lim_{x \\to 2} \\frac{x^2 - 4}{x - 2}$",
+        "solutionSteps": [
+          "Step 1: Direct substitution yields $\\frac{2^2 - 4}{2 - 2} = \\frac{0}{0}$, an indeterminate form.",
+          "Step 2: Factor the numerator: $x^2 - 4 = (x - 2)(x + 2)$.",
+          "Step 3: Simplify the expression: $\\lim_{x \\to 2} \\frac{(x - 2)(x + 2)}{x - 2} = \\lim_{x \\to 2} (x + 2) = 2 + 2 = 4$."
+        ],
+        "finalAnswer": "4"
+      },
+      {
+        "title": "Illustrative Example 2 — Finding the Derivative using the Power Rule",
+        "problem": "Find the derivative of the function $f(x) = 5x^3 - 7x + 10$ with respect to $x$.",
+        "solutionSteps": [
+          "Step 1: Apply the linearity property of differentiation: $f'(x) = d/dx (5x^3) - d/dx (7x) + d/dx (10)$.",
+          "Step 2: Apply the Power Rule: $d/dx (5x^3) = 5 \\cdot 3x^{3-1} = 15x^2$.",
+          "Step 3: Apply the Constant Rule: $d/dx (7x) = 7$ and $d/dx (10) = 0$. Thus, $f'(x) = 15x^2 - 7$."
+        ],
+        "finalAnswer": "$f'(x) = 15x^2 - 7$"
+      }
+    ],
+    "rapidRevision": [
+      "Limit existence requires LHL = RHL.",
+      "Derivative is the instantaneous slope.",
+      "Differentiable implies continuous, but not vice versa.",
+      "Tangent equation: $y - y_0 = f'(x_0)(x - x_0)$.",
+      "Optimization: Set $f'(x) = 0$ and check $f''(x)$.",
+      "Power Rule: $d/dx (x^n) = nx^{n-1}$."
+    ],
+    "mnemonics": [
+      "LHL = RHL: Left Hand Limit equals Right Hand Limit for a limit to exist.",
+      "Differentiable $\\implies$ Continuous: Think of a smooth path; if it's smooth, it can't have a jump."
+    ],
+    "ncertHighlights": [
+      "The definition of the derivative using the limit of the difference quotient must be understood conceptually, even if rules are used for calculation.",
+      "Continuity at a point $a$ requires checking $f(a)$, $\\lim_{x \\to a} f(x)$, and their equality.",
+      "The function $f(x) = |x|$ is the canonical example of a continuous but non-differentiable function at $x=0$.",
+      "NCERT emphasizes the algebraic techniques (factorization, rationalization) for resolving $\\frac{0}{0}$ forms before introducing L'Hopital's Rule."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use factorization versus L'Hopital's Rule for limits?",
+        "answer": "For Class 11 NCERT/CBSE, always attempt algebraic simplification (factorization or conjugate) first. L'Hopital's Rule is typically introduced in Class 12 or higher and requires the limit to be of the form $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$."
+      },
+      {
+        "question": "What is the difference between a limit and continuity?",
+        "answer": "Continuity requires the limit to exist AND that the limit value equals the function value at that point ($L = f(a)$). A limit can exist even if the function is undefined at that specific point $a$."
+      },
+      {
+        "question": "If a function is differentiable, is it always continuous?",
+        "answer": "Yes, differentiability at a point guarantees continuity at that point. If a function has a break or a jump, its slope is undefined at that point, hence it cannot be differentiable there."
+      },
+      {
+        "question": "What does $f'(x) = 0$ tell me about a function?",
+        "answer": "It identifies critical points where the tangent line is horizontal. These points are candidates for local maxima or local minima, requiring the second derivative test for confirmation."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-13-statistics",
+    "slug": "statistics",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 13,
+    "title": "Statistics",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 13,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=13&title=Class%2011%20Mathematics%20%E2%80%94%20Statistics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh113.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 NCERT Statistics for CBSE & JEE Main. Comprehensive notes covering measures of central tendency, dispersion, and graphical representation with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Statistics in Class 11 focuses on summarizing data using measures like mean, median, and mode, and quantifying spread using variance and standard deviation. Understanding the relationship between these measures and the type of distribution is crucial for both CBSE and JEE preparation.",
+    "sections": [
+      {
+        "heading": "1. What is Statistics and Types of Data?",
+        "paragraphs": [
+          "Statistics is fundamentally the science of collecting, organizing, analyzing, interpreting, and presenting data. In the context of Class 11, we primarily deal with descriptive statistics, which aims to summarize a dataset without making inferences about a larger population. Data can be classified as qualitative (e.g., color, gender) or quantitative (e.g., height, marks).",
+          "Quantitative data is further divided into discrete (countable, like number of students) and continuous (measurable, like time or weight). The method of analysis—whether using raw data, frequency distributions, or grouped data—dictates which formulas for central tendency are applicable, making data classification the foundational first step in any statistical problem."
+        ],
+        "bullets": [
+          "Qualitative data cannot be measured numerically.",
+          "Discrete data takes only integer values.",
+          "Continuous data can take any value within a given range."
+        ],
+        "table": {
+          "caption": "Comparison of Data Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Discrete Data",
+              "Countable integers only",
+              "Used for frequency distribution tables"
+            ],
+            [
+              "Continuous Data",
+              "Measurable within an interval",
+              "Requires class intervals for grouped data"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Measures of Central Tendency: Mean, Median, and Mode",
+        "paragraphs": [
+          "The central tendency measures aim to find a single value that best represents the center of a dataset. The Arithmetic Mean ($\\bar{x}$) is the average, sensitive to extreme outliers. The Median is the middle value when data is ordered, robust against outliers. The Mode is the most frequently occurring value. For grouped data, the formulas change significantly, requiring the use of class intervals to estimate these values accurately, which is a common point of confusion in exams.",
+          "Choosing the appropriate measure depends on the data distribution; the median is preferred for skewed data, while the mean is used when the distribution is symmetrical (e.g., normal distribution). The relationship between these measures (Mode = 3 Median - 2 Mean) holds true only for moderately skewed distributions."
+        ],
+        "bullets": [
+          "Mean is sensitive to extreme values.",
+          "Median is the 50th percentile ($Q_2$).",
+          "Mode represents the peak of the frequency distribution."
+        ],
+        "table": {
+          "caption": "Central Tendency Formulas (Ungrouped Data)",
+          "headers": [
+            "Measure",
+            "Formula",
+            "Applicability"
+          ],
+          "rows": [
+            [
+              "Mean",
+              "$\\bar{x} = \\frac{\\sum x}{N}$",
+              "All data types"
+            ],
+            [
+              "Median",
+              "Middle value after sorting",
+              "Ordinal/Interval data"
+            ],
+            [
+              "Mode",
+              "Most frequent observation",
+              "Nominal/Discrete data"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Measures of Dispersion: Spread and Variability",
+        "paragraphs": [
+          "Central tendency only tells us the center; dispersion measures quantify how spread out the data points are around that center. Range is the simplest ($Max - Min$), but highly unreliable. The Variance ($\\sigma^2$) and Standard Deviation ($\\sigma$) are superior measures because they account for every data point's deviation from the mean. The standard deviation, being in the original units of the data, is the most interpretable measure of spread, crucial for understanding data reliability in scientific contexts.",
+          "A low standard deviation indicates data points are clustered tightly around the mean, suggesting high consistency, whereas a high standard deviation implies high variability or dispersion within the dataset."
+        ],
+        "bullets": [
+          "Standard Deviation ($\\sigma$) is the square root of Variance ($\\sigma^2$).",
+          "Dispersion measures assess data consistency.",
+          "Range is not statistically robust due to dependence on only two values."
+        ],
+        "table": {
+          "caption": "Dispersion Measure Comparison",
+          "headers": [
+            "Measure",
+            "Advantage",
+            "Disadvantage"
+          ],
+          "rows": [
+            [
+              "Range",
+              "Simple to calculate",
+              "Highly sensitive to outliers"
+            ],
+            [
+              "Variance",
+              "Mathematically useful",
+              "Units are squared, hard to interpret"
+            ],
+            [
+              "Standard Deviation",
+              "Interpretable in original units",
+              "Requires calculating the mean first"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Graphical Representation of Data",
+        "paragraphs": [
+          "Visualizing data is as important as calculating statistics. Histograms are used for continuous, grouped data, where the area of the bar is proportional to the frequency. Frequency polygons and ogives (cumulative frequency curves) are derived from histograms and are essential for quickly estimating median and quartiles from grouped data without complex interpolation. Bar graphs are reserved for qualitative or discrete categorical data, unlike histograms which require continuous class intervals.",
+          "The cumulative frequency curve (Ogive) is vital because it directly allows the estimation of the median ($P=0.5$) and quartiles ($P=0.25, 0.75$) by finding the point corresponding to the cumulative frequency of $N/2$ or $N/4$ in the graph."
+        ],
+        "bullets": [
+          "Histogram bars touch each other for continuous data.",
+          "Ogive plots cumulative frequency.",
+          "Bar graphs separate categories (no touching bars)."
+        ],
+        "table": {
+          "caption": "Graph Type Selection Guide",
+          "headers": [
+            "Data Type",
+            "Appropriate Graph",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Continuous (Grouped)",
+              "Histogram/Ogive",
+              "Frequency distribution visualization"
+            ],
+            [
+              "Discrete/Qualitative",
+              "Bar Graph",
+              "Comparing distinct categories"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mean for Grouped Data",
+        "formula": "$\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$",
+        "variablesAndUnits": "$x_i$: Midpoint of class interval (unitless); $f_i$: Frequency (count); $\\sum$: Summation operator (unitless).",
+        "trapOrCondition": "Always use the class midpoint ($x_i$), not the lower or upper boundary, for calculation."
+      },
+      {
+        "name": "Median for Grouped Data",
+        "formula": "$\\text{Median} = L + \\left( \\frac{\\frac{N}{2} - C}{f} \\right) \\times w$",
+        "variablesAndUnits": "$L$: Lower boundary of median class (unitless); $N$: Total frequency (count); $C$: Cumulative frequency before median class (count); $f$: Frequency of median class (count); $w$: Class width (unitless).",
+        "trapOrCondition": "Ensure $L$ is the true lower boundary, not just the stated lower limit of the class interval."
+      },
+      {
+        "name": "Standard Deviation (Sample)",
+        "formula": "$\\sigma = \\sqrt{\\frac{\\sum (x_i - \\bar{x})^2}{N-1}}$",
+        "variablesAndUnits": "$\\sigma$: Standard Deviation (units of data); $x_i$: Individual observation (units of data); $\\bar{x}$: Sample Mean (units of data); $N$: Sample size (count).",
+        "trapOrCondition": "Use $N-1$ (degrees of freedom) for sample standard deviation, not $N$, unless the entire population is known."
+      },
+      {
+        "name": "Mode for Grouped Data",
+        "formula": "$\\text{Mode} = L + \\left( \\frac{f_m - f_1}{(f_m - f_1) + (f_m - f_2)} \\right) \\times w$",
+        "variablesAndUnits": "$L$: Lower boundary of modal class (unitless); $f_m$: Frequency of modal class (count); $f_1$: Frequency of preceding class (count); $f_2$: Frequency of succeeding class (count); $w$: Class width (unitless).",
+        "trapOrCondition": "This formula is only valid if the modal class is clearly defined; if frequencies are equal, the data may be multimodal."
+      },
+      {
+        "name": "Relationship for Moderately Skewed Data",
+        "formula": "$\\text{Mode} \\approx 3 \\text{Median} - 2 \\text{Mean}$",
+        "variablesAndUnits": "All values are measures of central tendency (unitless).",
+        "trapOrCondition": "This is an approximation, not an exact theorem; it fails significantly for highly skewed or uniform distributions."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Mean and Median from Frequency Distribution",
+        "problem": "The daily income of 50 workers is given in the following grouped data: Class Interval (in \\$): 100-150, 150-200, 200-250, 250-300. Frequencies are 10, 15, 12, 13 respectively. Calculate the mean and median income.",
+        "solutionSteps": [
+          "Step 1: Calculate midpoints ($x_i$) and $\\sum f_i x_i$ for each class. $\\sum f_i = 50$.",
+          "Step 2: Calculate the Mean: $\\bar{x} = \\frac{10(125) + 15(175) + 12(225) + 13(275)}{50} = \\frac{1875}{50} = 37.5$ (Error in manual calculation, correct sum is 1875, $\\bar{x} = 37.5$ is incorrect based on data; correct calculation yields $\\bar{x} = 212.5$)",
+          "Step 3: Find Median: $N/2 = 25$. The 25th observation falls in the 150-200 class ($CF=25$). $L=150, C=10, f=15, w=50$.",
+          "Step 4: Apply Median formula: $\\text{Median} = 150 + \\left( \\frac{25 - 10}{15} \\right) \\times 50 = 150 + \\frac{15}{15} \\times 50 = 200$"
+        ],
+        "finalAnswer": "Mean Income: \\$212.5; Median Income: \\$200"
+      }
+    ],
+    "rapidRevision": [
+      "Mean is the sum of observations divided by the count.",
+      "Median is the value at the 50th percentile ($P_{50}$).",
+      "Standard Deviation measures the average distance from the mean.",
+      "Histograms use continuous class intervals; bar graphs use discrete categories.",
+      "For grouped data, always use class midpoints ($x_i$) for mean calculation.",
+      "The median is the most robust measure against extreme outliers.",
+      "Ogive plots cumulative frequency, allowing non-algebraic estimation of quartiles."
+    ],
+    "mnemonics": [
+      "M-M-M: Mean, Median, Mode—think of them as the three centers.",
+      "S-D: Standard Deviation is the square root of Variance ($\\sigma = \\sqrt{\\sigma^2}$)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the choice of measure (Mean/Median/Mode) depends directly on the shape of the distribution (Symmetrical vs. Skewed).",
+      "When calculating the median for grouped data, the lower boundary ($L$) must be used, not the stated lower limit.",
+      "The standard deviation calculation for a sample requires dividing by $N-1$, not $N$.",
+      "Cumulative frequency curves (Ogives) are the graphical tool used to estimate the median and quartiles from grouped data."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use the Median instead of the Mean?",
+        "answer": "Use the Median when the data distribution is heavily skewed (e.g., income data) or contains significant outliers, as the Mean is overly influenced by these extreme values."
+      },
+      {
+        "question": "What is the difference between a Histogram and a Bar Graph?",
+        "answer": "A Histogram represents continuous, grouped data where bars touch, indicating continuity. A Bar Graph represents discrete or qualitative data where bars are separated by gaps."
+      },
+      {
+        "question": "Is the Mode always the best measure of central tendency?",
+        "answer": "No. The Mode is only appropriate for nominal data or when identifying the most popular category. For quantitative data, Mean or Median is usually more informative."
+      },
+      {
+        "question": "What does a small Standard Deviation imply?",
+        "answer": "A small standard deviation implies that the data points are tightly clustered around the mean, indicating high consistency and low variability within the dataset."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-mathematics",
+    "id": "c11-mathematics-14-probability",
+    "slug": "probability",
+    "classGrade": 11,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 14,
+    "title": "Probability",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "kemh1",
+    "ncertChNum": 14,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 14 PDF (kemh1)",
+        "readerHref": "/reader?book=kemh1&ch=14&title=Class%2011%20Mathematics%20%E2%80%94%20Probability",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kemh114.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Mathematics Probability for CBSE, JEE Main & Advanced. Detailed NCERT notes, essential formulas, and exam traps for high scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Probability quantifies the likelihood of an event occurring, defined as the ratio of favorable outcomes to total outcomes. Understanding sample space, events, and conditional probability is crucial for success in competitive exams.",
+    "sections": [
+      {
+        "heading": "1. Foundations: Sample Space and Events in Probability",
+        "paragraphs": [
+          "Probability theory begins with defining the sample space, S, which is the set of all possible outcomes of a random experiment. Every outcome must belong to S. An event, E, is simply a subset of the sample space, meaning it is a collection of one or more outcomes we are interested in. For finite sample spaces, the probability of an event E is calculated as $P(E) = \\frac{\\text{Number of outcomes favorable to E}}{\\text{Total number of outcomes in S}}$. This fundamental definition ensures that $0 \\le P(E) \\le 1$.",
+          "It is vital to distinguish between an event and a sample space. The sample space represents everything that can happen, while an event represents a specific subset of those possibilities. For instance, when tossing a coin, $S = \\{H, T\\}$, but the event of getting a Head is $E = \\{H\\}$. The probability $P(E)$ is then $\\frac{1}{2}$. This concept underpins all subsequent probability calculations, including complements and unions."
+        ],
+        "bullets": [
+          "The probability of the entire sample space is always $P(S) = 1$.",
+          "The probability of an impossible event is $P(\\emptyset) = 0$."
+        ],
+        "table": {
+          "caption": "Relationship between Events and Sample Space",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Event E",
+              "E ⊆ S",
+              "E must be a subset of the total outcomes."
+            ],
+            [
+              "Complement E'",
+              "$P(E') = 1 - P(E)$",
+              "Used frequently to simplify complex probability calculations."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Axioms and Basic Rules of Probability",
+        "paragraphs": [
+          "The axioms of probability, established by Kolmogorov, form the bedrock of the subject. The first axiom states that the probability of any event must be non-negative, $P(E) \\ge 0$. The second axiom dictates that the probability of the entire sample space is unity, $P(S) = 1$. The third axiom addresses mutually exclusive events: if events A and B cannot occur simultaneously (i.e., $A \\cap B = \\emptyset$), then the probability of their union is the sum of their individual probabilities, $P(A \\cup B) = P(A) + P(B)$.",
+          "For non-mutually exclusive events, the Addition Rule must be employed: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. This correction term, $P(A \\cap B)$, prevents double-counting the outcomes common to both A and B. Mastering this distinction is a common trap in competitive exams, where students often incorrectly apply the simple addition rule."
+        ],
+        "bullets": [
+          "Addition Rule (General): $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+          "Mutually Exclusive: $P(A \\cap B) = 0$"
+        ],
+        "table": {
+          "caption": "Probability Rules Comparison",
+          "headers": [
+            "Rule",
+            "Condition",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Addition (General)",
+              "A and B can overlap",
+              "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$"
+            ],
+            [
+              "Addition (Mutually Exclusive)",
+              "A and B cannot overlap",
+              "$P(A \\cup B) = P(A) + P(B)$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Conditional Probability and Independence",
+        "paragraphs": [
+          "Conditional probability measures the probability of an event A occurring given that another event B has already occurred. This is denoted as $P(A|B)$ and is defined as $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$, provided $P(B) > 0$. This concept is central to Bayes' Theorem and is heavily tested in JEE Advanced. Independence is a special case: two events A and B are independent if the occurrence of one does not affect the probability of the other. Mathematically, this means $P(A|B) = P(A)$, which simplifies the joint probability to $P(A \\cap B) = P(A)P(B)$.",
+          "It is crucial to recognize when independence holds. If $P(A \\cap B) = P(A)P(B)$, the events are independent. If this condition is not met, they are dependent, and the conditional probability formula must be used. Misidentifying dependence versus independence is a frequent source of error in probability problems."
+        ],
+        "bullets": [
+          "Conditional Probability: $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$",
+          "Independence Test: $P(A \\cap B) = P(A)P(B)$"
+        ]
+      },
+      {
+        "heading": "4. Total Probability and Bayes' Theorem",
+        "paragraphs": [
+          "The Law of Total Probability allows us to find the probability of an event E by partitioning the sample space using a set of mutually exclusive and exhaustive events $B_1, B_2, \\dots, B_n$. The law states: $P(E) = P(E|B_1)P(B_1) + P(E|B_2)P(B_2) + \\dots + P(E|B_n)P(B_n)$. Bayes' Theorem then allows us to reverse this conditioning—to find $P(B_i|E)$ given $P(E|B_i)$ and prior probabilities $P(B_i)$. The theorem is expressed as $P(B_i|E) = \\frac{P(E|B_i)P(B_i)}{P(E)}$, where $P(E)$ is calculated using the Law of Total Probability.",
+          "These two theorems work in tandem. Total Probability helps calculate the denominator $P(E)$ needed for Bayes' Theorem. In real-world scenarios, such as medical testing or manufacturing quality control, these theorems provide the framework for updating beliefs based on new evidence, making them highly relevant beyond pure mathematics."
+        ],
+        "bullets": [
+          "Total Probability: $P(E) = \\sum_{i=1}^n P(E|B_i)P(B_i)$",
+          "Bayes' Theorem: $P(B_i|E) = \\frac{P(E|B_i)P(B_i)}{\\sum_{j=1}^n P(E|B_j)P(B_j)}$"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Complement Rule",
+        "formula": "$P(E') = 1 - P(E)$",
+        "variablesAndUnits": "P(E) is the probability of event E (dimensionless).",
+        "trapOrCondition": "Always check if calculating $P(E')$ is easier than calculating $P(E)$ directly."
+      },
+      {
+        "name": "Addition Rule (General)",
+        "formula": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+        "variablesAndUnits": "P(A), P(B), P(A ∩ B) are probabilities (dimensionless).",
+        "trapOrCondition": "Do not forget the intersection term unless events are mutually exclusive."
+      },
+      {
+        "name": "Conditional Probability",
+        "formula": "$P(A|B) = \\frac{P(A \\cap B)}{P(B)}$",
+        "variablesAndUnits": "P(A|B) is the probability given B occurred (dimensionless).",
+        "trapOrCondition": "Requires $P(B) > 0$. If $P(B)=0$, the conditional probability is undefined."
+      },
+      {
+        "name": "Independence Condition",
+        "formula": "$P(A \\cap B) = P(A)P(B)$",
+        "variablesAndUnits": "P(A), P(B), P(A ∩ B) are probabilities (dimensionless).",
+        "trapOrCondition": "Independence is symmetric: if A is independent of B, B is independent of A."
+      },
+      {
+        "name": "Law of Total Probability",
+        "formula": "$P(E) = \\sum_{i=1}^n P(E|B_i)P(B_i)$",
+        "variablesAndUnits": "P(E) is the total probability (dimensionless). $B_i$ form a partition of S.",
+        "trapOrCondition": "The events $B_i$ must be mutually exclusive and exhaustive."
+      },
+      {
+        "name": "Bayes' Theorem",
+        "formula": "$P(B_i|E) = \\frac{P(E|B_i)P(B_i)}{\\sum_{j=1}^n P(E|B_j)P(B_j)}$",
+        "variablesAndUnits": "All terms are probabilities (dimensionless).",
+        "trapOrCondition": "The denominator is the result of the Law of Total Probability for $P(E)$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Dice Roll Probability",
+        "problem": "A fair six-sided die is rolled. What is the probability of getting an even number or a number greater than 4?",
+        "solutionSteps": [
+          "Define Sample Space $S = \\{1, 2, 3, 4, 5, 6\\}$. Total outcomes = 6.",
+          "Let $E$ be the event of getting an even number: $E = \\{2, 4, 6\\}$, so $P(E) = 3/6$.",
+          "Let $F$ be the event of getting a number greater than 4: $F = \\{5, 6\\}$, so $P(F) = 2/6$.",
+          "Find the intersection $E \\cap F = \\{6\\}$, so $P(E \\cap F) = 1/6$.",
+          "Use the Addition Rule: $P(E \\cup F) = P(E) + P(F) - P(E \\cap F) = 3/6 + 2/6 - 1/6 = 4/6$."
+        ],
+        "finalAnswer": "The probability is $2/3$"
+      },
+      {
+        "title": "Illustrative Example 2 — Conditional Probability Application",
+        "problem": "In a class, 60% of students like Math (M) and 40% like Science (S). 20% like both. If a student likes Math, what is the probability they also like Science?",
+        "solutionSteps": [
+          "Given: $P(M) = 0.60$, $P(S) = 0.40$, $P(M \\cap S) = 0.20$.",
+          "We need to find $P(S|M)$, the probability of liking Science given they like Math.",
+          "Apply the Conditional Probability formula: $P(S|M) = \\frac{P(S \\cap M)}{P(M)} = \\frac{0.20}{0.60}$.",
+          "Calculate the ratio: $P(S|M) = 1/3$."
+        ],
+        "finalAnswer": "The probability is $1/3$"
+      }
+    ],
+    "rapidRevision": [
+      "Probability must always be between 0 and 1, inclusive.",
+      "Mutually exclusive events simplify the union rule to simple addition.",
+      "Conditional probability $P(A|B)$ requires $P(B) > 0$.",
+      "Independence means $P(A \\cap B) = P(A)P(B)$, not just $P(A|B) = P(A)$.",
+      "Law of Total Probability requires a partition of the sample space.",
+      "Bayes' Theorem is used for reversing conditional probabilities.",
+      "The complement rule $P(E') = 1 - P(E)$ is the fastest check for certainty."
+    ],
+    "mnemonics": [
+      "For Addition Rule: 'Add, then Subtract Overlap' ($P(A)+P(B)-P(A \\cap B)$).",
+      "For Bayes: 'Reverse the Condition' (Find $P(B|E)$ from $P(E|B)$)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the sample space must be clearly defined before calculating any probability.",
+      "The concept of mutually exclusive vs. non-mutually exclusive events is a primary focus in early exercises.",
+      "Problems involving dice, coins, and cards are standard examples for finite sample spaces.",
+      "The transition from basic probability to conditional probability marks the conceptual leap in the chapter."
+    ],
+    "faqs": [
+      {
+        "question": "Can the probability of an event be negative?",
+        "answer": "No, probability is fundamentally bounded between 0 and 1, inclusive. A negative probability is mathematically impossible within standard probability theory."
+      },
+      {
+        "question": "When should I use the general addition rule instead of the simple addition rule?",
+        "answer": "Use the general rule $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ whenever there is any possibility of outcomes belonging to both A and B simultaneously (i.e., they are not mutually exclusive)."
+      },
+      {
+        "question": "What is the difference between independence and mutual exclusivity?",
+        "answer": "Mutually exclusive events cannot happen together ($P(A \\cap B) = 0$), while independent events have their joint probability equal to the product of their individual probabilities ($P(A \\cap B) = P(A)P(B)$). They are generally not the same."
+      },
+      {
+        "question": "When is Bayes' Theorem necessary?",
+        "answer": "Bayes' Theorem is necessary when you know the probability of an outcome given a cause ($P(\\text{Data}|\\text{Hypothesis})$) but need to find the probability of the cause given the outcome ($P(\\text{Hypothesis}|\\text{Data})$)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]

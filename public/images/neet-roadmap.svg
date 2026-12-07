@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EC4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BE185D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad6)"/>
+  <text x="600" y="100" font-size="64" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">NEET Roadmap</text>
+  <g opacity="0.2">
+    <circle cx="250" cy="280" r="70" fill="white"/>
+    <circle cx="600" cy="280" r="70" fill="white"/>
+    <circle cx="950" cy="280" r="70" fill="white"/>
+  </g>
+  <circle cx="250" cy="280" r="50" fill="#34D399" stroke="white" stroke-width="2"/>
+  <circle cx="600" cy="280" r="50" fill="#60A5FA" stroke="white" stroke-width="2"/>
+  <circle cx="950" cy="280" r="50" fill="#FBBF24" stroke="white" stroke-width="2"/>
+  <text x="250" y="290" font-size="28" text-anchor="middle" fill="white" font-family="Arial">B</text>
+  <text x="600" y="290" font-size="28" text-anchor="middle" fill="white" font-family="Arial">C</text>
+  <text x="950" y="290" font-size="28" text-anchor="middle" fill="white" font-family="Arial">P</text>
+  <text x="250" y="380" font-size="18" text-anchor="middle" font-weight="bold" fill="white" font-family="Arial">Biology</text>
+  <text x="600" y="380" font-size="18" text-anchor="middle" font-weight="bold" fill="white" font-family="Arial">Chemistry</text>
+  <text x="950" y="380" font-size="18" text-anchor="middle" font-weight="bold" fill="white" font-family="Arial">Physics</text>
+  <rect x="100" y="480" width="1000" height="110" rx="10" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <text x="600" y="525" font-size="20" text-anchor="middle" fill="white" font-family="Arial">Comprehensive guide with difficulty progression and mock integration</text>
+  <text x="600" y="570" font-size="18" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">Chapter-wise approach • High-yield topics • 1-year timeline</text>
+</svg>

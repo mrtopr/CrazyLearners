@@ -1,0 +1,12 @@
+crazy_learners:
+  primary_color: "#D97757"
+  accent_color: "#649BCC"
+  logo_url: "/cl-logo.svg"
+  footer_text: "© 2026 Crazy Learners by Sachin Kumar"
+  attribution:
+    show_on_notes: true
+    show_on_videos: true
+    watermark_opacity: 0.15
+  trust_badges:
+    verified_content: "✅ Crazy Learners Verified"
+    ai_assisted: "🤖 AI-Drafted, Mentor-Approved"

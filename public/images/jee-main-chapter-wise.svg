@@ -1,0 +1,22 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad7)"/>
+  <text x="600" y="120" font-size="56" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">JEE Main 2025</text>
+  <text x="600" y="180" font-size="36" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="Arial">Chapter-wise Weightage</text>
+  <g stroke="white" stroke-width="2" fill="none">
+    <rect x="150" y="280" width="200" height="200" fill="rgba(255,255,255,0.1)"/>
+    <rect x="500" y="250" width="200" height="230" fill="rgba(255,255,255,0.1)"/>
+    <rect x="850" y="300" width="200" height="180" fill="rgba(255,255,255,0.1)"/>
+  </g>
+  <text x="250" y="370" font-size="24" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Physics</text>
+  <text x="250" y="410" font-size="18" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">100%</text>
+  <text x="600" y="350" font-size="24" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Chemistry</text>
+  <text x="600" y="390" font-size="18" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">100%</text>
+  <text x="950" y="380" font-size="24" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Maths</text>
+  <text x="950" y="420" font-size="18" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">100%</text>
+</svg>

@@ -1,0 +1,3102 @@
+[
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-1-chemical-reactions-and-equations",
+    "slug": "chemical-reactions-and-equations",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 1,
+    "title": "Chemical Reactions and Equations",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=1&title=Class%2010%20Science%20%E2%80%94%20Chemical%20Reactions%20and%20Equations",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Chemical Reactions and Equations notes for CBSE, JEE, and NEET. Understand types, balancing, and redox reactions with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Chemical reactions involve the rearrangement of atoms, which must be balanced to satisfy the Law of Conservation of Mass. Understanding exothermic, endothermic, and redox reactions is crucial for CBSE and foundation level success.",
+    "sections": [
+      {
+        "heading": "1. What is a Chemical Reaction and How Do We Represent It?",
+        "paragraphs": [
+          "A chemical reaction is a process where one or more substances, called reactants, are transformed into one or more new substances, called products. This transformation involves the breaking and forming of chemical bonds, resulting in entirely new chemical identities. To represent this change accurately, we write a chemical equation, ensuring that the number of atoms of each element on the reactant side equals the number of atoms on the product side, adhering strictly to the Law of Conservation of Mass.",
+          "Balancing a chemical equation is not merely an arbitrary step; it is a fundamental chemical requirement. We use stoichiometric coefficients (the numbers placed before chemical formulas) to ensure mass is conserved. For instance, the reaction between hydrogen and oxygen to form water, $2\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O}$, correctly shows that 4 hydrogen atoms and 2 oxygen atoms are present on both sides, unlike an unbalanced form."
+        ],
+        "bullets": [
+          "Reactants are the starting materials; products are the substances formed.",
+          "Balancing ensures the Law of Conservation of Mass is upheld."
+        ],
+        "table": {
+          "caption": "Chemical Equation Components",
+          "headers": [
+            "Symbol",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "→",
+              "Yields/Reacts to form",
+              "$\\text{A} + \\text{B} \\rightarrow \\text{C}$"
+            ],
+            [
+              "$\\Delta$",
+              "Indicates heat exchange (Exothermic/Endothermic)",
+              "$\\text{Reactants} \\rightarrow \\text{Products} + \\Delta$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Classifying Chemical Reactions: Types and Characteristics",
+        "paragraphs": [
+          "Chemical reactions are categorized based on how reactants transform into products. Decomposition reactions, such as the thermal decomposition of calcium carbonate, $CaCO_3 \\rightarrow CaO + CO_2$, break down a single compound. Conversely, combination reactions, like the formation of quicklime, $CaO + H_2O \\rightarrow Ca(OH)_2$, join two or more substances. Displacement reactions occur when a more reactive element replaces a less reactive one in a compound solution, a concept tested heavily in practical exams.",
+          "Redox reactions are central to chemical change, involving the transfer of electrons. Oxidation is the loss of electrons (or gain of oxygen), while reduction is the gain of electrons (or loss of oxygen). In these reactions, one substance is oxidized while another is simultaneously reduced; they never happen independently. This coupled nature is a key distinction from simple precipitation or neutralization."
+        ],
+        "bullets": [
+          "Combination: $A + B \\rightarrow AB$",
+          "Decomposition: $AB \\rightarrow A + B$",
+          "Displacement: $A + BC \\rightarrow AC + B$ (if A is more reactive than B)"
+        ],
+        "table": {
+          "caption": "Comparison of Key Reaction Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Exothermic",
+              "Releases heat ($\\Delta H < 0$)",
+              "Temperature increases (e.g., respiration)"
+            ],
+            [
+              "Endothermic",
+              "Absorbs heat ($\\Delta H > 0$)",
+              "Temperature decreases (e.g., photosynthesis)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Precipitation, Neutralization, and Effects of Reactions",
+        "paragraphs": [
+          "Precipitation reactions occur when two soluble ionic compounds react in an aqueous solution to form an insoluble solid, known as a precipitate. This is often tested using solubility rules. Neutralization is a specific type of acid-base reaction where an acid and a base react to form salt and water, e.g., $HCl + NaOH \\rightarrow NaCl + H_2O$. Furthermore, reactions can sometimes be reversible, indicated by a double arrow, $\\rightleftharpoons$, suggesting dynamic equilibrium, although the focus in Class 10 is on the net change.",
+          "The color change observed during reactions, such as the rusting of iron ($4\\text{Fe} + 3\\text{O}_2 + 2x\\text{H}_2\\text{O} \\rightarrow 2\\text{Fe}_2\\text{O}_3 \\cdot x\\text{H}_2\\text{O}$), is a visible manifestation of chemical change. Rusting is a slow oxidation process, highlighting the environmental relevance of these chemical principles."
+        ],
+        "bullets": [
+          "Precipitate is an insoluble solid formed in solution.",
+          "Neutralization always yields salt and water.",
+          "Rusting is an example of slow oxidation."
+        ],
+        "table": {
+          "caption": "Reaction Type Summary",
+          "headers": [
+            "Type",
+            "General Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Precipitation",
+              "Soluble Salts $\\rightarrow$ Insoluble Solid",
+              "$\\text{AgNO}_3 + \\text{NaCl} \\rightarrow \\text{AgCl} \\downarrow + \\text{NaNO}_3$"
+            ],
+            [
+              "Neutralization",
+              "Acid + Base $\\rightarrow$ Salt + Water",
+              "$\\text{H}_2\\text{SO}_4 + 2\\text{KOH} \\rightarrow \\text{K}_2\\text{SO}_4 + 2\\text{H}_2\\text{O}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Factors Affecting Reaction Rate and Corrosion Prevention",
+        "paragraphs": [
+          "The rate of a chemical reaction is influenced by several factors, including temperature, concentration, surface area, and presence of a catalyst. Increasing temperature generally increases the kinetic energy of reactant molecules, leading to more frequent and energetic collisions, thus speeding up the reaction. Catalysts lower the activation energy ($E_a$) required for the reaction to proceed without being consumed themselves. Corrosion, like rusting, is an unwanted oxidation process. To prevent it, methods such as painting, greasing, galvanization (coating with zinc), and electroplating are employed, effectively isolating the metal from oxygen and moisture.",
+          "Understanding these factors is vital for industrial applications, such as optimizing chemical synthesis or protecting infrastructure. For example, in industrial processes, temperature control is critical to maximize yield while minimizing energy costs, directly linking chemical kinetics to engineering practice."
+        ],
+        "bullets": [
+          "Catalyst lowers activation energy ($E_a$) but does not affect $\\Delta H$.",
+          "Increasing surface area increases the frequency of effective collisions.",
+          "Galvanization prevents rusting by sacrificial protection."
+        ],
+        "table": {
+          "caption": "Factors Affecting Reaction Rate",
+          "headers": [
+            "Factor",
+            "Effect on Rate",
+            "Mechanism"
+          ],
+          "rows": [
+            [
+              "Temperature",
+              "Increases",
+              "Higher kinetic energy"
+            ],
+            [
+              "Concentration",
+              "Increases",
+              "More frequent collisions"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Law of Conservation of Mass",
+        "formula": "$Total Mass of Reactants = Total Mass of Products$",
+        "variablesAndUnits": "Mass (m) in kilograms (kg) or grams (g)",
+        "trapOrCondition": "Must be satisfied exactly after balancing the chemical equation."
+      },
+      {
+        "name": "Exothermic/Endothermic Change",
+        "formula": "$\\Delta H < 0$ (Exo); $\\Delta H > 0$ (Endo)",
+        "variablesAndUnits": "$\\Delta H$ is enthalpy change in Joules (J) or kJ",
+        "trapOrCondition": "Exothermic reactions release heat to the surroundings; endothermic absorb it."
+      },
+      {
+        "name": "Oxidation/Reduction Definition",
+        "formula": "Oxidation: Loss of $e^-$; Reduction: Gain of $e^-$",
+        "variablesAndUnits": "Electron charge ($e^-$) in elementary charge units",
+        "trapOrCondition": "Remember the mnemonic OIL RIG (Oxidation Is Loss, Reduction Is Gain)."
+      },
+      {
+        "name": "Reaction Stoichiometry",
+        "formula": "$aA + bB \\rightarrow cC + dD$",
+        "variablesAndUnits": "$a, b, c, d$ are stoichiometric coefficients (unitless integers)",
+        "trapOrCondition": "Coefficients must be the smallest possible whole numbers."
+      },
+      {
+        "name": "Activation Energy",
+        "formula": "$E_a$",
+        "variablesAndUnits": "$E_a$ is energy barrier in Joules (J)",
+        "trapOrCondition": "Catalysts reduce $E_a$ but do not change the overall $\\Delta H$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Balancing a Complex Reaction",
+        "problem": "Balance the following chemical equation: $\\text{Fe} + \\text{H}_2\\text{O} \\rightarrow \\text{Fe}_3\\text{O}_4 + \\text{H}_2$",
+        "solutionSteps": [
+          "Count atoms on the reactant side: Fe=1, H=2, O=1.",
+          "Count atoms on the product side: Fe=3, O=4, H=2.",
+          "Adjust coefficients to balance Fe (requires 3 Fe on left) and O (requires 4 H2O on left).",
+          "The balanced equation is: $3\\text{Fe} + 4\\text{H}_2\\text{O} \\rightarrow \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$"
+        ],
+        "finalAnswer": "The balanced equation is $3\\text{Fe} + 4\\text{H}_2\\text{O} \\rightarrow \\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$"
+      },
+      {
+        "title": "Illustrative Example 2 — Identifying Reaction Type",
+        "problem": "Identify the type of reaction for the equation: $\\text{Zn} + \\text{CuSO}_4 \\rightarrow \\text{ZnSO}_4 + \\text{Cu}$.",
+        "solutionSteps": [
+          "Observe that Zinc ($\\text{Zn}$) replaces Copper ($\\text{Cu}$) in the sulfate compound.",
+          "Zinc is more reactive than Copper, allowing displacement.",
+          "This fits the pattern $A + BC \\rightarrow AC + B$."
+        ],
+        "finalAnswer": "This is a Single Displacement Reaction (and a Redox reaction)."
+      }
+    ],
+    "rapidRevision": [
+      "Law of Conservation of Mass is the basis for balancing equations.",
+      "Exothermic reactions release heat ($\\Delta H < 0$); Endothermic absorb heat ($\\Delta H > 0$).",
+      "Oxidation = Loss of $e^-$; Reduction = Gain of $e^-$.",
+      "Catalysts speed up reactions by lowering Activation Energy ($E_a$).",
+      "Galvanization prevents rusting via sacrificial protection.",
+      "Precipitation reactions form an insoluble solid in solution."
+    ],
+    "mnemonics": [
+      "OIL RIG: Oxidation Is Loss, Reduction Is Gain (for electron transfer).",
+      "C-D-D-P: Combination, Decomposition, Displacement, Precipitation (for reaction types)."
+    ],
+    "ncertHighlights": [
+      "The rusting of iron is represented by the formation of hydrated ferric oxide, $\\text{Fe}_2\\text{O}_3 \\cdot x\\text{H}_2\\text{O}$.",
+      "The double arrow $\\rightleftharpoons$ signifies a reversible reaction reaching dynamic equilibrium.",
+      "Galvanization involves coating iron with a more reactive metal, typically zinc.",
+      "All chemical equations must be balanced to satisfy the Law of Conservation of Mass."
+    ],
+    "faqs": [
+      {
+        "question": "Why must we balance chemical equations?",
+        "answer": "We balance equations to adhere to the Law of Conservation of Mass, which states that mass cannot be created or destroyed during a chemical reaction. This means the number of atoms of every element must be identical on both the reactant and product sides."
+      },
+      {
+        "question": "What is the difference between an exothermic and an endothermic reaction?",
+        "answer": "An exothermic reaction releases energy (usually as heat) into the surroundings, resulting in a decrease in enthalpy ($\\Delta H < 0$). An endothermic reaction absorbs energy from the surroundings, causing a temperature drop and having a positive enthalpy change ($\\Delta H > 0$)."
+      },
+      {
+        "question": "How does a catalyst affect a chemical reaction?",
+        "answer": "A catalyst increases the rate of a reaction by providing an alternative reaction pathway with a lower activation energy ($E_a$). Crucially, the catalyst is not consumed in the overall reaction and does not change the final enthalpy change ($\\Delta H$) of the process."
+      },
+      {
+        "question": "What is a precipitate and how is it formed?",
+        "answer": "A precipitate is an insoluble solid that forms when two or more soluble ionic compounds are mixed in an aqueous solution. Its formation is identified by the appearance of a cloudy, undissolved solid in the reaction mixture, governed by solubility rules."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-2-acids-bases-and-salts",
+    "slug": "acids-bases-and-salts",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 2,
+    "title": "Acids Bases and Salts",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=2&title=Class%2010%20Science%20%E2%80%94%20Acids%20Bases%20and%20Salts",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Acids Bases and Salts: Comprehensive NCERT notes covering definitions, indicators, pH scale, and important chemical formulas for CBSE/Foundation exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Acids are proton donors ($H^+$) and bases are proton acceptors ($OH^-$), characterized by low pH (<7); neutralization reactions always yield salt and water. Understanding pH and the preparation of common salts like $\\text{Na}_2\\text{CO}_3$ is crucial for board success.",
+    "sections": [
+      {
+        "heading": "1. Defining Acids and Bases: Arrhenius and Brønsted-Lowry Concepts",
+        "paragraphs": [
+          "In the context of Class 10 chemistry, acids are substances that produce hydrogen ions ($H^+$) when dissolved in water, while bases produce hydroxide ions ($OH^-$). The Arrhenius theory provides a simple foundation for these definitions. However, the Brønsted-Lowry theory offers a more universal view, defining an acid as a proton ($H^+$) donor and a base as a proton acceptor. This distinction is vital because it allows us to classify reactions beyond just aqueous solutions, such as in ammonia ($\\text{NH}_3$) reacting with water.",
+          "A key concept here is the conjugate pair. When an acid donates a proton, its conjugate base is formed, and when a base accepts a proton, its conjugate acid is formed. For example, in the reaction $\\text{NH}_3 + \\text{H}_2\\text{O} \\rightleftharpoons \\text{NH}_4^+ + \\text{OH}^-$, $\\text{NH}_3$ acts as a base and $\\text{H}_2\\text{O}$ acts as an acid, and vice versa, demonstrating amphoteric behavior in water."
+        ],
+        "bullets": [
+          "Arrhenius: Acid $\\rightarrow H^+$ in water; Base $\\rightarrow OH^-$ in water.",
+          "Brønsted-Lowry: Acid = Proton Donor; Base = Proton Acceptor.",
+          "Amphoteric substances can act as both acids and bases depending on the medium."
+        ],
+        "table": {
+          "caption": "Comparison of Acid and Base Properties",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Acids",
+              "Taste sour, turn blue litmus red, pH < 7",
+              "Strong acids fully dissociate; weak acids partially dissociate."
+            ],
+            [
+              "Bases",
+              "Taste bitter, feel soapy, turn red litmus blue, pH > 7",
+              "Indicators change color distinctly in basic solutions."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The pH Scale and Strength of Solutions",
+        "paragraphs": [
+          "The pH scale is a logarithmic measure of the hydrogen ion concentration, defined as $\\text{pH} = -\\log[H^+]$. A pH of 7 indicates a neutral solution (like pure water at $25^\\circ\\text{C}$), below 7 is acidic, and above 7 is basic. The scale is logarithmic, meaning a change of one unit (e.g., from pH 3 to pH 4) represents a tenfold change in ion concentration, not just a unit change. Strong acids/bases completely dissociate, leading to very low/high pH values, whereas weak acids/bases show partial dissociation, resulting in pH values closer to 7.",
+          "The relationship between $\\text{pH}$ and $\\text{pOH}$ in aqueous solutions at $25^\\circ\\text{C}$ is $\\text{pH} + \\text{pOH} = 14$. Since $\\text{pOH} = -\\log[OH^-]$, this links the concentration of both ions. For example, a solution with $[\\text{H}^+] = 10^{-4} \\text{ mol/L}$ has a $\\text{pH}$ of 4, indicating a moderately acidic solution."
+        ],
+        "bullets": [
+          "$\\text{pH} = -\\log[H^+]$",
+          "Neutral $\\text{pH} = 7$ (at $25^\\circ\\text{C}$)",
+          "Strong solutions have extreme $\\text{pH}$ values (e.g., $\\text{pH} < 1$ or $\\text{pH} > 13$)."
+        ]
+      },
+      {
+        "heading": "3. Chemical Reactions: Neutralization and Salt Formation",
+        "paragraphs": [
+          "Neutralization is the reaction between an acid and a base, which invariably produces a salt and water. For instance, $\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$. The resulting salt's $\\text{pH}$ depends on the strength of the parent acid and base. Salts derived from strong acid/strong base (like $\\text{NaCl}$) are neutral ($\\text{pH} \\approx 7$). Salts from weak acid/strong base (like $\\text{NH}_4\\text{Cl}$) are acidic, and vice versa. This concept is critical for understanding buffer solutions, though buffers are detailed further in higher classes.",
+          "Furthermore, salts can be prepared through precipitation, double displacement, or by the reaction of an acid with a carbonate (e.g., $\\text{CaCO}_3 + 2\\text{HCl} \\rightarrow \\text{CaCl}_2 + \\text{H}_2\\text{O} + \\text{CO}_2$). The evolution of carbon dioxide ($\\text{CO}_2$) upon reaction with acid is a definitive test for carbonate presence, which is a high-yield exam question."
+        ],
+        "bullets": [
+          "Acid + Base $\\rightarrow$ Salt + Water (Neutralization)",
+          "Strong/Strong $\\rightarrow$ Neutral Salt ($\\text{pH}=7$)",
+          "Weak/Strong $\\rightarrow$ Acidic Salt ($\\text{pH}<7$)",
+          "Carbonate reaction produces $\\text{CO}_2$ gas."
+        ]
+      },
+      {
+        "heading": "4. Important Compounds: Salts and Water of Crystallisation",
+        "paragraphs": [
+          "Several industrially important compounds are salts derived from strong/weak acids and bases. Sodium hydroxide ($\\text{NaOH}$), bleaching powder ($\\text{CaOCl}_2$), baking soda ($\\text{NaHCO}_3$), and plaster of Paris ($\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$) are key examples. Water of crystallisation refers to the fixed number of water molecules chemically associated with a crystalline salt, such as in $\\text{CuSO}_4 \\cdot 5\\text{H}_2\\text{O}$. Heating these salts drives off this water, often used in industrial processes or for drying.",
+          "Baking soda ($\\text{NaHCO}_3$) is used as a mild base in baking because it decomposes upon heating to produce $\\text{CO}_2$, which causes the bread to rise. Plaster of Paris is prepared by heating gypsum ($\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$) to $100^\\circ\\text{C}$ to remove three-quarters of its water of crystallisation, yielding $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$, which can then re-absorb water to set."
+        ],
+        "bullets": [
+          "Baking Soda Formula: $\\text{NaHCO}_3$",
+          "Plaster of Paris Formula: $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$",
+          "Water of Crystallisation is chemically bound, not just adsorbed.",
+          "Bleaching powder is used for disinfecting water and bleaching textiles."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "pH Calculation",
+        "formula": "$\\text{pH} = -\\log[H^+]$",
+        "variablesAndUnits": "$\\text{pH}$: Unitless; $[H^+]$: Molarity ($\\text{mol/L}$)",
+        "trapOrCondition": "Remember the negative sign; a tenfold decrease in $[H^+]$ means a one-unit increase in $\\text{pH}$."
+      },
+      {
+        "name": "pH and pOH Relation",
+        "formula": "$\\text{pH} + \\text{pOH} = 14$",
+        "variablesAndUnits": "$\\text{pH}, \\text{pOH}$: Unitless",
+        "trapOrCondition": "This relationship is strictly valid at $25^\\circ\\text{C}$."
+      },
+      {
+        "name": "Neutralization Equation",
+        "formula": "$\\text{Acid} + \\text{Base} \\rightarrow \\text{Salt} + \\text{H}_2\\text{O}$",
+        "variablesAndUnits": "Stoichiometric coefficients (unitless)",
+        "trapOrCondition": "Ensure complete ionic equation shows $H^+$ and $OH^-$ combining to form $\\text{H}_2\\text{O}$."
+      },
+      {
+        "name": "Plaster of Paris Preparation",
+        "formula": "$\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O} \\xrightarrow{100^\\circ\\text{C}} \\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O} + \\frac{3}{2}\\text{H}_2\\text{O}$",
+        "variablesAndUnits": "Temperature: $100^\\circ\\text{C}$",
+        "trapOrCondition": "The ratio $2:1/2$ is crucial; heating to $100^\\circ\\text{C}$ is the standard procedure."
+      },
+      {
+        "name": "Baking Soda Decomposition",
+        "formula": "$\\text{2NaHCO}_3 \\xrightarrow{\\text{Heat}} \\text{Na}_2\\text{CO}_3 + \\text{H}_2\\text{O} + \\text{CO}_2$",
+        "variablesAndUnits": "Stoichiometric coefficients (unitless)",
+        "trapOrCondition": "The evolution of $\\text{CO}_2$ is the mechanism for leavening."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Determining pH from Ion Concentration",
+        "problem": "A solution of hydrochloric acid ($\\text{HCl}$) has a hydrogen ion concentration of $1.0 \\times 10^{-3} \\text{ mol/L}$. Calculate the $\\text{pH}$ of this solution.",
+        "solutionSteps": [
+          "Step 1: Identify the given concentration: $[H^+] = 1.0 \\times 10^{-3} \\text{ mol/L}$.",
+          "Step 2: Apply the $\\text{pH}$ formula: $\\text{pH} = -\\log[H^+]$.",
+          "Step 3: Calculate: $\\text{pH} = -\\log(1.0 \\times 10^{-3}) = 3.0$."
+        ],
+        "finalAnswer": "The $\\text{pH}$ of the $\\text{HCl}$ solution is 3.0 (Unitless)."
+      },
+      {
+        "title": "Illustrative Example 2 — Neutralization Reaction Stoichiometry",
+        "problem": "What mass of $\\text{NaOH}$ (Molar Mass = $40 \\text{ g/mol}$) is required to completely neutralize $20 \\ \\text{mL}$ of $0.1 \\ \\text{M}$ $\\text{HCl}$?",
+        "solutionSteps": [
+          "Step 1: Calculate moles of $\\text{HCl}$: Moles = Molarity $\\times$ Volume (in L) = $0.1 \\ \\text{mol/L} \\times 0.020 \\text{ L} = 0.002 \\text{ moles}$.",
+          "Step 2: Use the neutralization stoichiometry ($\\text{HCl} + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{H}_2\\text{O}$), the mole ratio is $1:1$. Thus, $0.002 \\text{ moles}$ of $\\text{NaOH}$ are needed.",
+          "Step 3: Calculate mass of $\\text{NaOH}$: Mass = Moles $\\times$ Molar Mass = $0.002 \\text{ moles} \\times 40 \\text{ g/mol} = 0.08 \\text{ g}$."
+        ],
+        "finalAnswer": "The required mass of $\\text{NaOH}$ is $0.08 \\text{ g}$."
+      }
+    ],
+    "rapidRevision": [
+      "Acids taste sour; bases taste bitter and feel soapy.",
+      "$\\text{pH} < 7$ is acidic; $\\text{pH} > 7$ is basic; $\\text{pH} = 7$ is neutral.",
+      "Neutralization always produces salt and water.",
+      "$\\text{CaSO}_4 \\cdot 2\\text{H}_2\\text{O}$ (Gypsum) $\\rightarrow$ $\\text{CaSO}_4 \\cdot \\frac{1}{2}\\text{H}_2\\text{O}$ (Plaster of Paris) upon heating.",
+      "Baking soda ($\\text{NaHCO}_3$) decomposes to release $\\text{CO}_2$ for leavening.",
+      "Strong acid/strong base salts are neutral; weak/strong salts are acidic."
+    ],
+    "mnemonics": [
+      "Salty, Sour, Soap-y: Acids are sour and turn litmus red; bases are soapy and turn litmus blue.",
+      "P-H-A: Proton is Acid, Hydroxide is Base (for basic definitions)."
+    ],
+    "ncertHighlights": [
+      "The reaction of carbonates with acids produces carbon dioxide gas, which is tested by passing it through lime water ($\\text{Ca}(\\text{OH})_2$).",
+      "Plaster of Paris is used in the construction industry for making molds and casts due to its setting property.",
+      "Indicators like litmus, methyl orange, and phenolphthale show distinct color changes in acidic and basic media.",
+      "The $\\text{pH}$ of a salt solution depends on the hydrolysis of the ions, not just the salt itself."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a strong and a weak acid?",
+        "answer": "A strong acid (like $\\text{HCl}$) dissociates completely in water, releasing maximum $H^+$. A weak acid (like $\\text{CH}_3\\text{COOH}$) dissociates only partially, resulting in fewer $H^+$ ions and a $\\text{pH}$ closer to 7."
+      },
+      {
+        "question": "Why is $\\text{pH}$ a logarithmic scale?",
+        "answer": "Because the concentration of $H^+$ ions can vary over many orders of magnitude (e.g., $10^{-1}$ to $10^{-14}$). The logarithmic scale compresses this vast range into a manageable 0 to 14 scale."
+      },
+      {
+        "question": "What is the chemical formula for bleaching powder?",
+        "answer": "Bleaching powder is calcium oxychloride, $\\text{CaOCl}_2$. It is prepared by passing chlorine gas over slaked lime ($\\text{Ca}(\\text{OH})_2$)."
+      },
+      {
+        "question": "Can a salt solution be acidic, basic, or neutral?",
+        "answer": "Yes, it depends on the parent acid and base. Salts from strong/strong parents are neutral; weak/strong or strong/weak parents yield acidic or basic salt solutions, respectively."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-3-metals-and-non-metals",
+    "slug": "metals-and-non-metals",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 3,
+    "title": "Metals and Non-Metals",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=3&title=Class%2010%20Science%20%E2%80%94%20Metals%20and%20Non-Metals",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Metals and Non-Metals: Comprehensive NCERT notes covering properties, reactivity series, extraction, and chemical reactions for CBSE & Foundation exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Metals are generally lustrous, malleable, ductile, and good conductors, while non-metals are brittle and poor conductors; their chemical behavior is dictated by their tendency to lose or gain electrons.",
+    "sections": [
+      {
+        "heading": "1. What are Metals and Non-Metals, and How Do They Differ in Properties?",
+        "paragraphs": [
+          "Metals are elements typically found on the left and center of the periodic table, characterized by a characteristic metallic luster, high thermal and electrical conductivity, malleability (ability to be hammered into sheets), and ductility (ability to be drawn into wires). They tend to lose electrons to form positive ions or cations, which underpins their chemical reactivity in ionic bonding.",
+          "Conversely, non-metals are found on the upper right side; they are generally dull, brittle, poor conductors of heat and electricity (insulators), and do not exhibit malleability or ductility. They tend to gain electrons to form negative ions or anions, leading to the formation of covalent compounds when reacting with other non-metals."
+        ],
+        "bullets": [
+          "Metals form cations ($M \\rightarrow M^{n+} + n e^-$).",
+          "Non-metals form anions ($X + n e^- \\rightarrow X^{n-}$)."
+        ],
+        "table": {
+          "caption": "Comparison of Key Physical Properties",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Malleability/Ductility",
+              "High (Metals)",
+              "Non-metals are brittle."
+            ],
+            [
+              "Conductivity",
+              "High (Metals)",
+              "Non-metals are insulators (except Graphite)."
+            ],
+            [
+              "State at Room Temp",
+              "Mostly solid (except Hg)",
+              "Can be solid, liquid, or gas (e.g., O2, Br2)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Understanding Chemical Reactivity: The Reactivity Series",
+        "paragraphs": [
+          "The reactivity of metals determines how they react with acids, water, and each other. The metal reactivity series arranges metals in descending order of their tendency to lose electrons. A more reactive metal can displace a less reactive metal from its salt solution. For instance, if we have a solution of copper sulfate, zinc, being more reactive, will displace copper: $Zn(s) + CuSO_4(aq) \\rightarrow ZnSO_4(aq) + Cu(s)$.",
+          "This concept is crucial for predicting chemical outcomes in redox reactions. The displacement reaction is a single displacement reaction, where the more electropositive element takes the place of the less electropositive element in a compound. This principle helps in understanding the order of reactions in industrial processes like refining."
+        ],
+        "bullets": [
+          "Reactivity dictates displacement reactions.",
+          "More reactive metal displaces less reactive metal from its salt solution."
+        ],
+        "table": {
+          "caption": "General Reactivity Trend",
+          "headers": [
+            "Reactivity Level",
+            "Example Metal",
+            "Reaction Tendency"
+          ],
+          "rows": [
+            [
+              "High",
+              "K, Na, Ca",
+              "Reacts vigorously with water/acid"
+            ],
+            [
+              "Medium",
+              "Zn, Fe",
+              "Reacts with dilute acids"
+            ],
+            [
+              "Low",
+              "Cu, Ag",
+              "Does not displace from common salts"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Extraction of Metals: From Ore to Pure Metal",
+        "paragraphs": [
+          "Metals are usually obtained from their naturally occurring compounds called ores (e.g., $Fe_2O_3$, $ZnO$). The extraction process depends heavily on the metal's reactivity. Highly reactive metals (like Na, K) are extracted via electrolysis of molten compounds, whereas less reactive metals (like Fe, Zn) are often extracted using reduction methods, such as reduction with carbon (coke) in a blast furnace. The choice of reducing agent is critical for economic viability.",
+          "For amphoteric oxides (like $Al_2O_3$ or $ZnO$), reactions with both acids and bases can occur. For example, $ZnO$ can react with both $HCl$ and $NaOH$, demonstrating its dual nature. Understanding the thermodynamics and kinetics of these high-temperature industrial processes is key to chemical engineering."
+        ],
+        "bullets": [
+          "Highly reactive metals $\\rightarrow$ Electrolytic reduction.",
+          "Less reactive metals $\\rightarrow$ Chemical reduction (e.g., using C)."
+        ],
+        "table": {
+          "caption": "Extraction Method Based on Reactivity",
+          "headers": [
+            "Metal Reactivity",
+            "Primary Extraction Method",
+            "Example"
+          ],
+          "rows": [
+            [
+              "High",
+              "Electrolysis of Molten Salt",
+              "Sodium (Na)"
+            ],
+            [
+              "Medium/Low",
+              "Reduction using Carbon/Heat",
+              "Iron (Fe) from $Fe_2O_3$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Ionic Compounds and Their Properties",
+        "paragraphs": [
+          "When metals and non-metals combine, they typically form ionic compounds. These compounds consist of a lattice structure of oppositely charged ions held together by strong electrostatic forces. Due to this strong lattice energy, ionic compounds have high melting and boiling points. When dissolved in water, they dissociate into mobile ions, leading to high electrical conductivity in the molten state or aqueous solution, unlike covalent compounds.",
+          "The formation reaction can be represented generally as $M + X \\rightarrow MX$. For example, $Mg + 2Cl_2 \\rightarrow MgCl_2$. The stability of the resulting compound is governed by achieving stable noble gas configurations for both the metal cation and the non-metal anion."
+        ],
+        "bullets": [
+          "Ionic compounds have high melting/boiling points.",
+          "Conduct electricity only in molten or aqueous form."
+        ],
+        "table": {
+          "caption": "Ionic vs. Covalent Compound Characteristics",
+          "headers": [
+            "Feature",
+            "Ionic Compound",
+            "Covalent Compound"
+          ],
+          "rows": [
+            [
+              "Melting Point",
+              "High",
+              "Low to Moderate"
+            ],
+            [
+              "Conductivity",
+              "In molten/aq state",
+              "Poor (unless dissolved)"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ionic Compound Formation (General)",
+        "formula": "$M + nX \\rightarrow MX_n$",
+        "variablesAndUnits": "M=Metal, X=Non-metal, n=Stoichiometric coefficient (unitless)",
+        "trapOrCondition": "Must balance charges; the resulting compound must be electrically neutral."
+      },
+      {
+        "name": "Displacement Reaction Principle",
+        "formula": "$M_{reactive} + M_{salt} \\rightarrow M_{new} + M_{salt\\_new}$",
+        "variablesAndUnits": "M=Metal, subscripts denote state (s, aq)",
+        "trapOrCondition": "Only occurs if $M_{reactive}$ is higher in the reactivity series than $M_{salt}$."
+      },
+      {
+        "name": "Electrolysis Principle (General)",
+        "formula": "$M^{n+} + n e^- \\rightarrow M(s)$",
+        "variablesAndUnits": "$M^{n+}$=Metal ion in solution, $e^-$=Electron (charge unit)",
+        "trapOrCondition": "Occurs at the cathode (reduction)."
+      },
+      {
+        "name": "Amphoteric Oxide Reaction (Acid)",
+        "formula": "$ZnO + 2HCl \\rightarrow ZnCl_2 + H_2O$",
+        "variablesAndUnits": "Zn=Zinc, Cl=Chlorine, H=Hydrogen (all standard atomic symbols)",
+        "trapOrCondition": "Demonstrates reaction with acids."
+      },
+      {
+        "name": "Amphoteric Oxide Reaction (Base)",
+        "formula": "$ZnO + 2NaOH \\rightarrow Na_2ZnO_2 + H_2O$",
+        "variablesAndUnits": "Na=Sodium, O=Oxygen, H=Hydrogen",
+        "trapOrCondition": "Demonstrates reaction with bases."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Displacement Reaction",
+        "problem": "A solution of silver nitrate ($AgNO_3$) is taken in a test tube. A piece of zinc metal ($Zn$) is added to it. Write the balanced chemical equation and predict the observations.",
+        "solutionSteps": [
+          "Step 1: Check reactivity. Zinc is more reactive than Silver ($Zn > Ag$).",
+          "Step 2: Write the unbalanced reaction: $Zn + AgNO_3 \\rightarrow Zn(NO_3)_2 + Ag$.",
+          "Step 3: Balance the equation: $Zn(s) + 2AgNO_3(aq) \\rightarrow Zn(NO_3)_2(aq) + 2Ag(s)$.",
+          "Step 4: Observation: Silver metal deposits on the zinc piece, and the solution changes from clear colorless to colorless (or slightly tinted)."
+        ],
+        "finalAnswer": "Balanced Equation: $Zn(s) + 2AgNO_3(aq) \\rightarrow Zn(NO_3)_2(aq) + 2Ag(s)$"
+      },
+      {
+        "title": "Illustrative Example 2 — Amphoteric Oxide Reaction",
+        "problem": "How does zinc oxide ($ZnO$) react with both dilute hydrochloric acid ($HCl$) and sodium hydroxide ($NaOH$)? Write the balanced equations for both reactions.",
+        "solutionSteps": [
+          "Step 1: Reaction with acid: $ZnO$ reacts with $HCl$ to form a salt and water.",
+          "Step 2: Balanced acid reaction: $ZnO(s) + 2HCl(aq) \\rightarrow ZnCl_2(aq) + H_2O(l)$.",
+          "Step 3: Reaction with base: $ZnO$ reacts with $NaOH$ to form a soluble salt (sodium zincate) and water.",
+          "Step 4: Balanced base reaction: $ZnO(s) + 2NaOH(aq) \\rightarrow Na_2ZnO_2(aq) + H_2O(l)$."
+        ],
+        "finalAnswer": "Both reactions are possible, confirming $ZnO$ is amphoteric."
+      }
+    ],
+    "rapidRevision": [
+      "Metals are generally good conductors; non-metals are insulators (except graphite).",
+      "Reactivity series dictates displacement reactions; more reactive displaces less reactive.",
+      "Highly reactive metals are extracted by electrolysis of molten compounds.",
+      "Ionic compounds have high melting points due to strong electrostatic forces.",
+      "Amphoteric oxides react with both acids and bases (e.g., $ZnO$, $Al_2O_3$).",
+      "Non-metals typically gain electrons to form anions ($X^{n-}$)."
+    ],
+    "mnemonics": [
+      "M-N Rule: Metals are Malleable, Non-metals are Brittle.",
+      "R-S Rule: Reactivity Series determines Substitution (Displacement) Success."
+    ],
+    "ncertHighlights": [
+      "Mercury (Hg) is the only metal that is liquid at room temperature.",
+      "Graphite is an exception among non-metals as it conducts electricity.",
+      "The extraction of highly reactive metals like Sodium requires the use of electrolysis on molten compounds, not just simple chemical reduction.",
+      "Ionic compounds conduct electricity only when they are in the molten state or dissolved in water because ions are free to move."
+    ],
+    "faqs": [
+      {
+        "question": "Why are metals generally good conductors of heat and electricity?",
+        "answer": "Metals have a 'sea' of delocalized electrons that are free to move throughout the metallic lattice. These mobile electrons efficiently carry thermal and electrical energy across the material."
+      },
+      {
+        "question": "What is the difference between a displacement reaction and a double displacement reaction?",
+        "answer": "In displacement, one element replaces another in a compound (e.g., $Zn + CuSO_4$). In double displacement, ions exchange partners between two compounds (e.g., $AgNO_3 + NaCl \\rightarrow AgCl + NaNO_3$)."
+      },
+      {
+        "question": "Can all non-metals be insulators?",
+        "answer": "No, graphite is a notable exception among non-metals because its layered structure allows for delocalized electrons, enabling electrical conductivity."
+      },
+      {
+        "question": "What is the primary method to obtain Sodium (Na) from its ore?",
+        "answer": "Sodium is highly reactive; therefore, it cannot be extracted by simple chemical reduction. It must be obtained by the electrolysis of its molten chloride or oxide."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-4-carbon-and-its-compounds",
+    "slug": "carbon-and-its-compounds",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 4,
+    "title": "Carbon and Its Compounds",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=4&title=Class%2010%20Science%20%E2%80%94%20Carbon%20and%20Its%20Compounds",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Carbon and Its Compounds notes for CBSE/Foundation exams. Detailed concepts, essential formulas, and rapid revision guides for high scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Carbon exhibits catenation and tetravalency, leading to vast organic chemistry diversity. Understanding isomerism, homologous series, and functional groups is crucial for CBSE and NTA success.",
+    "sections": [
+      {
+        "heading": "1. What makes Carbon unique: Catenation and Tetravalency",
+        "paragraphs": [
+          "Carbon possesses an exceptional ability called catenation, meaning it can form long chains, branched structures, and rings with other carbon atoms. This stability in carbon-carbon bonds ($C-C$) is the fundamental reason why organic compounds are so diverse, forming the basis of life itself. Unlike elements that form simple ionic or covalent bonds, carbon's ability to link with itself allows for molecular complexity far beyond what other elements can achieve in nature.",
+          "Furthermore, carbon is tetravalent, meaning it forms four covalent bonds. This allows it to bond with other carbon atoms and with hydrogen, oxygen, nitrogen, and halogens. The general formula for saturated hydrocarbons is $C_nH_{2n+2}$. The structure dictates the properties; for instance, alkanes are saturated, while alkenes contain at least one carbon-carbon double bond, $C=C$, leading to different reactivity patterns."
+        ],
+        "bullets": [
+          "Catenation allows for infinite structural possibilities (chains, rings, branches).",
+          "Tetravalency dictates that every carbon atom forms exactly four covalent bonds."
+        ],
+        "table": {
+          "caption": "Comparison of Hydrocarbon Types",
+          "headers": [
+            "Type",
+            "General Formula",
+            "Key Feature"
+          ],
+          "rows": [
+            [
+              "Alkane (Saturated)",
+              "$C_nH_{2n+2}$",
+              "Only single C-C bonds; least reactive"
+            ],
+            [
+              "Alkene (Unsaturated)",
+              "$C_nH_{2n}$",
+              "Contains at least one $C=C$ double bond; undergoes addition reactions"
+            ],
+            [
+              "Alkyne (Unsaturated)",
+              "$C_nH_{2n-2}$",
+              "Contains at least one $C\\equiv C$ triple bond; highly reactive"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Homologous Series and Isomerism in Organic Chemistry",
+        "paragraphs": [
+          "A homologous series is a group of compounds in which successive members differ by a $-\\text{CH}_2-$ unit and exhibit similar chemical properties. For example, the alkanes (methane, ethane, propane, etc.) form a homologous series. The general formula defines the series, while the common structural feature dictates the chemical behavior. This systematic nature allows chemists to predict properties without testing every single compound.",
+          "Isomerism occurs when two or more compounds have the same molecular formula but different structural arrangements. For instance, $\\text{C}_4\\text{H}_{10}$ can exist as $n$-butane (straight chain) or isobutane (branched chain). Structural isomers have different physical and chemical properties, a concept vital for industrial applications and biological recognition."
+        ],
+        "bullets": [
+          "Successive members differ by $\\text{CH}_2$ unit.",
+          "Isomers share the same molecular formula but differ in structure."
+        ],
+        "table": {
+          "caption": "Properties of Homologous Series",
+          "headers": [
+            "Property",
+            "Trend",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Boiling Point",
+              "Increases with molecular mass",
+              "Due to increasing van der Waals forces"
+            ],
+            [
+              "Chemical Reactivity",
+              "Remains similar",
+              "Governed by the functional group, not chain length"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Functional Groups and Chemical Reactions",
+        "paragraphs": [
+          "Functional groups are specific groupings of atoms within a molecule that determine the characteristic chemical reactions of that molecule. Examples include the hydroxyl group $(-\\text{OH})$ in alcohols, the carboxyl group $(-\\text{COOH})$ in carboxylic acids, and the carbonyl group $(>\\text{C}=\\text{O})$ in aldehydes and ketones. The presence of these groups dictates whether a compound will undergo esterification, oxidation, or addition reactions.",
+          "Key reactions include addition (e.g., alkene reacting with $\\text{H}_2$ in the presence of a catalyst) and substitution (e.g., halogenation of alkanes under UV light). Esterification, the reaction between an alcohol and a carboxylic acid to form an ester, is industrially significant as esters provide pleasant fragrances, used in perfumes and flavorings."
+        ],
+        "bullets": [
+          "Functional groups define chemical behavior (e.g., $-\\text{OH}$ for alcohol).",
+          "Esterification: Alcohol + Carboxylic Acid $\\rightarrow$ Ester + Water."
+        ],
+        "table": {
+          "caption": "Major Functional Groups in Class 10",
+          "headers": [
+            "Functional Group",
+            "Example Compound",
+            "Key Reaction Type"
+          ],
+          "rows": [
+            [
+              "Alcohol $(-\\text{OH})$",
+              "Ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$)",
+              "Esterification"
+            ],
+            [
+              "Carboxylic Acid $(-\\text{COOH})$",
+              "Ethanoic Acid ($\\text{CH}_3\\text{COOH}$)",
+              "Esterification/Salt Formation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Soaps and Detergents: A Surface Chemistry Application",
+        "paragraphs": [
+          "Soaps and detergents are surfactants—substances that lower the surface tension of water, allowing them to clean effectively. They possess a hydrophilic (water-loving) head (ionic) and a hydrophobic (water-fearing) tail (non-polar hydrocarbon chain). When cleaning, the hydrophobic tails surround grease/oil, while the hydrophilic heads remain in the water, forming micelles that carry the dirt away.",
+          "The critical difference lies in hard water. Soaps react with $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions in hard water to form insoluble scum, reducing cleaning efficiency. Detergents, however, are generally less affected by these ions because their anionic head groups are structurally different, making them superior in hard water conditions, a crucial industrial and domestic consideration."
+        ],
+        "bullets": [
+          "Surfactants have both hydrophilic and hydrophobic parts.",
+          "Hard water causes soap scum formation via precipitation with $\\text{Ca}^{2+}$/$\\text{Mg}^{2+}$."
+        ],
+        "table": {
+          "caption": "Soap vs. Detergent Performance",
+          "headers": [
+            "Feature",
+            "Soap",
+            "Detergent"
+          ],
+          "rows": [
+            [
+              "Hard Water Performance",
+              "Poor (forms scum)",
+              "Good (less affected)"
+            ],
+            [
+              "Chemical Basis",
+              "Sodium/Potassium salts of long-chain fatty acids",
+              "Synthetic surfactants (e.g., sulphonates)"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "General Alkane Formula",
+        "formula": "$C_nH_{2n+2}$",
+        "variablesAndUnits": "n = number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Valid only for saturated acyclic alkanes; cyclic alkanes follow $C_nH_{2n}$"
+      },
+      {
+        "name": "Alkene General Formula",
+        "formula": "$C_nH_{2n}$",
+        "variablesAndUnits": "n = number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Represents compounds with one double bond; addition reactions are key"
+      },
+      {
+        "name": "Alkyne General Formula",
+        "formula": "$C_nH_{2n-2}$",
+        "variablesAndUnits": "n = number of carbon atoms (dimensionless)",
+        "trapOrCondition": "Represents compounds with one triple bond; highly reactive"
+      },
+      {
+        "name": "Esterification Reaction",
+        "formula": "Alcohol + Carboxylic Acid $\\rightleftharpoons$ Ester + Water",
+        "variablesAndUnits": "Reactants/Products are chemical species (no SI units for stoichiometry)",
+        "trapOrCondition": "Reversible reaction, often requires acid catalyst and removal of water to drive equilibrium"
+      },
+      {
+        "name": "Hydrocarbon Saturation Check",
+        "formula": "$Degree of Unsaturation (DoU) = n - (H/2) + (N/2) + 1$",
+        "variablesAndUnits": "n = carbons, H = hydrogens, N = nitrogens (dimensionless)",
+        "trapOrCondition": "For alkanes, DoU = 1 (no rings/double bonds); for alkenes, DoU = 2"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Identifying Isomers",
+        "problem": "Determine all possible structural isomers for the molecular formula $\\text{C}_4\\text{H}_{10}$.",
+        "solutionSteps": [
+          "Check saturation: $2n+2 = 2(4)+2 = 10$. Thus, $\\text{C}_4\\text{H}_{10}$ is an alkane.",
+          "Draw the straight chain: $n$-butane ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3$).",
+          "Draw the branched chain: Isobutane (2-methylpropane) ($\\text{CH}_3\\text{CH}(\\text{CH}_3)\\text{CH}_3$)."
+        ],
+        "finalAnswer": "There are two structural isomers: $n$-butane and 2-methylpropane."
+      },
+      {
+        "title": "Illustrative Example 2 — Reaction Identification",
+        "problem": "When ethene ($\\text{C}_2\\text{H}_4$) is treated with hydrogen gas ($\\text{H}_2$) in the presence of a nickel catalyst, what type of reaction occurs and what is the product?",
+        "solutionSteps": [
+          "Ethene has a $C=C$ double bond, indicating it is unsaturated.",
+          "Reaction with $\\text{H}_2$ across a double bond is an addition reaction.",
+          "The product is ethane ($\\text{C}_2\\text{H}_6$), which is saturated."
+        ],
+        "finalAnswer": "Addition reaction; Product is Ethane ($\\text{C}_2\\text{H}_6$)."
+      }
+    ],
+    "rapidRevision": [
+      "Catenation is the unique ability of carbon to bond with itself.",
+      "Homologous series members differ by a $-\\text{CH}_2-$ unit.",
+      "Alkanes are saturated ($C_nH_{2n+2}$); alkenes are unsaturated ($C_nH_{2n}$).",
+      "Functional groups dictate chemical properties, not just the carbon chain.",
+      "Esterification produces esters, which are often fragrant.",
+      "Detergents perform better than soaps in hard water due to structural differences."
+    ],
+    "mnemonics": [
+      "A-A-A (Alkane, Alkene, Alkyne) follows the $2n+2, 2n, 2n-2$ rule respectively.",
+      "Hydrophilic = Water-loving (Head); Hydrophobic = Water-fearing (Tail)."
+    ],
+    "ncertHighlights": [
+      "The structure of methane ($\\text{CH}_4$) demonstrates tetravalency perfectly, with four single bonds to hydrogen.",
+      "The reaction between ethanol and ethanoic acid yields ethyl ethanoate (an ester) and water.",
+      "The difference between $n$-butane and isobutane is a classic example of structural isomerism tested in NCERT exercises.",
+      "Soaps are formed by saponification (hydrolysis of fats/oils) and are ionic surfactants."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between structural and functional isomerism?",
+        "answer": "Structural isomers have the same molecular formula but different connectivity (e.g., butane vs. isobutane). Functional isomers have the same formula but different functional groups (e.g., ethanol vs. dimethyl ether)."
+      },
+      {
+        "question": "Why are organic compounds generally non-polar or weakly polar?",
+        "answer": "While functional groups introduce polarity (like $-\\text{OH}$), the large non-polar hydrocarbon backbone dominates the overall molecular character, leading to weak intermolecular forces like van der Waals forces, rather than strong ionic bonds."
+      },
+      {
+        "question": "What is the primary role of a catalyst in addition reactions of alkenes?",
+        "answer": "The catalyst (like Nickel) lowers the activation energy required for the breaking of the $\\pi$ bond in the alkene, allowing the reaction with $\\text{H}_2$ to proceed rapidly at manageable temperatures and pressures."
+      },
+      {
+        "question": "Why are detergents preferred over soaps in municipal wastewater?",
+        "answer": "Detergents do not precipitate with the calcium and magnesium ions found in hard water, preventing the formation of insoluble scum and ensuring complete cleaning efficiency even in hard water environments."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-5-life-processes",
+    "slug": "life-processes",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 5,
+    "title": "Life Processes",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=5&title=Class%2010%20Science%20%E2%80%94%20Life%20Processes",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Life Processes notes for CBSE & Foundation exams. Detailed explanations, essential formulas, and rapid revision tips for NEET/JEE prep.",
+    "readTime": "11 min",
+    "keyTakeaway": "Life processes encompass nutrition, respiration, transport, and excretion, ensuring cellular survival and homeostasis. Understanding the specific mechanisms in plants and animals is crucial for CBSE and Foundation level mastery.",
+    "sections": [
+      {
+        "heading": "1. What is Life and How is Energy Managed Through Nutrition?",
+        "paragraphs": [
+          "Life processes are the fundamental activities that sustain living organisms, including nutrition, respiration, transportation, and excretion. Nutrition is the process of taking in food and utilizing it for energy, growth, and repair. Autotrophic nutrition, seen in plants, involves photosynthesis, where light energy is converted into chemical energy stored in glucose, following the reaction $6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\xrightarrow{\\text{Light/Chlorophyll}} \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$. Heterotrophs, like humans, ingest complex organic matter which is then digested into simpler, absorbable forms.",
+          "Digestion is the breakdown of complex food substances into simple, soluble substances that can be absorbed by the body. In humans, this occurs in the alimentary canal, starting in the mouth with salivary amylase and continuing in the stomach with pepsin. The small intestine is the primary site of complete digestion and absorption, facilitated by bile (from the liver) and pancreatic enzymes, ensuring maximum nutrient uptake into the bloodstream."
+        ],
+        "bullets": [
+          "Autotrophs produce their own food (e.g., plants via photosynthesis).",
+          "Heterotrophs depend on other organisms for nutrition (e.g., animals)."
+        ],
+        "table": {
+          "caption": "Comparison of Autotrophic and Heterotrophic Nutrition",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Autotrophic",
+              "Uses inorganic substances (CO2, H2O) to make food.",
+              "Requires sunlight or chemical energy (chemosynthesis)."
+            ],
+            [
+              "Heterotrophic",
+              "Ingests pre-formed organic compounds.",
+              "Can be holozoic (ingestion) or saprophytic."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How is Energy Extracted Through Respiration?",
+        "paragraphs": [
+          "Respiration is the biochemical process where glucose is oxidized to release energy, primarily in the form of ATP. Aerobic respiration, occurring in the mitochondria, requires oxygen and yields a large amount of energy, typically about $38$ ATP molecules per glucose molecule, following the overall equation $\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\rightarrow 6\\text{CO}_2 + 6\\text{H}_2\\text{O} + \\text{Energy (ATP)}$. Anaerobic respiration, occurring in the absence of oxygen (e.g., in muscle cells during strenuous exercise or yeast fermentation), yields significantly less energy, producing lactic acid in animals or ethanol and $\\text{CO}_2$ in yeast.",
+          "In plants, gaseous exchange occurs through stomata on leaves, regulating the intake of $\\text{CO}_2$ for photosynthesis and the release of $\\text{O}_2$ during respiration. The efficiency of energy release is directly tied to the availability of oxygen; insufficient oxygen leads to inefficient, low-yield anaerobic pathways, which can cause muscle fatigue due to lactic acid buildup."
+        ],
+        "bullets": [
+          "Aerobic respiration is highly efficient, requiring $\\text{O}_2$.",
+          "Anaerobic respiration is less efficient, producing byproducts like lactic acid or ethanol."
+        ],
+        "table": {
+          "caption": "Respiration Comparison",
+          "headers": [
+            "Type",
+            "Oxygen Requirement",
+            "End Products (Human)"
+          ],
+          "rows": [
+            [
+              "Aerobic",
+              "Present",
+              "$\\text{CO}_2$, $\\text{H}_2\\text{O}$, High ATP"
+            ],
+            [
+              "Anaerobic",
+              "Absent",
+              "Lactic Acid, Low ATP"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. How is Transported in Living Organisms?",
+        "paragraphs": [
+          "Transport ensures that necessary substances (nutrients, $\\text{O}_2$) reach cells and waste products ($\\text{CO}_2$, urea) are removed. In humans, the circulatory system—comprising the heart, blood, and blood vessels—is responsible. The double circulation in mammals ensures complete separation of oxygenated and deoxygenated blood, maintaining high metabolic efficiency. Blood components include plasma, RBCs (carrying $\\text{O}_2$ via hemoglobin), WBCs (immunity), and platelets (clotting).",
+          "In plants, transport occurs via two vascular tissues: xylem, which transports water and minerals upwards from the roots, and phloem, which transports prepared food (sugars) from leaves to storage/growth sites via translocation. Transpiration pull is the primary driving force for water movement in the xylem, while pressure flow drives phloem transport."
+        ],
+        "bullets": [
+          "Human transport is closed circulatory system; plant transport is through vascular tissues.",
+          "Xylem moves water up; Phloem moves food (sucrose) throughout."
+        ],
+        "table": {
+          "caption": "Transport System Comparison",
+          "headers": [
+            "Organism",
+            "Medium",
+            "Driving Force"
+          ],
+          "rows": [
+            [
+              "Human",
+              "Blood (Circulatory System)",
+              "Pumping action of the heart"
+            ],
+            [
+              "Plant",
+              "Xylem/Phloem",
+              "Transpiration pull / Pressure flow"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How is Waste Removed Through Excretion?",
+        "paragraphs": [
+          "Excretion is the removal of metabolic waste products. In humans, the excretory system, centered around the kidneys, filters blood to produce urine. The nephron is the functional unit of the kidney, performing ultrafiltration, selective reabsorption, and secretion. Urea, the primary nitrogenous waste from protein metabolism, is converted to less toxic forms before excretion. Plants excrete waste through leaves (gaseous diffusion) or by shedding parts, as they lack complex excretory organs like kidneys.",
+          "The balance of water and salts is critical; the kidney regulates blood pH and fluid volume. This process is vital for maintaining homeostasis. While animals have specialized organs, plants rely on simpler mechanisms, demonstrating adaptation to their sessile lifestyle. The concept of homeostasis—maintaining a stable internal environment—is the overarching goal of all life processes."
+        ],
+        "bullets": [
+          "Kidneys filter blood to form urine, removing urea.",
+          "Homeostasis is maintained by regulating internal conditions like pH and water balance."
+        ],
+        "table": {
+          "caption": "Waste Removal Comparison",
+          "headers": [
+            "Organism Type",
+            "Primary Waste Product",
+            "Excretory Mechanism"
+          ],
+          "rows": [
+            [
+              "Animal (Human)",
+              "Urea",
+              "Kidneys (Nephrons)"
+            ],
+            [
+              "Plant",
+              "Metabolic byproducts",
+              "Diffusion through leaves/shedding"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Photosynthesis Equation",
+        "formula": "$6\\text{CO}_2 + 6\\text{H}_2\\text{O} \\rightarrow \\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2$",
+        "variablesAndUnits": "$\\text{CO}_2$: Carbon Dioxide (mol/L), $\\text{H}_2\\text{O}$: Water (mol/L), $\\text{C}_6\\text{H}_{12}\\text{O}_6$: Glucose (mol/L), $\\text{O}_2$: Oxygen (mol/L). All are stoichiometric coefficients.",
+        "trapOrCondition": "Photosynthesis requires light energy and chlorophyll; it is not a simple chemical reaction in isolation."
+      },
+      {
+        "name": "Aerobic Respiration Equation",
+        "formula": "$\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 \\rightarrow 6\\text{CO}_2 + 6\\text{H}_2\\text{O} + \\text{Energy (ATP)}$",
+        "variablesAndUnits": "ATP: Adenosine Triphosphate (Energy currency of the cell).",
+        "trapOrCondition": "Aerobic respiration yields significantly more ATP (approx. 38) than anaerobic respiration (2 ATP)."
+      },
+      {
+        "name": "Transpiration Pull (Conceptual)",
+        "formula": "Rate $\\propto$ Vapor Pressure Gradient",
+        "variablesAndUnits": "Rate: Volume/Time ($\\text{cm}^3/\\text{hr}$); Gradient: Difference in water vapor pressure.",
+        "trapOrCondition": "Transpiration is driven by evaporation from leaves, not solely by root pressure."
+      },
+      {
+        "name": "Blood Circulation (Human)",
+        "formula": "$Double Circulation = Pulmonary + Systemic$",
+        "variablesAndUnits": "Pulmonary: Heart $\\rightarrow$ Lungs $\\rightarrow$ Heart; Systemic: Heart $\\rightarrow$ Body $\\rightarrow$ Heart.",
+        "trapOrCondition": "Double circulation ensures complete separation of oxygenated and deoxygenated blood, vital for high metabolic rate."
+      },
+      {
+        "name": "Nephron Function (Conceptual)",
+        "formula": "Filtration Rate $\\propto$ Blood Pressure",
+        "variablesAndUnits": "Filtration Rate: Volume/Time ($\\text{mL}/\\text{min}$); Blood Pressure: $\\text{mmHg}$.",
+        "trapOrCondition": "Selective reabsorption in the tubules prevents the loss of essential substances like glucose and amino acids."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Photosynthesis Requirements",
+        "problem": "A plant is kept in a sealed container with only $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ but no light. Will photosynthesis occur? If not, what is the primary limiting factor?",
+        "solutionSteps": [
+          "Photosynthesis requires light energy to drive the conversion of $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ into glucose.",
+          "In the absence of light, the light-dependent reactions cannot occur, meaning no chemical energy can be generated.",
+          "Therefore, photosynthesis will not occur, and light is the limiting factor."
+        ],
+        "finalAnswer": "No, photosynthesis will not occur. Light is the limiting factor."
+      },
+      {
+        "title": "Illustrative Example 2 — Respiration Comparison",
+        "problem": "During intense sprinting, muscle cells in humans switch to anaerobic respiration. If $1$ mole of glucose is metabolized anaerobically, how much ATP is produced compared to aerobic respiration?",
+        "solutionSteps": [
+          "Anaerobic respiration in muscle cells produces lactic acid and yields a small amount of energy.",
+          "The typical yield for anaerobic respiration is $2$ ATP per glucose molecule.",
+          "Aerobic respiration yields approximately $38$ ATP per glucose molecule."
+        ],
+        "finalAnswer": "Anaerobic respiration yields approximately $1/19$th of the ATP produced by aerobic respiration (2 ATP vs 38 ATP)."
+      }
+    ],
+    "rapidRevision": [
+      "Xylem transports water upwards; Phloem transports food (sucrose) bidirectionally.",
+      "Mitochondria are the site of aerobic respiration; Chloroplasts are the site of photosynthesis.",
+      "Double circulation in mammals ensures high metabolic efficiency.",
+      "Nephron is the functional unit of the kidney for excretion.",
+      "Autotrophs use light/chemicals; Heterotrophs ingest organic matter.",
+      "Lactic acid is the anaerobic end product in human muscles."
+    ],
+    "mnemonics": [
+      "P-R-T-E: Photosynthesis, Respiration, Transport, Excretion are the core life processes.",
+      "X-P: Xylem carries Water; Phloem carries Food."
+    ],
+    "ncertHighlights": [
+      "The structure of the nephron (glomerulus, Bowman's capsule, tubules) is explicitly detailed in the NCERT for excretion.",
+      "The role of hemoglobin in RBCs for $\\text{O}_2$ transport is a key diagrammatic point.",
+      "Translocation in phloem occurs from source (leaf) to sink (root/fruit) under pressure flow.",
+      "Anaerobic respiration in yeast produces ethanol and $\\text{CO}_2$, whereas in human muscles it produces lactic acid."
+    ],
+    "faqs": [
+      {
+        "question": "What is the main difference between digestion and absorption?",
+        "answer": "Digestion is the chemical breakdown of large, complex food molecules into small, soluble units. Absorption is the process where these small, digested nutrients pass from the alimentary canal into the bloodstream or lymph."
+      },
+      {
+        "question": "Why is double circulation necessary in humans?",
+        "answer": "Double circulation ensures that oxygenated blood from the lungs does not mix with deoxygenated blood returning from the body. This separation maintains a high, constant oxygen supply necessary for high metabolic demands."
+      },
+      {
+        "question": "What is the primary waste product removed by the human kidneys?",
+        "answer": "The primary nitrogenous waste product from the breakdown of proteins in the body is urea. The kidneys filter the blood to concentrate this urea into urine for excretion."
+      },
+      {
+        "question": "How does a plant transport food from the leaves to the roots?",
+        "answer": "Food, primarily in the form of sucrose, is transported through the phloem tissue via the process of translocation, driven by pressure gradients established between the source (leaf) and the sink (root)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-6-control-and-coordination",
+    "slug": "control-and-coordination",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 6,
+    "title": "Control and Coordination",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=6&title=Class%2010%20Science%20%E2%80%94%20Control%20and%20Coordination",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Control and Coordination: Detailed NCERT notes covering nervous system, hormones, reflex action, and plant responses for CBSE & Foundation exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Control and coordination in living beings is achieved through two primary systems: the nervous system (fast, electrical signals) and the endocrine system (slower, chemical hormones). Understanding reflex arcs and plant tropisms is crucial for CBSE and Foundation level mastery.",
+    "sections": [
+      {
+        "heading": "1. The Nervous System: Transmission of Signals",
+        "paragraphs": [
+          "The nervous system facilitates rapid communication through electrical impulses traveling along neurons. A neuron, the basic unit, consists of a cell body, dendrites (receiving signals), and an axon (transmitting signals). Synaptic transmission occurs at the synapse, where a chemical neurotransmitter bridges the gap between two neurons, ensuring signal continuity. This electrochemical process allows for near-instantaneous responses, vital for survival.",
+          "Reflex actions are involuntary and rapid responses mediated by the spinal cord, bypassing the brain for immediate action. The reflex arc involves a receptor, afferent neuron, integration center (spinal cord), efferent neuron, and effector. This pathway ensures quick protection, such as withdrawing a hand from a hot object, without conscious thought, demonstrating the efficiency of localized neural processing."
+        ],
+        "bullets": [
+          "Neuron structure: Dendrite $\\rightarrow$ Cell Body $\\rightarrow$ Axon",
+          "Synapse: Chemical junction using neurotransmitters (e.g., Acetylcholine)",
+          "Reflex Arc: Receptor $\\rightarrow$ Sensory Neuron $\\rightarrow$ Spinal Cord $\\rightarrow$ Motor Neuron $\\rightarrow$ Effector"
+        ],
+        "table": {
+          "caption": "Comparison of Nervous vs. Endocrine Control",
+          "headers": [
+            "Feature",
+            "Nervous System",
+            "Endocrine System"
+          ],
+          "rows": [
+            [
+              "Speed of Action",
+              "Very Fast (Milliseconds)",
+              "Slow (Seconds to Hours)"
+            ],
+            [
+              "Transmission Medium",
+              "Electrochemical Impulses",
+              "Chemical Hormones in Bloodstream"
+            ],
+            [
+              "Target Specificity",
+              "Highly Specific (Direct Synapse)",
+              "Wider (All cells with specific receptors)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Endocrine System: Chemical Messengers",
+        "paragraphs": [
+          "The endocrine system utilizes hormones, chemical messengers secreted by specialized glands (e.g., pituitary, thyroid, pancreas) directly into the bloodstream. These hormones travel to distant target organs, where they exert specific effects by binding to receptors. This system is crucial for long-term regulation of growth, metabolism, and reproduction, unlike the immediate responses of the nervous system.",
+          "Feedback mechanisms, particularly negative feedback, maintain homeostasis. For instance, high blood sugar triggers insulin release from the pancreas; when sugar levels normalize, insulin secretion decreases. This self-regulating loop prevents extreme deviations, ensuring the body operates within narrow, healthy physiological ranges, a fundamental concept in biological stability."
+        ],
+        "bullets": [
+          "Hormones act only on specific target cells possessing the correct receptor.",
+          "Negative feedback loop maintains homeostasis (e.g., blood glucose regulation).",
+          "Pituitary gland is often called the 'master gland' due to its control over many others."
+        ],
+        "table": {
+          "caption": "Key Endocrine Glands and Functions",
+          "headers": [
+            "Gland",
+            "Primary Hormone",
+            "Main Function"
+          ],
+          "rows": [
+            [
+              "Thyroid",
+              "Thyroxine",
+              "Metabolic regulation"
+            ],
+            [
+              "Adrenal",
+              "Adrenaline",
+              "Fight or flight response"
+            ],
+            [
+              "Pancreas",
+              "Insulin/Glucagon",
+              "Blood sugar homeostasis"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Plant Coordination: Tropisms and Nastic Movements",
+        "paragraphs": [
+          "Plants exhibit growth movements called tropisms, which are directional responses to external stimuli. Phototropism (growth towards light) and gravitropism (growth in response to gravity) are key examples, primarily mediated by the plant hormone auxin. Auxin migrates to the shaded side of a shoot, promoting cell elongation there, causing the shoot to bend towards the light.",
+          "In contrast, nastic movements, such as the folding of a Mimosa pudica leaf upon touch, are non-directional responses. These are rapid movements involving turgor pressure changes in specialized cells (pulvini) rather than differential growth. This distinction between directional (tropism) and non-directional (nastic) movement is a critical conceptual differentiator for exams."
+        ],
+        "bullets": [
+          "Auxin is the primary growth regulator in plants.",
+          "Phototropism: Growth towards light.",
+          "Gravitropism: Growth in response to gravity (roots are positive, shoots are negative)."
+        ],
+        "table": {
+          "caption": "Types of Plant Movements",
+          "headers": [
+            "Movement Type",
+            "Directionality",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Tropism",
+              "Directional (towards/away from stimulus)",
+              "Phototropism"
+            ],
+            [
+              "Nastic Movement",
+              "Non-directional (independent of stimulus direction)",
+              "Mimosa leaf folding"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Hormonal Regulation of Human Body",
+        "paragraphs": [
+          "Hormones like adrenaline prepare the body for immediate stress ('fight or flight'), increasing heart rate and blood glucose. In contrast, thyroxine regulates basal metabolic rate, while insulin manages energy storage. The interplay between these systems ensures physiological balance. For example, during intense exercise, adrenaline mobilizes energy stores, while post-exercise recovery involves insulin regulating glucose uptake by muscle cells.",
+          "Understanding the specific role of each hormone is vital; for instance, the adrenal medulla releases adrenaline, whereas the adrenal cortex releases corticosteroids. Misunderstandings regarding the source or primary function of these hormones are common NTA traps. The body maintains a delicate equilibrium where hormonal signals are precisely timed and balanced."
+        ],
+        "bullets": [
+          "Adrenaline $\\rightarrow$ Increased heart rate, elevated blood sugar.",
+          "Thyroxine $\\rightarrow$ Controls basal metabolic rate.",
+          "Insulin $\\rightarrow$ Lowers blood glucose by promoting uptake into cells."
+        ],
+        "table": {
+          "caption": "Hormone Action Summary",
+          "headers": [
+            "Hormone",
+            "Gland Source",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Insulin",
+              "Pancreas",
+              "Hypoglycemic"
+            ],
+            [
+              "Thyroxine",
+              "Thyroid",
+              "Metabolic Rate Control"
+            ],
+            [
+              "Adrenaline",
+              "Adrenal Medulla",
+              "Stress Response"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Reflex Arc Pathway",
+        "formula": "$Receptor \\rightarrow \\text{Sensory Neuron} \\rightarrow \\text{Spinal Cord} \\rightarrow \\text{Motor Neuron} \\rightarrow \\text{Effector}$",
+        "variablesAndUnits": "N/A (Conceptual flow)",
+        "trapOrCondition": "Mistaking the brain as the primary integration center for simple reflexes."
+      },
+      {
+        "name": "Auxin Action (Conceptual)",
+        "formula": "$Auxin \\text{ concentration (Shaded Side)} \\propto \\text{Cell Elongation}$",
+        "variablesAndUnits": "Auxin (Hormone), Cell Elongation (Length/Time)",
+        "trapOrCondition": "Assuming auxin promotes bending away from light; it promotes elongation on the shaded side, causing bending towards light."
+      },
+      {
+        "name": "Homeostasis Principle",
+        "formula": "Feedback Loop: $\\text{Stimulus} \\rightarrow \\text{Sensor} \\rightarrow \\text{Control Center} \\rightarrow \\text{Effector} \\rightarrow \\text{Response}$",
+        "variablesAndUnits": "N/A (Systemic control)",
+        "trapOrCondition": "Confusing negative feedback (stabilizing) with positive feedback (amplifying, e.g., childbirth)."
+      },
+      {
+        "name": "Nervous Impulse Speed",
+        "formula": "$v \\approx 1 \\text{ to } 120 \\text{ m/s}$",
+        "variablesAndUnits": "v (Velocity of impulse), m/s (Meters per second)",
+        "trapOrCondition": "Comparing nerve speed to chemical diffusion speed in blood (much slower)."
+      },
+      {
+        "name": "Metabolic Rate Control",
+        "formula": "$Metabolic \\text{ Rate} \\propto \\text{Thyroxine Level}$",
+        "variablesAndUnits": "Metabolic Rate (Energy/Time), Thyroxine (Hormone concentration)",
+        "trapOrCondition": "Assuming high thyroxine always means high energy; it regulates basal rate, not just acute activity."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Reflex Action Identification",
+        "problem": "When a student accidentally touches a hot stove, their hand immediately withdraws before they consciously register the pain. Which component of the reflex arc is responsible for the immediate withdrawal?",
+        "solutionSteps": [
+          "The immediate withdrawal is an involuntary, rapid response.",
+          "This action is mediated by the spinal cord, not the brain, to minimize reaction time.",
+          "The pathway involves receptor $\\rightarrow$ sensory neuron $\\rightarrow$ spinal cord (integration) $\\rightarrow$ motor neuron $\\rightarrow$ effector (muscle contraction)."
+        ],
+        "finalAnswer": "The integration center is the Spinal Cord."
+      },
+      {
+        "title": "Illustrative Example 2 — Hormonal Balance",
+        "problem": "If a person has insufficient insulin production, what immediate metabolic consequence will occur, and how does the body attempt to compensate?",
+        "solutionSteps": [
+          "Insufficient insulin leads to inability of cells to take up glucose from the blood.",
+          "This results in hyperglycemia (high blood sugar).",
+          "The pancreas attempts to compensate by releasing glucagon, which stimulates the liver to break down glycogen into glucose, further elevating blood sugar."
+        ],
+        "finalAnswer": "Hyperglycemia, compensated by increased Glucagon release."
+      }
+    ],
+    "rapidRevision": [
+      "Nervous system is fast (electrical); Endocrine system is slow (chemical).",
+      "Reflex arc bypasses the brain for speed.",
+      "Auxin causes differential growth leading to phototropism.",
+      "Negative feedback maintains homeostasis.",
+      "Adrenaline is for acute stress; Thyroxine for long-term metabolism.",
+      "Nastic movements rely on turgor pressure changes, not differential growth."
+    ],
+    "mnemonics": [
+      "Nerve is FAST, Hormone is SLOW.",
+      "P-T-G: Phototropism, Gravitropism, and Tropisms are directional."
+    ],
+    "ncertHighlights": [
+      "The structure of a neuron (dendrites receiving, axon transmitting) is explicitly detailed in the NCERT diagrams.",
+      "The role of auxin in causing shoot bending towards light (shaded side elongation) is a specific mechanism tested.",
+      "The distinction between the adrenal medulla (Adrenaline) and adrenal cortex (Corticosteroids) is crucial for source identification.",
+      "Homeostasis is maintained primarily through negative feedback loops in the endocrine system."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a reflex action and a voluntary action?",
+        "answer": "A reflex action is involuntary and rapid, processed mainly by the spinal cord. A voluntary action requires conscious thought and processing by the brain, taking longer."
+      },
+      {
+        "question": "Why are plant movements (tropisms) slower than animal reflexes?",
+        "answer": "Plant movements involve differential cell elongation regulated by hormone diffusion (auxin), which is a slower biochemical process compared to the rapid electrochemical impulse transmission in neurons."
+      },
+      {
+        "question": "What is the primary function of insulin?",
+        "answer": "Insulin, secreted by the pancreas, lowers blood glucose levels by facilitating the uptake of glucose from the blood into body cells for energy or storage."
+      },
+      {
+        "question": "Which hormone is responsible for the 'fight or flight' response?",
+        "answer": "Adrenaline, secreted by the adrenal medulla, prepares the body for immediate high-energy action by increasing heart rate and blood glucose availability."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-7-how-do-organisms-reproduce",
+    "slug": "how-do-organisms-reproduce",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 7,
+    "title": "How Do Organisms Reproduce",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=7&title=Class%2010%20Science%20%E2%80%94%20How%20Do%20Organisms%20Reproduce",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc107.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Chapter 7: How Do Organisms Reproduce? Detailed NCERT notes covering asexual and sexual reproduction, complete with essential formulas and CBSE revision tips.",
+    "readTime": "11 min",
+    "keyTakeaway": "Reproduction ensures the continuity of a species, occurring either asexually (single parent, e.g., binary fission) or sexually (fusion of gametes). Understanding the differences, advantages, and disadvantages of both modes is crucial for CBSE and Foundation exams.",
+    "sections": [
+      {
+        "heading": "1. What is Reproduction and Why is it Essential for Life?",
+        "paragraphs": [
+          "Reproduction is the biological process by which living organisms produce new individuals of the same kind. This process is fundamental because it guarantees the continuation of the species across generations, preventing extinction when the parent organisms eventually die. Without reproduction, life forms, no matter how resilient, would cease to exist in the ecosystem.",
+          "Organisms exhibit two primary modes: asexual reproduction, where a single parent produces genetically identical offspring, and sexual reproduction, which involves the fusion of gametes, leading to genetic variation. The choice between these modes depends on the organism's structure, environment, and reproductive strategy."
+        ],
+        "bullets": [
+          "Continuity of species is the primary biological imperative for reproduction.",
+          "Asexual reproduction yields clones; sexual reproduction introduces genetic diversity."
+        ],
+        "table": {
+          "caption": "Comparison of Asexual vs. Sexual Reproduction",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Asexual",
+              "Single parent, no gametes involved (e.g., budding in Yeast)",
+              "Fast reproduction, low genetic variation"
+            ],
+            [
+              "Sexual",
+              "Involves two parents and fusion of gametes (fertilization)",
+              "Slower, but high genetic variation aids adaptation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Exploring Asexual Reproduction Methods in Detail",
+        "paragraphs": [
+          "Asexual reproduction encompasses several mechanisms, including binary fission (common in Amoeba), budding (in Yeast and Hydra), fragmentation, and spore formation. Binary fission is a simple division where the parent cell splits into two equal, genetically identical daughter cells. Budding involves the outgrowth of a smaller individual (bud) from the parent body, which eventually detaches, as seen in Hydra.",
+          "Fragmentation occurs when the body breaks into several pieces, and each piece develops into a complete, new organism, typical in Spirogyra. Spore formation allows dispersal over long distances, providing resilience against harsh environmental conditions. These methods are efficient in stable environments where immediate population growth is needed."
+        ],
+        "bullets": [
+          "Binary Fission: Parent $\\rightarrow$ 2 identical offspring.",
+          "Budding: Outgrowth detaches (e.g., Yeast).",
+          "Fragmentation: Body breaks into viable parts (e.g., Spirogyra)."
+        ],
+        "table": {
+          "caption": "Asexual Reproduction Examples",
+          "headers": [
+            "Organism",
+            "Method",
+            "Key Feature"
+          ],
+          "rows": [
+            [
+              "Amoeba",
+              "Binary Fission",
+              "Simple cell division"
+            ],
+            [
+              "Yeast",
+              "Budding",
+              "Outgrowth detachment"
+            ],
+            [
+              "Spirogyra",
+              "Fragmentation",
+              "Body breaking"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. The Process of Sexual Reproduction in Flowering Plants",
+        "paragraphs": [
+          "Sexual reproduction in angiosperms (flowering plants) involves the development of flowers, which contain reproductive organs: stamens (male, producing pollen) and pistil/carpel (female, containing ovules). Pollination is the transfer of pollen from an anther to the stigma. Fertilization occurs when the male gamete fuses with the female gamete inside the ovule, leading to the development of seeds and fruits.",
+          "After fertilization, the ovule develops into a seed, and the ovary develops into a fruit. Self-pollination (within the same plant) and cross-pollination (between different plants) are possible. Cross-pollination, often facilitated by agents like wind or insects, promotes genetic diversity, which is vital for species evolution."
+        ],
+        "bullets": [
+          "Pollen $\\rightarrow$ Stigma $\\rightarrow$ Ovule $\\rightarrow$ Seed.",
+          "Self-pollination vs. Cross-pollination determines genetic mixing.",
+          "Fruit development is the result of ovary maturation post-fertilization."
+        ],
+        "table": {
+          "caption": "Pollination Types",
+          "headers": [
+            "Type",
+            "Mechanism",
+            "Genetic Outcome"
+          ],
+          "rows": [
+            [
+              "Self-Pollination",
+              "Pollen on same flower/plant",
+              "Low variation, stable traits"
+            ],
+            [
+              "Cross-Pollination",
+              "Pollen from different plants (biotic/abiotic agents)",
+              "High variation, adaptability"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Human Reproduction and Gamete Formation",
+        "paragraphs": [
+          "In humans, sexual reproduction involves specialized organs: testes (male) and ovaries (female). Spermatogenesis produces millions of motile sperm, while oogenesis produces a single, large, non-motile ovum. Fertilization typically occurs in the fallopian tube when sperm penetrates the ovum. The resulting zygote undergoes rapid mitotic division to form an embryo, which implants in the uterine wall.",
+          "Gestation period, typically around 9 months, allows for complete fetal development. Menstruation is the cyclical shedding of the uterine lining if fertilization does not occur. Understanding hormonal control (e.g., estrogen, progesterone) is key to comprehending the menstrual cycle and reproductive health."
+        ],
+        "bullets": [
+          "Male Gamete: Sperm (motile). Female Gamete: Ovum (non-motile).",
+          "Fertilization site in human female: Fallopian tube.",
+          "Menstruation is linked to cyclical hormonal changes."
+        ],
+        "table": {
+          "caption": "Gamete Production Summary",
+          "headers": [
+            "Organ",
+            "Process",
+            "Product"
+          ],
+          "rows": [
+            [
+              "Testes",
+              "Spermatogenesis",
+              "Sperm"
+            ],
+            [
+              "Ovaries",
+              "Oogenesis",
+              "Ovum"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Binary Fission Time (Conceptual)",
+        "formula": "$t \\propto \\frac{1}{n}$",
+        "variablesAndUnits": "t = time taken for division; n = number of cells (Conceptual relationship, not a strict physical formula)",
+        "trapOrCondition": "Do not confuse this with cell division rate; it relates to population doubling time."
+      },
+      {
+        "name": "Pollen Transfer Mechanism (Conceptual)",
+        "formula": "$P \\rightarrow S \\rightarrow O$",
+        "variablesAndUnits": "P=Pollen, S=Stigma, O=Ovule (Pathway notation)",
+        "trapOrCondition": "Wind pollination (abiotic) vs. Insect pollination (biotic) dictates efficiency."
+      },
+      {
+        "name": "Fertilization Site (Location)",
+        "formula": "$Fallopian Tube$",
+        "variablesAndUnits": "N/A (Anatomical location)",
+        "trapOrCondition": "Common error: Thinking fertilization occurs in the uterus; it happens in the tube."
+      },
+      {
+        "name": "Genetic Variation Source",
+        "formula": "$V \\propto \\text{Sexual Reproduction}$",
+        "variablesAndUnits": "V = Genetic Variation (Qualitative relationship)",
+        "trapOrCondition": "Asexual reproduction produces zero genetic variation (clones)."
+      },
+      {
+        "name": "Menstrual Cycle Duration",
+        "formula": "$T_{cycle} \\approx 28 \\text{ days}$",
+        "variablesAndUnits": "T_cycle = Cycle length; days = unit of time",
+        "trapOrCondition": "Cycle length varies; 28 days is the average, not a fixed law."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Amoeba Reproduction",
+        "problem": "An Amoeba population doubles every 30 minutes through binary fission. If the initial population was 100, what will the population be after 3 hours?",
+        "solutionSteps": [
+          "Step 1: Calculate the number of doubling periods in 3 hours: $3 \\text{ hours} \\times \\frac{60 \\text{ min}}{1 \\text{ hour}} / 30 \\text{ min/period} = 6 \\text{ periods}$.",
+          "Step 2: Use the formula for exponential growth: $N_t = N_0 \\times 2^n$, where $N_0=100$ and $n=6$.",
+          "Step 3: Calculate $2^6 = 64$. $N_t = 100 \\times 64 = 6400$."
+        ],
+        "finalAnswer": "The population after 3 hours will be 6400 Amoebae."
+      },
+      {
+        "title": "Illustrative Example 2 — Pollination Type Identification",
+        "problem": "A plant species relies heavily on bees for pollen transfer, and the resulting seeds show high genetic diversity compared to its self-pollinating relatives. What type of pollination is dominant, and what is the evolutionary advantage?",
+        "solutionSteps": [
+          "Step 1: Reliance on bees indicates biotic pollination (cross-pollination).",
+          "Step 2: High genetic diversity is the direct result of cross-pollination.",
+          "Step 3: The advantage is enhanced adaptability to changing environmental pressures (e.g., disease, climate change)."
+        ],
+        "finalAnswer": "Cross-pollination; advantage is increased genetic variability for survival."
+      }
+    ],
+    "rapidRevision": [
+      "Asexual reproduction is faster but lacks genetic variation.",
+      "Sexual reproduction ensures genetic diversity via gamete fusion.",
+      "Binary fission is characteristic of Amoeba; budding of Yeast is a key example.",
+      "In flowering plants, the ovary develops into the fruit.",
+      "Fertilization in humans occurs in the fallopian tube, not the uterus.",
+      "Cross-pollination promotes adaptation; self-pollination ensures species continuity."
+    ],
+    "mnemonics": [
+      "A-B-F: Amoeba (Binary), Budding (Yeast), Fragmentation (Spirogyra) are asexual examples.",
+      "P-S-O: Pollen moves to Stigma, leading to Ovule fertilization."
+    ],
+    "ncertHighlights": [
+      "The structure of the flower (stamen, pistil) and the process of double fertilization in angiosperms are explicitly detailed in NCERT.",
+      "Menstruation is a cyclical event regulated by hormones, not just a simple shedding.",
+      "The difference between clones (asexual) and genetically diverse offspring (sexual) is a core concept.",
+      "Wind and water are abiotic agents of pollination, while insects and birds are biotic agents."
+    ],
+    "faqs": [
+      {
+        "question": "Can asexual reproduction lead to evolution?",
+        "answer": "No, asexual reproduction produces clones, meaning no genetic variation is introduced, thus preventing natural selection-driven evolution within that lineage."
+      },
+      {
+        "question": "What is the primary difference between a zygote and an embryo?",
+        "answer": "The zygote is the single cell formed immediately after fertilization; the embryo is the developing multicellular organism formed through subsequent mitotic divisions within the uterus."
+      },
+      {
+        "question": "Why is cross-pollination generally favored evolutionarily?",
+        "answer": "It mixes genes from different individuals, increasing the gene pool's variability, which is the raw material for natural selection to act upon when the environment changes."
+      },
+      {
+        "question": "What is the role of the stigma in flowering plants?",
+        "answer": "The stigma is the receptive tip of the pistil; its primary function is to receive and trap pollen grains during pollination."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-8-heredity",
+    "slug": "heredity",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 8,
+    "title": "Heredity",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=8&title=Class%2010%20Science%20%E2%80%94%20Heredity",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc108.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Heredity: Understand Mendel's Laws, Monohybrid/Dihybrid Crosses, and Genetic Terminology for CBSE & Foundation Exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Heredity is the transmission of traits from parents to offspring, governed by discrete units called genes. Mendel's laws, such as the Law of Segregation, explain how these traits are passed down through predictable patterns.",
+    "sections": [
+      {
+        "heading": "1. What is Heredity and Variation? Understanding Genetic Basis",
+        "paragraphs": [
+          "Heredity refers to the biological process by which traits are passed down from one generation to the next, ensuring continuity of species. Variation, the difference in traits among individuals of the same species, is crucial for evolution and adaptation. These traits are determined by genes, which are segments of DNA located on chromosomes. For instance, the color of a flower or the shape of a pea pod is genetically controlled, not purely environmental.",
+          "Mendel, often called the 'Father of Genetics,' conducted meticulous experiments using pea plants (Pisum sativum) to establish the fundamental laws of inheritance. He hypothesized that traits are controlled by discrete factors (now known as alleles) that do not blend but segregate during gamete formation. This particulate nature of inheritance is the cornerstone of modern genetics, moving away from the blending inheritance theory prevalent before his work."
+        ],
+        "bullets": [
+          "Genes are units of heredity located on chromosomes.",
+          "Alleles are alternative forms of a gene (e.g., T for tall, t for dwarf).",
+          "Dominant traits mask recessive traits in heterozygotes."
+        ],
+        "table": {
+          "caption": "Comparison of Genetic Concepts",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Dominant Trait",
+              "Expressed in Homozygous Dominant (TT) and Heterozygous (Tt)",
+              "Always visible unless masked by complete dominance"
+            ],
+            [
+              "Recessive Trait",
+              "Expressed only in Homozygous Recessive (tt)",
+              "Requires two copies of the recessive allele"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Mendel's Laws of Inheritance: Segregation and Independent Assortment",
+        "paragraphs": [
+          "The Law of Segregation states that during gamete formation, the two alleles for a heritable character separate (segregate) from each other, so that each gamete receives only one allele. If an organism is heterozygous (e.g., Tt), its gametes will be T and t in equal proportions, $P(T) = 0.5$ and $P(t) = 0.5$. This law explains why offspring inherit only one allele from each parent for a given trait.",
+          "The Law of Independent Assortment applies when considering two or more traits simultaneously (dihybrid cross). It states that the alleles for different traits segregate independently of each other during gamete formation. For example, seed color and seed shape in peas are inherited independently. This independence is assumed unless the genes are located on the same chromosome (linked genes, which is beyond the scope of basic Class 10 NCERT)."
+        ],
+        "bullets": [
+          "Segregation occurs during meiosis.",
+          "Independent assortment applies to genes on different chromosomes.",
+          "The phenotypic ratio in a dihybrid cross (e.g., RrYy x RrYy) is typically 9:3:3:1."
+        ],
+        "table": {
+          "caption": "Mendelian Laws Summary",
+          "headers": [
+            "Law",
+            "Principle",
+            "Application Example"
+          ],
+          "rows": [
+            [
+              "Law of Segregation",
+              "Alleles separate during gamete formation.",
+              "Monohybrid Cross (e.g., Tt x Tt)"
+            ],
+            [
+              "Law of Independent Assortment",
+              "Alleles of different traits assort independently.",
+              "Dihybrid Cross (e.g., RrYy x RrYy)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Genotype vs. Phenotype and Punnett Squares",
+        "paragraphs": [
+          "Genotype refers to the specific genetic makeup of an organism, represented by the combination of alleles (e.g., TT, Tt, tt). Phenotype is the observable physical characteristic resulting from the genotype (e.g., Tall, Dwarf). In a monohybrid cross involving a dominant trait T, the genotypes TT and Tt will share the same phenotype (Tall), demonstrating the concept of incomplete dominance or complete dominance, depending on the specific trait.",
+          "Punnett squares are graphical tools used to predict the probability of offspring genotypes and phenotypes based on parental genotypes. For a cross Tt x Tt, the resulting $F_2$ generation shows a genotypic ratio of 1 TT : 2 Tt : 1 tt, and a phenotypic ratio of 3 Tall : 1 Dwarf. These probabilities are not deterministic but statistical expectations over many generations."
+        ],
+        "bullets": [
+          "Genotype is the 'code'; Phenotype is the 'expression'.",
+          "Complete dominance means the dominant allele completely masks the recessive one.",
+          "Probability calculations use the multiplication rule for independent events."
+        ]
+      },
+      {
+        "heading": "4. Sex Determination and Human Genetics Context",
+        "paragraphs": [
+          "In humans, sex determination is chromosomally based. Females have two X chromosomes (XX), while males have one X and one Y chromosome (XY). The Y chromosome carries the SRY gene, which triggers male development. Therefore, the father determines the sex of the child; if he contributes an X, the child is female (XX); if he contributes a Y, the child is male (XY). This is a clear example of sex-linked inheritance, although the basic NCERT focus remains on Mendelian traits.",
+          "Genetic disorders like cystic fibrosis or sickle cell anemia are often recessive. An individual who is heterozygous (a carrier) does not express the disorder but can pass the recessive allele to offspring. Understanding carrier status is vital for genetic counseling, as the probability of affected offspring in carrier parents is $1/4$ for a monohybrid recessive trait."
+        ],
+        "bullets": [
+          "Females are XX; Males are XY.",
+          "The father determines the sex of the child.",
+          "Carrier individuals are heterozygous and phenotypically normal for recessive traits."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Probability of Offspring Genotype (Monohybrid)",
+        "formula": "$P(TT) = 0.25, P(Tt) = 0.5, P(tt) = 0.25$",
+        "variablesAndUnits": "P is probability; T is dominant allele; t is recessive allele. Unitless.",
+        "trapOrCondition": "Students often confuse the 3:1 phenotypic ratio with the 1:2:1 genotypic ratio."
+      },
+      {
+        "name": "Dihybrid Phenotypic Ratio",
+        "formula": "$9:3:3:1$",
+        "variablesAndUnits": "Represents the ratio of phenotypes in the $F_2$ generation.",
+        "trapOrCondition": "This ratio only holds if the two traits assort independently (genes are on different chromosomes)."
+      },
+      {
+        "name": "Probability of Carrier Offspring (Recessive Trait)",
+        "formula": "$P(\\text{Carrier}) = 2/4 = 0.5$",
+        "variablesAndUnits": "P is probability; based on heterozygous parents (Tt x Tt). Unitless.",
+        "trapOrCondition": "If both parents are affected (tt x tt), the probability of a carrier is 0."
+      },
+      {
+        "name": "Allele Representation",
+        "formula": "$P(\\text{Allele A}) + P(\\text{Allele a}) = 1$",
+        "variablesAndUnits": "P is probability; A and a are alleles. Unitless.",
+        "trapOrCondition": "The sum of probabilities for all possible outcomes must equal 1."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Monohybrid Cross Prediction",
+        "problem": "In pea plants, tall (T) is dominant over dwarf (t). If two heterozygous tall plants (Tt) are crossed, what is the probability of obtaining a dwarf plant?",
+        "solutionSteps": [
+          "Determine the cross: Tt × Tt.",
+          "Use a Punnett square or probability: $P(tt) = P(t) \\times P(t) = 0.5 \\times 0.5 = 0.25$.",
+          "The probability of a dwarf plant (tt) is 1/4 or 25%."
+        ],
+        "finalAnswer": "0.25 or 1/4"
+      },
+      {
+        "title": "Illustrative Example 2 — Dihybrid Ratio Application",
+        "problem": "If two plants heterozygous for both seed color (Yellow, Y) and seed shape (Round, R) are crossed (YyRr × YyRr), what is the expected phenotypic ratio in the offspring?",
+        "solutionSteps": [
+          "Apply the Law of Independent Assortment.",
+          "The expected phenotypic ratio follows the standard dihybrid pattern.",
+          "The ratio is 9 (Y_R_) : 3 (Y_rr) : 3 (yyR_) : 1 (yyrr)."
+        ],
+        "finalAnswer": "9:3:3:1"
+      }
+    ],
+    "rapidRevision": [
+      "Mendel used pea plants for his experiments.",
+      "Dominant traits are expressed in TT and Tt genotypes.",
+      "Law of Segregation applies to single traits.",
+      "Law of Independent Assortment applies to multiple traits.",
+      "Genotype is the allele combination; Phenotype is the physical trait.",
+      "Human sex is determined by the father (XY vs XX)."
+    ],
+    "mnemonics": [
+      "S-I: Segregation happens first (single trait), then Independent Assortment (multiple traits).",
+      "G-P: Genotype is the code (TT, Tt, tt); Phenotype is the look (Tall, Dwarf)."
+    ],
+    "ncertHighlights": [
+      "The concept of particulate inheritance (genes do not blend) is central to Mendel's success.",
+      "The dihybrid cross $F_2$ ratio is $9:3:3:1$ under the assumption of independent assortment.",
+      "Human sex determination involves the X and Y chromosomes (XX female, XY male).",
+      "Carrier individuals for recessive disorders are phenotypically normal but genetically heterozygous."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between genotype and phenotype?",
+        "answer": "Genotype is the allele combination; Phenotype is the physical trait."
+      },
+      {
+        "question": "When does the Law of Segregation occur?",
+        "answer": "During meiosis, alleles separate into different gametes."
+      },
+      {
+        "question": "Can two traits be inherited independently?",
+        "answer": "Yes, if genes are on different chromosomes."
+      },
+      {
+        "question": "What is the sex chromosome combination for a male?",
+        "answer": "XY"
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-9-light-reflection-and-refraction",
+    "slug": "light-reflection-and-refraction",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 9,
+    "title": "Light Reflection and Refraction",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 9,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=9&title=Class%2010%20Science%20%E2%80%94%20Light%20Reflection%20and%20Refraction",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc109.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Light Reflection and Refraction notes for CBSE/NCERT. Essential formulas, laws, and rapid revision for high scores in exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Light travels in straight lines, and its behavior upon reflection and refraction is governed by precise laws involving angles of incidence and refraction. Understanding sign conventions for lenses and mirrors is crucial for solving numerical problems accurately.",
+    "sections": [
+      {
+        "heading": "1. What are the Laws of Reflection and Image Formation by Spherical Mirrors?",
+        "paragraphs": [
+          "Reflection occurs when light bounces off a surface, most notably a polished spherical mirror (concave or convex). The Law of Reflection states that the angle of incidence ($i$) is always equal to the angle of reflection ($r$), i.e., $i = r$. Both angles are measured with respect to the principal axis and the normal at the point of incidence. Concave mirrors form real, inverted images when the object is placed outside the focus ($F$), while convex mirrors always form virtual, erect, and diminished images.",
+          "The image formed by a mirror can be analyzed using the mirror formula. For a spherical mirror, the relationship between object distance ($u$), image distance ($v$), and focal length ($f$) is given by $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$. Sign conventions (Cartesian system) must be strictly followed: distances measured against the direction of incident light are negative."
+        ],
+        "bullets": [
+          "Concave mirror can form real or virtual images depending on object position.",
+          "Convex mirror always forms virtual, erect, and diminished images."
+        ],
+        "table": {
+          "caption": "Comparison of Image Characteristics by Spherical Mirrors",
+          "headers": [
+            "Mirror Type",
+            "Image Nature",
+            "Image Orientation",
+            "Magnification ($m$)"
+          ],
+          "rows": [
+            [
+              "Concave",
+              "Real/Virtual",
+              "Inverted/Erect",
+              "$m = -v/u$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How Does Light Bend When Moving Between Media (Refraction)?",
+        "paragraphs": [
+          "Refraction is the bending of light as it passes from one transparent medium to another (e.g., air to water). This bending occurs because the speed of light changes in different media. The relationship governing this phenomenon is Snell's Law: $n_1 \\sin i = n_2 \\sin r$, where $n_1$ and $n_2$ are the refractive indices of the first and second media, respectively. The refractive index ($n$) of a medium is defined as the ratio of the speed of light in vacuum ($c$) to the speed of light in that medium ($v$), i.e., $n = c/v$.",
+          "Lenses (convex/converging and concave/diverging) work on the same principle of refraction. The lens formula, $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$, relates focal length, image distance, and object distance for thin lenses. A convex lens converges parallel rays to a real focus, whereas a concave lens diverges them, always forming a virtual image."
+        ],
+        "bullets": [
+          "Light bends towards the normal when entering a denser medium.",
+          "The power of a lens ($P$) is the reciprocal of its focal length in meters: $P = 1/f$ (Unit: Diopter, D)."
+        ],
+        "table": {
+          "caption": "Lens vs. Mirror Behavior Summary",
+          "headers": [
+            "Optical Element",
+            "Governing Principle",
+            "Image Type (General)",
+            "Formula Used"
+          ],
+          "rows": [
+            [
+              "Mirror",
+              "Reflection",
+              "Real/Virtual",
+              "$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$"
+            ],
+            [
+              "Lens",
+              "Refraction",
+              "Real/Virtual",
+              "$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What are the Key Sign Conventions and Magnification Concepts?",
+        "paragraphs": [
+          "Consistent application of the Cartesian sign convention is non-negotiable in optics. Distances measured in the direction of incident light are positive; those against it are negative. For mirrors, the pole is the origin. For lenses, the optical center is the origin. Magnification ($m$) is defined as the ratio of image height ($h'$) to object height ($h$), $m = h'/h$. If $m$ is negative, the image is real and inverted; if positive, it is virtual and erect.",
+          "The relationship between magnification and distances is $m = -v/u$ for mirrors and $m = v/u$ for lenses. A key trap is confusing the sign of magnification with the nature of the image; a negative $m$ always implies inversion, regardless of whether the image is real or virtual in some specific contexts, though for standard NCERT problems, negative $m$ means real/inverted."
+        ],
+        "bullets": [
+          "Sign convention: Distances left/below the origin are negative.",
+          "Magnification $m$ indicates size and orientation."
+        ],
+        "table": {
+          "caption": "Magnification Interpretation",
+          "headers": [
+            "Sign of $m$",
+            "Image Nature",
+            "Orientation"
+          ],
+          "rows": [
+            [
+              "Negative",
+              "Real",
+              "Inverted"
+            ],
+            [
+              "Positive",
+              "Virtual",
+              "Erect"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How Do Optical Instruments Utilize These Principles?",
+        "paragraphs": [
+          "Telescopes (e.g., refracting) use combinations of lenses to gather light from distant objects, achieving high magnification. Microscopes use combinations of lenses (objective and eyepiece) to magnify very small specimens. The ability to control focal lengths and image positions through lens/mirror choice allows these instruments to function effectively. For instance, a compound microscope uses two lens systems to achieve total magnification, which is the product of the individual magnifications.",
+          "The concept of power ($P$) is vital for corrective lenses. Myopia (nearsightedness) requires a concave lens ($f$ negative, $P$ negative), while Hypermetropia (farsightedness) requires a convex lens ($f$ positive, $P$ positive). This practical application directly tests conceptual understanding beyond mere formula application."
+        ],
+        "bullets": [
+          "Myopia correction uses diverging (concave) lenses.",
+          "Hypermetropia correction uses converging (convex) lenses."
+        ],
+        "table": {
+          "caption": "Defect Correction",
+          "headers": [
+            "Defect",
+            "Lens Type",
+            "Focal Length Sign",
+            "Power Sign"
+          ],
+          "rows": [
+            [
+              "Myopia",
+              "Concave",
+              "Negative",
+              "Negative"
+            ],
+            [
+              "Hypermetropia",
+              "Convex",
+              "Positive",
+              "Positive"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mirror Formula",
+        "formula": "$\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u}$",
+        "variablesAndUnits": "f: Focal length (m), v: Image distance (m), u: Object distance (m)",
+        "trapOrCondition": "Must adhere strictly to the Cartesian sign convention."
+      },
+      {
+        "name": "Lens Formula",
+        "formula": "$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$",
+        "variablesAndUnits": "f: Focal length (m), v: Image distance (m), u: Object distance (m)",
+        "trapOrCondition": "The minus sign between $1/v$ and $1/u$ is unique to lenses."
+      },
+      {
+        "name": "Magnification",
+        "formula": "$m = -v/u$ (Mirror) or $m = v/u$ (Lens)",
+        "variablesAndUnits": "m: Magnification (unitless), v: Image distance (m), u: Object distance (m)",
+        "trapOrCondition": "Negative $m$ implies real and inverted image for both systems under standard conventions."
+      },
+      {
+        "name": "Refractive Index",
+        "formula": "$n = c/v$",
+        "variablesAndUnits": "n: Refractive index (unitless), c: Speed of light in vacuum ($3 \\times 10^8 \\text{ m/s}$), v: Speed of light in medium (m/s)",
+        "trapOrCondition": "Refractive index is always greater than or equal to 1."
+      },
+      {
+        "name": "Lens Power",
+        "formula": "$P = 1/f$",
+        "variablesAndUnits": "P: Power (Diopter, D), f: Focal length (m)",
+        "trapOrCondition": "Focal length $f$ must be in meters when calculating power $P$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Concave Mirror Image Location",
+        "problem": "An object of height 5 cm is placed 30 cm in front of a concave mirror whose focal length is 15 cm. Find the position, nature, and magnification of the image.",
+        "solutionSteps": [
+          "Given: $u = -30 \\text{ cm}$, $f = -15 \\text{ cm}$ (concave), $h = 5 \\text{ cm}$. Use mirror formula: $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u}$.",
+          "$\\frac{1}{v} = \\frac{1}{-15} - \\frac{1}{-30} = -\\frac{2}{30} + \\frac{1}{30} = -\\frac{1}{30}$. Thus, $v = -30 \\text{ cm}$.",
+          "Magnification $m = -v/u = -(-30)/(-30) = -1$. The image is real, inverted, and same size."
+        ],
+        "finalAnswer": "Image is formed at 30 cm in front of the mirror, real, inverted, and $m = -1$."
+      },
+      {
+        "title": "Illustrative Example 2 — Lens Power and Correction",
+        "problem": "A person requires a lens of power $-2.5 \\text{ D}$ to correct their vision. Determine the focal length of this lens and identify the vision defect.",
+        "solutionSteps": [
+          "Given: $P = -2.5 \\text{ D}$. Use $P = 1/f$ to find focal length $f$ in meters.",
+          "$f = 1/P = 1/(-2.5) = -0.4 \\text{ m}$.",
+          "Since the focal length is negative, the lens is concave, used to correct Myopia (nearsightedness)."
+        ],
+        "finalAnswer": "Focal length is $-0.4 \\text{ m}$ (or $-40 \\text{ cm}$), and the defect is Myopia."
+      }
+    ],
+    "rapidRevision": [
+      "Concave mirror: $f$ is negative; Convex mirror: $f$ is positive.",
+      "Lens formula uses subtraction: $\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$.",
+      "Refractive index $n > 1$ for denser media.",
+      "Myopia requires concave lens ($P < 0$); Hypermetropia requires convex lens ($P > 0$).",
+      "Magnification $m = -1$ means the image is the same size as the object.",
+      "Angle of incidence equals angle of reflection ($i=r$).",
+      "All distances must be converted to meters when using lens power (Diopters)."
+    ],
+    "mnemonics": [
+      "M-C-C: Mirror Concave Concave (Real/Inverted when outside F).",
+      "L-C-C: Lens Convex Converges (Positive $f$, Positive $P$ for Hypermetropia)."
+    ],
+    "ncertHighlights": [
+      "The convex mirror always produces an image between the pole and the principal focus, which is virtual and erect.",
+      "The power of a lens is measured in Diopters (D), where $1 \\text{ D} = 1/1 \\text{ m}$.",
+      "For a concave mirror, if the object is at $C$, the image is also at $C$ (magnification $m=-1$).",
+      "The refractive index of diamond is very high, demonstrating the principle of total internal reflection (though TIR is a separate topic, $n$ is key here)."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between real and virtual images formed by a mirror?",
+        "answer": "A real image forms where actual light rays converge, and it can be projected onto a screen. A virtual image appears to be formed where light rays seem to diverge from, and it cannot be projected onto a screen."
+      },
+      {
+        "question": "Why does light bend when moving from air to water?",
+        "answer": "Light bends because its speed changes when entering a medium with a different optical density (refractive index). The change in speed causes the path of the light ray to deviate relative to the normal."
+      },
+      {
+        "question": "When is the magnification of a lens positive?",
+        "answer": "The magnification ($m = v/u$) of a lens is positive when the image formed is virtual and erect, which typically happens when the object is placed within the focal length of a convex lens or when using a concave lens."
+      },
+      {
+        "question": "What does a negative focal length signify for a lens?",
+        "answer": "A negative focal length signifies a concave (diverging) lens. This lens spreads out parallel light rays and is used to correct myopia (nearsightedness)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-10-the-human-eye-and-colourful-world",
+    "slug": "the-human-eye-and-colourful-world",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 10,
+    "title": "The Human Eye and Colourful World",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 10,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=10&title=Class%2010%20Science%20%E2%80%94%20The%20Human%20Eye%20and%20Colourful%20World",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc110.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Chapter 10: The Human Eye and Colourful World. Comprehensive notes, key concepts, and essential formulas for CBSE, JEE, and NEET preparation.",
+    "readTime": "12 min",
+    "keyTakeaway": "The human eye functions as a complex optical instrument, using the lens to focus light onto the retina. Defects like myopia and hypermetropia are corrected using specific corrective lenses, such as concave or convex lenses.",
+    "sections": [
+      {
+        "heading": "1. How Does the Human Eye Form an Image?",
+        "paragraphs": [
+          "The human eye is a sophisticated biological camera. Light rays entering the eye pass through the cornea first, which provides most of the focusing power. Subsequently, the iris controls the amount of light entering via the pupil, and the crystalline lens performs fine adjustment of focus. This focused image is projected onto the light-sensitive layer at the back of the eye, known as the retina, where photoreceptor cells (rods and cones) convert light into electrical signals sent to the brain via the optic nerve.",
+          "The lens exhibits variable focal length due to the action of the ciliary muscles, allowing the eye to focus objects both near and far—a process called accommodation. The brain interprets this inverted and diminished image as upright and life-sized. Understanding this pathway is crucial for grasping vision and its associated defects."
+        ],
+        "bullets": [
+          "Cornea provides primary refraction.",
+          "Accommodation is the focusing mechanism controlled by ciliary muscles.",
+          "Rods are for low light (scotopic vision); Cones are for bright light and colour vision (photopic vision)."
+        ],
+        "table": {
+          "caption": "Structure and Function of the Human Eye Components",
+          "headers": [
+            "Component",
+            "Function",
+            "Relevance to Vision"
+          ],
+          "rows": [
+            [
+              "Cornea",
+              "Refracts light initially",
+              "Primary focusing element"
+            ],
+            [
+              "Iris/Pupil",
+              "Regulates light intensity",
+              "Controls aperture size"
+            ],
+            [
+              "Lens",
+              "Fine adjustment of focus",
+              "Accommodation mechanism"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. What are the Common Defects of Vision and How Are They Corrected?",
+        "paragraphs": [
+          "Vision defects arise when the eye cannot focus light precisely onto the retina. Myopia (short-sightedness) occurs when the eyeball is too long or the converging power of the lens is too high, causing the image of distant objects to form in front of the retina. This is corrected using a diverging (concave) lens, which spreads the light slightly before it enters the eye.",
+          "Hypermetropia (long-sightedness) happens when the eyeball is too short or the converging power is too weak, causing the image of near objects to form behind the retina. This is corrected using a converging (convex) lens, which helps converge the light rays more strongly before they reach the retina. Presbyopia, age-related loss of accommodation, also requires convex lenses."
+        ],
+        "bullets": [
+          "Myopia correction: Concave lens (diverging).",
+          "Hypermetropia correction: Convex lens (converging).",
+          "Astigmatism requires cylindrical lenses due to uneven corneal curvature."
+        ],
+        "table": {
+          "caption": "Comparison of Vision Defects and Correction Methods",
+          "headers": [
+            "Defect",
+            "Focusing Issue",
+            "Corrective Lens"
+          ],
+          "rows": [
+            [
+              "Myopia",
+              "Image forms in front of retina",
+              "Concave"
+            ],
+            [
+              "Hypermetropia",
+              "Image forms behind retina",
+              "Convex"
+            ],
+            [
+              "Presbyopia",
+              "Loss of near focusing power",
+              "Bifocal/Convex"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. How Does the Atmosphere Cause Colourful Skies and Sunsets?",
+        "paragraphs": [
+          "The scattering of light by atmospheric particles is responsible for the colours we see. Rayleigh scattering dictates that shorter wavelengths (blue and violet) are scattered much more effectively than longer wavelengths (red and orange). This is why the sky appears blue during the day; blue light is scattered across the entire sky by tiny air molecules.",
+          "During sunrise or sunset, the sunlight has to travel a much longer path through the atmosphere. By the time the light reaches our eyes, most of the shorter blue wavelengths have been scattered away, leaving the longer, less scattered wavelengths—red, orange, and yellow—to reach the observer, creating the characteristic warm hues."
+        ],
+        "bullets": [
+          "Rayleigh scattering is inversely proportional to the fourth power of the wavelength, $\\propto \\frac{1}{\\lambda^4}$.",
+          "Blue sky = Short wavelength scattered widely.",
+          "Red/Orange sunset = Long wavelength penetrates long atmospheric path."
+        ]
+      },
+      {
+        "heading": "4. What is Dispersion and Prismatic Action?",
+        "paragraphs": [
+          "Dispersion is the phenomenon where white light splits into its constituent colours (VIBGYOR) when passed through a medium like a prism. This occurs because the refractive index of the material is slightly different for each colour; violet light bends more than red light. The prism acts as a device to demonstrate this separation.",
+          "The angular deviation ($\\delta$) produced by a prism depends on the angle of incidence and the prism angle ($A$). This principle is used in spectroscopes to analyze the composition of light sources, confirming that white light is not truly white but a composite of spectral colours."
+        ],
+        "bullets": [
+          "Violet deviates the most; Red deviates the least.",
+          "Prism angle ($A$) is a key parameter in deviation calculations.",
+          "Dispersion proves the additive nature of visible light."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Lens Formula",
+        "formula": "$1/f = 1/v - 1/u$",
+        "variablesAndUnits": "f = focal length (m), v = image distance (m), u = object distance (m)",
+        "trapOrCondition": "Sign convention (Cartesian) must be strictly followed; distances measured against incident light direction are negative."
+      },
+      {
+        "name": "Magnification Formula",
+        "formula": "$m = v/u = h_i/h_o$",
+        "variablesAndUnits": "m = magnification (unitless), h_i = image height, h_o = object height",
+        "trapOrCondition": "Negative magnification indicates a virtual, erect image (like in a magnifying glass)."
+      },
+      {
+        "name": "Power of a Lens",
+        "formula": "$P = 1/f$",
+        "variablesAndUnits": "P = power (Diopter, D), f = focal length (m)",
+        "trapOrCondition": "Convex lens has positive power; Concave lens has negative power."
+      },
+      {
+        "name": "Rayleigh Scattering Dependence",
+        "formula": "$\\text{Scattering} \\propto 1/\\lambda^4$",
+        "variablesAndUnits": "$\\lambda$ = wavelength (m)",
+        "trapOrCondition": "This strong dependence explains why blue light dominates the sky over red light."
+      },
+      {
+        "name": "Refractive Index Relation",
+        "formula": "$n = c/v$",
+        "variablesAndUnits": "n = refractive index (unitless), c = speed of light in vacuum (m/s), v = speed of light in medium (m/s)",
+        "trapOrCondition": "For any transparent medium, $n > 1$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Myopia Correction",
+        "problem": "A person has a near point of 50 cm. What is the power of the corrective lens required to see distant objects (infinity)?",
+        "solutionSteps": [
+          "The required lens must form an image of an object at infinity ($u = \\infty$) at the person's near point ($v = -0.50 \\text{ m}$).",
+          "Using the lens formula: $1/f = 1/v - 1/u = 1/(-0.50) - 1/(\\infty) = -2 \\text{ m}^{-1}$.",
+          "The focal length is $f = -0.50 \\text{ m}$. Power $P = 1/f = 1/(-0.50) = -2 \\text{ D}$."
+        ],
+        "finalAnswer": "The required corrective lens has a power of $-2.0 \\text{ D}$ (Concave lens)."
+      },
+      {
+        "title": "Illustrative Example 2 — Dispersion Angle",
+        "problem": "If the angle of deviation for red light is $0.8^{\\circ}$ and for violet light is $1.0^{\\circ}$ through a prism, calculate the angular dispersion.",
+        "solutionSteps": [
+          "Angular dispersion ($\\theta$) is the difference between the maximum and minimum deviations.",
+          "$\\theta = \\delta_{\\text{violet}} - \\delta_{\\text{red}}$",
+          "$\\theta = 1.0^{\\circ} - 0.8^{\\circ} = 0.2^{\\circ}$."
+        ],
+        "finalAnswer": "The angular dispersion is $0.2^{\\circ}$."
+      }
+    ],
+    "rapidRevision": [
+      "Rods detect dim light; Cones detect colour and bright light.",
+      "Myopia needs concave lens; Hypermetropia needs convex lens.",
+      "Blue sky is due to Rayleigh scattering ($\\propto 1/\\lambda^4$).",
+      "Accommodation is the focusing ability of the eye via ciliary muscles.",
+      "Dispersion separates white light into VIBGYOR due to varying refractive indices.",
+      "The image formed on the retina is real, inverted, and diminished."
+    ],
+    "mnemonics": [
+      "VIBGYOR stands for Violet, Indigo, Blue, Green, Yellow, Orange, Red (order of decreasing wavelength).",
+      "My-opia is short-sighted (near point is close); Hyper-metropia is long-sighted (near point is far)."
+    ],
+    "ncertHighlights": [
+      "The human eye lens is a biconvex lens in normal vision, but its focusing power changes via ciliary muscles.",
+      "The optic nerve transmits signals from the retina to the brain, not directly to the lens.",
+      "The dispersion spectrum always shows violet deviated more than red.",
+      "Corrective lenses are used to compensate for the eye's inability to focus light precisely on the retina."
+    ],
+    "faqs": [
+      {
+        "question": "Why is the sky blue but sunsets are red?",
+        "answer": "During the day, short-wavelength blue light is scattered across the sky by atmospheric molecules. At sunset, the light travels a longer path, scattering away the blue light and allowing longer-wavelength reds and oranges to reach the observer."
+      },
+      {
+        "question": "What is the difference between myopia and hypermetropia?",
+        "answer": "Myopia causes distant objects to appear blurry because the image forms in front of the retina, corrected by a concave lens. Hypermetropia causes near objects to appear blurry because the image forms behind the retina, corrected by a convex lens."
+      },
+      {
+        "question": "What is the function of the iris in the human eye?",
+        "answer": "The iris acts as a diaphragm, controlling the size of the pupil. This regulation ensures that the correct amount of light enters the eye, protecting the sensitive retina from excessive brightness."
+      },
+      {
+        "question": "Does the lens formula apply to the human eye?",
+        "answer": "The lens formula ($1/f = 1/v - 1/u$) is used to calculate the required power of corrective lenses, not to model the dynamic focusing process (accommodation) within the eye itself."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-11-electricity",
+    "slug": "electricity",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 11,
+    "title": "Electricity",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 11,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=11&title=Class%2010%20Science%20%E2%80%94%20Electricity",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc111.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Electricity: NCERT concepts, Ohm's Law, series/parallel circuits, power, and essential formulas for CBSE & JEE foundation.",
+    "readTime": "12 min",
+    "keyTakeaway": "Electric current flows due to the movement of charge, governed by Ohm's Law $V = IR$. Circuit analysis requires understanding series and parallel combinations of resistors to calculate total resistance and power consumption accurately.",
+    "sections": [
+      {
+        "heading": "1. Understanding Electric Current and Potential Difference",
+        "paragraphs": [
+          "Electric current ($I$) is fundamentally the rate of flow of electric charge ($Q$) through a cross-section of a conductor. Mathematically, this is defined as $I = \\frac{dQ}{t}$, where $t$ is the time taken. The SI unit for current is the Ampere (A), defined as one Coulomb of charge passing a point per second ($1 A = 1 C/s$). Potential difference ($V$), measured in Volts (V), is the work done per unit charge to move that charge between two points, representing the energy required to drive the current.",
+          "Conductors allow charge to move freely because they possess loosely bound valence electrons. Insulators strongly resist charge movement due to tightly bound electrons. The relationship between voltage and current in an ohmic conductor is linear, forming the basis of Ohm's Law. This concept is crucial for analyzing simple circuits and understanding energy dissipation in electrical devices."
+        ],
+        "bullets": [
+          "Current direction conventionally flows from higher potential to lower potential.",
+          "Potential difference is the driving force, analogous to pressure in fluid systems."
+        ],
+        "table": {
+          "caption": "Basic Electrical Quantities and Units",
+          "headers": [
+            "Quantity",
+            "Symbol",
+            "SI Unit",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "Electric Current",
+              "I",
+              "Ampere (A)",
+              "$I = Q/t$"
+            ],
+            [
+              "Potential Difference",
+              "V",
+              "Volt (V)",
+              "$V = W/Q$"
+            ],
+            [
+              "Resistance",
+              "R",
+              "Ohm ($\\Omega$)",
+              "$R = V/I$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Ohm's Law and Resistance",
+        "paragraphs": [
+          "Ohm's Law states that the potential difference ($V$) across a metallic conductor is directly proportional to the current ($I$) flowing through it, provided the physical conditions (like temperature) remain constant. This proportionality is quantified by the constant of proportionality, which is the resistance ($R$). For a resistor, $V = IR$. Resistance itself depends on the material's resistivity ($\\rho$), the length ($L$), and the cross-sectional area ($A$) via the formula $R = \\rho \\frac{L}{A}$.",
+          "Resistivity ($\\rho$) is an intrinsic property of the material, measured in Ohm-meter ($\\Omega\\cdot m$). Metals typically have low resistivity, while insulators have very high resistivity. The resistance of a conductor changes with temperature; generally, for metals, resistance increases with temperature, whereas for semiconductors, it decreases."
+        ],
+        "bullets": [
+          "Ohmic devices obey $V \\propto I$ linearly.",
+          "Non-ohmic devices (e.g., diodes, filaments) do not follow this linear relationship."
+        ],
+        "table": {
+          "caption": "Comparison of Series and Parallel Combinations",
+          "headers": [
+            "Circuit Type",
+            "Equivalent Resistance ($R_{eq}$)",
+            "Current Behavior",
+            "Voltage Behavior"
+          ],
+          "rows": [
+            [
+              "Series",
+              "$R_{eq} = R_1 + R_2 + ...$",
+              "Same through all resistors",
+              "Divides across resistors"
+            ],
+            [
+              "Parallel",
+              "$1/R_{eq} = 1/R_1 + 1/R_2 + ...$",
+              "Divides among branches",
+              "Same across all branches"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Combination of Resistors and Circuit Analysis",
+        "paragraphs": [
+          "When resistors are connected in series, the total resistance is simply the algebraic sum of individual resistances because the charge must pass sequentially through each component. In a parallel connection, the voltage across each branch is identical, and the reciprocal of the equivalent resistance is the sum of the reciprocals of individual resistances. These rules allow us to simplify complex real-world circuits into a single equivalent resistance for easier calculation of total current and power.",
+          "The power ($P$) dissipated in a resistor is the rate at which electrical energy is consumed, given by $P = VI = I^2R = \\frac{V^2}{R}$. This relationship is vital for selecting appropriate components to prevent overheating or ensure required functionality in electrical appliances. The unit of power is the Watt (W)."
+        ],
+        "bullets": [
+          "Series: Total resistance increases; current is constant.",
+          "Parallel: Total resistance decreases; voltage is constant."
+        ]
+      },
+      {
+        "heading": "4. Heating Effect and Electrical Energy",
+        "paragraphs": [
+          "The heating effect of current, described by Joule's Law of Heating, states that the heat ($H$) produced in a resistor is directly proportional to the square of the current, the resistance, and the time duration: $H = I^2Rt$. This principle is utilized in electric heaters, toasters, and fuses. Electrical energy consumed ($E$) is calculated as $E = P \\times t$. If the power is constant, $E = VIt$. The SI unit for energy is the Joule (J).",
+          "A fuse is a safety device containing a low-melting-point wire designed to melt and break the circuit when the current exceeds a safe limit, thereby protecting appliances and wiring from excessive heat and fire hazards. This demonstrates the practical application of Joule's Law in electrical safety standards."
+        ],
+        "bullets": [
+          "Joule's Law: $H \\propto I^2t$.",
+          "Energy unit: Joule (J); Power unit: Watt (W)."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ohm's Law",
+        "formula": "$V = IR$",
+        "variablesAndUnits": "V: Potential Difference (Volt, V); I: Current (Ampere, A); R: Resistance (Ohm, Ω)",
+        "trapOrCondition": "Only valid for ohmic conductors at constant temperature."
+      },
+      {
+        "name": "Resistance from Dimensions",
+        "formula": "$R = \\rho \\frac{L}{A}$",
+        "variablesAndUnits": "$\\rho$: Resistivity (Ohm-meter, Ω· m); L: Length (m); A: Area (m$^2$)",
+        "trapOrCondition": "Resistivity is an intrinsic property, independent of the conductor's shape."
+      },
+      {
+        "name": "Power Dissipated",
+        "formula": "$P = VI = I^2R = \\frac{V^2}{R}$",
+        "variablesAndUnits": "P: Power (Watt, W); V: Voltage (V); I: Current (A); R: Resistance (Ω)",
+        "trapOrCondition": "Use the appropriate form based on known variables to avoid calculation errors."
+      },
+      {
+        "name": "Heat Produced (Joule's Law)",
+        "formula": "$H = I^2Rt$",
+        "variablesAndUnits": "H: Heat Energy (Joule, J); I: Current (A); R: Resistance (Ω); t: Time (second, s)",
+        "trapOrCondition": "Ensure time is in seconds for the result to be in Joules."
+      },
+      {
+        "name": "Series Resistance",
+        "formula": "$R_{eq} = R_1 + R_2 + ... + R_n$",
+        "variablesAndUnits": "R_eq: Equivalent Resistance (Ω); R_n: Individual Resistance (Ω)",
+        "trapOrCondition": "Current is the same through every component in series."
+      },
+      {
+        "name": "Parallel Resistance",
+        "formula": "$1/R_{eq} = 1/R_1 + 1/R_2 + ... + 1/R_n$",
+        "variablesAndUnits": "R_eq: Equivalent Resistance (Ω); R_n: Individual Resistance (Ω)",
+        "trapOrCondition": "Voltage is the same across every branch in parallel."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Series Circuit Calculation",
+        "problem": "Three resistors of $2 \\Omega$, $3 \\Omega$, and $5 \\Omega$ are connected in series to a $12 V$ battery. Calculate the total current drawn from the battery and the heat produced in the $5 \\Omega$ resistor in 10 seconds.",
+        "solutionSteps": [
+          "Step 1: Calculate total resistance: $R_{eq} = 2 + 3 + 5 = 10 \\Omega$.",
+          "Step 2: Calculate total current using Ohm's Law: $I = V/R_{eq} = 12 V / 10 \\Omega = 1.2 A$.",
+          "Step 3: Calculate heat in $5 \\Omega$ resistor: $H = I^2 R_3 t = (1.2 A)^2 \\times 5 \\Omega \\times 10 s = 72 J$."
+        ],
+        "finalAnswer": "Total Current: $1.2 A$; Heat in $5 \\Omega$ resistor: $72 J$"
+      },
+      {
+        "title": "Example 2 — Parallel Circuit Power",
+        "problem": "Two resistors, $R_1 = 10 \\Omega$ and $R_2 = 10 \\Omega$, are connected in parallel across a $20 V$ supply. Find the equivalent resistance and the total power consumed by the circuit.",
+        "solutionSteps": [
+          "Step 1: Calculate equivalent resistance: $1/R_{eq} = 1/10 + 1/10 = 2/10$. Thus, $R_{eq} = 10/2 = 5 \\Omega$.",
+          "Step 2: Calculate total current: $I_{total} = V/R_{eq} = 20 V / 5 \\Omega = 4 A$.",
+          "Step 3: Calculate total power: $P_{total} = V^2/R_{eq} = (20 V)^2 / 5 \\Omega = 400 / 5 = 80 W$."
+        ],
+        "finalAnswer": "Equivalent Resistance: $5 \\Omega$; Total Power Consumed: $80 W$"
+      }
+    ],
+    "rapidRevision": [
+      "SI unit for charge is Coulomb (C); SI unit for current is Ampere (A).",
+      "Ohm's Law is $V = IR$, applicable to ohmic materials.",
+      "Series resistance adds up ($R_{eq} = \\sum R$); Parallel resistance decreases ($1/R_{eq} = \\sum 1/R$).",
+      "Power $P$ can be calculated as $VI$, $I^2R$, or $V^2/R$.",
+      "Joule's Law relates heat $H$ to $I^2Rt$.",
+      "A fuse protects against excessive current by melting at a specific threshold."
+    ],
+    "mnemonics": [
+      "Series: S-S-S (Same current throughout)",
+      "Parallel: P-P-P (Same voltage across all branches)"
+    ],
+    "ncertHighlights": [
+      "The relationship $R = \\rho L/A$ clearly shows resistance depends on geometry ($L, A$) and material ($\\rho$).",
+      "In a series circuit, the total length of the wire is the sum of individual lengths, and the total area is the same.",
+      "The concept of potential difference is defined as work done per unit charge, not just voltage reading.",
+      "Fuses are designed based on the heating effect ($H = I^2Rt$) to break the circuit safely."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between current and charge?",
+        "answer": "Charge ($Q$) is the fundamental property of matter, measured in Coulombs (C). Current ($I$) is the rate at which this charge flows past a point, measured in Amperes (A), defined as $I = Q/t$."
+      },
+      {
+        "question": "When is Ohm's Law not applicable?",
+        "answer": "Ohm's Law is not applicable to non-ohmic devices like diodes, transistors, or incandescent filaments when temperature changes significantly, as their resistance is not constant."
+      },
+      {
+        "question": "Which configuration has the lowest equivalent resistance?",
+        "answer": "A parallel combination always results in a lower equivalent resistance than the smallest individual resistor in that set, because current has multiple paths to flow."
+      },
+      {
+        "question": "What is the unit of resistivity and what does it signify?",
+        "answer": "Resistivity ($\\rho$) is measured in Ohm-meter ($\\Omega\\cdot m$). It is an intrinsic material property indicating how strongly a material resists electric current flow, independent of the sample's dimensions."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-12-magnetic-effects-of-electric-current",
+    "slug": "magnetic-effects-of-electric-current",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 12,
+    "title": "Magnetic Effects of Electric Current",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 12,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 12 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=12&title=Class%2010%20Science%20%E2%80%94%20Magnetic%20Effects%20of%20Electric%20Current",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc112.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Magnetic Effects of Electric Current notes for CBSE & Foundation exams. Essential laws, formulas, and detailed NCERT concepts for quick revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Electric currents produce magnetic fields, and this principle is utilized in electromagnets, electric motors, and generators. The direction of the magnetic field is determined using the Right-Hand Thumb Rule and Fleming's Rules.",
+    "sections": [
+      {
+        "heading": "1. How Does Electric Current Produce a Magnetic Field?",
+        "paragraphs": [
+          "The fundamental concept linking electricity and magnetism is that any moving electric charge, i.e., an electric current, generates a magnetic field around it. This was first demonstrated by Hans Christian Oersted. A straight current-carrying conductor produces concentric circular magnetic field lines around it. The strength of this field increases as the current increases, assuming the distance remains constant. This phenomenon forms the basis for all electromagnetic devices.",
+          "For a circular loop carrying current, the magnetic field at the center is proportional to the current and the number of turns. The field lines are closed loops, unlike the field lines of a bar magnet which are conventionally shown entering at one pole and exiting at another. The direction of this field is determined using the Right-Hand Thumb Rule: if the thumb points in the direction of the current, the curled fingers indicate the direction of the magnetic field."
+        ],
+        "bullets": [
+          "Magnetic field lines are continuous closed loops.",
+          "The field strength is directly proportional to the current ($I$)."
+        ],
+        "table": {
+          "caption": "Comparison of Magnetic Field Generation",
+          "headers": [
+            "Source",
+            "Field Shape",
+            "Governing Rule"
+          ],
+          "rows": [
+            [
+              "Straight Conductor",
+              "Concentric Circles",
+              "Right-Hand Thumb Rule"
+            ],
+            [
+              "Circular Loop",
+              "Field at Center (Axial)",
+              "Right-Hand Grip Rule"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. What is an Electromagnet and How Does it Work?",
+        "paragraphs": [
+          "An electromagnet is a temporary magnet whose magnetic properties depend on the electric current flowing through it. It is typically constructed by wrapping a coil of insulated wire around a soft iron core. The strength of the electromagnet is directly proportional to the current flowing through the coil and the number of turns in the coil. Soft iron is chosen because it is easily magnetized and demagnetized, allowing for easy switching of the magnetic effect.",
+          "The principle of operation is crucial for devices like electric bells and relays. When current flows, a strong magnetic field is produced; when the current is switched off, the soft iron core loses its magnetism almost instantly, effectively turning the magnet off. This controllable nature distinguishes it from permanent magnets, making it highly useful in industrial applications where magnetic switching is required."
+        ],
+        "bullets": [
+          "Strength $\\propto$ Current ($I$) and Number of Turns ($N$).",
+          "Soft iron core maximizes magnetic effect and allows easy demagnetization."
+        ],
+        "table": {
+          "caption": "Electromagnet Control Factors",
+          "headers": [
+            "Factor",
+            "Effect on Strength",
+            "Application Note"
+          ],
+          "rows": [
+            [
+              "Increase Current",
+              "Increases",
+              "Primary control mechanism"
+            ],
+            [
+              "Increase Turns",
+              "Increases",
+              "Used in solenoid design"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. How are Electric Motors and Generators Based on Electromagnetic Principles?",
+        "paragraphs": [
+          "An electric motor operates on the principle that a current-carrying conductor placed in a magnetic field experiences a mechanical force. This force, known as the Lorentz force, causes the coil to rotate continuously. The direction of this force is determined by Fleming's Left-Hand Rule. In a DC motor, a split-ring commutator is used to reverse the current direction every half rotation, ensuring continuous unidirectional rotation.",
+          "Conversely, an electric generator works on the principle of electromagnetic induction (Faraday's Law). When a coil is rotated in a magnetic field, the magnetic flux linked with the coil changes, thereby inducing an electromotive force (EMF) and current. This process converts mechanical energy into electrical energy. Fleming's Right-Hand Rule is used to determine the direction of induced current."
+        ],
+        "bullets": [
+          "Motor: Electrical $\\rightarrow$ Mechanical Energy (Fleming's Left-Hand Rule).",
+          "Generator: Mechanical $\\rightarrow$ Electrical Energy (Fleming's Right-Hand Rule)."
+        ],
+        "table": {
+          "caption": "Motor vs. Generator Principle",
+          "headers": [
+            "Device",
+            "Energy Conversion",
+            "Governing Rule"
+          ],
+          "rows": [
+            [
+              "Motor",
+              "Electrical to Mechanical",
+              "Fleming's Left-Hand Rule"
+            ],
+            [
+              "Generator",
+              "Mechanical to Electrical",
+              "Fleming's Right-Hand Rule"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. What is Electromagnetic Induction and Lenz's Law?",
+        "paragraphs": [
+          "Electromagnetic induction is the phenomenon where an electromotive force (EMF) is induced in a closed circuit whenever a magnetic flux linked with that circuit changes. Faraday's Law quantifies this: the induced EMF ($\\epsilon$) is proportional to the rate of change of magnetic flux ($\\Phi_B$), expressed as $\\epsilon = - \\frac{d\\Phi_B}{dt}$. Lenz's Law provides the crucial negative sign in this equation. It states that the direction of the induced current will always be such that it opposes the change in magnetic flux that caused it. This law is a direct consequence of the conservation of energy.",
+          "For example, if you push a magnet into a coil, the induced current creates a magnetic field opposing the motion of the magnet, thus resisting the change in flux. This opposition is what prevents perpetual motion machines and upholds energy conservation in electromagnetic systems."
+        ],
+        "bullets": [
+          "Faraday's Law: $\\epsilon \\propto \\frac{d\\Phi_B}{dt}$.",
+          "Lenz's Law: Induced current opposes the change in flux (Conservation of Energy)."
+        ],
+        "table": {
+          "caption": "Flux Change and Induced Effect",
+          "headers": [
+            "Action",
+            "Change in Flux ($\\Phi_B$)",
+            "Induced Current Direction (Lenz's Law)"
+          ],
+          "rows": [
+            [
+              "Magnet moving towards coil",
+              "Increasing",
+              "Opposes approach (repulsion)"
+            ],
+            [
+              "Magnet moving away from coil",
+              "Decreasing",
+              "Opposes recession (attraction)"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Magnetic Field at Center of Circular Coil",
+        "formula": "$B = \\frac{\\mu_0 I}{2r}$",
+        "variablesAndUnits": "$B$: Magnetic Field (Tesla, T); $\\mu_0$: Permeability of free space ($4\\pi \\times 10^{-7} \\text{ T}\\cdot\\text{m/A}$); $I$: Current (Ampere, A); $r$: Radius (meter, m)",
+        "trapOrCondition": "This formula is strictly for the center of a single circular loop."
+      },
+      {
+        "name": "Force on a Current-Carrying Conductor",
+        "formula": "$F = I (L \\times B) \\sin\\theta$",
+        "variablesAndUnits": "$F$: Force (Newton, N); $I$: Current (A); $L$: Length of conductor (m); $B$: Magnetic Field (T); $\\theta$: Angle between $I$ and $B$ (degrees)",
+        "trapOrCondition": "Maximum force occurs when $\\theta = 90^\\circ$ ($\\sin 90^\\circ = 1$)."
+      },
+      {
+        "name": "Induced EMF (Faraday's Law)",
+        "formula": "$\\epsilon = - \\frac{d\\Phi_B}{dt}$",
+        "variablesAndUnits": "$\\epsilon$: Induced EMF (Volt, V); $\\Phi_B$: Magnetic Flux (Weber, Wb); $t$: Time (second, s)",
+        "trapOrCondition": "The negative sign is Lenz's Law, indicating opposition to the change."
+      },
+      {
+        "name": "Magnetic Flux",
+        "formula": "$\\Phi_B = B A \\cos\\theta$",
+        "variablesAndUnits": "$B$: Magnetic Field (T); $A$: Area ($\\text{m}^2$); $\\theta$: Angle between $B$ and area normal (degrees)",
+        "trapOrCondition": "For a coil perpendicular to the field, $\\theta = 0^\\circ$, so $\\Phi_B = BA$ (maximum flux)."
+      },
+      {
+        "name": "Motor/Generator Direction (Fleming's Rules)",
+        "formula": "$Left-Hand Rule (Motor); Right-Hand Rule (Generator)$",
+        "variablesAndUnits": "Thumb (Force/Motion), Forefinger (Field/North), Middle finger (Current)",
+        "trapOrCondition": "Do not confuse the rules; Left is for Force/Motion (Motor), Right is for Induced Current (Generator)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Force on a Wire in a Field",
+        "problem": "A wire of length $20 \\text{ cm}$ carrying a current of $5 \\text{ A}$ is placed in a uniform magnetic field of $0.4 \\text{ T}$. If the wire is perpendicular to the field, calculate the force experienced by the wire.",
+        "solutionSteps": [
+          "Identify given values: $L = 0.2 \\text{ m}$, $I = 5 \\text{ A}$, $B = 0.4 \\text{ T}$, $\\theta = 90^\\circ$.",
+          "Use the force formula: $F = I L B \\sin\\theta$.",
+          "Substitute values: $F = 5 \\text{ A} \\times 0.2 \\text{ m} \\times 0.4 \\text{ T} \\times \\sin(90^\\circ) = 0.4 \\text{ N}$."
+        ],
+        "finalAnswer": "The force experienced by the wire is $0.4 \\text{ N}$."
+      },
+      {
+        "title": "Example 2 — Generator Principle Application",
+        "problem": "In an AC generator, mechanical energy is converted into electrical energy. Which rule dictates the direction of the induced current when the coil is rotated in a magnetic field?",
+        "solutionSteps": [
+          "Identify the process: Mechanical energy $\\rightarrow$ Electrical energy (Generator).",
+          "Recall the rule for generators: Fleming's Right-Hand Rule applies.",
+          "Apply the rule: The direction of the thumb indicates the induced current, while the forefinger and middle finger indicate the field and motion, respectively."
+        ],
+        "finalAnswer": "Fleming's Right-Hand Rule determines the direction of the induced current."
+      }
+    ],
+    "rapidRevision": [
+      "Electromagnet strength $\\propto N \\times I$.",
+      "Motor uses Fleming's Left-Hand Rule; Generator uses Right-Hand Rule.",
+      "Lenz's Law ensures the conservation of energy in induction.",
+      "Magnetic field lines are always closed loops.",
+      "Soft iron core is used in electromagnets for easy switching.",
+      "Induced EMF is proportional to the rate of change of magnetic flux, $\\epsilon \\propto \\frac{d\\Phi_B}{dt}$."
+    ],
+    "mnemonics": [
+      "Motor: L (Left) $\\rightarrow$ Force/Motion; Generator: R (Right) $\\rightarrow$ Induced Current.",
+      "Soft Iron = Switchable Magnet; Permanent Magnet = Fixed Field."
+    ],
+    "ncertHighlights": [
+      "The magnetic field produced by a current-carrying solenoid is uniform inside, provided the length is much greater than the radius.",
+      "The commutator in a DC motor is essential for maintaining unidirectional rotation.",
+      "Faraday's Law is the quantitative statement of electromagnetic induction.",
+      "Lenz's Law is not an independent law but a consequence of the law of conservation of energy."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a permanent magnet and an electromagnet?",
+        "answer": "A permanent magnet has a fixed magnetic field due to material properties, whereas an electromagnet's field is controllable; its strength can be turned on or off by varying the electric current."
+      },
+      {
+        "question": "Why is the negative sign present in Faraday's Law ($\\epsilon = - \\frac{d\\Phi_B}{dt}$)?",
+        "answer": "The negative sign represents Lenz's Law, which states that the induced current always creates a magnetic field opposing the change in magnetic flux that caused it, thereby conserving energy."
+      },
+      {
+        "question": "When is the force on a current-carrying conductor maximum?",
+        "answer": "The force $F = I L B \\sin\\theta$ is maximum when $\\sin\\theta = 1$, meaning the current direction is perpendicular ($90^\\circ$) to the magnetic field direction."
+      },
+      {
+        "question": "What is the SI unit for magnetic flux?",
+        "answer": "The SI unit for magnetic flux ($\\Phi_B$) is the Weber ($\\text{Wb}$), where $1 \\text{ Wb} = 1 \\text{ T}\\cdot\\text{m}^2$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-science",
+    "id": "c10-science-13-our-environment",
+    "slug": "our-environment",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 13,
+    "title": "Our Environment",
+    "weightage": "Foundation",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jesc1",
+    "ncertChNum": 13,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (jesc1)",
+        "readerHref": "/reader?book=jesc1&ch=13&title=Class%2010%20Science%20%E2%80%94%20Our%20Environment",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jesc113.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Science Chapter 13: Our Environment. Comprehensive notes covering ecosystems, food chains, ozone depletion, and waste management for CBSE & Foundation exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Ecosystems involve complex interactions between biotic (living) and abiotic (non-living) components, maintaining ecological balance. Environmental issues like ozone depletion and waste management require sustainable practices to ensure planetary health.",
+    "sections": [
+      {
+        "heading": "1. Understanding Ecosystems and Energy Flow",
+        "paragraphs": [
+          "An ecosystem is a dynamic unit comprising all living organisms (producers, consumers, decomposers) interacting with each other and with the non-living components of their environment, such as sunlight, water, and soil. Energy flow within an ecosystem is unidirectional, meaning energy from the sun is captured by producers (like plants) and subsequently transferred through various trophic levels. This flow is inherently inefficient, with approximately 90% of energy being lost as heat at each transfer, adhering to the Second Law of Thermodynamics.",
+          "The structure of an ecosystem is defined by its trophic levels: producers (autotrophs), primary consumers (herbivores), secondary/tertiary consumers (carnivores), and finally, decomposers (bacteria, fungi). The ecological pyramid illustrates this structure, showing that biomass and energy decrease successively at higher trophic levels. This limits the length of a food chain, typically to four or five levels, due to energy loss."
+        ],
+        "bullets": [
+          "Producers form the base, converting solar energy into chemical energy.",
+          "Energy transfer efficiency is about 10% between successive trophic levels.",
+          "Decomposers are crucial for nutrient recycling back into the soil."
+        ],
+        "table": {
+          "caption": "Trophic Level Roles in an Ecosystem",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Producers",
+              "Autotrophic, capture solar energy",
+              "Foundation of all food chains"
+            ],
+            [
+              "Consumers",
+              "Heterotrophic, feed on other organisms",
+              "Categorized as primary, secondary, etc."
+            ],
+            [
+              "Decomposers",
+              "Break down dead organic matter",
+              "Essential for nutrient cycling"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Food Chains, Food Webs, and Ecological Pyramids",
+        "paragraphs": [
+          "A food chain is a linear sequence showing how energy moves from one organism to the next (e.g., Grass $\\rightarrow$ Deer $\\rightarrow$ Tiger). However, nature is complex; most ecosystems feature interconnected feeding relationships known as food webs. Food webs provide a more realistic representation of energy flow, offering stability to the ecosystem. The ecological pyramid (pyramid of energy, biomass, or numbers) visually represents the decreasing quantity of energy or biomass at higher trophic levels.",
+          "The pyramid of energy is the most accurate because it reflects the 10% energy transfer rule. If the producer level has $10,000$ units of energy, the primary consumer level will only receive about $1,000$ units, and the secondary consumer level only $100$ units. This fundamental principle dictates the maximum length of a stable food chain."
+        ],
+        "bullets": [
+          "Food webs are more stable than simple food chains.",
+          "Energy transfer is always unidirectional (Sun $\\rightarrow$ Producer $\\rightarrow$ Consumer).",
+          "Pyramid of energy always has a broad base (producers)."
+        ],
+        "table": {
+          "caption": "Comparison of Ecological Representations",
+          "headers": [
+            "Feature",
+            "Food Chain",
+            "Food Web"
+          ],
+          "rows": [
+            [
+              "Structure",
+              "Linear",
+              "Interconnected network"
+            ],
+            [
+              "Realism",
+              "Low",
+              "High"
+            ],
+            [
+              "Stability",
+              "Low",
+              "High"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Environmental Problems: Ozone Depletion and Waste Management",
+        "paragraphs": [
+          "Stratospheric ozone ($\\text{O}_3$) protects life on Earth by absorbing harmful ultraviolet (UV) radiation from the sun. Chlorofluorocarbons (CFCs), once widely used in refrigerants and aerosols, contain chlorine atoms that catalytically destroy ozone molecules. The reaction involves a chlorine atom ($\\text{Cl}$) breaking down $\\text{O}_3$ into $\\text{O}_2$ and $\\text{O}$, which then reacts further. International agreements, like the Montreal Protocol, have successfully phased out these harmful substances.",
+          "Waste management requires the $3R$ principle: Reduce, Reuse, Recycle. Landfills pose risks due to leachate (toxic liquid) and methane ($\\text{CH}_4$) gas production. Composting organic waste converts it into nutrient-rich manure, closing the nutrient loop locally. Sustainable practices minimize pollution and conserve natural resources, moving towards a circular economy rather than a linear 'take-make-dispose' model."
+        ],
+        "bullets": [
+          "CFCs are ozone-depleting substances (ODS).",
+          "The Montreal Protocol is a global success story in environmental regulation.",
+          "Composting is a key method for organic waste management."
+        ],
+        "table": {
+          "caption": "Environmental Solution Strategy",
+          "headers": [
+            "Problem",
+            "Solution Principle",
+            "Example Action"
+          ],
+          "rows": [
+            [
+              "Ozone Depletion",
+              "Phase out ODS",
+              "Using HFCs instead of CFCs"
+            ],
+            [
+              "Waste Accumulation",
+              "3R Principle",
+              "Reducing plastic use"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Environmental Impact and Sustainability",
+        "paragraphs": [
+          "Human activities, such as deforestation, industrial emissions, and excessive resource consumption, lead to biodiversity loss, climate change, and pollution. Biodiversity—the variety of life on Earth—is crucial for ecosystem resilience, providing essential services like pollination and water purification. Sustainability means meeting the needs of the present without compromising the ability of future generations to meet their own needs. This requires integrating ecological principles into economic and social development models.",
+          "The concept of carrying capacity ($K$) defines the maximum population size an environment can sustainably support given its available resources. If a population exceeds $K$, environmental degradation, resource depletion, and ecological collapse become inevitable. Understanding $K$ is vital for responsible resource management in a finite planet."
+        ],
+        "bullets": [
+          "Biodiversity loss weakens ecosystem stability.",
+          "Sustainability balances ecological needs with human development.",
+          "Carrying capacity ($K$) sets the upper limit for population size."
+        ],
+        "table": {
+          "caption": "Sustainability Pillars",
+          "headers": [
+            "Pillar",
+            "Focus",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "Environmental",
+              "Resource preservation",
+              "Minimize pollution"
+            ],
+            [
+              "Social",
+              "Equity and well-being",
+              "Ensure fair distribution"
+            ],
+            [
+              "Economic",
+              "Viability",
+              "Long-term, non-exploitative growth"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Energy Transfer Efficiency",
+        "formula": "$10\\%$",
+        "variablesAndUnits": "Percentage of energy transferred from one trophic level to the next.",
+        "trapOrCondition": "Students often confuse this with the total energy available; only 10% moves up."
+      },
+      {
+        "name": "Ozone Depletion Mechanism (Catalytic)",
+        "formula": "$Cl + O_3 \\rightarrow ClO + O_2$ followed by $ClO + O \\rightarrow Cl + O_2$",
+        "variablesAndUnits": "Cl (Chlorine atom), $O_3$ (Ozone), $O$ (Atomic Oxygen).",
+        "trapOrCondition": "The chlorine atom acts as a catalyst, regenerating itself in the cycle."
+      },
+      {
+        "name": "Carrying Capacity Concept",
+        "formula": "$N \\le K$",
+        "variablesAndUnits": "$N$ = Current Population Size, $K$ = Maximum Sustainable Population Size.",
+        "trapOrCondition": "Exceeding $K$ leads to resource scarcity and environmental stress, not just population growth."
+      },
+      {
+        "name": "3R Principle",
+        "formula": "Reduce $\\rightarrow$ Reuse $\\rightarrow$ Recycle",
+        "variablesAndUnits": "Qualitative actions.",
+        "trapOrCondition": "Order matters: Reduction is the most effective strategy, followed by Reuse, and then Recycle."
+      },
+      {
+        "name": "Biogeochemical Cycling",
+        "formula": "Nutrient Flow $\\rightarrow$ Producers $\\rightarrow$ Consumers $\\rightarrow$ Decomposers $\\rightarrow$ Soil",
+        "variablesAndUnits": "Represents the cyclical nature of matter (e.g., Carbon, Nitrogen).",
+        "trapOrCondition": "Energy flows unidirectionally; matter cycles."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Trophic Level Energy Calculation",
+        "problem": "If the producers in a grassland ecosystem capture $10,000$ J of solar energy, how much energy will be available to the tertiary consumers, assuming $10\\%$ transfer efficiency at each level?",
+        "solutionSteps": [
+          "Step 1: Energy at Producers (T1) = $10,000$ J.",
+          "Step 2: Energy at Primary Consumers (T2) = $10,000 \\times 0.10 = 1,000$ J.",
+          "Step 3: Energy at Secondary Consumers (T3) = $1,000 \\times 0.10 = 100$ J.",
+          "Step 4: Energy at Tertiary Consumers (T4) = $100 \\times 0.10 = 10$ J."
+        ],
+        "finalAnswer": "The tertiary consumers will have $10$ J of energy."
+      },
+      {
+        "title": "Illustrative Example 2 — Waste Management Application",
+        "problem": "A local municipality is dealing with mixed municipal solid waste. Which strategy aligns best with sustainable environmental management according to the $3R$ hierarchy?",
+        "solutionSteps": [
+          "Step 1: Identify the hierarchy: Reduce (most preferred), Reuse, Recycle (least preferred among the three).",
+          "Step 2: Prioritize source reduction (e.g., banning single-use plastics) over end-of-pipe solutions like landfilling or recycling.",
+          "Step 3: Implement composting for organic waste to close the nutrient loop."
+        ],
+        "finalAnswer": "Prioritizing reduction at the source is the most sustainable approach, followed by composting and recycling."
+      }
+    ],
+    "rapidRevision": [
+      "Energy flow in ecosystems is unidirectional (Sun $\\rightarrow$ Producers $\\rightarrow$ Consumers).",
+      "Only about $10\\%$ of energy is transferred between successive trophic levels.",
+      "Ozone depletion is primarily caused by CFCs containing chlorine atoms.",
+      "The Montreal Protocol successfully regulated ozone-depleting substances.",
+      "Sustainability requires balancing environmental, social, and economic needs.",
+      "Composting converts organic waste into usable soil manure, aiding nutrient cycling."
+    ],
+    "mnemonics": [
+      "For the $3R$ hierarchy, remember: R-R-R (Reduce first, then Reuse, then Recycle).",
+      "Ecosystem components: Biotic (living) interacts with Abiotic (non-living)."
+    ],
+    "ncertHighlights": [
+      "The pyramid of energy is always upright; the pyramid of numbers or biomass can sometimes be inverted (e.g., in aquatic ecosystems).",
+      "Decomposers are vital because they break down complex organic matter into simple inorganic nutrients usable by producers.",
+      "The stratosphere is where the ozone layer is located, absorbing harmful UV radiation.",
+      "The concept of carrying capacity ($K$) is determined by the environment's resource availability, not just population desire."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a food chain and a food web?",
+        "answer": "A food chain is a simple, linear path of energy transfer, whereas a food web is a complex, interconnected network of multiple food chains, offering greater ecosystem stability."
+      },
+      {
+        "question": "Why is the 10% energy transfer rule important?",
+        "answer": "It explains why food chains rarely exceed four or five trophic levels, as insufficient energy remains to support higher-level consumers."
+      },
+      {
+        "question": "What is the primary global action taken against ozone depletion?",
+        "answer": "The Montreal Protocol mandated the phase-out of ozone-depleting substances like CFCs, leading to the recovery of the stratospheric ozone layer."
+      },
+      {
+        "question": "How does composting help the environment?",
+        "answer": "Composting diverts organic waste from landfills, reducing methane emissions, and simultaneously creates nutrient-rich compost, closing the local nutrient cycle."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]

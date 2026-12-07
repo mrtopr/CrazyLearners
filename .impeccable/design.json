@@ -1,0 +1,28 @@
+{
+  "name": "CrazyLearners — Crisp Slate & Electric Cobalt",
+  "version": "2.0.0",
+  "tokens": {
+    "colors": {
+      "paper-bg": "#F8FAFC",
+      "paper-elevated": "#FFFFFF",
+      "paper-inset": "#F1F5F9",
+      "ink-primary": "#0F172A",
+      "ink-secondary": "#334155",
+      "ink-muted": "#475569",
+      "dark-bg": "#0B1120",
+      "dark-elevated": "#111827",
+      "dark-inset": "#1E293B",
+      "dark-ink": "#F8FAFC",
+      "brand-cobalt": "#2563EB",
+      "brand-cobalt-deep": "#1D4ED8",
+      "accent-indigo": "#4F46E5",
+      "accent-emerald": "#059669"
+    },
+    "fonts": {
+      "display": "Instrument Serif, Lora, Georgia, serif",
+      "sans": "Plus Jakarta Sans, system-ui, sans-serif",
+      "prose": "Lora, Georgia, serif",
+      "mono": "JetBrains Mono, ui-monospace, monospace"
+    }
+  }
+}

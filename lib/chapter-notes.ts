@@ -1,0 +1,231 @@
+import fs from 'fs';
+import path from 'path';
+import { TRACK_CONFIG, SUBJECT_BUNDLES, SUBJECT_LABELS, getAllManifestChapters } from '@/scripts/notes-manifest.mjs';
+
+export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet';
+export type SubjectSlug = 'science' | 'mathematics' | 'physics' | 'chemistry' | 'biology';
+
+export interface ChapterTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
+export interface ChapterNoteSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+  table?: ChapterTable;
+  callout?: string;
+}
+
+export interface ChapterFormulaItem {
+  name: string;
+  formula: string;
+  variablesAndUnits: string;
+  trapOrCondition: string;
+}
+
+export interface ChapterSolvedExample {
+  title: string;
+  problem: string;
+  solutionSteps: string[];
+  finalAnswer: string;
+}
+
+export interface ChapterFAQ {
+  question: string;
+  answer: string;
+}
+
+export interface AdditionalPdfLink {
+  label: string;
+  readerHref: string;
+  externalUrl?: string;
+}
+
+export interface ManifestChapterMeta {
+  bundleKey: string;
+  id: string;
+  slug: string;
+  classGrade: 9 | 10 | 11 | 12;
+  subjectSlug: SubjectSlug;
+  subject: string;
+  chapterNumber: number;
+  title: string;
+  weightage: 'High' | 'Medium' | 'Foundation';
+  examTags: string[];
+  ncertBookCode: string | null;
+  ncertChNum: number | null;
+  additionalPdfs: AdditionalPdfLink[];
+}
+
+export interface ChapterNoteEntry extends ManifestChapterMeta {
+  excerpt: string;
+  readTime: string;
+  keyTakeaway: string;
+  sections: ChapterNoteSection[];
+  formulas: ChapterFormulaItem[];
+  solvedExamples: ChapterSolvedExample[];
+  rapidRevision: string[];
+  mnemonics: string[];
+  ncertHighlights: string[];
+  faqs: ChapterFAQ[];
+  updatedAt: string;
+}
+
+export interface TrackConfigItem {
+  slug: TrackSlug;
+  title: string;
+  shortTitle: string;
+  description: string;
+  subjects: SubjectSlug[];
+}
+
+export const NOTES_TRACKS = TRACK_CONFIG as TrackConfigItem[];
+export const NOTES_SUBJECT_LABELS = SUBJECT_LABELS as Record<SubjectSlug, string>;
+
+const NOTES_DIR = path.join(process.cwd(), 'db', 'notes');
+const BUNDLE_CACHE = new Map<string, ChapterNoteEntry[]>();
+let CACHED_STATS: { totalManifest: number; readyCount: number; readyIds: Set<string> } | null = null;
+
+function readBundleFile(bundleKey: string): ChapterNoteEntry[] {
+  const cached = BUNDLE_CACHE.get(bundleKey);
+  if (cached) return cached;
+  try {
+    const filePath = path.join(NOTES_DIR, `${bundleKey}.json`);
+    if (!fs.existsSync(filePath)) return [];
+    const raw = fs.readFileSync(filePath, 'utf8');
+    const parsed = JSON.parse(raw);
+    const arr = Array.isArray(parsed) ? (parsed as ChapterNoteEntry[]) : [];
+    BUNDLE_CACHE.set(bundleKey, arr);
+    return arr;
+  } catch {
+    return [];
+  }
+}
+
+export function getAllManifestChapterList(): ManifestChapterMeta[] {
+  return getAllManifestChapters() as ManifestChapterMeta[];
+}
+
+export function getTrackConfig(track: string): TrackConfigItem | undefined {
+  return NOTES_TRACKS.find((t) => t.slug === track);
+}
+
+export function getManifestChaptersForTrackSubject(track: string, subject: string): ManifestChapterMeta[] {
+  const bundles = SUBJECT_BUNDLES as Array<{
+    bundleKey: string;
+    classGrade: 9 | 10 | 11 | 12;
+    subjectSlug: SubjectSlug;
+    chapters: ManifestChapterMeta[];
+  }>;
+
+  if (track === 'jee') {
+    if (!['physics', 'chemistry', 'mathematics'].includes(subject)) return [];
+    return bundles
+      .filter((b) => (b.classGrade === 11 || b.classGrade === 12) && b.subjectSlug === subject)
+      .flatMap((b) => b.chapters)
+      .filter((ch) => ch.examTags.some((t) => t.includes('JEE')));
+  }
+
+  if (track === 'neet') {
+    if (!['biology', 'chemistry', 'physics'].includes(subject)) return [];
+    return bundles
+      .filter((b) => (b.classGrade === 11 || b.classGrade === 12) && b.subjectSlug === subject)
+      .flatMap((b) => b.chapters)
+      .filter((ch) => ch.examTags.some((t) => t.includes('NEET')));
+  }
+
+  const gradeNum = Number(track.replace('class-', ''));
+  if (![9, 10, 11, 12].includes(gradeNum)) return [];
+  const bundle = bundles.find((b) => b.classGrade === gradeNum && b.subjectSlug === subject);
+  return bundle ? bundle.chapters : [];
+}
+
+export function getReadyNotesMapForTrackSubject(track: string, subject: string): Map<string, ChapterNoteEntry> {
+  const manifestList = getManifestChaptersForTrackSubject(track, subject);
+  const bundleKeys = [...new Set(manifestList.map((m) => m.bundleKey))];
+  const map = new Map<string, ChapterNoteEntry>();
+
+  for (const key of bundleKeys) {
+    for (const note of readBundleFile(key)) {
+      if (note?.slug) map.set(note.slug, note);
+    }
+  }
+  return map;
+}
+
+export function getChapterNote(
+  track: string,
+  subject: string,
+  chapterSlug: string
+): { meta: ManifestChapterMeta; note: ChapterNoteEntry | null } | null {
+  const list = getManifestChaptersForTrackSubject(track, subject);
+  const meta = list.find((c) => c.slug === chapterSlug);
+  if (!meta) return null;
+
+  const readyMap = getReadyNotesMapForTrackSubject(track, subject);
+  return { meta, note: readyMap.get(meta.slug) || null };
+}
+
+export function getCanonicalChapterPath(meta: ManifestChapterMeta): string {
+  return `/notes/class-${meta.classGrade}/${meta.subjectSlug}/${meta.slug}`;
+}
+
+export function getNotesCoverageStats() {
+  if (CACHED_STATS) return CACHED_STATS;
+  const allMeta = getAllManifestChapterList();
+  const bundleKeys = [...new Set(allMeta.map((m) => m.bundleKey))];
+  let readyCount = 0;
+  const readySlugs = new Set<string>();
+
+  for (const key of bundleKeys) {
+    for (const entry of readBundleFile(key)) {
+      if (entry?.id) {
+        readyCount++;
+        readySlugs.add(entry.id);
+      }
+    }
+  }
+
+  CACHED_STATS = {
+    totalManifest: allMeta.length,
+    readyCount,
+    readyIds: readySlugs,
+  };
+  return CACHED_STATS;
+}
+
+export function getAllPublishedChapterUrls(): { url: string; classGrade: number; subject: string; title: string }[] {
+  const allMeta = getAllManifestChapterList();
+  const { readyIds } = getNotesCoverageStats();
+  return allMeta
+    .filter((m) => readyIds.has(m.id))
+    .map((m) => ({
+      url: getCanonicalChapterPath(m),
+      classGrade: m.classGrade,
+      subject: m.subject,
+      title: m.title,
+    }));
+}
+
+export function getStaticTrackParams(): { track: string }[] {
+  return NOTES_TRACKS.map((t) => ({ track: t.slug }));
+}
+
+export function getStaticTrackSubjectParams(): { track: string; subject: string }[] {
+  return NOTES_TRACKS.flatMap((t) => t.subjects.map((subject) => ({ track: t.slug, subject })));
+}
+
+export function getStaticChapterParams(): { track: string; subject: string; chapterSlug: string }[] {
+  const out: { track: string; subject: string; chapterSlug: string }[] = [];
+  for (const t of NOTES_TRACKS) {
+    for (const s of t.subjects) {
+      for (const ch of getManifestChaptersForTrackSubject(t.slug, s)) {
+        out.push({ track: t.slug, subject: s, chapterSlug: ch.slug });
+      }
+    }
+  }
+  return out;
+}

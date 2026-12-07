@@ -1,0 +1,25 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad10" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6D28D9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad10)"/>
+  <text x="600" y="100" font-size="56" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">NEET Biology</text>
+  <text x="600" y="170" font-size="40" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-family="Arial">High-Weightage Chapters</text>
+  <g opacity="0.2">
+    <polygon points="100,250 200,100 300,250 200,400" fill="white"/>
+    <polygon points="500,250 600,100 700,250 600,400" fill="white"/>
+    <polygon points="900,250 1000,100 1100,250 1000,400" fill="white"/>
+  </g>
+  <text x="200" y="280" font-size="24" text-anchor="middle" fill="white" font-family="Arial">🧬</text>
+  <text x="600" y="280" font-size="24" text-anchor="middle" fill="white" font-family="Arial">🫀</text>
+  <text x="1000" y="280" font-size="24" text-anchor="middle" fill="white" font-family="Arial">🌿</text>
+  <text x="200" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Genetics</text>
+  <text x="600" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Physiology</text>
+  <text x="1000" y="360" font-size="16" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Ecology</text>
+  <rect x="150" y="450" width="900" height="130" rx="10" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <text x="600" y="495" font-size="20" text-anchor="middle" fill="white" font-family="Arial">Focus on high-yield chapters covering 60%+ of NEET exam</text>
+  <text x="600" y="545" font-size="18" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial">Plant Physiology • Human Anatomy • Ecology & Evolution</text>
+</svg>

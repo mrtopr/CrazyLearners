@@ -1,0 +1,2934 @@
+[
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-1-relations-and-functions-class-12",
+    "slug": "relations-and-functions-class-12",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 1,
+    "title": "Relations and Functions Class 12",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "lemh1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lemh1)",
+        "readerHref": "/reader?book=lemh1&ch=1&title=Class%2012%20Mathematics%20%E2%80%94%20Relations%20and%20Functions%20Class%2012",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Relations and Functions: NCERT, CBSE, JEE preparation notes covering types, composition, and inverse functions for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "A relation R from set A to set B is a subset of the Cartesian product $A \\times B$, and a function is a special type of relation where every element in the domain maps to exactly one element in the codomain. Understanding function types (one-one, onto) is crucial for determining invertibility.",
+    "sections": [
+      {
+        "heading": "What Exactly is a Relation and How is it Defined?",
+        "paragraphs": [
+          "In set theory, a relation $R$ from a set $A$ to a set $B$ is fundamentally defined as any subset of the Cartesian product $A \\times B$. If $(a, b) \\in R$, we say that $a$ is related to $b$. This concept forms the bedrock for understanding functions, as every function is necessarily a relation, but not every relation is a function. The domain of the relation is the set of all first elements (from $A$) involved, and the range is the set of all second elements (from $B$) actually attained.",
+          "For a relation to qualify as a function $f: A \\to B$, a strict condition must be met: every element $a \\in A$ must be associated with exactly one element $b \\in B$. If any element in the domain maps to zero elements or two or more elements, it fails the definition of a function. This distinction is vital for solving problems in both CBSE and JEE contexts."
+        ],
+        "bullets": [
+          "Relation $R \\subseteq A \\times B$.",
+          "Function requires unique mapping for every domain element."
+        ],
+        "table": {
+          "caption": "Comparison between Relation and Function",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Relation",
+              "Subset of $A \\times B$",
+              "Can have multiple outputs for one input."
+            ],
+            [
+              "Function",
+              "Unique mapping from $A$ to $B$",
+              "Every element in the domain must be mapped exactly once."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Classifying Functions: One-One (Injective) vs. Onto (Surjective)",
+        "paragraphs": [
+          "Functions are further classified based on how they map elements. A function $f: A \\to B$ is called one-one (or injective) if distinct elements in the domain always map to distinct elements in the codomain; mathematically, if $f(x_1) = f(x_2)$, then $x_1 = x_2$. This ensures no two inputs share the same output.",
+          "Conversely, a function is onto (or surjective) if every element in the codomain $B$ is the image of at least one element from the domain $A$. In other words, the range of the function must be equal to the codomain ($Range(f) = B$). A function that is both one-one and onto is called a bijective function, which guarantees the existence of a unique inverse function."
+        ],
+        "bullets": [
+          "Injective: $f(x_1) = f(x_2) \\implies x_1 = x_2$.",
+          "Surjective: For every $y \\in B$, there exists $x \\in A$ such that $f(x) = y$."
+        ],
+        "table": {
+          "caption": "Function Type Summary",
+          "headers": [
+            "Type",
+            "Condition",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "One-One",
+              "$f(x_1) = f(x_2) \\implies x_1 = x_2$",
+              "Necessary for a well-defined inverse."
+            ],
+            [
+              "Onto",
+              "$Range(f) = Codomain$",
+              "The function covers its entire target set."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Function Composition and Inverse Functions",
+        "paragraphs": [
+          "Function composition, denoted as $(g \\circ f)(x) = g(f(x))$, applies one function after another. If $f: A \\to B$ and $g: B \\to C$, then $g \\circ f: A \\to C$. The inverse function, $f^{-1}$, exists if and only if $f$ is bijective. If $f$ is bijective, then $(f \\circ f^{-1})(x) = x$ and $(f^{-1} \\circ f)(x) = x$ for all $x$ in the respective domains.",
+          "Finding the inverse involves swapping the domain and codomain, and then solving for the input variable. For a function $y = f(x)$, we interchange $x$ and $y$ to get $x = f(y)$, and then solve this new equation for $y$ to obtain $y = f^{-1}(x)$. This process is fundamental for JEE problems involving transformations."
+        ],
+        "bullets": [
+          "Composition: $(g \\circ f)(x) = g(f(x))$",
+          "Inverse exists iff $f$ is bijective (one-one and onto)."
+        ],
+        "table": {
+          "caption": "Composition and Inverse Rules",
+          "headers": [
+            "Operation",
+            "Notation",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Composition",
+              "$g \\circ f$",
+              "$Range(f) \\subseteq Domain(g)$"
+            ],
+            [
+              "Inverse",
+              "$f^{-1}$",
+              "$f$ must be bijective"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Identifying Types: A Practical Approach",
+        "paragraphs": [
+          "When analyzing a function like $f(x) = 2x + 3$ on $\\mathbb{R}$, we check injectivity: if $2x_1 + 3 = 2x_2 + 3$, then $2x_1 = 2x_2$, so $x_1 = x_2$ (Injective). We check surjectivity: for any $y \\in \\mathbb{R}$, can we find $x$ such that $2x + 3 = y$? Yes, $x = \\frac{y-3}{2}$, which is in $\\mathbb{R}$ (Surjective). Thus, it is bijective.",
+          "For functions involving restricted domains, like $f(x) = x^2$ on $\\mathbb{R}$, it is not one-one (e.g., $f(2) = f(-2)$), and not onto $\\mathbb{R}$ if the codomain is restricted to non-negative reals. Always verify the specified domain and codomain, as this dictates the function type, not just the algebraic form."
+        ],
+        "bullets": [
+          "Linear functions ($ax+b$) are always bijective on $\\mathbb{R}$.",
+          "Quadratic functions ($ax^2+bx+c$) are generally not one-one on $\\mathbb{R}$."
+        ],
+        "table": {
+          "caption": "Function Type Check Summary",
+          "headers": [
+            "Test",
+            "Condition for One-One",
+            "Condition for Onto"
+          ],
+          "rows": [
+            [
+              "General",
+              "$f(x_1) = f(x_2) \\implies x_1 = x_2$",
+              "Range equals Codomain"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Composition of Functions",
+        "formula": "$(g \\circ f)(x) = g(f(x))$",
+        "variablesAndUnits": "x is the input variable; f and g are functions.",
+        "trapOrCondition": "The domain of $f$ must allow $f(x)$ to be in the domain of $g$."
+      },
+      {
+        "name": "Inverse Function Property",
+        "formula": "$f \\circ f^{-1} = I_A$ and $f^{-1} \\circ f = I_B$",
+        "variablesAndUnits": "I is the identity function.",
+        "trapOrCondition": "Inverse only exists if the function is bijective."
+      },
+      {
+        "name": "Domain/Range Check",
+        "formula": "Domain = $\\{x \\in A \\mid f(x) \\text{ is defined}\\}$",
+        "variablesAndUnits": "A is the initial set.",
+        "trapOrCondition": "Must check for division by zero or square roots of negative numbers within the specified domain."
+      },
+      {
+        "name": "One-One Test (Algebraic)",
+        "formula": "$f(x_1) = f(x_2) \\implies x_1 = x_2$",
+        "variablesAndUnits": "x1, x2 are elements of the domain.",
+        "trapOrCondition": "This test is definitive but requires algebraic manipulation."
+      },
+      {
+        "name": "Bijective Condition",
+        "formula": "$f$ is bijective $\\iff$ $f$ is injective AND $f$ is surjective",
+        "variablesAndUnits": "N/A",
+        "trapOrCondition": "If only one condition is met, the inverse is not guaranteed to be a function."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Checking Bijectivity",
+        "problem": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 3x - 5$. Determine if $f$ is one-one, onto, and bijective.",
+        "solutionSteps": [
+          "Check One-One: Assume $f(x_1) = f(x_2) \\implies 3x_1 - 5 = 3x_2 - 5 \\implies 3x_1 = 3x_2 \\implies x_1 = x_2$. Thus, $f$ is one-one.",
+          "Check Onto: For any $y \\in \\mathbb{R}$, we solve $3x - 5 = y \\implies 3x = y + 5 \\implies x = \\frac{y+5}{3}$. Since $\\frac{y+5}{3} \\in \\mathbb{R}$, $f$ is onto.",
+          "Conclusion: Since $f$ is both one-one and onto, it is bijective."
+        ],
+        "finalAnswer": "The function $f(x) = 3x - 5$ is bijective from $\\mathbb{R}$ to $\\mathbb{R}$."
+      },
+      {
+        "title": "Illustrative Example 2 — Function Composition",
+        "problem": "Given $f(x) = x^2$ and $g(x) = 2x + 1$. Find $(g \\circ f)(x)$ and $(f \\circ g)(x)$.",
+        "solutionSteps": [
+          "Calculate $(g \\circ f)(x)$: $g(f(x)) = g(x^2) = 2(x^2) + 1 = 2x^2 + 1$.",
+          "Calculate $(f \\circ g)(x)$: $f(g(x)) = f(2x + 1) = (2x + 1)^2 = 4x^2 + 4x + 1$.",
+          "Note that $(g \\circ f)(x) \\neq (f \\circ g)(x)$."
+        ],
+        "finalAnswer": "$(g \\circ f)(x) = 2x^2 + 1$ and $(f \\circ g)(x) = 4x^2 + 4x + 1$"
+      }
+    ],
+    "rapidRevision": [
+      "Function is a specific type of relation where each domain element has exactly one image.",
+      "Bijectivity (One-One + Onto) is the necessary and sufficient condition for the existence of an inverse function.",
+      "Composition $(g \\circ f)(x)$ means applying $f$ first, then $g$.",
+      "If $f(x) = c$ (constant), it is not one-one unless the domain is a single point.",
+      "For $f: \\mathbb{R} \\to \\mathbb{R}$, linear functions $ax+b$ ($a\\neq 0$) are always bijective.",
+      "The range must equal the codomain for a function to be onto."
+    ],
+    "mnemonics": [
+      "I-O: Injective means 'Input Unique' (one input $\\to$ one output).",
+      "O-S: Onto means 'Output Covers' (Range = Codomain)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the domain and codomain must be explicitly stated when determining function types.",
+      "The concept of the inverse function $f^{-1}$ is only defined for bijective functions, not just for all functions.",
+      "Example problems often test the difference between the range and the codomain when checking surjectivity.",
+      "The Cartesian product $A \\times B$ is the universal set from which all relations are drawn."
+    ],
+    "faqs": [
+      {
+        "question": "Is every function a relation?",
+        "answer": "Yes, every function is inherently a relation because a function is defined as a specific type of subset of the Cartesian product $A \\times B$."
+      },
+      {
+        "question": "When does an inverse function $f^{-1}$ exist?",
+        "answer": "An inverse function $f^{-1}$ exists if and only if the original function $f$ is bijective, meaning it must be both one-one (injective) and onto (surjective)."
+      },
+      {
+        "question": "What is the difference between range and codomain?",
+        "answer": "The codomain is the set specified as the target for the function, while the range is the actual set of all output values achieved by the function from the domain."
+      },
+      {
+        "question": "How do I check if a function is one-one?",
+        "answer": "Set $f(x_1) = f(x_2)$ and algebraically prove that this equality necessarily implies $x_1 = x_2$. If this holds, the function is one-one."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-2-inverse-trigonometric-functions",
+    "slug": "inverse-trigonometric-functions",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 2,
+    "title": "Inverse Trigonometric Functions",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "lemh1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lemh1)",
+        "readerHref": "/reader?book=lemh1&ch=2&title=Class%2012%20Mathematics%20%E2%80%94%20Inverse%20Trigonometric%20Functions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Inverse Trigonometric Functions: NCERT, CBSE, and JEE preparation notes covering domain, range, and essential formulas for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Inverse trigonometric functions are defined by restricting the principal value range of their corresponding trigonometric functions to ensure they are one-to-one. Understanding the domain and range restrictions is crucial for solving complex identity and simplification problems in JEE.",
+    "sections": [
+      {
+        "heading": "1. What are Inverse Trigonometric Functions and Why are Restrictions Necessary?",
+        "paragraphs": [
+          "A trigonometric function, such as $y = \\sin(x)$, is periodic, meaning it is not one-to-one over its entire domain (e.g., $(-\\infty, \\infty)$). For an inverse function to exist, the original function must be bijective (one-to-one and onto). Therefore, we must restrict the domain of the standard trigonometric functions to an interval where they are monotonic, thereby defining the principal value branch for the inverse functions like $\\sin^{-1}(x)$, $\\cos^{-1}(x)$, etc.",
+          "The standard principal value ranges are strictly defined by convention (e.g., for $\\sin^{-1}(x)$, the range is $[-\\pi/2, \\pi/2]$). These specific ranges are not arbitrary; they are chosen to be the most convenient and consistent across mathematical literature, which is vital for solving definite integrals and complex identities in higher mathematics and competitive exams like JEE."
+        ],
+        "bullets": [
+          "$\\sin^{-1}(x)$ range: $[-\\pi/2, \\pi/2]$",
+          "$\\cos^{-1}(x)$ range: $[0, \\pi]$",
+          "$\\tan^{-1}(x)$ range: $(-\\pi/2, \\pi/2)$"
+        ],
+        "table": {
+          "caption": "Principal Value Ranges of Inverse Trigonometric Functions",
+          "headers": [
+            "Function",
+            "Domain",
+            "Principal Range"
+          ],
+          "rows": [
+            [
+              "$\\sin^{-1}(x)$",
+              "[-1, 1]",
+              "[-π/2, π/2]"
+            ],
+            [
+              "$\\cos^{-1}(x)$",
+              "[-1, 1]",
+              "[0, π]"
+            ],
+            [
+              "$\\tan^{-1}(x)$",
+              "$(-\\infty, \\infty)$",
+              "(-π/2, π/2)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How Do We Simplify Expressions Involving Inverse Trigonometric Functions?",
+        "paragraphs": [
+          "Simplification relies heavily on two concepts: the inverse property (e.g., $\\sin(\\sin^{-1}(x)) = x$) and the identity relationships derived from standard trigonometric identities. For instance, if we have $\\sin^{-1}(x)$, we can let $x = \\sin(\\theta)$, which implies $\\theta = \\sin^{-1}(x)$. Then, $\\cos(\\theta) = \\sqrt{1 - \\sin^2(\\theta)} = \\sqrt{1 - x^2}$. This substitution method is the most robust way to convert inverse trig forms into algebraic expressions, especially when the argument is a function of another variable.",
+          "A common trap in JEE is forgetting the sign convention dictated by the principal range. For example, when finding $\\cos(\\sin^{-1}(x))$, since $\\sin^{-1}(x)$ lies in $[-\\pi/2, \\pi/2]$ (where cosine is non-negative), we always take the positive square root, $\\sqrt{1 - x^2}$, even if $x$ is negative."
+        ],
+        "bullets": [
+          "Use substitution $x = \\sin(\\theta)$, $x = \\cos(\\theta)$, or $x = \\tan(\\theta)$ to convert to standard trig form.",
+          "Always check the quadrant implied by the principal range to determine the correct sign for square roots.",
+          "Identities like $\\sin^{-1}(x) + \\cos^{-1}(x) = \\pi/2$ are fundamental for simplification."
+        ],
+        "table": {
+          "caption": "Key Inverse Trigonometric Identities",
+          "headers": [
+            "Identity",
+            "Relation",
+            "Applicability"
+          ],
+          "rows": [
+            [
+              "$\\sin^{-1}(x) + \\cos^{-1}(x)$",
+              "$\\pi/2$",
+              "For $x \\in [-1, 1]$"
+            ],
+            [
+              "$\\tan^{-1}(x) + \\cot^{-1}(x)$",
+              "$\\pi/2$",
+              "For $x \\in \\mathbb{R}$"
+            ],
+            [
+              "$\\sec^{-1}(x) + \\cos^{-1}(x)$",
+              "$\\pi$",
+              "For $x \\ge 1$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. How Do We Handle Sum and Difference Formulas?",
+        "paragraphs": [
+          "The sum and difference formulas, such as $\\tan^{-1}(x) + \\tan^{-1}(y)$, require careful attention to the domain constraints to avoid incorrect results. The general formula is $\\tan^{-1}(x) + \\tan^{-1}(y) = \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$, but this holds only when $xy < 1$. If $xy \\ge 1$, the result must be adjusted by adding or subtracting $\\pi$ based on the signs of $x$ and $y$.",
+          "For example, if $x>0, y>0$ and $xy \\ge 1$, then $\\tan^{-1}(x) + \\tan^{-1}(y) = \\pi + \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$. This adjustment is a frequent NTA trap; students often apply the basic formula without checking the product condition, leading to answers outside the principal range $(-\\pi/2, \\pi/2)$."
+        ],
+        "bullets": [
+          "$\\tan^{-1}(x) + \\tan^{-1}(y) = \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$ if $xy < 1$",
+          "If $x>0, y>0$ and $xy \\ge 1$, the sum is $\\pi + \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$",
+          "The formulas for $\\sin^{-1}$ and $\\cos^{-1}$ sums are more complex and usually derived via substitution rather than direct algebraic identities."
+        ],
+        "table": {
+          "caption": "Sum Formulas for $\\tan^{-1}$",
+          "headers": [
+            "Condition",
+            "Formula",
+            "Note"
+          ],
+          "rows": [
+            [
+              "$xy < 1$",
+              "$\\tan^{-1}(x) + \\tan^{-1}(y) = \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$",
+              "Standard case"
+            ],
+            [
+              "$x>0, y>0, xy \\ge 1$",
+              "$\\pi + \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$",
+              "Correction needed"
+            ],
+            [
+              "$x<0, y<0, xy \\ge 1$",
+              "$-\\pi + \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$",
+              "Negative correction"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How Do We Relate Inverse Functions to Each Other?",
+        "paragraphs": [
+          "The relationships between different inverse functions are derived directly from the co-function identities ($\\sin(x) = \\cos(\\pi/2 - x)$, etc.). For example, $\\sin^{-1}(x) + \\cos^{-1}(x) = \\pi/2$. Similarly, $\\tan^{-1}(x) = \\sin^{-1}\\left(\\frac{x}{\\sqrt{1+x^2}}\\right)$ and $\\tan^{-1}(x) = \\cos^{-1}\\left(\\frac{1}{\\sqrt{1+x^2}}\\right)$. These conversions are essential for transforming a problem from one function type to another, often simplifying the required calculation.",
+          "When converting, one must ensure that the domain of the argument remains within the valid range for the resulting inverse function. For instance, if $x$ is in the domain of $\\tan^{-1}$, the argument $\\frac{x}{\\sqrt{1+x^2}}$ will always be in $[-1, 1]$, satisfying the domain requirement for $\\sin^{-1}$."
+        ],
+        "bullets": [
+          "$\\sin^{-1}(x) = \\cos^{-1}\\(\\sqrt{1-x^2}\\)$ for $x \\in [0, 1]$",
+          "$\\tan^{-1}(x) = \\sin^{-1}\\left(\\frac{x}{\\sqrt{1+x^2}}\\right)$ for $x \\in \\mathbb{R}$",
+          "$\\cot^{-1}(x) = \\tan^{-1}(1/x)$ for $x > 0$"
+        ],
+        "table": {
+          "caption": "Conversion Relations Summary",
+          "headers": [
+            "From",
+            "To",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "$\\sin^{-1}(x)$",
+              "$\\cos^{-1}(\\sqrt{1-x^2})$",
+              "$x \\in [0, 1]$"
+            ],
+            [
+              "$\\tan^{-1}(x)$",
+              "$\\cot^{-1}(1/x)$",
+              "$x > 0$"
+            ],
+            [
+              "$\\sec^{-1}(x)$",
+              "$\\cos^{-1}(1/x)$",
+              "$x \\ge 1$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Inverse Sum Identity (Tan)",
+        "formula": "$\\tan^{-1}(x) + \\tan^{-1}(y) = \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$",
+        "variablesAndUnits": "$x, y$: Real numbers (unitless)",
+        "trapOrCondition": "Requires $xy < 1$; otherwise, $\\pi$ adjustments are needed."
+      },
+      {
+        "name": "Inverse Complementarity",
+        "formula": "$\\sin^{-1}(x) + \\cos^{-1}(x) = \\pi/2$",
+        "variablesAndUnits": "$x$: $[-1, 1]$ (unitless)",
+        "trapOrCondition": "This holds universally within the domain, unlike other identities."
+      },
+      {
+        "name": "Conversion Identity (Tan to Sin)",
+        "formula": "$\\sin^{-1}(x) = \\tan^{-1}\\left(\\frac{x}{\\sqrt{1-x^2}}\\right)$",
+        "variablesAndUnits": "$x$: $[-1, 1]$ (unitless)",
+        "trapOrCondition": "Requires $x^2 < 1$ for the square root to be real."
+      },
+      {
+        "name": "Range of $\\tan^{-1}$",
+        "formula": "$- \\pi/2 < \\tan^{-1}(x) < \\pi/2$",
+        "variablesAndUnits": "$x$: $\\mathbb{R}$ (unitless)",
+        "trapOrCondition": "Note the strict inequalities; $\\pm \\pi/2$ are never reached."
+      },
+      {
+        "name": "Range of $\\cos^{-1}$",
+        "formula": "$0 \\le \\cos^{-1}(x) \\le \\pi$",
+        "variablesAndUnits": "$x$: $[-1, 1]$ (unitless)",
+        "trapOrCondition": "The range is entirely within $[0, \\pi]$, unlike $\\sin^{-1}$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Simplification using Substitution",
+        "problem": "Evaluate $\\sin(\\cos^{-1}(2/5))$",
+        "solutionSteps": [
+          "Step 1: Let $\\theta = \\cos^{-1}(2/5)$. This implies $\\cos(\\theta) = 2/5$ and $\\theta \\in [0, \\pi]$.",
+          "Step 2: Use the identity $\\sin^2(\\theta) + \\cos^2(\\theta) = 1$: $\\sin(\\theta) = \\sqrt{1 - (2/5)^2} = \\sqrt{1 - 4/25} = \\sqrt{21/25} = \\sqrt{21}/5$. (Positive because $\\theta$ is in $[0, \\pi]$).",
+          "Step 3: Therefore, $\\sin(\\cos^{-1}(2/5)) = \\sqrt{21}/5$."
+        ],
+        "finalAnswer": "$\\sqrt{21}/5$"
+      },
+      {
+        "title": "Illustrative Example 2 — Sum Formula Application",
+        "problem": "Find the value of $\\tan^{-1}(1/2) + \\tan^{-1}(1/3)$",
+        "solutionSteps": [
+          "Step 1: Identify $x=1/2$ and $y=1/3$. Check the condition: $xy = (1/2)(1/3) = 1/6$. Since $1/6 < 1$, the standard formula applies.",
+          "Step 2: Apply the formula: $\\tan^{-1}(1/2) + \\tan^{-1}(1/3) = \\tan^{-1}\\left(\\frac{1/2 + 1/3}{1 - (1/2)(1/3)}\\right)$.",
+          "Step 3: Simplify the argument: $\\frac{5/6}{1 - 1/6} = \\frac{5/6}{5/6} = 1$. Thus, the expression equals $\\tan^{-1}(1)$."
+        ],
+        "finalAnswer": "$\\pi/4$"
+      }
+    ],
+    "rapidRevision": [
+      "Domain of $\\sin^{-1}(x)$ and $\\cos^{-1}(x)$ is $[-1, 1]$.",
+      "Range of $\\cos^{-1}(x)$ is $[0, \\pi]$, which is key for sign determination.",
+      "$\\sin^{-1}(x) + \\cos^{-1}(x) = \\pi/2$ is a universal identity.",
+      "For $\\tan^{-1}(x) + \\tan^{-1}(y)$, check $xy$ against 1 before applying the formula.",
+      "Conversion $\\tan^{-1}(x) = \\sin^{-1}(\\frac{x}{\\sqrt{1+x^2}})$ holds for all real $x$.",
+      "If $x>0, y>0$ and $xy \\ge 1$, the sum is $\\pi + \\tan^{-1}(\\dots)$."
+    ],
+    "mnemonics": [
+      "C-Range: Cosine's range is $[0, \\pi]$ (starts at zero, goes up to pi).",
+      "S-Range: Sine's range is $[-\\pi/2, \\pi/2]$ (symmetric around zero)."
+    ],
+    "ncertHighlights": [
+      "The definition of the principal value range for $\\sin^{-1}(x)$ is strictly $[-\\pi/2, \\pi/2]$, not just $(-\\pi/2, \\pi/2)$.",
+      "The identity $\\sin^{-1}(x) + \\cos^{-1}(x) = \\pi/2$ is explicitly derived and tested in NCERT exercises.",
+      "When simplifying $\\cos(\\sin^{-1}(x))$, the positive root $\\sqrt{1-x^2}$ must be used because the range of $\\sin^{-1}(x)$ is in $[-\\pi/2, \\pi/2]$ where $\\cos$ is non-negative.",
+      "The domain of $\\tan^{-1}(x)$ is $\\mathbb{R}$, unlike the bounded domains of $\\sin^{-1}$ and $\\cos^{-1}$."
+    ],
+    "faqs": [
+      {
+        "question": "What is the domain of $\\sec^{-1}(x)$?",
+        "answer": "The domain of $\\sec^{-1}(x)$ is $(-\\infty, -1] \\cup [1, \\infty)$. This is derived from the domain of $\\cos^{-1}(1/x)$."
+      },
+      {
+        "question": "When does $\\tan^{-1}(x) + \\tan^{-1}(y)$ equal $\\tan^{-1}(\\dots)$ without adding $\\pi$?",
+        "answer": "It equals the basic formula only when the product $xy$ is strictly less than 1. If $xy \\ge 1$ and $x, y$ are positive, the result must be adjusted by adding $\\pi$."
+      },
+      {
+        "question": "Is $\\sin^{-1}(x) = \\arcsin(x)$ the same thing?",
+        "answer": "Yes, $\\sin^{-1}(x)$ and $\\arcsin(x)$ are notations for the exact same function, defined by the same principal value range $[-\\pi/2, \\pi/2]$ according to modern mathematical standards."
+      },
+      {
+        "question": "What is the range of $\\tan^{-1}(x)$?",
+        "answer": "The range of $\\tan^{-1}(x)$ is the open interval $(-\\pi/2, \\pi/2)$. It never attains the values $-\\pi/2$ or $\\pi/2$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-3-matrices",
+    "slug": "matrices",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 3,
+    "title": "Matrices",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lemh1)",
+        "readerHref": "/reader?book=lemh1&ch=3&title=Class%2012%20Mathematics%20%E2%80%94%20Matrices",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Matrices for CBSE, JEE Main & Advanced. Comprehensive notes covering types, operations, determinants, and inverse matrices with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Matrices are rectangular arrays used to solve systems of linear equations and represent linear transformations. Understanding matrix addition, multiplication, and the concept of the inverse ($A^{-1}$) is crucial for high scores in competitive exams.",
+    "sections": [
+      {
+        "heading": "1. What is a Matrix and its Order?",
+        "paragraphs": [
+          "A matrix is a rectangular array of numbers or functions arranged in rows and columns. If a matrix A has $m$ rows and $n$ columns, its order is denoted as $m \\times n$. Matrices provide a systematic way to represent data and solve complex algebraic problems, particularly systems of linear equations, which are fundamental in physics and engineering.",
+          "The elements of a matrix are typically denoted by $a_{ij}$, where $i$ is the row index ($1 \\le i \\le m$) and $j$ is the column index ($1 \\le j \\le n$). For example, in a $2 \\times 3$ matrix, the element in the second row and third column is $a_{23}$. Recognizing the order is the first step in determining which operations are permissible."
+        ],
+        "bullets": [
+          "A matrix must have a defined number of rows ($m$) and columns ($n$).",
+          "Only matrices of the same order can be added or subtracted."
+        ],
+        "table": {
+          "caption": "Types of Matrices based on Dimensions and Structure",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Square Matrix",
+              "Number of rows equals number of columns ($m=n$)",
+              "Essential for finding the determinant and inverse."
+            ],
+            [
+              "Row Matrix",
+              "Only one row ($1 \\times n$)",
+              "Used in vector representation."
+            ],
+            [
+              "Column Matrix",
+              "Only one column ($m \\times 1$)",
+              "Often used as a constant vector in equations."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Matrix Operations: Addition and Multiplication",
+        "paragraphs": [
+          "Matrix addition and subtraction are straightforward; they are performed element-wise, provided the matrices are of the same order. If $A = [a_{ij}]$ and $B = [b_{ij}]$, then $A+B = [a_{ij} + b_{ij}]$. However, matrix multiplication is more complex and requires the number of columns in the first matrix to equal the number of rows in the second matrix. If $A$ is $m \\times p$ and $B$ is $p \\times n$, the product $AB$ is an $m \\times n$ matrix.",
+          "The element $(AB)_{ij}$ is calculated by taking the dot product of the $i$-th row of $A$ and the $j$-th column of $B$. This operation is generally not commutative; that is, $AB \\ne BA$ unless specific conditions are met (like both being diagonal matrices). This non-commutativity is a frequent trap in JEE problems."
+        ],
+        "bullets": [
+          "Addition/Subtraction requires identical orders.",
+          "Multiplication requires $p$ (columns of first) = $p$ (rows of second)."
+        ],
+        "table": {
+          "caption": "Commutativity of Matrix Multiplication",
+          "headers": [
+            "Condition",
+            "Result",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "General Case",
+              "$AB \\ne BA$",
+              "Must verify order before assuming commutativity."
+            ],
+            [
+              "Special Case (e.g., Diagonal)",
+              "$AB = BA$",
+              "Only holds under specific structural constraints."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Transpose and Symmetric/Skew-Symmetric Matrices",
+        "paragraphs": [
+          "The transpose of a matrix $A$, denoted as $A^T$, is obtained by interchanging its rows and columns. If $A$ is $m \\times n$, then $A^T$ is $n \\times m$, and $(A^T)_{ij} = a_{ji}$. A matrix $A$ is symmetric if $A = A^T$, meaning $a_{ij} = a_{ji}$ for all $i, j$. Conversely, a matrix is skew-symmetric if $A = -A^T$, implying $a_{ij} = -a_{ji}$. Note that diagonal elements of a skew-symmetric matrix must be zero, since $a_{ii} = -a_{ii}$ implies $2a_{ii} = 0$.",
+          "These properties are vital for simplifying matrix equations and understanding quadratic forms. For instance, the product of a symmetric and a skew-symmetric matrix does not generally yield a simple form, but their individual properties are used extensively in linear algebra applications."
+        ],
+        "bullets": [
+          "$(A^T)^T = A$",
+          "If $A$ is square, $A$ is symmetric iff $A = A^T$.",
+          "For skew-symmetric $A$, $a_{ii} = 0$."
+        ]
+      },
+      {
+        "heading": "4. Inverse of a Matrix and Determinants",
+        "paragraphs": [
+          "The inverse of a square matrix $A$, denoted $A^{-1}$, exists only if the determinant of $A$, denoted $|A|$ or $\\det(A)$, is non-zero (i.e., $|A| \\ne 0$). If the inverse exists, it satisfies the condition $A A^{-1} = A^{-1} A = I$, where $I$ is the identity matrix. For a $2 \\times 2$ matrix $\\begin{pmatrix} a & b \\ c & d \\end{pmatrix}$, the inverse is $\\frac{1}{ad-bc} \\begin{pmatrix} d & -b \\ -c & a \\end{pmatrix}$. For larger matrices, the adjoint method or row reduction is used. The determinant itself is a scalar value derived from the matrix elements, crucial for solving $AX=B$ as $X = A^{-1}B$.",
+          "The condition $|A| = 0$ signifies that the matrix is singular, meaning it does not have an inverse, and the system of linear equations it represents either has no solution or infinitely many solutions."
+        ],
+        "bullets": [
+          "Inverse $A^{-1}$ exists iff $|A| \\ne 0$.",
+          "Identity matrix $I$ has $|I| = 1$.",
+          "For $2 \\times 2$, $|A| = ad - bc$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Determinant of a $2 \\times 2$ Matrix",
+        "formula": "$|A| = ad - bc$",
+        "variablesAndUnits": "a, b, c, d are matrix elements (unitless)",
+        "trapOrCondition": "Mistake: Summing elements instead of cross-multiplying and subtracting."
+      },
+      {
+        "name": "Inverse of a $2 \\times 2$ Matrix",
+        "formula": "$A^{-1} = \\frac{1}{|A|} \\begin{pmatrix} d & -b \\ -c & a \\end{pmatrix}$",
+        "variablesAndUnits": "a, b, c, d are matrix elements (unitless)",
+        "trapOrCondition": "Forgetting to multiply the adjugate matrix by the reciprocal of the determinant."
+      },
+      {
+        "name": "Matrix Multiplication Condition",
+        "formula": "If $A_{m \\times p}$ and $B_{p \\times n}$, then $AB$ is $m \\times n$",
+        "variablesAndUnits": "m, p, n are dimensions (unitless)",
+        "trapOrCondition": "Assuming multiplication is always possible regardless of inner dimensions."
+      },
+      {
+        "name": "Transpose Property",
+        "formula": "$(A+B)^T = A^T + B^T$",
+        "variablesAndUnits": "A, B are matrices (unitless)",
+        "trapOrCondition": "Confusing $(AB)^T = B^T A^T$ with $(AB)^T = A^T B^T$."
+      },
+      {
+        "name": "Singular Matrix Condition",
+        "formula": "$|A| = 0$",
+        "variablesAndUnits": "A is a square matrix (unitless)",
+        "trapOrCondition": "Assuming a system $AX=B$ always has a unique solution if $A$ is square."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Matrix Multiplication Check",
+        "problem": "Given $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ and $B = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$, find $AB$ and check if $AB = BA$.",
+        "solutionSteps": [
+          "Calculate $AB$: $AB = \\begin{pmatrix} (1)(0)+(2)(1) & (1)(1)+(2)(0) \\\\ (3)(0)+(4)(1) & (3)(1)+(4)(0) \\end{pmatrix} = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$.",
+          "Calculate $BA$: $BA = \\begin{pmatrix} (0)(1)+(1)(3) & (0)(2)+(1)(4) \\\\ (1)(1)+(0)(3) & (1)(2)+(0)(4) \\end{pmatrix} = \\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix}$.",
+          "Compare: Since $\\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} \\ne \\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix}$, $AB \\ne BA$."
+        ],
+        "finalAnswer": "The multiplication is not commutative for these matrices."
+      },
+      {
+        "title": "Illustrative Example 2 — Inverse Calculation",
+        "problem": "Find the inverse of the matrix $A = \\begin{pmatrix} 4 & 7 \\\\ 2 & 5 \\end{pmatrix}$.",
+        "solutionSteps": [
+          "Calculate the determinant: $|A| = (4)(5) - (7)(2) = 20 - 14 = 6$. Since $|A| \\ne 0$, the inverse exists.",
+          "Apply the inverse formula: $A^{-1} = \\frac{1}{6} \\begin{pmatrix} 5 & -7 \\\\ -2 & 4 \\end{pmatrix}$.",
+          "Final result: $A^{-1} = \\begin{pmatrix} 5/6 & -7/6 \\\\ -2/6 & 4/6 \\end{pmatrix}$."
+        ],
+        "finalAnswer": "$\\begin{pmatrix} 5/6 & -7/6 \\\\ -1/3 & 2/3 \\end{pmatrix}$"
+      }
+    ],
+    "rapidRevision": [
+      "Matrix addition/subtraction is element-wise, requiring same order.",
+      "Matrix multiplication requires (columns of first) = (rows of second).",
+      "$AB = BA$ is rare; non-commutativity is the rule, not the exception.",
+      "Inverse $A^{-1}$ exists only if the determinant $|A| \\ne 0$.",
+      "Symmetric matrix $A$ satisfies $A = A^T$; skew-symmetric satisfies $A = -A^T$.",
+      "For $2 \\times 2$, $|A| = ad - bc$."
+    ],
+    "mnemonics": [
+      "For multiplication: 'Inner must match, outer defines the size' ($m \\times p$ times $p \\times n$ yields $m \\times n$).",
+      "For inverse: 'Adjugate over Determinant' ($A^{-1} = \\frac{1}{|A|} \\text{adj}(A)$)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the system of linear equations $AX=B$ can be solved uniquely only when $A$ is a square, non-singular matrix ($|A| \\ne 0$).",
+      "The concept of the identity matrix $I$ ($I_{nn} = 1$ on diagonal, 0 elsewhere) is crucial for defining the inverse: $A A^{-1} = I$.",
+      "The relationship between the determinant and the existence of the inverse is a core theorem tested across all levels.",
+      "When calculating the transpose, remember the element $a_{ij}$ moves to the position $(j, i)$."
+    ],
+    "faqs": [
+      {
+        "question": "Can I multiply a $2 \\times 3$ matrix by a $3 \\times 2$ matrix?",
+        "answer": "Yes, the inner dimensions (3 and 3) match. The resulting matrix will have the order of the outer dimensions, which is $2 \\times 2$."
+      },
+      {
+        "question": "What is the determinant of a $1 \\times 1$ matrix $\\begin{pmatrix} k \\end{pmatrix}$?",
+        "answer": "The determinant of a $1 \\times 1$ matrix is simply the element itself, so $|\\begin{pmatrix} k \\end{pmatrix}| = k$."
+      },
+      {
+        "question": "If $A$ is a diagonal matrix, is it always symmetric?",
+        "answer": "Yes. In a diagonal matrix, all off-diagonal elements $a_{ij}$ (where $i \\ne j$) are zero. Since $a_{ij} = 0$ and $a_{ji} = 0$, the condition $a_{ij} = a_{ji}$ is always satisfied."
+      },
+      {
+        "question": "What is the primary use of matrices in Class 12 mathematics?",
+        "answer": "The primary use is to represent and solve systems of linear equations of the form $a_{11}x + a_{12}y + \\dots = b_1$, etc., allowing for systematic solution via $X = A^{-1}B$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-4-determinants",
+    "slug": "determinants",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 4,
+    "title": "Determinants",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lemh1)",
+        "readerHref": "/reader?book=lemh1&ch=4&title=Class%2012%20Mathematics%20%E2%80%94%20Determinants",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Determinants for CBSE, JEE Main & Advanced. Comprehensive notes covering properties, calculation, and applications for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "A determinant is a scalar value associated with a square matrix, providing crucial information about the matrix's invertibility and the solution existence of linear systems. Key properties allow for simplification, such as row/column operations not changing the determinant value if the operation is addition/multiplication by a scalar.",
+    "sections": [
+      {
+        "heading": "1. What is a Determinant and How is it Calculated?",
+        "paragraphs": [
+          "The determinant, denoted as det(A) or |A|, is a unique scalar value that can be computed from the elements of a square matrix of order $n \\times n$. It serves as a powerful tool in linear algebra, fundamentally determining whether the matrix is singular (non-invertible) or non-singular (invertible). For a $2 \\times 2$ matrix $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, the determinant is simply calculated as $|A| = ad - bc$.",
+          "For larger matrices, the calculation is performed using cofactor expansion along any row or column. If we expand along the $i$-th row, the determinant is given by $|A| = \\sum_{j=1}^{n} a_{ij} C_{ij}$, where $C_{ij} = (-1)^{i+j} M_{ij}$ is the cofactor, and $M_{ij}$ is the determinant of the submatrix obtained by deleting the $i$-th row and $j$-th column. This recursive definition is the basis for calculating determinants of $3 \\times 3$ and higher matrices."
+        ],
+        "bullets": [
+          "Determinants are only defined for square matrices ($n \\times n$).",
+          "Cofactor expansion allows calculation along the row or column with the most zeros for efficiency."
+        ],
+        "table": {
+          "caption": "Determinant Calculation Summary",
+          "headers": [
+            "Order",
+            "Formula Example",
+            "Complexity"
+          ],
+          "rows": [
+            [
+              "2x2",
+              "|A| = ad - bc",
+              "Simple"
+            ],
+            [
+              "3x3",
+              "Cofactor Expansion",
+              "Moderate"
+            ],
+            [
+              "nxn",
+              "Recursive Cofactor Expansion",
+              "High"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Fundamental Properties of Determinants (The Simplifiers)",
+        "paragraphs": [
+          "The properties of determinants are essential for solving problems without tedious cofactor expansion. Swapping any two rows or any two columns of a matrix multiplies the determinant by $-1$. Multiplying a single row or column by a scalar $k$ multiplies the entire determinant by $k$. Furthermore, if one row (or column) is a scalar multiple of another row (or column), the determinant is zero, indicating linear dependence.",
+          "The most powerful property is that if one row is a linear combination of other rows, the determinant is zero. This directly relates to the concept of the rank of a matrix. Operations like adding a multiple of one row to another row do not change the value of the determinant, which is the primary technique used in row reduction to simplify matrices before calculating the final determinant."
+        ],
+        "bullets": [
+          "Interchanging two rows/columns changes the sign: $|B| = -|A|$.",
+          "If $R_i \\rightarrow R_i + k R_j$, then $|A| = |A'|$.",
+          "If two rows/columns are identical, $|A| = 0$."
+        ],
+        "table": {
+          "caption": "Determinant Property Comparison",
+          "headers": [
+            "Operation",
+            "Effect on Determinant",
+            "Exam Relevance"
+          ],
+          "rows": [
+            [
+              "Row Swap",
+              "Sign Change",
+              "Crucial for sign tracking"
+            ],
+            [
+              "Scalar Multiplication of Row",
+              "Factor by Scalar",
+              "Used in scaling proofs"
+            ],
+            [
+              "Row Addition",
+              "No Change",
+              "Key for row echelon form"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Determinants and System of Linear Equations",
+        "paragraphs": [
+          "For a system of linear equations $a_{11}x + a_{12}y + a_{13}z = b_1$, etc., represented in matrix form $AX = B$, the determinant of the coefficient matrix $A$ dictates the nature of the solution. If $|A| \\neq 0$, the system has a unique solution, which can be found using Cramer's Rule. Cramer's Rule states that $x = \\frac{|A_x|}{|A|}$, $y = \\frac{|A_y|}{|A|}$, and $z = \\frac{|A_z|}{|A|}$, where $A_x$ is the matrix $A$ with the first column replaced by the constant vector $B$.",
+          "If $|A| = 0$, the system either has no solution (inconsistent) or infinitely many solutions (dependent). Further analysis using the augmented matrix and rank comparison (Rouché-Capelli theorem) is required to distinguish between these two cases, a common advanced topic in JEE."
+        ],
+        "bullets": [
+          "Unique solution exists if and only if $|A| \\neq 0$.",
+          "Cramer's Rule is applicable only when the coefficient matrix is non-singular.",
+          "If $|A|=0$, check the rank of $A$ vs. the rank of the augmented matrix $[A|B]$."
+        ],
+        "table": {
+          "caption": "System Solution based on Determinant",
+          "headers": [
+            "Condition",
+            "Nature of Solution",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "|A| ≠ 0",
+              "Unique Solution",
+              "Matrix A is invertible"
+            ],
+            [
+              "|A| = 0 and Rank(A) < Rank([A|B])",
+              "No Solution",
+              "Inconsistent System"
+            ],
+            [
+              "|A| = 0 and Rank(A) = Rank([A|B]) < n",
+              "Infinite Solutions",
+              "Dependent System"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Adjoint and Inverse of a Matrix",
+        "paragraphs": [
+          "The adjoint of a square matrix $A$, denoted $\\text{adj}(A)$, is the transpose of the cofactor matrix, i.e., $\\text{adj}(A) = (C)^T$. The inverse of a matrix $A$, denoted $A^{-1}$, exists if and only if $|A| \\neq 0$. The formula for the inverse is $A^{-1} = \\frac{1}{|A|} \\text{adj}(A)$. This relationship is fundamental for solving systems of equations using matrix inversion, $X = A^{-1}B$.",
+          "A critical identity is $A \\cdot \\text{adj}(A) = \\text{adj}(A) \\cdot A = |A| I$, where $I$ is the identity matrix. This identity confirms the relationship between the determinant, adjoint, and inverse. Calculating the adjoint involves finding all cofactors and then transposing the resulting matrix, which can be computationally intensive for large matrices."
+        ],
+        "bullets": [
+          "Inverse exists iff $|A| \\neq 0$.",
+          "Formula: $A^{-1} = \\frac{1}{|A|} \\text{adj}(A)$.",
+          "Identity: $A \\cdot \\text{adj}(A) = |A| I$."
+        ],
+        "table": {
+          "caption": "Inverse Calculation Summary",
+          "headers": [
+            "Method",
+            "Condition",
+            "Best Use Case"
+          ],
+          "rows": [
+            [
+              "Adjoint Method",
+              "|A| ≠ 0",
+              "Small matrices (2x2, 3x3)"
+            ],
+            [
+              "Gauss-Jordan Elimination",
+              "Always applicable",
+              "Large matrices"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Determinant of 2x2 Matrix",
+        "formula": "$|A| = ad - bc$",
+        "variablesAndUnits": "a, b, c, d are matrix elements (unitless in pure math context)",
+        "trapOrCondition": "Mistake: $ad + bc$. Must be subtraction."
+      },
+      {
+        "name": "Cofactor Expansion",
+        "formula": "$|A| = \\sum_{j=1}^{n} a_{ij} (-1)^{i+j} M_{ij}$",
+        "variablesAndUnits": "$a_{ij}$ is element, $M_{ij}$ is minor (determinant of submatrix)",
+        "trapOrCondition": "Sign pattern $(-1)^{i+j}$ must be strictly followed (checkerboard pattern)."
+      },
+      {
+        "name": "Inverse Matrix Formula",
+        "formula": "$A^{-1} = \\frac{1}{|A|} \\text{adj}(A)$",
+        "variablesAndUnits": "$A$ is matrix, $|A|$ is determinant, $\\text{adj}(A)$ is adjoint matrix",
+        "trapOrCondition": "If $|A|=0$, the inverse does not exist; division by zero error."
+      },
+      {
+        "name": "Adjoint Definition",
+        "formula": "$\\text{adj}(A) = (C)^T$",
+        "variablesAndUnits": "$C$ is the cofactor matrix",
+        "trapOrCondition": "Adjoint is the transpose of the cofactor matrix, not the cofactor matrix itself."
+      },
+      {
+        "name": "Linear Dependence Condition",
+        "formula": "$|A| = 0$",
+        "variablesAndUnits": "$A$ is a square matrix",
+        "trapOrCondition": "This implies the rows/columns are linearly dependent, but does not specify if the system is inconsistent or dependent."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Calculating a 3x3 Determinant",
+        "problem": "Find the determinant of the matrix $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 1 & 0 & 2 \\end{pmatrix}$.",
+        "solutionSteps": [
+          "Expand along the first column (due to the zero element): $|A| = 1 \\cdot \\begin{vmatrix} 1 & 4 \\\\ 0 & 2 \\end{vmatrix} - 0 \\cdot \\begin{vmatrix} 2 & 3 \\\\ 0 & 2 \\end{vmatrix} + 1 \\cdot \\begin{vmatrix} 2 & 3 \\\\ 1 & 4 \\end{vmatrix}$.",
+          "Calculate the $2 \\times 2$ determinants: $|A| = 1 \\cdot ((1)(2) - (4)(0)) - 0 + 1 \\cdot ((2)(4) - (3)(1))$.",
+          "Final calculation: $|A| = 1(2) + 1(8 - 3) = 2 + 5 = 7$."
+        ],
+        "finalAnswer": "The determinant $|A| = 7$"
+      }
+    ],
+    "rapidRevision": [
+      "Determinants are only defined for square matrices.",
+      "Row operations $R_i \\rightarrow R_i + k R_j$ do not change the determinant value.",
+      "Unique solution for $AX=B$ exists iff $|A| \\neq 0$.",
+      "Inverse formula is $A^{-1} = \\frac{1}{|A|} \\text{adj}(A)$.",
+      "Adjoint is the transpose of the cofactor matrix, $\\text{adj}(A) = (C)^T$.",
+      "If two rows are proportional, the determinant is zero."
+    ],
+    "mnemonics": [
+      "For $2 \\times 2$: 'Down-Right minus Up-Right' ($ad - bc$).",
+      "For row operations: 'Add a multiple, keep the value the same'."
+    ],
+    "ncertHighlights": [
+      "The concept of linear dependence among rows/columns is directly linked to $|A|=0$.",
+      "Cramer's Rule is presented as a direct method for finding solutions when $|A| \\neq 0$.",
+      "The relationship $A \\cdot \\text{adj}(A) = |A| I$ is a key identity derived from the definition of the adjoint.",
+      "The necessity of checking the rank of the augmented matrix when $|A|=0$ is crucial for complete solution analysis."
+    ],
+    "faqs": [
+      {
+        "question": "Can I use cofactor expansion on any row/column?",
+        "answer": "Yes, theoretically you can use cofactor expansion on any row or column. However, for computational efficiency, always choose the row or column containing the maximum number of zero elements."
+      },
+      {
+        "question": "What does $|A|=0$ imply about the matrix A?",
+        "answer": "It implies that the matrix A is singular, meaning it does not have an inverse ($A^{-1}$ does not exist). Furthermore, its rows and columns are linearly dependent."
+      },
+      {
+        "question": "Is the determinant of a diagonal matrix simply the product of its diagonal elements?",
+        "answer": "Yes, for any diagonal matrix $D$, $|D| = d_{11} \\cdot d_{22} \\cdot \\ldots \\cdot d_{nn}$. This is a special case of the general determinant property."
+      },
+      {
+        "question": "When is Cramer's Rule applicable?",
+        "answer": "Cramer's Rule is strictly applicable only when the determinant of the coefficient matrix, $|A|$, is non-zero ($|A| \\neq 0$), ensuring a unique solution exists for the system of linear equations."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-5-continuity-and-differentiability",
+    "slug": "continuity-and-differentiability",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 5,
+    "title": "Continuity and Differentiability",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (lemh1)",
+        "readerHref": "/reader?book=lemh1&ch=5&title=Class%2012%20Mathematics%20%E2%80%94%20Continuity%20and%20Differentiability",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Continuity and Differentiability notes for CBSE, JEE Main & Advanced. Essential formulas, theorems, and detailed concept explanations for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Continuity at a point $x=a$ requires $\\lim_{x\\to a^-} f(x) = \\lim_{x\\to a^+} f(x) = f(a)$. Differentiability implies continuity, but the reverse is not always true, making the distinction crucial for JEE problems.",
+    "sections": [
+      {
+        "heading": "1. What does Continuity Mean Mathematically?",
+        "paragraphs": [
+          "A function $f(x)$ is said to be continuous at a point $x=a$ if the limit of the function as $x$ approaches $a$ exists, the function value $f(a)$ is defined, and these two values are equal. Formally, $\\lim_{x\\to a} f(x) = f(a)$. This concept ensures that the graph of the function has no breaks, jumps, or holes at that specific point, representing a smooth transition.",
+          "For a function to be continuous over an interval $[a, b]$, it must be continuous at every point within the open interval $(a, b)$, continuous from the right at $a$, and continuous from the left at $b$. Understanding these boundary conditions is vital for solving piecewise function problems encountered frequently in CBSE and JEE examinations."
+        ],
+        "bullets": [
+          "Left-hand limit: $\\lim_{x\\to a^-} f(x)$",
+          "Right-hand limit: $\\lim_{x\\to a^+} f(x)$",
+          "Condition for continuity: $\\lim_{x\\to a^-} f(x) = \\lim_{x\\to a^+} f(x) = f(a)$"
+        ],
+        "table": {
+          "caption": "Comparison of Continuity and Differentiability",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Continuity at $x=a$",
+              "$\\lim_{x\\to a} f(x) = f(a)$",
+              "Necessary condition for differentiability."
+            ],
+            [
+              "Differentiability at $x=a$",
+              "$\\lim_{h\\to 0} \\frac{f(a+h) - f(a)}{h}$ exists",
+              "Implies continuity, but continuity does not imply differentiability (e.g., $|x|$ at $x=0$)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Rules of Differentiation (Chain Rule Focus)",
+        "paragraphs": [
+          "Differentiation is the process of finding the instantaneous rate of change of a function. While basic rules (power, constant, sum) are fundamental, the Chain Rule is paramount for composite functions, such as $f(g(x))$. If $y = f(u)$ and $u = g(x)$, then the derivative is given by $\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}$. This rule extends to higher compositions and is the backbone of advanced calculus problems.",
+          "Logarithmic differentiation is a powerful technique, especially when the function involves products, quotients, or powers of variables, like $y = x^{\\sin x}$. Taking the natural logarithm transforms the complex structure into a form where differentiation becomes straightforward using the chain rule and basic log properties, simplifying the calculation significantly for JEE Advanced."
+        ],
+        "bullets": [
+          "Chain Rule: $\\frac{d}{dx} f(g(x)) = f'(g(x)) \\cdot g'(x)$",
+          "Derivative of $e^x$ is $e^x$",
+          "Derivative of $\\ln|x|$ is $\\frac{1}{x}$"
+        ],
+        "table": {
+          "caption": "Derivatives of Standard Functions",
+          "headers": [
+            "Function $f(x)$",
+            "Derivative $f'(x)$",
+            "Unit (if applicable)"
+          ],
+          "rows": [
+            [
+              "$\\sin x$",
+              "$\\cos x$",
+              "dimensionless"
+            ],
+            [
+              "$\\cos x$",
+              "$-\\sin x$",
+              "dimensionless"
+            ],
+            [
+              "$\\tan x$",
+              "$\\sec^2 x$",
+              "dimensionless"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Implicit and Parametric Differentiation",
+        "paragraphs": [
+          "When a relationship between variables, like $x^2 + y^2 = 25$, is defined implicitly rather than explicitly as $y=f(x)$, we use implicit differentiation. We differentiate both sides with respect to $x$, remembering that $\\frac{d}{dx}(y^n) = n y^{n-1} \\frac{dy}{dx}$. This method allows us to find $\\frac{dy}{dx}$ without isolating $y$ first, which is often algebraically complex or impossible.",
+          "For parametric equations, where $x=f(t)$ and $y=g(t)$, the derivative $\\frac{dy}{dx}$ is found using the chain rule applied to the parameter $t$: $\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt}$. This is essential when the curve is naturally defined by a single parameter, such as in circular or spiral motions, a common theme in physics-based JEE problems."
+        ],
+        "bullets": [
+          "Implicit: Differentiate terms involving $y$ using the chain rule w.r.t $x$.",
+          "Parametric: $\\frac{dy}{dx} = \\frac{g'(t)}{f'(t)}$",
+          "Check for $\\frac{dx}{dt}=0$ or $\\frac{dy}{dt}=0$ to find points where the tangent is vertical or horizontal."
+        ]
+      },
+      {
+        "heading": "4. Higher Order Derivatives and Mean Value Theorems",
+        "paragraphs": [
+          "The second derivative, $\\frac{d^2y}{dx^2}$, measures the rate of change of the slope, indicating concavity. If $\\frac{d^2y}{dx^2} > 0$, the function is concave up; if $\\frac{d^2y}{dx^2} < 0$, it is concave down. These concepts are critical for optimization and curve sketching.",
+          "The Mean Value Theorem (MVT) states that for a continuous and differentiable function on $[a, b]$, there exists at least one point $c \\in (a, b)$ such that $\\frac{f(b) - f(a)}{b - a} = f'(c)$. This theorem provides a rigorous link between the average rate of change over an interval and the instantaneous rate of change at some point within that interval, forming the theoretical basis for many calculus applications."
+        ],
+        "bullets": [
+          "Concave Up: $\\frac{d^2y}{dx^2} > 0$",
+          "Concave Down: $\\frac{d^2y}{dx^2} < 0$",
+          "MVT guarantees $f'(c)$ equals the secant slope."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Derivative of $e^{ax}$",
+        "formula": "$ \\frac{d}{dx} e^{ax} = a e^{ax} $",
+        "variablesAndUnits": "$a$: constant (dimensionless); $x$: independent variable (m), $e$: base of natural log (dimensionless).",
+        "trapOrCondition": "Students often forget the constant $a$ in the chain rule application."
+      },
+      {
+        "name": "Derivative of $\\ln(u)$",
+        "formula": "$ \\frac{d}{dx} \\ln|u| = \\frac{1}{u} \\frac{du}{dx} $",
+        "variablesAndUnits": "$u$: function of $x$ (m), $x$: independent variable (m).",
+        "trapOrCondition": "Must use the chain rule; $\\frac{d}{dx} \\ln x = \\frac{1}{x}$ only if $u=x$."
+      },
+      {
+        "name": "Implicit Differentiation Rule",
+        "formula": "$ \\frac{dy}{dx} = - \\frac{\\partial F / \\partial x}{\\partial F / \\partial y} $ (for $F(x,y)=C$)",
+        "variablesAndUnits": "Partial derivatives are dimensionless ratios.",
+        "trapOrCondition": "Requires treating $y$ as a function of $x$ when differentiating terms involving $y$."
+      },
+      {
+        "name": "Parametric Derivative",
+        "formula": "$ \\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} $",
+        "variablesAndUnits": "$t$: parameter (s), $x, y$: coordinates (m).",
+        "trapOrCondition": "The derivative is undefined if both $\\frac{dx}{dt}$ and $\\frac{dy}{dt}$ are zero simultaneously."
+      },
+      {
+        "name": "Mean Value Theorem (MVT)",
+        "formula": "$ \\f(b) - \\f(a) = f'(c) (b - a) $ for $c \\in (a, b)$",
+        "variablesAndUnits": "$a, b$: interval endpoints (m), $f(x)$: function value (m), $f'(c)$: slope (dimensionless).",
+        "trapOrCondition": "Requires $f$ to be continuous on $[a, b]$ AND differentiable on $(a, b)$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Continuity of Piecewise Function",
+        "problem": "Determine the value of $k$ such that the function $f(x) = \\begin{cases} 2x+1 & \\text{if } x \\le 3 \\\\ kx - 5 & \\text{if } x > 3 \\end{cases}$ is continuous at $x=3$.",
+        "solutionSteps": [
+          "Step 1: For continuity at $x=3$, we must have $\\lim_{x\\to 3^-} f(x) = \\lim_{x\\to 3^+} f(x) = f(3)$.",
+          "Step 2: Left limit and $f(3)$: $\\lim_{x\\to 3^-} (2x+1) = 2(3)+1 = 7$.",
+          "Step 3: Right limit: $\\lim_{x\\to 3^+} (kx-5) = k(3)-5 = 3k-5$.",
+          "Step 4: Equating the limits: $7 = 3k - 5 \\implies 3k = 12 \\implies k = 4$."
+        ],
+        "finalAnswer": "The value of $k$ must be 4."
+      },
+      {
+        "title": "Illustrative Example 2 — Implicit Differentiation",
+        "problem": "Find $\\frac{dy}{dx}$ for the curve $x^3 + y^3 = 3axy$.",
+        "solutionSteps": [
+          "Step 1: Differentiate implicitly w.r.t $x$: $\\frac{d}{dx}(x^3) + \\frac{d}{dx}(y^3) = \\frac{d}{dx}(3axy)$.",
+          "Step 2: Apply rules: $3x^2 + 3y^2 \\frac{dy}{dx} = 3a \\left( 1 \\cdot y + x \\frac{dy}{dx} \\right)$.",
+          "Step 3: Isolate $\\frac{dy}{dx}$: $3x^2 + 3y^2 \\frac{dy}{dx} = 3ay + 3ax \\frac{dy}{dx}$.",
+          "Step 4: Group terms: $\\frac{dy}{dx} (3y^2 - 3ax) = 3ay - 3x^2$. Thus, $\\frac{dy}{dx} = \\frac{3ay - 3x^2}{3y^2 - 3ax} = \\frac{ay - x^2}{y^2 - ax}$."
+        ],
+        "finalAnswer": "$ \\frac{dy}{dx} = \\frac{ay - x^2}{y^2 - ax} $"
+      }
+    ],
+    "rapidRevision": [
+      "Differentiability at $x=a$ implies continuity at $x=a$.",
+      "If $f'(a)$ does not exist, $f(x)$ might still be continuous (e.g., $|x|$ at $x=0$).",
+      "Chain Rule is essential for composite functions: $\\frac{d}{dx} f(g(x)) = f'(g(x)) g'(x)$.",
+      "MVT connects average rate of change to instantaneous rate of change.",
+      "Concavity is determined by the sign of the second derivative $\\frac{d^2y}{dx^2}$.",
+      "Logarithmic differentiation simplifies complex products/powers."
+    ],
+    "mnemonics": [
+      "C-D Rule: Differentiable $\\implies$ Continuous (C $\\leftarrow$ D).",
+      "Chain Rule: Outside derivative first, then inside derivative."
+    ],
+    "ncertHighlights": [
+      "The definition of continuity must be checked at boundary points for piecewise functions, not just interior points.",
+      "The function $f(x) = |x|$ is continuous at $x=0$ but not differentiable at $x=0$. This is a key conceptual test.",
+      "When using implicit differentiation, remember that $\\frac{d}{dx}(y) = 1 \\cdot \\frac{dy}{dx}$, not just 1.",
+      "The MVT is a direct consequence of Rolle's Theorem, which is a special case where $f(a)=f(b)$."
+    ],
+    "faqs": [
+      {
+        "question": "Is every continuous function differentiable?",
+        "answer": "No. The absolute value function $f(x)=|x|$ is continuous at $x=0$, but its derivative does not exist there due to a sharp corner."
+      },
+      {
+        "question": "When should I use implicit differentiation?",
+        "answer": "Use it when $y$ cannot be easily or practically isolated as an explicit function of $x$, such as in equations like $x^2 + y^2 = r^2$."
+      },
+      {
+        "question": "What is the primary role of the Chain Rule?",
+        "answer": "It allows us to find the derivative of a function nested inside another function, like $f(g(x))$, by multiplying the derivatives of the outer and inner functions."
+      },
+      {
+        "question": "What does $\\frac{d^2y}{dx^2} = 0$ imply?",
+        "answer": "It suggests that the function might have an inflection point, where the concavity changes (from up to down, or vice versa). This point is not necessarily a local extremum."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-6-application-of-derivatives",
+    "slug": "application-of-derivatives",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 6,
+    "title": "Application of Derivatives",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (lemh1)",
+        "readerHref": "/reader?book=lemh1&ch=6&title=Class%2012%20Mathematics%20%E2%80%94%20Application%20of%20Derivatives",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Application of Derivatives for CBSE, JEE Main & Advanced. Comprehensive notes covering rate of change, maxima/minima, and curve sketching.",
+    "readTime": "11 min",
+    "keyTakeaway": "The derivative provides the instantaneous rate of change, crucial for finding tangents, maxima, and minima of functions. Understanding the first and second derivative tests is key to solving optimization and curve analysis problems.",
+    "sections": [
+      {
+        "heading": "1. Rate of Change and Related Rates Problems",
+        "paragraphs": [
+          "The concept of the derivative, $\\frac{dy}{dx}$, fundamentally represents the instantaneous rate of change of a dependent variable $y$ with respect to an independent variable $x$. In related rates problems, we are dealing with multiple variables (e.g., volume $V$, radius $r$, height $h$) that are all functions of time $t$. To solve these, we differentiate the primary relationship (like $V = \\frac{4}{3}\\pi r^3$) implicitly with respect to time $t$, yielding $\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt}$.",
+          "These problems require careful identification of known rates ($\\frac{dx}{dt}$) and the rate to be found ($\\frac{dy}{dt}$) at a specific instant. The implicit differentiation with respect to time $t$ is the core technique, ensuring that the chain rule is applied correctly to every variable that changes over time."
+        ],
+        "bullets": [
+          "Identify all variables and their known rates ($\\frac{dx}{dt}$).",
+          "Differentiate the governing equation implicitly with respect to time $t$.",
+          "Substitute values only after differentiation."
+        ],
+        "table": {
+          "caption": "Differentiation Contexts in Application of Derivatives",
+          "headers": [
+            "Context",
+            "Derivative Meaning",
+            "Application Example"
+          ],
+          "rows": [
+            [
+              "$\\frac{dy}{dx}$",
+              "Slope of tangent/Instantaneous rate",
+              "Finding tangent equation"
+            ],
+            [
+              "$\\frac{d^2y}{dx^2}$",
+              "Concavity/Rate of slope change",
+              "Determining maxima/minima"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Tangents and Normals to a Curve",
+        "paragraphs": [
+          "The slope of the tangent to the curve $y = f(x)$ at a point $(x_0, y_0)$ is precisely given by the first derivative evaluated at that point, $m_t = \\left.\\frac{dy}{dx}\\right|_{(x_0, y_0)}$. The equation of the tangent line is then found using the point-slope form: $y - y_0 = m_t (x - x_0)$.",
+          "The normal line is perpendicular to the tangent at the same point. Therefore, its slope, $m_n$, is the negative reciprocal of the tangent's slope: $m_n = -\\frac{1}{m_t}$. The equation of the normal line follows the same point-slope structure using $m_n$."
+        ],
+        "bullets": [
+          "Tangent slope $m_t = f'(x_0)$.",
+          "Normal slope $m_n = -1/f'(x_0)$.",
+          "Use point-slope form: $y - y_0 = m(x - x_0)$."
+        ]
+      },
+      {
+        "heading": "3. Maxima and Minima using First Derivative Test",
+        "paragraphs": [
+          "To find local maxima or minima of a function $f(x)$, we first find the critical points by setting the first derivative to zero: $f'(x) = 0$. These points are candidates for extrema. The First Derivative Test dictates that if $f'(x)$ changes from positive to negative around a critical point $c$, then $f(c)$ is a local maximum. Conversely, if $f'(x)$ changes from negative to positive, $f(c)$ is a local minimum.",
+          "This test relies purely on the sign change of the derivative around the critical point, providing a robust method even when the second derivative test might be inconclusive (e.g., $f''(c)=0$)."
+        ],
+        "bullets": [
+          "Find critical points where $f'(x) = 0$ or $f'(x)$ is undefined.",
+          "Check the sign change of $f'(x)$ immediately before and after the critical point.",
+          "Local Max $\\implies f'(x)$ changes from + to -."
+        ]
+      },
+      {
+        "heading": "4. Maxima and Minima using Second Derivative Test",
+        "paragraphs": [
+          "The Second Derivative Test offers a quicker method if the second derivative exists at the critical point $c$. If $f'(c) = 0$, we evaluate $f''(c)$. If $f''(c) < 0$, the function is concave down, indicating a local maximum. If $f''(c) > 0$, the function is concave up, indicating a local minimum. If $f''(c) = 0$, the test is inconclusive, and one must revert to the First Derivative Test.",
+          "This test directly relates the sign of the second derivative to the concavity of the function, which is a geometric interpretation of the derivative concept."
+        ],
+        "bullets": [
+          "If $f'(c)=0$ and $f''(c) < 0$, then $f(c)$ is a local maximum.",
+          "If $f'(c)=0$ and $f''(c) > 0$, then $f(c)$ is a local minimum.",
+          "If $f''(c)=0$, use the First Derivative Test."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "First Derivative Test Condition (Max)",
+        "formula": "$f'(x)$ changes from $+$ to $-$ at $x=c$",
+        "variablesAndUnits": "$f'(x)$: Instantaneous rate of change (unit/unit of $x$)",
+        "trapOrCondition": "Must check sign change, not just $f'(c)=0$."
+      },
+      {
+        "name": "Second Derivative Test (Min)",
+        "formula": "$f'(c)=0$ and $f''(c) > 0$",
+        "variablesAndUnits": "$f''(c)$: Concavity measure (unit/unit of $x^2$)",
+        "trapOrCondition": "If $f''(c)=0$, the test fails; use the First Derivative Test."
+      },
+      {
+        "name": "Tangent Slope",
+        "formula": "$m_t = f'(x_0)$",
+        "variablesAndUnits": "$m_t$: Slope (dimensionless)",
+        "trapOrCondition": "Requires finding the point $(x_0, f(x_0))$ first."
+      },
+      {
+        "name": "Normal Slope",
+        "formula": "$m_n = -1/f'(x_0)$",
+        "variablesAndUnits": "$m_n$: Slope (dimensionless)",
+        "trapOrCondition": "If $f'(x_0)=0$, the tangent is horizontal, and the normal is vertical ($x=x_0$)."
+      },
+      {
+        "name": "Related Rates (Time)",
+        "formula": "$\\frac{dV}{dt} = \\frac{\\partial V}{\\partial r} \\frac{dr}{dt}$",
+        "variablesAndUnits": "$V$: Volume ($\\text{m}^3$), $t$: Time ($\\text{s}$)",
+        "trapOrCondition": "All rates must be differentiated w.r.t. time $t$ using the chain rule."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Max Area",
+        "problem": "A rectangular field is to be fenced using 100 m of wire. Find the dimensions that maximize the area of the field.",
+        "solutionSteps": [
+          "Let dimensions be $x$ and $y$. Constraint: $2x + 2y = 100 \\implies y = 50 - x$. Area $A(x) = xy = x(50-x) = 50x - x^2$.",
+          "Find derivative: $A'(x) = 50 - 2x$. Set to zero: $50 - 2x = 0 \\implies x = 25$ m.",
+          "Second derivative test: $A''(x) = -2$. Since $A''(25) = -2 < 0$, this is a maximum. $y = 50 - 25 = 25$ m."
+        ],
+        "finalAnswer": "The dimensions are $25 \\text{ m} \\times 25 \\text{ m}$ (a square)."
+      },
+      {
+        "title": "Illustrative Example 2 — Tangent Line",
+        "problem": "Find the equation of the tangent to the curve $y = x^3 - 2x + 5$ at the point where $x=1$.",
+        "solutionSteps": [
+          "Find $y$ at $x=1$: $y = (1)^3 - 2(1) + 5 = 4$. Point is $(1, 4)$.",
+          "Find derivative: $\\frac{dy}{dx} = 3x^2 - 2$. Evaluate slope at $x=1$: $m_t = 3(1)^2 - 2 = 1$.",
+          "Use point-slope form: $y - 4 = 1(x - 1) \\implies y = x + 3$."
+        ],
+        "finalAnswer": "The equation of the tangent is $y = x + 3$."
+      }
+    ],
+    "rapidRevision": [
+      "Critical points occur when $f'(x)=0$ or $f'(x)$ is undefined.",
+      "Max $\\implies$ Concave Down ($f''(x) < 0$); Min $\\implies$ Concave Up ($f''(x) > 0$).",
+      "Related Rates requires implicit differentiation w.r.t. time $t$.",
+      "Tangent slope is the instantaneous rate of change $\\frac{dy}{dx}$.",
+      "The Second Derivative Test is faster if $f''(c)$ is easily computable.",
+      "For optimization, the domain constraints must always be checked against the critical points."
+    ],
+    "mnemonics": [
+      "Max-Min: If $f''(c)$ is negative (down), it's a Max; if positive (up), it's a Min.",
+      "Tangent/Normal: Slope of Normal is always the negative reciprocal of the Tangent slope."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes checking endpoints of a closed interval when finding absolute maxima/minima, not just critical points.",
+      "Related Rates problems often involve geometric shapes like cones, spheres, or cylinders.",
+      "The concept of 'rate of change' is the direct link between differentiation and physical scenarios.",
+      "When $f'(x)$ is undefined, it must also be checked as a critical point (e.g., at cusps or vertical tangents)."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use the First Derivative Test over the Second Derivative Test?",
+        "answer": "Use the First Derivative Test when the function is not twice differentiable at the critical point, or when $f''(c)=0$, as the latter case is inconclusive."
+      },
+      {
+        "question": "What is the difference between local and absolute extrema?",
+        "answer": "Local extrema occur at specific points within an interval, whereas absolute (global) extrema are the highest or lowest values over the entire specified domain, including endpoints."
+      },
+      {
+        "question": "How do I handle related rates if the relationship is complex?",
+        "answer": "First, write the primary geometric or physical equation relating all variables. Then, differentiate this entire equation implicitly with respect to time $t$, applying the chain rule to every variable."
+      },
+      {
+        "question": "Is the derivative always the slope of the tangent?",
+        "answer": "Yes, $\\frac{dy}{dx}$ at a specific point $(x_0, y_0)$ is the exact slope of the line tangent to the curve at that point."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-7-integrals",
+    "slug": "integrals",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 7,
+    "title": "Integrals",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=1&title=Class%2012%20Mathematics%20%E2%80%94%20Integrals",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh201.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Integrals for CBSE, JEE Main & Advanced. Comprehensive notes covering integration techniques, definite integrals, and applications for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Integration is the inverse process of differentiation, fundamentally used to find the area under a curve. Mastering substitution, by parts, and partial fractions is crucial for solving complex definite and indefinite integrals.",
+    "sections": [
+      {
+        "heading": "1. Indefinite Integration: The Antiderivative Concept",
+        "paragraphs": [
+          "Indefinite integration, denoted as $\\int f(x) dx$, is the process of finding the antiderivative of a function $f(x)$. If $F(x)$ is an antiderivative of $f(x)$, then $F'(x) = f(x)$. Unlike differentiation, which yields a unique derivative, integration always requires the constant of integration, $C$, because the derivative of any constant is zero. Thus, $\\int f(x) dx = F(x) + C$. This concept forms the bedrock for all subsequent integration techniques.",
+          "The basic rules, such as $\\int k dx = kx + C$ and $\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$ (for $n \\neq -1$), must be memorized perfectly. For more complex functions, techniques like substitution ($u$-substitution), integration by parts, and partial fraction decomposition are employed to simplify the integrand into forms whose integrals are known."
+        ],
+        "bullets": [
+          "The constant of integration $C$ is essential for indefinite integrals.",
+          "Integration is the reverse operation of differentiation."
+        ],
+        "table": {
+          "caption": "Basic Integration Rules Summary",
+          "headers": [
+            "Function",
+            "Integral Form",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Constant $k$",
+              "$kx + C$",
+              "Linearity applies"
+            ],
+            [
+              "Power $x^n$",
+              "$\\frac{x^{n+1}}{n+1} + C$",
+              "Valid for $n \\neq -1$"
+            ],
+            [
+              "Exponential $e^x$",
+              "$e^x + C$",
+              "Self-inverse property"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Definite Integration and the Fundamental Theorem of Calculus",
+        "paragraphs": [
+          "Definite integration, $\\int_a^b f(x) dx$, yields a numerical value representing the net signed area bounded by the function $f(x)$, the x-axis, and the vertical lines $x=a$ and $x=b$. The Fundamental Theorem of Calculus (FTC) provides the link between the two types of integrals. It states that if $F(x)$ is the antiderivative of $f(x)$, then $\\int_a^b f(x) dx = F(b) - F(a)$. Note that the constant $C$ cancels out in definite integration, so it is omitted.",
+          "When dealing with areas, if the function dips below the x-axis between $a$ and $b$, the integral calculates a negative area. To find the total geometric area, one must integrate the absolute value, $\\int_a^b |f(x)| dx$, which often requires splitting the integral at the roots of $f(x)$ within the interval $[a, b]$."
+        ],
+        "bullets": [
+          "FTC states: $\\int_a^b f(x) dx = F(b) - F(a)$.",
+          "The result of a definite integral is a pure number, not an expression with $C$."
+        ],
+        "table": {
+          "caption": "FTC Application Comparison",
+          "headers": [
+            "Type",
+            "Result Form",
+            "Key Difference"
+          ],
+          "rows": [
+            [
+              "Indefinite",
+              "$F(x) + C$",
+              "Requires constant of integration"
+            ],
+            [
+              "Definite",
+              "$F(b) - F(a)$",
+              "Constant $C$ cancels out"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Integration Techniques: By Parts and Substitution",
+        "paragraphs": [
+          "Integration by Parts is derived from the product rule of differentiation: $\\frac{d}{dx}(uv) = u\\frac{dv}{dx} + v\\frac{du}{dx}$. Rearranging this yields the integration formula: $\\int u dv = uv - \\int v du$. The selection of $u$ and $dv$ is critical; the LIATE rule (Logarithmic, Inverse trigonometric, Algebraic, Trigonometric, Exponential) helps prioritize $u$.",
+          "Substitution ($u$-method) is used when the integrand contains a function and its derivative (or a multiple thereof). If we set $u = g(x)$, then $du = g'(x) dx$. The integral $\\int f(g(x)) g'(x) dx$ transforms into $\\int f(u) du$. This technique simplifies complex composite functions into basic forms, making it indispensable for JEE problems."
+        ],
+        "bullets": [
+          "Integration by Parts: $\\int u dv = uv - \\int v du$.",
+          "Substitution: $u = g(x) \\implies du = g'(x) dx$."
+        ],
+        "table": {
+          "caption": "Technique Selection Guide",
+          "headers": [
+            "Integrand Form",
+            "Recommended Method",
+            "Example Cue"
+          ],
+          "rows": [
+            [
+              "Product of dissimilar functions (e.g., $x\\sin x$)",
+              "Integration by Parts",
+              "Look for $\\int u dv$"
+            ],
+            [
+              "Composite function (e.g., $\\sin(2x)$)",
+              "Substitution",
+              "Look for $g'(x) dx$ present"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Applications of Integrals: Area and Volume",
+        "paragraphs": [
+          "Integrals are not just abstract calculations; they model physical reality. The area under a curve $y=f(x)$ from $x=a$ to $x=b$ is $\\int_a^b f(x) dx$. For volumes of revolution, we use the Disk/Washer method or the Shell method. If a region bounded by $y=f(x)$ and the x-axis is revolved around the x-axis, the volume $V$ is given by $V = \\pi \\int_a^b [f(x)]^2 dx$.",
+          "The Washer method is used when there is a hole, requiring the difference between the volumes generated by the outer radius $R(x)$ and the inner radius $r(x)$: $V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) dx$. These applications require careful visualization of the region in the Cartesian plane before setting up the integral limits and radii."
+        ],
+        "bullets": [
+          "Area under curve: $\\int_a^b f(x) dx$.",
+          "Volume (Disk): $V = \\pi \\int_a^b [f(x)]^2 dx$.",
+          "Volume (Washer): $V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) dx$."
+        ],
+        "table": {
+          "caption": "Volume of Revolution Formulas",
+          "headers": [
+            "Method",
+            "Axis of Revolution",
+            "Formula Snippet"
+          ],
+          "rows": [
+            [
+              "Disk/Washer",
+              "X-axis",
+              "$\\pi \\int [R^2 - r^2] dx$"
+            ],
+            [
+              "Shell",
+              "Y-axis",
+              "$\\2pi \\int x h(x) dx$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Power Rule for Integration",
+        "formula": "$\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$ (for $n \\neq -1$)",
+        "variablesAndUnits": "$x$: variable (unitless), $n$: real exponent (unitless), $C$: constant of integration (unitless)",
+        "trapOrCondition": "If $n=-1$, the integral is $\\int x^{-1} dx = \\ln|x| + C$, not $\\frac{x^0}{0} + C$."
+      },
+      {
+        "name": "Integration by Parts Formula",
+        "formula": "$\\int u dv = uv - \\int v du$",
+        "variablesAndUnits": "$u, dv$: parts of the integrand, $v, du$: resulting parts",
+        "trapOrCondition": "Correctly identifying $u$ using LIATE is the primary step; do not guess."
+      },
+      {
+        "name": "Definite Integral Evaluation (FTC)",
+        "formula": "$\\int_a^b f(x) dx = F(b) - F(a)$",
+        "variablesAndUnits": "$a, b$: limits of integration (unitless), $F(x)$: antiderivative of $f(x)$",
+        "trapOrCondition": "The constant $C$ must never be included when evaluating definite integrals."
+      },
+      {
+        "name": "Area Under Curve",
+        "formula": "$\\text{Area} = \\int_a^b |f(x)| dx$",
+        "variablesAndUnits": "$a, b$: limits, $f(x)$: function defining the curve",
+        "trapOrCondition": "If $f(x)$ changes sign in $[a, b]$, the integral must be split at the roots."
+      },
+      {
+        "name": "Volume by Disk Method (around x-axis)",
+        "formula": "$\\text{Volume} = \\pi \\int_a^b [f(x)]^2 dx$",
+        "variablesAndUnits": "$a, b$: limits, $f(x)$: function defining the radius (length unit)",
+        "trapOrCondition": "Ensure the function is squared, not just multiplied by $\\pi$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Integration by Parts",
+        "problem": "Evaluate the integral $\\int x \\cos(2x) dx$.",
+        "solutionSteps": [
+          "Choose $u=x$ (Algebraic) and $dv=\\cos(2x) dx$ (Trigonometric) based on LIATE.",
+          "Differentiate $u$: $du = dx$. Integrate $dv$: $v = \\frac{1}{2}\\sin(2x)$.",
+          "Apply the formula: $\\int x \\cos(2x) dx = x\\left(\\frac{1}{2}\\sin(2x)\\right) - \\int \\frac{1}{2}\\sin(2x) dx = \\frac{1}{2}x\\sin(2x) - \\frac{1}{2}\\left(-\\frac{1}{2}\\cos(2x)\\right) + C$."
+        ],
+        "finalAnswer": "$\\frac{1}{2}x\\sin(2x) + \\frac{1}{4}\\cos(2x) + C$"
+      },
+      {
+        "title": "Illustrative Example 2 — Definite Integral (Area)",
+        "problem": "Find the area bounded by $f(x) = x - 1$ and the x-axis between $x=0$ and $x=2$.",
+        "solutionSteps": [
+          "Note that $f(x)$ is negative for $x<1$ and positive for $x>1$. The area requires splitting the integral: $\\text{Area} = \\int_0^1 |x-1| dx + \\int_1^2 |x-1| dx$.",
+          "$\\text{Area} = \\-\\int_0^1 (x-1) dx + \\int_1^2 (x-1) dx$.",
+          "Evaluate: $\\text{Area} = \\left[-\\frac{x^2}{2} + x\\right]_0^1 + \\left[\\frac{x^2}{2} - x\\right]_1^2 = (-\\frac{1}{2} + 1) + ((2-2) - (\\frac{1}{2}-1)) = \\frac{1}{2} + \\frac{1}{2}$."
+        ],
+        "finalAnswer": "1$ \\text{ square units}$"
+      }
+    ],
+    "rapidRevision": [
+      "Indefinite integral always requires the constant $C$.",
+      "FTC links definite integral to antiderivative evaluation: $F(b) - F(a)$.",
+      "LIATE rule guides selection for Integration by Parts ($u$ first).",
+      "Total geometric area demands $\\int |f(x)| dx$, not just $\\int f(x) dx$.",
+      "Disk method volume uses $\\pi \\int R^2 dx$; Washer uses $\\pi \\int (R^2 - r^2) dx$.",
+      "Substitution simplifies composite functions by matching $du$ with the derivative of the inner function."
+    ],
+    "mnemonics": [
+      "LIATE: Logarithmic, Inverse trig, Algebraic, Trig, Exponential (Order for $u$).",
+      "FTC: Find the Antiderivative, then Evaluate at Upper minus Lower."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between net signed area (definite integral) and total geometric area (integral of absolute value).",
+      "The substitution method must be applied correctly to the limits of integration if the variable changes from $x$ to $u$.",
+      "The case $n=-1$ ($\\int \\frac{1}{x} dx = \\ln|x| + C$) is a critical exception to the power rule.",
+      "Volume calculations require precise identification of outer radius $R$ and inner radius $r$ based on the axis of revolution."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use substitution versus integration by parts?",
+        "answer": "Use substitution when the integrand contains a function and its derivative (e.g., $\\sin(2x)$). Use integration by parts when the integrand is a product of two dissimilar functions (e.g., $x\\ln x$) and substitution fails."
+      },
+      {
+        "question": "What is the difference between indefinite and definite integrals?",
+        "answer": "Indefinite integrals yield a family of functions ($F(x) + C$), representing the antiderivative. Definite integrals yield a single numerical value, representing the net area under the curve between specified limits $a$ and $b$."
+      },
+      {
+        "question": "Does the constant C matter in definite integrals?",
+        "answer": "No, the constant $C$ cancels out during the evaluation $F(b) - F(a)$. Therefore, it is omitted when calculating definite integrals."
+      },
+      {
+        "question": "How do I find the volume when revolving around the y-axis?",
+        "answer": "If revolving around the y-axis, the Shell Method is often easier, requiring $\\2pi \\int x h(x) dx$. If using the Washer method, integration must be performed with respect to $y$ ($\\int dy$)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-8-application-of-integrals",
+    "slug": "application-of-integrals",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 8,
+    "title": "Application of Integrals",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=2&title=Class%2012%20Mathematics%20%E2%80%94%20Application%20of%20Integrals",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh202.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Application of Integrals for CBSE & JEE Main. Comprehensive notes covering area under curves, volume, and essential formulas for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Application of Integrals primarily calculates geometric quantities like area bounded by curves and volumes of revolution using definite integration. Mastery requires understanding the limits of integration and the correct setup of the integral based on the region's definition.",
+    "sections": [
+      {
+        "heading": "1. What is the Area Bounded by Curves?",
+        "paragraphs": [
+          "The area enclosed between a curve $y = f(x)$ and the x-axis, bounded by vertical lines $x=a$ and $x=b$, is fundamentally defined by the definite integral $\\int_a^b |f(x)| dx$. This concept extends to finding the area between two curves, $y = f(x)$ and $y = g(x)$, over an interval $[a, b]$, where the area is given by $\\int_a^b |f(x) - g(x)| dx$. It is crucial to determine which function is greater in the interval to avoid negative area contributions.",
+          "When the region is not directly bounded by the x-axis, the setup must account for the relative positions of the curves. If $f(x) \\ge g(x)$ on $[a, b]$, the area $A$ is precisely $\\int_a^b (f(x) - g(x)) dx$. The limits $a$ and $b$ are often the points of intersection of the bounding curves, found by solving $f(x) = g(x)$, unless specific vertical lines are provided."
+        ],
+        "bullets": [
+          "Area calculation always involves the absolute difference of the functions: $A = \\int_a^b |f(x) - g(x)| dx$.",
+          "If the region crosses the x-axis, the integral must be split at the roots to ensure positive area contribution."
+        ],
+        "table": {
+          "caption": "Area Calculation Scenarios",
+          "headers": [
+            "Scenario",
+            "Formula",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Area under $y=f(x)$ and x-axis",
+              "$\\int_a^b f(x) dx$",
+              "Check if $f(x)$ is positive or negative in $[a, b]$"
+            ],
+            [
+              "Area between $f(x)$ and $g(x)$",
+              "$\\int_a^b |f(x) - g(x)| dx$",
+              "Intersection points define natural limits $a, b$."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Volume of Solids of Revolution: Disk and Washer Methods",
+        "paragraphs": [
+          "When a region bounded by a curve is revolved around an axis (x-axis, y-axis, or parallel lines), it generates a solid of revolution. The Disk Method applies when the cross-section perpendicular to the axis of revolution is a solid circle (no hole). For revolution around the x-axis, the volume $V$ is $\\pi \\int_a^b [R(x)]^2 dx$, where $R(x)$ is the radius.",
+          "The Washer Method is used when there is a gap between the region and the axis of revolution, creating a hollow cross-section. Here, the volume is calculated as the difference between the volumes of two nested cylinders: $V = \\pi \\int_a^b ([R_{outer}(x)]^2 - [R_{inner}(x)]^2) dx$. Similarly, for revolution around the y-axis, integration is performed with respect to $y$."
+        ],
+        "bullets": [
+          "Disk Method: $V = \\pi \\int R^2 d(\\text{variable})$.",
+          "Washer Method: $V = \\pi \\int (R_{outer}^2 - R_{inner}^2) d(\\text{variable})$.",
+          "Always ensure the radius is measured perpendicular to the axis of rotation."
+        ],
+        "table": {
+          "caption": "Revolution Axis and Integration Variable",
+          "headers": [
+            "Axis of Revolution",
+            "Integration Variable",
+            "Formula Type"
+          ],
+          "rows": [
+            [
+              "x-axis or horizontal line",
+              "x",
+              "Disk/Washer"
+            ],
+            [
+              "y-axis or vertical line",
+              "y",
+              "Disk/Washer"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Finding Area Between Two Curves When Integration is Difficult",
+        "paragraphs": [
+          "Sometimes, the direct integration setup leads to complex algebraic manipulation or requires solving for $x$ in terms of $y$ when revolving around the y-axis. In such cases, it is vital to check the symmetry of the region. If the region is symmetric about the y-axis, we can calculate the area for $x \\ge 0$ and multiply by 2. Furthermore, if the functions are easily expressed as $x=h(y)$, switching the integration variable to $y$ simplifies the setup for vertical slices.",
+          "The key decision point is: is it easier to integrate with respect to $x$ (horizontal slices) or $y$ (vertical slices)? If the bounding functions are $y=f(x)$ and $y=g(x)$, use $dx$. If they are $x=h(y)$ and $x=k(y)$, use $dy$. This strategic choice minimizes integration complexity, which is a common JEE trap."
+        ],
+        "bullets": [
+          "Symmetry allows halving the calculation: $A = 2 \\int_0^b f(x) dx$ (for even functions).",
+          "Switching variables ($dx \\to dy$) is necessary when functions are given as $x=f(y)$."
+        ],
+        "table": {
+          "caption": "Integration Variable Selection Guide",
+          "headers": [
+            "Given Functions",
+            "Preferred Integration",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "$y=f(x)$, $y=g(x)$",
+              "dx",
+              "Horizontal slices are natural"
+            ],
+            [
+              "$x=h(y)$, $x=k(y)$",
+              "dy",
+              "Vertical slices are natural"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Conceptual Check: Area vs. Volume",
+        "paragraphs": [
+          "The fundamental difference lies in the dimension of the quantity being calculated. Area is a two-dimensional measure, hence its units are square units (e.g., $\\text{m}^2$). Volume, being three-dimensional, has units of cubic units (e.g., $\\text{m}^3$). When setting up the integral for area, the integrand is simply the difference of the functions, $f(x) - g(x)$. For volume, the integrand must incorporate the cross-sectional area, which includes a factor of $\\pi R^2$ (or $\\pi (R_{outer}^2 - R_{inner}^2)$).",
+          "A common error is forgetting the $\\pi$ factor in volume calculations or incorrectly squaring the radius in the disk/washer method. Remember that the radius $R$ is the distance from the axis of revolution to the curve, not just the function value itself if the axis is shifted (e.g., revolving around $y=c$ instead of $y=0$). The correct radius is $|f(x) - c|$."
+        ],
+        "bullets": [
+          "Area units: $\\text{units}^2$. Volume units: $\\text{units}^3$.",
+          "For revolution around $y=c$, radius $R = |f(x) - c|$."
+        ],
+        "table": {
+          "caption": "Dimensional Analysis Check",
+          "headers": [
+            "Quantity",
+            "Formula Structure",
+            "Unit Check"
+          ],
+          "rows": [
+            [
+              "Area",
+              "$\\int (f-g) dx$",
+              "$\\text{units}^2$"
+            ],
+            [
+              "Volume",
+              "$\\pi \\int R^2 dx$",
+              "$\\text{units}^3$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Area Between Two Curves",
+        "formula": "$A = \\int_a^b |f(x) - g(x)| dx$",
+        "variablesAndUnits": "$A$: Area ($\\text{units}^2$); $a, b$: Limits of integration ($\\text{units}$); $f(x), g(x)$: Functions ($\\text{units}$).",
+        "trapOrCondition": "Must determine the correct order ($f>g$ or $g>f$) within the interval $[a, b]$."
+      },
+      {
+        "name": "Volume (Disk Method, x-axis)",
+        "formula": "$V = \\pi \\int_a^b [R(x)]^2 dx$",
+        "variablesAndUnits": "$V$: Volume ($\\text{units}^3$); $R(x)$: Radius ($\\text{units}$); $a, b$: Limits ($\\text{units}$).",
+        "trapOrCondition": "Forgetting the $\\pi$ factor is a frequent error in JEE."
+      },
+      {
+        "name": "Volume (Washer Method, x-axis)",
+        "formula": "$V = \\pi \\int_a^b ([R_{outer}(x)]^2 - [R_{inner}(x)]^2) dx$",
+        "variablesAndUnits": "$R_{outer}, R_{inner}$: Outer/Inner Radii ($\\text{units}$); $a, b$: Limits ($\\text{units}$).",
+        "trapOrCondition": "Ensure $R_{outer} \\ge R_{inner}$ throughout the interval."
+      },
+      {
+        "name": "Area by Integration w.r.t. y",
+        "formula": "$A = \\int_c^d |h(y) - k(y)| dy$",
+        "variablesAndUnits": "$A$: Area ($\\text{units}^2$); $c, d$: Limits ($\\text{units}$); $h(y), k(y)$: Functions ($\\text{units}$).",
+        "trapOrCondition": "Requires functions to be expressed as $x=f(y)$."
+      },
+      {
+        "name": "Shifted Axis Radius (Horizontal)",
+        "formula": "$R = |f(x) - c|$",
+        "variablesAndUnits": "$R$: Radius ($\\text{units}$); $f(x)$: Curve ($\\text{units}$); $c$: Axis of revolution ($\\text{units}$).",
+        "trapOrCondition": "The radius is the distance, not just the function value, if $c \\ne 0$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Area Between Parabola and Line",
+        "problem": "Find the area bounded by the parabola $y = x^2$ and the line $y = 2x$, in the first quadrant.",
+        "solutionSteps": [
+          "Find intersection points: $x^2 = 2x \\implies x^2 - 2x = 0 \\implies x(x-2) = 0$. Intersections are at $x=0$ and $x=2$.",
+          "Determine upper function: In $[0, 2]$, $2x \\ge x^2$. Thus, $f(x) = 2x$ and $g(x) = x^2$.",
+          "Set up and evaluate the integral: $A = \\int_0^2 (2x - x^2) dx = [x^2 - \\frac{x^3}{3}]_0^2 = (4 - \\frac{8}{3}) - 0 = \\frac{12-8}{3} = \\frac{4}{3}$.",
+          "The area is $\\frac{4}{3}$ square units."
+        ],
+        "finalAnswer": "A = $\\frac{4}{3}$  units^2"
+      },
+      {
+        "title": "Illustrative Example 2 — Volume of Revolution (Washer)",
+        "problem": "Find the volume generated by revolving the region bounded by $y = 2x$ and $y = x^2$ around the x-axis.",
+        "solutionSteps": [
+          "Intersection points are $x=0$ and $x=2$. The outer radius is $R_{outer} = 2x$ and the inner radius is $R_{inner} = x^2$.",
+          "Set up the washer integral: $V = \\pi \\int_0^2 ((2x)^2 - (x^2)^2) dx = \\pi \\int_0^2 (4x^2 - x^4) dx$.",
+          "Evaluate the integral: $V = \\pi [\\frac{4x^3}{3} - \\frac{x^5}{5}]_0^2 = \\pi (\\frac{4(8)}{3} - \\frac{32}{5}) = \\pi (\\frac{32}{3} - \\frac{32}{5}) = \\pi \\frac{160 - 96}{15} = \\frac{64\\pi}{15}$.",
+          "The volume is $\\frac{64\\pi}{15}$ cubic units."
+        ],
+        "finalAnswer": "V = $\\frac{64π}{15}$  units^3"
+      }
+    ],
+    "rapidRevision": [
+      "Area formula: $A = \\int_a^b |f(x) - g(x)| dx$.",
+      "Disk Volume: $V = \\pi \\int R^2 d(\\text{variable})$.",
+      "Washer Volume: $V = \\pi \\int (R_{outer}^2 - R_{inner}^2) d(\\text{variable})$.",
+      "Integration variable choice depends on how functions are expressed ($y=f(x)$ vs $x=f(y)$).",
+      "Units for Area are squared ($\\text{units}^2$); Volume are cubed ($\\text{units}^3$).",
+      "If revolving around $y=c$, radius $R = |f(x) - c|$."
+    ],
+    "mnemonics": [
+      "Area: Absolute difference, always positive contribution.",
+      "Volume: $\\pi$ times the integral of the squared radius difference."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes finding intersection points first to correctly establish the limits of integration $a$ and $b$.",
+      "When revolving around a line $y=c$ (not $y=0$), the radius must be calculated as the distance $|f(x) - c|$, not just $f(x)$.",
+      "The concept of area under the curve requires integrating the absolute value, $\\int |f(x)| dx$, especially if $f(x)$ changes sign.",
+      "For volume calculations, the method (Disk vs. Washer) is determined by whether the region touches the axis of revolution."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use the Washer Method instead of the Disk Method?",
+        "answer": "Use the Washer Method when the region being revolved has a gap between it and the axis of revolution, resulting in a hollow cross-section. The Disk Method is used when the region is flush against the axis of revolution."
+      },
+      {
+        "question": "What happens if the functions intersect multiple times?",
+        "answer": "You must split the total area calculation into multiple definite integrals, using each intersection point as a limit for the respective segment, ensuring the correct upper and lower functions are used in each sub-interval."
+      },
+      {
+        "question": "Is it always necessary to solve for intersection points?",
+        "answer": "Yes, unless the problem explicitly provides the limits of integration ($a$ and $b$). If limits are not given, the boundaries are typically the points where the bounding curves meet."
+      },
+      {
+        "question": "How do I handle revolution around a vertical line like $x=k$?",
+        "answer": "You must integrate with respect to $y$ ($dy$). The radii will be horizontal distances, calculated as $|h(y) - k|$, where $h(y)$ is the curve expressed as $x=h(y)$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-9-differential-equations",
+    "slug": "differential-equations",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 9,
+    "title": "Differential Equations",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=3&title=Class%2012%20Mathematics%20%E2%80%94%20Differential%20Equations",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh203.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Differential Equations for CBSE, JEE Main & Advanced. Comprehensive notes, essential formulas, and rapid revision guides for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Differential equations are mathematical statements relating a function to its derivatives, solved using techniques like separation of variables or integrating factors. Mastery requires recognizing the form (e.g., linear first-order) and applying the correct solution method rigorously.",
+    "sections": [
+      {
+        "heading": "1. What is a Differential Equation and its Order/Degree?",
+        "paragraphs": [
+          "A differential equation (DE) is an equation that involves an unknown function and one or more of its derivatives. These equations model dynamic systems in physics, biology, and engineering, making them fundamental in applied mathematics. The order of a DE is determined by the highest derivative present in the equation, while the degree is the highest power of the highest-order derivative, provided the equation is a polynomial in its derivatives.",
+          "For instance, the equation $\\frac{dy}{dx} + x^2 y = \\sin(x)$ is a first-order DE because the highest derivative is the first derivative. If we consider $\\frac{d^2y}{dx^2} + 3\\frac{dy}{dx} = 0$, its order is two, and its degree is one. Understanding order and degree is crucial for classifying and selecting the appropriate solution technique."
+        ],
+        "bullets": [
+          "Order = Highest derivative order.",
+          "Degree = Highest power of the highest derivative (must be a polynomial)."
+        ],
+        "table": {
+          "caption": "Classification of Differential Equations",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Ordinary DE (ODE)",
+              "Involves functions of one independent variable only (e.g., $y(x)$)",
+              "Most common in NCERT/CBSE problems."
+            ],
+            [
+              "Partial DE (PDE)",
+              "Involves functions of two or more independent variables (e.g., $u(x, t)$)",
+              "Less emphasized in Class 12 curriculum."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Solving Separable First-Order Differential Equations",
+        "paragraphs": [
+          "A first-order DE is separable if it can be written in the form $g(y) dy = f(x) dx$. The solution is obtained by integrating both sides: $\\int g(y) dy = \\int f(x) dx + C$. This method is the simplest and should always be attempted first for any first-order equation. The constant of integration $C$ is introduced only once.",
+          "It is vital to check for singular solutions where $g(y)=0$. If $g(y)=0$ yields a constant solution $y=c$, this solution must be verified in the original DE, as it might be missed during the division step."
+        ],
+        "bullets": [
+          "Rewrite as $g(y) dy = f(x) dx$.",
+          "Integrate both sides: $\\int g(y) dy = \\int f(x) dx + C$.",
+          "Always check for solutions where $g(y)=0$."
+        ]
+      },
+      {
+        "heading": "3. Solving Linear First-Order Differential Equations",
+        "paragraphs": [
+          "A first-order DE is linear if it can be expressed in the standard form $\\frac{dy}{dx} + P(x)y = Q(x)$. This form is solved using an integrating factor (IF). The IF is calculated as $e^{\\int P(x) dx}$. Multiplying the standard form by IF transforms the left side into the derivative of a product: $\\frac{d}{dx} [y \\cdot \\text{IF}] = Q(x) \\cdot \\text{IF}$.",
+          "Integrating this yields $y \\cdot \\text{IF} = \\int Q(x) \\cdot \\text{IF} dx + C$. Finally, $y$ is isolated by dividing by the IF. This method is robust for all equations fitting the linear form, regardless of the complexity of $P(x)$ and $Q(x)$."
+        ],
+        "bullets": [
+          "Standard Form: $\\frac{dy}{dx} + P(x)y = Q(x)$.",
+          "Integrating Factor (IF): $\\text{IF} = e^{\\int P(x) dx}$.",
+          "Solution form: $y = \\frac{1}{\\text{IF}} \\left( \\int Q(x) \\cdot \\text{IF} dx + C \\right)$."
+        ]
+      },
+      {
+        "heading": "4. Comparison of Solution Techniques",
+        "paragraphs": [
+          "The choice between separation of variables and the integrating factor method depends entirely on the structure of the DE. If the variables can be isolated ($g(y)dy = f(x)dx$), separation is easier. If the equation is linear but not separable (e.g., $\\frac{dy}{dx} + xy = e^x$), the integrating factor method is mandatory. Attempting the wrong method leads to intractable integrals or incorrect solutions.",
+          "It is crucial to recognize the linear form $\\frac{dy}{dx} + P(x)y = Q(x)$ even if the initial appearance suggests otherwise. If $P(x)$ is a function of $x$ only, the linear method applies; if $P(x)$ involves $y$, it is generally not linear in the standard sense."
+        ],
+        "bullets": [
+          "Separable $\\implies$ Integrate directly.",
+          "Linear $\\implies$ Use IF: $e^{\\int P(x) dx}$.",
+          "Always check for the standard linear form first."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Separable DE Solution",
+        "formula": "$ \\int g(y) dy = \\int f(x) dx + C $",
+        "variablesAndUnits": "y: dependent variable, x: independent variable, C: arbitrary constant (dimensionless)",
+        "trapOrCondition": "Must check for singular solutions where $g(y)=0$."
+      },
+      {
+        "name": "Integrating Factor (IF)",
+        "formula": "$ \\text{IF} = e^{\\int P(x) dx} $",
+        "variablesAndUnits": "P(x): coefficient of $y$ in standard form, $x$: independent variable (dimensionless)",
+        "trapOrCondition": "The integral $\\int P(x) dx$ must not include the constant of integration initially."
+      },
+      {
+        "name": "General Solution for Linear DE",
+        "formula": "$ y = \\frac{1}{\\text{IF}} \\left( \\int Q(x) \\cdot \\text{IF} dx + C \\right) $",
+        "variablesAndUnits": "y: solution function, IF: integrating factor, Q(x): non-homogeneous term (units depend on $y$ and $x$)",
+        "trapOrCondition": "The constant $C$ is added after the integration of $Q(x) \\cdot \\text{IF}$."
+      },
+      {
+        "name": "Order of DE",
+        "formula": "$ \\text{Order} = \\text{Highest derivative order} $",
+        "variablesAndUnits": "N/A",
+        "trapOrCondition": "Degree is only defined if the DE is a polynomial in its derivatives."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Separable Equation",
+        "problem": "Solve the differential equation $\\frac{dy}{dx} = \\frac{x}{y}$ given the initial condition $y(1) = 2$.",
+        "solutionSteps": [
+          "Separate variables: $y dy = x dx$.",
+          "Integrate both sides: $\\int y dy = \\int x dx \\implies \\frac{y^2}{2} = \\frac{x^2}{2} + C$.",
+          "Apply initial condition $y(1)=2$: $\\frac{2^2}{2} = \\frac{1^2}{2} + C \\implies 2 = 0.5 + C \\implies C = 1.5$ or $3/2$.",
+          "Final solution: $\\frac{y^2}{2} = \\frac{x^2}{2} + \\frac{3}{2} \\implies y^2 = x^2 + 3$."
+        ],
+        "finalAnswer": "$y = \\sqrt{x^2 + 3}$ (Since $y(1)=2>0$)"
+      },
+      {
+        "title": "Illustrative Example 2 — Linear Equation",
+        "problem": "Find the general solution of $\\frac{dy}{dx} + \\frac{1}{x} y = x^2$.",
+        "solutionSteps": [
+          "Identify $P(x) = 1/x$ and $Q(x) = x^2$.",
+          "Calculate IF: $\\text{IF} = e^{\\int (1/x) dx} = e^{\\ln|x|} = x$.",
+          "Apply solution formula: $y \\cdot x = \\int x^2 \\cdot x dx + C \\implies xy = \\int x^3 dx + C \\implies xy = \\frac{x^4}{4} + C$.",
+          "Isolate $y$: $y = \\frac{x^3}{4} + \\frac{C}{x}$."
+        ],
+        "finalAnswer": "$y = \\frac{x^3}{4} + \\frac{C}{x}$"
+      }
+    ],
+    "rapidRevision": [
+      "Separable form: $g(y) dy = f(x) dx$.",
+      "Linear form: $\\frac{dy}{dx} + P(x)y = Q(x)$.",
+      "IF calculation: $\\text{IF} = e^{\\int P(x) dx}$.",
+      "The constant $C$ is added only once, after the final integration.",
+      "Check for singular solutions when using separation.",
+      "Order is determined by the highest derivative, not the highest power of it."
+    ],
+    "mnemonics": [
+      "S-L Rule: If it separates, use Separation; if it's linear, use IF.",
+      "IF = Exponent of Integral P: $e^{\\int P(x) dx}$"
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between ODEs and PDEs, focusing solely on ODEs in this chapter.",
+      "The initial condition must be used only after finding the general solution to determine the specific constant $C$.",
+      "When solving $\\frac{dy}{dx} = f(x)g(y)$, if $g(y)=0$ is a solution, it must be explicitly checked.",
+      "The standard form $\\frac{dy}{dx} + P(x)y = Q(x)$ requires $P(x)$ to be a function of $x$ only."
+    ],
+    "faqs": [
+      {
+        "question": "Can a separable equation also be linear?",
+        "answer": "Yes, a separable equation is a special case of a linear equation where $P(x)$ can be related to $g(y)/f(x)$. However, using separation is usually simpler if applicable."
+      },
+      {
+        "question": "What happens if $P(x)=0$ in the linear form?",
+        "answer": "If $P(x)=0$, the equation simplifies to $\\frac{dy}{dx} = Q(x)$, which is trivially solved by direct integration: $y = \\int Q(x) dx + C$."
+      },
+      {
+        "question": "Is the integrating factor always positive?",
+        "answer": "Yes, since the exponential function $e^u$ is always strictly positive for any real value $u$, the IF will always be positive."
+      },
+      {
+        "question": "What is the difference between order and degree?",
+        "answer": "Order is the highest derivative present (e.g., $\\frac{d^3y}{dx^3}$ means order 3). Degree is the power of that highest derivative, provided the equation is polynomial in its derivatives."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-10-vector-algebra",
+    "slug": "vector-algebra",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 10,
+    "title": "Vector Algebra",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=4&title=Class%2012%20Mathematics%20%E2%80%94%20Vector%20Algebra",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh204.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Vector Algebra for CBSE, JEE Main & Advanced. Detailed notes, essential formulas, and solved examples for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Vector algebra deals with magnitudes and directions, utilizing dot and cross products to solve geometric and physical problems efficiently. Mastering scalar and vector triple products is crucial for high scores in JEE and CBSE.",
+    "sections": [
+      {
+        "heading": "1. What is a Vector and its Representation?",
+        "paragraphs": [
+          "A vector quantity possesses both magnitude and direction, unlike scalar quantities (like mass or temperature). In 3D space, a vector $\\vec{a}$ can be represented using Cartesian coordinates as $\\vec{a} = a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$, where $\\hat{i}, \\hat{j}, \\hat{k}$ are the unit vectors along the x, y, and z axes, respectively. The magnitude of this vector is calculated as $|\\vec{a}| = \\sqrt{a_1^2 + a_2^2 + a_3^2}$. This foundational concept underpins all subsequent operations in vector algebra.",
+          "Vector addition and subtraction follow the parallelogram law or triangle law, which can be elegantly expressed component-wise: $\\vec{a} + \\vec{b} = (a_1+b_1)\\hat{i} + (a_2+b_2)\\hat{j} + (a_3+b_3)\\hat{k}$. Geometrically, the resultant vector points from the tail of the first vector to the head of the second when placed head-to-tail. Understanding this graphical representation alongside the algebraic component form is vital for conceptual clarity in examinations."
+        ],
+        "bullets": [
+          "Unit vector $\\hat{a} = \\frac{\\vec{a}}{|\\vec{a}|}$ defines direction only.",
+          "Dot product yields a scalar; Cross product yields a vector."
+        ],
+        "table": {
+          "caption": "Comparison of Dot Product and Cross Product",
+          "headers": [
+            "Operation",
+            "Result Type",
+            "Geometric Meaning"
+          ],
+          "rows": [
+            [
+              "Dot Product ($\\vec{a} \\cdot \\vec{b}$)",
+              "Scalar",
+              "Projection of one vector onto the other"
+            ],
+            [
+              "Cross Product ($\\vec{a} \\times \\vec{b}$)",
+              "Vector",
+              "Area of the parallelogram formed by $\\vec{a}$ and $\\vec{b}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Dot Product: Scalar Projection and Angle",
+        "paragraphs": [
+          "The dot product, or scalar product, of two vectors $\\vec{a}$ and $\\vec{b}$ is defined algebraically as $\\vec{a} \\cdot \\vec{b} = a_1b_1 + a_2b_2 + a_3b_3$. Geometrically, it is related to the magnitudes and the angle $\\theta$ between them by $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}| \\cos\\theta$. This relationship allows us to find the angle between any two non-zero vectors using $\\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}||\\vec{b}|}$. A key application is determining orthogonality: if $\\vec{a} \\cdot \\vec{b} = 0$, the vectors are perpendicular.",
+          "The properties of the dot product, such as commutativity ($\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a}$) and distributivity over vector addition, simplify complex algebraic manipulations. Furthermore, the square of the magnitude of a vector is simply the dot product of the vector with itself: $|\\vec{a}|^2 = \\vec{a} \\cdot \\vec{a}$. These identities are frequently tested in JEE Advanced to test conceptual depth beyond mere calculation."
+        ],
+        "bullets": [
+          "If $\\vec{a} \\perp \\vec{b}$, then $\\vec{a} \\cdot \\vec{b} = 0$.",
+          "The dot product is commutative."
+        ],
+        "table": {
+          "caption": "Dot Product Properties",
+          "headers": [
+            "Property",
+            "Mathematical Form",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "Commutativity",
+              "$\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a}$",
+              "Order does not matter"
+            ],
+            [
+              "Self-Product",
+              "$\\vec{a} \\cdot \\vec{a} = |\\vec{a}|^2$",
+              "Magnitude squared"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. The Cross Product: Area and Perpendicularity",
+        "paragraphs": [
+          "The cross product, or vector product, of two vectors $\\vec{a}$ and $\\vec{b}$ results in a new vector, $\\vec{a} \\times \\vec{b}$, whose magnitude is given by $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}| \\sin\\theta$. Crucially, the direction of $\\vec{a} \\times \\vec{b}$ is perpendicular to the plane containing both $\\vec{a}$ and $\\vec{b}$, determined by the right-hand rule. Algebraically, it is calculated using the determinant form: $\\vec{a} \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3 \\end{vmatrix}$.",
+          "Unlike the dot product, the cross product is anti-commutative: $\\vec{a} \\times \\vec{b} = -(\\vec{b} \\times \\vec{a})$. This property is essential when dealing with physical concepts like torque ($\\vec{\\tau} = \\vec{r} \\times \\vec{F}$), where the direction matters significantly. If $\\vec{a} \\times \\vec{b} = 0$, the vectors are parallel (or one is zero), meaning $\\sin\\theta = 0$."
+        ],
+        "bullets": [
+          "The direction is found using the Right-Hand Rule.",
+          "If $\\vec{a} \\parallel \\vec{b}$, then $\\vec{a} \\times \\vec{b} = \\vec{0}$."
+        ],
+        "table": {
+          "caption": "Cross Product Properties",
+          "headers": [
+            "Property",
+            "Mathematical Form",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Anti-Commutativity",
+              "$\\vec{a} \\times \\vec{b} = -(\\vec{b} \\times \\vec{a})$",
+              "Crucial for directional physics problems"
+            ],
+            [
+              "Scalar Multiplication",
+              "$(k\\vec{a}) \\times \\vec{b} = k(\\vec{a} \\times \\vec{b})$",
+              "Scalar $k$ can be factored out"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Scalar Triple Product and Applications",
+        "paragraphs": [
+          "The scalar triple product, $[\\vec{a}, \\vec{b}, \\vec{c}]$, is defined as $\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})$. Geometrically, its absolute value represents the volume of the parallelepiped formed by the three vectors $\\vec{a}, \\vec{b}, \\vec{c}$. Algebraically, it is computed as the determinant: $[\\vec{a}, \\vec{b}, \\vec{c}] = \\begin{vmatrix} a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}$. If the volume is zero, the three vectors are coplanar, meaning they lie in the same plane. This coplanarity test is a high-yield topic for both CBSE and JEE.",
+          "Properties include cyclic permutation leaving the value unchanged, e.g., $[\\vec{a}, \\vec{b}, \\vec{c}] = [\\vec{b}, \\vec{c}, \\vec{a}]$. However, swapping any two vectors changes the sign, e.g., $[\\vec{a}, \\vec{b}, \\vec{c}] = -[\\vec{b}, \\vec{a}, \\vec{c}]$. These determinant properties are the key to solving complex geometry problems involving volumes and planes."
+        ],
+        "bullets": [
+          "Volume of parallelepiped = $|\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})|$",
+          "Coplanarity condition: $[\\vec{a}, \\vec{b}, \\vec{c}] = 0$"
+        ],
+        "table": {
+          "caption": "Triple Product Identity Summary",
+          "headers": [
+            "Identity",
+            "Form",
+            "Sign Change"
+          ],
+          "rows": [
+            [
+              "Cyclic Permutation",
+              "$[\\vec{a}, \\vec{b}, \\vec{c}] = [\\vec{b}, \\vec{c}, \\vec{a}]$",
+              "No change"
+            ],
+            [
+              "Transposition",
+              "$[\\vec{a}, \\vec{b}, \\vec{c}] = -[\\vec{b}, \\vec{a}, \\vec{c}]$",
+              "Sign flips"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Magnitude of a Vector",
+        "formula": "$|\\vec{a}| = \\sqrt{a_1^2 + a_2^2 + a_3^2}$",
+        "variablesAndUnits": "$a_i$: components (unitless); $|\\vec{a}|$: magnitude (units of the vector)",
+        "trapOrCondition": "Do not confuse magnitude with the sum of components; magnitude is always non-negative."
+      },
+      {
+        "name": "Dot Product (Angle Form)",
+        "formula": "$\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}| \\cos\\theta$",
+        "variablesAndUnits": "$|\\vec{a}|, |\\vec{b}|$: magnitudes (units); $\\theta$: angle (radians)",
+        "trapOrCondition": "If $\\theta = 90^\\circ$, the dot product is zero, not just small."
+      },
+      {
+        "name": "Cross Product (Magnitude Form)",
+        "formula": "$|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}| \\sin\\theta$",
+        "variablesAndUnits": "$|\\vec{a}|, |\\vec{b}|$: magnitudes (units); $\\theta$: angle (radians)",
+        "trapOrCondition": "If $\\theta = 0^\\circ$ or $180^\\circ$, the cross product is the zero vector, not just small."
+      },
+      {
+        "name": "Scalar Triple Product (Volume)",
+        "formula": "$V = |\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})| = \\left|\\begin{vmatrix} a_1 & a_2 & a_3 \\\\ b_1 & b_2 & b_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}\\right|$",
+        "variablesAndUnits": "$V$: Volume (units cubed, e.g., $\\text{m}^3$)",
+        "trapOrCondition": "Zero volume implies coplanarity; this is a definitive test condition."
+      },
+      {
+        "name": "Unit Vector",
+        "formula": "$\\hat{a} = \\frac{\\vec{a}}{|\\vec{a}|}$",
+        "variablesAndUnits": "$\\vec{a}$: vector; $|\\vec{a}|$: magnitude (units)",
+        "trapOrCondition": "Cannot find the unit vector for the zero vector ($\\vec{0}$)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding the Angle Between Vectors",
+        "problem": "Given $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 2\\hat{k}$ and $\\vec{b} = 1\\hat{i} - 2\\hat{j} + 3\\hat{k}$, find the angle $\\theta$ between them.",
+        "solutionSteps": [
+          "Calculate the dot product: $\\vec{a} \\cdot \\vec{b} = (2)(1) + (3)(-2) + (2)(3) = 2 - 6 + 6 = 2$.",
+          "Calculate the magnitudes: $|\\vec{a}| = \\sqrt{2^2 + 3^2 + 2^2} = \\sqrt{17}$; $|\\vec{b}| = \\sqrt{1^2 + (-2)^2 + 3^2} = \\sqrt{14}$.",
+          "Use $\\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}||\\vec{b}|} = \\frac{2}{\\sqrt{17}\\sqrt{14}} = \\frac{2}{\\sqrt{238}}$. Thus, $\\theta = \\arccos\\left(\\frac{2}{\\sqrt{238}}\\right)$."
+        ],
+        "finalAnswer": "$\\theta \\approx 81.7^\\circ$"
+      },
+      {
+        "title": "Illustrative Example 2 — Coplanarity Test",
+        "problem": "Determine if the vectors $\\vec{a} = 1\\hat{i} + 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}$, and $\\vec{c} = 3\\hat{i} + 4\\hat{j} + 5\\hat{k}$ are coplanar.",
+        "solutionSteps": [
+          "Calculate the scalar triple product using the determinant: $[\\vec{a}, \\vec{b}, \\vec{c}] = \\begin{vmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 4 \\\\ 3 & 4 & 5 \\end{vmatrix}$.",
+          "Expand the determinant: $1(15-16) - 2(10-12) + 3(8-9) = 1(-1) - 2(-2) + 3(-1) = -1 + 4 - 3 = 0$.",
+          "Since the scalar triple product is zero, the vectors are coplanar."
+        ],
+        "finalAnswer": "The vectors are coplanar."
+      }
+    ],
+    "rapidRevision": [
+      "Dot product $\\vec{a} \\cdot \\vec{b}$ is scalar; Cross product $\\vec{a} \\times \\vec{b}$ is vector.",
+      "Orthogonal vectors have a dot product of zero.",
+      "Parallel vectors have a cross product of the zero vector.",
+      "Volume of parallelepiped is $|\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})|$.",
+      "Anti-commutativity: $\\vec{a} \\times \\vec{b} = -(\\vec{b} \\times \\vec{a})$.",
+      "Coplanarity is confirmed when the scalar triple product equals zero."
+    ],
+    "mnemonics": [
+      "D-dot = Direction/Dot = Scalar (Number); C-cross = Cross = Vector (Arrow).",
+      "Right-Hand Rule: Curl fingers from first vector ($\\vec{a}$) to second ($\\vec{b}$), thumb points to $\\vec{a} \\times \\vec{b}$."
+    ],
+    "ncertHighlights": [
+      "The concept of unit vectors $\\hat{i}, \\hat{j}, \\hat{k}$ forming an orthonormal basis in 3D space is fundamental.",
+      "NCERT emphasizes that the cross product direction must strictly follow the right-hand rule, not just algebraic calculation.",
+      "The condition for coplanarity ($[\\vec{a}, \\vec{b}, \\vec{c}] = 0$) is a direct application of the determinant property taught in the chapter.",
+      "The relationship $|\\vec{a}|^2 = \\vec{a} \\cdot \\vec{a}$ is a direct algebraic consequence used for magnitude calculation."
+    ],
+    "faqs": [
+      {
+        "question": "Can the dot product of two non-zero vectors ever be zero?",
+        "answer": "Yes, if and only if the angle between the two vectors is $90^\\circ$ (i.e., they are orthogonal). This is the primary test for perpendicularity using the dot product."
+      },
+      {
+        "question": "What is the geometric meaning of the magnitude of the cross product?",
+        "answer": "The magnitude $|\\vec{a} \\times \\vec{b}|$ represents the area of the parallelogram spanned by the vectors $\\vec{a}$ and $\\vec{b}$ in the plane they define."
+      },
+      {
+        "question": "How do I check if three vectors are coplanar?",
+        "answer": "Calculate the scalar triple product, $[\\vec{a}, \\vec{b}, \\vec{c}]$. If the determinant evaluates to zero, the vectors lie in the same plane and are coplanar."
+      },
+      {
+        "question": "Is the cross product commutative?",
+        "answer": "No, the cross product is anti-commutative. Swapping the order reverses the direction of the resulting vector: $\\vec{a} \\times \\vec{b} = -(\\vec{b} \\times \\vec{a})$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-11-three-dimensional-geometry",
+    "slug": "three-dimensional-geometry",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 11,
+    "title": "Three Dimensional Geometry",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=5&title=Class%2012%20Mathematics%20%E2%80%94%20Three%20Dimensional%20Geometry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh205.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Three Dimensional Geometry (3D Geometry) for CBSE, JEE Main & Advanced. Essential formulas, concepts, and rapid revision notes.",
+    "readTime": "11 min",
+    "keyTakeaway": "3D Geometry fundamentally deals with lines and planes in space, utilizing vector and Cartesian representations. Key skills involve finding distances, angles, and determining the equation of a line or plane.",
+    "sections": [
+      {
+        "heading": "1. Representing Lines in Three Dimensions: Vector vs. Cartesian Form",
+        "paragraphs": [
+          "A line in 3D space can be uniquely defined using a point on the line and a direction vector. The vector form, $\\vec{r} = \\vec{a} + \\lambda \\vec{b}$, is highly intuitive, where $\\vec{a}$ is the position vector of a known point and $\\vec{b}$ is the direction vector. This form is preferred in vector algebra for geometric calculations like projections and angles.",
+          "The Cartesian form, $\\frac{x-x_1}{a} = \\frac{y-y_1}{b} = \\frac{z-z_1}{c}$, is derived when the direction ratios $(a, b, c)$ are known. It provides a direct coordinate representation, which is crucial for solving problems involving intersections with coordinate planes or specific points in space. Both forms must yield the same geometric locus."
+        ],
+        "bullets": [
+          "Vector form requires a point and a direction vector.",
+          "Cartesian form requires a point and direction ratios."
+        ],
+        "table": {
+          "caption": "Comparison of Line Representations",
+          "headers": [
+            "Representation",
+            "Form",
+            "Best Used For",
+            "Exam Focus"
+          ],
+          "rows": [
+            [
+              "Vector",
+              "$\\vec{r} = \\vec{a} + \\lambda \\vec{b}$",
+              "Vector Algebra",
+              "Angle/Projection Calculations"
+            ],
+            [
+              "Cartesian",
+              "$\\frac{x-x_1}{a} = \\frac{y-y_1}{b} = \\frac{z-z_1}{c}$",
+              "Coordinate Geometry",
+              "Intersection Points/Symmetry"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Defining and Analyzing Planes in 3D Space",
+        "paragraphs": [
+          "A plane is generally defined by a point on the plane and its normal vector, $\\vec{n}$. The standard Cartesian equation of a plane is $A(x-x_1) + B(y-y_1) + C(z-z_1) = 0$, where $(A, B, C)$ are the components of the normal vector $\\vec{n}$. This form immediately reveals the orientation of the plane relative to the coordinate axes.",
+          "The general form, $Ax + By + Cz + D = 0$, is more versatile for distance calculations. The perpendicular distance from a point $(x_0, y_0, z_0)$ to this plane is given by $d = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}}$. Understanding the relationship between the normal vector and the plane's orientation is paramount for JEE Advanced problems."
+        ],
+        "bullets": [
+          "The coefficients $(A, B, C)$ in the plane equation are the components of the normal vector $\\vec{n}$.",
+          "The normal vector is perpendicular to every vector lying within the plane."
+        ],
+        "table": {
+          "caption": "Plane Equation Forms",
+          "headers": [
+            "Form",
+            "Equation",
+            "Key Element",
+            "Unit Consideration"
+          ],
+          "rows": [
+            [
+              "Point-Normal",
+              "A(x-x_1) + B(y-y_1) + C(z-z_1) = 0",
+              "Normal Vector $\\vec{n}$",
+              "Unitless (Coefficients are ratios)"
+            ],
+            [
+              "General",
+              "Ax + By + Cz + D = 0",
+              "Distance Formula",
+              "Distance (m) if coordinates are in meters"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Relationship Between Lines and Planes",
+        "paragraphs": [
+          "The interaction between a line and a plane dictates whether the line is parallel, intersects at a single point, or lies entirely within the plane. If the direction vector of the line, $\\vec{b}$, is perpendicular to the normal vector of the plane, $\\vec{n}$ (i.e., $\\vec{b} \\cdot \\vec{n} = 0$), the line is parallel to the plane. If the dot product is non-zero, the line intersects the plane at exactly one point.",
+          "To check if the line lies in the plane, the point on the line must satisfy the plane equation, in addition to the parallelism condition. Finding the intersection point involves substituting the parametric equations of the line into the equation of the plane and solving for the parameter $\\lambda$."
+        ],
+        "bullets": [
+          "Parallel condition: $\\vec{b} \\cdot \\vec{n} = 0$.",
+          "Intersection point found by substitution of line parameters into plane equation."
+        ]
+      },
+      {
+        "heading": "4. Shortest Distance Between Skew Lines",
+        "paragraphs": [
+          "Skew lines are lines that are neither parallel nor intersecting. Finding the shortest distance between them is a critical topic. This distance is calculated by projecting the vector connecting any point on the first line to any point on the second line onto the direction perpendicular to both lines. This perpendicular direction is given by the cross product of their direction vectors.",
+          "The formula derived from this geometric insight is $d = \\frac{|\\vec{a}_2 - \\vec{a}_1| \\cdot (\\vec{b}_1 \\times \\vec{b}_2)}{|\\vec{b}_1 \\times \\vec{b}_2|}$. This formula is robust for both intersecting and skew lines, though the distance is zero if they intersect."
+        ],
+        "bullets": [
+          "The vector connecting the two points is $\\vec{a}_2 - \\vec{a}_1$.",
+          "The direction perpendicular to both lines is $\\vec{b}_1 \\times \\vec{b}_2$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Distance from Point to Plane",
+        "formula": "$d = \\frac{|Ax_0 + By_0 + Cz_0 + D|}{\\sqrt{A^2 + B^2 + C^2}}$",
+        "variablesAndUnits": "$(x_0, y_0, z_0)$ is the point (m); $A, B, C, D$ are plane coefficients (unitless); $d$ is distance (m).",
+        "trapOrCondition": "Ensure the plane equation is in the form $Ax+By+Cz+D=0$ before applying the formula."
+      },
+      {
+        "name": "Shortest Distance Between Skew Lines",
+        "formula": "$d = \\frac{|\\vec{a}_2 - \\vec{a}_1| \\cdot (\\vec{b}_1 \\times \\vec{b}_2)}{|\\vec{b}_1 \\times \\vec{b}_2|}$",
+        "variablesAndUnits": "$\\vec{a}_1, \\vec{a}_2$ are position vectors of points on lines (m); $\\vec{b}_1, \\vec{b}_2$ are direction vectors (unitless).",
+        "trapOrCondition": "If $\\vec{b}_1$ and $\\vec{b}_2$ are parallel, the cross product is zero, and this formula is invalid; use the parallel line distance formula instead."
+      },
+      {
+        "name": "Angle Between Two Lines",
+        "formula": "$cos \\theta = \\frac{|\\vec{b}_1 \\cdot \\vec{b}_2|}{|\\vec{b}_1| |\\vec{b}_2|}$",
+        "variablesAndUnits": "$\\vec{b}_1, \\vec{b}_2$ are direction vectors (unitless); $\\theta$ is the acute angle (radians/degrees).",
+        "trapOrCondition": "Use the absolute value to ensure $\\theta$ is the acute angle ($0 \\le \\theta \\le \\pi/2$), as required in most problems."
+      },
+      {
+        "name": "Angle Between Two Planes",
+        "formula": "$cos \\theta = \\frac{|A_1 A_2 + B_1 B_2 + C_1 C_2|}{\\sqrt{A_1^2 + B_1^2 + C_1^2} \\sqrt{A_2^2 + B_2^2 + C_2^2}}$",
+        "variablesAndUnits": "$(A_1, B_1, C_1)$ and $(A_2, B_2, C_2)$ are normal vectors (unitless); $\\theta$ is the acute angle.",
+        "trapOrCondition": "The angle between planes is the angle between their normal vectors; always take the absolute value of the dot product."
+      },
+      {
+        "name": "Distance between Parallel Planes",
+        "formula": "$d = \\frac{|D_2 - D_1|}{\\sqrt{A^2 + B^2 + C^2}}$",
+        "variablesAndUnits": "Planes are $Ax+By+Cz+D_1=0$ and $Ax+By+Cz+D_2=0$ (unitless); $d$ is distance (m).",
+        "trapOrCondition": "The coefficients $(A, B, C)$ must be identical for both planes."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Shortest Distance Between Skew Lines",
+        "problem": "Find the shortest distance between the lines $\\frac{x-1}{2} = \\frac{y-2}{3} = \\frac{z-3}{4}$ and $\\frac{x-2}{3} = \\frac{y-3}{4} = \\frac{z-5}{5}$.",
+        "solutionSteps": [
+          "Identify points: $A_1=(1, 2, 3)$, $A_2=(2, 3, 5)$. Identify direction vectors: $\\vec{b}_1=(2, 3, 4)$, $\\vec{b}_2=(3, 4, 5)$.",
+          "Calculate $\\vec{a}_2 - \\vec{a}_1 = (1, 1, 2)$. Calculate the cross product $\\vec{b}_1 \\times \\vec{b}_2 = (3, -1, -1)$.",
+          "Apply the distance formula: $d = \\frac{|(1, 1, 2) \\cdot (3, -1, -1)|}{\\|(3, -1, -1)\\|} = \\frac{|3 - 1 - 2|}{\\sqrt{9 + 1 + 1}} = \\frac{0}{\\sqrt{11}} = 0$.",
+          "Note: The distance is 0, implying the lines intersect, not that they are skew."
+        ],
+        "finalAnswer": "The shortest distance is 0 units."
+      },
+      {
+        "title": "Example 2 — Plane Equation from Normal and Point",
+        "problem": "Find the equation of the plane passing through the point $(1, 0, -1)$ and having a normal vector $\\vec{n} = (2, 3, 1)$.",
+        "solutionSteps": [
+          "Use the point-normal form: $A(x-x_1) + B(y-y_1) + C(z-z_1) = 0$.",
+          "Substitute $A=2, B=3, C=1$ and $(x_1, y_1, z_1) = (1, 0, -1)$.",
+          "The equation becomes $2(x-1) + 3(y-0) + 1(z-(-1)) = 0$, simplifying to $2x - 2 + 3y + z + 1 = 0$.",
+          "Final simplified equation: $2x + 3y + z - 1 = 0$."
+        ],
+        "finalAnswer": "The equation of the plane is $2x + 3y + z - 1 = 0$."
+      }
+    ],
+    "rapidRevision": [
+      "Vector form of line: $\\vec{r} = \\vec{a} + \\lambda \\vec{b}$; Cartesian form: $\\frac{x-x_1}{a} = \\frac{y-y_1}{b} = \\frac{z-z_1}{c}$.",
+      "Plane normal vector $\\vec{n} = (A, B, C)$ is perpendicular to any vector in the plane.",
+      "Shortest distance between skew lines uses the scalar triple product magnitude divided by the cross product magnitude.",
+      "Angle between planes equals the angle between their normal vectors.",
+      "If $\\vec{b} \\cdot \\vec{n} = 0$, the line is parallel to the plane.",
+      "Distance from point to plane requires the general form $Ax+By+Cz+D=0$."
+    ],
+    "mnemonics": [
+      "P-N (Point-Normal) $\\rightarrow$ $A(x-x_1) + B(y-y_1) + C(z-z_1) = 0$ (Easy setup).",
+      "Skew lines $\\rightarrow$ Not parallel, not intersecting (Requires cross product for distance)."
+    ],
+    "ncertHighlights": [
+      "The concept of direction ratios $(a, b, c)$ being proportional to the components of the direction vector $\\vec{b}$ is emphasized.",
+      "The relationship between the normal vector and the plane equation coefficients must be clearly established.",
+      "Problems involving finding the equation of a plane passing through the intersection of two given planes are common.",
+      "The distance formula derivation relies on projecting the connecting vector onto the normal vector of the plane."
+    ],
+    "faqs": [
+      {
+        "question": "When is the shortest distance between two lines zero?",
+        "answer": "The shortest distance is zero if and only if the two lines intersect or if the lines are coincident (the same line)."
+      },
+      {
+        "question": "How do I check if a line lies in a plane?",
+        "answer": "First, check if the line's direction vector is perpendicular to the plane's normal vector ($\\vec{b}$ · $\\vec{n}$ = 0). Second, check if any point on the line satisfies the plane's equation."
+      },
+      {
+        "question": "What is the significance of the absolute value in the angle formulas?",
+        "answer": "The absolute value ensures that the calculated angle $\\theta$ is the acute angle ($0 \\le \\theta \\le \\pi/2$), which is the standard convention in 3D geometry problems."
+      },
+      {
+        "question": "Can the Cartesian form represent a line that is parallel to a coordinate plane?",
+        "answer": "Yes. If a line is parallel to the $xy$-plane (i.e., $z$ is constant), the direction ratio $c$ will be zero, leading to $\\frac{x-x_1}{a}$ = $\\frac{y-y_1}{b}$ with $z=z_1$ implicitly."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-12-linear-programming",
+    "slug": "linear-programming",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 12,
+    "title": "Linear Programming",
+    "weightage": "Foundation",
+    "examTags": [
+      "CBSE"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 12 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=6&title=Class%2012%20Mathematics%20%E2%80%94%20Linear%20Programming",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh206.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Linear Programming: Comprehensive NCERT notes, essential formulas, and CBSE exam strategies for guaranteed success.",
+    "readTime": "12 min",
+    "keyTakeaway": "Linear Programming (LP) involves optimizing (maximizing or minimizing) a linear objective function subject to a set of linear inequality constraints. The optimal solution always occurs at one of the corner points (vertices) of the feasible region.",
+    "sections": [
+      {
+        "heading": "1. What is Linear Programming and its Formulation?",
+        "paragraphs": [
+          "Linear Programming is a mathematical technique used to achieve the best outcome—such as maximum profit or minimum cost—in a model whose requirements are represented by linear relationships. It requires defining an objective function, which must be linear in the decision variables, and a set of constraints, which must also be linear inequalities or equalities. The variables must typically be non-negative, i.e., $x_i \\ge 0$.",
+          "The process begins by translating a real-world problem (like resource allocation or production planning) into this mathematical format. If we have decision variables $x_1, x_2, \\dots, x_n$, the objective function $Z$ will look like $Z = c_1x_1 + c_2x_2 + \\dots + c_nx_n$, and the constraints will be of the form $a_{i1}x_1 + a_{i2}x_2 + \\dots + a_{in}x_n \\le b_i$ (or $\\ge$ or $=$)."
+        ],
+        "bullets": [
+          "Objective Function: Maximize or Minimize $Z$.",
+          "Constraints: Must be linear inequalities or equalities.",
+          "Non-negativity: $x_i \\ge 0$ for all variables."
+        ],
+        "table": {
+          "caption": "Types of LP Problems",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Maximization",
+              "Maximize $Z = \\sum c_i x_i$ subject to constraints.",
+              "Common in profit/revenue problems."
+            ],
+            [
+              "Minimization",
+              "Minimize $Z = \\sum c_i x_i$ subject to constraints.",
+              "Common in cost/resource usage problems."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Feasible Region and Corner Point Theorem",
+        "paragraphs": [
+          "The set of all points $(x_1, x_2, \\dots, x_n)$ that satisfy all the constraints simultaneously is called the Feasible Region. In two variables ($x$ and $y$), this region is a convex polygon (or unbounded convex set). Graphically, we test the inequality by substituting the origin $(0, 0)$; if it satisfies the inequality, the region includes the origin; otherwise, it does not. The boundaries of this region are defined by the equality forms of the constraints.",
+          "The Corner Point Theorem is the cornerstone of solving LP problems graphically. It states that if an optimal solution exists, it must occur at one of the vertices (corner points) of the feasible region. This drastically reduces the search space from infinite points within the region to a finite set of intersection points."
+        ],
+        "bullets": [
+          "Feasible Region: Intersection of all half-planes defined by constraints.",
+          "Vertices: Points where two or more boundary lines intersect within the feasible region.",
+          "Optimization: Test only the vertices in the objective function $Z$."
+        ],
+        "table": {
+          "caption": "Graphical Solution Steps Summary",
+          "headers": [
+            "Step",
+            "Action",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "1",
+              "Graph all constraints as equations.",
+              "Define boundary lines."
+            ],
+            [
+              "2",
+              "Determine the feasible region.",
+              "Identify the solution space."
+            ],
+            [
+              "3",
+              "Find all corner points.",
+              "Solve pairs of intersecting constraint equations."
+            ],
+            [
+              "4",
+              "Evaluate $Z$ at each corner point.",
+              "Determine the optimal solution (Max or Min)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Unboundedness and Infeasibility",
+        "paragraphs": [
+          "Not every LP problem has a unique, finite optimal solution. A problem is infeasible if the constraints contradict each other, meaning the feasible region is empty (no points satisfy all conditions). Conversely, a problem is unbounded if the feasible region extends infinitely in a direction that allows the objective function $Z$ to increase (for maximization) or decrease (for minimization) indefinitely. For example, if maximizing profit, and the feasible region extends infinitely in a profitable direction, the maximum profit is theoretically infinite.",
+          "When solving graphically, infeasibility is clear if the shaded regions do not overlap. Unboundedness is evident if the feasible region is open in the direction of optimization. In such cases, the standard corner point method needs careful interpretation; if the objective function increases indefinitely along an unbounded edge, there is no finite maximum."
+        ],
+        "bullets": [
+          "Infeasible: No solution exists; constraints conflict.",
+          "Unbounded: Objective function can increase/decrease infinitely within the feasible region.",
+          "Finite Solution: Optimal point is always a corner point if the region is bounded."
+        ]
+      },
+      {
+        "heading": "4. Comparison: LP vs. Other Optimization Methods",
+        "paragraphs": [
+          "It is crucial to distinguish LP from general optimization. LP is restricted because both the objective function and all constraints must be strictly linear. If any constraint involves $x^2$, $\\sqrt{x}$, or $|x|$, the problem becomes Non-Linear Programming (NLP), requiring different, often iterative, solution techniques. Furthermore, LP assumes linearity in resource usage, which is a strong modeling assumption.",
+          "The simplicity of the graphical method is limited to two variables ($x$ and $y$). For three or more variables, the Simplex Method (an algebraic technique) must be employed, although for CBSE Class 12, the graphical method suffices for two variables."
+        ],
+        "bullets": [
+          "LP requires linearity in both $Z$ and constraints.",
+          "Graphical method is limited to 2 variables.",
+          "Simplex Method is used for $n \\ge 3$ variables."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Objective Function Form",
+        "formula": "$Z = c_1x + c_2y$",
+        "variablesAndUnits": "$Z$: Objective value (e.g., Rupees); $c_1, c_2$: Coefficients (e.g., Profit/unit); $x, y$: Decision variables (units of product).",
+        "trapOrCondition": "Ensure the objective is strictly linear; non-linear terms invalidate LP."
+      },
+      {
+        "name": "Constraint Inequality Form",
+        "formula": "$a_1x + a_2y \\le b$",
+        "variablesAndUnits": "$a_1, a_2$: Resource usage coefficients; $b$: Total available resource (e.g., kg, hours).",
+        "trapOrCondition": "Mistaking $\\le$ for $\\ge$ or vice versa changes the feasible region entirely."
+      },
+      {
+        "name": "Corner Point Calculation",
+        "formula": "$x = \\frac{b_2 - b_1}{a_1 - a_2}$ (Solving simultaneous equations)",
+        "variablesAndUnits": "$a_i, b_i$: Constants from two intersecting constraint lines.",
+        "trapOrCondition": "Always check if the calculated intersection point satisfies ALL other constraints."
+      },
+      {
+        "name": "Non-Negativity Constraint",
+        "formula": "$x \\ge 0, y \\ge 0$",
+        "variablesAndUnits": "$x, y$: Decision variables.",
+        "trapOrCondition": "This restricts the feasible region to the first quadrant."
+      },
+      {
+        "name": "Feasible Region Definition",
+        "formula": "Feasible Region = $\\bigcap$ {Half-planes defined by constraints}",
+        "variablesAndUnits": "$\\bigcap$: Intersection operator.",
+        "trapOrCondition": "The feasible region must be convex."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Maximizing Profit Subject to Resource Limits",
+        "problem": "A company manufactures two products, X and Y. Product X requires 2 hours of labor and 1 kg of material, yielding a profit of $5 per unit. Product Y requires 1 hour of labor and 2 kg of material, yielding a profit of $4 per unit. If 10 hours of labor and 12 kg of material are available, maximize the total profit $Z$.",
+        "solutionSteps": [
+          "Formulate: Maximize $Z = 5x + 4y$ subject to $2x + y \\le 10$ (Labor), $x + 2y \\le 12$ (Material), $x, y \\ge 0$.",
+          "Find vertices: (0, 0), (5, 0), (0, 6), and the intersection of $2x+y=10$ and $x+2y=12$, which is (4, 6/2) = (4, 3).",
+          "Evaluate Z: $Z(0, 0)=0$; $Z(5, 0)=25$; $Z(0, 6)=24$; $Z(4, 3)=5(4)+4(3) = 20+12 = 32$.",
+          "The maximum profit is 32."
+        ],
+        "finalAnswer": "Maximum Profit $Z = 32$ (units of currency)"
+      }
+    ],
+    "rapidRevision": [
+      "Optimal solution always lies at a corner point of the bounded feasible region.",
+      "Infeasibility means no point satisfies all constraints simultaneously.",
+      "The graphical method is strictly limited to two decision variables ($x, y$).",
+      "Constraints must be linear inequalities or equalities.",
+      "Non-negativity ($x \\ge 0, y \\ge 0$) confines the solution to the first quadrant.",
+      "If the region is unbounded, the objective function may have no finite maximum/minimum."
+    ],
+    "mnemonics": [
+      "C-P-T: Corner Point Theorem is the key to finding the optimum.",
+      "L-L-L: Linear Objective, Linear Constraints, Linear Variables."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the graphical method for two variables, clearly illustrating the concept of the feasible region as an intersection of half-planes.",
+      "The concept of an unbounded feasible region leading to an unbounded objective function is a critical theoretical point.",
+      "Always check the intersection points against ALL original constraints, not just the two used to find them.",
+      "The problem formulation step (translating words to math) is often weighted heavily in CBSE exams."
+    ],
+    "faqs": [
+      {
+        "question": "Can I use the graphical method if I have three variables?",
+        "answer": "No, the standard graphical method is limited to two variables ($x$ and $y$). For three or more variables, the Simplex Method must be used, which is beyond the scope of the Class 12 curriculum."
+      },
+      {
+        "question": "What happens if the feasible region is empty?",
+        "answer": "The problem is called infeasible. This means the resource requirements specified by the constraints are contradictory, and no production plan can satisfy all limitations simultaneously."
+      },
+      {
+        "question": "Is it necessary to check the origin (0,0) for every LP problem?",
+        "answer": "It is not strictly necessary, but it is a quick check. If the origin satisfies all constraints, it is a corner point. If it violates any, it cannot be part of the feasible region."
+      },
+      {
+        "question": "What is the difference between a constraint and the objective function?",
+        "answer": "Constraints define the limits of possibility (what is possible given resources, e.g., $2x+y \\le 10$). The objective function defines what we want to achieve (e.g., Maximize $Z = 5x+4y$). One limits, the other optimizes."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-mathematics",
+    "id": "c12-mathematics-13-probability-class-12",
+    "slug": "probability-class-12",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 13,
+    "title": "Probability Class 12",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced"
+    ],
+    "ncertBookCode": "lemh2",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (lemh2)",
+        "readerHref": "/reader?book=lemh2&ch=7&title=Class%2012%20Mathematics%20%E2%80%94%20Probability%20Class%2012",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh207.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Mathematics Probability Class 12 concepts for CBSE, JEE Main, and Advanced. Essential formulas, theorems, and detailed study notes for high scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Probability theory extends from basic sample spaces to conditional probability and Bayes' Theorem, forming the backbone of statistical inference. Understanding independence and the multiplication rule is crucial for solving complex real-world probability problems.",
+    "sections": [
+      {
+        "heading": "1. Foundations: Sample Space, Events, and Basic Probability",
+        "paragraphs": [
+          "Probability is a quantitative measure of the likelihood that a specific event will occur within a defined sample space $S$. The sample space $S$ is the set of all possible outcomes of a random experiment, and an event $E$ is any subset of $S$. The classical definition of probability for equally likely outcomes is $P(E) = \\frac{\\text{Number of outcomes favorable to } E}{\\text{Total number of outcomes in } S}$. This forms the bedrock upon which all advanced probability concepts are built, ensuring a rigorous mathematical framework for uncertainty.",
+          "It is vital to remember that the probability of any event $E$ must satisfy $0 \\le P(E) \\le 1$. Furthermore, the sum of probabilities of all mutually exclusive and exhaustive events must equal one, i.e., $P(S) = 1$. Understanding the difference between mutually exclusive events (cannot happen simultaneously) and independent events (occurrence of one does not affect the other) is a frequent point of confusion in examinations."
+        ],
+        "bullets": [
+          "The sum of probabilities of all outcomes in $S$ is $P(S) = 1$.",
+          "For any event $E$, $P(E) = 0$ means the event is impossible, and $P(E) = 1$ means the event is certain."
+        ],
+        "table": {
+          "caption": "Set Operations and Probability Rules",
+          "headers": [
+            "Set Relation",
+            "Probability Rule",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "$E \\cup F$",
+              "$P(E \\cup F) = P(E) + P(F) - P(E \\cap F)$",
+              "General Addition Rule"
+            ],
+            [
+              "$E \\cap F$",
+              "$P(E \\cap F) = P(E) P(F)$ (if independent)",
+              "Multiplication Rule for Independent Events"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Conditional Probability and Independence",
+        "paragraphs": [
+          "Conditional probability, denoted $P(E|F)$, measures the probability of event $E$ occurring given that event $F$ has already occurred. Mathematically, this is defined as $P(E|F) = \\frac{P(E \\cap F)}{P(F)}$, provided $P(F) > 0$. This concept is central to updating beliefs based on new evidence, which is the core idea behind Bayes' Theorem. If events $E$ and $F$ are independent, then $P(E|F) = P(E)$, meaning the occurrence of $F$ provides no information about $E$.",
+          "The relationship between conditional probability and independence is definitive: $E$ and $F$ are independent if and only if $P(E \\cap F) = P(E)P(F)$. Students must not confuse the condition $P(E|F) = P(E)$ with the definition of independence; they are equivalent statements, but the calculation path differs."
+        ],
+        "bullets": [
+          "$P(E|F) = \\frac{P(E \\cap F)}{P(F)}$ is the definition of conditional probability.",
+          "Independence implies $P(E|F) = P(E)$."
+        ],
+        "table": {
+          "caption": "Comparison of Dependent vs. Independent Events",
+          "headers": [
+            "Condition",
+            "Relationship",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "Dependent",
+              "$P(E|F) \\neq P(E)$",
+              "New information changes probability"
+            ],
+            [
+              "Independent",
+              "$P(E|F) = P(E)$",
+              "New information is irrelevant to $E$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Bayes' Theorem: Updating Beliefs",
+        "paragraphs": [
+          "Bayes' Theorem provides a powerful mechanism to calculate the posterior probability $P(A_i|B)$—the probability of a hypothesis $A_i$ given observed evidence $B$—using prior probabilities $P(A_i)$ and likelihoods $P(B|A_i)$. The theorem states $P(A_i|B) = \\frac{P(B|A_i)P(A_i)}{P(B)}$, where $P(B)$ is the total probability of $B$, calculated by summing over all mutually exclusive hypotheses: $P(B) = \\sum_i P(B|A_i)P(A_i)$.",
+          "This theorem is indispensable in medical testing, quality control, and machine learning. A common trap is assuming the prior probability $P(A_i)$ is equal to the posterior probability $P(A_i|B)$; they are distinct unless the evidence $B$ is irrelevant to $A_i$."
+        ],
+        "bullets": [
+          "Bayes' Theorem allows calculation of $P(A_i|B)$ from $P(B|A_i)$ and $P(A_i)$.",
+          "The denominator $P(B)$ is the total probability, calculated using the Law of Total Probability."
+        ]
+      },
+      {
+        "heading": "4. Random Variables and Probability Distributions",
+        "paragraphs": [
+          "A random variable $X$ is a function that assigns a real number to each outcome in the sample space. Discrete random variables (like the number of heads in three coin tosses) are described by Probability Mass Functions (PMF), $P(X=x)$. Continuous random variables (like height or time) are described by Probability Density Functions (PDF), $f(x)$, where the probability of $X$ falling in an interval $[a, b]$ is $\\int_a^b f(x) dx$.",
+          "For any valid distribution, the sum of all probabilities for discrete variables must be one, $\\sum P(X=x) = 1$, and the total area under the curve for continuous variables must be one, $\\int_{-\\infty}^{\\infty} f(x) dx = 1$. Expectation $E[X] = \\sum x P(X=x)$ (discrete) or $E[X] = \\int x f(x) dx$ (continuous) represents the long-run average value."
+        ],
+        "bullets": [
+          "PMF applies to countable outcomes; PDF applies to uncountable outcomes.",
+          "The expected value $E[X]$ is the weighted average of all possible values."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "General Addition Rule",
+        "formula": "$P(E \\cup F) = P(E) + P(F) - P(E \\cap F)$",
+        "variablesAndUnits": "P(E), P(F), P(E ∩ F) are probabilities (dimensionless, unitless).",
+        "trapOrCondition": "Do not forget to subtract the intersection $P(E \\cap F)$ to avoid double-counting."
+      },
+      {
+        "name": "Conditional Probability Definition",
+        "formula": "$P(E|F) = \\frac{P(E \\cap F)}{P(F)}$",
+        "variablesAndUnits": "P(E|F) is the probability of E given F (dimensionless).",
+        "trapOrCondition": "Requires $P(F) > 0$. If $P(F)=0$, the conditional probability is undefined."
+      },
+      {
+        "name": "Bayes' Theorem",
+        "formula": "$P(A_i|B) = \\frac{P(B|A_i)P(A_i)}{\\sum_j P(B|A_j)P(A_j)}$",
+        "variablesAndUnits": "All terms are probabilities (dimensionless).",
+        "trapOrCondition": "The denominator is the Law of Total Probability, essential for normalization."
+      },
+      {
+        "name": "Multiplication Rule (General)",
+        "formula": "$P(E \\cap F) = P(F|E)P(E)$",
+        "variablesAndUnits": "P(E), P(F|E) are probabilities (dimensionless).",
+        "trapOrCondition": "This is the fundamental rule; independence simplifies it to $P(E)P(F)$."
+      },
+      {
+        "name": "Expected Value (Discrete)",
+        "formula": "$E[X] = \\sum x_i P(X=x_i)$",
+        "variablesAndUnits": "$x_i$ are values, $P(X=x_i)$ are probabilities (dimensionless). $E[X]$ is the expected value (dimension of $x_i$).",
+        "trapOrCondition": "Ensure the sum of $P(X=x_i)$ equals 1 before calculating $E[X]$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Medical Testing Scenario",
+        "problem": "In a city, 1% of the population has a rare disease D. A test for D is 99% accurate (true positive rate) and has a 5% false positive rate. If a randomly selected person tests positive, what is the probability they actually have the disease?",
+        "solutionSteps": [
+          "Define events: D (has disease), D' (no disease), T+ (tests positive). Given $P(D)=0.01$, $P(D')=0.99$. $P(T+|D)=0.99$, $P(T+|D')=0.05$.",
+          "Apply Bayes' Theorem: $P(D|T+) = \\frac{P(T+|D)P(D)}{P(T+|D)P(D) + P(T+|D')P(D')}$.",
+          "Calculate: $P(D|T+) = \\frac{(0.99)(0.01)}{(0.99)(0.01) + (0.05)(0.99)} = \\frac{0.0099}{0.0099 + 0.0495} = \\frac{0.0099}{0.0594}$.",
+          "Simplify: $P(D|T+) = 1/6 \\approx 0.1667$."
+        ],
+        "finalAnswer": "The probability of having the disease given a positive test is $1/6$ or approximately 16.67%."
+      },
+      {
+        "title": "Illustrative Example 2 — Dice Rolling and Independence",
+        "problem": "Two fair six-sided dice are rolled. Let $A$ be the event that the sum is 7, and $B$ be the event that the first die is 3. Find $P(A|B)$ and determine if $A$ and $B$ are independent.",
+        "solutionSteps": [
+          "Total outcomes: 36. Event $B$ (first die is 3): $\\{(3,1), (3,2), (3,3), (3,4), (3,5), (3,6)\\}$, so $P(B) = 6/36 = 1/6$.",
+          "Event $A \\cap B$ (sum is 7 AND first die is 3): $\\{(3,4)\\}$, so $P(A \\cap B) = 1/36$.",
+          "Calculate conditional probability: $P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{1/36}{1/6} = 6/36 = 1/6$.",
+          "Check independence: Since $P(A|B) = 1/6$ and $P(A) = 6/36 = 1/6$, the events are independent."
+        ],
+        "finalAnswer": "The conditional probability $P(A|B)$ is $1/6$, and the events $A$ and $B$ are independent."
+      }
+    ],
+    "rapidRevision": [
+      "Probability must always be between 0 and 1, inclusive.",
+      "Independence means $P(E|F) = P(E)$, not just $P(E \\cap F) = P(E)P(F)$ (they are equivalent).",
+      "Bayes' Theorem requires the Law of Total Probability for the denominator.",
+      "For discrete RVs, $E[X]$ is a weighted average; for continuous RVs, it's an integral.",
+      "Mutually exclusive events imply $P(E \\cap F) = 0$, not necessarily independence.",
+      "The sample space $S$ must contain all possible outcomes."
+    ],
+    "mnemonics": [
+      "B-T: Bayes' Theorem updates prior beliefs ($P(A_i)$) using evidence ($P(B|A_i)$) to get posterior ($P(A_i|B)$).",
+      "I-I: Independent events are 'Irrelevant' to each other; $P(E|F) = P(E)$."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between mutually exclusive and independent events; they are not interchangeable.",
+      "The concept of a random variable mapping outcomes to real numbers is introduced before specific distributions (Binomial, Poisson) are detailed.",
+      "The calculation of $P(E \\cup F)$ must always use the general addition rule, even if $E$ and $F$ are mutually exclusive (where $P(E \\cap F)=0$).",
+      "In problems involving multiple stages (e.g., drawing balls without replacement), the events are dependent, requiring conditional probability."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use Bayes' Theorem instead of simple conditional probability?",
+        "answer": "Use Bayes' Theorem when you know the likelihood of evidence given a hypothesis ($P(B|A)$) but need to find the probability of the hypothesis given the evidence ($P(A|B)$). It reverses the conditioning."
+      },
+      {
+        "question": "What is the difference between a PMF and a PDF?",
+        "answer": "A PMF gives the exact probability for a discrete value ($P(X=x)$). A PDF gives the relative likelihood over a continuous range, requiring integration ($\\int f(x) dx$) to find probability over an interval."
+      },
+      {
+        "question": "Can two events be mutually exclusive and independent simultaneously?",
+        "answer": "Only if one of the events has a probability of zero. If $P(E)>0$ and $P(F)>0$, mutual exclusivity ($P(E \\cap F)=0$) implies dependence, as $P(E)P(F) > 0$."
+      },
+      {
+        "question": "What is the primary role of the Law of Total Probability?",
+        "answer": "It is used to calculate the overall probability of an event $B$ when $B$ can occur through several mutually exclusive scenarios ($A_1, A_2, ...$). It forms the denominator in Bayes' Theorem."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]

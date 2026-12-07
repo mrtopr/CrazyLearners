@@ -1,0 +1,22 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#EC4899;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad2)"/>
+  <rect x="100" y="100" width="250" height="250" rx="10" fill="#FCD34D" opacity="0.15"/>
+  <rect x="450" y="100" width="250" height="250" rx="10" fill="#34D399" opacity="0.15"/>
+  <rect x="800" y="100" width="250" height="250" rx="10" fill="#60A5FA" opacity="0.15"/>
+  <text x="600" y="80" font-size="64" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Daily Routine</text>
+  <text x="600" y="380" font-size="48" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-family="Arial">6 Hours • Smart Scheduling • Subject Mix</text>
+  <circle cx="225" cy="225" r="60" fill="white" opacity="0.2"/>
+  <circle cx="575" cy="225" r="60" fill="white" opacity="0.2"/>
+  <circle cx="925" cy="225" r="60" fill="white" opacity="0.2"/>
+  <text x="225" y="235" font-size="36" text-anchor="middle" fill="white" font-family="Arial">⏰</text>
+  <text x="575" y="235" font-size="36" text-anchor="middle" fill="white" font-family="Arial">📚</text>
+  <text x="925" y="235" font-size="36" text-anchor="middle" fill="white" font-family="Arial">✅</text>
+  <rect x="250" y="480" width="700" height="90" rx="10" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <text x="600" y="530" font-size="24" text-anchor="middle" fill="white" font-family="Arial">Sample routines for JEE and NEET with breakdown</text>
+</svg>

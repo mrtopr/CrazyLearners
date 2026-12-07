@@ -1,0 +1,17 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad15" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0EA5E9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0284C7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad15)"/>
+  <circle cx="1000" cy="150" r="180" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="200" cy="500" r="150" fill="rgba(255,255,255,0.1)"/>
+  <text x="600" y="150" font-size="72" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">Master JEE & NEET</text>
+  <text x="600" y="250" font-size="40" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-family="Arial">Free Study Guides & Resources</text>
+  <rect x="200" y="320" width="800" height="220" rx="15" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+  <text x="600" y="380" font-size="24" text-anchor="middle" fill="white" font-family="Arial">📚 50+ Study Guides</text>
+  <text x="600" y="430" font-size="24" text-anchor="middle" fill="white" font-family="Arial">🎯 Expert Strategies & Roadmaps</text>
+  <text x="600" y="480" font-size="24" text-anchor="middle" fill="white" font-family="Arial">✨ 100% Free Content</text>
+</svg>

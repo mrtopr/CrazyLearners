@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  staticPageGenerationTimeout: 180,
+  experimental: {
+    cpus: 4,
+  },
 };
 
 export default nextConfig;

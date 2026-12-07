@@ -1,0 +1,39 @@
+name: Automated Daily Study Blog (OpenRouter Free)
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (07:30 AM IST)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  generate-blog:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate daily trending JEE/NEET study article
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: node crazy-learners-platform/scripts/generate-daily-blog.mjs
+        # If your repo root IS crazy-learners-platform, change working-directory or path accordingly
+
+      - name: Commit and push new article
+        run: |
+          git config --global user.name "CrazyLearners Bot"
+          git config --global user.email "bot@crazylearners.in"
+          git add crazy-learners-platform/db/generated-blogs.json
+          git diff --staged --quiet && echo "No changes to commit" && exit 0
+          git commit -m "chore(blog): publish daily trending study guide"
+          git push

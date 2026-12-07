@@ -1,0 +1,3308 @@
+[
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-1-electric-charges-and-fields",
+    "slug": "electric-charges-and-fields",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 1,
+    "title": "Electric Charges and Fields",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=1&title=Class%2012%20Physics%20%E2%80%94%20Electric%20Charges%20and%20Fields",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Electric Charges and Fields notes for CBSE, JEE, and NEET. Comprehensive theory, essential formulas, and solved examples for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Electric charge is quantized ($q = ne$) and exerts a force described by Coulomb's Law, while the electric field ($\\vec{E}$) quantifies the influence of a charge in space. Gauss's Law provides a powerful tool to simplify field calculations for highly symmetric charge distributions.",
+    "sections": [
+      {
+        "heading": "1. What is Electric Charge and Coulomb's Law?",
+        "paragraphs": [
+          "Electric charge is an intrinsic property of matter, analogous to mass, and it exists in discrete units, meaning it is quantized according to $q = ne$, where $n$ is an integer and $e$ is the elementary charge ($1.602 \\times 10^{-19}$ C). Like charges repel, and unlike charges attract. Coulomb's Law mathematically quantifies the electrostatic force between two point charges, stating that the force is directly proportional to the product of the charges and inversely proportional to the square of the distance separating them, provided the medium is a vacuum or air.",
+          "The magnitude of the electrostatic force $F$ between two charges $q_1$ and $q_2$ separated by a distance $r$ in a medium with permittivity $\\epsilon$ is given by $F = \\frac{1}{4\\pi\\epsilon} \\frac{q_1 q_2}{r^2}$. In a vacuum, $\\epsilon = \\epsilon_0 \\approx 8.854 \\times 10^{-12} \\text{ C}^2/(\\text{N}\\cdot\\text{m}^2)$. The force is a vector quantity, directed along the line joining the two charges, and its direction is determined by the signs of the charges."
+        ],
+        "bullets": [
+          "Charge is conserved: Total charge in an isolated system remains constant.",
+          "Force is central: The force vector acts along the line connecting the charges."
+        ],
+        "table": {
+          "caption": "Comparison of Force in Vacuum vs. Medium",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Vacuum",
+              "$F = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r^2}$",
+              "Standard reference for calculations."
+            ],
+            [
+              "Medium (Permittivity ε)",
+              "$F = \\frac{1}{4\\pi\\epsilon} \\frac{q_1 q_2}{r^2}$",
+              "$\\epsilon = \\epsilon_r \\epsilon_0$, where $\\epsilon_r$ is relative permittivity."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Defining the Electric Field ($\\vec{E}$)",
+        "paragraphs": [
+          "The electric field at any point in space is defined as the electric force experienced by a unit positive test charge placed at that point, $\\vec{E} = \\vec{F}/q_0$. The SI unit of the electric field is $\\text{N/C}$ or $\\text{V/m}$. The field is a vector quantity, indicating both magnitude and direction. For a point charge $Q$, the electric field at a distance $r$ is $\\vec{E} = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r^2} \\hat{r}$. This definition allows us to study the influence of charges without needing to calculate the force on every other charge simultaneously.",
+          "The electric field lines originate from positive charges and terminate on negative charges. They never intersect, because if they did, the electric field at the intersection point would have two different directions, which is physically impossible. The density of these lines indicates the strength of the field; closer lines mean a stronger field. The field lines are always perpendicular to the surface of a conductor, both inside and outside, which is a crucial property of electrostatics."
+        ],
+        "bullets": [
+          "Field direction: Away from positive, towards negative.",
+          "Field strength is proportional to $1/r^2$ for a point charge."
+        ],
+        "table": {
+          "caption": "Electric Field Properties",
+          "headers": [
+            "Property",
+            "Description",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Field Lines",
+              "Do not intersect.",
+              "Ensures unique field direction at every point."
+            ],
+            [
+              "Conductor Surface",
+              "$\\vec{E} = 0$ inside; $\\vec{E}$ is normal to the surface.",
+              "Electrostatic equilibrium condition."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Gauss's Law and its Applications",
+        "paragraphs": [
+          "Gauss's Law is a fundamental theorem relating the electric flux through a closed surface to the net electric charge enclosed within that surface. Mathematically, it states that the total electric flux $\\Phi_E$ through any closed surface (Gaussian surface) is proportional to the enclosed charge $Q_{enc}$: $\\Phi_E = \\oint \\vec{E} \\cdot d\\vec{A} = \\frac{Q_{enc}}{\\epsilon_0}$. This law is extremely powerful because it allows us to calculate electric fields for highly symmetric charge distributions (spheres, cylinders, infinite planes) without direct integration, provided we choose a Gaussian surface that simplifies the flux calculation.",
+          "The concept of electric flux $\\Phi_E$ measures the net number of electric field lines passing through a given surface. For a uniform field perpendicular to the surface, $\\Phi_E = E A$. The utility of Gauss's Law lies in its independence from the shape of the Gaussian surface, depending only on the enclosed charge. This is a major conceptual leap from Coulomb's Law, which requires integration for non-trivial geometries."
+        ],
+        "bullets": [
+          "Flux is $\\oint \\vec{E} \\cdot d\\vec{A}$.",
+          "Gauss's Law applies to ANY closed surface, not just simple ones."
+        ],
+        "table": {
+          "caption": "Gauss's Law Application Summary",
+          "headers": [
+            "Charge Distribution",
+            "Gaussian Surface Choice",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Point Charge",
+              "Sphere centered at charge",
+              "$E = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r^2}$ (Outside)"
+            ],
+            [
+              "Infinite Plane Sheet",
+              "Cylinder piercing the sheet",
+              "$E = \\frac{\\sigma}{2\\epsilon_0}$ (Independent of distance)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Electric Potential and Potential Energy",
+        "paragraphs": [
+          "Electric potential ($V$) at a point is defined as the work done by an external force in bringing a unit positive test charge from infinity to that point, $V = W/q_0$. Its SI unit is the Volt ($\\text{V}$), where $1 \\text{ V} = 1 \\text{ J/C}$. Potential energy ($U$) is the work done to assemble a system of charges. For two charges $q_1$ and $q_2$ separated by $r$, $U = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r}$. The relationship between $\\vec{E}$ and $V$ is $\\vec{E} = -\\nabla V$, meaning the electric field points in the direction of the steepest decrease in potential. Potential is a scalar quantity, unlike the field.",
+          "The potential due to a point charge $Q$ at distance $r$ is $V = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r}$. For a system of discrete charges, the total potential is the algebraic sum of the potentials due to individual charges. This scalar nature simplifies calculations significantly compared to vector addition of fields."
+        ],
+        "bullets": [
+          "Potential is scalar; Field is vector.",
+          "Work done $W = q\\Delta V$."
+        ],
+        "table": {
+          "caption": "Potential vs. Field Relationship",
+          "headers": [
+            "Quantity",
+            "Nature",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "Electric Field ($\\vec{E}$)",
+              "Vector",
+              "$\\vec{E} = -\\nabla V$"
+            ],
+            [
+              "Potential ($V$)",
+              "Scalar",
+              "$V = -\\int \\vec{E} \\cdot d\\vec{l}$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Coulomb's Law (Force)",
+        "formula": "$F = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r^2}$",
+        "variablesAndUnits": "$F$: Force (N); $q_1, q_2$: Charge (C); $r$: Distance (m); $\\epsilon_0$: Permittivity of free space ($8.854 \\times 10^{-12} \\text{ C}^2/(\\text{N}\\cdot\\text{m}^2)$)",
+        "trapOrCondition": "Force is repulsive for like charges and attractive for unlike charges; vector nature must be considered."
+      },
+      {
+        "name": "Electric Field of a Point Charge",
+        "formula": "$E = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r^2}$",
+        "variablesAndUnits": "$E$: Electric Field ($\\text{N/C}$); $Q$: Source Charge (C); $r$: Distance (m)",
+        "trapOrCondition": "Direction must be specified: radially outward for $Q>0$, radially inward for $Q<0$."
+      },
+      {
+        "name": "Electric Potential of a Point Charge",
+        "formula": "$V = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r}$",
+        "variablesAndUnits": "$V$: Potential (V); $Q$: Source Charge (C); $r$: Distance (m)",
+        "trapOrCondition": "Potential is defined relative to infinity ($V(\\infty) = 0$)."
+      },
+      {
+        "name": "Potential Energy of Two Charges",
+        "formula": "$U = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r}$",
+        "variablesAndUnits": "$U$: Potential Energy (J); $q_1, q_2$: Charges (C); $r$: Distance (m)",
+        "trapOrCondition": "Potential energy is positive for like charges and negative for unlike charges."
+      },
+      {
+        "name": "Relationship between E and V",
+        "formula": "$E = -\\frac{dV}{dr}$",
+        "variablesAndUnits": "$E$: Electric Field ($\\text{N/C}$); $V$: Potential (V); $r$: Distance (m)",
+        "trapOrCondition": "The negative sign indicates that the electric field points in the direction of decreasing potential."
+      },
+      {
+        "name": "Gauss's Law",
+        "formula": "$\\oint \\vec{E} \\cdot d\\vec{A} = \\frac{Q_{enc}}{\\epsilon_0}$",
+        "variablesAndUnits": "$\\Phi_E$: Electric Flux ($\\text{N}\\cdot\\text{m}^2/\\text{C}$); $Q_{enc}$: Enclosed Charge (C); $\\epsilon_0$: Permittivity",
+        "trapOrCondition": "The flux depends only on the net charge inside the closed surface, not the surface shape."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Force between two charges",
+        "problem": "Two point charges, $q_1 = +3 \\mu\\text{C}$ and $q_2 = -2 \\mu\\text{C}$, are separated by a distance of $0.5 \\text{ m}$ in air. Calculate the electrostatic force between them.",
+        "solutionSteps": [
+          "Identify values: $q_1 = 3 \\times 10^{-6} \\text{ C}$, $q_2 = -2 \\times 10^{-6} \\text{ C}$, $r = 0.5 \\text{ m}$. Use Coulomb's Law with $\\epsilon_0$.",
+          "Calculate the magnitude: $F = \\frac{1}{4\\pi\\epsilon_0} \\frac{|q_1 q_2|}{r^2} = (9 \\times 10^9) \\frac{(3 \\times 10^{-6})(2 \\times 10^{-6})}{(0.5)^2}$.",
+          "Determine direction: Since charges are unlike, the force is attractive."
+        ],
+        "finalAnswer": "The magnitude of the force is $108 \\times 10^{-6} \\text{ N}$ (Attractive)"
+      },
+      {
+        "title": "Example 2 — Field due to a charged sphere",
+        "problem": "A uniformly charged sphere of radius $R$ and total charge $Q$ is considered. What is the electric field at a distance $r > R$ from the center?",
+        "solutionSteps": [
+          "Apply Gauss's Law using a spherical Gaussian surface of radius $r > R$.",
+          "The enclosed charge $Q_{enc}$ is the total charge $Q$. The flux is $\\Phi_E = E(r) (4\\pi r^2)$.",
+          "Equating flux: $E(r) (4\\pi r^2) = \\frac{Q}{\\epsilon_0}$, leading to $E(r) = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r^2}$."
+        ],
+        "finalAnswer": "The electric field outside the sphere is $E = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{r^2}$ (identical to a point charge)."
+      }
+    ],
+    "rapidRevision": [
+      "Quantization of charge: $q = ne$.",
+      "Electric field $\\vec{E}$ is a vector; Potential $V$ is a scalar.",
+      "Gauss's Law simplifies fields for high symmetry (spheres, planes).",
+      "Electric field lines originate from positive charges.",
+      "Work done $W = q\\Delta V$.",
+      "For an infinite plane, $E = \\sigma / (2\\epsilon_0)$, independent of distance."
+    ],
+    "mnemonics": [
+      "E-Field: Force per unit charge ($\\vec{F}/q_0$).",
+      "Potential: Work per unit charge ($W/q_0$)."
+    ],
+    "ncertHighlights": [
+      "The electric field inside a uniformly charged solid sphere ($r < R$) is $E = \\frac{1}{4\\pi\\epsilon_0} \\frac{Qr}{R^3}$, not $\\frac{Q}{r^2}$.",
+      "Electric field lines are perpendicular to the surface of a conductor in electrostatic equilibrium.",
+      "The potential at the center of a uniformly charged sphere is non-zero, $V_{center} = \\frac{1}{4\\pi\\epsilon_0} \\frac{Q}{R}$.",
+      "The relationship $\\vec{E} = -\\nabla V$ is key to linking the vector field to the scalar potential."
+    ],
+    "faqs": [
+      {
+        "question": "Can electric field lines intersect?",
+        "answer": "No, electric field lines can never intersect because that would imply two different directions for the net electric field at the point of intersection, which violates physical laws."
+      },
+      {
+        "question": "What is the SI unit for electric flux?",
+        "answer": "The SI unit for electric flux is $\\text{N}\\cdot\\text{m}^2/\\text{C}$. This unit is derived directly from the definition of flux, $\\Phi_E = \\int \\vec{E} \\cdot d\\vec{A}$."
+      },
+      {
+        "question": "How does Gauss's Law differ from Coulomb's Law?",
+        "answer": "Coulomb's Law calculates force between two specific charges, requiring integration for complex shapes. Gauss's Law relates flux through a closed surface to the net enclosed charge, simplifying calculations for highly symmetric distributions."
+      },
+      {
+        "question": "Is electric potential a vector or scalar quantity?",
+        "answer": "Electric potential ($V$) is a scalar quantity, representing potential energy per unit charge. In contrast, the electric field ($\\vec{E}$) is a vector quantity, possessing both magnitude and direction."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-2-electrostatic-potential-and-capacitance",
+    "slug": "electrostatic-potential-and-capacitance",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 2,
+    "title": "Electrostatic Potential and Capacitance",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=2&title=Class%2012%20Physics%20%E2%80%94%20Electrostatic%20Potential%20and%20Capacitance",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Electrostatic Potential and Capacitance: Detailed NCERT notes, essential formulas, JEE/NEET preparation, and rapid revision guides.",
+    "readTime": "11 min",
+    "keyTakeaway": "Electrostatic potential is scalar, defined as work done per unit charge, while capacitance measures a capacitor's ability to store charge. Understanding potential difference and energy storage ($U = \\frac{1}{2}CV^2$) is crucial for both CBSE and advanced JEE problems.",
+    "sections": [
+      {
+        "heading": "1. What is Electrostatic Potential and Potential Difference?",
+        "paragraphs": [
+          "Electrostatic potential ($V$) at a point in an electric field is defined as the work done by an external force in bringing a unit positive test charge from infinity to that point, without acceleration. Since work is path-independent in a conservative field, the potential difference ($\\Delta V$) between two points A and B is simply the work done ($W_{AB}$) divided by the charge ($q$): $\\Delta V = V_B - V_A = \\frac{W_{AB}}{q}$. This concept is fundamental because it allows us to treat electric fields using scalar quantities, simplifying calculations significantly compared to vector fields.",
+          "For a system of discrete point charges, the total potential at any point is the algebraic sum of the potentials due to each individual charge. The potential due to a single charge $q$ at a distance $r$ is $V = \\frac{1}{4\\pi\\epsilon_0} \\frac{q}{r}$. This scalar nature contrasts sharply with the electric field $\\vec{E}$, which is a vector quantity. Remember that potential is always measured in Volts (V), which is equivalent to Joules per Coulomb ($J/C$).",
+          "The relationship between the electric field and potential is given by $\\vec{E} = -\\nabla V$, meaning the electric field points in the direction of the steepest decrease in potential. This gradient relationship is vital for solving problems involving potential energy surfaces."
+        ],
+        "bullets": [
+          "Potential is a scalar quantity, unlike the electric field $\\vec{E}$.",
+          "Potential at infinity is conventionally taken as zero ($V(\\infty) = 0$).",
+          "Potential energy $U = qV$."
+        ],
+        "table": {
+          "caption": "Comparison of Electric Field and Electrostatic Potential",
+          "headers": [
+            "Quantity",
+            "Nature",
+            "Formula Dependence",
+            "SI Unit"
+          ],
+          "rows": [
+            [
+              "Electric Field ($\\vec{E}$)",
+              "Vector",
+              "Force/Charge",
+              "N/C or V/m"
+            ],
+            [
+              "Potential ($V$)",
+              "Scalar",
+              "Work/Charge",
+              "Volt (V)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How is Potential Energy Related to Electric Field?",
+        "paragraphs": [
+          "The potential energy ($U$) stored in a charge $q$ placed at a point with potential $V$ is $U = qV$. When charges interact, the potential energy of a system of charges is determined by the configuration. For two point charges $q_1$ and $q_2$ separated by distance $r$, the potential energy is $U = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r}$. This potential energy is the work required to assemble the charge configuration from infinity.",
+          "In electrostatics, the force $\\vec{F}$ on a charge $q$ in an electric field $\\vec{E}$ is $\\vec{F} = q\\vec{E}$. Since $\\vec{E} = -\\nabla V$, the force can also be expressed as $\\vec{F} = -q\\nabla V$. This confirms that the electric force is conservative, meaning the work done in moving a charge depends only on the initial and final positions, not the path taken.",
+          "For a system of multiple charges, the total potential energy is the sum of the potential energies of every unique pair of charges, ensuring no double counting occurs in the summation."
+        ],
+        "bullets": [
+          "Potential energy is path-independent, just like potential itself.",
+          "The force is derived from the potential gradient: $\\vec{F} = -q\\nabla V$.",
+          "For $N$ charges, $U = \\sum_{i<j} \\frac{1}{4\\pi\\epsilon_0} \\frac{q_i q_j}{r_{ij}}$."
+        ],
+        "table": {
+          "caption": "Energy and Potential Relationships",
+          "headers": [
+            "Quantity",
+            "Relation",
+            "Sign Convention"
+          ],
+          "rows": [
+            [
+              "Potential Energy",
+              "$U=qV$",
+              "Positive if $q$ and $V$ have same sign"
+            ],
+            [
+              "Work Done",
+              "$W = q\\Delta V$",
+              "Positive if $q$ moves towards higher potential"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What is Capacitance and How is it Calculated?",
+        "paragraphs": [
+          "Capacitance ($C$) is a measure of a capacitor's ability to store electric charge ($Q$) at a given potential difference ($V$) across its plates. Mathematically, $C$ is defined as the ratio $C = \\frac{Q}{V}$. The SI unit of capacitance is the Farad (F), where $1 \\text{ F} = 1 \\text{ C/V}$. For a parallel plate capacitor with plate area $A$ and separation $d$ in a dielectric medium of relative permittivity $\\epsilon_r$, the capacitance is $C = \\frac{\\epsilon_r\\epsilon_0 A}{d}$.",
+          "When capacitors are connected in series or parallel, their equivalent capacitance ($C_{eq}$) must be calculated using specific rules. In parallel connection, $C_{eq} = C_1 + C_2 + \\dots$, as the potential difference across each is the same. In series connection, $\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\dots$. These rules ensure charge conservation (series) and potential conservation (parallel).",
+          "The energy stored in a capacitor can be expressed in three equivalent forms: $U = \\frac{1}{2}QV$, $U = \\frac{1}{2}CV^2$, or $U = \\frac{Q^2}{2C}$. Using these forms allows solving problems even if only two of $Q, V, C$ are known."
+        ],
+        "bullets": [
+          "Capacitance depends on geometry ($A, d$) and dielectric ($\\epsilon_r$).",
+          "Series: $\\frac{1}{C_{eq}} = \\sum \\frac{1}{C_i}$.",
+          "Parallel: $C_{eq} = \\sum C_i$.",
+          "Energy stored $U = \\frac{1}{2}CV^2$ (most common form)."
+        ],
+        "table": {
+          "caption": "Capacitor Combination Rules",
+          "headers": [
+            "Connection Type",
+            "Equivalent Capacitance ($C_{eq}$)",
+            "Key Conservation Principle"
+          ],
+          "rows": [
+            [
+              "Parallel",
+              "$C_{eq} = C_1 + C_2$",
+              "Potential ($V$) is constant"
+            ],
+            [
+              "Series",
+              "$\\frac{1}{C_{eq}} = \\frac{1}{C_1} + \\frac{1}{C_2}$",
+              "Charge ($Q$) is constant"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How does a Dielectric Affect Capacitance?",
+        "paragraphs": [
+          "A dielectric material is an electrical insulator that can be polarized when placed in an external electric field. When a dielectric of relative permittivity $\\epsilon_r$ is inserted between the plates of a capacitor, it reduces the net electric field ($\\vec{E}$) inside the capacitor by a factor of $\\epsilon_r$. This reduction in field leads to a decrease in the potential difference ($V$) across the plates for a fixed charge $Q$. Consequently, the capacitance increases by the factor $\\epsilon_r$: $C_{dielectric} = \\epsilon_r C_{vacuum}$.",
+          "Crucially, if the capacitor is charged and then disconnected from the battery before the dielectric is inserted, the charge $Q$ remains constant. In this case, $V_{new} = V_{old} / \\epsilon_r$, and the stored energy decreases to $U_{new} = U_{old} / \\epsilon_r$. If the capacitor remains connected to the battery, the potential $V$ is constant, and the stored energy increases to $U_{new} = \\epsilon_r U_{old}$.",
+          "This distinction (charge constant vs. voltage constant) is a frequent NTA trap. Always check if the connection to the battery is maintained when the dielectric is introduced."
+        ],
+        "bullets": [
+          "Dielectric increases capacitance: $C' = \\epsilon_r C$.",
+          "If $Q$ is constant (disconnected): $V' = V / \\epsilon_r$.",
+          "If $V$ is constant (connected): $U' = \\epsilon_r U$.",
+          "$\\epsilon_0 \\approx 8.85 \\times 10^{-12} \\text{ F/m}$ (Permittivity of free space)."
+        ],
+        "table": {
+          "caption": "Dielectric Effect Summary",
+          "headers": [
+            "Condition",
+            "Constant Quantity",
+            "Change in Capacitance",
+            "Change in Energy"
+          ],
+          "rows": [
+            [
+              "Disconnected",
+              "$Q$",
+              "$C' = \\epsilon_r C$",
+              "$U' = U / \\epsilon_r$"
+            ],
+            [
+              "Connected",
+              "$V$",
+              "$C' = \\epsilon_r C$",
+              "$U' = \\epsilon_r U$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Potential due to Point Charge",
+        "formula": "$V = \\frac{1}{4\\pi\\epsilon_0} \\frac{q}{r}$",
+        "variablesAndUnits": "$V$: Potential (V); $q$: Charge (C); $r$: Distance (m); $\\epsilon_0$: Permittivity of free space ($8.85 \\times 10^{-12} \\text{ F/m}$)",
+        "trapOrCondition": "Potential is a scalar; sign depends only on the sign of $q$."
+      },
+      {
+        "name": "Potential Energy of Two Charges",
+        "formula": "$U = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r}$",
+        "variablesAndUnits": "$U$: Potential Energy (J); $q_1, q_2$: Charges (C); $r$: Separation (m)",
+        "trapOrCondition": "The formula is symmetric; $U_{12} = U_{21}$."
+      },
+      {
+        "name": "Capacitance Definition",
+        "formula": "$C = \\frac{Q}{V}$",
+        "variablesAndUnits": "$C$: Capacitance (F); $Q$: Charge (C); $V$: Potential Difference (V)",
+        "trapOrCondition": "Units must be SI (Farad), not C/V."
+      },
+      {
+        "name": "Capacitor Energy Storage",
+        "formula": "$U = \\frac{1}{2}CV^2 = \\frac{1}{2}QV = \\frac{Q^2}{2C}$",
+        "variablesAndUnits": "$U$: Energy (J); $C$: Capacitance (F); $V$: Voltage (V); $Q$: Charge (C)",
+        "trapOrCondition": "Use the form that requires the fewest unknown variables for the specific problem."
+      },
+      {
+        "name": "Parallel Plate Capacitance",
+        "formula": "$C = \\frac{\\epsilon_r\\epsilon_0 A}{d}$",
+        "variablesAndUnits": "$A$: Area ($\\text{m}^2$); $d$: Separation (m); $\\epsilon_r$: Relative permittivity (unitless)",
+        "trapOrCondition": "Remember to include the dielectric factor $\\epsilon_r$ if present."
+      },
+      {
+        "name": "Series/Parallel Combination",
+        "formula": "Parallel: $C_{eq} = \\sum C_i$; Series: $\\frac{1}{C_{eq}} = \\sum \\frac{1}{C_i}$",
+        "variablesAndUnits": "$C_{eq}, C_i$: Capacitances (F)",
+        "trapOrCondition": "Series combination always results in $C_{eq}$ smaller than the smallest individual $C$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Potential from Multiple Charges",
+        "problem": "Two point charges, $q_1 = +2 \\mu\\text{C}$ and $q_2 = -3 \\mu\\text{C}$, are separated by a distance of $0.5 \\text{ m}$. Calculate the electric potential at the midpoint between the two charges.",
+        "solutionSteps": [
+          "Step 1: Determine the distance $r$ from each charge to the midpoint: $r = 0.5/2 = 0.25 \\text{ m}$.",
+          "Step 2: Calculate the potential due to $q_1$: $V_1 = \\frac{1}{4\\pi\\epsilon_0} \\frac{2 \\times 10^{-6}}{0.25}$.",
+          "Step 3: Calculate the potential due to $q_2$: $V_2 = \\frac{1}{4\\pi\\epsilon_0} \\frac{-3 \\times 10^{-6}}{0.25}$.",
+          "Step 4: Total potential $V_{total} = V_1 + V_2 = \\frac{1}{4\\pi\\epsilon_0} \\frac{(2 - 3) \\times 10^{-6}}{0.25}$."
+        ],
+        "finalAnswer": "The potential at the midpoint is $-8.0 \\text{ V}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Dielectric Effect on Energy",
+        "problem": "A capacitor with capacitance $C$ is charged to a voltage $V$ and then disconnected from the battery. If a dielectric of $\\epsilon_r = 4$ is inserted, what is the new stored energy?",
+        "solutionSteps": [
+          "Step 1: Since the capacitor is disconnected, the charge $Q = CV$ remains constant.",
+          "Step 2: The new capacitance is $C' = 4C$.",
+          "Step 3: Use the energy formula $U = Q^2 / 2C$. Substitute $Q=CV$ and $C'=4C$ into the new energy expression $U' = Q^2 / 2C'$.",
+          "Step 4: $U' = (CV)^2 / (2 \\cdot 4C) = \\frac{C^2V^2}{8C} = \\frac{1}{4} \\left( \\frac{1}{2}CV^2 \\right) = U/4$."
+        ],
+        "finalAnswer": "The new stored energy is $U/4$"
+      }
+    ],
+    "rapidRevision": [
+      "Potential is scalar; Electric Field is vector.",
+      "Work done $W = q\\Delta V$.",
+      "Capacitance $C = Q/V$ (Unit: Farad).",
+      "Dielectric insertion increases $C$ by $\\epsilon_r$.",
+      "If disconnected, $Q$ is constant; if connected, $V$ is constant.",
+      "Energy forms: $U = \\frac{1}{2}CV^2 = \\frac{1}{2}QV = \\frac{Q^2}{2C}$."
+    ],
+    "mnemonics": [
+      "P-S: Potential is Scalar, Field is Vector.",
+      "C-S-P: Capacitance is $\\text{Charge/Voltage}$, Series $\\text{Reciprocal Sum}$, Parallel $\\text{Direct Sum}$."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between $Q$ constant (disconnected) vs. $V$ constant (connected) when inserting a dielectric.",
+      "The definition of potential $V = W/q$ must be linked to the path independence of work in conservative fields.",
+      "The relationship $\\vec{E} = -\\nabla V$ is a key conceptual link between the two primary concepts.",
+      "For parallel plates, the vacuum capacitance is $C_0 = \\epsilon_0 A/d$."
+    ],
+    "faqs": [
+      {
+        "question": "Is electric potential a vector or scalar quantity?",
+        "answer": "Electrostatic potential ($V$) is strictly a scalar quantity, meaning it has only magnitude and no direction. In contrast, the electric field ($\\vec{E}$) is a vector quantity."
+      },
+      {
+        "question": "What is the SI unit for capacitance and what does a Farad represent?",
+        "answer": "The SI unit for capacitance is the Farad (F). One Farad represents the capacitance between two plates when one Coulomb of charge is stored across a potential difference of one Volt ($1 \\text{ F} = 1 \\text{ C/V}$)."
+      },
+      {
+        "question": "When calculating potential due to multiple charges, do I add or subtract?",
+        "answer": "You must always use the algebraic sum. If a charge is positive, its potential contribution is positive; if it is negative, its contribution is negative. The sign of the charge dictates the sign of the potential contribution."
+      },
+      {
+        "question": "What happens to the stored energy when a capacitor is charged and then a dielectric is inserted?",
+        "answer": "If the capacitor is disconnected from the battery, the charge $Q$ is fixed, and the energy decreases by a factor of $\\epsilon_r$. If it remains connected, the voltage $V$ is fixed, and the energy increases by a factor of $\\epsilon_r$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-3-current-electricity",
+    "slug": "current-electricity",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 3,
+    "title": "Current Electricity",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=3&title=Class%2012%20Physics%20%E2%80%94%20Current%20Electricity",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Current Electricity: NCERT, CBSE, JEE, NEET notes covering Ohm's Law, Kirchhoff's Laws, and Wheatstone Bridge for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Current electricity fundamentally links macroscopic circuit behavior (voltage, current) to microscopic material properties (resistivity, drift velocity). Kirchhoff's Laws provide the essential framework for analyzing complex, non-series/parallel circuits.",
+    "sections": [
+      {
+        "heading": "1. Drift Velocity and Ohm's Law Derivation",
+        "paragraphs": [
+          "The flow of charge carriers (electrons) in a conductor is not instantaneous but occurs due to a constant external electric field, leading to a drift velocity. This microscopic concept is directly linked to the macroscopic Ohm's Law, $V = IR$. The drift velocity $v_d$ is given by $v_d = \\frac{eE\\tau}{m}$, where $\\tau$ is the relaxation time. This relationship establishes the linear proportionality between current density $J$ and electric field $E$, $J = n e v_d = \\frac{n e^2 \\tau}{m} E$, which defines the conductivity $\\sigma = \\frac{ne^2\\tau}{m}$.",
+          "Resistivity $\\rho$ is the inverse of conductivity, $\\rho = 1/\\sigma$. For a conductor of length $L$ and area $A$, the resistance is $R = \\rho L/A$. Understanding the derivation from drift velocity is crucial for JEE Advanced, as it moves beyond simple empirical application of Ohm's Law to fundamental solid-state physics principles."
+        ],
+        "bullets": [
+          "Ohm's Law holds for ohmic conductors where $V \\propto I$.",
+          "Resistance depends on geometry ($L, A$) and material ($\\rho$), not on the magnitude of the applied voltage.",
+          "Temperature dependence of $\\rho$ is critical for semiconductor/metal behavior."
+        ],
+        "table": {
+          "caption": "Comparison of Circuit Elements",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Resistor (Ohmic)",
+              "V = IR (Constant R)",
+              "Linear I-V graph, $\\rho$ is constant"
+            ],
+            [
+              "Diode (Non-Ohmic)",
+              "I-V curve is exponential (Shockley Eq.)",
+              "Requires knowledge of forward/reverse bias"
+            ],
+            [
+              "Kirchhoff's Loop",
+              "Sum of $\\Delta V$ around a closed loop is zero",
+              "Essential for complex circuit analysis"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Kirchhoff's Laws: The Foundation of Circuit Analysis",
+        "paragraphs": [
+          "Kirchhoff's Junction Rule (KJR) states that the algebraic sum of currents entering a junction must be zero, based on the conservation of charge. Kirchhoff's Loop Rule (KLR) states that the algebraic sum of potential differences (voltages) around any closed loop in a network must be zero, based on the conservation of energy. These two laws allow us to solve for unknown currents and voltages in complex networks that cannot be simplified by simple series/parallel combinations. Applying these laws requires careful sign convention for current direction and voltage drops across resistors."
+        ],
+        "bullets": [
+          "KJR: $\\sum I_{in} = \\sum I_{out}$ at any node.",
+          "KLR: $\\sum V_{drops}$ around any closed loop = 0.",
+          "These laws are universally applicable to all passive and active components (batteries, resistors, etc.)."
+        ],
+        "table": {
+          "caption": "Kirchhoff's Laws Summary",
+          "headers": [
+            "Law",
+            "Principle Basis",
+            "Application Focus"
+          ],
+          "rows": [
+            [
+              "Junction Rule",
+              "Charge Conservation",
+              "Node analysis"
+            ],
+            [
+              "Loop Rule",
+              "Energy Conservation",
+              "Mesh analysis"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Measuring Instruments and Potentiometer",
+        "paragraphs": [
+          "A voltmeter measures potential difference (voltage) in parallel, while an ammeter measures current in series. Ideal instruments have infinite resistance (voltmeter) and zero resistance (ammeter). The potentiometer is a device used to compare EMFs or measure internal resistance without drawing current, thereby avoiding measurement errors associated with internal resistance. The balancing length $l$ is directly proportional to the EMF, $l \\propto E$, provided the current in the primary circuit is constant. This null method is superior to direct measurement for high-precision work."
+        ],
+        "bullets": [
+          "Voltmeter: High internal resistance ($R_v \\to \\infty$).",
+          "Ammeter: Low internal resistance ($R_a \\to 0$).",
+          "Potentiometer works on the principle of null deflection, ensuring zero current draw from the source."
+        ],
+        "table": {
+          "caption": "Instrument Characteristics",
+          "headers": [
+            "Instrument",
+            "Connection",
+            "Ideal Resistance",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Voltmeter",
+              "Parallel",
+              "Infinite",
+              "Measure Potential"
+            ],
+            [
+              "Ammeter",
+              "Series",
+              "Zero",
+              "Measure Current"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Wheatstone Bridge and Meter Bridge",
+        "paragraphs": [
+          "The Wheatstone Bridge is a circuit used to determine an unknown resistance by balancing the ratio of resistances in its four arms. The balance condition is $\\frac{R_1}{R_2} = \\frac{R_3}{R_4}$. The Meter Bridge is a practical application where the length $l$ of the wire balances the ratio, $R_x/R = l/L$, where $L$ is the total length. This method is highly accurate for low resistance measurements. For high resistances, a slide-wire bridge or a Kelvin double bridge is employed to eliminate contact resistance errors."
+        ],
+        "bullets": [
+          "Balance condition: $\\frac{R_1}{R_2} = \\frac{R_3}{R_4}$.",
+          "Meter Bridge relation: $R_x = R \\left( \\frac{l}{L-l} \\right)$.",
+          "Kelvin bridge is used to measure resistance accurately by eliminating current leakage errors."
+        ],
+        "table": {
+          "caption": "Bridge Circuit Comparison",
+          "headers": [
+            "Bridge Type",
+            "Measurement Principle",
+            "Best Use Case",
+            "Key Feature"
+          ],
+          "rows": [
+            [
+              "Wheatstone",
+              "Ratio Balancing",
+              "Unknown Resistance",
+              "Simple 4-arm setup"
+            ],
+            [
+              "Meter",
+              "Length Ratio",
+              "Low Resistance",
+              "Uses uniform wire scale"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ohm's Law",
+        "formula": "$V = IR$",
+        "variablesAndUnits": "V: Voltage (Volt, V); I: Current (Ampere, A); R: Resistance (Ohm, $\\Omega$)",
+        "trapOrCondition": "Applies only to ohmic materials; non-ohmic devices (diodes) require non-linear models."
+      },
+      {
+        "name": "Resistance in Series/Parallel",
+        "formula": "$R_{eq} = R_1 + R_2 + \\dots$ (Series); $R_{eq} = \\frac{1}{\\frac{1}{R_1} + \\frac{1}{R_2} + \\dots}$ (Parallel)",
+        "variablesAndUnits": "R: Resistance (Ohm, $\\Omega$)",
+        "trapOrCondition": "For two resistors, parallel $R_{eq} = \\frac{R_1 R_2}{R_1 + R_2}$."
+      },
+      {
+        "name": "Drift Velocity Relation",
+        "formula": "$v_d = \\frac{eE\\tau}{m}$",
+        "variablesAndUnits": "e: Elementary charge ($1.6 \\times 10^{-19}$ C); E: Electric Field (V/m); $\\tau$: Relaxation Time (s); m: Mass of electron (kg)",
+        "trapOrCondition": "This is a microscopic derivation; macroscopic Ohm's Law is the result."
+      },
+      {
+        "name": "Wheatstone Bridge Balance",
+        "formula": "$\\frac{R_1}{R_2} = \\frac{R_3}{R_4}$",
+        "variablesAndUnits": "R1, R2, R3, R4: Resistances (Ohm, $\\Omega$)",
+        "trapOrCondition": "The bridge must be perfectly balanced for the ratio equality to hold."
+      },
+      {
+        "name": "Meter Bridge Relation",
+        "formula": "$R_x = R \\left( \\frac{l}{L-l} \\right)$",
+        "variablesAndUnits": "Rx: Unknown Resistance ($\\Omega$); R: Known Resistance ($\\Omega$); l: Balancing Length (m); L: Total Length (m)",
+        "trapOrCondition": "Ensure $L$ is the total length of the bridge wire, not just the active segment."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Series/Parallel Combination",
+        "problem": "Three resistors, $R_1=2\\Omega$, $R_2=3\\Omega$, and $R_3=6\\Omega$, are connected in a circuit where $R_1$ is in series with the parallel combination of $R_2$ and $R_3$. If the total voltage applied is $12\\text{ V}$, find the total current drawn from the source.",
+        "solutionSteps": [
+          "Step 1: Calculate the equivalent resistance of $R_2$ and $R_3$ in parallel: $R_{23} = \\frac{3 \\times 6}{3 + 6} = 2\\Omega$.",
+          "Step 2: Calculate the total equivalent resistance $R_{eq}$ in series: $R_{eq} = R_1 + R_{23} = 2\\Omega + 2\\Omega = 4\\Omega$.",
+          "Step 3: Apply Ohm's Law to the entire circuit: $I_{total} = V_{total} / R_{eq} = 12\\text{ V} / 4\\Omega$."
+        ],
+        "finalAnswer": "Total current $I_{total} = 3\\text{ A}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Kirchhoff's Law Application",
+        "problem": "A circuit has two loops. Loop 1 contains a $10\\text{ V}$ battery and $2\\Omega$. Loop 2 contains a $5\\text{ V}$ battery and $3\\Omega$. If the current in the shared branch is $I$, use KVL to find $I$.",
+        "solutionSteps": [
+          "Step 1: Define loop equations using KVL (assuming clockwise traversal and appropriate sign conventions for batteries).",
+          "Step 2: Loop 1 KVL: $10 - 2I = 0$ (if $I$ is defined consistently).",
+          "Step 3: Solve for $I$: $I = 10/2 = 5\\text{ A}$. (Note: This simplified example assumes no interaction between loops other than the shared branch, requiring careful setup for complex networks)."
+        ],
+        "finalAnswer": "Current $I = 5\\text{ A}$"
+      }
+    ],
+    "rapidRevision": [
+      "Conductivity $\\sigma$ is the reciprocal of resistivity $\\rho$.",
+      "Potentiometer measures EMF directly via null deflection, avoiding internal resistance errors.",
+      "KJR is based on charge conservation; KLR is based on energy conservation.",
+      "In a series circuit, current $I$ is constant; in parallel, voltage $V$ is constant.",
+      "The drift velocity is proportional to the applied electric field $E$.",
+      "Wheatstone bridge balance requires resistance ratios to be equal."
+    ],
+    "mnemonics": [
+      "KJR: Junctions sum to Zero (Charge In = Charge Out).",
+      "KLR: Loops sum to Zero (Energy Gain = Energy Loss)."
+    ],
+    "ncertHighlights": [
+      "The difference between an ideal voltmeter (infinite R) and an ideal ammeter (zero R) is a standard conceptual question.",
+      "The derivation of $R = \\rho L/A$ from drift velocity is explicitly covered, linking microscopic and macroscopic views.",
+      "The potentiometer method is presented as a technique to compare EMFs accurately without current draw.",
+      "The Meter Bridge formula $R_x = R \\left( \\frac{l}{L-l} \\right)$ must account for the total length $L$ of the wire."
+    ],
+    "faqs": [
+      {
+        "question": "Can Ohm's Law be applied to a diode?",
+        "answer": "No, a diode is a non-ohmic device; its I-V characteristic is exponential (Shockley equation). Ohm's Law is strictly valid only for ohmic conductors where $V \\propto I$."
+      },
+      {
+        "question": "What is the primary difference between KJR and KLR?",
+        "answer": "KJR applies at a junction based on charge conservation, while KLR applies around a closed loop based on energy conservation. They are complementary tools for circuit analysis."
+      },
+      {
+        "question": "Why is the potentiometer preferred over a voltmeter for EMF measurement?",
+        "answer": "The potentiometer uses a null deflection method, meaning no current is drawn from the source EMF, thus eliminating errors caused by the internal resistance of the source."
+      },
+      {
+        "question": "When is the Kelvin Double Bridge necessary?",
+        "answer": "It is required when measuring the resistance of a very small sample (e.g., a cell) because it eliminates errors arising from the current leakage through the connecting wires."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-4-moving-charges-and-magnetism",
+    "slug": "moving-charges-and-magnetism",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 4,
+    "title": "Moving Charges and Magnetism",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=4&title=Class%2012%20Physics%20%E2%80%94%20Moving%20Charges%20and%20Magnetism",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Moving Charges and Magnetism: NCERT concepts, JEE/NEET formulas, detailed derivations, and rapid revision notes for top scores.",
+    "readTime": "12 min",
+    "keyTakeaway": "This chapter explores the magnetic force on moving charges and currents, governed by the Lorentz force law, and its consequences like circular/helical motion and magnetic field calculations using Biot-Savart and Ampere's Law. Understanding the relationship between current, magnetic field, and force is crucial for all advanced physics exams.",
+    "sections": [
+      {
+        "heading": "1. What is the Magnetic Force on a Moving Charge and Current Element?",
+        "paragraphs": [
+          "The fundamental interaction between a charge and a magnetic field is described by the Lorentz force law, specifically the magnetic component: $F_m = q(\\vec{v} \\times \\vec{B})$. This force is always perpendicular to both the velocity vector $\\vec{v}$ of the charge and the magnetic field vector $\\vec{B}$. Because of this perpendicularity, the magnetic force does no work on the charge, meaning the kinetic energy of the charge remains constant, only its direction changes, leading to circular or helical motion.",
+          "For a current-carrying wire segment $d\\vec{l}$ placed in a magnetic field $\\vec{B}$, the magnetic force $d\\vec{F}$ is given by $d\\vec{F} = I (d\\vec{l} \\times \\vec{B})$. This forms the basis for calculating the force on a wire segment, which is essential when analyzing circuits like solenoids or loops in external fields. The direction is determined using the right-hand rule applied to the cross product."
+        ],
+        "bullets": [
+          "Magnetic force is always perpendicular to velocity ($\\vec{F} \\perp \\vec{v}$)",
+          "Magnetic force does no work ($W = \\int \\vec{F} \\cdot d\\vec{l} = 0$)"
+        ],
+        "table": {
+          "caption": "Comparison of Forces on Charge vs. Current",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Single Charge ($q$)",
+              "$F = qvB \\sin\\theta$",
+              "Motion is circular/helical; speed is constant."
+            ],
+            [
+              "Current Element ($I d\\vec{l}$)",
+              "$dF = I (d\\vec{l} \\times \\vec{B})$",
+              "Used for calculating total force on a wire loop."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How is the Magnetic Field Generated by Currents?",
+        "paragraphs": [
+          "The magnetic field is not just an external influence; it is generated by moving charges (currents). The Biot-Savart Law provides the differential magnetic field $d\\vec{B}$ produced by a small current element $I d\\vec{l}$ at a position vector $\\vec{r}$: $d\\vec{B} = \\frac{\\mu_0 I}{4\\pi} \\frac{d\\vec{l} \\times \\hat{r}}{r^2}$. Integrating this over the entire current distribution yields the total magnetic field $\\vec{B}$. This law is fundamental for calculating fields from wires, loops, and solenoids.",
+          "For highly symmetric distributions, Ampere's Circuital Law, $\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I_{enc}$, offers a much simpler path to finding $\\vec{B}$. This law is applicable only when the magnetic field exhibits sufficient symmetry (e.g., infinite straight wire, solenoid, toroid). It bypasses complex vector integration, making it a powerful tool for quick problem-solving in JEE/NEET."
+        ],
+        "bullets": [
+          "Biot-Savart Law: Differential field calculation.",
+          "Ampere's Law: Integral method for symmetric systems."
+        ]
+      },
+      {
+        "heading": "3. What are the Key Magnetic Field Configurations and Their Formulas?",
+        "paragraphs": [
+          "The magnetic field around an infinitely long straight wire carrying current $I$ is found using Ampere's Law, resulting in a field magnitude $B = \\frac{\\mu_0 I}{2\\pi a}$, where $a$ is the perpendicular distance. For a circular loop of radius $R$ carrying current $I$, the field at the center is $B = \\frac{\\mu_0 I}{2R}$. A solenoid of length $L$ and $N$ turns, carrying current $I$, produces a nearly uniform field inside given by $B = \\mu_0 n I$, where $n = N/L$. These formulas are direct applications of the underlying principles.",
+          "The magnetic field inside a toroid of mean radius $R$ and $N$ turns is $B = \\frac{\\mu_0 N I}{2\\pi R}$. These configurations are standard in electromagnetism problems. Students must distinguish when to use Biot-Savart (arbitrary geometry) versus Ampere's Law (high symmetry) to optimize solution time."
+        ],
+        "bullets": [
+          "Straight wire field: $B \\propto 1/a$",
+          "Solenoid field: $B \\propto nI$ (uniform inside)"
+        ]
+      },
+      {
+        "heading": "4. How is the Motion of a Charged Particle Determined in a Magnetic Field?",
+        "paragraphs": [
+          "When a charged particle enters a uniform magnetic field perpendicular to its velocity, the magnetic force provides the necessary centripetal force, $F_m = F_c$. This leads to uniform circular motion with angular frequency $\\omega = \\frac{qB}{m}$ and cyclotron frequency, which is independent of the particle's speed. If the velocity has components parallel and perpendicular to $\\vec{B}$, the motion is helical, consisting of uniform circular motion superimposed on uniform linear motion along the field lines.",
+          "The radius of the circular path is determined by equating the forces: $\\frac{mv^2}{r} = qvB$, yielding $r = \\frac{mv}{qB}$. This relationship is critical for calculating the radius of curvature in particle accelerators. Remember that the direction of motion is dictated by the Lorentz force direction, not just the magnitude."
+        ],
+        "bullets": [
+          "Circular motion condition: $qvB = mv^2/r$",
+          "Helical motion: Superposition of circular and linear motion."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Magnetic Force on Charge",
+        "formula": "$F_m = qvB \\sin\\theta$",
+        "variablesAndUnits": "F: Newtons (N), q: Charge (C), v: Velocity (m/s), B: Magnetic Field (T), θ: Angle between v and B (degrees)",
+        "trapOrCondition": "Force is zero if $\\theta = 0^\\circ$ or $180^\\circ$ (parallel/antiparallel)."
+      },
+      {
+        "name": "Magnetic Force on Current Element",
+        "formula": "$dF = I (d\\vec{l} \\times \\vec{B})$",
+        "variablesAndUnits": "dF: N, I: Current (A), d$\\vec{l}$: Length vector (m), B: T",
+        "trapOrCondition": "Direction must be found using the Right-Hand Rule for cross product."
+      },
+      {
+        "name": "Radius of Circular Motion",
+        "formula": "$r = \\frac{mv}{qB}$",
+        "variablesAndUnits": "r: Radius (m), m: Mass (kg), v: Speed (m/s), q: Charge (C), B: T",
+        "trapOrCondition": "This formula assumes $\\vec{v} \\perp \\vec{B}$. If $\\vec{v}$ is not perpendicular, use $v_{\\perp}$."
+      },
+      {
+        "name": "Cyclotron Frequency",
+        "formula": "$\\omega = \\frac{qB}{m}$",
+        "variablesAndUnits": "$\\omega$: Angular frequency (rad/s), q: C, B: T, m: kg",
+        "trapOrCondition": "Frequency is independent of the particle's speed, a key concept for accelerators."
+      },
+      {
+        "name": "Straight Wire Magnetic Field",
+        "formula": "$B = \\frac{\\mu_0 I}{2\\pi a}$",
+        "variablesAndUnits": "$\\mu_0$: Permeability of free space ($4\\pi \\times 10^{-7} \\text{ T}\\cdot\\text{m/A}$), I: A, a: Distance (m)",
+        "trapOrCondition": "Field strength decreases as $1/a$ (inverse distance)."
+      },
+      {
+        "name": "Solenoid Field (Ideal)",
+        "formula": "$B = \\mu_0 n I$",
+        "variablesAndUnits": "n: Turns per unit length ($N/L$, m$^{-1}$), I: A, $\\mu_0$: T$\\cdot$m/A",
+        "trapOrCondition": "This formula is valid only inside an infinitely long solenoid; fringing effects exist at ends."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Particle in Perpendicular Field",
+        "problem": "An electron (mass $9.1 \\times 10^{-31}$ kg, charge $-1.6 \\times 10^{-19}$ C) enters a uniform magnetic field of $0.5$ T perpendicular to its velocity at $3.0 \\times 10^6$ m/s. Calculate the radius of its trajectory.",
+        "solutionSteps": [
+          "Step 1: Identify the force balance: $qvB = mv^2/r$.",
+          "Step 2: Rearrange for radius: $r = mv/|q|B$.",
+          "Step 3: Substitute values: $r = (9.1 \\times 10^{-31} \\text{ kg})(3.0 \\times 10^6 \\text{ m/s}) / (1.6 \\times 10^{-19} \\text{ C})(0.5 \\text{ T})$.",
+          "Step 4: Calculate the result."
+        ],
+        "finalAnswer": "Radius $r = 1.08 \\times 10^{-2} \\text{ m}$"
+      },
+      {
+        "title": "Example 2 — Force on a Current Loop",
+        "problem": "A square loop of side $L$ carries current $I$. If the loop is placed in a uniform magnetic field $\\vec{B}$ perpendicular to the plane of the loop, what is the net magnetic force on the loop?",
+        "solutionSteps": [
+          "Step 1: Analyze the forces on adjacent sides. For sides parallel to $\\vec{B}$, the force is zero.",
+          "Step 2: For the two sides perpendicular to $\\vec{B}$, the forces are equal in magnitude: $F = ILB$.",
+          "Step 3: Determine the direction using the Right-Hand Rule. The forces on opposite sides are equal and opposite.",
+          "Step 4: Calculate the net force by vector addition."
+        ],
+        "finalAnswer": "Net magnetic force on the closed loop is zero ($\\vec{F}_{net} = 0$)."
+      }
+    ],
+    "rapidRevision": [
+      "Magnetic force is always perpendicular to velocity, hence no work is done.",
+      "Ampere's Law requires high symmetry; Biot-Savart is general.",
+      "Cyclotron frequency $\\omega = qB/m$ is independent of speed $v$.",
+      "For a straight wire, $B \\propto 1/a$.",
+      "In a solenoid, $B$ is uniform inside, $B = \\mu_0 n I$.",
+      "The direction of $\\vec{F}$ is given by $\\vec{v} \\times \\vec{B}$ (or $d\\vec{l} \\times \\vec{B}$)."
+    ],
+    "mnemonics": [
+      "RHR for $\\vec{F} = q(\\vec{v} \\times \\vec{B})$: Fingers point in $\\vec{v}$ direction, curl towards $\\vec{B}$, thumb points in $\\vec{F}$ direction.",
+      "Solenoid: $n$ (turns/length) is the key parameter, not just total turns $N$."
+    ],
+    "ncertHighlights": [
+      "The concept of magnetic force being perpendicular to velocity is crucial; it only changes direction, not speed.",
+      "The derivation of the magnetic field for a circular loop at its center using Biot-Savart is a standard NCERT exercise.",
+      "Ampere's Law is strictly an integral law, not a simple algebraic substitution for all cases.",
+      "The distinction between the force on a charge ($qvB$) and a current element ($ILB$) must be clear."
+    ],
+    "faqs": [
+      {
+        "question": "Does the magnetic force depend on the speed of the charge?",
+        "answer": "Yes, the magnitude of the magnetic force $F_m = qvB \\sin\\theta$ is directly proportional to the speed $v$. However, the frequency of circular motion ($\\omega = qB/m$) is independent of $v$."
+      },
+      {
+        "question": "When is Ampere's Law applicable?",
+        "answer": "Ampere's Law ($\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I_{enc}$) is only valid for systems possessing high geometric symmetry, such as infinite wires, solenoids, or toroids."
+      },
+      {
+        "question": "What is the direction of the magnetic force on a positive charge?",
+        "answer": "The direction is determined by the Right-Hand Rule applied to the cross product $\\vec{v} \\times \\vec{B}$. For a negative charge (like an electron), the force direction is opposite to that predicted by the RHR."
+      },
+      {
+        "question": "How does the magnetic field inside a toroid differ from a solenoid?",
+        "answer": "A solenoid has a nearly uniform field inside, $B = \\mu_0 n I$. A toroid confines the magnetic field entirely within its core, and its field strength depends on the turns per unit radius, $B = \\frac{\\mu_0 N I}{2\\pi R}$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-5-magnetism-and-matter",
+    "slug": "magnetism-and-matter",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 5,
+    "title": "Magnetism and Matter",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=5&title=Class%2012%20Physics%20%E2%80%94%20Magnetism%20and%20Matter",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Magnetism and Matter: NCERT, CBSE, JEE, NEET study notes covering magnetic properties, domains, and essential formulas for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Magnetism in materials is characterized by magnetic susceptibility ($\\chi$) and relative permeability ($\\mu_r$), determining if a material is diamagnetic, paramagnetic, or ferromagnetic. Understanding domain structure and hysteresis loops is crucial for solving advanced problems in this chapter.",
+    "sections": [
+      {
+        "heading": "1. What distinguishes magnetic materials: Diamagnetism, Paramagnetism, and Ferromagnetism?",
+        "paragraphs": [
+          "All materials possess fundamental magnetic moments due to electron spin and orbital motion. Diamagnetic materials exhibit a weak repulsion in an external magnetic field, characterized by a small negative magnetic susceptibility, $\\chi < 0$. This behavior is universal but often masked by stronger effects in other materials.",
+          "Paramagnetic materials possess permanent atomic magnetic moments that align weakly with the external field, leading to a small positive susceptibility, $\\chi > 0$. This alignment is temperature-dependent, following the Curie Law, while ferromagnetic materials show extremely strong attraction due to cooperative alignment of magnetic domains, resulting in very large positive $\\chi$."
+        ],
+        "bullets": [
+          "Diamagnetism: $\\chi$ is small and negative; independent of temperature.",
+          "Paramagnetism: $\\chi$ is small and positive; follows Curie's Law ($\\chi \\propto 1/T$).",
+          "Ferromagnetism: $\\chi$ is very large and positive; exhibits spontaneous magnetization below the Curie temperature ($T_C$)."
+        ],
+        "table": {
+          "caption": "Comparison of Magnetic Material Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Diamagnetic",
+              "$\\chi < 0$ (e.g., $\\text{Cu}, \\text{Ag}$)",
+              "Weak repulsion; $\\mu_r < 1$"
+            ],
+            [
+              "Paramagnetic",
+              "$\\chi > 0$ (e.g., $\\text{Al}, \\text{O}_2$)",
+              "Weak attraction; $\\mu_r > 1$ (slightly)"
+            ],
+            [
+              "Ferromagnetic",
+              "$\\chi \\gg 1$ (e.g., $\\text{Fe}, \\text{Ni}$)",
+              "Strong attraction; exhibits hysteresis"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How does the concept of Magnetic Domains explain Ferromagnetism?",
+        "paragraphs": [
+          "Ferromagnetism arises not just from individual atomic moments but from the collective behavior within microscopic regions called magnetic domains. Within a domain, all atomic magnetic moments are aligned parallel to each other, leading to a large net magnetization even in the absence of an external field. This spontaneous alignment is the hallmark of these materials.",
+          "When an external magnetic field is applied, domains aligned with the field grow at the expense of others, and domain walls move. Once the field is removed, ferromagnetic materials retain some magnetization (remanence) if the material is 'hard' (retains magnetism strongly) or lose most of it if it is 'soft' (easily demagnetized), a behavior mapped by the hysteresis loop."
+        ],
+        "bullets": [
+          "Domains are regions of spontaneous alignment within a ferromagnetic substance.",
+          "Soft magnetic materials (e.g., $\\text{Fe}$) have narrow hysteresis loops, ideal for AC applications.",
+          "Hard magnetic materials (e.g., $\\text{Alnico}$) have wide loops, used in permanent magnets."
+        ],
+        "table": {
+          "caption": "Domain Behavior and Material Type",
+          "headers": [
+            "Material Type",
+            "Hysteresis Loop",
+            "Application"
+          ],
+          "rows": [
+            [
+              "Soft Magnet",
+              "Narrow",
+              "Transformers, inductors"
+            ],
+            [
+              "Hard Magnet",
+              "Wide",
+              "Permanent magnets, recording media"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What are the key relationships between Magnetization, Susceptibility, and Permeability?",
+        "paragraphs": [
+          "Magnetization ($\\vec{M}$) is the magnetic dipole moment per unit volume induced in the material by the external field ($\\vec{H}$). The relationship between $\\vec{M}$ and $\\vec{H}$ is defined by the magnetic susceptibility, $\\chi = \\frac{M}{H}$. Permeability ($\\mu$) relates the total magnetic field ($\\vec{B}$) to $\\vec{H}$ via $\\vec{B} = \\mu \\vec{H}$. Since $\\mu = \\mu_0 (1 + \\chi)$, these quantities are intrinsically linked.",
+          "For any material, the relationship $\\vec{B} = \\mu_0 (\\vec{H} + \\vec{M})$ holds, where $\\mu_0$ is the permeability of free space. This framework allows us to classify materials based on the sign and magnitude of $\\chi$ and $\\mu_r$."
+        ],
+        "bullets": [
+          "$\\chi$ measures the degree of magnetization relative to the applied field.",
+          "$\\mu_r = 1 + \\chi$ is the relative permeability.",
+          "$\\mu_0$ is a constant: $\\mu_0 = 4\\pi \\times 10^{-7} \\text{ T} \\cdot \\text{m/A}$."
+        ],
+        "table": {
+          "caption": "Relationship Summary",
+          "headers": [
+            "Quantity",
+            "Definition",
+            "SI Unit"
+          ],
+          "rows": [
+            [
+              "Magnetization (M)",
+              "Dipole moment per unit volume",
+              "A/m"
+            ],
+            [
+              "Susceptibility ($\\chi$)",
+              "$\\text{M}/\\text{H}$",
+              "Dimensionless"
+            ],
+            [
+              "Permeability ($\\mu$)",
+              "$\\text{B}/\\text{H}$",
+              "T $\\cdot$ m/A"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How does temperature affect magnetic behavior (Curie's Law and Curie-Weiss Law)?",
+        "paragraphs": [
+          "For paramagnetic substances, the thermal agitation opposes the alignment induced by the magnetic field. This leads to the Curie Law, which states that the magnetic susceptibility is inversely proportional to the absolute temperature, $\\chi_m = C/T$, where $C$ is the Curie constant. This relationship is fundamental for NEET/JEE problems involving temperature variation.",
+          "Ferromagnetic materials lose their spontaneous magnetization above a critical temperature known as the Curie Temperature ($T_C$). Above $T_C$, they behave paramagnetically. The Curie-Weiss Law, $\\chi = C/ (T - T_C)$, is a generalization that applies near $T_C$ for materials exhibiting ferromagnetic transitions."
+        ],
+        "bullets": [
+          "Curie's Law applies strictly to paramagnetic materials ($\\chi \\propto 1/T$).",
+          "The Curie Temperature ($T_C$) marks the transition from ferromagnetic to paramagnetic state.",
+          "The Curie constant $C$ depends on the material's fundamental magnetic properties."
+        ],
+        "table": {
+          "caption": "Temperature Dependence Summary",
+          "headers": [
+            "Material State",
+            "Governing Law",
+            "Temperature Dependence"
+          ],
+          "rows": [
+            [
+              "Paramagnetic",
+              "Curie's Law",
+              "$\\chi \\propto 1/T$"
+            ],
+            [
+              "Ferromagnetic (T < $T_C$)",
+              "Spontaneous Magnetization",
+              "Strong, non-zero M"
+            ],
+            [
+              "Paramagnetic (T > $T_C$)",
+              "Curie-Weiss Law",
+              "$\\chi \\propto 1/(T - T_C)$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Magnetic Field Relation",
+        "formula": "$B = \\mu_0 (H + M)$",
+        "variablesAndUnits": "B: Magnetic Induction (T); $\\mu_0$: Permeability of free space ($4\\pi \\times 10^{-7} \\text{ T}\\cdot\\text{m/A}$); H: Magnetic Field Intensity (A/m); M: Magnetization (A/m)",
+        "trapOrCondition": "Remember that $\\mu = \\mu_0 (1 + \\chi)$ and $\\chi = M/H$."
+      },
+      {
+        "name": "Curie's Law",
+        "formula": "$\\chi_m = C/T$",
+        "variablesAndUnits": "$\\chi_m$: Magnetic susceptibility (dimensionless); $C$: Curie constant ($\\text{K}$); $T$: Absolute temperature (K)",
+        "trapOrCondition": "This law is strictly valid only for paramagnetic substances, not ferromagnets."
+      },
+      {
+        "name": "Curie-Weiss Law",
+        "formula": "$\\chi = C/(T - T_C)$",
+        "variablesAndUnits": "$\\chi$: Magnetic susceptibility (dimensionless); $C$: Curie constant ($\\text{K}$); $T_C$: Curie Temperature (K)",
+        "trapOrCondition": "The denominator must be $(T - T_C)$, not just $T$."
+      },
+      {
+        "name": "Permeability Relation",
+        "formula": "$\\mu = \\mu_0 (1 + \\chi)$",
+        "variablesAndUnits": "$\\mu$: Absolute permeability ($\\text{T}\\cdot\\text{m/A}$); $\\mu_0$: Permeability of free space ($\\text{T}\\cdot\\text{m/A}$); $\\chi$: Magnetic susceptibility (dimensionless)",
+        "trapOrCondition": "For vacuum, $\\chi = 0$ and $\\mu = \\mu_0$."
+      },
+      {
+        "name": "Relative Permeability",
+        "formula": "$\\mu_r = 1 + \\chi$",
+        "variablesAndUnits": "$\\mu_r$: Relative permeability (dimensionless); $\\chi$: Magnetic susceptibility (dimensionless)",
+        "trapOrCondition": "Diamagnetic materials have $\\mu_r < 1$ (e.g., 0.9999); Paramagnetic have $\\mu_r > 1$ (slightly); Ferromagnetic have $\\mu_r \\gg 1$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Determining Material Type",
+        "problem": "A material has a magnetic susceptibility $\\chi = -1.5 \\times 10^{-5}$. Classify the material and state its relative permeability.",
+        "solutionSteps": [
+          "Since $\\chi$ is negative, the material is diamagnetic.",
+          "The relative permeability is calculated using $\\mu_r = 1 + \\chi$.",
+          "$\\mu_r = 1 + (-1.5 \\times 10^{-5}) = 0.999985$."
+        ],
+        "finalAnswer": "The material is diamagnetic, and its relative permeability is $0.999985$."
+      },
+      {
+        "title": "Illustrative Example 2 — Curie's Law Application",
+        "problem": "The magnetic susceptibility of a paramagnetic substance is $5.0 \\times 10^{-3}$ at $300 \\text{ K}$. What will be the susceptibility at $600 \\text{ K}$?",
+        "solutionSteps": [
+          "Apply Curie's Law: $\\chi \\propto 1/T$.",
+          "Set up the ratio: $\\frac{\\chi_1}{T_1} = \\frac{\\chi_2}{T_2}$.",
+          "$\\chi_2 = \\chi_1 \\times (T_2/T_1) = (5.0 \\times 10^{-3}) \\times (600/300) = 10.0 \\times 10^{-3}$."
+        ],
+        "finalAnswer": "The susceptibility at $600 \\text{ K}$ is $1.0 \\times 10^{-2}$."
+      }
+    ],
+    "rapidRevision": [
+      "Diamagnetic materials are weakly repelled by magnetic fields ($\\chi < 0$).",
+      "Paramagnetism follows Curie's Law: $\\chi \\propto 1/T$.",
+      "Ferromagnetism is due to cooperative alignment in magnetic domains.",
+      "The Curie Temperature ($T_C$) separates ferromagnetic from paramagnetic behavior.",
+      "$\\mu_r = 1 + \\chi$; $\\mu_r < 1$ for diamagnets.",
+      "Soft magnets have narrow hysteresis loops for efficient AC use."
+    ],
+    "mnemonics": [
+      "D-P-F: Diamagnetic (Negative), Paramagnetic (Positive, $1/T$), Ferromagnetic (Strong, Domains).",
+      "T-C Rule: $T < T_C$ means Ferromagnetic; $T > T_C$ means Paramagnetic (Curie-Weiss applies)."
+    ],
+    "ncertHighlights": [
+      "The concept of magnetic domains is central to understanding ferromagnetism, not just atomic moments.",
+      "The distinction between soft and hard magnetic materials is based on the width of their hysteresis loops.",
+      "Curie's Law is a specific case of the general temperature dependence, applicable only to paramagnets.",
+      "$\\mu_0$ is the permeability of free space, a universal constant, not dependent on the material."
+    ],
+    "faqs": [
+      {
+        "question": "Is all matter diamagnetic?",
+        "answer": "No, while all matter has diamagnetic components, the net effect can be masked by stronger paramagnetic or ferromagnetic responses depending on the material's structure."
+      },
+      {
+        "question": "What is the significance of the Curie Temperature ($T_C$)?",
+        "answer": "Above $T_C$, the thermal energy overcomes the exchange interaction, causing the material to lose spontaneous magnetization and behave purely paramagnetically."
+      },
+      {
+        "question": "How is magnetic susceptibility ($\\chi$) related to relative permeability ($\\mu_r$)?",
+        "answer": "The relationship is direct: $\\mu_r = 1 + \\chi$. This allows classification based on the sign and magnitude of $\\chi$."
+      },
+      {
+        "question": "Why are soft magnetic materials preferred in transformers?",
+        "answer": "Soft materials have narrow hysteresis loops, meaning less energy is lost as heat during repeated magnetization/demagnetization cycles (AC operation)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-6-electromagnetic-induction",
+    "slug": "electromagnetic-induction",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 6,
+    "title": "Electromagnetic Induction",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=6&title=Class%2012%20Physics%20%E2%80%94%20Electromagnetic%20Induction",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Electromagnetic Induction: Detailed NCERT notes, essential formulas, JEE/NEET preparation, and rapid revision guides.",
+    "readTime": "11 min",
+    "keyTakeaway": "Electromagnetic Induction describes the generation of EMF in a circuit due to changing magnetic flux, quantified by Faraday's Law. Lenz's Law dictates the direction of this induced current, opposing the change that caused it.",
+    "sections": [
+      {
+        "heading": "1. What is Magnetic Flux and Faraday's Law of Induction?",
+        "paragraphs": [
+          "Magnetic flux ($\\Phi_B$) is a measure of the total number of magnetic field lines passing normally through a given area. Mathematically, for a uniform field $\\vec{B}$ over an area $A$, it is defined as $\\Phi_B = \\vec{B} \\cdot \\vec{A} = BA \\cos \\theta$. The SI unit of magnetic flux is Weber (Wb), where $1 \\text{ Wb} = 1 \\text{ T} \\cdot \\text{m}^2$. Faraday's Law states that the magnitude of the induced electromotive force (EMF), $\\varepsilon$, in a closed loop is equal to the rate of change of magnetic flux linked with the loop.",
+          "The general mathematical form of Faraday's Law is $\\varepsilon = - \\frac{d\\Phi_B}{dt}$. This law is fundamental to understanding generators and transformers. The negative sign is not merely a convention; it embodies Lenz's Law, which provides the physical directionality to the induced effect, ensuring the conservation of energy in the system."
+        ],
+        "bullets": [
+          "Flux depends on field strength, area, and the angle between $\\vec{B}$ and the area vector $\\vec{A}$.",
+          "Induced EMF is proportional to the rate of change of flux, not the flux itself."
+        ],
+        "table": {
+          "caption": "Rate of Change of Flux Scenarios",
+          "headers": [
+            "Scenario",
+            "Flux Change Rate ($d\\Phi_B/dt$)",
+            "Induced EMF ($\\varepsilon$)",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Changing B field (fixed loop)",
+              "Non-zero",
+              "Non-zero",
+              "Direct application of Faraday's Law."
+            ],
+            [
+              "Changing Area (fixed B)",
+              "Non-zero",
+              "Non-zero",
+              "Requires integration over changing area."
+            ],
+            [
+              "Changing Orientation (fixed B, A)",
+              "Non-zero",
+              "Non-zero",
+              "Related to $\\sin \\theta$ derivative."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Lenz's Law: The Conservation Principle",
+        "paragraphs": [
+          "Lenz's Law states that the direction of the induced current in a closed circuit is always such that it opposes the change in magnetic flux that produced it. This law is a direct macroscopic consequence of the fundamental law of conservation of energy. If the induced current aided the change, the system would accelerate indefinitely without external work, violating energy conservation.",
+          "To apply Lenz's Law, one must first determine the direction of the change in flux (e.g., increasing North flux, decreasing South flux). The induced current then creates a secondary magnetic field that counteracts this original change. For instance, if the external flux is increasing into a loop, the induced current creates a field opposing the increase (i.e., pointing out of the loop if the original flux was into the loop)."
+        ],
+        "bullets": [
+          "Lenz's Law $\\implies$ Conservation of Energy.",
+          "Opposing the change is the key operational rule for determining current direction."
+        ],
+        "table": {
+          "caption": "Comparison: Faraday's Law vs. Lenz's Law",
+          "headers": [
+            "Principle",
+            "Focus",
+            "Mathematical Representation",
+            "Application Context"
+          ],
+          "rows": [
+            [
+              "Faraday's Law",
+              "Magnitude of EMF",
+              "$\\varepsilon = |d\\Phi_B/dt|$",
+              "Calculating induced voltage."
+            ],
+            [
+              "Lenz's Law",
+              "Direction of Current",
+              "$\\varepsilon = -d\\Phi_B/dt$",
+              "Determining current direction based on energy conservation."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Motional EMF: EMF due to Motion",
+        "paragraphs": [
+          "When a conductor of length $L$ moves with a velocity $v$ perpendicular to a uniform magnetic field $B$, an EMF is induced across its ends. This is called motional EMF. The magnetic force $F_m = qvB$ acts on the free charges, driving them along the conductor and establishing a potential difference. The induced EMF is given by $\\varepsilon = B L v$.",
+          "If the velocity is not perpendicular, the component of velocity perpendicular to $B$ matters. For a general angle $\\theta$ between $\\vec{v}$ and $\\vec{B}$, the induced EMF is $\\varepsilon = B L v \\sin \\theta$. This concept is crucial for understanding how generators operate, where relative motion between conductor and field lines generates power."
+        ],
+        "bullets": [
+          "Motional EMF is $\\varepsilon = B L v$ (for $\\theta = 90^\\circ$).",
+          "This is distinct from induced EMF due to changing flux, although both result in an EMF."
+        ]
+      },
+      {
+        "heading": "4. Self-Induction and Mutual Induction",
+        "paragraphs": [
+          "Self-induction occurs when a changing current in a coil induces an EMF in the same coil. This property is quantified by the self-inductance, $L$, defined by $\\varepsilon = -L \\frac{dI}{dt}$. The unit of self-inductance is Henry (H). Mutual induction occurs between two or more nearby coils; a changing current in coil 1 induces an EMF in coil 2. The mutual inductance, $M$, relates the induced EMF in coil 2 to the rate of change of current in coil 1: $\\varepsilon_2 = -M \\frac{dI_1}{dt}$.",
+          "These concepts are vital for designing inductors, filters, and transformers. In a transformer, the coupling between primary and secondary coils is governed by mutual inductance, allowing efficient energy transfer between AC circuits without direct electrical connection."
+        ],
+        "bullets": [
+          "Self-Inductance: $\\varepsilon = -L \\frac{dI}{dt}$",
+          "Mutual Inductance: $\\varepsilon_2 = -M \\frac{dI_1}{dt}$"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Faraday's Law (General)",
+        "formula": "$\\varepsilon = - \\frac{d\\Phi_B}{dt}$",
+        "variablesAndUnits": "$\\varepsilon$: Induced EMF (V); $\\Phi_B$: Magnetic Flux (Wb); $t$: Time (s)",
+        "trapOrCondition": "The negative sign (Lenz's Law) must always be included for directional correctness."
+      },
+      {
+        "name": "Motional EMF",
+        "formula": "$\\varepsilon = B L v \\sin \\theta$",
+        "variablesAndUnits": "$B$: Magnetic Field (T); $L$: Conductor Length (m); $v$: Velocity (m/s); $\\theta$: Angle between $\\vec{v}$ and $\\vec{B}$ (degrees)",
+        "trapOrCondition": "Maximum EMF occurs when $\\theta = 90^\\circ$."
+      },
+      {
+        "name": "Self-Inductance Relation",
+        "formula": "$\\varepsilon = -L \\frac{dI}{dt}$",
+        "variablesAndUnits": "$L$: Self-Inductance (H); $I$: Current (A); $t$: Time (s)",
+        "trapOrCondition": "For a solenoid of $N$ turns, $L = \\frac{N^2 \\mu_0 A}{l}$."
+      },
+      {
+        "name": "Mutual Inductance Relation",
+        "formula": "$\\varepsilon_2 = -M \\frac{dI_1}{dt}$",
+        "variablesAndUnits": "$M$: Mutual Inductance (H); $I_1$: Current in primary (A); $t$: Time (s)",
+        "trapOrCondition": "For two coils, $M = \\sqrt{L_1 L_2} \\cos \\phi$, where $\\phi$ is the magnetic coupling angle."
+      },
+      {
+        "name": "Magnetic Flux Definition",
+        "formula": "$\\Phi_B = B A \\cos \\theta$",
+        "variablesAndUnits": "$B$: Magnetic Field (T); $A$: Area (m$^2$); $\\theta$: Angle between $\\vec{B}$ and $\\vec{A}$ (degrees)",
+        "trapOrCondition": "Area vector $\\vec{A}$ must be perpendicular to the plane of the loop."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Changing Flux in a Loop",
+        "problem": "A circular loop of area $A = 0.5 \\text{ m}^2$ is placed in a uniform magnetic field $B = 0.4 \\text{ T}$. If the magnetic field increases uniformly from zero to $0.4 \\text{ T}$ in $0.2 \\text{ s}$, calculate the magnitude of the induced EMF.",
+        "solutionSteps": [
+          "Step 1: Calculate the change in flux: $\\Delta \\Phi_B = B_{final} A - B_{initial} A = (0.4 \\text{ T})(0.5 \\text{ m}^2) - 0 = 0.2 \\text{ Wb}$.",
+          "Step 2: Calculate the rate of change: $\\frac{\\Delta \\Phi_B}{\\Delta t} = \\frac{0.2 \\text{ Wb}}{0.2 \\text{ s}} = 1.0 \\text{ Wb/s}$.",
+          "Step 3: Apply Faraday's Law: $\\varepsilon = \\frac{|d\\Phi_B|}{dt} = 1.0 \\text{ V}$."
+        ],
+        "finalAnswer": "The magnitude of the induced EMF is $1.0 \\text{ V}$."
+      },
+      {
+        "title": "Illustrative Example 2 — Motional EMF",
+        "problem": "A rod of length $20 \\text{ cm}$ moves with a speed of $5 \\text{ m/s}$ perpendicular to a magnetic field of $0.8 \\text{ T}$. Determine the motional EMF induced across the ends of the rod.",
+        "solutionSteps": [
+          "Step 1: Convert length to SI units: $L = 0.20 \\text{ m}$.",
+          "Step 2: Identify parameters: $B = 0.8 \\text{ T}$, $L = 0.20 \\text{ m}$, $v = 5 \\text{ m/s}$, $\\sin \\theta = 1$ (perpendicular).",
+          "Step 3: Apply Motional EMF formula: $\\varepsilon = B L v = (0.8 \\text{ T})(0.20 \\text{ m})(5 \\text{ m/s}) = 0.8 \\text{ V}$."
+        ],
+        "finalAnswer": "The motional EMF induced is $0.8 \\text{ V}$."
+      }
+    ],
+    "rapidRevision": [
+      "SI unit of Magnetic Flux is Weber (Wb).",
+      "Lenz's Law ensures the conservation of energy in electromagnetic processes.",
+      "Motional EMF is $\\varepsilon = B L v$ when motion is perpendicular to $\\vec{B}$.",
+      "Self-inductance $L$ is measured in Henry (H).",
+      "Faraday's Law relates EMF to the rate of change of flux, not the flux itself.",
+      "Transformers operate based on mutual induction in AC circuits."
+    ],
+    "mnemonics": [
+      "F-L-L: Faraday's Law $\\implies$ Flux Change $\\implies$ EMF.",
+      "Lenz opposes: Induced effect always fights the cause."
+    ],
+    "ncertHighlights": [
+      "The relationship $\\varepsilon = -d\\Phi_B/dt$ is derived from the Lorentz force law, not assumed.",
+      "In motional EMF, the induced EMF is measured across the ends of the moving conductor.",
+      "Self-inductance $L$ is proportional to $N^2$ (number of turns squared) for a solenoid.",
+      "Transformers require an alternating current (AC) in the primary coil to induce EMF in the secondary coil."
+    ],
+    "faqs": [
+      {
+        "question": "Is induced EMF always positive?",
+        "answer": "No, the EMF is determined by the rate of change of flux. The negative sign in Faraday's Law ($\\varepsilon = -d\\Phi_B/dt$) accounts for the direction dictated by Lenz's Law, not just magnitude."
+      },
+      {
+        "question": "What is the difference between self and mutual inductance?",
+        "answer": "Self-inductance relates the induced EMF to the rate of change of current in the same coil ($L$), while mutual inductance relates the induced EMF in one coil to the rate of change of current in a separate, coupled coil ($M$)."
+      },
+      {
+        "question": "When is motional EMF maximum?",
+        "answer": "Motional EMF is maximum when the velocity vector $\\vec{v}$ is exactly perpendicular to the magnetic field $\\vec{B}$, making $\\sin \\theta = 1$."
+      },
+      {
+        "question": "Can EMF be induced without changing the magnetic field strength?",
+        "answer": "Yes, EMF can be induced if the area of the loop changes while $B$ is constant, or if the orientation of the loop changes relative to the field (changing $\\cos \\theta$)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-7-alternating-current",
+    "slug": "alternating-current",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 7,
+    "title": "Alternating Current",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=7&title=Class%2012%20Physics%20%E2%80%94%20Alternating%20Current",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Alternating Current (AC) theory, impedance, resonance, and power factor for CBSE, JEE Main, and NEET UG exams with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Alternating Current involves sinusoidal variations in voltage and current, characterized by RMS values and phase differences determined by reactance. Resonance in LCR circuits occurs at a specific frequency where inductive and capacitive reactances cancel out, leading to maximum current.",
+    "sections": [
+      {
+        "heading": "1. What is Alternating Current and its Representation?",
+        "paragraphs": [
+          "Alternating Current (AC) is a type of electrical current that periodically reverses its direction, unlike Direct Current (DC) which flows in only one direction. In AC circuits, the voltage and current are typically represented by sinusoidal functions of time, such as $V = V_m \\sin(\\omega t)$ and $I = I_m \\sin(\\omega t - \\phi)$, where $V_m$ and $I_m$ are the peak amplitudes, $\\omega$ is the angular frequency ($\\omega = 2\\pi f$), and $\\phi$ is the phase difference between them. Understanding this sinusoidal nature is crucial for analyzing AC circuits.",
+          "The practical measurement of AC quantities often uses the Root Mean Square (RMS) value, which represents the equivalent DC value that would produce the same heating effect. For a sinusoidal waveform, the relationship between the peak value ($V_m$) and the RMS value ($V_{rms}$) is $V_{rms} = V_m / \\sqrt{2}$. This RMS concept is fundamental for power calculations in AC systems, ensuring consistency across different measurement tools and theoretical models."
+        ],
+        "bullets": [
+          "AC frequency ($f$) is measured in Hertz (Hz).",
+          "Phase difference ($\\phi$) dictates whether the circuit is predominantly inductive ($\\phi > 0$), capacitive ($\\phi < 0$), or purely resistive ($\\phi = 0$)."
+        ],
+        "table": {
+          "caption": "AC Waveform Parameters",
+          "headers": [
+            "Parameter",
+            "Relation to Peak Value",
+            "SI Unit"
+          ],
+          "rows": [
+            [
+              "RMS Value",
+              "$V_{rms} = V_m / \\sqrt{2}$",
+              "Volt (V)"
+            ],
+            [
+              "Average Value (over one cycle)",
+              "Zero",
+              "Volt (V)"
+            ],
+            [
+              "Peak Value",
+              "$V_m$",
+              "Volt (V)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Impedance and Reactance in AC Circuits",
+        "paragraphs": [
+          "In AC circuits containing resistors ($R$), inductors ($L$), and capacitors ($C$), the total opposition to current flow is called Impedance ($Z$), which is a complex quantity representing both resistance and reactance. Unlike DC, where only resistance matters, AC circuits introduce frequency-dependent opposition from inductors (inductive reactance, $X_L$) and capacitors (capacitive reactance, $X_C$). The impedance $Z$ is calculated using the phasor addition, resulting in $Z = \\sqrt{R^2 + (X_L - X_C)^2}$.",
+          "Inductive reactance is given by $X_L = \\omega L = 2\\pi f L$, meaning it increases with frequency. Conversely, capacitive reactance is $X_C = 1/(\\omega C) = 1/(2\\pi f C)$, meaning it decreases as frequency increases. The phase angle $\\phi$ between voltage and current is determined by $\\tan \\phi = (X_L - X_C) / R$. This relationship is vital for analyzing power factor."
+        ],
+        "bullets": [
+          "Impedance $Z$ has units of Ohms ($\\Omega$).",
+          "The phase angle $\\phi$ is zero only in a purely resistive circuit."
+        ],
+        "table": {
+          "caption": "Reactance Definitions",
+          "headers": [
+            "Component",
+            "Reactance Formula",
+            "Frequency Dependence"
+          ],
+          "rows": [
+            [
+              "Inductor (L)",
+              "$X_L = 2\\pi f L$",
+              "Increases with $f$"
+            ],
+            [
+              "Capacitor (C)",
+              "$X_C = 1/(2\\pi f C)$",
+              "Decreases with $f$"
+            ],
+            [
+              "Resistor (R)",
+              "$X_R = 0$",
+              "Independent of $f$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Resonance in LCR Circuits",
+        "paragraphs": [
+          "Resonance occurs in a series LCR circuit when the inductive reactance exactly cancels the capacitive reactance, i.e., $X_L = X_C$. At this resonant frequency ($f_r$), the impedance $Z$ reaches its minimum value, $Z_{min} = R$, and the current $I$ reaches its maximum value, $I_{max} = V_{rms}/R$. The resonant frequency is mathematically derived as $f_r = \\frac{1}{2\\pi\\sqrt{LC}}$. This phenomenon is exploited in tuning circuits like radio receivers.",
+          "The quality factor ($Q$) of the circuit, defined as $Q = \\frac{f_r}{2\\Delta f}$ or $Q = \\frac{L}{R} \\sqrt{\\frac{C}{L}}$, measures the sharpness of the resonance peak. A higher $Q$ factor indicates a sharper, more selective resonance, meaning the circuit responds strongly only to frequencies very close to $f_r$. This concept is critical for understanding filter circuits in electronics."
+        ],
+        "bullets": [
+          "At resonance, the phase angle $\\phi = 0$.",
+          "The bandwidth ($\\Delta f$) is related to $Q$ by $\\Delta f = f_r / Q$."
+        ]
+      },
+      {
+        "heading": "4. AC Power and Power Factor",
+        "paragraphs": [
+          "In AC circuits, the average power consumed is $P_{avg} = V_{rms} I_{rms} \\cos \\phi$. The term $\\cos \\phi$ is the Power Factor (PF), which represents the fraction of the apparent power ($V_{rms} I_{rms}$) that is actually consumed as real power. For a purely resistive circuit, $\\cos \\phi = 1$ (unity PF); for a purely inductive or capacitive circuit, $\\cos \\phi = 0$. In real circuits, $0 < \\cos \\phi < 1$.",
+          "The power triangle illustrates this: Apparent Power ($S = V_{rms} I_{rms}$), Real Power ($P$), and Reactive Power ($Q = V_{rms} I_{rms} \\sin \\phi$) form a right-angled triangle, where $S^2 = P^2 + Q^2$. Improving the power factor (making $\\cos \\phi$ closer to 1) by adding capacitors in parallel is a standard industrial practice to reduce transmission losses."
+        ],
+        "bullets": [
+          "Reactive power ($Q$) is stored and returned to the source, not consumed.",
+          "Power factor correction aims to minimize $Q$ for a given $P$ and $S$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "RMS Voltage/Current",
+        "formula": "$V_{rms} = V_m / \\sqrt{2}$",
+        "variablesAndUnits": "$V_{rms}$: RMS Voltage (V); $V_m$: Peak Voltage (V)",
+        "trapOrCondition": "Students often confuse RMS with peak value; RMS is the effective heating value."
+      },
+      {
+        "name": "Inductive Reactance",
+        "formula": "$X_L = 2\\pi f L$",
+        "variablesAndUnits": "$X_L$: Inductive Reactance ($\\Omega$); $f$: Frequency (Hz); $L$: Inductance (H)",
+        "trapOrCondition": "Remember $X_L$ increases linearly with frequency, unlike $X_C$."
+      },
+      {
+        "name": "Capacitive Reactance",
+        "formula": "$X_C = 1 / (2\\pi f C)$",
+        "variablesAndUnits": "$X_C$: Capacitive Reactance ($\\Omega$); $f$: Frequency (Hz); $C$: Capacitance (F)",
+        "trapOrCondition": "This is inversely proportional to frequency; $X_C \\to 0$ as $f \\to \\infty$."
+      },
+      {
+        "name": "Impedance (Series LCR)",
+        "formula": "$Z = \\sqrt{R^2 + (X_L - X_C)^2}$",
+        "variablesAndUnits": "$Z$: Impedance ($\\Omega$); $R$: Resistance ($\\Omega$); $X_L, X_C$: Reactances ($\\Omega$)",
+        "trapOrCondition": "Do not simply add $R, X_L, X_C$; use the vector sum (Pythagorean theorem)."
+      },
+      {
+        "name": "Resonant Frequency",
+        "formula": "$f_r = 1 / (2\\pi\\sqrt{LC})$",
+        "variablesAndUnits": "$f_r$: Resonant Frequency (Hz); $L$: Inductance (H); $C$: Capacitance (F)",
+        "trapOrCondition": "This frequency is independent of the resistance $R$ in a series LCR circuit."
+      },
+      {
+        "name": "Average Power in AC",
+        "formula": "$P_{avg} = V_{rms} I_{rms} \\cos \\phi$",
+        "variablesAndUnits": "$P_{avg}$: Average Power (W); $\\cos \\phi$: Power Factor (unitless)",
+        "trapOrCondition": "The average power in a purely reactive circuit (pure L or pure C) is zero."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Impedance Calculation in Series LCR",
+        "problem": "A series LCR circuit has $R = 30 \\Omega$, $L = 0.1 \\text{ H}$, and $C = 100 \\mu\\text{F}$. If the circuit is connected to an AC source of $50 \\text{ Hz}$, calculate the impedance $Z$ and the phase angle $\\phi$.",
+        "solutionSteps": [
+          "Step 1: Calculate reactances: $X_L = 2\\pi(50)(0.1) \\approx 31.42 \\Omega$. $X_C = 1 / (2\\pi(50)(100 \\times 10^{-6})) \\approx 15.92 \\Omega$.",
+          "Step 2: Calculate impedance: $Z = \\sqrt{30^2 + (31.42 - 15.92)^2} = \\sqrt{900 + 15.5^2} \\approx 32.5 \\Omega$.",
+          "Step 3: Calculate phase angle: $\\tan \\phi = (31.42 - 15.92) / 30 = 0.513 \\implies \\phi = \\arctan(0.513) \\approx 27.16^\\circ$."
+        ],
+        "finalAnswer": "Impedance $Z \\approx 32.5 \\Omega$ and phase angle $\\phi \\approx 27.16^\\circ$"
+      },
+      {
+        "title": "Example 2 — Resonance Frequency",
+        "problem": "An LC circuit has an inductance $L = 20 \\text{ mH}$ and a capacitance $C = 50 \\text{ nF}$. Determine the resonant frequency $f_r$ of this circuit.",
+        "solutionSteps": [
+          "Step 1: Identify values: $L = 20 \\times 10^{-3} \\text{ H}$ and $C = 50 \\times 10^{-9} \\text{ F}$.",
+          "Step 2: Apply the resonance formula: $f_r = 1 / (2\\pi\\sqrt{LC})$.",
+          "Step 3: Calculation: $f_r = 1 / (2\\pi\\sqrt{(20 \\times 10^{-3})(50 \\times 10^{-9})}) = 1 / (2\\pi\\sqrt{1000 \\times 10^{-12}}) \\approx 1000 \\text{ Hz}$."
+        ],
+        "finalAnswer": "Resonant frequency $f_r = 1000 \\text{ Hz}$"
+      }
+    ],
+    "rapidRevision": [
+      "RMS value is always $\\sqrt{2}$ times the minimum value for sinusoidal AC.",
+      "In series LCR, minimum impedance ($Z=R$) occurs at resonance ($X_L=X_C$).",
+      "Power factor $\\cos \\phi$ is 1 only when $X_L = X_C = 0$ (purely resistive).",
+      "Reactive power $Q$ is measured in Volt-Amperes Reactive (VAR).",
+      "Resonant frequency $f_r$ depends only on $L$ and $C$, not $R$.",
+      "For a capacitor, $X_C$ is inversely proportional to frequency."
+    ],
+    "mnemonics": [
+      "L-C-R: Inductor leads current (ELI), Capacitor lags current (ICE).",
+      "Resonance: $f_r$ is the sweet spot where $X_L$ and $X_C$ meet."
+    ],
+    "ncertHighlights": [
+      "The derivation of RMS value from instantaneous values is a key conceptual point in NCERT.",
+      "The power triangle ($S^2 = P^2 + Q^2$) is explicitly detailed for AC power analysis.",
+      "The condition for resonance in a series LCR circuit ($X_L = X_C$) must be clearly stated.",
+      "The relationship $Q = \\frac{L}{R} \\sqrt{\\frac{C}{L}}$ is used to calculate the quality factor $Q$."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between average power and apparent power in AC?",
+        "answer": "Average power ($P$) is the real power dissipated (measured in Watts), while apparent power ($S$) is the total power supplied by the source ($S = V_{rms} I_{rms}$), measured in VA. $P$ is the useful work done, whereas $S$ includes reactive power."
+      },
+      {
+        "question": "Does the frequency of the AC source affect the resistance of a component?",
+        "answer": "No, resistance ($R$) is an intrinsic property of the material and is independent of frequency. However, inductive reactance ($X_L$) and capacitive reactance ($X_C$) are strongly dependent on the source frequency."
+      },
+      {
+        "question": "When is the power factor unity?",
+        "answer": "The power factor is unity ($\\cos \\phi = 1$) only when the circuit is purely resistive, meaning the net reactance $(X_L - X_C)$ is zero, which occurs at resonance in an LCR circuit."
+      },
+      {
+        "question": "What happens to impedance at resonance in a series LCR circuit?",
+        "answer": "At resonance, $X_L$ cancels $X_C$, causing the net reactance to be zero. Consequently, the total impedance $Z$ reaches its minimum value, which is equal to the resistance $R$ ($Z_{min} = R$)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-8-electromagnetic-waves",
+    "slug": "electromagnetic-waves",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 8,
+    "title": "Electromagnetic Waves",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (leph1)",
+        "readerHref": "/reader?book=leph1&ch=8&title=Class%2012%20Physics%20%E2%80%94%20Electromagnetic%20Waves",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph108.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Electromagnetic Waves: Detailed NCERT notes covering EM spectrum, properties, and essential formulas for CBSE, JEE, and NEET.",
+    "readTime": "11 min",
+    "keyTakeaway": "Electromagnetic waves are transverse waves propagating through vacuum at the speed of light, $c = 3 \\times 10^8 \\text{ m/s}$. Their properties (frequency, wavelength) are independent of the medium, defining the entire electromagnetic spectrum.",
+    "sections": [
+      {
+        "heading": "1. What Defines an Electromagnetic Wave and How Does It Propagate?",
+        "paragraphs": [
+          "An electromagnetic wave is a self-propagating disturbance in coupled electric ($\\vec{E}$) and magnetic ($\\vec{B}$) fields. Unlike mechanical waves, EM waves do not require a material medium for propagation; they travel perfectly through a vacuum at the universal speed of light, $c$. The electric and magnetic fields are mutually perpendicular to each other and also perpendicular to the direction of wave propagation. This transverse nature is fundamental to their behavior in free space.",
+          "The relationship between the magnitudes of the electric and magnetic fields in vacuum is strictly defined by the speed of light: $E = cB$. Furthermore, the speed $c$ is intrinsically linked to the permittivity of free space ($\\epsilon_0$) and the permeability of free space ($\\mu_0$) via the relation $c = \\frac{1}{\\sqrt{\\mu_0 \\epsilon_0}}$. Understanding this relationship is crucial for quantitative problems in JEE and NEET."
+        ],
+        "bullets": [
+          "EM waves are transverse waves.",
+          "Propagation speed in vacuum is constant: $c = 3 \\times 10^8 \\text{ m/s}$."
+        ],
+        "table": {
+          "caption": "Comparison of EM Wave Properties in Vacuum vs. Medium",
+          "headers": [
+            "Property",
+            "Vacuum",
+            "Dielectric Medium"
+          ],
+          "rows": [
+            [
+              "Speed",
+              "$c$",
+              "$v = c/n$"
+            ],
+            [
+              "Frequency",
+              "Constant",
+              "Constant"
+            ],
+            [
+              "Wavelength",
+              "$\\lambda$",
+              "$\\lambda/n$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Electromagnetic Spectrum: Classification and Energy",
+        "paragraphs": [
+          "The electromagnetic spectrum is a continuous range of frequencies, not a set of discrete waves. It spans from low-energy radio waves to high-energy gamma rays. The energy ($E$) carried by a single photon is directly proportional to its frequency ($\\nu$) via Planck's relation, $E = h\\nu$, where $h$ is Planck's constant. This relationship dictates that higher frequency waves (like X-rays or Gamma rays) carry significantly more energy per photon than lower frequency waves (like radio waves).",
+          "The order of the spectrum (Radio $\\to$ Microwave $\\to$ IR $\\to$ Visible $\\to$ UV $\\to$ X-ray $\\to$ Gamma) is determined by increasing frequency and decreasing wavelength. The visible region is merely a small subset, corresponding to wavelengths roughly between $400 \\text{ nm}$ (violet) and $700 \\text{ nm}$ (red). This spectral distribution is vital for applications in remote sensing and medical imaging."
+        ],
+        "bullets": [
+          "Energy $E \\propto \\nu$ (or $1/\\lambda$).",
+          "The spectrum is continuous, not discrete."
+        ],
+        "table": {
+          "caption": "EM Spectrum Order (Increasing Frequency)",
+          "headers": [
+            "Wave Type",
+            "Approx. Wavelength Range",
+            "Key Use"
+          ],
+          "rows": [
+            [
+              "Radio",
+              "> 10^3  m",
+              "Communication"
+            ],
+            [
+              "Microwave",
+              "1 mm - 1 m",
+              "Radar/Ovens"
+            ],
+            [
+              "Visible",
+              "400 - 700 nm",
+              "Vision"
+            ],
+            [
+              "Gamma",
+              "< 10  pm",
+              "Sterilization"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Maxwell's Equations and Wave Existence",
+        "paragraphs": [
+          "James Clerk Maxwell unified electricity and magnetism by formulating four fundamental equations. These equations, when applied to charge-free regions (vacuum), mathematically predict the existence of self-propagating EM waves. Specifically, the changing magnetic flux induces an electric field (Faraday's Law), and a changing electric flux induces a magnetic field (Ampere-Maxwell Law). This mutual induction sustains the wave indefinitely without external sources.",
+          "The wave equation derived from Maxwell's equations confirms that the speed of propagation must be $c = \\frac{1}{\\sqrt{\\mu_0 \\epsilon_0}}$. This theoretical derivation provided the first concrete evidence that light itself is an electromagnetic wave, solidifying the foundation of modern physics and linking electromagnetism directly to optics."
+        ],
+        "bullets": [
+          "Maxwell's equations predict $c$ based on fundamental constants.",
+          "The wave is sustained by the mutual induction between $\\vec{E}$ and $\\vec{B}$ fields."
+        ],
+        "table": {
+          "caption": "Key Maxwell Relations",
+          "headers": [
+            "Law",
+            "Concept",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "Faraday's Law",
+              "Changing $\\vec{B}$ creates $\\vec{E}$",
+              "Induction"
+            ],
+            [
+              "Ampere-Maxwell",
+              "Changing $\\vec{E}$ creates $\\vec{B}$",
+              "Self-propagation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Interaction with Matter: Reflection, Refraction, and Absorption",
+        "paragraphs": [
+          "When an EM wave encounters a boundary between two media (e.g., air and glass), it undergoes reflection and refraction, governed by Snell's Law, $n_1 \\sin \\theta_1 = n_2 \\sin \\theta_2$. The refractive index $n$ is related to the speed of light in that medium, $n = c/v$. Absorption occurs when the wave's energy is transferred to the material's internal energy (e.g., heating by microwaves).",
+          "The intensity ($I$) of an EM wave is proportional to the square of the electric field amplitude, $I \\propto E^2$. When passing through a medium, the intensity is reduced by the transmission coefficient, which depends on the refractive indices of the two media. This concept is crucial for understanding optical density and material transparency."
+        ],
+        "bullets": [
+          "Refraction follows Snell's Law.",
+          "Intensity $I$ is proportional to $E^2$."
+        ],
+        "table": {
+          "caption": "Wave Behavior Summary",
+          "headers": [
+            "Phenomenon",
+            "Governing Principle",
+            "Relevance"
+          ],
+          "rows": [
+            [
+              "Reflection",
+              "Law of Reflection ($\\theta_i = \\theta_r$)",
+              "Mirrors/Optics"
+            ],
+            [
+              "Refraction",
+              "Snell's Law",
+              "Lenses/Prisms"
+            ],
+            [
+              "Absorption",
+              "Energy transfer to matter",
+              "Heating/Spectroscopy"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Speed of EM Wave in Vacuum",
+        "formula": "$c = \\frac{1}{\\sqrt{\\mu_0 \\epsilon_0}}$",
+        "variablesAndUnits": "$c$: Speed ($2.998 \\times 10^8 \\text{ m/s}$); $\\mu_0$: Permeability of free space ($4\\pi \\times 10^{-7} \\text{ T m/A}$); $\\epsilon_0$: Permittivity of free space ($8.854 \\times 10^{-12} \\text{ F/m}$)",
+        "trapOrCondition": "Do not use $v = \\sqrt{k/m}$ here; $c$ is constant in vacuum, independent of charge or mass."
+      },
+      {
+        "name": "Photon Energy",
+        "formula": "$E = h\\nu = \\frac{hc}{\\lambda}$",
+        "variablesAndUnits": "$E$: Energy (J); $h$: Planck's constant ($6.626 \\times 10^{-34} \\text{ J s}$); $\\nu$: Frequency ($\\text{Hz}$); $\\lambda$: Wavelength ($\\text{m}$)",
+        "trapOrCondition": "NEET often asks for energy in eV; use $1 \\text{ eV} = 1.602 \\times 10^{-19} \\text{ J}$ for conversion."
+      },
+      {
+        "name": "Relationship between E and B fields",
+        "formula": "$E = cB$",
+        "variablesAndUnits": "$E$: Electric field strength ($\\text{V/m}$); $B$: Magnetic field strength ($\\text{T}$); $c$: Speed of light ($\\text{m/s}$)",
+        "trapOrCondition": "The fields are perpendicular to each other and to the direction of propagation."
+      },
+      {
+        "name": "Refractive Index Relation",
+        "formula": "$n = \\frac{c}{v}$",
+        "variablesAndUnits": "$n$: Refractive index (dimensionless); $c$: Speed in vacuum ($\\text{m/s}$); $v$: Speed in medium ($\\text{m/s}$)",
+        "trapOrCondition": "For optically rarer to denser medium, $n_{denser} > n_{rarer}$."
+      },
+      {
+        "name": "Intensity Relation",
+        "formula": "$I \\propto E^2$",
+        "variablesAndUnits": "$I$: Intensity ($\\text{W/m}^2$); $E$: Electric field amplitude ($\\text{V/m}$)",
+        "trapOrCondition": "Intensity is proportional to the square of the amplitude, not the amplitude itself."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Photon Energy Calculation",
+        "problem": "A photon of blue light has a wavelength of $450 \\text{ nm}$. Calculate the energy of this photon in Joules and in electron volts (eV). Use $h = 6.626 \\times 10^{-34} \\text{ J s}$ and $c = 3 \\times 10^8 \\text{ m/s}$.",
+        "solutionSteps": [
+          "Step 1: Convert wavelength to meters: $\\lambda = 450 \\times 10^{-9} \\text{ m}$.",
+          "Step 2: Calculate energy in Joules using $E = \\frac{hc}{\\lambda}$: $E = \\frac{(6.626 \\times 10^{-34} \\text{ J s})(3 \\times 10^8 \\text{ m/s})}{450 \\times 10^{-9} \\text{ m}}$.",
+          "Step 3: Convert Joules to eV using $1 \\text{ eV} = 1.602 \\times 10^{-19} \\text{ J}$."
+        ],
+        "finalAnswer": "Energy $\\approx 4.43 \\times 10^{-19} \\text{ J}$ or $2.77 \\text{ eV}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Speed in Medium",
+        "problem": "Light travels through a glass slab with a refractive index $n = 1.5$. What is the speed of light in this glass, and what is the ratio of the electric field magnitude in vacuum to the electric field magnitude in glass?",
+        "solutionSteps": [
+          "Step 1: Calculate speed $v$ using $v = c/n$: $v = (3 \\times 10^8 \\text{ m/s}) / 1.5$.",
+          "Step 2: Use the ratio $E_{vacuum} = cB$ and $E_{glass} = vB$ (since $B$ is related to $E$ by $B = E/c$ in vacuum and $B = E/v$ in medium, but more simply, $E_{glass} = n E_{vacuum}$ is incorrect; use $E_{glass} = E_{vacuum}/n$ if $B$ is constant, or relate fields directly). The correct ratio is $\\frac{E_{vacuum}}{E_{glass}} = n$.",
+          "Step 3: Determine the ratio: $\\frac{E_{vacuum}}{E_{glass}} = 1.5$."
+        ],
+        "finalAnswer": "Speed $v = 2 \\times 10^8 \\text{ m/s}$; Field Ratio $1.5:1$"
+      }
+    ],
+    "rapidRevision": [
+      "EM waves are transverse and require no medium.",
+      "Speed in vacuum is $c = 3 \\times 10^8 \\text{ m/s}$ always.",
+      "Photon energy $E$ is directly proportional to frequency $\\nu$.",
+      "The spectrum order is Radio $\\to$ Gamma (increasing $\\nu$).",
+      "Intensity $I \\propto E^2$.",
+      "Refraction follows Snell's Law: $n_1 \\sin \\theta_1 = n_2 \\sin \\theta_2$."
+    ],
+    "mnemonics": [
+      "R-M-I-V-U-X-G: Radio, Microwave, IR, Visible, UV, X-ray, Gamma (remembering the order of increasing energy).",
+      "E-B-P: Electric, Magnetic, Propagation are mutually perpendicular."
+    ],
+    "ncertHighlights": [
+      "The visible spectrum range is approximately $400 \\text{ nm}$ to $700 \\text{ nm}$.",
+      "The relationship $c = 1/\\sqrt{\\mu_0 \\epsilon_0}$ is derived from Maxwell's equations, not assumed.",
+      "Refractive index $n$ is defined as the ratio of vacuum speed to speed in the medium, $n = c/v$.",
+      "EM waves carry energy in discrete packets called photons, $E=h\\nu$."
+    ],
+    "faqs": [
+      {
+        "question": "Can electromagnetic waves travel through a vacuum?",
+        "answer": "Yes, electromagnetic waves are self-propagating disturbances in electric and magnetic fields and do not require any material medium to travel. They propagate at the speed of light, $c$, even in the vacuum of space."
+      },
+      {
+        "question": "What is the difference between frequency and wavelength in EM waves?",
+        "answer": "Frequency ($\\nu$) is the number of wave cycles passing a point per second ($\\text{Hz}$), while wavelength ($\\lambda$) is the spatial period of the wave (distance between two consecutive crests, $\\text{m}$). They are inversely related by $c = \\nu\\lambda$."
+      },
+      {
+        "question": "Why are high-energy waves like Gamma rays more dangerous than radio waves?",
+        "answer": "Energy per photon is proportional to frequency ($E=h\\nu$). Gamma rays have extremely high frequencies, meaning each photon carries significantly more energy, leading to greater ionizing and damaging potential to biological matter."
+      },
+      {
+        "question": "How does the speed of light change when entering glass?",
+        "answer": "The speed decreases from $c$ in vacuum to $v = c/n$ in the glass, where $n$ is the refractive index. This decrease in speed causes the wave to refract according to Snell's Law."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-9-ray-optics-and-optical-instruments",
+    "slug": "ray-optics-and-optical-instruments",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 9,
+    "title": "Ray Optics and Optical Instruments",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (leph2)",
+        "readerHref": "/reader?book=leph2&ch=1&title=Class%2012%20Physics%20%E2%80%94%20Ray%20Optics%20and%20Optical%20Instruments",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph201.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Ray Optics and Optical Instruments notes for CBSE, JEE, and NEET. Comprehensive theory, essential formulas, and solved examples for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Ray optics governs reflection and refraction using geometric paths, while optical instruments like lenses and mirrors are analyzed using lens/mirror formulas and magnification concepts. Understanding sign conventions is crucial for solving all problems accurately.",
+    "sections": [
+      {
+        "heading": "1. Reflection and Refraction: Laws and Sign Conventions",
+        "paragraphs": [
+          "Reflection occurs when light bounces off a surface, obeying the law that the angle of incidence equals the angle of reflection, $\\theta_i = \\theta_r$. Refraction is the bending of light as it passes from one medium to another, governed by Snell's Law, $n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$. The standard Cartesian sign convention must be strictly followed: incident light travels left to right, distances measured against the direction of incident light are negative, and heights above the principal axis are positive.",
+          "The refractive index $n$ of a medium is defined as the ratio of the speed of light in vacuum ($c$) to the speed of light in the medium ($v$), $n = c/v$. For a denser medium, $n > 1$. Total Internal Reflection (TIR) occurs when light travels from an optically denser to a rarer medium and the angle of incidence exceeds the critical angle, $\\sin\\theta_c = n_2/n_1$."
+        ],
+        "bullets": [
+          "Plane mirrors always form virtual, erect, and same-sized images.",
+          "For refraction at a plane surface, the angle of incidence equals the angle of refraction."
+        ],
+        "table": {
+          "caption": "Comparison of Reflection and Refraction",
+          "headers": [
+            "Phenomenon",
+            "Governing Law",
+            "Key Outcome"
+          ],
+          "rows": [
+            [
+              "Reflection",
+              "$\\theta_i = \\theta_r$",
+              "No change in speed or direction relative to surface normal"
+            ],
+            [
+              "Refraction",
+              "$n_1 \\sin\\theta_1 = n_2 \\sin\\theta_2$",
+              "Change in speed and bending of path"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Spherical Mirrors: Image Formation and Properties",
+        "paragraphs": [
+          "Spherical mirrors (concave and convex) form images based on the object's position relative to the pole (P), focus (F), and center of curvature (C). The mirror formula relates object distance ($u$), image distance ($v$), and focal length ($f$): $1/f = 1/v + 1/u$. For a concave mirror, $f$ is negative (by convention used in some texts, but standard NCERT uses $f$ as negative for concave when $u$ is negative), and for convex, $f$ is positive. Magnification, $m = -v/u$, indicates image nature; $m<0$ is real and inverted.",
+          "The radius of curvature $R$ is twice the focal length, $R = 2f$. For a concave mirror, $f = R/2$ (and $f$ is negative in the standard sign convention where $u$ is negative). Convex mirrors always produce virtual, erect, and diminished images, regardless of object position, as $f$ is always positive."
+        ],
+        "bullets": [
+          "Concave mirror can form real or virtual images.",
+          "Convex mirror always forms virtual, erect, and diminished images."
+        ],
+        "table": {
+          "caption": "Spherical Mirror Characteristics Summary",
+          "headers": [
+            "Mirror Type",
+            "Focal Length ($f$)",
+            "Image Nature (General)"
+          ],
+          "rows": [
+            [
+              "Concave",
+              "Negative (in standard convention)",
+              "Real or Virtual"
+            ],
+            [
+              "Convex",
+              "Positive",
+              "Virtual, Erect, Diminished"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Lenses: Refraction and Lens Maker's Equation",
+        "paragraphs": [
+          "Lenses (convex/converging and concave/diverging) refract light based on the lens formula: $1/f = 1/v - 1/u$. The power of a lens, $P$, is the reciprocal of its focal length in meters, $P = 1/f$ (Unit: Diopter, $D$). The Lens Maker's Equation relates focal length to the refractive indices of the lens material ($n$) and the surrounding medium: $1/f = (n-1) [1/R_1 - 1/R_2]$.",
+          "For a thin lens in air, if $R_1$ and $R_2$ are the radii of curvature, the sign convention dictates that if the surface is convex towards the incident light, $R$ is positive; if concave, $R$ is negative. A convex lens ($f>0$) converges light, while a concave lens ($f<0$) diverges it. Magnification is $m = v/u$ for lenses."
+        ],
+        "bullets": [
+          "Power $P$ is measured in Diopters ($D = m^{-1}$)",
+          "Lens Maker's equation is derived from the refraction at two spherical surfaces."
+        ],
+        "table": {
+          "caption": "Lens vs. Mirror Formula Comparison",
+          "headers": [
+            "Relation",
+            "Mirror Formula",
+            "Lens Formula"
+          ],
+          "rows": [
+            [
+              "Focal Length",
+              "$1/f = 1/v + 1/u$",
+              "$1/f = 1/v - 1/u$"
+            ],
+            [
+              "Magnification",
+              "$m = -v/u$",
+              "$m = v/u$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Optical Instruments: Magnification and Applications",
+        "paragraphs": [
+          "Compound instruments like the human eye, microscope, and telescope utilize combinations of lenses to achieve high magnification. The angular magnification of a simple telescope (normal adjustment) is given by $M = L/f_o$, where $L$ is the tube length and $f_o$ is the objective focal length. Microscopes use a combination of objective and eyepiece magnification, $M = M_o \\times M_e$.",
+          "The eye functions as a converging lens with a near point of $25 \\text{ cm}$ and a far point of infinity. Accommodation involves changing the focal length of the crystalline lens. Defects like myopia (near point $< 25 \\text{ cm}$) and hypermetropia (near point $> 25 \\text{ cm}$) are corrected using appropriate corrective lenses (concave for myopia, convex for hypermetropia)."
+        ],
+        "bullets": [
+          "Telescope magnification depends on objective and eyepiece focal lengths.",
+          "Myopia correction requires a diverging lens ($f<0$)."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mirror Formula",
+        "formula": "$1/f = 1/v + 1/u$",
+        "variablesAndUnits": "f: focal length (m), v: image distance (m), u: object distance (m)",
+        "trapOrCondition": "Sign convention is critical: $u$ is always negative for real objects."
+      },
+      {
+        "name": "Lens Formula",
+        "formula": "$1/f = 1/v - 1/u$",
+        "variablesAndUnits": "f: focal length (m), v: image distance (m), u: object distance (m)",
+        "trapOrCondition": "The minus sign distinguishes lens from mirror formulas."
+      },
+      {
+        "name": "Magnification (Mirror)",
+        "formula": "$m = -v/u$",
+        "variablesAndUnits": "m: magnification (unitless), v: image distance (m), u: object distance (m)",
+        "trapOrCondition": "Negative $m$ implies a real and inverted image."
+      },
+      {
+        "name": "Power of Lens",
+        "formula": "$P = 1/f$",
+        "variablesAndUnits": "P: power (Diopter, $D=m^{-1}$), f: focal length (m)",
+        "trapOrCondition": "If $f$ is in cm, $P$ must be calculated using $f$ in meters."
+      },
+      {
+        "name": "Lens Maker's Equation",
+        "formula": "$1/f = (n-1) [1/R_1 - 1/R_2]$",
+        "variablesAndUnits": "n: refractive index of lens (unitless), R1, R2: radii of curvature (m)",
+        "trapOrCondition": "Signs of $R_1$ and $R_2$ depend on the direction of light incidence."
+      },
+      {
+        "name": "TIR Condition",
+        "formula": "$\\sin\\theta_c = n_2/n_1$",
+        "variablesAndUnits": "$\\theta_c$: critical angle (degrees), $n_1, n_2$: refractive indices (unitless)",
+        "trapOrCondition": "TIR only occurs when light travels from denser ($n_1$) to rarer ($n_2$) medium."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Concave Mirror Image Location",
+        "problem": "An object is placed $15 \\text{ cm}$ from a concave mirror of focal length $10 \\text{ cm}$. Determine the position and nature of the image.",
+        "solutionSteps": [
+          "Use the mirror formula: $1/f = 1/v + 1/u$. Given $f = -10 \\text{ cm}$ (concave), $u = -15 \\text{ cm}$.",
+          "$1/v = 1/f - 1/u = 1/(-10) - 1/(-15) = -1/10 + 1/15 = (-3+2)/30 = -1/30$.",
+          "Therefore, $v = -30 \\text{ cm}$. The negative sign indicates a real image formed on the same side as the object."
+        ],
+        "finalAnswer": "The image is formed at $30 \\text{ cm}$ in front of the mirror (Real and Inverted)."
+      },
+      {
+        "title": "Illustrative Example 2 — Lens Power and Correction",
+        "problem": "A person requires a lens of power $-2.5 \\text{ D}$ to correct their vision. What is the focal length of this lens, and what vision defect does it correct?",
+        "solutionSteps": [
+          "Use the power formula: $P = 1/f$. Given $P = -2.5 \\text{ D}$.",
+          "$f = 1/P = 1/(-2.5) = -0.4 \\text{ m}$, which is $-40 \\text{ cm}$.",
+          "A negative focal length corresponds to a diverging lens, which corrects myopia (nearsightedness)."
+        ],
+        "finalAnswer": "The focal length is $-40 \\text{ cm}$, correcting Myopia."
+      }
+    ],
+    "rapidRevision": [
+      "Concave mirror: $f$ is negative (by convention); Convex mirror: $f$ is positive.",
+      "Lens power $P$ is measured in Diopters ($D=m^{-1}$), not meters.",
+      "TIR requires light to move from optically denser to rarer medium.",
+      "Myopia is corrected by a diverging (concave) lens; Hypermetropia by a converging (convex) lens.",
+      "For a thin lens, $m = v/u$; for a mirror, $m = -v/u$.",
+      "The radius of curvature $R = 2f$ for spherical surfaces."
+    ],
+    "mnemonics": [
+      "M-C-C: Mirror Concave Converges (forms real images).",
+      "L-C-D: Lens Convex Diverges (converges light, positive $f$)."
+    ],
+    "ncertHighlights": [
+      "The derivation of the Lens Maker's formula relies on refraction at two spherical surfaces.",
+      "The sign convention for spherical mirrors dictates $u$ is always negative for real objects.",
+      "The human eye's near point is $25 \\text{ cm}$, and far point is infinity.",
+      "Total Internal Reflection is the principle behind optical fibers."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between focal length and radius of curvature?",
+        "answer": "The radius of curvature $R$ is twice the focal length $f$, i.e., $R = 2f$. They are related geometrically for spherical mirrors and lenses."
+      },
+      {
+        "question": "When does a concave mirror form a virtual image?",
+        "answer": "A concave mirror forms a virtual, erect, and magnified image only when the object is placed between the pole (P) and the principal focus (F)."
+      },
+      {
+        "question": "What is the unit of optical power?",
+        "answer": "The unit of optical power is the Diopter ($D$), which is equivalent to $m^{-1}$, where $m$ is the focal length measured in meters."
+      },
+      {
+        "question": "Why is the sign convention important in ray optics?",
+        "answer": "The sign convention ensures that the physical nature of the image (real/virtual, upright/inverted) is correctly represented by the algebraic signs of $u, v, f$, preventing calculation errors."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-10-wave-optics",
+    "slug": "wave-optics",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 10,
+    "title": "Wave Optics",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (leph2)",
+        "readerHref": "/reader?book=leph2&ch=2&title=Class%2012%20Physics%20%E2%80%94%20Wave%20Optics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph202.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Wave Optics notes for CBSE, JEE, and NEET. Comprehensive coverage of interference, diffraction, and polarization with essential formulas and rapid revision tips.",
+    "readTime": "11 min",
+    "keyTakeaway": "Wave Optics fundamentally explains phenomena like interference and diffraction using Huygens' principle, distinguishing it from geometrical optics. Understanding path difference, phase difference, and polarization is crucial for high scores in competitive exams.",
+    "sections": [
+      {
+        "heading": "1. What is Wave Optics and Huygens' Principle?",
+        "paragraphs": [
+          "Wave Optics deals with the behavior of light when it exhibits wave characteristics, primarily interference and diffraction, which cannot be explained by simple ray tracing of geometrical optics. The cornerstone of this field is Huygens' Principle, which posits that every point on a wavefront, at any instant, acts as a source of secondary spherical wavelets, and the new wavefront at a later time is the envelope of these secondary wavelets. This principle successfully explains refraction and reflection in a wave manner.",
+          "The application of Huygens' principle allows us to derive wave phenomena rigorously. For instance, in reflection from a plane surface, the reflected wavefront is simply the envelope of the secondary wavelets originating from the original wavefront, maintaining the original shape but reversed in direction. This concept is vital for understanding thin films and interference patterns."
+        ],
+        "bullets": [
+          "Huygens' Principle is the foundation for deriving wave phenomena.",
+          "Wavefront is the locus of points vibrating in phase."
+        ],
+        "table": {
+          "caption": "Comparison: Geometrical vs. Wave Optics",
+          "headers": [
+            "Concept",
+            "Geometrical Optics",
+            "Wave Optics"
+          ],
+          "rows": [
+            [
+              "Light Propagation",
+              "Rays (Straight lines)",
+              "Wavefronts (Envelopes)"
+            ],
+            [
+              "Shadows/Refraction",
+              "Sharp boundaries",
+              "Diffraction/Interference"
+            ],
+            [
+              "Applicability",
+              "Large scale, small apertures",
+              "Small scale, apertures comparable to $\\lambda$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Interference: Constructive and Destructive Conditions",
+        "paragraphs": [
+          "Interference occurs when two or more coherent waves superimpose. Coherence requires constant phase difference and constant amplitude ratio between the sources. For Young's Double Slit Experiment (YDSE), the path difference $\\Delta x$ determines the resultant intensity. Constructive interference occurs when the path difference is an integer multiple of the wavelength, leading to maximum intensity, while destructive interference occurs when the path difference is a half-integer multiple of the wavelength, resulting in minimum intensity.",
+          "The fringe width, $\\beta$, in YDSE is a critical measurable quantity, directly dependent on the slit separation ($d$), screen distance ($D$), and wavelength ($\\lambda$). A smaller fringe width implies a larger slit separation or a shorter wavelength, which is a common point of confusion in competitive exams. The phase difference $\\phi$ is related to the path difference by $\\phi = \\frac{2\\pi}{\\lambda} \\Delta x$."
+        ],
+        "bullets": [
+          "Coherence requires constant phase and amplitude ratio.",
+          "Maximum intensity occurs when $\\Delta x = n\\lambda$ ($n=0, 1, 2, ...$)."
+        ]
+      },
+      {
+        "heading": "3. Diffraction: Single Slit and Circular Aperture",
+        "paragraphs": [
+          "Diffraction is the bending of waves around obstacles or through small apertures. For a single slit of width $a$, the central maximum has a width of $2\\lambda/a$, and the minima occur when $a\\sin\\theta = n\\lambda$ ($n=1, 2, 3, ...$). Unlike interference, diffraction patterns are not strictly periodic; the central maximum is broader than the secondary maxima.",
+          "In a circular aperture of diameter $D$, the intensity distribution follows the Airy pattern, characterized by the first minimum occurring at an angular position $\\sin\\theta = 1.22\\lambda/D$. This $1.22$ factor is a key differentiator from the single-slit formula and is frequently tested in JEE Advanced level problems, distinguishing it from simple sinusoidal patterns."
+        ],
+        "bullets": [
+          "Single-slit minima condition: $a\\sin\\theta = n\\lambda$ ($n \\ge 1$).",
+          "Airy pattern governs circular aperture diffraction."
+        ]
+      },
+      {
+        "heading": "4. Polarization: Nature and Types",
+        "paragraphs": [
+          "Polarization is the restriction of the vibration of a transverse wave to a single plane. Unpolarized light has electric field vectors oscillating in all planes perpendicular to propagation. Polarizing filters, like Nicol prisms or Polaroid sheets, allow only the component of the electric field vibrating parallel to their transmission axis to pass. Malus's Law, $I = I_0 \\cos^2\\theta$, governs the intensity transmitted through a second polarizer, where $\\theta$ is the angle between the transmission axes.",
+          "Brewster's Law, $\\tan\\theta_p = n$, defines the polarizing angle $\\theta_p$ for light incident on a dielectric surface, where $n$ is the refractive index. At this angle, the reflected light is perfectly plane-polarized perpendicular to the plane of incidence, a crucial concept for understanding reflection polarization."
+        ],
+        "bullets": [
+          "Malus's Law applies to light passing through two polaroids.",
+          "Brewster's angle relates to the refractive index $n$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Fringe Width in YDSE",
+        "formula": "$\\beta = \\frac{\\lambda D}{d}$",
+        "variablesAndUnits": "$\\beta$: Fringe width (m); $\\lambda$: Wavelength (m); $D$: Screen distance (m); $d$: Slit separation (m)",
+        "trapOrCondition": "Ensure $D$ and $d$ are in the same units; $\\beta$ is independent of the source distance."
+      },
+      {
+        "name": "Single Slit Minima Condition",
+        "formula": "$a\\sin\\theta = n\\lambda$ ($n=1, 2, ...$)",
+        "variablesAndUnits": "$a$: Slit width (m); $\\theta$: Angular position (radians); $\\lambda$: Wavelength (m); $n$: Integer",
+        "trapOrCondition": "The $n=0$ case corresponds to the central maximum, not a minimum."
+      },
+      {
+        "name": "Airy Pattern First Minimum",
+        "formula": "$\\sin\\theta = \\frac{1.22\\lambda}{D}$",
+        "variablesAndUnits": "$\\theta$: Angular position (radians); $\\lambda$: Wavelength (m); $D$: Aperture diameter (m)",
+        "trapOrCondition": "This factor $1.22$ is specific to circular apertures and not applicable to rectangular slits."
+      },
+      {
+        "name": "Malus's Law",
+        "formula": "$I = I_0 \\cos^2\\theta$",
+        "variablesAndUnits": "$I$: Transmitted intensity (W); $I_0$: Incident intensity (W); $\\theta$: Angle between polarizers (degrees)",
+        "trapOrCondition": "Maximum transmission ($I=I_0$) occurs when $\\theta=0^\\circ$ (parallel axes)."
+      },
+      {
+        "name": "Brewster's Law",
+        "formula": "$\\tan\\theta_p = n$",
+        "variablesAndUnits": "$\\theta_p$: Brewster's angle (degrees); $n$: Refractive index of the medium (unitless)",
+        "trapOrCondition": "This law applies only to reflection from a boundary between two media."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "YDSE Fringe Width Calculation",
+        "problem": "In a YDSE setup, the distance between the slits is $0.5 \\text{ mm}$, the screen is placed $2.0 \\text{ m}$ away, and the light used has a wavelength of $500 \\text{ nm}$. Calculate the fringe width $\\beta$.",
+        "solutionSteps": [
+          "Convert all units to SI: $d = 0.5 \\times 10^{-3} \\text{ m}$, $D = 2.0 \\text{ m}$, $\\lambda = 500 \\times 10^{-9} \\text{ m}$.",
+          "Apply the fringe width formula: $\\beta = \\frac{\\lambda D}{d}$.",
+          "Substitute values: $\\beta = \\frac{(500 \\times 10^{-9} \\text{ m}) (2.0 \\text{ m})}{0.5 \\times 10^{-3} \\text{ m}} = 2.0 \\times 10^{-3} \\text{ m}$."
+        ],
+        "finalAnswer": "$\\beta = 2.0 \\text{ mm}$"
+      }
+    ],
+    "rapidRevision": [
+      "Coherence requires constant phase difference and amplitude ratio.",
+      "YDSE fringe width $\\beta$ is proportional to $\\lambda$ and $D$, and inversely proportional to $d$.",
+      "Single-slit minima are given by $a\\sin\\theta = n\\lambda$ ($n \\ge 1$).",
+      "Airy pattern uses $1.22\\lambda/D$ for the first minimum in circular apertures.",
+      "Malus's Law dictates intensity reduction by $\\cos^2\\theta$.",
+      "Brewster's angle $\\theta_p$ is defined by $\\tan\\theta_p = n$."
+    ],
+    "mnemonics": [
+      "YDSE: $\\beta$ is $\\lambda D/d$ (Think: $\\lambda$ is the 'size' of the wave, $D$ is the 'distance' it travels, $d$ is the 'separation').",
+      "Polarization: Malus ($\\cos^2\\theta$) governs intensity change; Brewster ($\\tan\\theta_p = n$) governs reflection polarization."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that interference requires coherent sources, not just monochromatic light.",
+      "The derivation of fringe width $\\beta$ in YDSE must clearly show the small angle approximation $\\sin\\theta \\approx \\tan\\theta = y/D$.",
+      "The difference between single-slit minima ($n=1, 2, ...$) and interference maxima ($n=0, 1, 2, ...$) is a key distinction.",
+      "Polarization is a property of transverse waves; longitudinal waves cannot be polarized in the standard sense."
+    ],
+    "faqs": [
+      {
+        "question": "Is diffraction always weaker than interference?",
+        "answer": "No, they are distinct phenomena. Interference requires two or more coherent sources, while diffraction occurs when waves pass through an aperture or around an edge, even from a single source."
+      },
+      {
+        "question": "What is the condition for constructive interference in YDSE?",
+        "answer": "Constructive interference occurs when the path difference $\\Delta x$ between the waves from the two slits is an integer multiple of the wavelength, i.e., $\\Delta x = n\\lambda$, where $n=0, 1, 2, ...$."
+      },
+      {
+        "question": "How does the Airy pattern differ from the single-slit pattern?",
+        "answer": "The Airy pattern, from a circular aperture, has a first minimum at $\\sin\\theta = 1.22\\lambda/D$, whereas the single-slit pattern has its first minimum at $\\sin\\theta = \\lambda/a$. The $1.22$ factor accounts for the circular geometry."
+      },
+      {
+        "question": "When is Malus's Law applicable?",
+        "answer": "Malus's Law, $I = I_0 \\cos^2\\theta$, is strictly applicable only when the incident light ($I_0$) is already plane-polarized, and it describes the intensity after passing through a second polarizer."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-11-dual-nature-of-radiation-and-matter",
+    "slug": "dual-nature-of-radiation-and-matter",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 11,
+    "title": "Dual Nature of Radiation and Matter",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (leph2)",
+        "readerHref": "/reader?book=leph2&ch=3&title=Class%2012%20Physics%20%E2%80%94%20Dual%20Nature%20of%20Radiation%20and%20Matter",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph203.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Dual Nature of Radiation and Matter notes for CBSE, JEE, and NEET. Comprehensive theory, essential formulas, and solved examples for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "The dual nature posits that both light and matter exhibit wave-particle duality, necessitating quantum mechanical descriptions. Photoelectric effect and de Broglie wavelength are key experimental proofs of this fundamental concept.",
+    "sections": [
+      {
+        "heading": "1. What is Wave-Particle Duality and its Historical Context?",
+        "paragraphs": [
+          "The concept of wave-particle duality challenges classical physics, which treated light purely as a wave (Maxwell) or matter purely as particles (Newton). Early experiments, like Young's double-slit, strongly supported the wave nature of light. However, phenomena like the photoelectric effect could not be explained by classical wave theory, necessitating Planck's quantum hypothesis and Einstein's photon concept.",
+          "This duality is not a contradiction but a manifestation of quantum reality; entities possess both wave-like and particle-like characteristics depending on the experimental setup used for observation. Matter, traditionally viewed as particles (e.g., electrons), also exhibits wave properties, quantified by de Broglie's hypothesis, bridging the gap between light and matter."
+        ],
+        "bullets": [
+          "Light exhibits particle nature (photons) in interactions like photoelectric effect.",
+          "Matter exhibits wave nature (matter waves) as described by de Broglie's relation.",
+          "Quantum mechanics is required for a complete description of these phenomena."
+        ],
+        "table": {
+          "caption": "Comparison of Classical vs. Quantum View of Light",
+          "headers": [
+            "Concept",
+            "Classical View",
+            "Quantum View"
+          ],
+          "rows": [
+            [
+              "Light Energy",
+              "Continuous wave energy",
+              "Quantized packets (photons)"
+            ],
+            [
+              "Interaction",
+              "Electromagnetic wave interaction",
+              "Particle-like collision (photon emission)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Photoelectric Effect: Particle Nature of Light",
+        "paragraphs": [
+          "The photoelectric effect involves the emission of electrons (photoelectrons) from a metal surface when light of sufficiently high frequency strikes it. Einstein explained this by proposing that light energy is delivered in discrete quanta, photons, where the energy of one photon is $E = h\\nu$. The maximum kinetic energy ($KE_{max}$) of the emitted electron is determined by the photon energy minus the work function ($\\phi$) of the metal, $KE_{max} = h\\nu - \\phi$.",
+          "Crucially, the kinetic energy depends only on the frequency ($\\nu$) of the incident light, not its intensity. Intensity only affects the number of photons striking the surface, thus affecting the photoelectric current, not the maximum energy of individual electrons. This directly refutes classical wave theory predictions."
+        ],
+        "bullets": [
+          "Threshold frequency ($\\nu_0$) is the minimum frequency required for emission, where $h\\nu_0 = \\phi$.",
+          "Stopping potential ($V_s$) is related to $KE_{max}$ by $KE_{max} = e|V_s|$.",
+          "The relationship is linear between $KE_{max}$ and $\\nu$."
+        ],
+        "table": {
+          "caption": "Photoelectric Effect Parameters",
+          "headers": [
+            "Parameter",
+            "Relation",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "Work Function ($\\phi$)",
+              "$h\\nu_0$",
+              "Minimum energy required to eject an electron"
+            ],
+            [
+              "Stopping Potential ($V_s$)",
+              "$e|V_s| = h\\nu - \\phi$",
+              "Direct measure of maximum kinetic energy"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. De Broglie Hypothesis: Wave Nature of Matter",
+        "paragraphs": [
+          "Louis de Broglie postulated that if light (a wave) can behave as a particle (photon), then matter particles (like electrons) must also exhibit wave properties. He related the momentum ($p$) of a particle to its associated wavelength ($\\lambda$) via the equation $\\lambda = h/p$. This hypothesis successfully explained the observed diffraction patterns of electron beams, confirming the wave nature of matter.",
+          "The de Broglie wavelength is inversely proportional to the momentum. For a particle with mass $m$ and velocity $v$, the momentum is $p = mv$, leading to $\\lambda = h/(mv)$. This concept is vital for understanding electron diffraction and quantum confinement in modern physics."
+        ],
+        "bullets": [
+          "$\\lambda$ depends on momentum, not mass alone.",
+          "It is most pronounced for particles with very small momentum (e.g., electrons).",
+          "Experimental verification was achieved using Davisson-Germer experiment."
+        ],
+        "table": {
+          "caption": "De Broglie Wavelength Dependence",
+          "headers": [
+            "Case",
+            "Wavelength ($\\lambda$)",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Low Momentum ($p \\to 0$)",
+              "$\\lambda \\to \\infty$",
+              "Wave nature dominates"
+            ],
+            [
+              "High Momentum ($p \\to \\infty$)",
+              "$\\lambda \\to 0$",
+              "Particle nature dominates"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Connecting the Concepts: Energy and Momentum Quantization",
+        "paragraphs": [
+          "The photoelectric effect deals with energy quantization ($E=h\\nu$), while de Broglie deals with momentum quantization ($\\lambda=h/p$). Both stem from the fundamental constant $h$, linking the particle and wave descriptions. In quantum mechanics, energy and momentum are not continuous variables but exist in discrete packets or states. This unification is the core achievement of early quantum theory.",
+          "For a particle accelerated through a potential difference $V$, its kinetic energy is $KE = eV$. Equating this to the photon energy concept ($h\\nu$) and using the de Broglie relation allows for comprehensive calculation of electron wavelengths in devices like electron microscopes, where $\\lambda$ must be small for high resolution."
+        ],
+        "bullets": [
+          "$E = h\\nu$ (Energy of photon)",
+          "$p = h/\\lambda$ (Momentum of matter)",
+          "Both $h$ and $e$ are fundamental constants in these relations."
+        ],
+        "table": {
+          "caption": "Fundamental Relations Summary",
+          "headers": [
+            "Quantity",
+            "Relation",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Photon Energy",
+              "$h\\nu$",
+              "J"
+            ],
+            [
+              "De Broglie Wavelength",
+              "$h/p$",
+              "m"
+            ],
+            [
+              "Photoelectric KE",
+              "$h\\nu - \\phi$",
+              "J"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Einstein's Photoelectric Equation",
+        "formula": "$KE_{max} = h\\nu - \\phi$",
+        "variablesAndUnits": "$KE_{max}$: Maximum Kinetic Energy (J); $h$: Planck's constant ($6.626 \\times 10^{-34} \\text{ J s}$); $\\nu$: Frequency (Hz); $\\phi$: Work function (J)",
+        "trapOrCondition": "Intensity affects current, not $KE_{max}$. $\\phi$ is material-dependent, not light-dependent."
+      },
+      {
+        "name": "De Broglie Wavelength",
+        "formula": "$\\lambda = \\frac{h}{p} = \\frac{h}{mv}$",
+        "variablesAndUnits": "$\\lambda$: Wavelength (m); $h$: Planck's constant (J s); $p$: Momentum (kg m/s); $m$: Mass (kg); $v$: Velocity (m/s)",
+        "trapOrCondition": "For electrons accelerated by voltage $V$, $p = \\sqrt{2m(eV)}$."
+      },
+      {
+        "name": "Kinetic Energy from Voltage",
+        "formula": "$KE = eV$",
+        "variablesAndUnits": "$KE$: Kinetic Energy (J); $e$: Elementary charge ($1.602 \\times 10^{-19} \\text{ C}$); $V$: Potential Difference (V)",
+        "trapOrCondition": "Ensure unit consistency: if $V$ is in Volts, $KE$ is in Joules."
+      },
+      {
+        "name": "Threshold Frequency",
+        "formula": "$\\nu_0 = \\frac{\\phi}{h}$",
+        "variablesAndUnits": "$\\nu_0$: Threshold Frequency (Hz); $\\phi$: Work function (J); $h$: Planck's constant (J s)",
+        "trapOrCondition": "If $\\nu < \\nu_0$, no photoemission occurs, regardless of light intensity."
+      },
+      {
+        "name": "Momentum in terms of Wavelength",
+        "formula": "$p = \\frac{h}{\\lambda}$",
+        "variablesAndUnits": "$p$: Momentum (kg m/s); $h$: Planck's constant (J s); $\\lambda$: Wavelength (m)",
+        "trapOrCondition": "This relation is fundamental to matter waves; it applies to all matter."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Photoelectric Effect Calculation",
+        "problem": "When monochromatic light of frequency $1.5 \\times 10^{15} \\text{ Hz}$ falls on a metal surface, the maximum kinetic energy of the emitted photoelectrons is measured to be $1.8 \\text{ eV}$. Calculate the work function ($\\phi$) of the metal.",
+        "solutionSteps": [
+          "Convert $KE_{max}$ to Joules: $KE_{max} = 1.8 \\text{ eV} \\times (1.602 \\times 10^{-19} \\text{ J/eV}) \\approx 2.88 \\times 10^{-19} \\text{ J}$.",
+          "Use Einstein's equation: $\\phi = h\\nu - KE_{max}$.",
+          "Calculate $h\\nu$: $(6.626 \\times 10^{-34} \\text{ J s}) \\times (1.5 \\times 10^{15} \\text{ Hz}) \\approx 9.94 \\times 10^{-19} \\text{ J}$.",
+          "Calculate $\\phi$: $\\phi = (9.94 \\times 10^{-19} \\text{ J}) - (2.88 \\times 10^{-19} \\text{ J}) = 7.06 \\times 10^{-19} \\text{ J}$."
+        ],
+        "finalAnswer": "The work function $\\phi$ is $7.06 \\times 10^{-19} \\text{ J}$ (or $4.41 \\text{ eV}$)."
+      },
+      {
+        "title": "Example 2 — De Broglie Wavelength of an Electron",
+        "problem": "An electron (mass $9.11 \\times 10^{-31} \\text{ kg}$) is accelerated through a potential difference of $100 \\text{ V}$. Determine its de Broglie wavelength. (Use $h = 6.626 \\times 10^{-34} \\text{ J s}$ and $e = 1.602 \\times 10^{-19} \\text{ C}$).",
+        "solutionSteps": [
+          "Calculate Kinetic Energy: $KE = eV = (1.602 \\times 10^{-19} \\text{ C}) \\times (100 \\text{ V}) = 1.602 \\times 10^{-17} \\text{ J}$.",
+          "Calculate Momentum: $p = \\sqrt{2m(KE)} = \\sqrt{2 \\times (9.11 \\times 10^{-31} \\text{ kg}) \\times (1.602 \\times 10^{-17} \\text{ J})} \\approx 5.39 \\times 10^{-24} \\text{ kg m/s}$.",
+          "Calculate Wavelength: $\\lambda = h/p = (6.626 \\times 10^{-34} \\text{ J s}) / (5.39 \\times 10^{-24} \\text{ kg m/s}) \\approx 1.23 \\times 10^{-10} \\text{ m}$."
+        ],
+        "finalAnswer": "The de Broglie wavelength of the electron is $1.23 \\times 10^{-10} \\text{ m}$."
+      }
+    ],
+    "rapidRevision": [
+      "Light exhibits particle nature (photons) in energy exchange ($E=h\\nu$).",
+      "Matter exhibits wave nature ($\\lambda=h/p$), verified by electron diffraction.",
+      "Photoelectric effect depends on frequency, not intensity.",
+      "Work function $\\phi$ is the minimum energy required for electron emission.",
+      "For an electron accelerated by $V$, $\\lambda = \\frac{h}{\\sqrt{2m(eV)}}$.",
+      "The constant $h$ unifies wave and particle descriptions across light and matter."
+    ],
+    "mnemonics": [
+      "P-W Duality: Particles have Waves, Waves have Packets (Photons).",
+      "Photoelectric Rule: $KE_{max} = h\\nu - \\phi$ (Energy balance)."
+    ],
+    "ncertHighlights": [
+      "The Davisson-Germer experiment provided direct experimental evidence for the wave nature of matter (electron diffraction).",
+      "The photoelectric effect is fundamentally a quantum phenomenon, not explained by classical wave theory.",
+      "The relationship $\\lambda = h/p$ is valid for all matter, not just electrons.",
+      "The threshold frequency $\\nu_0$ is directly related to the material's work function $\\phi$."
+    ],
+    "faqs": [
+      {
+        "question": "Does light have both wave and particle nature simultaneously?",
+        "answer": "It exhibits both natures depending on the interaction; it acts as a wave in propagation (interference) and as a particle (photon) in energy exchange (photoelectric effect)."
+      },
+      {
+        "question": "Why is the photoelectric effect not explained by classical physics?",
+        "answer": "Classical theory predicts emission depends on intensity and frequency should not matter for $KE_{max}$, which contradicts experimental observation."
+      },
+      {
+        "question": "What is the significance of the de Broglie wavelength for electrons?",
+        "answer": "It allows for the wave nature of matter to be observed, enabling high-resolution imaging techniques like electron microscopes."
+      },
+      {
+        "question": "What is the relationship between stopping potential and photon energy?",
+        "answer": "The maximum kinetic energy, $e|V_s|$, is equal to the incident photon energy minus the work function: $e|V_s| = h\\nu - \\phi$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-12-atoms",
+    "slug": "atoms",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 12,
+    "title": "Atoms",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 12 PDF (leph2)",
+        "readerHref": "/reader?book=leph2&ch=4&title=Class%2012%20Physics%20%E2%80%94%20Atoms",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph204.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Atoms: Detailed NCERT notes covering Bohr's Model, Hydrogen Spectrum, Rydberg formula, and quantum concepts for CBSE, JEE, and NEET.",
+    "readTime": "11 min",
+    "keyTakeaway": "The Bohr model successfully explained the discrete energy levels and spectral lines of the hydrogen atom using quantized angular momentum, despite its limitations for multi-electron systems. Understanding the Rydberg formula and energy transitions ($E = h\\nu$) is crucial for solving spectral series problems in exams.",
+    "sections": [
+      {
+        "heading": "1. Limitations of Rutherford's Model and Introduction to Bohr's Postulates",
+        "paragraphs": [
+          "Rutherford's planetary model, while revolutionary for establishing the nuclear structure of the atom, failed fundamentally because classical electromagnetism predicted that an accelerating electron orbiting a nucleus must continuously radiate energy. This continuous energy loss would cause the electron to spiral into the nucleus in a fraction of a second, meaning stable atoms could not exist according to classical physics. This instability necessitated the introduction of quantum concepts.",
+          "Niels Bohr addressed this by imposing quantization conditions on the electron's motion within the atom. His postulates stipulated that electrons revolve only in specific, stable, non-radiating orbits, and that angular momentum is quantized. This quantization is the bridge between classical mechanics and quantum reality, leading directly to the discrete energy levels observed in atomic spectra, particularly for hydrogen-like species."
+        ],
+        "bullets": [
+          "Classical physics predicts atomic collapse; Bohr introduced stable, quantized orbits.",
+          "Quantization condition: Angular momentum $L = mvr = n\\frac{h}{2\\pi}$, where $n$ is an integer ($n=1, 2, 3, ...$).",
+          "Energy is only emitted or absorbed during transitions between these fixed energy levels."
+        ],
+        "table": {
+          "caption": "Comparison of Rutherford vs. Bohr Model",
+          "headers": [
+            "Concept",
+            "Rutherford Model",
+            "Bohr Model"
+          ],
+          "rows": [
+            [
+              "Stability",
+              "Unstable (predicted collapse)",
+              "Stable (due to quantized orbits)"
+            ],
+            [
+              "Energy",
+              "Continuous emission",
+              "Discrete energy levels ($E_n$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Derivation and Significance of Bohr's Energy Levels",
+        "paragraphs": [
+          "By applying the quantization condition to the centripetal force balancing the Coulomb force, Bohr derived the allowed radii and corresponding energy levels for a hydrogen-like atom (one electron, charge $Ze$). The allowed radius is given by $r_n = \\frac{n^2 a_0}{Z}$, where $a_0$ is the Bohr radius for hydrogen ($a_0 \\approx 0.529 \\text{ Å}$). The total energy of the electron in the $n$-th orbit is quantized as $E_n = -\\frac{Z^2 m_e e^4}{8\\epsilon_0^2 h^2} \\frac{1}{n^2}$, which simplifies to $E_n = -\\frac{Z^2 E_0}{n^2}$, where $E_0$ is the ground state energy of hydrogen.",
+          "The energy of the emitted or absorbed photon during a transition from initial state $n_i$ to final state $n_f$ is $\\Delta E = E_{n_f} - E_{n_i} = h\\nu = \\frac{hc}{\\lambda}$. This relationship allows us to predict the wavelengths of spectral lines using the Rydberg formula, which is derived directly from these energy differences."
+        ],
+        "bullets": [
+          "Energy is negative, indicating a bound state; $E_n \\rightarrow 0$ as $n \\rightarrow \\infty$ (ionization).",
+          "For hydrogen ($Z=1$), $E_n = -\\frac{13.6 \\text{ eV}}{n^2}$.",
+          "Transitions leading to $n_f=1$ define the Lyman series (UV region)."
+        ],
+        "table": {
+          "caption": "Spectral Series and Transitions",
+          "headers": [
+            "Series",
+            "Final State ($n_f$)",
+            "Region"
+          ],
+          "rows": [
+            [
+              "Lyman",
+              "1",
+              "Ultraviolet (UV)"
+            ],
+            [
+              "Balmer",
+              "2",
+              "Visible"
+            ],
+            [
+              "Paschen",
+              "3",
+              "Infrared (IR)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. The Rydberg Formula and Spectral Analysis",
+        "paragraphs": [
+          "The Rydberg formula, derived from the energy difference equation, provides a direct calculation for the wave number ($\\bar{\\nu} = 1/\\lambda$) of spectral lines: $\\bar{\\nu} = R Z^2 \\left( \\frac{1}{n_f^2} - \\frac{1}{n_i^2} \\right)$. Here, $R$ is the Rydberg constant ($R \\approx 1.097 \\times 10^7 \\text{ m}^{-1}$), $Z$ is the atomic number, $n_i > n_f$, and $n_f$ is the lower energy level. This formula is universally applicable to all hydrogen-like species (e.g., $\\text{He}^+$, $\\text{Li}^{2+}$), unlike the specific energy level formula which requires $Z^2$ scaling.",
+          "A critical NTA trap involves confusing the Rydberg constant $R$ with the ionization energy $E_0$. $R$ is a constant related to wavelength/frequency, whereas $E_0$ is an energy unit (eV or Joules). Always ensure units are consistent (e.g., use $hc/\\lambda$ for energy calculations)."
+        ],
+        "bullets": [
+          "The Rydberg constant $R$ incorporates fundamental constants: $R = \\frac{m_e e^4}{8\\epsilon_0^2 h^3} \\left( \\frac{1}{2} \\right)$.",
+          "For the Balmer series in Hydrogen ($Z=1, n_f=2$): $\\bar{\\nu} = R \\left( \\frac{1}{4} - \\frac{1}{n_i^2} \\right)$.",
+          "The series terminates when $n_i \\rightarrow \\infty$, corresponding to the series limit."
+        ],
+        "table": {
+          "caption": "Key Constants and Values",
+          "headers": [
+            "Constant",
+            "Symbol",
+            "Approximate Value & Unit"
+          ],
+          "rows": [
+            [
+              "Rydberg Constant",
+              "R",
+              "$1.097 \\times 10^7 \\text{ m}^{-1}$"
+            ],
+            [
+              "Bohr Radius (H)",
+              "$a_0$",
+              "$0.529 \\text{ Å}$"
+            ],
+            [
+              "Ground State Energy (H)",
+              "$E_0$",
+              "$-13.6 \\text{ eV}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Quantum Mechanical Viewpoint (Brief Overview)",
+        "paragraphs": [
+          "While Bohr's model was semi-classical, modern quantum mechanics (Schrödinger equation) provides a complete description without ad-hoc postulates. It replaces definite orbits with probability distributions described by wave functions ($\\psi$). The allowed energy levels arise naturally from the boundary conditions imposed on the wave function within the atom, leading to quantized solutions for the principal quantum number $n$. This framework explains why the electron does not radiate energy in stationary states.",
+          "The quantum numbers ($n, l, m_l, m_s$) define the state of the electron. $n$ is the principal quantum number (energy level), $l$ is the azimuthal quantum number ($0 \\le l \\le n-1$, related to orbital shape), $m_l$ is the magnetic quantum number (orbital orientation), and $m_s$ is the spin quantum number ($\\pm \\frac{1}{2}$). This modern view supersedes the simple circular orbits of Bohr."
+        ],
+        "bullets": [
+          "Energy quantization is a consequence of wave nature, not an imposed rule.",
+          "The wave function $\\psi$ dictates probability density $|\\psi|^2$.",
+          "Quantum numbers define the state completely, unlike Bohr's model which only used $n$ for energy."
+        ],
+        "table": {
+          "caption": "Quantum Numbers Constraints",
+          "headers": [
+            "Quantum Number",
+            "Symbol",
+            "Allowed Values"
+          ],
+          "rows": [
+            [
+              "Principal",
+              "$n$",
+              "$1, 2, 3, ...$"
+            ],
+            [
+              "Azimuthal",
+              "$l$",
+              "$0, 1, ..., n-1$"
+            ],
+            [
+              "Magnetic",
+              "$m_l$",
+              "$-l, ..., 0, ..., +l$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Bohr Radius",
+        "formula": "$a_0 = \\frac{4\\pi\\epsilon_0 h^2}{m_e e^2}$",
+        "variablesAndUnits": "$a_0$: Bohr radius (m); $\\epsilon_0$: Permittivity of free space ($\\text{F/m}$); $h$: Planck's constant ($\\text{J}\\cdot\\text{s}$); $m_e$: Electron mass ($\\text{kg}$); $e$: Elementary charge ($\\text{C}$)",
+        "trapOrCondition": "Use $a_0$ for Hydrogen ($Z=1$); for general $Z$, use $r_n = n^2 a_0 / Z$."
+      },
+      {
+        "name": "Energy of $n$-th Level (Hydrogen-like)",
+        "formula": "$E_n = -\\frac{Z^2 E_0}{n^2}$",
+        "variablesAndUnits": "$E_n$: Energy of level $n$ ($\\text{eV}$ or $\\text{J}$); $Z$: Atomic number; $E_0$: Ground state energy of H ($-13.6 \\text{ eV}$)",
+        "trapOrCondition": "Energy is negative for bound states; $E_n$ is proportional to $Z^2$."
+      },
+      {
+        "name": "Energy of Photon Transition",
+        "formula": "$h\\nu = E_{n_i} - E_{n_f} = \\frac{hc}{\\lambda}$",
+        "variablesAndUnits": "$h$: Planck's constant ($\\text{J}\\cdot\\text{s}$); $\\nu$: Frequency ($\\text{Hz}$); $c$: Speed of light ($\\text{m/s}$); $\\lambda$: Wavelength ($\\text{m}$)",
+        "trapOrCondition": "For emission, $n_i > n_f$; for absorption, $n_i < n_f$ (though the magnitude of $\\Delta E$ is the same)."
+      },
+      {
+        "name": "Rydberg Formula (Wave Number)",
+        "formula": "$\\bar{\\nu} = R Z^2 \\left( \\frac{1}{n_f^2} - \\frac{1}{n_i^2} \\right)$",
+        "variablesAndUnits": "$\\bar{\\nu}$: Wave number ($\\text{m}^{-1}$); $R$: Rydberg constant ($\\text{m}^{-1}$); $Z$: Atomic number; $n_i, n_f$: Principal quantum numbers ($n_i > n_f$)",
+        "trapOrCondition": "Ensure $n_i$ is the higher level and $n_f$ is the lower level for positive wave number."
+      },
+      {
+        "name": "Ionization Energy",
+        "formula": "$IE = |E_1| = Z^2 E_0$",
+        "variablesAndUnits": "$IE$: Ionization Energy ($\\text{eV}$); $E_0$: Ground state energy of H ($-13.6 \\text{ eV}$)",
+        "trapOrCondition": "Ionization energy is always positive, representing the energy required to reach $n=\\infty$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Energy of $\\text{He}^+$ Ion",
+        "problem": "Calculate the energy of the electron in the second orbit ($n=2$) of the helium ion ($\\text{He}^+$). Given $E_0 = -13.6 \\text{ eV}$ for Hydrogen.",
+        "solutionSteps": [
+          "Identify $Z$ for $\\text{He}^+$ as $Z=2$.",
+          "Use the energy formula: $E_n = -\\frac{Z^2 E_0}{n^2}$.",
+          "Substitute values: $E_2 = -\\frac{2^2 (-13.6 \\text{ eV})}{2^2} = 13.6 \\text{ eV}$."
+        ],
+        "finalAnswer": "The energy of the electron in the second orbit of $\\text{He}^+$ is $13.6 \\text{ eV}$."
+      },
+      {
+        "title": "Example 2 — Wavelength in Balmer Series",
+        "problem": "Determine the wavelength of the spectral line corresponding to the transition from $n_i=4$ to $n_f=2$ in the hydrogen atom.",
+        "solutionSteps": [
+          "Use the Rydberg formula: $\\bar{\\nu} = R \\left( \\frac{1}{2^2} - \\frac{1}{4^2} \\right)$.",
+          "Calculate the wave number: $\\bar{\\nu} = (1.097 \\times 10^7 \\text{ m}^{-1}) \\left( \\frac{1}{4} - \\frac{1}{16} \\right) = (1.097 \\times 10^7) \\left( \\frac{3}{16} \\right) \\text{ m}^{-1}$.",
+          "Calculate wavelength: $\\lambda = 1/\\bar{\\nu} \\approx 217.8 \\text{ nm}$."
+        ],
+        "finalAnswer": "The wavelength of the spectral line is approximately $217.8 \\text{ nm}$ (Visible/Near IR)."
+      }
+    ],
+    "rapidRevision": [
+      "Bohr model is valid only for hydrogen-like species ($Z=1, 2, ...$).",
+      "Energy levels are proportional to $Z^2/n^2$.",
+      "Lyman series ($n_f=1$) is in the UV region.",
+      "Rydberg formula uses wave number $\\bar{\\nu} = 1/\\lambda$.",
+      "Quantum mechanics replaces fixed orbits with probability clouds ($|\\psi|^2$).",
+      "Ionization energy is the energy needed to reach $n=\\infty$."
+    ],
+    "mnemonics": [
+      "Lyman-Balmer-Paschen: L is for Lightest (UV), B is for Visible, P is for Ponderous (IR).",
+      "Quantum Numbers: $n$ is the Boss (Principal), $l$ is the Layer (Azimuthal), $m_l$ is the Map (Magnetic)."
+    ],
+    "ncertHighlights": [
+      "The Bohr model successfully predicted the spectral series for hydrogen, which classical physics could not.",
+      "The energy of the electron is negative, signifying a bound state within the nucleus's potential well.",
+      "The Rydberg constant $R$ is derived from fundamental constants, not empirically fitted solely to hydrogen.",
+      "Modern quantum mechanics describes electron states using wave functions $\\psi$, not fixed orbits."
+    ],
+    "faqs": [
+      {
+        "question": "Why is the Bohr model considered semi-classical?",
+        "answer": "It uses classical mechanics (Coulomb force, centripetal force) for the orbit but introduces quantum postulates (quantized angular momentum and discrete energy levels) to resolve the classical instability issue."
+      },
+      {
+        "question": "What is the difference between $E_0$ and $R$?",
+        "answer": "$E_0$ ($-13.6 \\text{ eV}$) is an energy unit representing the ground state energy of Hydrogen. $R$ ($1.097 \\times 10^7 \\text{ m}^{-1}$) is a constant used in the Rydberg formula to calculate wavelength/wave number."
+      },
+      {
+        "question": "Does the Rydberg formula work for Helium?",
+        "answer": "Yes, it works for all hydrogen-like ions ($\\text{He}^+, \\text{Li}^{2+}$, etc.) by incorporating the atomic number $Z$ in the formula: $\\bar{\\nu} = R Z^2 (1/n_f^2 - 1/n_i^2)$."
+      },
+      {
+        "question": "What does a negative energy level signify?",
+        "answer": "A negative energy level signifies that the electron is bound to the nucleus; it requires a positive amount of energy (the ionization energy) to escape to the continuum ($n=\\infty$, $E=0$)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-13-nuclei",
+    "slug": "nuclei",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 13,
+    "title": "Nuclei",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph2",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (leph2)",
+        "readerHref": "/reader?book=leph2&ch=5&title=Class%2012%20Physics%20%E2%80%94%20Nuclei",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph205.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Nuclei: Detailed NCERT notes covering mass defect, binding energy, radioactive decay, and nuclear reactions for CBSE, JEE, and NEET success.",
+    "readTime": "11 min",
+    "keyTakeaway": "Nuclear stability is determined by the binding energy per nucleon, peaking around Iron-56 ($^{56}Fe$). Radioactive decay processes (alpha, beta, gamma) conserve mass number and atomic number according to conservation laws.",
+    "sections": [
+      {
+        "heading": "1. What is a Nucleus and How is Mass Defect Calculated?",
+        "paragraphs": [
+          "The nucleus of an atom contains protons and neutrons, collectively called nucleons. The mass of the nucleus is always slightly less than the sum of the individual masses of its constituent protons and neutrons. This difference is termed the mass defect ($\\Delta m$), a direct consequence of the energy released during nuclear binding, as described by Einstein's mass-energy equivalence principle. This mass defect is not 'lost' but converted into the binding energy that holds the nucleus together.",
+          "The calculation involves taking the actual measured mass of the nucleus ($M_{actual}$) and subtracting it from the theoretical mass calculated by summing the masses of $Z$ protons and $N$ neutrons ($M_{theoretical}$). The resulting mass defect $\\Delta m$ is then used to find the binding energy ($BE$) using $E = \\Delta m c^2$. A larger binding energy per nucleon signifies a more stable nucleus."
+        ],
+        "bullets": [
+          "Mass defect $\\Delta m = [Z m_p + N m_n] - M_{nucleus}$",
+          "Binding Energy $BE = \\Delta m c^2$"
+        ],
+        "table": {
+          "caption": "Comparison of Nuclear Components",
+          "headers": [
+            "Component",
+            "Charge",
+            "Mass (Approx.)"
+          ],
+          "rows": [
+            [
+              "Proton ($p^+$)",
+              "+1e",
+              "1.00727 u"
+            ],
+            [
+              "Neutron ($n^0$)",
+              "0",
+              "1.00866 u"
+            ],
+            [
+              "Nucleus ($M_{nucleus}$)",
+              "Z",
+              "Measured Mass"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Why is Binding Energy Per Nucleon the Key to Stability?",
+        "paragraphs": [
+          "The binding energy per nucleon ($BE/A$) is the crucial metric for comparing the stability of different nuclides. Light nuclei (e.g., $^2H, ^3He$) have relatively low $BE/A$ because the strong nuclear force acts over short ranges, and the electrostatic repulsion between protons is proportionally high. Heavy nuclei (e.g., $^238U$) also have lower $BE/A$ because the repulsive Coulomb force between many protons overwhelms the short-range attractive strong force.",
+          "The curve of $BE/A$ versus mass number ($A$) shows a maximum around $A=56$ (Iron-56, $^{56}Fe$). This peak indicates that nuclear reactions involving elements near Iron (fission of heavy nuclei or fusion of light nuclei) release the maximum amount of energy, making these processes energetically favorable for stellar energy generation and power production."
+        ],
+        "bullets": [
+          "Maximum stability occurs at $A \\approx 56$ ($^{56}Fe$)",
+          "Fission (Heavy $\\rightarrow$ Medium) releases energy because $BE/A$ increases.",
+          "Fusion (Light $\\rightarrow$ Medium) releases energy because $BE/A$ increases."
+        ],
+        "table": {
+          "caption": "Nuclear Reaction Energy Release Trend",
+          "headers": [
+            "Reaction Type",
+            "Mass Change ($\\Delta m$)",
+            "Energy Release ($Q$)"
+          ],
+          "rows": [
+            [
+              "Fission ($^{235}U \\rightarrow$ products)",
+              "Positive",
+              "Positive (Exothermic)"
+            ],
+            [
+              "Fusion ($^2H + ^2H \\rightarrow ^3He + n$)",
+              "Positive",
+              "Positive (Exothermic)"
+            ],
+            [
+              "Spontaneous Decay",
+              "Varies",
+              "Varies"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Understanding Radioactive Decay Modes (Alpha, Beta, Gamma)",
+        "paragraphs": [
+          "Radioactive decay is a spontaneous process where an unstable nucleus transforms into a more stable configuration by emitting particles or energy. Alpha ($\\alpha$) decay involves the emission of a helium nucleus ($^4_2He$), reducing both mass number ($A$) by 4 and atomic number ($Z$) by 2. Beta ($\\beta^-$) decay involves a neutron turning into a proton, emitting an electron ($^0_{-1}e$) and an antineutrino ($\\bar{\\nu}_e$), thus increasing $Z$ by 1 while $A$ remains constant.",
+          "Gamma ($\\gamma$) decay is not a change in composition but an energy emission. An excited nucleus releases excess energy as a high-energy photon ($\\gamma$), leaving the nucleus in a lower energy state. Crucially, in all decay processes, the total mass number ($A$) and the total atomic number ($Z$) of the parent nucleus must be conserved in the reaction equation."
+        ],
+        "bullets": [
+          "Alpha decay: $^A_Z X \\rightarrow ^{A-4}_{Z-2} Y + ^4_2He$",
+          "Beta decay ($\\beta^-$): $^A_Z X \\rightarrow ^A_{Z+1} Y + ^0_{-1}e + \\bar{\\nu}_e$",
+          "Gamma decay: $^A_Z X^* \\rightarrow ^A_Z X + \\gamma$"
+        ]
+      },
+      {
+        "heading": "4. How is Radioactive Decay Quantified (Half-Life)?",
+        "paragraphs": [
+          "Radioactive decay follows first-order kinetics. The rate of decay is proportional to the number of radioactive nuclei present at any time ($N$). The half-life ($T_{1/2}$) is the time required for half of the initial radioactive sample to decay. The decay constant ($\\lambda$) is related to $T_{1/2}$ by $\\lambda = \\frac{\\ln 2}{T_{1/2}}$. The number of remaining nuclei $N(t)$ after time $t$ is given by $N(t) = N_0 e^{-\\lambda t}$, where $N_0$ is the initial number of nuclei.",
+          "For practical calculations, the relationship $T_{1/2} = \\frac{\\ln 2}{\\lambda}$ is used. If $n$ half-lives have passed, the remaining fraction is $(1/2)^n$. This exponential decay model is fundamental to dating techniques and nuclear reactor management, requiring precise knowledge of the decay constant for any given isotope."
+        ],
+        "bullets": [
+          "Decay Law: $N(t) = N_0 e^{-\\lambda t}$",
+          "Relationship: $T_{1/2} = \\frac{0.693}{\\lambda}$",
+          "Activity $A = \\lambda N$ (measured in Becquerel, $Bq = s^{-1}$)"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mass Defect and Binding Energy",
+        "formula": "$BE = (Z m_p + N m_n - M_{nucleus}) c^2$",
+        "variablesAndUnits": "BE: Energy (J); $m_p, m_n, M_{nucleus}$: Mass (kg); $c$: Speed of light ($3 \\times 10^8 m/s$)",
+        "trapOrCondition": "Always use atomic mass units (u) and convert to MeV using $1 u = 931.5 \\text{ MeV}/c^2$ for easier calculation."
+      },
+      {
+        "name": "Half-Life Relation",
+        "formula": "$T_{1/2} = \\frac{\\ln 2}{\\lambda}$",
+        "variablesAndUnits": "$T_{1/2}$: Half-life (s or years); $\\lambda$: Decay constant ($s^{-1}$)",
+        "trapOrCondition": "Do not confuse $T_{1/2}$ with the time taken for 50% decay; it is the characteristic time constant."
+      },
+      {
+        "name": "Activity Definition",
+        "formula": "$A = \\lambda N$",
+        "variablesAndUnits": "$A$: Activity ($Bq$ or $s^{-1}$); $\\lambda$: Decay constant ($s^{-1}$); $N$: Number of nuclei",
+        "trapOrCondition": "Activity is proportional to the number of nuclei present, not the mass."
+      },
+      {
+        "name": "Decay Equation (Alpha)",
+        "formula": "$^A_Z X \\rightarrow ^{A-4}_{Z-2} Y + ^4_2He$",
+        "variablesAndUnits": "$A$: Mass number; $Z$: Atomic number",
+        "trapOrCondition": "Check conservation of both $A$ and $Z$ rigorously for every decay type."
+      },
+      {
+        "name": "Decay Equation (Beta Minus)",
+        "formula": "$^A_Z X \\rightarrow ^A_{Z+1} Y + ^0_{-1}e + \\bar{\\nu}_e$",
+        "variablesAndUnits": "$A$: Mass number; $Z$: Atomic number",
+        "trapOrCondition": "Mass number $A$ remains unchanged during $\\beta^-$ decay."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Calculating Binding Energy",
+        "problem": "The actual mass of a Helium-4 nucleus ($^4He$) is $4.002603 u$. The theoretical mass calculated from its constituents (2 protons and 2 neutrons) is $4.002604 u$. Calculate the binding energy of $^4He$ in MeV.",
+        "solutionSteps": [
+          "Step 1: Calculate the mass defect: $\\Delta m = 4.002604 u - 4.002603 u = 0.000001 u$.",
+          "Step 2: Convert mass defect to energy using $1 u = 931.5 \\text{ MeV}/c^2$: $BE = 0.000001 u \\times 931.5 \\text{ MeV}/u$.",
+          "Step 3: Calculate the final binding energy."
+        ],
+        "finalAnswer": "Binding Energy $\\approx 0.0009315 \\text{ MeV}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Half-Life Calculation",
+        "problem": "A radioactive sample has a half-life of 10 years. How much of the sample will remain after 30 years? (Use $n = t/T_{1/2}$)",
+        "solutionSteps": [
+          "Step 1: Determine the number of half-lives passed: $n = 30 \\text{ years} / 10 \\text{ years} = 3$.",
+          "Step 2: Use the remaining fraction formula: Fraction remaining $= (1/2)^n = (1/2)^3$.",
+          "Step 3: Calculate the fraction."
+        ],
+        "finalAnswer": "$\\frac{1}{8}$ or $12.5\\%$ of the original sample remains."
+      }
+    ],
+    "rapidRevision": [
+      "Stability peaks at $A=56$ ($^{56}Fe$).",
+      "Decay is a first-order process.",
+      "$\\alpha$ decay reduces $A$ by 4 and $Z$ by 2.",
+      "$\\beta^-$ decay increases $Z$ by 1 while $A$ is constant.",
+      "Activity $A$ is measured in Becquerel ($Bq = s^{-1}$).",
+      "$T_{1/2}$ is inversely proportional to the decay constant $\\lambda$."
+    ],
+    "mnemonics": [
+      "Alpha is 'A-4, Z-2' (Big jump).",
+      "Beta is 'Z+1, A same' (Neutron flips to proton)."
+    ],
+    "ncertHighlights": [
+      "The binding energy curve is the primary tool to explain why fusion and fission occur.",
+      "Gamma rays are pure energy photons; they do not change the identity ($A, Z$) of the nucleus.",
+      "The decay constant $\\lambda$ is unique for each radioactive isotope.",
+      "The relationship $E = \\Delta m c^2$ is the fundamental link between mass and nuclear energy."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between mass defect and binding energy?",
+        "answer": "Mass defect ($\\Delta m$) is the actual mass difference between constituent particles and the nucleus. Binding energy ($BE$) is the energy equivalent of this mass defect, calculated as $BE = \\Delta m c^2$, representing the energy holding the nucleus together."
+      },
+      {
+        "question": "Does alpha decay conserve charge?",
+        "answer": "Yes, it does. The parent nucleus charge $Z$ decreases by 2, and the alpha particle charge is +2. Thus, the total charge is conserved in the reaction equation."
+      },
+      {
+        "question": "Why are heavy nuclei unstable compared to Iron?",
+        "answer": "In heavy nuclei, the long-range, repulsive Coulomb force between many protons becomes dominant and overcomes the short-range attractive strong nuclear force, leading to lower binding energy per nucleon."
+      },
+      {
+        "question": "What is the unit of activity in modern physics?",
+        "answer": "The modern SI unit for activity is the Becquerel ($Bq$), which is defined as one decay per second ($1 s^{-1}$). The older unit, Curie (Ci), is related by $1 Ci = 3.7 \\times 10^{10} Bq$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-12-physics",
+    "id": "c12-physics-14-semiconductor-electronics",
+    "slug": "semiconductor-electronics",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 14,
+    "title": "Semiconductor Electronics",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "leph2",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 14 PDF (leph2)",
+        "readerHref": "/reader?book=leph2&ch=6&title=Class%2012%20Physics%20%E2%80%94%20Semiconductor%20Electronics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leph206.pdf"
+      }
+    ],
+    "excerpt": "Master Class 12 Physics Semiconductor Electronics notes for CBSE, JEE, and NEET. Comprehensive theory, essential formulas, and NTA traps for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Semiconductors (Si, Ge) bridge the gap between conductors and insulators, forming the basis of modern electronics like diodes and transistors. Understanding P-N junction behavior, biasing, and characteristic curves is crucial for exam success.",
+    "sections": [
+      {
+        "heading": "1. Intrinsic vs. Extrinsic Semiconductors: The Foundation",
+        "paragraphs": [
+          "Semiconductors, such as Silicon (Si) and Germanium (Ge), possess a band gap energy ($E_g$) between the valence band and the conduction band, placing them between conductors (zero gap) and insulators (large gap). In an intrinsic semiconductor, the number of free electrons ($n$) equals the number of holes ($p$), $n = p = n_i$, where $n_i$ is the intrinsic carrier concentration, which is temperature-dependent. Thermal energy excites electrons across the band gap, creating electron-hole pairs.",
+          "Extrinsic semiconductors are intentionally doped with impurities to control conductivity. N-type doping involves adding pentavalent impurities (e.g., Phosphorus, Arsenic) which donate free electrons, making electrons the majority carriers ($n \\gg p$). P-type doping uses trivalent impurities (e.g., Boron, Gallium) which accept electrons, creating holes as majority carriers ($p \\gg n$). The conductivity ($\\sigma$) in both cases is proportional to the carrier concentration, $\\sigma = q(n\\mu_n + p\\mu_p)$."
+        ],
+        "bullets": [
+          "Intrinsic: $n = p = n_i$. Conductivity depends only on temperature.",
+          "N-type: Majority carriers are electrons; doping with Group V elements.",
+          "P-type: Majority carriers are holes; doping with Group III elements."
+        ],
+        "table": {
+          "caption": "Comparison of Semiconductor Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Intrinsic",
+              "$n = p = n_i$",
+              "Pure material; conductivity changes strongly with T."
+            ],
+            [
+              "N-type",
+              "$n > p$; $n \\approx N_d$",
+              "Doped with Group V; electrons dominate."
+            ],
+            [
+              "P-type",
+              "$p > n$; $p \\approx N_a$",
+              "Doped with Group III; holes dominate."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The P-N Junction Diode: Formation and Behavior",
+        "paragraphs": [
+          "When P-type and N-type materials are joined, a diffusion of majority carriers occurs across the junction, creating a region devoid of mobile charge carriers called the depletion region. This movement establishes a built-in potential barrier, $V_0$, which opposes further diffusion. This barrier is crucial as it dictates the diode's rectification property. The width of the depletion region is inversely related to the doping concentrations.",
+          "The diode exhibits asymmetric current-voltage (I-V) characteristics. In forward bias, the external voltage opposes $V_0$, reducing the barrier and allowing large current flow once the knee voltage (e.g., $0.7V$ for Si) is overcome. In reverse bias, the external voltage adds to $V_0$, widening the depletion region and allowing only a small leakage current ($I_s$). This unidirectional current flow is the basis of rectification."
+        ],
+        "bullets": [
+          "Depletion region forms due to majority carrier diffusion.",
+          "Built-in potential $V_0$ opposes current flow.",
+          "Forward bias lowers $V_0$; reverse bias increases $V_0$."
+        ],
+        "table": {
+          "caption": "Diode Biasing Conditions",
+          "headers": [
+            "Bias Type",
+            "External Voltage ($V_{ext}$)",
+            "Depletion Width ($W$)"
+          ],
+          "rows": [
+            [
+              "Forward",
+              "$V_{ext} > V_0$",
+              "Decreases"
+            ],
+            [
+              "Reverse",
+              "$V_{ext} < -V_0$",
+              "Increases"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Diode Equation and Ideal vs. Practical Behavior",
+        "paragraphs": [
+          "The current-voltage relationship for a p-n junction diode is described by the Shockley Diode Equation: $I = I_s \\left( e^{\\frac{V_D}{n V_T}} - 1 \\right)$. Here, $I_s$ is the reverse saturation current, $n$ is the ideality factor (typically 1-2), and $V_T = kT/q$ is the thermal voltage. At small forward biases, the equation simplifies to an exponential rise, demonstrating non-linear behavior, unlike an ohmic resistor where $V \\propto I$.",
+          "In practical applications, the diode is often modeled as an ideal switch: zero resistance in forward bias (above knee voltage) and infinite resistance in reverse bias (until breakdown). The breakdown region (Zener or Avalanche) is critical for voltage regulation, occurring at a specific reverse voltage, $V_{BR}$, where avalanche multiplication dominates."
+        ],
+        "bullets": [
+          "Shockley Equation governs diode current.",
+          "Thermal voltage $V_T = kT/q$ is temperature dependent.",
+          "Knee voltage ($\\approx 0.7V$ for Si) marks the onset of significant forward current."
+        ]
+      },
+      {
+        "heading": "4. Zener Diode and Rectifier Circuits",
+        "paragraphs": [
+          "The Zener diode is specifically designed to operate reliably in the reverse breakdown region. Its breakdown voltage ($V_Z$) is precisely controlled by doping and junction geometry, allowing it to maintain a nearly constant voltage across it even as the current varies significantly. This property makes it ideal for voltage regulation in power supplies. A rectifier circuit (e.g., half-wave or full-wave) uses diodes to convert AC input to pulsating DC output, relying on the diode's unidirectional conduction.",
+          "In a full-wave bridge rectifier, the output DC voltage ($V_{DC}$) is approximately $2V_{peak} / \\pi$ (for ideal diodes), significantly improving DC utilization compared to a half-wave rectifier, which yields $V_{peak} / \\pi$. The efficiency of the rectifier circuit is maximized by minimizing diode losses and ensuring proper load matching."
+        ],
+        "bullets": [
+          "Zener diode maintains constant $V_Z$ in reverse breakdown.",
+          "Full-wave rectifier utilizes both input cycles for DC output.",
+          "Rectification converts AC to pulsating DC."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Shockley Diode Equation",
+        "formula": "$I = I_s \\left( e^{\\frac{V_D}{n V_T}} - 1 \\right)$",
+        "variablesAndUnits": "$I$: Diode current (A); $V_D$: Diode voltage (V); $I_s$: Saturation current (A); $n$: Ideality factor (unitless); $V_T$: Thermal voltage ($kT/q$) (V).",
+        "trapOrCondition": "The '-1' term is negligible for $V_D \\gg nV_T$ (forward bias)."
+      },
+      {
+        "name": "Thermal Voltage",
+        "formula": "$V_T = \\frac{kT}{q}$",
+        "variablesAndUnits": "$k$: Boltzmann constant ($1.38 \\times 10^{-23} \\text{ J/K}$); $T$: Absolute temperature (K); $q$: Elementary charge ($1.602 \\times 10^{-19} \\text{ C}$).",
+        "trapOrCondition": "At $300 \\text{ K}$, $V_T \\approx 25.8 \\text{ mV}$."
+      },
+      {
+        "name": "Diode Current (Forward Bias Approx)",
+        "formula": "$I \\approx I_s e^{\\frac{V_D}{n V_T}}$",
+        "variablesAndUnits": "Same as Shockley Equation.",
+        "trapOrCondition": "This approximation is valid only when $V_D$ is significantly larger than $n V_T$."
+      },
+      {
+        "name": "Full-Wave DC Output Voltage (Ideal)",
+        "formula": "$V_{DC} = \\frac{2V_{peak}}{\\pi}$",
+        "variablesAndUnits": "$V_{DC}$: Average DC voltage (V); $V_{peak}$: Peak AC voltage (V).",
+        "trapOrCondition": "For a sinusoidal input, $V_{peak} = V_{rms} \\sqrt{2}$."
+      },
+      {
+        "name": "Carrier Concentration in Extrinsic Material",
+        "formula": "$n \\approx N_d$ (N-type) or $p \\approx N_a$ (P-type)",
+        "variablesAndUnits": "$n, p$: Electron/hole concentration ($\\text{m}^{-3}$); $N_d, N_a$: Donor/Acceptor concentration ($\\text{m}^{-3}$).",
+        "trapOrCondition": "This approximation holds when doping concentration is much greater than $n_i$ ($N_d, N_a \\gg n_i$)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Calculating Thermal Voltage",
+        "problem": "Calculate the thermal voltage ($V_T$) at room temperature ($T = 300 \\text{ K}$). Use $k = 1.38 \\times 10^{-23} \\text{ J/K}$ and $q = 1.602 \\times 10^{-19} \\text{ C}$.",
+        "solutionSteps": [
+          "Substitute the given values into the thermal voltage formula: $V_T = \\frac{kT}{q}$.",
+          "Calculate $V_T = \\frac{(1.38 \\times 10^{-23} \\text{ J/K}) \\times (300 \\text{ K})}{1.602 \\times 10^{-19} \\text{ C}}$.",
+          "Simplify the expression to find the voltage in Volts."
+        ],
+        "finalAnswer": "The thermal voltage $V_T$ at $300 \\text{ K}$ is approximately $0.0258 \\text{ V}$ (or $25.8 \\text{ mV}$)."
+      },
+      {
+        "title": "Example 2 — Full-Wave Rectifier Output",
+        "problem": "A sinusoidal AC voltage has a peak value of $10 \\text{ V}$. What is the average DC voltage output across a full-wave bridge rectifier, assuming ideal diodes?",
+        "solutionSteps": [
+          "Identify the peak voltage $V_{peak} = 10 \\text{ V}$.",
+          "Apply the formula for the average DC voltage in a full-wave rectifier: $V_{DC} = \\frac{2V_{peak}}{\\pi}$.",
+          "Substitute the value: $V_{DC} = \\frac{2 \\times 10 \\text{ V}}{\\pi}$."
+        ],
+        "finalAnswer": "The average DC output voltage $V_{DC}$ is approximately $6.37 \\text{ V}$."
+      }
+    ],
+    "rapidRevision": [
+      "Semiconductor band gap ($E_g$) is the defining feature separating conductors, insulators, and semiconductors.",
+      "N-type doping uses Group V elements (donors); P-type uses Group III elements (acceptors).",
+      "The P-N junction forms a depletion region with a built-in potential $V_0$.",
+      "Shockley's equation describes the non-linear I-V characteristic of the diode.",
+      "Zener diodes are designed to operate stably in the reverse breakdown region for voltage regulation.",
+      "Full-wave rectification yields $V_{DC} = 2V_{peak}/\\pi$, superior to half-wave rectification."
+    ],
+    "mnemonics": [
+      "N-P: N for Negative charge carriers (electrons), P for Positive charge carriers (holes).",
+      "Zener = Voltage Regulator (Zener maintains constant voltage during breakdown)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that $n_i$ depends exponentially on temperature, unlike extrinsic carrier concentrations which are largely fixed by doping.",
+      "The concept of built-in potential $V_0$ is derived from the diffusion of majority carriers across the junction.",
+      "The diode I-V curve is inherently non-linear, contrasting sharply with the linear behavior of ohmic resistors.",
+      "Zener breakdown is a controlled process, distinct from the destructive Avalanche breakdown."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between intrinsic and extrinsic semiconductors?",
+        "answer": "Intrinsic semiconductors have equal electron and hole concentrations ($n=p=n_i$) determined by temperature. Extrinsic semiconductors have controlled, unequal concentrations ($n \\gg p$ or $p \\gg n$) achieved through intentional doping."
+      },
+      {
+        "question": "Why is the Shockley equation non-linear?",
+        "answer": "The exponential term $e^{V_D / nV_T}$ means that a small change in forward voltage $V_D$ leads to a very large, non-proportional change in current $I$, unlike Ohm's law."
+      },
+      {
+        "question": "When is a Zener diode preferred over a standard diode?",
+        "answer": "A Zener diode is preferred for voltage regulation because it maintains a stable, predictable voltage ($V_Z$) across it when operating in its reverse breakdown region, whereas a standard diode's breakdown is often destructive."
+      },
+      {
+        "question": "What is the role of the thermal voltage $V_T$?",
+        "answer": "The thermal voltage $V_T = kT/q$ represents the characteristic energy scale at which thermal agitation (random kinetic energy) drives charge carriers across the potential barrier, setting the scale for diode behavior at a given temperature."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]

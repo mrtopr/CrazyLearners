@@ -1,0 +1,3371 @@
+[
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-1-units-and-measurements",
+    "slug": "units-and-measurements",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 1,
+    "title": "Units and Measurements",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=1&title=Class%2011%20Physics%20%E2%80%94%20Units%20and%20Measurements",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Units and Measurements: NCERT, CBSE, JEE, NEET study notes covering SI units, dimensional analysis, error propagation, and fundamental concepts for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Units and Measurements establishes the quantitative language of physics using the SI system, while dimensional analysis verifies physical consistency and aids in deriving relationships without experimental data.",
+    "sections": [
+      {
+        "heading": "What is Measurement and the Need for Standard Units?",
+        "paragraphs": [
+          "Measurement is the process of comparing an unknown physical quantity with a known, standardized reference quantity. Without universally accepted standards, scientific communication would be chaotic; a meter in one place might not equal a meter elsewhere. The International System of Units (SI) provides this global framework, ensuring reproducibility across all laboratories worldwide, which is crucial for modern science and technology.",
+          "The SI system is based on seven fundamental physical quantities: length (meter, m), mass (kilogram, kg), time (second, s), electric current (ampere, A), thermodynamic temperature (kelvin, K), amount of substance (mole, mol), and luminous intensity (candela, cd). All other derived quantities, like velocity or force, are combinations of these base units."
+        ],
+        "bullets": [
+          "The SI system is coherent, meaning the units are related consistently.",
+          "The base units are independent of each other."
+        ],
+        "table": {
+          "caption": "Comparison of Fundamental and Derived Quantities",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Fundamental Unit",
+              "Independent (e.g., m, kg)",
+              "Cannot be expressed in terms of other base units."
+            ],
+            [
+              "Derived Unit",
+              "Dependent (e.g., $\\text{m/s}$, $\\text{kg}\\cdot\\text{m/s}^2$)",
+              "Formed by combining fundamental units (e.g., Force)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How is Dimensional Analysis Used in Physics?",
+        "paragraphs": [
+          "Dimensional analysis involves expressing physical quantities in terms of the fundamental dimensions: Mass [M], Length [L], and Time [T]. For instance, velocity has dimensions $[L][T]^{-1}$ and force has dimensions $[M][L][T]^{-2}$. This technique is powerful because it allows us to check the dimensional consistency of an equation; if the dimensions on the Left Hand Side (LHS) do not match the dimensions on the Right Hand Side (RHS), the equation is physically incorrect.",
+          "Crucially, dimensional analysis cannot determine dimensionless constants (like $\\frac{1}{2}$ in kinetic energy) or convert between systems of units unless the relationship between the systems is known. It is a tool for verification, not derivation from first principles alone."
+        ],
+        "bullets": [
+          "Dimensions are represented by symbols like [M], [L], [T].",
+          "A physically correct equation must have identical dimensions on both sides."
+        ],
+        "table": {
+          "caption": "Dimensional Representation of Key Quantities",
+          "headers": [
+            "Quantity",
+            "Formula Example",
+            "Dimensions"
+          ],
+          "rows": [
+            [
+              "Velocity",
+              "$v = d/t$",
+              "[L][T]^{-1}"
+            ],
+            [
+              "Force",
+              "$F = ma$",
+              "[M][L][T]^{-2}"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Understanding Significant Figures and Error Analysis",
+        "paragraphs": [
+          "Significant figures (SF) indicate the precision of a measurement. Non-zero digits are always significant, zeros between non-zero digits are significant, and trailing zeros after a decimal point are significant. Rules dictate that in multiplication/division, the result must have the same number of SF as the measurement with the least SF, while in addition/subtraction, the result must be rounded to the least precise decimal place. This precision dictates the reliability of scientific data.",
+          "Experimental measurements always contain random and systematic errors. Absolute error ($\\Delta a$) is the magnitude of the difference between the true and measured value, while relative error is $\\frac{\\Delta a}{a}$. When quantities are combined, errors propagate; for addition, absolute errors add ($\\Delta(a+b) = \\Delta a + \\Delta b$), but for multiplication, relative errors add ($\\frac{\\Delta(ab)}{ab} = \\frac{\\Delta a}{a} + \\frac{\\Delta b}{b}$)."
+        ],
+        "bullets": [
+          "SF rules are critical for calculations involving measured data.",
+          "Error propagation depends on the mathematical operation (addition vs. multiplication)."
+        ],
+        "table": {
+          "caption": "Error Propagation Rules",
+          "headers": [
+            "Operation",
+            "Error Combination Rule",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Addition/Subtraction",
+              "Absolute Errors Add",
+              "$\\Delta(A+B) = \\Delta A + \\Delta B$"
+            ],
+            [
+              "Multiplication/Division",
+              "Relative Errors Add",
+              "$\\frac{\\Delta(A/B)}{A/B} = \\frac{\\Delta A}{A} + \\frac{\\Delta B}{B}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The Concept of Physical Constants and Dimensional Homogeneity",
+        "paragraphs": [
+          "Physical constants, such as the speed of light $c$ or Planck's constant $h$, have fixed, universally accepted values and dimensions. Dimensional homogeneity is the principle that every term in a physically correct equation must have the same dimensions. For example, in $E = mc^2$, the dimensions of Energy ($[M][L]^2[T]^{-2}$) must match the dimensions of $mc^2$ ($[M] \\cdot ([L][T]^{-1})^2 = [M][L]^2[T]^{-2}$). This principle is a powerful check against conceptual errors in physics formulation.",
+          "The rationalization of units, moving from older systems (like CGS) to the modern SI system, aimed to simplify definitions and ensure international consistency, removing historical ambiguities and making scientific work globally standardized and unambiguous for all students preparing for competitive exams like JEE and NEET."
+        ],
+        "bullets": [
+          "Dimensional analysis cannot determine dimensionless constants.",
+          "Dimensional homogeneity must hold true for every term in an equation."
+        ],
+        "table": {
+          "caption": "Dimensional Check Example",
+          "headers": [
+            "Quantity",
+            "Formula",
+            "Dimensional Check"
+          ],
+          "rows": [
+            [
+              "Kinetic Energy",
+              "$K = \\frac{1}{2}mv^2$",
+              "[M][L]^2[T]^{-2} = [M] ([L][T]^{-1})^2"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Dimensional Formula for Force",
+        "formula": "$[F] = [M][L][T]^{-2}$",
+        "variablesAndUnits": "M=Mass (kg), L=Length (m), T=Time (s). Unit: Newton (N) or $\\text{kg}\\cdot\\text{m/s}^2$.",
+        "trapOrCondition": "Do not confuse dimensions with units; dimensions are abstract, units are concrete SI standards."
+      },
+      {
+        "name": "Relative Error Propagation (Multiplication)",
+        "formula": "$\\frac{\\Delta Z}{Z} = \\frac{\\Delta A}{A} + \\frac{\\Delta B}{B}$",
+        "variablesAndUnits": "Z, A, B are measured quantities; $\\Delta$ denotes absolute error. Unitless.",
+        "trapOrCondition": "For addition, absolute errors add; for multiplication, relative errors add. This is a common NTA trap."
+      },
+      {
+        "name": "Dimensional Consistency Check",
+        "formula": "$[LHS] = [RHS]$",
+        "variablesAndUnits": "LHS and RHS are the physical quantities on either side of an equation. Must match exactly.",
+        "trapOrCondition": "Dimensional analysis cannot determine numerical constants (e.g., $\\pi$ or $\\frac{1}{2}$)."
+      },
+      {
+        "name": "Speed of Light (Constant)",
+        "formula": "$c = 2.9979 \\times 10^8 \\text{ m/s}$",
+        "variablesAndUnits": "c is the speed of light in vacuum. SI Unit: $\\text{m/s}$.",
+        "trapOrCondition": "This is a defined constant; its value is fixed and used for dimensional checks, not derived from simple measurements."
+      },
+      {
+        "name": "SI Base Units",
+        "formula": "$Length: m, Mass: kg, Time: s, Temp: K, Current: A$",
+        "variablesAndUnits": "Standard SI units for the seven base quantities.",
+        "trapOrCondition": "Ensure you know the difference between the derived unit (e.g., $\\text{N}$) and the base units ($\\text{kg}, \\text{m}, \\text{s}$)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Dimensional Check of Kinetic Energy",
+        "problem": "Check the dimensional consistency of the kinetic energy formula $K = \\frac{1}{2}mv^2$, where $m$ is mass and $v$ is velocity.",
+        "solutionSteps": [
+          "Dimensions of Mass $[m]$ are $[M]$.",
+          "Dimensions of Velocity $[v]$ are $[L][T]^{-1}$.",
+          "Substitute into $K$: $[M] ([L][T]^{-1})^2 = [M][L]^2[T]^{-2}$. Since the dimensions of $K$ (Energy) are also $[M][L]^2[T]^{-2}$, the equation is dimensionally consistent."
+        ],
+        "finalAnswer": "The equation $K = \\frac{1}{2}mv^2$ is dimensionally consistent."
+      },
+      {
+        "title": "Example 2 — Significant Figures in Calculation",
+        "problem": "Calculate the product of $2.45 \\text{ cm}$ and $1.2 \\text{ cm}$. Express the answer with the correct number of significant figures.",
+        "solutionSteps": [
+          "Count SF: $2.45$ has 3 SF; $1.2$ has 2 SF.",
+          "Perform multiplication: $2.45 \\times 1.2 = 2.94$.",
+          "The result must be limited to the least number of SF, which is 2 (from $1.2$). Round $2.94$ to 2 SF."
+        ],
+        "finalAnswer": "$2.9 \\text{ cm}^2$"
+      }
+    ],
+    "rapidRevision": [
+      "SI system has 7 base units; all others are derived.",
+      "Dimensional analysis checks consistency, it does not derive constants.",
+      "In multiplication, the result has SF of the least precise measurement.",
+      "In addition, the result is limited by the least precise decimal place.",
+      "Absolute error $\\Delta a$ is always positive.",
+      "The dimension of energy is $[M][L]^2[T]^{-2}$."
+    ],
+    "mnemonics": [
+      "M-L-T: Mass, Length, Time are the core dimensions.",
+      "SF Rule: Least SF dictates the final precision in multiplication/division."
+    ],
+    "ncertHighlights": [
+      "The definition of the meter and kilogram has evolved through rationalization to ensure international uniformity.",
+      "NCERT emphasizes that dimensional analysis cannot determine dimensionless constants like $\\pi$ or $\\frac{1}{2}$.",
+      "The seven SI base quantities must be memorized along with their symbols and units.",
+      "Error propagation rules must be applied strictly based on whether the operation is addition/subtraction or multiplication/division."
+    ],
+    "faqs": [
+      {
+        "question": "Can dimensional analysis derive the value of $g$ (acceleration due to gravity)?",
+        "answer": "No. While $g$ has dimensions $[L][T]^{-2}$, dimensional analysis cannot determine its numerical value because it requires physical constants or experimental data."
+      },
+      {
+        "question": "What is the difference between absolute and relative error?",
+        "answer": "Absolute error ($\\Delta a$) is the raw difference between measured and true value. Relative error ($\\frac{\\Delta a}{a}$) expresses this error as a fraction of the measured value, providing a standardized measure of precision."
+      },
+      {
+        "question": "Why is the SI system preferred over CGS?",
+        "answer": "The SI system is globally standardized, coherent, and based on more fundamental and precise definitions (e.g., the definition of the kilogram via fundamental constants), removing historical inconsistencies."
+      },
+      {
+        "question": "How many significant figures does the number 0.0050 has?",
+        "answer": "The number $0.0050$ has two significant figures (5 and the trailing zero after the decimal point). Leading zeros (0.00) are never significant."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-2-motion-in-a-straight-line",
+    "slug": "motion-in-a-straight-line",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 2,
+    "title": "Motion in a Straight Line",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=2&title=Class%2011%20Physics%20%E2%80%94%20Motion%20in%20a%20Straight%20Line",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Motion in a Straight Line: Comprehensive NCERT notes, essential formulas, JEE/NEET problem-solving techniques, and rapid revision guides.",
+    "readTime": "12 min",
+    "keyTakeaway": "Motion in a straight line is analyzed using position, displacement, speed, and velocity, distinguishing between scalar and vector quantities. Kinematic equations apply only under constant acceleration, forming the foundation for all dynamics.",
+    "sections": [
+      {
+        "heading": "1. Differentiating Scalar and Vector Quantities in Motion",
+        "paragraphs": [
+          "In the study of motion, we must first distinguish between scalar and vector quantities. A scalar quantity, such as distance or speed, is fully described by its magnitude alone, possessing no directional information. Conversely, a vector quantity, like displacement or velocity, requires both magnitude and direction for its complete physical description. This distinction is crucial because vector addition follows the parallelogram law, whereas scalar addition is simple arithmetic summation.",
+          "Distance is the total path length covered, always positive, while displacement is the shortest straight-line separation between the initial and final points, which can be positive, negative, or zero. Speed is the rate of change of distance, whereas velocity is the rate of change of displacement. If an object returns to its starting point, its total distance is non-zero, but its net displacement is zero, a common point of confusion in introductory physics."
+        ],
+        "bullets": [
+          "Distance is always non-negative; displacement can be zero.",
+          "Speed is the magnitude of velocity; velocity includes direction."
+        ],
+        "table": {
+          "caption": "Comparison of Distance/Displacement and Speed/Velocity",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Distance",
+              "Scalar (Magnitude only)",
+              "Total path length covered"
+            ],
+            [
+              "Displacement",
+              "Vector (Magnitude and Direction)",
+              "Final position relative to initial position"
+            ],
+            [
+              "Speed",
+              "Scalar (Magnitude only)",
+              "Rate of change of distance"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Average vs. Instantaneous Motion",
+        "paragraphs": [
+          "Average velocity ($\\vec{v}_{avg}$) over a time interval $\\Delta t$ is defined as the total displacement divided by that time interval: $\\vec{v}_{avg} = \\frac{\\Delta \\vec{x}}{\\Delta t}$. Similarly, average speed is total distance over total time. However, instantaneous velocity ($\\vec{v}$) at a specific time $t$ is the limit of the average velocity as the time interval approaches zero: $\\vec{v} = \\lim_{\\Delta t \\to 0} \\frac{\\Delta \\vec{x}}{\\Delta t}$. This limit is mathematically equivalent to the derivative of the position function, $x(t)$, i.e., $\\vec{v} = \\frac{dx}{dt}$.",
+          "Instantaneous speed is the magnitude of the instantaneous velocity, $s = |v|$. In calculus terms, the instantaneous velocity is the slope of the position-time graph at that specific point. If the position function is given by $x(t) = at^2 + bt + c$, the velocity function is $v(t) = 2at + b$. Understanding this calculus link is vital for JEE and NEET problems involving non-constant motion."
+        ],
+        "bullets": [
+          "Instantaneous velocity is the derivative of position with respect to time: $v = dx/dt$.",
+          "Average velocity is $\\Delta x / \\Delta t$; instantaneous velocity is $dx/dt$."
+        ],
+        "table": {
+          "caption": "Graphical Interpretation of Motion",
+          "headers": [
+            "Graph Type",
+            "Slope Represents",
+            "Physical Quantity"
+          ],
+          "rows": [
+            [
+              "Position-Time ($x-t$)",
+              "Velocity",
+              "Velocity"
+            ],
+            [
+              "Velocity-Time ($v-t$)",
+              "Acceleration",
+              "Acceleration"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Kinematics Under Constant Acceleration (SUVAT Equations)",
+        "paragraphs": [
+          "When acceleration ($a$) is constant, the motion can be described precisely using the standard kinematic equations, often remembered by the acronym SUVAT (Displacement, Initial Velocity, Acceleration, Time). These equations are derived from the definition of constant acceleration, $a = \\frac{v-u}{t}$. The first equation relates final velocity ($v$) to initial velocity ($u$), time ($t$), and constant acceleration ($a$). The second equation relates displacement ($s$) to initial velocity, time, and acceleration: $s = ut + \\frac{1}{2}at^2$.",
+          "It is crucial to remember that these equations are strictly valid only when the acceleration is uniform throughout the interval. If acceleration varies with time (e.g., air resistance), integration of the acceleration function, $v(t) = \\int a(t) dt$ and $x(t) = \\int v(t) dt$, must be used. In one-dimensional motion, the sign convention (e.g., positive direction to the right) must be consistently applied to all variables ($u, v, a, s$)."
+        ],
+        "bullets": [
+          "The kinematic equations assume constant acceleration $a$.",
+          "Sign convention consistency (e.g., right is positive) is non-negotiable.",
+          "For non-constant $a$, use calculus (integration)."
+        ],
+        "table": {
+          "caption": "Kinematic Equation Summary",
+          "headers": [
+            "Equation",
+            "Variables Involved",
+            "Use Case"
+          ],
+          "rows": [
+            [
+              "$v = u + at$",
+              "$v, u, a, t$",
+              "Finding final velocity given time"
+            ],
+            [
+              "$s = ut + \\frac{1}{2}at^2$",
+              "$s, u, a, t$",
+              "Finding displacement given time"
+            ],
+            [
+              "$v^2 = u^2 + 2as$",
+              "$v, u, a, s$",
+              "Finding velocity without knowing time"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Motion Under Gravity (Free Fall)",
+        "paragraphs": [
+          "Motion under gravity is a specific case of constant acceleration where the acceleration is $a = -g$ (or $a = +g$, depending on the chosen coordinate system, usually taking upward as positive). The acceleration due to gravity, $g$, is approximately $9.8 \\text{ m/s}^2$ near the Earth's surface. When an object is thrown vertically upwards, its initial velocity $u$ is positive, but its acceleration $a$ is always downwards (negative). At the maximum height, the instantaneous vertical velocity $v$ momentarily becomes zero, but the acceleration $g$ does not change.",
+          "The time taken to reach the maximum height ($t_{up}$) is determined by setting $v=0$ in $v = u + at$, yielding $t_{up} = u/g$. The total time of flight is twice this value, assuming it lands at the same level. The maximum height ($H$) is found using $v^2 = u^2 + 2as$, which simplifies to $H = \\frac{u^2}{2g}$. These concepts are fundamental to projectile motion, which builds upon this 1D analysis."
+        ],
+        "bullets": [
+          "Acceleration during free fall is constant: $a = -g$ (if up is positive).",
+          "At maximum height, $v=0$, but $a$ remains $-g$.",
+          "Time to peak: $t_{up} = u/g$."
+        ],
+        "table": {
+          "caption": "Vertical Motion Parameters",
+          "headers": [
+            "Parameter",
+            "Formula",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "Time to Peak",
+              "$u/g$",
+              "When $v=0$"
+            ],
+            [
+              "Maximum Height",
+              "$u^2 / (2g)$",
+              "When $v=0$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Velocity Definition (Average)",
+        "formula": "$v_{avg} = \\frac{\\Delta x}{\\Delta t}$",
+        "variablesAndUnits": "$\\Delta x$: Displacement (m); $\\Delta t$: Time interval (s); $v_{avg}$: Average velocity (m/s)",
+        "trapOrCondition": "This is only the average over the interval, not instantaneous velocity."
+      },
+      {
+        "name": "Kinematic Equation 1",
+        "formula": "$v = u + at$",
+        "variablesAndUnits": "$v, u$: Final/Initial velocity (m/s); $a$: Acceleration (m/s^2); $t$: Time (s)",
+        "trapOrCondition": "Only valid for constant acceleration $a$."
+      },
+      {
+        "name": "Kinematic Equation 3 (Time Independent)",
+        "formula": "$v^2 = u^2 + 2as$",
+        "variablesAndUnits": "$v, u$: Velocity (m/s); $a$: Acceleration (m/s^2); $s$: Displacement (m)",
+        "trapOrCondition": "Useful when time $t$ is unknown or irrelevant to the problem."
+      },
+      {
+        "name": "Free Fall Time to Peak",
+        "formula": "$t_{up} = u/g$",
+        "variablesAndUnits": "$u$: Initial vertical velocity (m/s); $g$: Acceleration due to gravity ($\\approx 9.8 \\text{ m/s}^2$)",
+        "trapOrCondition": "Assumes motion starts from the ground/reference point."
+      },
+      {
+        "name": "Instantaneous Velocity",
+        "formula": "$v = \\frac{dx}{dt}$",
+        "variablesAndUnits": "$x$: Position (m); $t$: Time (s); $v$: Instantaneous velocity (m/s)",
+        "trapOrCondition": "Requires calculus; is the slope of the $x-t$ graph."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Constant Acceleration Motion",
+        "problem": "A car starting from rest accelerates uniformly at $4 \\text{ m/s}^2$ for $10 \\text{ s}$. Calculate the distance covered and the final velocity.",
+        "solutionSteps": [
+          "Given: $u = 0 \\text{ m/s}$, $a = 4 \\text{ m/s}^2$, $t = 10 \\text{ s}$.",
+          "Find $v$ using $v = u + at$: $v = 0 + (4)(10) = 40 \\text{ m/s}$.",
+          "Find $s$ using $s = ut + \\frac{1}{2}at^2$: $s = 0 + \\frac{1}{2}(4)(10)^2 = 200 \\text{ m}$."
+        ],
+        "finalAnswer": "Final Velocity: $40 \\text{ m/s}$; Distance Covered: $200 \\text{ m}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Vertical Throw",
+        "problem": "A stone is thrown vertically upwards with an initial velocity of $20 \\text{ m/s}$. Calculate the maximum height reached (take $g = 10 \\text{ m/s}^2$).",
+        "solutionSteps": [
+          "Given: $u = 20 \\text{ m/s}$, $v = 0 \\text{ m/s}$ (at max height), $a = -10 \\text{ m/s}^2$.",
+          "Use $v^2 = u^2 + 2as$: $0^2 = (20)^2 + 2(-10)s$.",
+          "Solve for $s$: $0 = 400 - 20s \\implies 20s = 400 \\implies s = 20 \\text{ m}$."
+        ],
+        "finalAnswer": "Maximum Height: $20 \\text{ m}$"
+      }
+    ],
+    "rapidRevision": [
+      "Displacement is a vector; distance is a scalar.",
+      "Instantaneous velocity is the derivative of position, $v = dx/dt$.",
+      "Kinematic equations require constant acceleration $a$.",
+      "In free fall, $a = -g$ (if up is positive).",
+      "At peak height, $v=0$, but $a$ is never zero.",
+      "The $v^2 = u^2 + 2as$ equation bypasses the need for time $t$."
+    ],
+    "mnemonics": [
+      "SUVAT: S-U-V-A-T helps recall the variables in constant acceleration problems.",
+      "D-S vs V-D: Distance/Speed (Scalar) vs Displacement/Velocity (Vector)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the distinction between average and instantaneous quantities using limit notation.",
+      "The sign convention (e.g., positive direction) must be explicitly stated and followed consistently throughout calculations.",
+      "The relationship between the slope of $x-t$ graph and velocity is a key conceptual check.",
+      "Free fall analysis must account for the constant downward acceleration $g$, regardless of the object's instantaneous vertical velocity."
+    ],
+    "faqs": [
+      {
+        "question": "Can displacement be zero even if the object moved?",
+        "answer": "Yes, if the object starts and ends at the exact same position, the net displacement is zero, even if the total distance traveled is greater than zero."
+      },
+      {
+        "question": "When should I use calculus instead of SUVAT equations?",
+        "answer": "Use calculus (integration/differentiation) whenever the acceleration is not constant, such as when air resistance is involved or acceleration is a function of time $a(t)$."
+      },
+      {
+        "question": "What is the SI unit for velocity and acceleration?",
+        "answer": "The SI unit for velocity is meters per second ($\\text{m/s}$), and the SI unit for acceleration is meters per second squared ($\\text{m/s}^2$)."
+      },
+      {
+        "question": "Does the kinematic equation $v^2 = u^2 + 2as$ hold for free fall?",
+        "answer": "Yes, it holds. You simply substitute $a = -g$ (or $a = g$ depending on convention) into the equation to solve vertical motion problems."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-3-motion-in-a-plane",
+    "slug": "motion-in-a-plane",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 3,
+    "title": "Motion in a Plane",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=3&title=Class%2011%20Physics%20%E2%80%94%20Motion%20in%20a%20Plane",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Motion in a Plane notes for CBSE, JEE, and NEET. Comprehensive coverage of vectors, projectile motion, and relative velocity with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Motion in a plane requires the use of vector algebra to resolve motion into perpendicular components (x and y). Key applications include projectile motion and relative velocity, where the resultant vector dictates the actual trajectory.",
+    "sections": [
+      {
+        "heading": "1. What is a Vector and How is it Represented in 2D Space?",
+        "paragraphs": [
+          "In physics, a vector quantity possesses both magnitude and direction, unlike scalar quantities (like mass or time). Motion in a plane necessitates the decomposition of these vector quantities into orthogonal components, typically along the x and y axes. This decomposition is fundamental because kinematic equations are simplest when applied independently to these perpendicular directions.",
+          "Vector addition and subtraction are not performed by simple arithmetic addition of magnitudes; instead, the parallelogram law or triangle law of vector addition must be employed. For two vectors $\\vec{A}$ and $\\vec{B}$, the resultant $\\vec{R}$ is found using $\\vec{R} = \\vec{A} + \\vec{B}$, where the magnitude is $|\\vec{R}| = \\sqrt{A^2 + B^2 + 2AB \\cos\\theta}$."
+        ],
+        "bullets": [
+          "Vector components are found using trigonometry: $A_x = A \\cos\\theta$ and $A_y = A \\sin\\theta$.",
+          "The direction of a resultant vector $\\vec{R}$ is given by $\\tan\\theta = \\frac{R_y}{R_x}$."
+        ],
+        "table": {
+          "caption": "Vector Representation Comparison",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Scalar",
+              "Magnitude only (e.g., Speed)",
+              "Simple arithmetic applies"
+            ],
+            [
+              "Vector",
+              "Magnitude and Direction (e.g., Velocity)",
+              "Requires component resolution"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Understanding Projectile Motion: Ideal Trajectory",
+        "paragraphs": [
+          "Projectile motion describes the motion of an object thrown or projected into the air, subject only to the acceleration due to gravity, $g$. Crucially, in the absence of air resistance, the horizontal velocity component ($v_x$) remains constant throughout the flight because there is no horizontal acceleration ($a_x = 0$).",
+          "The vertical motion ($v_y$) is uniformly accelerated motion under gravity, meaning $a_y = -g$ (taking upward as positive). The trajectory path is parabolic, described by the equation $y = x \\tan\\theta - \\frac{gx^2}{2(v_0 \\cos\\theta)^2}$. The maximum height ($H$) and time of flight ($T$) are derived directly from these kinematic principles."
+        ],
+        "bullets": [
+          "Maximum height $H$ is achieved when vertical velocity $v_y = 0$.",
+          "Range $R$ is maximized when the projection angle $\\theta = 45^\\circ$."
+        ],
+        "table": {
+          "caption": "Projectile Motion Parameters Summary",
+          "headers": [
+            "Parameter",
+            "Formula",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "Time of Flight (T)",
+              "$T = \\frac{2v_0 \\sin\\theta}{g}$",
+              "Symmetric flight"
+            ],
+            [
+              "Maximum Height (H)",
+              "$H = \\frac{v_0^2 \\sin^2\\theta}{2g}$",
+              "Vertical velocity momentarily zero"
+            ],
+            [
+              "Horizontal Range (R)",
+              "$R = \\frac{v_0^2 \\sin(2\\theta)}{g}$",
+              "Maximized at $\\theta = 45^\\circ$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Relative Velocity: How Motion Appears to an Observer?",
+        "paragraphs": [
+          "Relative velocity describes the velocity of one object as observed from the frame of reference of another object. If object A moves with $\\vec{v}_A$ and object B moves with $\\vec{v}_B$, the velocity of A relative to B is $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$. This concept is vital in problems involving boats crossing rivers or airplanes in wind.",
+          "When dealing with perpendicular velocities, such as a boat crossing a river where the current flows parallel to the bank, the resultant velocity (the actual path across the river) is the vector sum of the boat's velocity relative to water and the water's velocity relative to the ground. The resultant velocity vector is always the hypotenuse of the velocity triangle."
+        ],
+        "bullets": [
+          "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ (Vector subtraction).",
+          "The relative velocity is frame-dependent; it is not an intrinsic property of the objects themselves."
+        ],
+        "table": {
+          "caption": "Relative Velocity Scenarios",
+          "headers": [
+            "Scenario",
+            "Vector Relation",
+            "Key Insight"
+          ],
+          "rows": [
+            [
+              "Boat across river (current parallel)",
+              "$\\vec{v}_{ground} = \\vec{v}_{boat/water} + \\vec{v}_{water/ground}$",
+              "Resultant velocity is the vector sum"
+            ],
+            [
+              "Airplane in wind",
+              "$\\vec{v}_{ground} = \\vec{v}_{air} + \\vec{v}_{wind}$",
+              "Wind modifies the ground track"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Uniform Circular Motion (UCM) vs. General Plane Motion",
+        "paragraphs": [
+          "Uniform Circular Motion is a specific case of motion in a plane where the speed ($v$) is constant, but the velocity ($\\vec{v}$) is continuously changing because the direction is always tangential to the circle. This change in velocity implies a centripetal acceleration ($\\vec{a}_c$) directed towards the center of the circle.",
+          "The magnitude of this centripetal acceleration is given by $a_c = \\frac{v^2}{r}$ or $a_c = \\omega^2 r$, where $r$ is the radius and $\\omega$ is the angular speed. It is crucial to distinguish this from uniform rectilinear motion, where acceleration is zero, even though both maintain constant speed."
+        ],
+        "bullets": [
+          "Centripetal acceleration is always directed towards the center, never tangential.",
+          "The tangential acceleration is zero in UCM, meaning the speed does not change."
+        ],
+        "table": {
+          "caption": "UCM vs. Uniform Rectilinear Motion",
+          "headers": [
+            "Feature",
+            "UCM",
+            "Uniform Rectilinear Motion"
+          ],
+          "rows": [
+            [
+              "Speed",
+              "Constant",
+              "Constant"
+            ],
+            [
+              "Velocity",
+              "Changing (Direction changes)",
+              "Constant"
+            ],
+            [
+              "Acceleration",
+              "Centripetal ($a_c = v^2/r$)",
+              "Zero"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Range in Projectile Motion",
+        "formula": "$R = \\frac{v_0^2 \\sin(2\\theta)}{g}$",
+        "variablesAndUnits": "$R$: Range (m); $v_0$: Initial speed (m/s); $\\theta$: Launch angle (degrees); $g$: Acceleration due to gravity ($9.8 \\text{ m/s}^2$)",
+        "trapOrCondition": "Maximum range occurs at $\\theta = 45^\\circ$, not $90^\\circ$."
+      },
+      {
+        "name": "Centripetal Acceleration",
+        "formula": "$a_c = \\frac{v^2}{r}$",
+        "variablesAndUnits": "$a_c$: Centripetal acceleration ($\\text{m/s}^2$); $v$: Speed (m/s); $r$: Radius (m)",
+        "trapOrCondition": "This acceleration is always directed radially inward, perpendicular to the instantaneous velocity."
+      },
+      {
+        "name": "Vector Addition Magnitude",
+        "formula": "$|\\vec{R}| = \\sqrt{A^2 + B^2 + 2AB \\cos\\theta}$",
+        "variablesAndUnits": "$|\\vec{R}|$: Resultant magnitude; $A, B$: Magnitudes of vectors; $\\theta$: Angle between $\\vec{A}$ and $\\vec{B}$ (degrees)",
+        "trapOrCondition": "If $\\theta = 180^\\circ$, the vectors oppose, and $|\\vec{R}| = |A - B|$."
+      },
+      {
+        "name": "Time of Flight in Projectile Motion",
+        "formula": "$T = \\frac{2v_0 \\sin\\theta}{g}$",
+        "variablesAndUnits": "$T$: Time of flight (s); $v_0$: Initial speed (m/s); $\\theta$: Launch angle (degrees); $g$: Acceleration due to gravity ($\\text{m/s}^2$)",
+        "trapOrCondition": "For level ground, the time taken to rise equals the time taken to fall."
+      },
+      {
+        "name": "Relative Velocity Formula",
+        "formula": "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$",
+        "variablesAndUnits": "$\\vec{v}_{AB}$: Velocity of A relative to B ($\\text{m/s}$); $\\vec{v}_A, \\vec{v}_B$: Velocities in a common frame ($\\text{m/s}$)",
+        "trapOrCondition": "The order matters: $\\vec{v}_{AB} \\neq \\vec{v}_{BA}$ unless both velocities are zero."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Projectile Range Calculation",
+        "problem": "A cricket ball is thrown with an initial velocity of $20 \\text{ m/s}$ at an angle of $30^\\circ$ above the horizontal. Calculate the horizontal range of the ball, taking $g = 10 \\text{ m/s}^2$.",
+        "solutionSteps": [
+          "Identify parameters: $v_0 = 20 \\text{ m/s}$, $\\theta = 30^\\circ$, $g = 10 \\text{ m/s}^2$.",
+          "Use the range formula: $R = \\frac{v_0^2 \\sin(2\\theta)}{g}$.",
+          "Substitute values: $R = \\frac{(20)^2 \\sin(2 \\times 30^\\circ)}{10} = \\frac{400 \\sin(60^\\circ)}{10} = 40 \\left(\\frac{\\sqrt{3}}{2}\\right)$."
+        ],
+        "finalAnswer": "$R = 20\\sqrt{3} \\text{ m} \\approx 34.64 \\text{ m}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Relative Velocity in River",
+        "problem": "A boat can travel at $10 \\text{ km/h}$ in still water. If the river current flows at $3 \\text{ km/h}$ perpendicular to the boat's intended path across the river, what is the resultant speed of the boat relative to the ground?",
+        "solutionSteps": [
+          "The boat velocity ($\\vec{v}_b$) and current velocity ($\\vec{v}_c$) are perpendicular.",
+          "The resultant speed ($v_r$) is the magnitude of the vector sum: $v_r = \\sqrt{v_b^2 + v_c^2}$.",
+          "Calculate: $v_r = \\sqrt{(10)^2 + (3)^2} = \\sqrt{100 + 9} = \\sqrt{109}$."
+        ],
+        "finalAnswer": "$v_r = \\sqrt{109} \\text{ km/h} \\approx 10.44 \\text{ km/h}$"
+      }
+    ],
+    "rapidRevision": [
+      "Horizontal velocity in projectile motion is constant (no air resistance).",
+      "Range is maximum when launch angle $\\theta = 45^\\circ$.",
+      "Centripetal acceleration $a_c$ is always directed towards the center of curvature.",
+      "Relative velocity $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$ is frame-dependent.",
+      "UCM has constant speed but changing velocity due to changing direction.",
+      "Vector addition uses the Law of Cosines, not simple arithmetic addition."
+    ],
+    "mnemonics": [
+      "For Projectile Range: $45^\\circ$ is the sweet spot for maximum distance.",
+      "For Relative Velocity: Think 'A minus B' means A relative to B."
+    ],
+    "ncertHighlights": [
+      "The derivation of the parabolic trajectory $y = x \\tan\\theta - \\frac{gx^2}{2(v_0 \\cos\\theta)^2}$ is a standard NCERT derivation.",
+      "In UCM, the tangential acceleration is zero, which is often confused with zero total acceleration.",
+      "The distinction between scalar (speed) and vector (velocity) must be clear when analyzing motion components.",
+      "The problem of a boat crossing a river requires vector addition, not just summing speeds."
+    ],
+    "faqs": [
+      {
+        "question": "Is the acceleration due to gravity constant in Motion in a Plane?",
+        "answer": "For introductory NCERT/CBSE problems, $g$ is treated as constant ($9.8 \\text{ m/s}^2$). In advanced contexts, it varies with altitude, but this chapter assumes a constant value near the Earth's surface."
+      },
+      {
+        "question": "When is the range of a projectile zero?",
+        "answer": "The range $R$ is zero if the initial velocity $v_0$ is zero, or if the launch angle $\\theta$ is $0^\\circ$ or $90^\\circ$ (assuming level ground)."
+      },
+      {
+        "question": "How do I find the direction of a resultant vector?",
+        "answer": "After finding the $x$ and $y$ components of the resultant vector ($R_x, R_y$), the angle $\\theta$ is found using $\\tan\\theta = \\frac{R_y}{R_x}$ and checking the quadrant based on the signs of $R_x$ and $R_y$."
+      },
+      {
+        "question": "What is the difference between speed and velocity in this chapter?",
+        "answer": "Speed is the scalar rate of distance covered, while velocity is the vector rate of displacement. In UCM, speed is constant, but velocity is constantly changing because the direction changes."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-4-laws-of-motion",
+    "slug": "laws-of-motion",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 4,
+    "title": "Laws of Motion",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=4&title=Class%2011%20Physics%20%E2%80%94%20Laws%20of%20Motion",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Laws of Motion: Comprehensive NCERT, CBSE, JEE, NEET study notes covering Newton's Laws, momentum, and friction for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Newton's Laws of Motion form the bedrock of classical mechanics, relating force, mass, and acceleration via $F=ma$. Understanding inertia, momentum conservation, and the distinction between contact and non-contact forces is crucial for high scores in competitive exams.",
+    "sections": [
+      {
+        "heading": "1. What is Inertia and Newton's First Law?",
+        "paragraphs": [
+          "Inertia is the intrinsic property of a body by virtue of which it resists any change in its state of rest or uniform motion along a straight line. Mass is the quantitative measure of inertia; a larger mass implies greater inertia. Newton's First Law of Motion formally states that an object remains in a state of rest or uniform motion unless acted upon by a net external force. This law defines the concept of an inertial frame of reference, which is fundamental to classical dynamics.",
+          "This law is not merely a statement about motion but establishes the relationship between force and change in motion. If the net external force acting on a system is zero, the acceleration of that system must also be zero, meaning the velocity is constant (either zero or non-zero). This principle is vital for analyzing scenarios like passengers leaning forward when a bus suddenly starts."
+        ],
+        "bullets": [
+          "First Law defines an inertial frame.",
+          "If $\\sum F = 0$, then $a = 0$ (constant velocity)."
+        ],
+        "table": {
+          "caption": "Comparison of Inertia and Mass",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Inertia",
+              "Resistance to change in motion",
+              "Qualitative concept"
+            ],
+            [
+              "Mass ($m$)",
+              "Measure of inertia, $F=ma$",
+              "Quantitative property, SI unit kg"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How Does Newton's Second Law Quantify Force?",
+        "paragraphs": [
+          "Newton's Second Law is the quantitative heart of classical mechanics, stating that the rate of change of linear momentum of a body is directly proportional to the net external force applied, and this change occurs in the direction of the force. Mathematically, this is expressed as $\\vec{F}_{net} = \\frac{d\\vec{p}}{dt}$, where $\\vec{p} = m\\vec{v}$. For constant mass, this simplifies to the universally recognized form $F = ma$.",
+          "This law is powerful because it applies to all types of motion, not just constant velocity. In problems involving variable mass or non-constant forces, the momentum form $\\vec{F} = \\frac{d\\vec{p}}{dt}$ must be used. The direction of the net force always dictates the direction of the resulting acceleration, making vector analysis indispensable in solving these problems."
+        ],
+        "bullets": [
+          "$\\vec{F}_{net}$ is the vector sum of all external forces.",
+          "The direction of $\\vec{F}_{net}$ is the direction of $\\vec{a}$."
+        ],
+        "table": {
+          "caption": "Newton's Laws Summary",
+          "headers": [
+            "Law",
+            "Statement Essence",
+            "Mathematical Form"
+          ],
+          "rows": [
+            [
+              "First Law",
+              "Inertia in the absence of net force",
+              "$\\sum F = 0 \\implies a = 0$"
+            ],
+            [
+              "Second Law",
+              "Force equals rate of momentum change",
+              "$F = \\frac{dp}{dt} = ma$"
+            ],
+            [
+              "Third Law",
+              "Action-Reaction pairs are equal and opposite",
+              "$\\vec{F}_{AB} = -\\vec{F}_{BA}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What is Momentum Conservation and Newton's Third Law?",
+        "paragraphs": [
+          "Newton's Third Law states that for every action, there is an equal and opposite reaction. If object A exerts a force on object B ($\\vec{F}_{AB}$), then object B simultaneously exerts a force on object A ($\\vec{F}_{BA}$) such that $\\vec{F}_{AB} = -\\vec{F}_{BA}$. Crucially, these forces act on different bodies and therefore do not cancel out when analyzing the motion of a single body.",
+          "The Law of Conservation of Linear Momentum arises directly from the Third Law when considering an isolated system (no external forces). If the total external force on a system is zero, the total linear momentum of the system remains constant throughout the interaction, regardless of the internal forces exchanged between the bodies."
+        ],
+        "bullets": [
+          "Action-Reaction pairs never cancel in an isolated system analysis.",
+          "Momentum is conserved only when $\\sum F_{ext} = 0$."
+        ],
+        "table": {
+          "caption": "Conservation of Momentum Condition",
+          "headers": [
+            "System State",
+            "Condition",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Isolated System",
+              "$\\sum F_{ext} = 0$",
+              "Total Momentum $P$ is constant"
+            ],
+            [
+              "Non-Isolated System",
+              "$\\sum F_{ext} \\neq 0$",
+              "Momentum changes according to $F_{ext} = \\frac{dP}{dt}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How Does Friction Affect Motion?",
+        "paragraphs": [
+          "Friction is a contact force that always opposes relative motion or the tendency of relative motion between surfaces in contact. There are two main types: static friction ($f_s$) and kinetic (or sliding) friction ($f_k$). Static friction acts up to a maximum value, $f_{s,max} = \\mu_s N$, preventing motion, while kinetic friction is generally constant once motion begins, $f_k = \\mu_k N$, where $N$ is the normal force and $\\mu$ is the coefficient of friction.",
+          "A critical point for JEE/NEET is that $\\mu_s > \\mu_k$. This means it is harder to start an object moving than it is to keep it moving. Analyzing friction requires careful identification of the direction of impending or actual motion, as the friction force is always parallel to the surface and opposite to the relative displacement."
+        ],
+        "bullets": [
+          "Static friction prevents motion up to a limit.",
+          "Kinetic friction acts during actual sliding.",
+          "$\\mu_s$ is always greater than $\\mu_k$."
+        ],
+        "table": {
+          "caption": "Friction Types Comparison",
+          "headers": [
+            "Type",
+            "Condition",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Static ($f_s$)",
+              "No relative motion",
+              "$f_s \\le \\mu_s N$"
+            ],
+            [
+              "Kinetic ($f_k$)",
+              "Relative motion occurring",
+              "$f_k = \\mu_k N$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Newton's Second Law (Constant Mass)",
+        "formula": "$F_{net} = ma$",
+        "variablesAndUnits": "F: Net Force (N), m: Mass (kg), a: Acceleration ($\\text{m/s}^2$)",
+        "trapOrCondition": "Must use vector form for multi-dimensional problems; $F$ is the vector sum of all forces."
+      },
+      {
+        "name": "Momentum Definition",
+        "formula": "$p = mv$",
+        "variablesAndUnits": "p: Linear Momentum (kg m/s), m: Mass (kg), v: Velocity ($\\text{m/s}$)",
+        "trapOrCondition": "Momentum is conserved only when the net external force is zero."
+      },
+      {
+        "name": "Impulse-Momentum Theorem",
+        "formula": "$J = \\Delta p = F_{avg} \\Delta t$",
+        "variablesAndUnits": "J: Impulse (N s), $\\Delta p$: Change in momentum (kg m/s), $F_{avg}$: Average Force (N), $\\Delta t$: Time interval (s)",
+        "trapOrCondition": "Impulse is the time integral of force; it is independent of the path taken."
+      },
+      {
+        "name": "Maximum Static Friction",
+        "formula": "$f_{s,max} = \\mu_s N$",
+        "variablesAndUnits": "$\\mu_s$: Coefficient of static friction (dimensionless), N: Normal Force (N)",
+        "trapOrCondition": "The actual static friction $f_s$ is less than or equal to this maximum value."
+      },
+      {
+        "name": "Kinetic Friction",
+        "formula": "$f_k = \\mu_k N$",
+        "variablesAndUnits": "$\\mu_k$: Coefficient of kinetic friction (dimensionless), N: Normal Force (N)",
+        "trapOrCondition": "$\\mu_s > \\mu_k$ is a standard condition; kinetic friction is often assumed constant."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Block on an Inclined Plane (Friction)",
+        "problem": "A block of mass $m=5 \\text{ kg}$ rests on an inclined plane set at an angle of $30^\\circ$. The coefficient of static friction is $\\mu_s = 0.5$. Calculate the maximum force required parallel to the incline to just start the block moving up.",
+        "solutionSteps": [
+          "Resolve forces: $mg\\sin(30^\\circ)$ pulls down, $mg\\cos(30^\\circ)$ is balanced by $N$. $N = mg\\cos(30^\\circ)$.",
+          "Calculate $N$: $N = (5 \\text{ kg})(9.8 \\text{ m/s}^2)(\\cos(30^\\circ)) \\approx 42.44 \\text{ N}$.",
+          "Maximum static friction: $f_{s,max} = (0.5)(42.44 \\text{ N}) \\approx 21.22 \\text{ N}$.",
+          "Force required to move up must overcome the component pulling down plus static friction: $F_{req} = mg\\sin(30^\\circ) + f_{s,max} = (5)(9.8)(0.5) + 21.22 \\text{ N} = 24.5 \\text{ N} + 21.22 \\text{ N} = 45.72 \\text{ N}$."
+        ],
+        "finalAnswer": "The maximum force required is $45.72 \\text{ N}$ (up the incline)."
+      },
+      {
+        "title": "Illustrative Example 2 — Recoil Velocity (Momentum Conservation)",
+        "problem": "A gun of mass $M = 10 \\text{ kg}$ fires a bullet of mass $m = 0.1 \\text{ kg}$ with a muzzle velocity of $500 \\text{ m/s}$. Determine the recoil velocity of the gun.",
+        "solutionSteps": [
+          "Initial momentum of the system (gun + bullet) is zero since both are at rest: $P_{initial} = 0$.",
+          "Final momentum must also be zero: $P_{final} = Mv_{gun} + mv_{bullet} = 0$.",
+          "Solve for $v_{gun}$: $v_{gun} = -\\frac{mv_{bullet}}{M} = -\\frac{(0.1 \\text{ kg})(500 \\text{ m/s})}{10 \\text{ kg}} = -5 \\text{ m/s}$.",
+          "The negative sign indicates the recoil is in the opposite direction to the bullet's motion."
+        ],
+        "finalAnswer": "The recoil velocity of the gun is $5 \\text{ m/s}$ (opposite to the bullet's direction)."
+      }
+    ],
+    "rapidRevision": [
+      "Inertia is proportional to mass ($m$).",
+      "Newton's 1st Law defines an inertial frame.",
+      "Momentum conservation requires zero net external force ($\\sum F_{ext} = 0$).",
+      "$\\mu_s > \\mu_k$ always holds true.",
+      "Impulse ($J$) equals the change in momentum ($\\Delta p$).",
+      "Action-Reaction forces act on different bodies and do not cancel.",
+      "SI unit for Force is the Newton (N), where $1 \\text{ N} = 1 \\text{ kg m/s}^2$."
+    ],
+    "mnemonics": [
+      "First Law: 'No Force, No Change' (Inertia).",
+      "Second Law: 'Force = Mass times Acceleration' ($F=ma$)."
+    ],
+    "ncertHighlights": [
+      "The concept of an inertial frame is introduced rigorously via the First Law.",
+      "The distinction between static friction (limiting) and kinetic friction (actual) is emphasized in examples.",
+      "Conservation of momentum is derived from the Third Law, not assumed independently.",
+      "The relationship $F=ma$ is valid only for constant mass; use $F=dp/dt$ otherwise."
+    ],
+    "faqs": [
+      {
+        "question": "Can inertia be measured directly?",
+        "answer": "No, inertia is a property measured indirectly by observing how a body accelerates under a known force, quantified by its mass ($m$) in $F=ma$."
+      },
+      {
+        "question": "When is momentum conserved in a collision?",
+        "answer": "Momentum is conserved in any collision (elastic or inelastic) provided the system is isolated, meaning the net external force acting on the system during the collision is zero."
+      },
+      {
+        "question": "What is the difference between weight and mass?",
+        "answer": "Mass ($m$) is an intrinsic measure of inertia (kg), while weight ($W=mg$) is the force of gravity acting on that mass (N) and varies with location."
+      },
+      {
+        "question": "Does the action-reaction pair cancel out?",
+        "answer": "No, they never cancel because they act on two different interacting bodies. Analyzing the motion of only one body requires considering only external forces."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-5-work-energy-and-power",
+    "slug": "work-energy-and-power",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 5,
+    "title": "Work Energy and Power",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=5&title=Class%2011%20Physics%20%E2%80%94%20Work%20Energy%20and%20Power",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Work Energy and Power: NCERT concepts, JEE/NEET formulas, theorems, and detailed study notes for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Work done by a constant force is the integral of force over displacement, and the Work-Energy Theorem states that net work equals the change in kinetic energy. Power is the rate at which work is done, defined as $P = \\frac{dW}{dt}$.",
+    "sections": [
+      {
+        "heading": "1. What is Work and How is it Calculated for a Constant Force?",
+        "paragraphs": [
+          "In physics, work ($W$) is not merely the physical act of exertion; it is a scalar quantity defined as the dot product of the force vector ($\\vec{F}$) and the displacement vector ($\\vec{d}$). Mathematically, for a constant force, this is expressed as $W = \\vec{F} \\cdot \\vec{d} = Fd \\cos \\theta$, where $\\theta$ is the angle between the force and displacement vectors. It is crucial to remember that if the force is perpendicular to the displacement (e.g., centripetal force in uniform circular motion), the work done is zero because $\\cos(90^\\circ) = 0$.",
+          "When the force is not constant, the work done must be calculated using integration: $W = \\int_{x_i}^{x_f} \\vec{F} \\cdot d\\vec{x}$. This concept forms the foundation for understanding potential energy and conservative forces. The SI unit of work, like energy, is the Joule (J), where $1 \\text{ J} = 1 \\text{ N} \\cdot \\text{m}$."
+        ],
+        "bullets": [
+          "Work is a scalar quantity.",
+          "If $\\theta = 0^\\circ$, $W = Fd$ (Maximum positive work).",
+          "If $\\theta = 180^\\circ$, $W = -Fd$ (Maximum negative work)."
+        ],
+        "table": {
+          "caption": "Work Calculation Scenarios",
+          "headers": [
+            "Force-Displacement Angle ($\\theta$)",
+            "Work Done ($W$)",
+            "Physical Implication"
+          ],
+          "rows": [
+            [
+              "$0^\\circ$",
+              "$+Fd$",
+              "Energy gain by the system"
+            ],
+            [
+              "$90^\\circ$",
+              "$0$",
+              "No energy transfer (e.g., normal force)"
+            ],
+            [
+              "$180^\\circ$",
+              "$-Fd$",
+              "Energy removal from the system (e.g., friction)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Work-Energy Theorem and Kinetic Energy",
+        "paragraphs": [
+          "The Work-Energy Theorem is a fundamental link between forces and motion. It states that the net work done on an object by all external forces is equal to the change in its translational kinetic energy. If $\\sum F$ is the net force, then $W_{net} = \\Delta K = K_f - K_i$. Since kinetic energy $K = \\frac{1}{2}mv^2$, this theorem allows us to find final velocity without needing to know the specific forces or time taken, provided we know the net work done.",
+          "This theorem is particularly powerful because it applies regardless of whether the forces are constant or variable, provided the work integral is correctly evaluated. For conservative forces (like gravity or spring force), the work done is related to the change in potential energy: $W_c = -\\Delta U$. This leads directly to the conservation of mechanical energy when only conservative forces are present."
+        ],
+        "bullets": [
+          "Work-Energy Theorem: $W_{net} = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$.",
+          "For conservative forces: $W_c = -\\Delta U$.",
+          "Total Mechanical Energy $E = K + U$ is conserved if non-conservative forces (like friction) do no work."
+        ],
+        "table": {
+          "caption": "Energy Conservation vs. Work-Energy Theorem",
+          "headers": [
+            "Condition",
+            "Governing Principle",
+            "Equation"
+          ],
+          "rows": [
+            [
+              "Only Conservative Forces",
+              "Conservation of Mechanical Energy",
+              "$K_i + U_i = K_f + U_f$"
+            ],
+            [
+              "Non-Conservative Forces Present",
+              "Work-Energy Theorem",
+              "$W_{nc} = \\Delta K$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Potential Energy and Conservative Forces",
+        "paragraphs": [
+          "Potential energy ($U$) is the energy stored in a system due to its position or configuration, associated only with conservative forces. Gravitational potential energy near Earth's surface is $U_g = mgh$. For a spring obeying Hooke's Law, the elastic potential energy is $U_s = \\frac{1}{2}kx^2$. The definition of a conservative force $\\vec{F}_c$ is that the work done moving an object between two points is independent of the path taken. This path independence is what allows us to define a unique potential energy function.",
+          "The relationship between force and potential energy is $\\vec{F} = -\\nabla U$ (in Cartesian coordinates, $F_x = -\\frac{\\partial U}{\\partial x}$). This negative sign is vital: the force always acts to decrease the potential energy when the system moves towards a lower energy state. This concept is central to analyzing simple harmonic motion and orbital mechanics."
+        ],
+        "bullets": [
+          "Gravitational Potential Energy: $U_g = mgh$ (relative to $h=0$).",
+          "Elastic Potential Energy: $U_s = \\frac{1}{2}kx^2$.",
+          "Conservative Force: Path-independent work."
+        ]
+      },
+      {
+        "heading": "4. Defining and Calculating Power",
+        "paragraphs": [
+          "Power ($P$) is the rate at which work is done or the rate at which energy is transferred. It is defined as $P = \\frac{dW}{dt}$. If a constant force $F$ moves an object at a constant velocity $v$, the instantaneous power is $P = Fv \\cos \\theta$. Power is a scalar quantity, although it can be related to vector quantities via $P = \\vec{F} \\cdot \\vec{v}$.",
+          "In electrical contexts, power is often calculated as $P = VI$ or $P = I^2R$. For mechanical systems, the unit of power is the Watt (W), where $1 \\text{ W} = 1 \\text{ J/s}$. When dealing with variable forces, the instantaneous power must be calculated using the instantaneous force and velocity at that moment, reflecting the dynamic nature of energy transfer."
+        ],
+        "bullets": [
+          "Power definition: $P = \\frac{dW}{dt}$.",
+          "Instantaneous Power: $P = Fv \\cos \\theta$.",
+          "SI Unit of Power: Watt (W) or $\\text{J/s}$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Work Done by Constant Force",
+        "formula": "$W = Fd \\cos \\theta$",
+        "variablesAndUnits": "$W$: Work (J); $F$: Force (N); $d$: Displacement (m); $\\theta$: Angle (degrees/radians)",
+        "trapOrCondition": "Remember that if $\\theta = 90^\\circ$, $W=0$, even if $F$ and $d$ are large."
+      },
+      {
+        "name": "Work-Energy Theorem",
+        "formula": "$W_{net} = \\Delta K = \\frac{1}{2}mv_f^2 - \\frac{1}{2}mv_i^2$",
+        "variablesAndUnits": "$W_{net}$: Net Work (J); $m$: Mass (kg); $v_f, v_i$: Final/Initial velocity (m/s)",
+        "trapOrCondition": "This theorem applies to the net work, not just one specific force."
+      },
+      {
+        "name": "Gravitational Potential Energy",
+        "formula": "$U_g = mgh$",
+        "variablesAndUnits": "$m$: Mass (kg); $g$: Acceleration due to gravity ($\\approx 9.8 \\text{ m/s}^2$); $h$: Height (m)",
+        "trapOrCondition": "Potential energy is relative; choosing $h=0$ is arbitrary but must be consistent throughout the problem."
+      },
+      {
+        "name": "Elastic Potential Energy",
+        "formula": "$U_s = \\frac{1}{2}kx^2$",
+        "variablesAndUnits": "$k$: Spring constant (N/m); $x$: Displacement from equilibrium (m)",
+        "trapOrCondition": "The force exerted by the spring is $F = -kx$, acting opposite to displacement $x$."
+      },
+      {
+        "name": "Power Definition",
+        "formula": "$P = \\frac{dW}{dt} = Fv \\cos \\theta$",
+        "variablesAndUnits": "$P$: Power (W or J/s); $v$: Velocity (m/s)",
+        "trapOrCondition": "If velocity is zero, power delivered by the force is zero, even if the force is non-zero."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Work Done by Gravity on a Falling Body",
+        "problem": "A body of mass $5 \\text{ kg}$ falls from a height of $20 \\text{ m}$. Calculate the work done by gravity and the kinetic energy gained, taking $g = 10 \\text{ m/s}^2$.",
+        "solutionSteps": [
+          "Step 1: Identify the force of gravity $F_g = mg = 5 \\text{ kg} \\times 10 \\text{ m/s}^2 = 50 \\text{ N}$.",
+          "Step 2: The displacement $d = 20 \\text{ m}$ is vertically downwards, parallel to $F_g$, so $\\theta = 0^\\circ$.",
+          "Step 3: Calculate work done $W = F_g d \\cos(0^\\circ) = 50 \\text{ N} \\times 20 \\text{ m} \\times 1 = 1000 \\text{ J}$.",
+          "Step 4: By Work-Energy Theorem, $W = \\Delta K$. Initial $K_i = 0$. Thus, $K_f = 1000 \\text{ J}$."
+        ],
+        "finalAnswer": "Work Done = $1000 \\text{ J}$; Kinetic Energy Gained = $1000 \\text{ J}$"
+      },
+      {
+        "title": "Example 2 — Power of a Motor",
+        "problem": "A constant force of $100 \\text{ N}$ is applied to a block, causing it to move at a constant velocity of $5 \\text{ m/s}$. Calculate the power delivered by the force.",
+        "solutionSteps": [
+          "Step 1: Identify the force $F = 100 \\text{ N}$ and velocity $v = 5 \\text{ m/s}$. Since velocity is constant, $\\theta = 0^\\circ$.",
+          "Step 2: Use the power formula $P = Fv \\cos \\theta$.",
+          "Step 3: Calculate $P = 100 \\text{ N} \\times 5 \\text{ m/s} \\times 1 = 500 \\text{ W}$."
+        ],
+        "finalAnswer": "Power Delivered = $500 \\text{ W}$"
+      }
+    ],
+    "rapidRevision": [
+      "Work is zero if force and displacement are perpendicular.",
+      "Work-Energy Theorem links net work directly to $\\Delta K$.",
+      "Conservative forces allow for the definition of Potential Energy $U$.",
+      "Power is the rate of energy transfer, $P = dW/dt$.",
+      "SI unit for Work and Energy is the Joule (J).",
+      "If only conservative forces act, mechanical energy $K+U$ is conserved."
+    ],
+    "mnemonics": [
+      "W-E-P: Work $\\rightarrow$ Energy $\\rightarrow$ Power (Sequential energy flow concept).",
+      "F-d-$\\theta$: Remember the dot product $W = Fd \\cos \\theta$ always includes the angle."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that work done by non-conservative forces (like friction) equals the change in mechanical energy: $W_{nc} = \\Delta E_{mech}$.",
+      "The definition of gravitational potential energy requires a reference level ($h=0$).",
+      "The relationship $\\vec{F} = -\\nabla U$ is the rigorous mathematical link between force and potential energy.",
+      "In uniform circular motion, the centripetal force does zero work because $\\theta = 90^\\circ$ between $\\vec{F}_c$ and $\\vec{v}$."
+    ],
+    "faqs": [
+      {
+        "question": "Can work be negative?",
+        "answer": "Yes, work is negative when the force applied acts opposite to the direction of displacement (e.g., friction or braking). This signifies energy removal from the system."
+      },
+      {
+        "question": "Is power always positive?",
+        "answer": "No, power can be negative if the force and velocity vectors are opposed, meaning energy is being dissipated or removed from the system at that instant."
+      },
+      {
+        "question": "What is the difference between kinetic and potential energy?",
+        "answer": "Kinetic energy ($K$) is the energy of motion, dependent on speed ($K = \\frac{1}{2}mv^2$). Potential energy ($U$) is stored energy due to position or configuration ($U = mgh$ or $U = \\frac{1}{2}kx^2$)."
+      },
+      {
+        "question": "When is the Work-Energy Theorem most useful?",
+        "answer": "It is most useful when the net force is complex or unknown, but the initial and final states (velocities) and the net work done are known, bypassing complex kinematic calculations."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-6-system-of-particles-and-rotational-motion",
+    "slug": "system-of-particles-and-rotational-motion",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 6,
+    "title": "System of Particles and Rotational Motion",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=6&title=Class%2011%20Physics%20%E2%80%94%20System%20of%20Particles%20and%20Rotational%20Motion",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics: System of Particles and Rotational Motion. Comprehensive NCERT, CBSE, JEE, NEET study notes covering torque, angular momentum, and moment of inertia.",
+    "readTime": "11 min",
+    "keyTakeaway": "Rotational motion is analyzed using concepts analogous to linear motion, such as torque replacing force and angular momentum replacing linear momentum. The moment of inertia ($I$) is crucial as it dictates the rotational inertia of a system.",
+    "sections": [
+      {
+        "heading": "1. From Linear to Rotational: Center of Mass and Translational Motion",
+        "paragraphs": [
+          "The concept of the center of mass (CM) is fundamental for any system of particles. It represents the average position of all the mass in the system. For a discrete system of $N$ particles, the position of the CM is given by $\\vec{R}_{CM} = \\frac{\\sum m_i \\vec{r}_i}{\\sum m_i}$. The motion of the CM is governed by Newton's second law applied to the entire system, meaning the total external force equals the total mass times the acceleration of the CM, $\\vec{F}_{ext} = M \\vec{A}_{CM}$.",
+          "When considering internal forces within the system, they cancel out, ensuring that the velocity of the center of mass remains constant unless acted upon by an external net force. This separation allows us to treat complex multi-particle systems as a single particle of total mass $M$ located at $\\vec{R}_{CM}$ for translational analysis, simplifying dynamics significantly for both CBSE and NEET level problems."
+        ],
+        "bullets": [
+          "The velocity of the CM is $\\vec{V}_{CM} = \\frac{1}{M} \\sum m_i \\vec{v}_i$.",
+          "If $\\sum \\vec{F}_{ext} = 0$, then $\\vec{V}_{CM}$ is constant (zero acceleration)."
+        ],
+        "table": {
+          "caption": "Comparison of Linear vs. Rotational Dynamics",
+          "headers": [
+            "Linear Concept",
+            "Rotational Concept",
+            "Unit (SI)"
+          ],
+          "rows": [
+            [
+              "Force ($F$)",
+              "Torque ($\\tau$)",
+              "N m"
+            ],
+            [
+              "Mass ($m$)",
+              "Moment of Inertia ($I$)",
+              "kg m^2"
+            ],
+            [
+              "Linear Momentum ($p$)",
+              "Angular Momentum ($L$)",
+              "kg m^2/s"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Rotational Dynamics: Torque and Angular Acceleration",
+        "paragraphs": [
+          "Torque ($\\tau$) is the rotational analogue of force. It measures the tendency of a force to cause rotation about a specific pivot point. Mathematically, $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$, where $\\vec{r}$ is the position vector from the pivot to the point of application of $\\vec{F}$. The rotational equivalent of Newton's second law states that the net external torque equals the moment of inertia times the angular acceleration, $\\tau_{net} = I \\alpha$.",
+          "Angular displacement ($\\theta$), angular velocity ($\\omega$), and angular acceleration ($\\alpha$) are related by kinematic equations analogous to linear motion, such as $\\omega = \\omega_0 + \\alpha t$ and $\\theta = \\omega_0 t + \\frac{1}{2} \\alpha t^2$. These relationships hold true provided the angular acceleration is constant, a key assumption in many introductory problems tested in JEE Main."
+        ],
+        "bullets": [
+          "Direction of $\\tau$ is given by the right-hand rule applied to $\\vec{r} \\times \\vec{F}$.",
+          "For a rigid body, $I$ is constant regardless of the motion, unlike mass distribution which changes during deformation."
+        ],
+        "table": {
+          "caption": "Rotational Kinematics Analogies",
+          "headers": [
+            "Linear",
+            "Rotational",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "Displacement ($x$)",
+              "Angular Displacement ($\\theta$)",
+              "$\\theta = x/r$"
+            ],
+            [
+              "Velocity ($v$)",
+              "Angular Velocity ($\\omega$)",
+              "$v = r\\omega$"
+            ],
+            [
+              "Acceleration ($a$)",
+              "Angular Acceleration ($\\alpha$)",
+              "$a = r\\alpha$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Conservation Laws: Angular Momentum",
+        "paragraphs": [
+          "Angular momentum ($\\vec{L}$) is defined as $\\vec{L} = I \\vec{\\omega}$ for a rigid body, or $\\vec{L} = \\vec{r} \\times \\vec{p}$ for a point mass. The most significant principle here is the conservation of angular momentum: if the net external torque acting on a system is zero ($\\tau_{ext} = 0$), the total angular momentum of the system remains constant, $L = \\text{constant}$.",
+          "This conservation law is vital in physics, explaining phenomena like the change in a spinning skater's rotation speed when arms are pulled in. When the moment of inertia $I$ decreases, the angular velocity $\\omega$ must increase proportionally to keep $L$ constant, i.e., $I_1 \\omega_1 = I_2 \\omega_2$. This principle is frequently tested in NEET and JEE Advanced contexts."
+        ],
+        "bullets": [
+          "The rate of change of angular momentum equals the net external torque: $\\frac{dL}{dt} = \\tau_{ext}$.",
+          "Conservation holds only when $\\tau_{ext} = 0$ (e.g., in deep space or systems where internal forces dominate)."
+        ]
+      },
+      {
+        "heading": "4. Rolling Motion and Energy Conservation",
+        "paragraphs": [
+          "When a body rolls without slipping, its total kinetic energy ($K_{total}$) is the sum of translational kinetic energy and rotational kinetic energy: $K_{total} = K_{trans} + K_{rot} = \\frac{1}{2} M v_{CM}^2 + \\frac{1}{2} I \\omega^2$. Since $v_{CM} = r\\omega$ for rolling, $K_{total} = \\frac{1}{2} M v_{CM}^2 + \\frac{1}{2} I (v_{CM}/r)^2$.",
+          "If the body starts from rest and rolls down an incline, mechanical energy is conserved (assuming no slipping and no air resistance). The initial potential energy ($PE = Mgh$) is entirely converted into $K_{total}$ at the bottom. This energy conservation approach is often simpler than using work-energy theorems for complex rolling problems, making it a preferred method for high-level competitive exams."
+        ],
+        "bullets": [
+          "Condition for rolling without slipping: $v_{CM} = r\\omega$.",
+          "For a solid sphere, $I = \\frac{2}{5} M R^2$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Torque Definition",
+        "formula": "$\\vec{\\tau} = \\vec{r} \\times \\vec{F}$",
+        "variablesAndUnits": "$\\vec{\\tau}$: Torque (N m); $\\vec{r}$: Position vector (m); $\\vec{F}$: Force (N)",
+        "trapOrCondition": "The magnitude is $\\tau = rF \\sin\\theta$, where $\\theta$ is the angle between $\\vec{r}$ and $\\vec{F}$."
+      },
+      {
+        "name": "Rotational Second Law",
+        "formula": "$\\tau_{net} = I \\alpha$",
+        "variablesAndUnits": "$\\tau_{net}$: Net Torque (N m); $I$: Moment of Inertia (kg m^2); $\\alpha$: Angular Acceleration (rad/s^2)",
+        "trapOrCondition": "Ensure $I$ is calculated for the specific mass distribution, not just using $mR^2$."
+      },
+      {
+        "name": "Angular Momentum Conservation",
+        "formula": "$L = I \\omega = \\text{constant}$",
+        "variablesAndUnits": "$L$: Angular Momentum (kg m^2/s); $I$: Moment of Inertia (kg m^2); $\\omega$: Angular Velocity (rad/s)",
+        "trapOrCondition": "Conservation only applies when the net external torque is zero."
+      },
+      {
+        "name": "Rolling Kinetic Energy",
+        "formula": "$K_{total} = \\frac{1}{2} M v_{CM}^2 + \\frac{1}{2} I (v_{CM}/r)^2$",
+        "variablesAndUnits": "$M$: Mass (kg); $v_{CM}$: CM velocity (m/s); $I$: Moment of Inertia (kg m^2); $r$: Radius (m)",
+        "trapOrCondition": "This formula is only valid for rolling without slipping."
+      },
+      {
+        "name": "Moment of Inertia (Rod)",
+        "formula": "$I = \\frac{1}{12} M L^2$",
+        "variablesAndUnits": "$M$: Mass (kg); $L$: Length (m)",
+        "trapOrCondition": "This is for a rod pivoted at its center; check the pivot point specified in the problem."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Skater's Rotation Speed Change",
+        "problem": "A skater of mass 60 kg is spinning with an initial angular velocity of 4 rad/s. If she pulls her arms in, her moment of inertia decreases from $I_1 = 80 \\text{ kg m}^2$ to $I_2 = 30 \\text{ kg m}^2$. What is her final angular velocity?",
+        "solutionSteps": [
+          "Apply the conservation of angular momentum: $L_1 = L_2$, so $I_1 \\omega_1 = I_2 \\omega_2$.",
+          "Substitute values: $(80 \\text{ kg m}^2) \\times (4 \\text{ rad/s}) = (30 \\text{ kg m}^2) \\times \\omega_2$.",
+          "Solve for $\\omega_2$: $\\omega_2 = \\frac{320}{30} \\text{ rad/s} = \\frac{32}{3} \\text{ rad/s}$."
+        ],
+        "finalAnswer": "$\\omega_2 = 10.67 \\text{ rad/s}$"
+      },
+      {
+        "title": "Example 2 — Rolling Down an Incline",
+        "problem": "A solid sphere of mass $M$ and radius $R$ rolls without slipping down an incline of height $h$. Find its speed $v$ at the bottom.",
+        "solutionSteps": [
+          "Use conservation of energy: $PE_{initial} = K_{total, final}$. $Mgh = \\frac{1}{2} M v^2 + \\frac{1}{2} I (v/R)^2$.",
+          "Substitute $I = \\frac{2}{5} M R^2$ for a solid sphere: $Mgh = \\frac{1}{2} M v^2 + \\frac{1}{2} (\\frac{2}{5} M R^2) (v/R)^2$.",
+          "Simplify: $Mgh = \\frac{1}{2} M v^2 + \\frac{1}{5} M v^2 = M v^2 (\\frac{1}{2} + \\frac{1}{5}) = M v^2 (\\frac{7}{10})$.",
+          "Cancel $M$ and solve for $v$: $v^2 = \\frac{10}{7} gh$, so $v = \\sqrt{\\frac{10}{7} gh}$."
+        ],
+        "finalAnswer": "$v = \\sqrt{\\frac{10}{7} gh}$ (m/s)"
+      }
+    ],
+    "rapidRevision": [
+      "Torque is a vector quantity defined by the cross product $\\vec{r} \\times \\vec{F}$.",
+      "Rotational analogue of $F=ma$ is $\\tau = I\\alpha$.",
+      "Conservation of $L$ requires zero net external torque ($\\tau_{ext}=0$).",
+      "Rolling without slipping implies $v_{CM} = r\\omega$.",
+      "For a hoop, $I = MR^2$; for a solid sphere, $I = \\frac{2}{5} MR^2$.",
+      "Total kinetic energy in rolling is $K_{trans} + K_{rot}$."
+    ],
+    "mnemonics": [
+      "T-I-A: Torque causes change in Inertia (Angular Momentum).",
+      "R-W-S: Rolling Without Slipping means $v=r\\omega$."
+    ],
+    "ncertHighlights": [
+      "The distinction between translational CM motion and internal rotational motion is crucial; external forces only affect CM motion.",
+      "The moment of inertia depends entirely on the mass distribution relative to the axis of rotation, not just total mass.",
+      "The derivation of $I$ for different shapes (ring, disk, sphere) using integration is a key NCERT exercise.",
+      "Energy conservation in rolling motion must include both translational and rotational kinetic energy."
+    ],
+    "faqs": [
+      {
+        "question": "When is angular momentum conserved in a physical system?",
+        "answer": "Angular momentum is conserved if and only if the net external torque acting on the system is zero. Internal forces, even if large, do not change the total angular momentum of the system."
+      },
+      {
+        "question": "What is the difference between angular velocity and linear velocity?",
+        "answer": "Linear velocity ($v$) is the rate of change of position, while angular velocity ($\\omega$) is the rate of change of angular displacement. They are related by $v = r\\omega$ at a distance $r$ from the axis."
+      },
+      {
+        "question": "How is the moment of inertia calculated for a complex object?",
+        "answer": "It is calculated by summing the contributions of all infinitesimal mass elements $dm$ relative to the axis: $I = \\int r^2 dm$. For discrete particles, $I = \\sum m_i r_i^2$."
+      },
+      {
+        "question": "Does the center of mass always move according to Newton's second law?",
+        "answer": "Yes, the motion of the center of mass of any system is always governed by $\\vec{F}_{ext} = M \\vec{A}_{CM}$, regardless of the internal forces or the complexity of the system."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-7-gravitation",
+    "slug": "gravitation",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 7,
+    "title": "Gravitation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (keph1)",
+        "readerHref": "/reader?book=keph1&ch=7&title=Class%2011%20Physics%20%E2%80%94%20Gravitation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph107.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Gravitation: NCERT, CBSE, JEE, NEET study notes covering Universal Law, escape velocity, and orbital mechanics with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Gravitation is governed by Newton's Universal Law, where force is proportional to the product of masses and inversely proportional to the square of the distance, $F = \\frac{Gm_1 m_2}{r^2}$. Orbital motion relies on the balance between gravitational force and centripetal force, defining orbital velocity $v_o = \\sqrt{\\frac{GM}{r}}$.",
+    "sections": [
+      {
+        "heading": "1. Newton's Universal Law of Gravitation and its Implications",
+        "paragraphs": [
+          "Newton's Universal Law states that every particle in the universe attracts every other particle with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between their centers. This law is universally applicable, from apples falling to planetary orbits. The constant of proportionality, $G$, is the Universal Gravitational Constant, whose value is precisely determined and independent of the bodies involved, unlike the gravitational acceleration $g$ which varies by location.",
+          "This law forms the bedrock of celestial mechanics. When applied to two masses $m_1$ and $m_2$ separated by distance $r$, the magnitude of the attractive force is given by $F = \\frac{Gm_1 m_2}{r^2}$. A crucial deduction is that the gravitational force between two objects is always attractive, never repulsive, regardless of their composition or motion."
+        ],
+        "bullets": [
+          "The force is always attractive.",
+          "The constant $G$ is universal, $G \\approx 6.674 \\times 10^{-11} \\text{ N m}^2/\\text{kg}^2$."
+        ],
+        "table": {
+          "caption": "Comparison of Gravitational Acceleration ($g$) and Gravitational Force ($F$)",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Gravitational Force ($F$)",
+              "$F = \\frac{Gm_1 m_2}{r^2}$ (SI unit: N)",
+              "Depends on both masses and distance."
+            ],
+            [
+              "Gravitational Acceleration ($g$)",
+              "$g = \\frac{GM}{R^2}$ (SI unit: m/s$^2$)",
+              "Depends only on the mass ($M$) and radius ($R$) of the large body."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Gravitational Field and Potential",
+        "paragraphs": [
+          "The gravitational field ($\\vec{g}$) at any point is defined as the gravitational force experienced by a unit test mass placed at that point. For a mass $M$ at the origin, the field intensity at distance $r$ is $\\vec{g} = -\\frac{GM}{r^2} \\hat{r}$. Gravitational potential ($V$) is defined as the work done by the gravitational force in bringing a unit positive test mass from infinity to that point. It is a scalar quantity, unlike the field vector.",
+          "The relationship between potential and field is $V = -\\int_{\\infty}^{r} \\vec{g} \\cdot d\\vec{r}$. For a spherical mass $M$, the potential at distance $r$ outside the mass is $V = -\\frac{GM}{r}$. Inside a uniform sphere, the potential is more complex, but the key concept is that potential is zero at infinity, providing a natural reference point for calculations."
+        ],
+        "bullets": [
+          "Gravitational field is a vector; potential is a scalar.",
+          "Potential $V = 0$ at infinity."
+        ],
+        "table": {
+          "caption": "Relationship between Field and Potential",
+          "headers": [
+            "Relationship",
+            "Mathematical Form",
+            "Physical Meaning"
+          ],
+          "rows": [
+            [
+              "Field from Potential",
+              "$\\vec{g} = -\\nabla V$",
+              "Rate of change of potential."
+            ],
+            [
+              "Potential from Field",
+              "$V = -\\int \\vec{g} \\cdot d\\vec{r}$",
+              "Work done per unit mass from infinity."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Orbital Motion and Escape Velocity",
+        "paragraphs": [
+          "A satellite in a stable circular orbit around a planet of mass $M$ at radius $r$ experiences a balance: the gravitational force provides the necessary centripetal force. This yields the orbital velocity $v_o = \\sqrt{\\frac{GM}{r}}$. If the object has enough initial kinetic energy to overcome the gravitational potential energy binding it to the planet, it achieves escape velocity ($v_e$). This velocity is independent of the mass of the escaping object and is given by $v_e = \\sqrt{\\frac{2GM}{R}}$, where $R$ is the planet's radius.",
+          "The concept of 'effective gravity' is important when considering satellites in low Earth orbit (LEO). While the gravitational force is present, the centripetal acceleration due to orbital motion effectively reduces the perceived weight, leading to microgravity conditions, though true weightlessness is relative to the frame of reference."
+        ],
+        "bullets": [
+          "Orbital velocity $v_o$ is lower than escape velocity $v_e$.",
+          "Escape velocity depends only on the mass and radius of the central body."
+        ],
+        "table": {
+          "caption": "Orbital vs. Escape Velocity Comparison",
+          "headers": [
+            "Parameter",
+            "Formula",
+            "Ratio ($v_e/v_o$)"
+          ],
+          "rows": [
+            [
+              "Orbital Velocity",
+              "$\\sqrt{\\frac{GM}{r}}$",
+              "$\\sqrt{2}$"
+            ],
+            [
+              "Escape Velocity",
+              "$\\sqrt{\\frac{2GM}{R}}$",
+              "1"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Variation of 'g' and Planetary Parameters",
+        "paragraphs": [
+          "The acceleration due to gravity, $g$, is not constant across the Earth's surface. It varies with latitude (due to Earth's rotation and oblateness) and altitude. At the poles, $g$ is maximum, and at the equator, it is minimum, due to the centrifugal effect of rotation. Furthermore, the value of $g$ inside the Earth is proportional to the density and the distance from the center, $g(r) = g_0 (r/R)^2$.",
+          "The relationship between the weight of an object on the Moon ($W_m$) and on Earth ($W_e$) is simply the ratio of the masses of the bodies, since $W = mg$ and $g \\propto M$. Thus, $W_m/W_e = M_{moon}/M_{earth}$. This simple proportionality is a direct consequence of the inverse square law applied to planetary masses."
+        ],
+        "bullets": [
+          "Maximum $g$ occurs at the poles; minimum at the equator.",
+          "Weight ratio is equal to mass ratio ($M_{moon}/M_{earth}$)."
+        ],
+        "table": {
+          "caption": "Factors Affecting 'g'",
+          "headers": [
+            "Factor",
+            "Effect on $g$",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Altitude",
+              "Decreases",
+              "Decreasing mass/radius of the planet."
+            ],
+            [
+              "Latitude",
+              "Varies (Max at Pole)",
+              "Centrifugal effect of Earth's rotation."
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Newton's Law of Gravitation",
+        "formula": "$F = \\frac{Gm_1 m_2}{r^2}$",
+        "variablesAndUnits": "$F$: Force (N); $G$: Gravitational Constant ($6.674 \\times 10^{-11} \\text{ N m}^2/\\text{kg}^2$); $m_1, m_2$: Masses (kg); $r$: Distance (m).",
+        "trapOrCondition": "Force is always attractive; $G$ is constant everywhere."
+      },
+      {
+        "name": "Gravitational Field Intensity",
+        "formula": "$g = \\frac{GM}{r^2}$",
+        "variablesAndUnits": "$g$: Acceleration ($\\text{m/s}^2$); $G$: Gravitational Constant; $M$: Mass of central body (kg); $r$: Distance (m).",
+        "trapOrCondition": "This formula applies outside the mass $M$. Inside a uniform sphere, $g \\propto r$."
+      },
+      {
+        "name": "Gravitational Potential",
+        "formula": "$V = -\\frac{GM}{r}$",
+        "variablesAndUnits": "$V$: Potential (J/kg); $G$: Gravitational Constant; $M$: Mass (kg); $r$: Distance (m).",
+        "trapOrCondition": "Potential is defined as zero at infinity ($r \\to \\infty$)."
+      },
+      {
+        "name": "Orbital Velocity (Circular Orbit)",
+        "formula": "$v_o = \\sqrt{\\frac{GM}{r}}$",
+        "variablesAndUnits": "$v_o$: Orbital velocity ($\\text{m/s}$); $G, M, r$: As defined above.",
+        "trapOrCondition": "This is the minimum speed required to maintain a stable circular orbit at radius $r$."
+      },
+      {
+        "name": "Escape Velocity",
+        "formula": "$v_e = \\sqrt{\\frac{2GM}{R}}$",
+        "variablesAndUnits": "$v_e$: Escape velocity ($\\text{m/s}$); $G, M$: Central body parameters; $R$: Radius of the central body (m).",
+        "trapOrCondition": "Escape velocity is independent of the mass of the escaping object."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Calculating Gravitational Force",
+        "problem": "Two spheres of mass $50 \\text{ kg}$ and $100 \\text{ kg}$ are separated by a distance of $2 \\text{ m}$. Calculate the gravitational force between them. Use $G = 6.67 \\times 10^{-11} \\text{ N m}^2/\\text{kg}^2$.",
+        "solutionSteps": [
+          "Identify values: $m_1 = 50 \\text{ kg}$, $m_2 = 100 \\text{ kg}$, $r = 2 \\text{ m}$, $G = 6.67 \\times 10^{-11}$.",
+          "Apply Newton's Law: $F = \\frac{Gm_1 m_2}{r^2}$.",
+          "Substitute and calculate: $F = \\frac{(6.67 \\times 10^{-11})(50)(100)}{2^2} = \\frac{3.335 \\times 10^{-7}}{4} = 8.3375 \\times 10^{-8} \\text{ N}$."
+        ],
+        "finalAnswer": "The gravitational force is $8.3375 \\times 10^{-8} \\text{ N}$."
+      },
+      {
+        "title": "Illustrative Example 2 — Escape Velocity Calculation",
+        "problem": "Calculate the escape velocity from the surface of the Earth, given Earth's mass $M_E = 6 \\times 10^{24} \\text{ kg}$ and radius $R_E = 6.4 \\times 10^6 \\text{ m}$. Use $G = 6.67 \\times 10^{-11} \\text{ N m}^2/\\text{kg}^2$.",
+        "solutionSteps": [
+          "Use the escape velocity formula: $v_e = \\sqrt{\\frac{2GM_E}{R_E}}$.",
+          "Substitute values: $v_e = \\sqrt{\\frac{2(6.67 \\times 10^{-11})(6 \\times 10^{24})}{6.4 \\times 10^6}}$.",
+          "Calculate the value: $v_e = \\sqrt{\\frac{8.004 \\times 10^{14}}{6.4 \\times 10^6}} \\approx \\sqrt{1.25 \\times 10^8} \\approx 11180 \\text{ m/s}$."
+        ],
+        "finalAnswer": "The escape velocity from Earth is approximately $11.18 \\text{ km/s}$."
+      }
+    ],
+    "rapidRevision": [
+      "Gravitational force is always attractive.",
+      "Orbital velocity $v_o$ is always less than escape velocity $v_e$.",
+      "Gravitational potential $V$ is zero at infinite distance.",
+      "The value of $g$ decreases with increasing altitude.",
+      "Weight on the Moon is $1/6$th of weight on Earth.",
+      "$G$ is a universal constant, unlike $g$."
+    ],
+    "mnemonics": [
+      "F-R-S: Force is inversely proportional to the square of the distance ($r^2$).",
+      "V-O vs V-E: Orbital velocity is the 'stable' speed; Escape velocity is the 'break free' speed (higher)."
+    ],
+    "ncertHighlights": [
+      "The value of $g$ at the poles is slightly greater than at the equator due to the Earth's rotation (centrifugal effect).",
+      "The gravitational potential inside a uniform sphere is proportional to $r^2$, not $1/r$.",
+      "The ratio of weights on the Moon to Earth is exactly the ratio of their masses ($M_{moon}/M_{earth}$).",
+      "Escape velocity calculation requires the total energy (Kinetic + Potential) to be zero at infinity."
+    ],
+    "faqs": [
+      {
+        "question": "Is the gravitational force affected by the motion of the objects?",
+        "answer": "No, Newton's Law of Gravitation depends only on the masses and the distance between their centers, not on their relative velocities or directions of motion."
+      },
+      {
+        "question": "What is the difference between gravitational field and gravitational potential?",
+        "answer": "The gravitational field ($\\vec{g}$) is a vector describing force per unit mass, while gravitational potential ($V$) is a scalar representing the work done per unit mass from infinity. They are related by $\\vec{g} = -\\nabla V$."
+      },
+      {
+        "question": "Why is escape velocity higher for smaller planets?",
+        "answer": "Escape velocity $v_e = \\sqrt{\\frac{2GM}{R}}$. For a given mass $M$, a smaller radius $R$ leads to a larger $v_e$ because $R$ is in the denominator under the square root."
+      },
+      {
+        "question": "Does the gravitational force between two objects change if they are inside a uniform sphere?",
+        "answer": "Yes, the force changes. Inside a uniform sphere, the net gravitational force on a mass is proportional to its distance from the center, $F \\propto r$, not $1/r^2$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-8-mechanical-properties-of-solids",
+    "slug": "mechanical-properties-of-solids",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 8,
+    "title": "Mechanical Properties of Solids",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=1&title=Class%2011%20Physics%20%E2%80%94%20Mechanical%20Properties%20of%20Solids",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph201.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Mechanical Properties of Solids: NCERT, CBSE, JEE, NEET study notes covering stress, strain, Young's modulus, and elasticity.",
+    "readTime": "11 min",
+    "keyTakeaway": "Mechanical Properties of Solids study how materials deform under external forces, quantified by stress and strain. Elastic behavior is defined by Hooke's Law within the elastic limit, leading to moduli like Young's and Bulk Modulus.",
+    "sections": [
+      {
+        "heading": "1. What is Stress and Strain in Solids?",
+        "paragraphs": [
+          "When an external force is applied to a material, it experiences internal forces leading to deformation. Stress ($\\sigma$) is fundamentally defined as the internal restoring force acting per unit cross-sectional area resisting the deformation, mathematically expressed as $\\sigma = \\frac{F}{A}$. It is an intensive property, meaning it does not depend on the size of the sample, and its SI unit is the Pascal (Pa) or $\\text{N/m}^2$.",
+          "Strain ($\\epsilon$) quantifies the relative deformation of the material; it is the ratio of the change in dimension ($\\Delta L$) to the original dimension ($L_0$), thus $\\epsilon = \\frac{\\Delta L}{L_0}$. Strain is a dimensionless quantity, as it is a ratio of lengths to lengths. Understanding the difference between absolute deformation and relative strain is crucial for high-level competitive exams like JEE."
+        ],
+        "bullets": [
+          "Stress is force per unit area ($\\text{N/m}^2$).",
+          "Strain is dimensionless (ratio of change to original length)."
+        ],
+        "table": {
+          "caption": "Comparison of Stress and Strain",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Stress ($\\sigma$)",
+              "Force / Area ($\\text{Pa}$)",
+              "Depends on applied load $F$"
+            ],
+            [
+              "Strain ($\\epsilon$)",
+              "Dimensionless (unitless)",
+              "Independent of applied load $F$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Hooke's Law and Elastic Limit",
+        "paragraphs": [
+          "Within the elastic limit, the deformation of a material is directly proportional to the applied stress. This relationship is formalized by Hooke's Law, which states that stress is proportional to strain, $\\sigma \\propto \\epsilon$. This proportionality constant defines the material's stiffness. If the stress exceeds the elastic limit, the deformation becomes permanent (plastic deformation), and the material does not return to its original shape upon removal of the load.",
+          "The elastic limit is a critical boundary; beyond it, the material exhibits permanent set. For ideal elastic materials, the relationship is linear, $\\sigma = E \\epsilon$, where $E$ is the modulus of elasticity. NEET and CBSE questions often test the concept of reversibility of deformation, not just the calculation."
+        ],
+        "bullets": [
+          "Hooke's Law applies only within the elastic limit.",
+          "Elastic deformation is fully reversible."
+        ],
+        "table": {
+          "caption": "Types of Deformation",
+          "headers": [
+            "Type",
+            "Reversibility",
+            "Behavior"
+          ],
+          "rows": [
+            [
+              "Elastic",
+              "Yes",
+              "Returns to original shape"
+            ],
+            [
+              "Plastic",
+              "No",
+              "Permanent deformation occurs"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Elastic Constants: Young's, Bulk, and Shear Moduli",
+        "paragraphs": [
+          "Three primary elastic constants characterize material stiffness: Young's Modulus ($Y$), Bulk Modulus ($K$), and Shear Modulus ($G$). Young's Modulus relates longitudinal stress to longitudinal strain ($\\sigma = Y \\epsilon$). Bulk Modulus relates volumetric stress to volumetric strain ($\\sigma = K \\frac{\\Delta V}{V}$). Shear Modulus relates tangential stress to shear strain ($\\sigma = G \\gamma$). These moduli are intrinsic properties of the material and are independent of the sample's geometry.",
+          "The relationship between these constants is vital for advanced problem-solving: $Y = 3K(1 - 2\\nu)$ and $G = \\frac{Y}{2(1 + \\nu)}$, where $\\nu$ is Poisson's ratio. Poisson's ratio ($\\nu$) describes the transverse strain ($\\epsilon_t$) produced when longitudinal strain ($\\epsilon_l$) is applied, $\\nu = -\\frac{\\epsilon_t}{\\epsilon_l}$. For most isotropic solids, $-1 < \\nu < 0.5$."
+        ],
+        "bullets": [
+          "Young's Modulus ($Y$): Longitudinal stiffness.",
+          "Bulk Modulus ($K$): Resistance to volume change.",
+          "Poisson's Ratio ($\\nu$): Ratio of transverse to longitudinal strain."
+        ],
+        "table": {
+          "caption": "Elastic Moduli Summary",
+          "headers": [
+            "Modulus",
+            "Stress/Strain Relation",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Young's ($Y$)",
+              "$\\sigma = Y \\epsilon$",
+              "Pa"
+            ],
+            [
+              "Bulk ($K$)",
+              "$\\sigma = K \\frac{\\Delta V}{V}$",
+              "Pa"
+            ],
+            [
+              "Shear ($G$)",
+              "$\\sigma = G \\gamma$",
+              "Pa"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Anisotropic vs. Isotropic Materials",
+        "paragraphs": [
+          "Materials can be classified based on how their mechanical properties respond to applied forces. Isotropic materials exhibit the same mechanical properties regardless of the direction of applied stress or strain (e.g., glass, most metals). Anisotropic materials, conversely, have properties that vary with the direction of measurement (e.g., wood, single crystals). NCERT emphasizes that most engineering materials are treated as isotropic for simplicity in standard calculations.",
+          "The distinction is crucial because the formulas relating $Y, K, G,$ and $\\nu$ are derived assuming isotropy. For anisotropic materials, a full tensor description is required, which is beyond the scope of Class 11 but important for JEE Advanced context. Always check if the material is specified as isotropic or anisotropic in the problem statement."
+        ],
+        "bullets": [
+          "Isotropic: Properties are direction-independent.",
+          "Anisotropic: Properties depend on the direction of measurement.",
+          "Standard formulas assume isotropy."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Young's Modulus",
+        "formula": "$Y = \\frac{\\text{Stress}}{\\text{Strain}} = \\frac{F/A}{\\Delta L/L_0}$",
+        "variablesAndUnits": "$F$: Force (N), $A$: Area ($\\text{m}^2$), $\\Delta L$: Change in length (m), $L_0$: Original length (m), $Y$: Young's Modulus (Pa)",
+        "trapOrCondition": "Must use consistent SI units; $Y$ is independent of sample size."
+      },
+      {
+        "name": "Poisson's Ratio",
+        "formula": "$\\nu = -\\frac{\\text{Transverse Strain}}{\\text{Longitudinal Strain}} = -\\frac{\\Delta d/d_0}{\\Delta L/L_0}$",
+        "variablesAndUnits": "$\\nu$: Dimensionless, $\\Delta d/d_0$: Transverse strain, $\\Delta L/L_0$: Longitudinal strain",
+        "trapOrCondition": "The negative sign ensures $\\nu$ is positive for typical materials ($-1 < \\nu < 0.5$)."
+      },
+      {
+        "name": "Relationship between Moduli",
+        "formula": "$Y = 3K(1 - 2\\nu)$",
+        "variablesAndUnits": "$Y, K$: Young's and Bulk Moduli (Pa), $\\nu$: Poisson's Ratio (dimensionless)",
+        "trapOrCondition": "This relationship is valid only for isotropic, homogeneous solids."
+      },
+      {
+        "name": "Shear Modulus Relation",
+        "formula": "$G = \\frac{Y}{2(1 + \\nu)}$",
+        "variablesAndUnits": "$G$: Shear Modulus (Pa), $Y$: Young's Modulus (Pa), $\\nu$: Poisson's Ratio (dimensionless)",
+        "trapOrCondition": "Use this when shear stress/strain is involved, not just axial stress."
+      },
+      {
+        "name": "Stress Definition",
+        "formula": "$\\sigma = \\frac{F}{A}$",
+        "variablesAndUnits": "$F$: Force (N), $A$: Cross-sectional Area ($\\text{m}^2$), $\\sigma$: Stress (Pa)",
+        "trapOrCondition": "Stress is an intensive property; it does not depend on the total mass or size of the object."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Calculating Young's Modulus",
+        "problem": "A steel wire of length $2.0 \\text{ m}$ and cross-sectional area $1.0 \\times 10^{-6} \\text{ m}^2$ is subjected to a tensile force of $500 \\text{ N}$. If the extension is $0.5 \\text{ mm}$, calculate the Young's Modulus of steel.",
+        "solutionSteps": [
+          "Step 1: Convert all units to SI base units: $\\Delta L = 0.5 \\times 10^{-3} \\text{ m}$.",
+          "Step 2: Calculate Stress: $\\sigma = \\frac{500 \\text{ N}}{1.0 \\times 10^{-6} \\text{ m}^2} = 5.0 \\times 10^8 \\text{ Pa}$.",
+          "Step 3: Calculate Strain: $\\epsilon = \\frac{0.5 \\times 10^{-3} \\text{ m}}{2.0 \\text{ m}} = 0.25 \\times 10^{-3}$.",
+          "Step 4: Calculate Young's Modulus: $Y = \\frac{\\sigma}{\\epsilon} = \\frac{5.0 \\times 10^8 \\text{ Pa}}{0.25 \\times 10^{-3}} = 2.0 \\times 10^{12} \\text{ Pa}$."
+        ],
+        "finalAnswer": "Young's Modulus of steel is $2.0 \\times 10^{12} \\text{ Pa}$"
+      },
+      {
+        "title": "Example 2 — Relating Moduli using Poisson's Ratio",
+        "problem": "If the Young's Modulus of a material is $2.0 \\times 10^{11} \\text{ Pa}$ and its Poisson's ratio is $0.3$, find the Bulk Modulus ($K$) of the material.",
+        "solutionSteps": [
+          "Step 1: Use the relationship $Y = 3K(1 - 2\\nu)$.",
+          "Step 2: Substitute known values: $2.0 \\times 10^{11} = 3K(1 - 2(0.3))$.",
+          "Step 3: Simplify the term in parenthesis: $1 - 0.6 = 0.4$.",
+          "Step 4: Solve for $K$: $K = \\frac{2.0 \\times 10^{11}}{3 \\times 0.4} = \\frac{2.0 \\times 10^{11}}{1.2} \\approx 1.67 \\times 10^{11} \\text{ Pa}$."
+        ],
+        "finalAnswer": "The Bulk Modulus $K$ is approximately $1.67 \\times 10^{11} \\text{ Pa}$"
+      }
+    ],
+    "rapidRevision": [
+      "Stress is $\\text{N/m}^2$ (Pa); Strain is dimensionless.",
+      "Hooke's Law: $\\sigma \\propto \\epsilon$ only within the elastic limit.",
+      "Poisson's ratio $\\nu$ must satisfy $-1 < \\nu < 0.5$ for stable materials.",
+      "Isotropic materials have uniform properties in all directions.",
+      "Young's Modulus measures longitudinal stiffness.",
+      "Bulk Modulus measures resistance to volume change."
+    ],
+    "mnemonics": [
+      "Y-K-G: Young (Length), Bulk (Volume), Shear (Shape/Angle).",
+      "Elastic Limit: Reversible deformation only."
+    ],
+    "ncertHighlights": [
+      "The concept of stress and strain is introduced using simple examples like stretching a wire, emphasizing the ratio nature of strain.",
+      "The relationship between $Y, K, G,$ and $\\nu$ is derived assuming the material is isotropic.",
+      "Plastic deformation is permanent; elastic deformation is fully recoverable.",
+      "The range for Poisson's ratio, $-1 < \\nu < 0.5$, is a standard check point in NCERT exercises."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between stress and strain?",
+        "answer": "Stress is the internal force per unit area ($\\text{Pa}$), while strain is the relative deformation ($\\Delta L/L_0$), which is a dimensionless ratio."
+      },
+      {
+        "question": "When does Hooke's Law cease to be valid?",
+        "answer": "Hooke's Law is valid only up to the elastic limit; exceeding this limit causes permanent (plastic) deformation."
+      },
+      {
+        "question": "What does a high Young's Modulus indicate?",
+        "answer": "A high Young's Modulus indicates a very stiff material that resists elastic deformation strongly under a given load."
+      },
+      {
+        "question": "Is Poisson's ratio always positive?",
+        "answer": "For most stable, isotropic engineering materials, Poisson's ratio $\\nu$ is positive, falling between 0 and 0.5."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-9-mechanical-properties-of-fluids",
+    "slug": "mechanical-properties-of-fluids",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 9,
+    "title": "Mechanical Properties of Fluids",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=2&title=Class%2011%20Physics%20%E2%80%94%20Mechanical%20Properties%20of%20Fluids",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph202.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Mechanical Properties of Fluids notes for CBSE, JEE, and NEET. Comprehensive theory, essential formulas, and solved examples for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Fluid pressure depends only on depth, not the shape of the container, as described by the hydrostatic pressure formula $P = P_0 + \\rho g h$. Bernoulli's principle provides a powerful energy conservation tool for fluid flow, relating pressure, velocity, and height.",
+    "sections": [
+      {
+        "heading": "1. What is Fluid Pressure and Hydrostatic Equilibrium?",
+        "paragraphs": [
+          "Fluid pressure, or hydrostatic pressure, is the pressure exerted by a fluid at rest due to the force of gravity acting on the fluid column above a point. This pressure increases linearly with the depth below the free surface. For a fluid at rest, the pressure at a depth $h$ below the surface is given by $P = P_0 + \\rho g h$, where $P_0$ is the atmospheric pressure at the surface. This concept is fundamental to understanding how fluids exert force in containers.",
+          "Hydrostatic equilibrium dictates that in a stationary fluid, the net force on any infinitesimal element within the fluid is zero. This means the pressure gradient balances the gravitational force. The pressure at the same horizontal level throughout a continuous fluid is constant, regardless of the container's shape, which is a crucial point often tested in competitive exams."
+        ],
+        "bullets": [
+          "Pressure increases linearly with depth ($P \\propto h$).",
+          "Pressure at the same horizontal level is constant in a static fluid."
+        ],
+        "table": {
+          "caption": "Comparison of Pressure Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Gauge Pressure",
+              "$P_{gauge} = \\rho g h$",
+              "Excludes atmospheric pressure ($P_0$)"
+            ],
+            [
+              "Absolute Pressure",
+              "$P_{abs} = P_0 + \\rho g h$",
+              "Total pressure relative to vacuum"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Pascal's Principle and Hydraulic Systems",
+        "paragraphs": [
+          "Pascal's Principle states that a pressure change at any point in a confined, incompressible fluid is transmitted undiminished to every portion of the fluid and the walls of the containing vessel. This principle forms the basis of hydraulic lifts, brakes, and jacks. If a force $F_1$ is applied over an area $A_1$, the resulting pressure $P = F_1/A_1$ is transmitted to a second area $A_2$, resulting in a force $F_2 = P A_2 = (F_1/A_1) A_2$.",
+          "This principle allows for force multiplication. For instance, a small input force over a small piston can generate a large output force over a larger piston, provided the area ratio $A_2/A_1$ is sufficiently large. The efficiency of such systems depends on minimizing energy loss due to friction, though ideal calculations assume no losses."
+        ],
+        "bullets": [
+          "Pressure transmission is uniform throughout the confined fluid.",
+          "Force multiplication factor is $A_2/A_1$."
+        ],
+        "table": {
+          "caption": "Pascal's Principle Application",
+          "headers": [
+            "System Component",
+            "Role",
+            "Governing Relation"
+          ],
+          "rows": [
+            [
+              "Input Piston",
+              "Applies input force $F_1$",
+              "$P = F_1/A_1$"
+            ],
+            [
+              "Output Piston",
+              "Generates output force $F_2$",
+              "$F_2 = F_1 (A_2/A_1)$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Continuity Equation and Fluid Flow",
+        "paragraphs": [
+          "When a fluid flows through a pipe, the mass flow rate must remain constant throughout the pipe, assuming no leakage or accumulation. For an incompressible fluid (like water), the volume flow rate $Q$ is constant. This leads to the continuity equation: $A_1 v_1 = A_2 v_2$. Where $A$ is the cross-sectional area and $v$ is the fluid speed at that section. This equation is vital for analyzing flow in varying cross-section pipes.",
+          "The relationship between speed and area implies that where the cross-sectional area is smaller, the fluid speed must be greater, and vice versa. This inverse proportionality is a direct consequence of the conservation of mass for an incompressible fluid, a key concept for understanding fluid dynamics in practical engineering applications."
+        ],
+        "bullets": [
+          "Volume flow rate $Q = A v$ is constant for incompressible flow.",
+          "Speed is inversely proportional to the cross-sectional area ($v \\propto 1/A$)."
+        ],
+        "table": {
+          "caption": "Flow Dynamics Summary",
+          "headers": [
+            "Condition",
+            "Governing Principle",
+            "Mathematical Form"
+          ],
+          "rows": [
+            [
+              "Incompressible Flow",
+              "Conservation of Mass",
+              "$A_1 v_1 = A_2 v_2$"
+            ],
+            [
+              "Static Fluid",
+              "Hydrostatic Equilibrium",
+              "$P = P_0 + \\rho g h$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Bernoulli's Principle: Energy Conservation in Fluids",
+        "paragraphs": [
+          "Bernoulli's equation is a statement of the conservation of mechanical energy along a streamline for an ideal (non-viscous, incompressible) fluid. It equates the sum of pressure energy, kinetic energy, and potential energy per unit volume at any two points (1 and 2) along the streamline. The equation is $P + \\frac{1}{2} \\rho v^2 + \\rho g h = \\text{constant}$. This principle elegantly links pressure variations to velocity and height changes in flowing fluids.",
+          "A common application is in fluid dynamics devices like venturi meters or airplane wings. Where the fluid speeds up (smaller area), its pressure must decrease to conserve total energy, and conversely, where the fluid slows down, its pressure increases. Remember that this equation is strictly valid only for ideal fluid flow; real fluids have viscosity."
+        ],
+        "bullets": [
+          "Total energy per unit volume is conserved along a streamline.",
+          "Pressure and velocity are inversely related for constant height."
+        ],
+        "table": {
+          "caption": "Bernoulli's Equation Components",
+          "headers": [
+            "Term",
+            "Physical Meaning",
+            "Units (SI)"
+          ],
+          "rows": [
+            [
+              "P",
+              "Pressure Energy",
+              "Pascal (Pa)"
+            ],
+            [
+              "$\\frac{1}{2} \\rho v^2$",
+              "Kinetic Energy per unit volume",
+              "Pascal (Pa)"
+            ],
+            [
+              "$\\rho g h$",
+              "Potential Energy per unit volume",
+              "Pascal (Pa)"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Hydrostatic Pressure",
+        "formula": "$P = P_0 + \\rho g h$",
+        "variablesAndUnits": "$P$: Absolute Pressure (Pa); $P_0$: Atmospheric Pressure (Pa); $\\rho$: Density (kg/m^3); $g$: Acceleration due to gravity (m/s^2); $h$: Depth (m)",
+        "trapOrCondition": "For gauge pressure, $P_0$ is omitted. Always use absolute pressure if $P_0$ is not specified."
+      },
+      {
+        "name": "Pascal's Principle Force Relation",
+        "formula": "$F_2 = F_1 (A_2/A_1)$",
+        "variablesAndUnits": "$F$: Force (N); $A$: Area (m^2)",
+        "trapOrCondition": "The ratio of areas must be used, not the ratio of linear dimensions (e.g., radii)."
+      },
+      {
+        "name": "Continuity Equation (Incompressible Flow)",
+        "formula": "$A_1 v_1 = A_2 v_2$",
+        "variablesAndUnits": "$A$: Cross-sectional Area (m^2); $v$: Fluid Speed (m/s)",
+        "trapOrCondition": "This applies strictly to incompressible fluids; for compressible flow, mass flow rate $\\dot{m} = \\rho A v$ is constant."
+      },
+      {
+        "name": "Bernoulli's Equation (Ideal Fluid)",
+        "formula": "$P_1 + \\frac{1}{2} \\rho v_1^2 + \\rho g h_1 = P_2 + \\frac{1}{2} \\rho v_2^2 + \\rho g h_2$",
+        "variablesAndUnits": "$P$: Pressure (Pa); $\\rho$: Density (kg/m^3); $v$: Velocity (m/s); $h$: Height (m)",
+        "trapOrCondition": "Requires ideal fluid assumptions (no viscosity, steady flow). If heights are the same ($h_1=h_2$), $P_1 + \\frac{1}{2} \\rho v_1^2 = P_2 + \\frac{1}{2} \\rho v_2^2$."
+      },
+      {
+        "name": "Terminal Velocity (Concept)",
+        "formula": "$Drag Force = Buoyant Force + Weight (at terminal velocity)$",
+        "variablesAndUnits": "Forces in Newtons (N)",
+        "trapOrCondition": "Terminal velocity is reached when net force is zero, balancing gravity and drag/buoyancy."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Pressure in a Water Tank",
+        "problem": "A vertical water tank has a depth of 10 meters. Calculate the gauge pressure at the bottom, given the density of water is $1000 \\text{ kg/m}^3$ and $g = 10 \\text{ m/s}^2$.",
+        "solutionSteps": [
+          "Identify the required formula for gauge pressure: $P_{gauge} = \\rho g h$.",
+          "Substitute the given values: $P_{gauge} = (1000 \\text{ kg/m}^3) \\times (10 \\text{ m/s}^2) \\times (10 \\text{ m})$.",
+          "Calculate the result: $P_{gauge} = 100,000 \\text{ Pa}$ or $100 \\text{ kPa}$."
+        ],
+        "finalAnswer": "Gauge Pressure = $100,000 \\text{ Pa}$"
+      },
+      {
+        "title": "Example 2 — Velocity Change in a Pipe",
+        "problem": "Water flows from a wide pipe ($A_1 = 0.5 \\text{ m}^2$) into a narrow pipe ($A_2 = 0.1 \\text{ m}^2$). If the speed in the wide pipe is $2 \\text{ m/s}$, what is the speed in the narrow pipe?",
+        "solutionSteps": [
+          "Apply the continuity equation for incompressible flow: $A_1 v_1 = A_2 v_2$.",
+          "Rearrange to find $v_2$: $v_2 = v_1 (A_1/A_2)$.",
+          "Substitute values: $v_2 = (2 \\text{ m/s}) \\times (0.5 \\text{ m}^2 / 0.1 \\text{ m}^2) = 2 \\times 5 = 10 \\text{ m/s}$."
+        ],
+        "finalAnswer": "Speed in narrow pipe = $10 \\text{ m/s}$"
+      }
+    ],
+    "rapidRevision": [
+      "Pressure in a fluid depends only on depth ($h$), not container shape.",
+      "Pascal's principle allows force multiplication via area ratios ($F_2/F_1 = A_2/A_1$).",
+      "Continuity equation ($A_1 v_1 = A_2 v_2$) is for incompressible flow.",
+      "Bernoulli's equation is an energy conservation statement along a streamline.",
+      "In a static fluid, pressure is constant at the same horizontal level.",
+      "Ideal fluid flow requires zero viscosity and steady flow conditions."
+    ],
+    "mnemonics": [
+      "P-rho-g-h: Pressure is proportional to density, gravity, and height.",
+      "A-v constant: Area times velocity is constant for steady, incompressible flow."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that pressure at the same horizontal level is constant, regardless of the container's geometry.",
+      "The distinction between gauge pressure ($P_{gauge} = \\rho g h$) and absolute pressure ($P_{abs} = P_0 + \\rho g h$) is crucial.",
+      "Bernoulli's principle is derived from the conservation of mechanical energy, not just pressure.",
+      "For real fluids, viscosity causes energy dissipation, meaning Bernoulli's equation is an approximation."
+    ],
+    "faqs": [
+      {
+        "question": "Does pressure increase with the shape of the container?",
+        "answer": "No, the pressure at any specific depth $h$ depends only on the fluid density $\\rho$, gravity $g$, and the depth $h$, not on the shape of the container."
+      },
+      {
+        "question": "When is Bernoulli's equation strictly applicable?",
+        "answer": "It is strictly applicable only for ideal fluids, meaning the fluid must be incompressible, non-viscous, and the flow must be steady along the streamline."
+      },
+      {
+        "question": "What is the physical meaning of the continuity equation?",
+        "answer": "It represents the conservation of mass; for an incompressible fluid, the volume flow rate ($A v$) must remain constant throughout the flow path."
+      },
+      {
+        "question": "How is force multiplied in a hydraulic lift?",
+        "answer": "Force multiplication occurs because the output force $F_2$ is proportional to the ratio of the output area $A_2$ to the input area $A_1$, as per Pascal's principle."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-10-thermal-properties-of-matter",
+    "slug": "thermal-properties-of-matter",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 10,
+    "title": "Thermal Properties of Matter",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=3&title=Class%2011%20Physics%20%E2%80%94%20Thermal%20Properties%20of%20Matter",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph203.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Thermal Properties of Matter: NCERT, CBSE, JEE, NEET notes covering specific heat, latent heat, and thermal expansion with essential formulas.",
+    "readTime": "11 min",
+    "keyTakeaway": "Thermal properties describe how matter responds to temperature changes, governed by specific heat capacity and latent heat. Thermal expansion relates volume/length changes to temperature variation, crucial for engineering applications.",
+    "sections": [
+      {
+        "heading": "1. What is Temperature and Heat, and How is Thermal Energy Quantified?",
+        "paragraphs": [
+          "Temperature is a measure of the average kinetic energy of the constituent particles within a system, whereas heat ($Q$) is the transfer of thermal energy between systems due to a temperature difference. Heat transfer occurs via conduction, convection, and radiation. The internal energy of a system is directly related to its temperature, but heat is the energy in transit, not stored energy. Understanding the difference is vital for solving thermodynamic problems accurately in NEET and JEE.",
+          "Specific heat capacity ($c$) quantifies the amount of heat required to raise the temperature of a unit mass of a substance by one degree. For a substance, $Q = mc\\Delta T$. Latent heat, such as the latent heat of vaporization ($L_v$), is the energy absorbed or released during a phase change at a constant temperature, meaning $\\Delta T = 0$ during the transition."
+        ],
+        "bullets": [
+          "Temperature measures average kinetic energy; Heat is energy transfer.",
+          "Phase changes involve latent heat at constant temperature.",
+          "SI unit of specific heat capacity is $J/(kg\\cdot K)$."
+        ],
+        "table": {
+          "caption": "Comparison of Heat Transfer Modes",
+          "headers": [
+            "Mode",
+            "Mechanism",
+            "Medium Requirement"
+          ],
+          "rows": [
+            [
+              "Conduction",
+              "Vibrational energy transfer through contact",
+              "Solid/Liquid"
+            ],
+            [
+              "Convection",
+              "Mass movement of heated fluid",
+              "Fluid (Liquid/Gas)"
+            ],
+            [
+              "Radiation",
+              "Electromagnetic wave emission",
+              "None (Vacuum possible)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Thermal Expansion: Linear, Area, and Volume Changes",
+        "paragraphs": [
+          "When temperature increases, the average intermolecular distance increases, leading to thermal expansion. For solids, we consider linear expansion ($\\Delta L = L_0 \\alpha \\Delta T$), area expansion ($\\Delta A = A_0 \\beta \\Delta T$), and volume expansion ($\\Delta V = V_0 \\gamma \\Delta T$). The coefficients are related by $\\gamma = \\alpha + 2\\beta$. This concept is critical for railway track gaps and bridge construction, a common application-based question in CBSE and JEE.",
+          "The coefficient of linear expansion ($\\alpha$) is generally temperature-dependent, but for small temperature ranges, it is treated as constant. The relationship $\\Delta L = L_0 \\alpha \\Delta T$ allows precise calculation of dimensional changes, ensuring structural integrity against thermal stresses. Remember that the coefficient of volume expansion ($\\gamma$) is often approximated as $3\\alpha$ for isotropic solids."
+        ],
+        "bullets": [
+          "$\\alpha$ is the coefficient of linear expansion.",
+          "$\\gamma = \\alpha + 2\\beta$ links the three expansion coefficients.",
+          "Expansion is generally positive with increasing temperature."
+        ],
+        "table": {
+          "caption": "Thermal Expansion Coefficients Relationship",
+          "headers": [
+            "Coefficient",
+            "Relation to $\\alpha$",
+            "Application Context"
+          ],
+          "rows": [
+            [
+              "Linear ($\\alpha$)",
+              "Base",
+              "Rod length change"
+            ],
+            [
+              "Area ($\\beta$)",
+              "$\\beta = \\frac{\\gamma}{3}$",
+              "Sheet area change"
+            ],
+            [
+              "Volume ($\\gamma$)",
+              "$\\gamma \\approx 3\\alpha$",
+              "Liquid/Solid volume change"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Specific Heat vs. Latent Heat: Distinguishing Energy Storage and Phase Change",
+        "paragraphs": [
+          "The distinction between specific heat and latent heat lies in the state of the system during energy absorption. Specific heat governs temperature change ($\\Delta T \\neq 0$), while latent heat governs phase change ($\\Delta T = 0$). For water, the specific heat is $4186 J/(kg\\cdot K)$, but its latent heat of vaporization is $2.26 \\times 10^6 J/kg$. These values are highly substance-dependent and must be used correctly in calorimetry problems.",
+          "When calculating the total heat required to change water from ice at $-10^\\circ C$ to steam at $100^\\circ C$, one must sequentially apply $Q = mc\\Delta T$ (for sensible heating), $Q = mL$ (for phase change), and $Q = mc\\Delta T$ again (for superheating). Ignoring any step leads to significant quantitative errors, a common NTA trap."
+        ],
+        "bullets": [
+          "Specific Heat: Energy for $\\Delta T$ at constant phase.",
+          "Latent Heat: Energy for phase change at constant $T$.",
+          "Total heat calculation requires sequential application of both concepts."
+        ]
+      },
+      {
+        "heading": "4. Calorimetry and Thermal Equilibrium",
+        "paragraphs": [
+          "The principle of calorimetry is based on the conservation of energy: the heat lost by the hotter body equals the heat gained by the cooler body, assuming no heat loss to the surroundings. Mathematically, $\\sum Q_{gained} + \\sum Q_{lost} = 0$. This principle is fundamental to determining the specific heat of unknown substances. When mixing substances, the final equilibrium temperature ($T_f$) is determined by this balance, not by simple averaging.",
+          "It is crucial to account for the heat absorbed by the calorimeter itself ($Q_{cal}$), which has its own heat capacity ($C_{cal}$). Thus, the general equation becomes $\\sum (m c \\Delta T) + C_{cal} \\Delta T = 0$. This comprehensive approach ensures accuracy in experimental physics problems tested in JEE Advanced."
+        ],
+        "bullets": [
+          "Principle: Heat lost = Heat gained (Conservation of Energy).",
+          "Calorimeter heat capacity must be included in calculations.",
+          "Thermal equilibrium is reached when net heat transfer is zero."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Heat required for temperature change",
+        "formula": "$Q = mc\\Delta T$",
+        "variablesAndUnits": "$Q$: Heat energy (J); $m$: Mass (kg); $c$: Specific heat capacity ($J/(kg\\cdot K)$); $\\Delta T$: Temperature change (K or $^\\circ C$)",
+        "trapOrCondition": "Use $\\Delta T$ in Kelvin or Celsius; the magnitude is the same."
+      },
+      {
+        "name": "Heat required for phase change",
+        "formula": "$Q = mL$",
+        "variablesAndUnits": "$Q$: Heat energy (J); $m$: Mass (kg); $L$: Latent heat ($J/kg$)",
+        "trapOrCondition": "This applies ONLY at the transition temperature (e.g., $0^\\circ C$ for melting)."
+      },
+      {
+        "name": "Linear Thermal Expansion",
+        "formula": "$\\Delta L = L_0 \\alpha \\Delta T$",
+        "variablesAndUnits": "$\\Delta L$: Change in length (m); $L_0$: Original length (m); $\\alpha$: Coefficient of linear expansion ($/K$)",
+        "trapOrCondition": "For small $\\Delta T$, $\\alpha$ is constant; for large $\\Delta T$, it is temperature-dependent."
+      },
+      {
+        "name": "Volume Expansion Relation",
+        "formula": "$\\gamma = \\alpha + 2\\beta$",
+        "variablesAndUnits": "$\\gamma$: Volume coefficient ($/K$); $\\alpha$: Linear coefficient ($/K$); $\\beta$: Area coefficient ($/K$)",
+        "trapOrCondition": "For isotropic solids, $\\gamma \\approx 3\\alpha$."
+      },
+      {
+        "name": "Calorimetry Principle",
+        "formula": "$\\sum Q_{gained} + \\sum Q_{lost} = 0$",
+        "variablesAndUnits": "All $Q$ values must account for mass, specific heat, and calorimeter capacity.",
+        "trapOrCondition": "Ensure all substances (sample + calorimeter) are included in the energy balance."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Water Heating",
+        "problem": "How much heat energy is required to raise the temperature of 2 kg of water from $20^\\circ C$ to $80^\\circ C$, given the specific heat of water is $4200 J/(kg\\cdot ^\\circ C)$?",
+        "solutionSteps": [
+          "Identify knowns: $m = 2$ kg, $c = 4200 J/(kg\\cdot ^\\circ C)$, $\\Delta T = 80 - 20 = 60^\\circ C$.",
+          "Apply the specific heat formula: $Q = mc\\Delta T$.",
+          "Calculate $Q = (2 \\text{ kg}) \\times (4200 J/(kg\\cdot ^\\circ C)) \\times (60^\\circ C)$."
+        ],
+        "finalAnswer": "Q = 504,000 J or 504 kJ"
+      },
+      {
+        "title": "Illustrative Example 2 — Thermal Expansion",
+        "problem": "A steel rail of length $100$ m has a coefficient of linear expansion $\\alpha = 11 \\times 10^{-6} /^\\circ C$. What is the increase in length if the temperature rises by $30^\\circ C$?",
+        "solutionSteps": [
+          "Identify knowns: $L_0 = 100$ m, $\\alpha = 11 \\times 10^{-6} /^\\circ C$, $\\Delta T = 30^\\circ C$.",
+          "Use the linear expansion formula: $\\Delta L = L_0 \\alpha \\Delta T$.",
+          "Calculate $\\Delta L = (100 \\text{ m}) \\times (11 \\times 10^{-6} /^\\circ C) \\times (30^\\circ C)$."
+        ],
+        "finalAnswer": "$\\Delta L = 0.033$ m"
+      }
+    ],
+    "rapidRevision": [
+      "Specific heat relates to sensible heat ($\\Delta T \\neq 0$).",
+      "Latent heat relates to phase change ($\\Delta T = 0$).",
+      "Heat transfer modes are Conduction, Convection, Radiation.",
+      "Thermal expansion coefficients are related by $\\gamma = \\alpha + 2\\beta$.",
+      "Calorimetry relies on the conservation of energy ($\\sum Q = 0$).",
+      "SI unit for specific heat is $J/(kg\\cdot K)$."
+    ],
+    "mnemonics": [
+      "S-L-C: Specific Heat (Sensible), Latent Heat (Phase Change), Calorimetry (Balance).",
+      "L-A-V: Linear, Area, Volume expansion follow $\\alpha \\to \\beta \\to \\gamma$."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the difference between heat (transfer) and internal energy (stored).",
+      "The relationship $\\gamma = \\alpha + 2\\beta$ is derived for isotropic solids.",
+      "Calorimetry problems must account for the heat capacity of the container itself.",
+      "Phase change occurs at constant temperature, defined by the specific latent heat."
+    ],
+    "faqs": [
+      {
+        "question": "Is the specific heat of a substance constant at all temperatures?",
+        "answer": "For introductory physics (NCERT), it is treated as constant. In reality, it varies slightly with temperature, but this variation is usually negligible for standard problems."
+      },
+      {
+        "question": "When is latent heat used instead of specific heat?",
+        "answer": "Latent heat is used exclusively during phase transitions (e.g., melting, boiling) where the temperature of the substance remains constant despite heat absorption or release."
+      },
+      {
+        "question": "What is the primary difference between heat and temperature?",
+        "answer": "Temperature measures the average kinetic energy of particles, while heat is the total energy transferred due to a temperature gradient. They are not interchangeable quantities."
+      },
+      {
+        "question": "Why do railway tracks have gaps?",
+        "answer": "To accommodate the expansion of metal rails during high summer temperatures, preventing buckling or excessive stress due to thermal expansion ($\\Delta L = L_0 \\alpha \\Delta T$)."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-11-thermodynamics",
+    "slug": "thermodynamics",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 11,
+    "title": "Thermodynamics",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=4&title=Class%2011%20Physics%20%E2%80%94%20Thermodynamics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph204.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Thermodynamics: NCERT, CBSE, JEE, NEET study notes covering First Law, Heat, Entropy, and key formulas for high scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Thermodynamics studies energy transfer in macroscopic systems, governed fundamentally by the First Law, which states that the change in internal energy is equal to the heat added minus the work done. Understanding processes like isothermal, adiabatic, and isochoric is crucial for solving complex JEE and NEET problems.",
+    "sections": [
+      {
+        "heading": "1. What is Thermodynamics and System Classification?",
+        "paragraphs": [
+          "Thermodynamics is the branch of physical science that deals with heat and its relation to other forms of energy, primarily focusing on macroscopic properties like temperature, pressure, and volume. A thermodynamic system is defined as the specific part of the universe under consideration, which can be isolated, closed, or open. An isolated system exchanges neither energy nor matter with its surroundings, whereas an open system allows exchange of both.",
+          "The state of a system is defined by its macroscopic properties, and these properties are generally functions of the state, not the path taken to reach that state. For instance, internal energy ($U$), temperature ($T$), and pressure ($P$) are state functions. Heat ($Q$) and work ($W$), however, are path functions, meaning the amount exchanged depends entirely on the process followed."
+        ],
+        "bullets": [
+          "Isolated System: No energy or matter exchange.",
+          "Closed System: Energy exchange only (e.g., heat/work).",
+          "Open System: Both energy and matter exchange (e.g., gas in a piston cylinder)."
+        ],
+        "table": {
+          "caption": "Classification of Thermodynamic Systems",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Isolated",
+              "$\\Delta U = 0$ (if no work/heat)",
+              "Most idealized for theoretical problems."
+            ],
+            [
+              "Closed",
+              "$\\Delta U = Q - W$",
+              "Standard system for most textbook problems."
+            ],
+            [
+              "Open",
+              "$\\Delta U = Q - W + \\text{Energy In/Out}$",
+              "Relevant for chemical reactors or biological systems."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The First Law of Thermodynamics and Internal Energy",
+        "paragraphs": [
+          "The First Law is essentially the law of conservation of energy applied to thermodynamic processes. It dictates that the change in the internal energy ($U$) of a system is equal to the net heat supplied to the system minus the net work done by the system. Mathematically, this is expressed as $\\Delta U = Q - W$. Internal energy ($U$) is a measure of the total energy contained within a system due to the random motion and interactions of its molecules, and it is a state function.",
+          "For an ideal gas, the internal energy depends only on temperature, $U = f(T)$. Therefore, for an ideal gas, $\\Delta U = n C_v \\Delta T$. This relationship is fundamental for relating heat capacity at constant volume ($C_v$) to the change in internal energy, which is critical for solving problems involving temperature changes without volume changes."
+        ],
+        "bullets": [
+          "Internal Energy ($U$) is a state function.",
+          "Heat ($Q$) and Work ($W$) are path functions.",
+          "For an ideal gas, $C_p - C_v = R$ (Mayer's relation)."
+        ],
+        "table": {
+          "caption": "Thermodynamic Processes Summary",
+          "headers": [
+            "Process",
+            "Constraint",
+            "Work Done ($W$)"
+          ],
+          "rows": [
+            [
+              "Isochoric",
+              "$V = \\text{constant}$",
+              "$W = 0$"
+            ],
+            [
+              "Isothermal",
+              "$T = \\text{constant}$",
+              "$W = nRT \\ln(V_2/V_1)$"
+            ],
+            [
+              "Adiabatic",
+              "$Q = 0$",
+              "$W = \\Delta U$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Heat Capacities and Molar Specific Heats",
+        "paragraphs": [
+          "Heat capacity ($C$) is the amount of heat required to raise the temperature of a substance by one unit. We distinguish between molar specific heat ($C_m$) and specific heat ($c$). For an ideal gas, the relationship between molar specific heats at constant pressure ($C_p$) and constant volume ($C_v$) is given by Mayer's relation: $C_p - C_v = R$, where $R$ is the universal gas constant. This relation holds true for all ideal gases, regardless of the specific molecular structure.",
+          "The relationship between $C_p$ and $C_v$ can also be derived using the adiabatic process relationship, $C_p = C_v + R$. Furthermore, the ratio of specific heats, $\\gamma = C_p / C_v$, is crucial for analyzing adiabatic processes, particularly for monatomic ($\\gamma = 5/3$) and diatomic ($\\gamma = 7/5$) ideal gases, as per standard NCERT classification."
+        ],
+        "bullets": [
+          "$C_p$ is measured at constant pressure; $C_v$ at constant volume.",
+          "Mayer's relation: $C_p - C_v = R$.",
+          "Adiabatic index $\\gamma = C_p/C_v$ dictates the cooling/heating rate during adiabatic expansion/compression."
+        ],
+        "table": {
+          "caption": "Ideal Gas Molar Heat Capacities",
+          "headers": [
+            "Gas Type",
+            "$C_v$ (J/mol K)",
+            "$\\gamma$ (Ratio)"
+          ],
+          "rows": [
+            [
+              "Monatomic (He, Ne)",
+              "$3R/2$",
+              "$5/3$"
+            ],
+            [
+              "Diatomic ($N_2, O_2$)",
+              "$5R/2$",
+              "$7/5$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Second Law of Thermodynamics and Entropy",
+        "paragraphs": [
+          "The Second Law introduces the concept of directionality to natural processes, stating that heat does not spontaneously flow from a colder body to a hotter body. This law is quantified using entropy ($S$), a measure of the dispersal of energy or the degree of randomness in a system. For any spontaneous process in an isolated system, the total entropy must increase, i.e., $\\Delta S_{\\text{universe}} > 0$. The change in entropy for a reversible process is defined as $\\Delta S = \\int \\frac{dQ_{\\text{rev}}}{T}$.",
+          "The Clausius inequality, $\\oint \\frac{dQ}{T} \\le 0$ for a complete cycle, leads to the definition of entropy. While the First Law conserves energy, the Second Law dictates the feasibility and direction of energy transformations, preventing perpetual motion machines of the second kind. This distinction is vital for advanced JEE concepts."
+        ],
+        "bullets": [
+          "Entropy ($S$) measures energy dispersal/disorder.",
+          "Spontaneous process requires $\\Delta S_{\\text{universe}} > 0$.",
+          "Reversible process requires $\\Delta S_{\\text{universe}} = 0$."
+        ],
+        "table": {
+          "caption": "Thermodynamic Laws Summary",
+          "headers": [
+            "Law",
+            "Principle",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "First Law",
+              "Energy Conservation",
+              "$\\Delta U = Q - W$"
+            ],
+            [
+              "Second Law",
+              "Entropy Increase",
+              "Natural processes increase total entropy."
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "First Law of Thermodynamics",
+        "formula": "$\\Delta U = Q - W$",
+        "variablesAndUnits": "$ \\Delta U $: Change in internal energy (J); $Q$: Heat added (J); $W$: Work done by system (J).",
+        "trapOrCondition": "Remember the sign convention: $W$ is positive when done BY the system."
+      },
+      {
+        "name": "Isothermal Work Done (Ideal Gas)",
+        "formula": "$W = nRT \\ln(V_2/V_1)$",
+        "variablesAndUnits": "$n$: moles (mol); $R$: gas constant ($8.314 \\text{ J/mol K}$); $T$: temperature (K); $V$: volume ($\\text{m}^3$).",
+        "trapOrCondition": "If $T$ is constant, $\\Delta U = 0$ for an ideal gas, so $Q = W$."
+      },
+      {
+        "name": "Mayer's Relation",
+        "formula": "$C_p - C_v = R$",
+        "variablesAndUnits": "$C_p, C_v$: Molar heat capacities ($\\text{J/mol K}$); $R$: Universal gas constant ($\\text{J/mol K}$).",
+        "trapOrCondition": "This applies strictly to ideal gases; real gases deviate."
+      },
+      {
+        "name": "Adiabatic Relation (Ideal Gas)",
+        "formula": "$PV^\\gamma = \\text{constant}$",
+        "variablesAndUnits": "$P$: Pressure ($\\text{Pa}$); $V$: Volume ($\\text{m}^3$); $\\gamma$: Adiabatic index ($C_p/C_v$).",
+        "trapOrCondition": "For monatomic gas, $\\gamma = 5/3$; for diatomic, $\\gamma = 7/5$."
+      },
+      {
+        "name": "Entropy Change (Reversible)",
+        "formula": "$\\Delta S = \\int \\frac{dQ_{\\text{rev}}}{T}$",
+        "variablesAndUnits": "$dQ_{\\text{rev}}$: Reversible heat transfer (J); $T$: Absolute temperature (K).",
+        "trapOrCondition": "For an isothermal process, $\\Delta S = nR \\ln(V_2/V_1)$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Isothermal Expansion of an Ideal Gas",
+        "problem": "One mole of an ideal gas expands isothermally from $V_1 = 10 \\text{ L}$ to $V_2 = 20 \\text{ L}$ at $T = 300 \\text{ K}$. Calculate the work done by the gas and the heat absorbed.",
+        "solutionSteps": [
+          "Step 1: Identify the process as isothermal, meaning $\\Delta U = 0$ for an ideal gas.",
+          "Step 2: Calculate work using the isothermal formula: $W = nRT \\ln(V_2/V_1)$. Using $R = 8.314 \\text{ J/mol K}$.",
+          "Step 3: $W = (1 \\text{ mol})(8.314 \\text{ J/mol K})(300 \\text{ K}) \\ln(20/10) = 2494.2 \\text{ J} \\ln(2) \\approx 1735 \\text{ J}$.",
+          "Step 4: Since $\\Delta U = 0$, by the First Law, $Q = W$. Thus, $Q \\approx 1735 \\text{ J}$."
+        ],
+        "finalAnswer": "Work Done $W \\approx 1735 \\text{ J}$; Heat Absorbed $Q \\approx 1735 \\text{ J}$"
+      },
+      {
+        "title": "Example 2 — Adiabatic Compression",
+        "problem": "A gas undergoes an adiabatic compression from $V_1 = 2 \\text{ m}^3$ to $V_2 = 0.5 \\text{ m}^3$. If $\\gamma = 1.4$, find the ratio of final to initial temperature, $T_2/T_1$.",
+        "solutionSteps": [
+          "Step 1: Use the adiabatic relation $TV^{\\gamma-1} = \\text{constant}$.",
+          "Step 2: Set up the ratio: $T_2/T_1 = (V_1/V_2)^{\\gamma-1}$.",
+          "Step 3: Substitute values: $T_2/T_1 = (2/0.5)^{1.4-1} = 4^{0.4}$.",
+          "Step 4: Calculate the final ratio: $4^{0.4} \\approx 1.741$."
+        ],
+        "finalAnswer": "Temperature Ratio $T_2/T_1 \\approx 1.741$"
+      }
+    ],
+    "rapidRevision": [
+      "Internal Energy ($U$) is a state function; Heat ($Q$) and Work ($W$) are path functions.",
+      "First Law: $\\Delta U = Q - W$. Sign convention is crucial.",
+      "For ideal gas, $C_p - C_v = R$ (Mayer's relation).",
+      "Spontaneous process requires $\\Delta S_{\\text{universe}} > 0$ (Second Law).",
+      "Isothermal process implies $\\Delta U = 0$ for ideal gases.",
+      "Adiabatic process implies $Q = 0$."
+    ],
+    "mnemonics": [
+      "U is State, Q/W are Path: Think of a destination (State) vs. the journey (Path).",
+      "$\\gamma$ is the ratio of heat capacities ($C_p/C_v$), governing adiabatic changes."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that internal energy depends only on temperature for ideal gases.",
+      "The distinction between $C_p$ and $C_v$ must be clearly understood in the context of constant pressure vs. constant volume.",
+      "The Second Law is fundamentally about the increase of entropy in the universe, not just the system.",
+      "Monatomic ($\\gamma=5/3$) and Diatomic ($\\gamma=7/5$) gas values are standard and must be memorized for quick calculations."
+    ],
+    "faqs": [
+      {
+        "question": "Can work be done during an isochoric process?",
+        "answer": "No, in an isochoric process, the volume ($V$) is constant, so the work done by the system is $W = P\\Delta V = 0$. Therefore, $\\Delta U = Q$ for isochoric heat transfer."
+      },
+      {
+        "question": "What is the difference between a closed and an isolated system?",
+        "answer": "A closed system allows energy exchange (heat/work) but not matter. An isolated system exchanges neither energy nor matter with its surroundings, making it the most constrained system."
+      },
+      {
+        "question": "Why is the Second Law more fundamental than the First Law?",
+        "answer": "The First Law only states energy is conserved; the Second Law dictates the direction of natural processes (e.g., heat flows hot to cold) and introduces the concept of entropy, preventing impossible perpetual motion machines."
+      },
+      {
+        "question": "When is $\\Delta U$ zero for an ideal gas?",
+        "answer": "$\\Delta U$ is zero only when the temperature ($T$) of the ideal gas remains constant, which occurs during an isothermal process."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-12-kinetic-theory",
+    "slug": "kinetic-theory",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 12,
+    "title": "Kinetic Theory",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 12 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=5&title=Class%2011%20Physics%20%E2%80%94%20Kinetic%20Theory",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph205.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Kinetic Theory notes for CBSE, JEE, and NEET. Comprehensive coverage of gas laws, RMS speed, and molecular motion for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Kinetic Theory of Gases explains macroscopic properties like pressure and temperature using microscopic molecular behavior. The average kinetic energy of gas molecules is directly proportional to the absolute temperature, $K_{avg} = \\frac{3}{2} k_B T$.",
+    "sections": [
+      {
+        "heading": "1. What is the Kinetic Theory of Gases and its Postulates?",
+        "paragraphs": [
+          "The Kinetic Theory of Gases provides a statistical mechanical model to explain the macroscopic properties of ideal gases, such as pressure, volume, and temperature, by considering the random motion and collisions of constituent molecules. It assumes that gas molecules are in continuous, random motion, and the volume occupied by the molecules themselves is negligible compared to the total volume of the container, which is a crucial idealization for simplified calculations in thermodynamics.",
+          "The core postulates include that intermolecular forces are negligible, collisions are perfectly elastic (no kinetic energy loss), and the gas is composed of a large number of identical molecules. These assumptions allow us to derive the Ideal Gas Equation, $PV = nRT$, linking the microscopic world (molecular motion) to the measurable macroscopic world (pressure and volume) under specific conditions."
+        ],
+        "bullets": [
+          "Molecules are in continuous, random motion.",
+          "Intermolecular forces are considered zero (ideal gas assumption).",
+          "Collisions are perfectly elastic."
+        ],
+        "table": {
+          "caption": "Comparison of Real vs. Ideal Gases",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Ideal Gas",
+              "Volume of molecules $\\approx 0$; Intermolecular forces $= 0$",
+              "Follows $PV=nRT$ perfectly."
+            ],
+            [
+              "Real Gas",
+              "Volume of molecules is significant; Intermolecular forces exist",
+              "Requires Van der Waals equation for accuracy."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Derivation and Significance of the Ideal Gas Equation",
+        "paragraphs": [
+          "The derivation of the Ideal Gas Equation, $PV = nRT$, stems directly from applying the momentum change during molecular collisions with the container walls. Pressure ($P$) is defined as the total force exerted by these collisions per unit area. For $N$ molecules in volume $V$ at temperature $T$, the relationship is established as $PV = N k_B T$, where $k_B$ is the Boltzmann constant. Converting $N$ to moles ($n$) using $N = n N_A$ yields the standard form $PV = nRT$.",
+          "This equation is fundamental because it allows us to relate state variables ($P, V, T$) under the assumption of ideal behavior. Deviations from this equation in real gases are quantified by the compressibility factor, $Z = \\frac{PV}{nRT}$, where $Z=1$ for an ideal gas."
+        ],
+        "bullets": [
+          "$R$ is the universal gas constant, $R \\approx 8.314 \\ \\frac{J}{mol\\cdot K}$.",
+          "The equation holds strictly only for low pressures and high temperatures.",
+          "The molar specific gas constant is $R = N_A k_B$."
+        ],
+        "table": {
+          "caption": "Gas Constant Relationships",
+          "headers": [
+            "Constant",
+            "Value/Relation",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Universal Gas Constant (R)",
+              "8.314",
+              "J/(mol· K)"
+            ],
+            [
+              "Boltzmann Constant ($k_B$)",
+              "$R/N_A$",
+              "J/K"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Molecular Speeds and Temperature Relationship",
+        "paragraphs": [
+          "In kinetic theory, temperature is a direct measure of the average translational kinetic energy of the molecules. The most relevant speeds are the most probable speed ($v_{mp}$), the average speed ($\\bar{v}$), and the root mean square speed ($v_{rms}$). These speeds are derived from the Maxwell-Boltzmann distribution, which describes the distribution of speeds among molecules at a given temperature. The $v_{rms}$ is the most physically significant as it relates directly to the average kinetic energy, $K_{avg} = \\frac{1}{2} m v_{rms}^2 = \\frac{3}{2} k_B T$.",
+          "The relationship between $v_{rms}$ and temperature is crucial for NTA questions: $v_{rms} = \\sqrt{\\frac{3RT}{M}}$, where $M$ is the molar mass in $\\text{kg/mol}$. Note that the speed is inversely proportional to the square root of the molar mass, meaning lighter gases move faster at the same temperature."
+        ],
+        "bullets": [
+          "$v_{rms} > \\bar{v} > v_{mp}$ always.",
+          "The ratio of speeds depends only on the square root of the molar mass ratio.",
+          "Temperature is absolute (Kelvin scale)."
+        ],
+        "table": {
+          "caption": "Speed Relationships",
+          "headers": [
+            "Speed Type",
+            "Formula",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Most Probable ($v_{mp}$)",
+              "$\\sqrt{\\frac{2RT}${M}}",
+              "Highest frequency of occurrence"
+            ],
+            [
+              "Average ($\\bar{v}$)",
+              "$\\sqrt{\\frac{8RT}${π M}}",
+              "Arithmetic mean of speeds"
+            ],
+            [
+              "RMS ($v_{rms}$)",
+              "$\\sqrt{\\frac{3RT}${M}}",
+              "Related to average kinetic energy"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Limitations and Applications of Kinetic Theory",
+        "paragraphs": [
+          "The Kinetic Theory is highly successful for explaining gas behavior under moderate conditions, but it fails for real gases at very high pressures or very low temperatures, where intermolecular forces become dominant and the molecular volume cannot be ignored. For these cases, the Van der Waals equation, which introduces correction terms for finite volume and attractive forces, must be used. Furthermore, the theory assumes monatomic or diatomic molecules; polyatomic molecules require more complex energy partitioning.",
+          "Its applications extend beyond simple gas laws, providing the theoretical basis for the relationship between internal energy ($U$) and temperature for an ideal gas, where $U = \\frac{3}{2} nRT$ for monatomic gases. This forms the bedrock for understanding thermal properties in chemistry and physics."
+        ],
+        "bullets": [
+          "Fails at high pressure/low temperature (real gas regime).",
+          "Internal energy $U$ depends only on temperature for ideal gases.",
+          "Degrees of freedom ($f$) determine $U$: $U = \\frac{f}{2} nRT$."
+        ],
+        "table": {
+          "caption": "Degrees of Freedom (f) in Ideal Gases",
+          "headers": [
+            "Gas Type",
+            "Degrees of Freedom (f)",
+            "Internal Energy (U)"
+          ],
+          "rows": [
+            [
+              "Monatomic (He, Ne)",
+              "3",
+              "$\\frac{3}{2} nRT$"
+            ],
+            [
+              "Diatomic ($O_2, N_2$ at moderate T)",
+              "5",
+              "$\\frac{5}{2} nRT$"
+            ],
+            [
+              "Polyatomic (e.g., $CH_4$)",
+              "6",
+              "$\\frac{6}{2} nRT$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ideal Gas Equation",
+        "formula": "$PV = nRT$",
+        "variablesAndUnits": "$P$: Pressure (Pa); $V$: Volume ($m^3$); $n$: Moles (mol); $R$: Gas Constant ($8.314 \\ \\frac{J}{mol\\cdot K}$); $T$: Temperature (K)",
+        "trapOrCondition": "Must use absolute temperature (Kelvin); $R$ must match units of $P$ and $V$."
+      },
+      {
+        "name": "Average Kinetic Energy",
+        "formula": "$K_{avg} = \\frac{3}{2} k_B T$",
+        "variablesAndUnits": "$k_B$: Boltzmann constant ($1.38 \\times 10^{-23} \\ \\frac{J}{K}$); $T$: Absolute Temperature (K)",
+        "trapOrCondition": "This energy is the average, not the kinetic energy of any single molecule."
+      },
+      {
+        "name": "RMS Speed",
+        "formula": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$",
+        "variablesAndUnits": "$M$: Molar Mass ($\\text{kg/mol}$); $R$: Gas Constant ($\\frac{J}{mol\\cdot K}$); $T$: Temperature (K)",
+        "trapOrCondition": "Molar mass $M$ must be in $\\text{kg/mol}$, not $\\text{g/mol}$."
+      },
+      {
+        "name": "Internal Energy (Monatomic)",
+        "formula": "$U = \\frac{3}{2} nRT$",
+        "variablesAndUnits": "$n$: Moles (mol); $R$: Gas Constant ($\\frac{J}{mol\\cdot K}$); $T$: Temperature (K)",
+        "trapOrCondition": "This formula is specific to monatomic gases ($f=3$); diatomic gases use $f=5$."
+      },
+      {
+        "name": "Compressibility Factor",
+        "formula": "$Z = \\frac{PV}{nRT}$",
+        "variablesAndUnits": "$Z$: Dimensionless ratio; $P, V, n, R, T$: As defined above.",
+        "trapOrCondition": "For ideal gases, $Z=1$. Deviations indicate real gas behavior."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — RMS Speed Calculation",
+        "problem": "Calculate the root mean square speed of oxygen gas ($M = 32 \\ \\text{g/mol}$) at $27^\\circ C$. Use $R = 8.314 \\ \\frac{J}{mol\\cdot K}$.",
+        "solutionSteps": [
+          "Convert temperature: $T = 27 + 273 = 300 \\ K$.",
+          "Convert molar mass: $M = 0.032 \\ \\text{kg/mol}$.",
+          "Apply the RMS speed formula: $v_{rms} = \\sqrt{\\frac{3 \\times 8.314 \\ \\frac{J}{mol\\cdot K} \\times 300 \\ K}{0.032 \\ \\text{kg/mol}}}$"
+        ],
+        "finalAnswer": "$\\approx 483 \\ \\text{m/s}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Internal Energy",
+        "problem": "What is the internal energy of 2 moles of diatomic nitrogen gas ($N_2$) at $500 \\ K$? (Assume $f=5$ for diatomic gas).",
+        "solutionSteps": [
+          "Use the general internal energy formula: $U = \\frac{f}{2} nRT$.",
+          "Substitute values: $U = \\frac{5}{2} \\times 2 \\ \\text{mol} \\times 8.314 \\ \\frac{J}{mol\\cdot K} \\times 500 \\ K$.",
+          "Calculate the result."
+        ],
+        "finalAnswer": "$20785 \\ \\text{J}$"
+      }
+    ],
+    "rapidRevision": [
+      "Temperature is proportional to average translational kinetic energy, not total energy.",
+      "For ideal gas, $PV = nRT$ is the governing equation.",
+      "$v_{rms}$ depends on $\\sqrt{T/M}$, not $T/M$.",
+      "Monatomic gas has $f=3$ and $U = \\frac{3}{2} nRT$.",
+      "Real gas behavior is quantified by $Z \\neq 1$.",
+      "All calculations must use Kelvin scale for $T$."
+    ],
+    "mnemonics": [
+      "RMS is the 'Root' average, always the highest speed.",
+      "Monatomic (3) is simple, Diatomic (5) is common, Polyatomic (6) is complex."
+    ],
+    "ncertHighlights": [
+      "The NCERT emphasizes that the ideal gas model neglects the actual volume occupied by molecules, a key distinction from real gases.",
+      "The relationship $K_{avg} = \\frac{3}{2} k_B T$ is derived from the equipartition theorem applied to translational energy.",
+      "For diatomic gases at moderate temperatures, rotational and translational modes contribute, giving $f=5$.",
+      "The concept of perfectly elastic collisions is vital; inelastic collisions would lead to energy loss and temperature change."
+    ],
+    "faqs": [
+      {
+        "question": "Can the Kinetic Theory explain the behavior of real gases?",
+        "answer": "No, the standard Kinetic Theory is for ideal gases. Real gases require modifications like the Van der Waals equation because they have finite molecular volume and intermolecular forces."
+      },
+      {
+        "question": "What is the difference between average speed and RMS speed?",
+        "answer": "Average speed ($\\bar{v}$) is the arithmetic mean of all speeds, while RMS speed ($v_{rms}$) is derived from the mean square speed and is directly linked to the average kinetic energy."
+      },
+      {
+        "question": "Why must temperature be in Kelvin?",
+        "answer": "The kinetic theory is fundamentally based on absolute thermodynamic concepts where zero temperature ($0 \\ K$) implies zero molecular kinetic energy, which is not true on the Celsius scale."
+      },
+      {
+        "question": "How does molar mass affect gas speed at constant temperature?",
+        "answer": "Speed is inversely proportional to the square root of the molar mass ($v \\propto \\frac{1}{\\sqrt{M}}$). Lighter gases move faster at the same temperature."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-13-oscillations",
+    "slug": "oscillations",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 13,
+    "title": "Oscillations",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "JEE Advanced",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=6&title=Class%2011%20Physics%20%E2%80%94%20Oscillations",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph206.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Oscillations: Detailed NCERT notes covering SHM, Simple Pendulum, and Torsional Oscillations for CBSE, JEE, and NEET.",
+    "readTime": "11 min",
+    "keyTakeaway": "Simple Harmonic Motion (SHM) is characterized by a restoring force proportional to displacement, leading to sinusoidal motion described by $x(t) = A \\cos(\\omega t + \\phi)$. The period of oscillation depends only on the physical properties of the system, not its amplitude.",
+    "sections": [
+      {
+        "heading": "1. What Defines Simple Harmonic Motion (SHM)?",
+        "paragraphs": [
+          "Simple Harmonic Motion is a specific type of periodic motion where the restoring force acting on the oscillating body is directly proportional to its displacement from the equilibrium position and is always directed towards that equilibrium. Mathematically, this condition is expressed as $F = -kx$, where $k$ is the spring constant or equivalent stiffness, and the negative sign indicates the restoring nature of the force. This linear relationship between force and displacement is the fundamental criterion distinguishing SHM from other types of periodic motion, such as damped or driven oscillations.",
+          "The equation of motion for an object undergoing SHM is derived from Newton's second law, $F = ma$. Substituting $F = -kx$ yields $m \\frac{d^2x}{dt^2} = -kx$, which rearranges to $\\frac{d^2x}{dt^2} + \\frac{k}{m}x = 0$. This is the standard form of a second-order linear homogeneous differential equation. The solution to this equation yields the characteristic sinusoidal form of displacement, $x(t) = A \\cos(\\omega t + \\phi)$, where $\\omega = \\sqrt{k/m}$ is the angular frequency."
+        ],
+        "bullets": [
+          "Restoring Force: $F \\propto -x$",
+          "Angular Frequency: $\\omega = \\sqrt{k/m}$ (for mass-spring system)",
+          "Period: $T = 2\\pi/\\omega$"
+        ],
+        "table": {
+          "caption": "Comparison of SHM and General Periodic Motion",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "SHM",
+              "Restoring force is linearly proportional to displacement ($F \\propto -x$)",
+              "Period is independent of amplitude"
+            ],
+            [
+              "General Periodic Motion",
+              "Restoring force relationship is non-linear or complex",
+              "Period often depends on amplitude"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How Does the Simple Pendulum Exhibit Oscillation?",
+        "paragraphs": [
+          "For small angular displacements ($\\theta < 10^{\\circ}$), the motion of a simple pendulum approximates SHM. The restoring torque is proportional to the angular displacement, $\\tau = -mgl \\sin(\\theta) \\approx -mgL\\theta$. The period of a simple pendulum is given by $T = 2\\pi \\sqrt{L/g}$. Crucially, for small angles, this period is independent of the mass of the bob and the amplitude of the swing, provided the amplitude remains small enough for the small-angle approximation to hold true.",
+          "When the amplitude becomes large, the simple pendulum deviates from perfect SHM, and the period slowly increases with increasing amplitude. However, in the context of NCERT and standard introductory physics, the small-angle approximation is assumed unless explicitly stated otherwise in the problem. This distinction is a common point of confusion in competitive exams like JEE."
+        ],
+        "bullets": [
+          "Small Angle Approximation: $\\sin(\\theta) \\approx \\theta$ (in radians)",
+          "Period dependence: $T \\propto \\sqrt{L/g}$",
+          "Mass independence: $T$ does not depend on the bob's mass $m$"
+        ],
+        "table": {
+          "caption": "Oscillatory Systems Comparison",
+          "headers": [
+            "System",
+            "Restoring Force/Torque",
+            "Period Dependence"
+          ],
+          "rows": [
+            [
+              "Mass-Spring",
+              "$F = -kx$",
+              "$T = 2\\pi \\sqrt{m/k}$"
+            ],
+            [
+              "Simple Pendulum",
+              "$\\tau = -mgL\\sin(\\theta)$",
+              "$T = 2\\pi \\sqrt{L/g}$ (small $\\theta$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. What are Torsional Oscillations and their Period?",
+        "paragraphs": [
+          "Torsional oscillations occur when a body, like a rigid rod or a wire, oscillates about a fixed axis due to a restoring torque proportional to the angular displacement. The restoring torque is $\\tau = -\\kappa \\theta$, where $\\kappa$ is the torsional constant (or rigidity constant) of the body. This system also obeys the SHM differential equation, leading to a period $T = 2\\pi \\sqrt{I/\\kappa}$, where $I$ is the moment of inertia about the axis of rotation. This concept extends the mass-spring analogy to rotational dynamics.",
+          "The torsional constant $\\kappa$ is related to the physical properties of the material and its geometry (e.g., wire diameter, length). Understanding the relationship between $I$ and $\\kappa$ is vital for solving problems involving rotating systems, ensuring that the rotational analogue of $m$ is correctly identified as $I$ and the analogue of $k$ is $\\kappa$."
+        ],
+        "bullets": [
+          "Restoring Torque: $\\tau = -\\kappa \\theta$",
+          "Angular Frequency: $\\omega = \\sqrt{\\kappa/I}$",
+          "Key variable: Moment of Inertia $I$"
+        ]
+      },
+      {
+        "heading": "4. How is Energy Conserved in SHM?",
+        "paragraphs": [
+          "In ideal SHM (no damping), the total mechanical energy ($E$) of the system remains constant. This energy continuously transforms between kinetic energy ($K$) and potential energy ($U$). At the extreme positions (maximum displacement $A$), the velocity is zero, and the energy is purely potential, $E = U_{max} = \\frac{1}{2} kA^2$. At the equilibrium position ($x=0$), the displacement is zero, and the energy is purely kinetic, $E = K_{max} = \\frac{1}{2} m\\omega^2 A^2$. Since $\\omega^2 = k/m$, these expressions are equivalent.",
+          "The instantaneous total energy at any displacement $x$ is $E = \\frac{1}{2} kx^2 + \\frac{1}{2} m(\\omega^2 - (\\omega^2 - k/m) \\cos^2(\\omega t)) \\dots$ (simplified form is $E = \\frac{1}{2} kx^2 + \\frac{1}{2} m(v^2)$). The conservation principle allows us to relate energy at any point to the maximum potential or kinetic energy, which is extremely useful for solving problems without explicitly finding $x(t)$."
+        ],
+        "bullets": [
+          "Total Energy: $E = K + U = \\text{Constant}$",
+          "Maximum Potential Energy: $U_{max} = \\frac{1}{2} kA^2$",
+          "Maximum Kinetic Energy: $K_{max} = \\frac{1}{2} m\\omega^2 A^2$"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Angular Frequency (Mass-Spring)",
+        "formula": "$\\omega = \\sqrt{k/m}$",
+        "variablesAndUnits": "$ \\omega $ in rad/s, $ k $ in N/m, $ m $ in kg",
+        "trapOrCondition": "Mistake: Confusing $\\omega$ with frequency $f$. $f = \\omega / (2\\pi)$."
+      },
+      {
+        "name": "Period of Simple Pendulum",
+        "formula": "$T = 2\\pi \\sqrt{L/g}$",
+        "variablesAndUnits": "$ T $ in s, $ L $ in m, $ g $ in m/s^2",
+        "trapOrCondition": "Trap: Assuming $T$ depends on amplitude $A$ when $A$ is small."
+      },
+      {
+        "name": "Total Energy in SHM",
+        "formula": "$E = \\frac{1}{2} kA^2$",
+        "variablesAndUnits": "$ E $ in J, $ k $ in N/m, $ A $ in m",
+        "trapOrCondition": "Ensure $k$ is the effective spring constant for the system."
+      },
+      {
+        "name": "SHM Displacement Equation",
+        "formula": "$x(t) = A \\cos(\\omega t + \\phi)$",
+        "variablesAndUnits": "$ x $ in m, $ t $ in s, $ A $ in m, $ \\omega $ in rad/s, $ \\phi $ in rad",
+        "trapOrCondition": "Phase constant $\\phi$ determines initial conditions ($x(0)$ and $v(0)$)."
+      },
+      {
+        "name": "Torsional Period",
+        "formula": "$T = 2\\pi \\sqrt{I/\\kappa}$",
+        "variablesAndUnits": "$ T $ in s, $ I $ in kg· m^2, $ \\kappa $ in N· m/rad",
+        "trapOrCondition": "Remember $I$ is the moment of inertia about the axis of rotation."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Mass-Spring System Period",
+        "problem": "A block of mass $m = 0.5 \\text{ kg}$ is attached to a spring with spring constant $k = 20 \\text{ N/m}$. Calculate the angular frequency and the period of oscillation.",
+        "solutionSteps": [
+          "Step 1: Identify given values: $m = 0.5 \\text{ kg}$ and $k = 20 \\text{ N/m}$.",
+          "Step 2: Calculate angular frequency using $\\omega = \\sqrt{k/m}$: $\\omega = \\sqrt{20/0.5} = \\sqrt{40} \\text{ rad/s}$.",
+          "Step 3: Calculate the period using $T = 2\\pi/\\omega$: $T = 2\\pi / \\sqrt{40} \\text{ s}$."
+        ],
+        "finalAnswer": "$T = \\frac{2\\pi}{2\\sqrt{10}} = \\frac{\\pi}{\\sqrt{10}} \\text{ s} \\approx 0.993 \\text{ s}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Simple Pendulum Period",
+        "problem": "What is the period of a simple pendulum of length $L = 1.0 \\text{ m}$ if the acceleration due to gravity $g = 9.8 \\text{ m/s}^2$? Assume small angle approximation.",
+        "solutionSteps": [
+          "Step 1: Use the small angle approximation formula: $T = 2\\pi \\sqrt{L/g}$.",
+          "Step 2: Substitute values: $T = 2\\pi \\sqrt{1.0 / 9.8} \\text{ s}$.",
+          "Step 3: Calculate the numerical value."
+        ],
+        "finalAnswer": "$T \\approx 2.006 \\text{ s}$"
+      }
+    ],
+    "rapidRevision": [
+      "SHM requires a restoring force proportional to displacement ($F \\propto -x$).",
+      "Period $T$ for SHM is independent of amplitude $A$ (ideally).",
+      "For a mass-spring system, $\\omega = \\sqrt{k/m}$.",
+      "For a simple pendulum, $T = 2\\pi \\sqrt{L/g}$ (small angle only).",
+      "Total energy in ideal SHM is conserved: $E = \\frac{1}{2} kA^2$.",
+      "Rotational analogue: $m \\rightarrow I$ and $k \\rightarrow \\kappa$."
+    ],
+    "mnemonics": [
+      "S-H-M: Spring-Harmonic-Motion (Focus on the linear force $F=-kx$).",
+      "P-S-P: Pendulum-Small-Period (Period depends on $L$ and $g$, not $m$ or $A$ for small angles)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the small angle approximation ($\\sin\\theta \\approx \\theta$) is valid only for small displacements, not universally.",
+      "The derivation of the SHM differential equation from $F=-kx$ is a core conceptual step tested.",
+      "The relationship between $K_{max}$ and $U_{max}$ ($K_{max} = U_{max}$) must be understood as energy conservation, not just algebraic substitution.",
+      "Torsional oscillation is presented as a direct rotational analogue to the mass-spring system."
+    ],
+    "faqs": [
+      {
+        "question": "Does the period of a simple pendulum change if I swing it higher?",
+        "answer": "For small angles, no. However, for large amplitudes, the period increases slightly because the small-angle approximation breaks down. Always check the amplitude constraint in the problem."
+      },
+      {
+        "question": "What is the difference between angular frequency $\\omega$ and frequency $f$?",
+        "answer": "Frequency $f$ is measured in Hertz (Hz or $s^{-1}$) and represents cycles per second. Angular frequency $\\omega$ is measured in radians per second (rad/s) and is related by $\\omega = 2\\pi f$."
+      },
+      {
+        "question": "Can SHM occur if the restoring force is $F = -ax^3$?",
+        "answer": "No. SHM strictly requires the restoring force to be linearly proportional to the displacement, $F = -kx$. A cubic relationship leads to a different, non-sinusoidal periodic motion."
+      },
+      {
+        "question": "How is the total energy calculated if I only know the maximum displacement $A$?",
+        "answer": "The total mechanical energy $E$ is equal to the maximum potential energy stored at the extreme points, $E = \\frac{1}{2} kA^2$. This value is constant throughout the oscillation."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-11-physics",
+    "id": "c11-physics-14-waves",
+    "slug": "waves",
+    "classGrade": 11,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 14,
+    "title": "Waves",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "JEE Main",
+      "NEET UG"
+    ],
+    "ncertBookCode": "keph2",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 14 PDF (keph2)",
+        "readerHref": "/reader?book=keph2&ch=7&title=Class%2011%20Physics%20%E2%80%94%20Waves",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keph207.pdf"
+      }
+    ],
+    "excerpt": "Master Class 11 Physics Waves: NCERT, CBSE, JEE, NEET study notes covering transverse, longitudinal, wave speed, superposition, and Doppler effect for rapid revision.",
+    "readTime": "11 min",
+    "keyTakeaway": "Waves are disturbances that transfer energy without transferring net matter; wave speed is determined by the medium's properties, not the wave's frequency. Superposition and interference govern how waves combine, leading to constructive and destructive patterns.",
+    "sections": [
+      {
+        "heading": "1. What is a Wave and How Does Energy Transfer?",
+        "paragraphs": [
+          "A wave is a periodic disturbance that propagates through a medium or space, transferring energy from one point to another without causing the net transport of the medium itself. This distinction is crucial: the particles oscillate about an equilibrium position, but the energy propagates forward. For mechanical waves, a material medium (like a string or water) is required, whereas electromagnetic waves (like light) can travel through a vacuum.",
+          "The characteristics of a wave—such as amplitude, wavelength, and frequency—define its nature. Amplitude represents the maximum displacement from the equilibrium, while wavelength ($\\lambda$) is the spatial period (distance between two consecutive crests). Frequency ($f$) is the number of oscillations per unit time, fundamentally linked to the wave's energy content."
+        ],
+        "bullets": [
+          "Energy transfer occurs via oscillation, not mass transport.",
+          "Mechanical waves require a medium; EM waves do not."
+        ],
+        "table": {
+          "caption": "Comparison of Wave Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Transverse Wave",
+              "Oscillations perpendicular to propagation direction",
+              "e.g., String waves, EM waves"
+            ],
+            [
+              "Longitudinal Wave",
+              "Oscillations parallel to propagation direction (compressions/rarefactions)",
+              "e.g., Sound waves in air"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Wave Speed, Frequency, and Wave Equation",
+        "paragraphs": [
+          "The speed ($v$) of any wave is intrinsically related to its frequency ($f$) and wavelength ($\\lambda$) by the fundamental wave equation: $v = f\\lambda$. Importantly, for a given medium, the wave speed is constant, irrespective of the frequency or amplitude of the wave. This constancy is a key concept tested in JEE.",
+          "The relationship between wave speed and medium properties (e.g., tension $T$ and linear mass density $\\mu$ for a string) allows calculation of $v = \\sqrt{T/\\mu}$. This highlights that wave propagation is a medium-dependent phenomenon, not solely a wave-dependent one. Understanding this dependency is vital for solving numerical problems accurately."
+        ],
+        "bullets": [
+          "Wave speed $v$ depends only on medium properties.",
+          "Frequency $f$ remains constant as the wave moves from one medium to another (unless reflection/refraction occurs)."
+        ],
+        "table": {
+          "caption": "Wave Parameter Relationships",
+          "headers": [
+            "Parameter",
+            "Symbol",
+            "SI Unit"
+          ],
+          "rows": [
+            [
+              "Wave Speed",
+              "$v$",
+              "m/s"
+            ],
+            [
+              "Frequency",
+              "$f$",
+              "Hz (s^-1)"
+            ],
+            [
+              "Wavelength",
+              "$\\lambda$",
+              "m"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Superposition and Interference Phenomena",
+        "paragraphs": [
+          "The principle of superposition states that when two or more waves overlap at a point, the resultant displacement at that point is the algebraic sum of the individual displacements. This principle is the foundation for understanding interference. Interference occurs when two or more waves of the same frequency and amplitude overlap.",
+          "Constructive interference happens when crest meets crest (or trough meets trough), resulting in a maximum amplitude ($A_{max} = A_1 + A_2$). Destructive interference occurs when crest meets trough, leading to minimum or zero amplitude ($A_{min} = |A_1 - A_2|$). The phase difference ($\\phi$) dictates the outcome: $\\phi = 2n\\pi$ for constructive, and $\\phi = (2n+1)\\pi$ for destructive, where $n$ is an integer."
+        ],
+        "bullets": [
+          "Superposition is always true; interference is the observable result.",
+          "Path difference $\\Delta x = n\\lambda$ for constructive interference."
+        ],
+        "table": {
+          "caption": "Interference Conditions",
+          "headers": [
+            "Condition",
+            "Phase Difference ($\\phi$)",
+            "Path Difference ($\\Delta x$)"
+          ],
+          "rows": [
+            [
+              "Constructive",
+              "$2n\\pi$",
+              "$n\\lambda$"
+            ],
+            [
+              "Destructive",
+              "$(2n+1)\\pi$",
+              "$(n+1/2)\\lambda$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Doppler Effect: Frequency Shift in Motion",
+        "paragraphs": [
+          "The Doppler effect describes the change in observed frequency when there is relative motion between the source of the wave and the observer. For sound waves, the observed frequency ($f'$) depends on the speeds of the source ($v_s$) and observer ($v_o$) relative to the wave speed in the medium ($v$).",
+          "If the source and observer are moving towards each other, the observed frequency increases (higher pitch); if moving apart, it decreases (lower pitch). The general formula accounts for these relative velocities, providing a quantitative measure of the frequency shift, which is critical for NEET and JEE problems involving moving sirens or trains."
+        ],
+        "bullets": [
+          "Frequency shift is due to relative motion, not medium change.",
+          "Approaching $\\implies f'$ increases; Receding $\\implies f'$ decreases."
+        ],
+        "table": {
+          "caption": "Doppler Effect Formula Summary (Sound)",
+          "headers": [
+            "Scenario",
+            "Observed Frequency ($f'$)",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Source & Observer Approaching",
+              "$\\frac{v+v_o}{v-v_s} f$",
+              "Highest frequency observed"
+            ],
+            [
+              "Source & Observer Receding",
+              "$\\frac{v-v_o}{v+v_s} f$",
+              "Lowest frequency observed"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Wave Speed Equation",
+        "formula": "$v = f\\lambda$",
+        "variablesAndUnits": "$v$: wave speed (m/s); $f$: frequency (Hz); $\\lambda$: wavelength (m)",
+        "trapOrCondition": "Speed depends on medium, not frequency/amplitude."
+      },
+      {
+        "name": "String Wave Speed",
+        "formula": "$v = \\sqrt{T/\\mu}$",
+        "variablesAndUnits": "$T$: tension (N); $\\mu$: linear mass density (kg/m)",
+        "trapOrCondition": "Tension must be in Newtons, not dynes."
+      },
+      {
+        "name": "Constructive Interference Condition",
+        "formula": "$\\Delta x = n\\lambda$",
+        "variablesAndUnits": "$\\Delta x$: path difference (m); $n$: integer (0, 1, 2...); $\\lambda$: wavelength (m)",
+        "trapOrCondition": "Requires phase difference $\\phi = 2n\\pi$."
+      },
+      {
+        "name": "Destructive Interference Condition",
+        "formula": "$\\Delta x = (n+1/2)\\lambda$",
+        "variablesAndUnits": "$\\Delta x$: path difference (m); $n$: integer (0, 1, 2...); $\\lambda$: wavelength (m)",
+        "trapOrCondition": "Requires phase difference $\\phi = (2n+1)\\pi$."
+      },
+      {
+        "name": "Doppler Effect (General)",
+        "formula": "$f' = f \\left( \\frac{v \\pm v_o}{v \\mp v_s} \\right)$",
+        "variablesAndUnits": "$f'$: observed frequency; $f$: source frequency; $v$: wave speed in medium (m/s); $v_o, v_s$: observer/source speeds (m/s)",
+        "trapOrCondition": "Use '+' for approach (numerator/denominator) and '-' for recession."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — String Vibration Speed",
+        "problem": "A wave travels along a string under a tension of $50 \\text{ N}$. If the linear mass density of the string is $0.01 \\text{ kg/m}$, calculate the speed of the wave.",
+        "solutionSteps": [
+          "Identify given values: $T = 50 \\text{ N}$ and $\\mu = 0.01 \\text{ kg/m}$.",
+          "Apply the wave speed formula for a string: $v = \\sqrt{T/\\mu}$.",
+          "Substitute values: $v = \\sqrt{50 / 0.01} = \\sqrt{5000} \\approx 70.71 \\text{ m/s}$."
+        ],
+        "finalAnswer": "The speed of the wave is $70.71 \\text{ m/s}$"
+      },
+      {
+        "title": "Example 2 — Doppler Shift Calculation",
+        "problem": "A siren emits a sound of $500 \\text{ Hz}$. If the speed of sound in air is $340 \\text{ m/s}$, and the siren moves towards a stationary observer at $20 \\text{ m/s}$, what is the observed frequency?",
+        "solutionSteps": [
+          "Identify values: $f = 500 \\text{ Hz}$, $v = 340 \\text{ m/s}$, $v_s = 20 \\text{ m/s}$, $v_o = 0$.",
+          "Use the approaching source formula: $f' = f \\left( \\frac{v}{v-v_s} \\right)$.",
+          "Calculate: $f' = 500 \\left( \\frac{340}{340-20} \\right) = 500 \\left( \\frac{340}{320} \\right) = 531.25 \\text{ Hz}$."
+        ],
+        "finalAnswer": "The observed frequency is $531.25 \\text{ Hz}$"
+      }
+    ],
+    "rapidRevision": [
+      "Wave speed $v$ is independent of frequency $f$ and amplitude $A$.",
+      "Longitudinal waves involve compression and rarefaction; transverse waves involve perpendicular displacement.",
+      "Constructive interference occurs when path difference is an integer multiple of $\\lambda$.",
+      "Doppler effect frequency increases when source approaches observer.",
+      "For a string, $v = \\sqrt{T/\\mu}$ is the governing speed relation.",
+      "Superposition is the principle; interference is the result."
+    ],
+    "mnemonics": [
+      "T-L: Tension determines speed on a String (T/μ).",
+      "A-D: Approaching increases frequency; Receding decreases frequency (Doppler)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that wave propagation is energy transfer, not mass transfer.",
+      "The distinction between mechanical (requires medium) and electromagnetic (no medium needed) waves is clearly defined.",
+      "The relationship $v = f\\lambda$ must hold true regardless of the wave type (sound, water, light).",
+      "The Doppler effect formula must be applied carefully based on whether the source or observer is moving."
+    ],
+    "faqs": [
+      {
+        "question": "Can a wave travel in a vacuum?",
+        "answer": "Only electromagnetic waves, such as light and radio waves, can travel through a vacuum. Mechanical waves, like sound or water waves, require a material medium to propagate."
+      },
+      {
+        "question": "What is the difference between frequency and wave speed?",
+        "answer": "Frequency ($f$) is the number of cycles passing a point per second (Hz), determined by the source. Wave speed ($v$) is how fast the disturbance travels through the medium (m/s), determined by the medium's properties."
+      },
+      {
+        "question": "When does destructive interference occur?",
+        "answer": "Destructive interference occurs when the crest of one wave meets the trough of another, resulting in minimum or zero resultant amplitude. This requires a path difference of $(n+1/2)\\lambda$."
+      },
+      {
+        "question": "Does changing the frequency of a wave change its speed?",
+        "answer": "No, for a wave traveling in a specific medium, its speed is constant and depends only on the physical properties of that medium (e.g., tension, density), not on the frequency or amplitude of the wave itself."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]

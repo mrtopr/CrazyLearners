@@ -1,0 +1,31 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grad18)"/>
+  <circle cx="950" cy="120" r="130" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="250" cy="520" r="110" fill="rgba(255,255,255,0.1)"/>
+  <text x="600" y="140" font-size="56" font-weight="bold" text-anchor="middle" fill="white" font-family="Arial">PYQ Bank</text>
+  <text x="600" y="220" font-size="32" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-family="Arial">20+ Years Past Papers</text>
+  <g text-anchor="middle">
+    <rect x="150" y="300" width="280" height="270" rx="12" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+    <text x="290" y="360" font-size="32" fill="white" font-family="Arial">📝</text>
+    <text x="290" y="420" font-size="18" font-weight="bold" fill="white" font-family="Arial">JEE Mains</text>
+    <text x="290" y="460" font-size="14" fill="rgba(255,255,255,0.8)" font-family="Arial">2004-2025 Papers</text>
+  </g>
+  <g text-anchor="middle">
+    <rect x="550" y="300" width="280" height="270" rx="12" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+    <text x="690" y="360" font-size="32" fill="white" font-family="Arial">🔬</text>
+    <text x="690" y="420" font-size="18" font-weight="bold" fill="white" font-family="Arial">NEET UG</text>
+    <text x="690" y="460" font-size="14" fill="rgba(255,255,255,0.8)" font-family="Arial">2003-2025 Papers</text>
+  </g>
+  <g text-anchor="middle">
+    <rect x="950" y="300" width="280" height="270" rx="12" fill="rgba(255,255,255,0.1)" stroke="white" stroke-width="2"/>
+    <text x="1090" y="360" font-size="32" fill="white" font-family="Arial">⚙️</text>
+    <text x="1090" y="420" font-size="18" font-weight="bold" fill="white" font-family="Arial">With Solutions</text>
+    <text x="1090" y="460" font-size="14" fill="rgba(255,255,255,0.8)" font-family="Arial">Detailed explanations</text>
+  </g>
+</svg>

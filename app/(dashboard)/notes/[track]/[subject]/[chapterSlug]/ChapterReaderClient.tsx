@@ -1,0 +1,374 @@
+'use client';
+
+import { useState } from 'react';
+import Link from 'next/link';
+import {
+  BookOpen,
+  Sigma,
+  Zap,
+  Bookmark,
+  BookmarkCheck,
+  CheckCircle2,
+  Circle,
+  ExternalLink,
+  AlertTriangle,
+  Sparkles,
+  FileText,
+  Lightbulb,
+} from 'lucide-react';
+import { ChapterNoteEntry } from '@/lib/chapter-notes';
+import { useStudyStore } from '@/lib/study-store';
+import { MathText } from '@/app/components/MathText';
+
+type FocusView = 'all' | 'notes' | 'formulas' | 'revision';
+
+export default function ChapterReaderClient({
+  note,
+  currentHref,
+}: {
+  note: ChapterNoteEntry;
+  currentHref: string;
+}) {
+  const [focusView, setFocusView] = useState<FocusView>('all');
+  const { bookmarks, toggleBookmark, completedChapters, toggleChapter } = useStudyStore();
+
+  const isSaved = bookmarks.some((b) => b.id === note.id);
+  const isCompleted = completedChapters.includes(note.id);
+
+  const showNotes = focusView === 'all' || focusView === 'notes';
+  const showFormulas = focusView === 'all' || focusView === 'formulas';
+  const showRevision = focusView === 'all' || focusView === 'revision';
+
+  return (
+    <div className="space-y-8">
+      {/* Study Controls & Section Switcher */}
+      <div className="surface-card p-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+        <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Chapter study sections">
+          {[
+            { id: 'all', label: 'Complete Chapter (All-in-One)', icon: BookOpen },
+            { id: 'notes', label: 'Detailed Notes', icon: BookOpen },
+            { id: 'formulas', label: `Important Formulas (${note.formulas.length})`, icon: Sigma },
+            { id: 'revision', label: 'Rapid Revision (5-Min)', icon: Zap },
+          ].map(({ id, label, icon: Icon }) => {
+            const active = focusView === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => setFocusView(id as FocusView)}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-semibold border transition-colors cursor-pointer"
+                style={{
+                  backgroundColor: active ? 'var(--brand)' : 'var(--surface-inset)',
+                  borderColor: active ? 'var(--brand)' : 'var(--border-1)',
+                  color: active ? '#FFFFFF' : 'var(--text-2)',
+                }}
+              >
+                <Icon className="w-3.5 h-3.5" />
+                {label}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() =>
+              toggleBookmark({
+                id: note.id,
+                title: `Cl ${note.classGrade} ${note.subject}: ${note.title}`,
+                type: 'NCERT',
+                href: currentHref,
+                subject: note.subject,
+              })
+            }
+            className="btn btn-secondary text-xs py-2 px-3"
+          >
+            {isSaved ? <BookmarkCheck className="w-3.5 h-3.5" style={{ color: 'var(--brand)' }} /> : <Bookmark className="w-3.5 h-3.5" />}
+            {isSaved ? 'Saved' : 'Bookmark'}
+          </button>
+
+          <button
+            type="button"
+            onClick={() => toggleChapter(note.id)}
+            className="btn btn-secondary text-xs py-2 px-3"
+            style={{
+              borderColor: isCompleted ? 'var(--sage)' : undefined,
+              backgroundColor: isCompleted ? 'var(--sage-soft)' : undefined,
+              color: isCompleted ? 'var(--sage)' : undefined,
+            }}
+          >
+            {isCompleted ? <CheckCircle2 className="w-3.5 h-3.5" /> : <Circle className="w-3.5 h-3.5" />}
+            {isCompleted ? 'Completed' : 'Mark Done'}
+          </button>
+        </div>
+      </div>
+
+      {/* PILLAR 1: COMPLETE DETAILED READABLE TEXT NOTES */}
+      {showNotes && (
+        <section id="detailed-notes" className="space-y-6">
+          <div className="prose-editorial max-w-none">
+            {note.sections.map((section, idx) => (
+              <section key={idx} id={`section-${idx}`} className="mb-8">
+                <h2>{section.heading}</h2>
+                {section.paragraphs.map((p, pIdx) => (
+                  <p key={pIdx}>
+                    <MathText text={p} />
+                  </p>
+                ))}
+                {section.bullets && section.bullets.length > 0 && (
+                  <ul>
+                    {section.bullets.map((b, bIdx) => (
+                      <li key={bIdx}>
+                        <MathText text={b} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {section.callout && (
+                  <blockquote>
+                    <MathText text={section.callout} />
+                  </blockquote>
+                )}
+                {section.table && (
+                  <div className="surface-card overflow-x-auto my-5">
+                    <table>
+                      {section.table.caption && <caption>{section.table.caption}</caption>}
+                      <thead>
+                        <tr>
+                          {section.table.headers.map((header) => (
+                            <th key={header} scope="col">
+                              {header}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row, rIdx) => (
+                          <tr key={rIdx}>
+                            {row.map((cell, cIdx) => (
+                              <td key={cIdx}>
+                                <MathText text={cell} />
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </section>
+            ))}
+          </div>
+
+          {/* Solved Examples */}
+          {note.solvedExamples && note.solvedExamples.length > 0 && (
+            <div className="space-y-4 pt-4 border-t" style={{ borderColor: 'var(--border-1)' }}>
+              <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+                <Lightbulb className="w-5 h-5" style={{ color: 'var(--amber)' }} />
+                Worked Illustrative Examples
+              </h2>
+              <div className="space-y-4">
+                {note.solvedExamples.map((ex, eIdx) => (
+                  <article key={eIdx} className="surface-card p-5 space-y-3">
+                    <h3 className="text-sm sm:text-base font-bold" style={{ color: 'var(--text-1)' }}>
+                      {ex.title}
+                    </h3>
+                    <p className="text-sm leading-relaxed surface-inset p-3.5 rounded-lg" style={{ color: 'var(--text-1)' }}>
+                      <MathText text={ex.problem} />
+                    </p>
+                    <ol className="space-y-1.5 text-sm pl-4 list-decimal" style={{ color: 'var(--text-2)' }}>
+                      {ex.solutionSteps.map((step, sIdx) => (
+                        <li key={sIdx} className="leading-relaxed">
+                          <MathText text={step} />
+                        </li>
+                      ))}
+                    </ol>
+                    <div className="pt-2 border-t text-xs font-bold" style={{ borderColor: 'var(--border-1)', color: 'var(--sage)' }}>
+                      Answer: <MathText text={ex.finalAnswer} />
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* PILLAR 2: IMPORTANT FORMULAS & EQUATIONS SHEET */}
+      {showFormulas && (
+        <section id="formula-sheet" className="pt-6 border-t space-y-4" style={{ borderColor: 'var(--border-1)' }}>
+          <div className="flex items-center justify-between gap-2">
+            <div>
+              <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+                <Sigma className="w-5 h-5" style={{ color: 'var(--accent)' }} />
+                Important Formulas, Equations &amp; Exam Traps
+              </h2>
+              <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+                Readable mathematical reference with SI units and validity limits for {note.title}.
+              </p>
+            </div>
+          </div>
+
+          <div className="surface-card overflow-x-auto">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr style={{ backgroundColor: 'var(--surface-inset)', borderBottom: '1px solid var(--border-1)' }}>
+                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Law / Quantity</th>
+                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Formula / Expression</th>
+                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Variables &amp; Units</th>
+                  <th className="py-3 px-4 font-bold text-xs uppercase tracking-wider" style={{ color: 'var(--text-1)' }}>Condition / Trap</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
+                {note.formulas.map((item, fIdx) => (
+                  <tr key={fIdx}>
+                    <td className="py-3.5 px-4 font-semibold align-top" style={{ color: 'var(--text-1)' }}>
+                      {item.name}
+                    </td>
+                    <td className="py-3.5 px-4 align-top font-medium" style={{ color: 'var(--brand)' }}>
+                      <MathText text={item.formula} />
+                    </td>
+                    <td className="py-3.5 px-4 text-xs leading-relaxed align-top" style={{ color: 'var(--text-2)' }}>
+                      <MathText text={item.variablesAndUnits} />
+                    </td>
+                    <td className="py-3.5 px-4 text-xs leading-relaxed align-top" style={{ color: 'var(--text-3)' }}>
+                      <MathText text={item.trapOrCondition} />
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {/* PILLAR 3: RAPID REVISION SHEET (5-MIN SUMMARY) */}
+      {showRevision && (
+        <section id="rapid-revision" className="pt-6 border-t space-y-5" style={{ borderColor: 'var(--border-1)' }}>
+          <div>
+            <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+              <Zap className="w-5 h-5" style={{ color: 'var(--sage)' }} />
+              5-Minute Rapid Revision Notes
+            </h2>
+            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+              Quick active-recall checklist before school tests, boards, or JEE/NEET mock sessions.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div className="surface-card p-5 space-y-3">
+              <h3 className="text-sm font-bold flex items-center gap-1.5" style={{ color: 'var(--brand)' }}>
+                <Sparkles className="w-4 h-4" />
+                One-Glance Revision Bullets
+              </h3>
+              <ul className="space-y-2 text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                {note.rapidRevision.map((pt, idx) => (
+                  <li key={idx} className="flex items-start gap-2">
+                    <span className="font-mono-tabular text-xs font-bold mt-0.5" style={{ color: 'var(--brand)' }}>
+                      {String(idx + 1).padStart(2, '0')}.
+                    </span>
+                    <span><MathText text={pt} /></span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="space-y-4">
+              {note.ncertHighlights && note.ncertHighlights.length > 0 && (
+                <div
+                  className="surface-card p-5 space-y-2.5"
+                  style={{ backgroundColor: 'var(--amber-soft)', borderColor: 'rgba(217, 119, 6, 0.25)' }}
+                >
+                  <h3 className="text-sm font-bold flex items-center gap-1.5" style={{ color: 'var(--amber)' }}>
+                    <AlertTriangle className="w-4 h-4" />
+                    NCERT Key Lines &amp; Exam Traps
+                  </h3>
+                  <ul className="space-y-1.5 text-xs sm:text-sm leading-relaxed" style={{ color: 'var(--text-1)' }}>
+                    {note.ncertHighlights.map((hl, idx) => (
+                      <li key={idx}>• <MathText text={hl} /></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {note.mnemonics && note.mnemonics.length > 0 && (
+                <div className="surface-inset p-5 space-y-2">
+                  <h3 className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+                    Memory Hooks &amp; Shortcuts
+                  </h3>
+                  <ul className="space-y-1.5 text-xs sm:text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                    {note.mnemonics.map((m, idx) => (
+                      <li key={idx}>→ <MathText text={m} /></li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* FAQs (Visible Q&A paired with FAQPage Schema) */}
+      {note.faqs && note.faqs.length > 0 && (
+        <section className="surface-card p-6 space-y-4">
+          <h2 className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>
+            Frequently Asked Questions — {note.title}
+          </h2>
+          <div className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
+            {note.faqs.map((faq, idx) => (
+              <div key={idx} className="py-3.5 first:pt-0 last:pb-0 space-y-1.5">
+                <h3 className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+                  <MathText text={faq.question} />
+                </h3>
+                <p className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                  <MathText text={faq.answer} />
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* SECONDARY OPTIONAL REFERENCE PDFs */}
+      {note.additionalPdfs && note.additionalPdfs.length > 0 && (
+        <section className="surface-inset p-5 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="text-sm font-bold flex items-center gap-1.5" style={{ color: 'var(--text-1)' }}>
+                <FileText className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
+                Additional Official PDF References (Optional)
+              </h2>
+              <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+                Need the original government textbook layout alongside these readable web notes? Open the optional PDF viewer below.
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-wrap gap-2.5">
+            {note.additionalPdfs.map((pdf) => (
+              <div key={pdf.label} className="flex flex-wrap items-center gap-2">
+                <Link href={pdf.readerHref} className="btn btn-secondary text-xs py-1.5 px-3">
+                  <FileText className="w-3.5 h-3.5" style={{ color: 'var(--brand)' }} />
+                  {pdf.label}
+                </Link>
+                {pdf.externalUrl && (
+                  <a
+                    href={pdf.externalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-xs font-semibold inline-flex items-center gap-1 hover:underline"
+                    style={{ color: 'var(--text-3)' }}
+                  >
+                    Direct Source <ExternalLink className="w-3 h-3" />
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}

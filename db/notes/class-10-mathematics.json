@@ -1,0 +1,3429 @@
+[
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-1-real-numbers",
+    "slug": "real-numbers",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 1,
+    "title": "Real Numbers",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=1&title=Class%2010%20Mathematics%20%E2%80%94%20Real%20Numbers",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh101.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Maths Real Numbers: Understand HCF, LCM, Prime Factorization, and Irrational Numbers for CBSE & JEE prep. Essential formulas included.",
+    "readTime": "11 min",
+    "keyTakeaway": "The fundamental theorem of arithmetic states every composite number can be uniquely factored into primes, which is crucial for finding HCF and LCM. Rational numbers can always be expressed as a fraction $p/q$ where $q \\neq 0$, while irrational numbers cannot.",
+    "sections": [
+      {
+        "heading": "1. What are Rational and Irrational Numbers?",
+        "paragraphs": [
+          "A rational number is any number that can be written in the form $p/q$, where $p$ and $q$ are integers and $q$ is not zero. Examples include $2/3$, $-5$, and $0.75$ (which is $3/4$). The decimal expansion of a rational number either terminates (like $0.5$) or repeats in a predictable pattern (like $0.333...$). Understanding this definition is the bedrock of the chapter.",
+          "Conversely, an irrational number is a real number that cannot be expressed as a simple fraction $p/q$. Their decimal expansions are non-terminating and non-repeating. Famous examples include $\\sqrt{2}$, $\\pi$, and $e$. Proving a number like $\\sqrt{2}$ is irrational typically involves proof by contradiction, assuming it is rational and deriving a logical impossibility."
+        ],
+        "bullets": [
+          "Rational numbers have terminating or repeating decimals.",
+          "Irrational numbers have non-terminating and non-repeating decimals."
+        ],
+        "table": {
+          "caption": "Comparison of Number Types",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Rational",
+              "Can be written as $p/q$ (q ≠ 0)",
+              "Includes all integers and terminating decimals"
+            ],
+            [
+              "Irrational",
+              "Cannot be written as $p/q$",
+              "Examples: $\\sqrt{3}$, $\\pi$; non-repeating/non-terminating"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Fundamental Theorem of Arithmetic and its Application",
+        "paragraphs": [
+          "The Fundamental Theorem of Arithmetic asserts that every composite number greater than 1 can be represented as a unique product of prime numbers, irrespective of the order of the factors. This unique prime factorization is the primary tool used in this chapter to determine the Highest Common Factor (HCF) and the Least Common Multiple (LCM) of two or more integers. If $N = p_1^{a_1} p_2^{a_2} \\cdots p_k^{a_k}$, this factorization is unique.",
+          "To find the HCF, we take the product of the lowest powers of the common prime factors. To find the LCM, we take the product of the highest powers of all prime factors present in the numbers. This relationship is vital: for any two positive integers $a$ and $b$, $a \\times b = \\text{HCF}(a, b) \\times \\text{LCM}(a, b)$."
+        ],
+        "bullets": [
+          "Prime factorization is the basis for HCF and LCM calculation.",
+          "The product of two numbers equals the product of their HCF and LCM."
+        ],
+        "table": {
+          "caption": "HCF and LCM Determination",
+          "headers": [
+            "Operation",
+            "Method using Prime Factors",
+            "Example Logic"
+          ],
+          "rows": [
+            [
+              "HCF",
+              "Product of lowest powers of common primes",
+              "e.g., HCF(12, 18) = $2^1 \\cdot 3^1$"
+            ],
+            [
+              "LCM",
+              "Product of highest powers of all primes involved",
+              "e.g., LCM(12, 18) = $2^1 \\cdot 3^2$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Proving Irrationality using Contradiction",
+        "paragraphs": [
+          "When asked to prove that a number like $\\sqrt{2}$ or $2 + \\sqrt{3}$ is irrational, the standard technique is proof by contradiction. We initially assume the number is rational, meaning it can be written as $p/q$ in its simplest form (where $p$ and $q$ are coprime). We then manipulate this assumption algebraically until we reach a conclusion that contradicts the initial premise (e.g., that $p$ and $q$ must share a common factor, violating the simplest form assumption). This contradiction forces us to reject the initial assumption, proving the number must be irrational.",
+          "This method requires rigorous algebraic manipulation and careful handling of square roots and perfect squares. Remember that if $a$ is rational and $b$ is irrational, then $a+b$ and $ab$ are always irrational, which is a useful property for quick checks in higher-level problems."
+        ],
+        "bullets": [
+          "Assume the number is rational ($p/q$ in lowest terms).",
+          "Derive a contradiction from this assumption.",
+          "Conclusion: The original number must be irrational."
+        ]
+      },
+      {
+        "heading": "4. Rationalization of Denominators",
+        "paragraphs": [
+          "Rationalizing the denominator means transforming an expression containing an irrational number in the denominator into an equivalent expression where the denominator is a rational number. This is achieved by multiplying the numerator and the denominator by the conjugate of the denominator. For a binomial denominator like $a + \\sqrt{b}$, its conjugate is $a - \\sqrt{b}$. The product $(a + \\sqrt{b})(a - \\sqrt{b})$ simplifies using the difference of squares formula to $a^2 - b$, which is always rational.",
+          "This technique is essential for simplifying expressions and is frequently tested. For example, rationalizing $\\frac{1}{2 + \\sqrt{3}}$ requires multiplying by $\\frac{2 - \\sqrt{3}}{2 - \\sqrt{3}}$, yielding $\\frac{2 - \\sqrt{3}}{4 - 3} = 2 - \\sqrt{3}$. Always ensure the multiplication is done correctly to maintain the value of the original expression."
+        ],
+        "bullets": [
+          "Use the conjugate for binomial denominators (e.g., $a \\pm \\sqrt{b}$).",
+          "The result of multiplying by the conjugate is always rational ($a^2 - b$).",
+          "Multiplying by $\\frac{\\text{conjugate}}{\\text{conjugate}}$ maintains the original value."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Product of Two Numbers",
+        "formula": "$a \\cdot b = \\text{HCF}(a, b) \\cdot \\text{LCM}(a, b)$",
+        "variablesAndUnits": "$a, b$: Positive integers (dimensionless)",
+        "trapOrCondition": "This relationship only holds for positive integers; it does not apply to general real numbers."
+      },
+      {
+        "name": "Prime Factorization Form",
+        "formula": "$N = p_1^{a_1} p_2^{a_2} \\cdots p_k^{a_k}$",
+        "variablesAndUnits": "$N$: Composite integer; $p_i$: Prime numbers; $a_i$: Positive integer exponents (dimensionless)",
+        "trapOrCondition": "The factorization must be unique; order does not matter."
+      },
+      {
+        "name": "HCF using Prime Factors",
+        "formula": "$\\text{HCF} = p_1^{\\min(a_1, b_1)} p_2^{\\min(a_2, b_2)} \\cdots$",
+        "variablesAndUnits": "$p_i$: Common prime factors; $\\min$: Minimum exponent (dimensionless)",
+        "trapOrCondition": "Only common prime factors are included in the HCF calculation."
+      },
+      {
+        "name": "LCM using Prime Factors",
+        "formula": "$\\text{LCM} = p_1^{\\max(a_1, b_1)} p_2^{\\max(a_2, b_2)} \\cdots$",
+        "variablesAndUnits": "$p_i$: All prime factors involved; $\\max$: Maximum exponent (dimensionless)",
+        "trapOrCondition": "All prime factors from both numbers must be included in the LCM."
+      },
+      {
+        "name": "Rationalization Identity",
+        "formula": "$\\frac{1}{a + \\sqrt{b}} = \\frac{a - \\sqrt{b}}{a^2 - b}$",
+        "variablesAndUnits": "$a, b$: Real numbers (dimensionless)",
+        "trapOrCondition": "The denominator $a^2 - b$ must be non-zero for the expression to be defined."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding HCF and LCM",
+        "problem": "Find the HCF and LCM of 12 and 18 using the prime factorization method.",
+        "solutionSteps": [
+          "Step 1: Prime factorize 12: $12 = 2^2 \\cdot 3^1$.",
+          "Step 2: Prime factorize 18: $18 = 2^1 \\cdot 3^2$.",
+          "Step 3: HCF = lowest powers of common primes: $2^1 \\cdot 3^1 = 6$.",
+          "Step 4: LCM = highest powers of all primes: $2^2 \\cdot 3^2 = 36$."
+        ],
+        "finalAnswer": "HCF(12, 18) = 6; LCM(12, 18) = 36"
+      },
+      {
+        "title": "Illustrative Example 2 — Rationalizing a Denominator",
+        "problem": "Simplify the expression $\\frac{1}{3 - \\sqrt{5}}$ by rationalizing the denominator.",
+        "solutionSteps": [
+          "Step 1: Multiply numerator and denominator by the conjugate $(3 + \\sqrt{5})$.",
+          "Step 2: $\\frac{1}{3 - \\sqrt{5}} \\times \\frac{3 + \\sqrt{5}}{3 + \\sqrt{5}}$.",
+          "Step 3: Denominator becomes $3^2 - (\\sqrt{5})^2 = 9 - 5 = 4$.",
+          "Step 4: The simplified expression is $\\frac{3 + \\sqrt{5}}{4}$."
+        ],
+        "finalAnswer": "$\\frac{3 + \\sqrt{5}}{4}$"
+      }
+    ],
+    "rapidRevision": [
+      "HCF is the largest divisor; LCM is the smallest common multiple.",
+      "Irrational numbers never terminate or repeat in their decimal form.",
+      "The relationship $a \\cdot b = \\text{HCF} \\cdot \\text{LCM}$ is a critical check.",
+      "Proof of irrationality relies on contradiction, assuming $p/q$ in lowest terms.",
+      "Rationalization uses the conjugate to eliminate square roots from the denominator.",
+      "All integers are rational numbers (e.g., $5 = 5/1$).",
+      "The Fundamental Theorem guarantees the uniqueness of prime factorization."
+    ],
+    "mnemonics": [
+      "HCF: H is for Highest (largest common factor).",
+      "LCM: L is for Least (smallest common multiple)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the division algorithm ($a = bq + r$) is used to establish the Euclidean Algorithm for finding HCF.",
+      "The proof that $\\sqrt{2}$ is irrational is a standard, detailed exercise in the textbook.",
+      "The distinction between terminating (rational) and non-terminating non-repeating (irrational) decimals is key.",
+      "The relationship $a \\cdot b = \\text{HCF} \\cdot \\text{LCM}$ is often tested with specific number pairs."
+    ],
+    "faqs": [
+      {
+        "question": "Can zero be a rational number?",
+        "answer": "Yes, zero is rational because it can be written as $0/1$ (or $0/q$ for any non-zero integer $q$). It is an integer, and all integers are rational."
+      },
+      {
+        "question": "What is the difference between HCF and GCD?",
+        "answer": "In the context of Class 10 NCERT, HCF stands for Highest Common Factor, which is synonymous with the Greatest Common Divisor (GCD). They refer to the same concept."
+      },
+      {
+        "question": "Why must $q$ not be zero when writing $p/q$?",
+        "answer": "Division by zero is mathematically undefined. If $q=0$, the expression $p/q$ has no defined numerical value, hence $q$ must be a non-zero integer."
+      },
+      {
+        "question": "When should I use the Euclidean Algorithm?",
+        "answer": "Use the Euclidean Algorithm when the numbers are large, as it is computationally faster and more systematic than prime factorization for finding HCF."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-2-polynomials",
+    "slug": "polynomials",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 2,
+    "title": "Polynomials",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=2&title=Class%2010%20Mathematics%20%E2%80%94%20Polynomials",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh102.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Polynomials: NCERT concepts, key formulas, identities, and CBSE/JEE preparation notes for rapid revision and exam success.",
+    "readTime": "11 min",
+    "keyTakeaway": "A polynomial of degree $n$ has exactly $n$ roots (counting multiplicity) in the complex number system. The relationship between the coefficients and the roots (Vieta's formulas) is crucial for solving problems efficiently.",
+    "sections": [
+      {
+        "heading": "1. What is a Polynomial and its Degree?",
+        "paragraphs": [
+          "A polynomial in one variable, say $x$, is an expression of the form $p(x) = a_n x^n + a_{n-1} x^{n-1} + \\dots + a_1 x + a_0$, where $a_n, a_{n-1}, \\dots, a_0$ are real numbers (coefficients) and $n$ is a non-negative integer. The highest power of the variable, $n$, is called the degree of the polynomial. For instance, $3x^2 - 5x + 1$ is a quadratic polynomial (degree 2), while $7$ is a constant polynomial (degree 0).",
+          "Understanding the degree is fundamental because it dictates the maximum number of roots the polynomial can possess. Linear polynomials (degree 1) have exactly one root, quadratic polynomials (degree 2) have at most two roots, and so on. This concept forms the basis for factorization and root finding in Class 10 mathematics."
+        ],
+        "bullets": [
+          "Constant polynomial (e.g., 5) has degree 0.",
+          "The coefficient of the highest power term ($a_n$) must be non-zero."
+        ],
+        "table": {
+          "caption": "Classification of Polynomials by Degree",
+          "headers": [
+            "Degree",
+            "Name",
+            "Example",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "0",
+              "Constant",
+              "5",
+              "No variable, always a real number."
+            ],
+            [
+              "1",
+              "Linear",
+              "2x+3",
+              "Always has exactly one real root."
+            ],
+            [
+              "2",
+              "Quadratic",
+              "x^2-4",
+              "Can have 0, 1, or 2 real roots."
+            ],
+            [
+              "3",
+              "Cubic",
+              "x^3-1",
+              "Always has at least one real root."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Relationship Between Roots and Coefficients (Vieta's Formulas)",
+        "paragraphs": [
+          "For a quadratic polynomial $ax^2 + bx + c = 0$ with roots $\\alpha$ and $\\beta$, the sum of the roots is given by $\\alpha + \\beta = -\\frac{b}{a}$, and the product of the roots is $\\alpha\\beta = \\frac{c}{a}$. These relationships allow us to construct a polynomial if the roots are known, or find unknown coefficients if the roots are given. This is a direct application of the factor theorem.",
+          "For a cubic polynomial $ax^3 + bx^2 + cx + d = 0$ with roots $\\alpha, \\beta, \\gamma$, the relationships extend: $\\alpha + \\beta + \\gamma = -\\frac{b}{a}$, $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = \\frac{c}{a}$, and $\\alpha\\beta\\gamma = -\\frac{d}{a}$. Mastering these formulas is essential for high-scoring answers in CBSE exams."
+        ],
+        "bullets": [
+          "For a monic polynomial (where $a=1$), the sum of roots is the negative of the coefficient of $x^{n-1}$.",
+          "The sign alternates: Sum is negative, sum of products of two is positive, sum of products of three is negative, etc."
+        ],
+        "table": {
+          "caption": "Vieta's Formulas Summary for Quadratic $ax^2+bx+c$",
+          "headers": [
+            "Relation",
+            "Formula",
+            "Sign Check"
+          ],
+          "rows": [
+            [
+              "Sum of Roots",
+              "-b/a",
+              "Negative"
+            ],
+            [
+              "Product of Roots",
+              "c/a",
+              "Positive"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Factor Theorem and Remainder Theorem",
+        "paragraphs": [
+          "The Remainder Theorem states that when a polynomial $p(x)$ is divided by a linear polynomial $(x-a)$, the remainder is $p(a)$. This provides a quick way to find remainders without performing long division. The Factor Theorem is a special case of this: if $p(a) = 0$, then $(x-a)$ is a factor of $p(x)$, meaning the remainder is zero. This theorem is the primary tool for polynomial factorization in Class 10.",
+          "These theorems are not just theoretical; they are practical tools for checking divisibility and finding unknown constants within polynomial expressions. For example, if we know $p(2)=0$, we immediately know that $(x-2)$ must divide $p(x)$ evenly, simplifying the factorization process significantly."
+        ],
+        "bullets": [
+          "Remainder when $p(x)$ is divided by $(x-a)$ is $p(a)$.",
+          "If $p(a)=0$, then $(x-a)$ is a factor."
+        ],
+        "table": {
+          "caption": "Theorem Application Comparison",
+          "headers": [
+            "Theorem",
+            "Condition",
+            "Implication",
+            "Use Case"
+          ],
+          "rows": [
+            [
+              "Remainder",
+              "Division by $(x-a)$",
+              "Remainder is $p(a)$",
+              "Finding remainder quickly."
+            ],
+            [
+              "Factor",
+              "$p(a)=0$",
+              "$(x-a)$ is a factor",
+              "Factorization and root finding."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. How to Find Quadratic Polynomial Given Roots?",
+        "paragraphs": [
+          "If the roots of a quadratic polynomial are $\\alpha$ and $\\beta$, the polynomial can be directly constructed using the relationship: $p(x) = k[x^2 - (\\alpha + \\beta)x + \\alpha\\beta]$, where $k$ is any non-zero constant. In most NCERT problems, $k=1$ is assumed unless specified otherwise. This method bypasses the need to solve for $x$ using the quadratic formula first, making the process much faster.",
+          "Conversely, if the polynomial $ax^2 + bx + c$ is given, the roots are found by solving $ax^2 + bx + c = 0$. The sum of roots is $-b/a$ and the product is $c/a$. This dual approach ensures conceptual clarity: roots define the polynomial, and the polynomial defines the roots."
+        ],
+        "bullets": [
+          "Construction form: $x^2 - (\\text{Sum of Roots})x + (\\text{Product of Roots})$.",
+          "Always check the leading coefficient $a$ if the problem requires a specific form."
+        ],
+        "table": {
+          "caption": "Construction vs. Extraction",
+          "headers": [
+            "Given",
+            "Method",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Roots $\\alpha, \\beta$",
+              "Use $x^2 - (\\alpha+\\beta)x + \\alpha\\beta$",
+              "Polynomial $p(x)$"
+            ],
+            [
+              "Polynomial $ax^2+bx+c$",
+              "Use $\\text{Sum}=-b/a, \\text{Product}=c/a$",
+              "Roots $\\alpha, \\beta$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Sum of Roots (Quadratic)",
+        "formula": "$-\\frac{b}{a}$",
+        "variablesAndUnits": "a, b: Coefficients of $ax^2+bx+c$. Unitless.",
+        "trapOrCondition": "Remember the negative sign; it is a common sign error in exams."
+      },
+      {
+        "name": "Product of Roots (Quadratic)",
+        "formula": "$\\frac{c}{a}$",
+        "variablesAndUnits": "a, c: Coefficients of $ax^2+bx+c$. Unitless.",
+        "trapOrCondition": "Ensure the sign of $c$ is correctly incorporated into the product."
+      },
+      {
+        "name": "Cubic Sum of Roots",
+        "formula": "$-\\frac{b}{a}$",
+        "variablesAndUnits": "a, b: Coefficients of $ax^3+bx^2+cx+d$. Unitless.",
+        "trapOrCondition": "The pattern of alternating signs continues for higher degrees."
+      },
+      {
+        "name": "Cubic Product of Roots",
+        "formula": "$-\\frac{d}{a}$",
+        "variablesAndUnits": "a, d: Coefficients of $ax^3+bx^2+cx+d$. Unitless.",
+        "trapOrCondition": "The sign for the constant term product is negative."
+      },
+      {
+        "name": "Factor Theorem Condition",
+        "formula": "$p(a) = 0$",
+        "variablesAndUnits": "p(x): Polynomial; a: Potential root. Unitless.",
+        "trapOrCondition": "This condition is necessary and sufficient for $(x-a)$ to be a factor."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Polynomial from Roots",
+        "problem": "If one root of the quadratic polynomial $p(x) = x^2 - 5x + k$ is 2, find the value of $k$ and the polynomial.",
+        "solutionSteps": [
+          "Since 2 is a root, $p(2) = 0$. Substitute $x=2$ into the polynomial: $(2)^2 - 5(2) + k = 0$.",
+          "Simplify the equation: $4 - 10 + k = 0$, which gives $-6 + k = 0$.",
+          "Therefore, $k = 6$. The polynomial is $p(x) = x^2 - 5x + 6$."
+        ],
+        "finalAnswer": "The value of $k$ is 6, and the polynomial is $x^2 - 5x + 6$."
+      },
+      {
+        "title": "Illustrative Example 2 — Finding Roots from Polynomial",
+        "problem": "Find the quadratic polynomial whose sum of zeroes is -3 and product of zeroes is 2.",
+        "solutionSteps": [
+          "Use the construction form: $p(x) = x^2 - (\\text{Sum of Roots})x + (\\text{Product of Roots})$.",
+          "Substitute the given values: $p(x) = x^2 - (-3)x + 2$.",
+          "Simplify to get the final polynomial: $p(x) = x^2 + 3x + 2$."
+        ],
+        "finalAnswer": "The required quadratic polynomial is $x^2 + 3x + 2$."
+      }
+    ],
+    "rapidRevision": [
+      "Degree dictates the maximum number of roots.",
+      "Vieta's formulas link coefficients directly to sums/products of roots.",
+      "Remainder Theorem: Remainder upon division by $(x-a)$ is $p(a)$.",
+      "Factor Theorem: If $p(a)=0$, then $(x-a)$ is a factor.",
+      "Quadratic construction: $x^2 - (\\text{Sum})x + (\\text{Product})$.",
+      "All coefficients in standard form $a_n x^n + \\dots + a_0$ must be real numbers."
+    ],
+    "mnemonics": [
+      "S-P Rule: Sum is negative of $x^{n-1}$ coeff; Product sign alternates starting positive for $n$ even.",
+      "R-F Link: Remainder Theorem leads to Factor Theorem when remainder is zero."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the relationship between roots and coefficients holds true for both real and complex roots.",
+      "The constant polynomial (degree 0) is a valid polynomial, though it has no roots in the traditional sense.",
+      "When constructing a polynomial, the leading coefficient $k$ can be any non-zero real number, but $k=1$ is standard.",
+      "The Factor Theorem is the primary method taught for testing linear factors, not the quadratic formula."
+    ],
+    "faqs": [
+      {
+        "question": "Can a polynomial have more roots than its degree?",
+        "answer": "No, a polynomial of degree $n$ can have at most $n$ roots in the complex number system, counting multiplicity. This is a fundamental theorem of algebra."
+      },
+      {
+        "question": "What is the difference between Remainder and Factor Theorem?",
+        "answer": "The Remainder Theorem calculates the remainder $p(a)$ upon division by $(x-a)$. The Factor Theorem is a specific case where the remainder $p(a)$ is zero, implying $(x-a)$ is a factor."
+      },
+      {
+        "question": "If a quadratic has roots 3 and -1, what is the polynomial?",
+        "answer": "Sum $= 2$, Product $=-3$. The polynomial is $x^2 - (2)x + (-3)$, or $x^2 - 2x - 3$."
+      },
+      {
+        "question": "Is $x^2 + \\frac{1}{x}$ a polynomial?",
+        "answer": "No, it is not a polynomial because the variable $x$ appears in the denominator, which is equivalent to a negative exponent ($x^{-1}$), and polynomial exponents must be non-negative integers."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-3-pair-of-linear-equations-in-two-variables",
+    "slug": "pair-of-linear-equations-in-two-variables",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 3,
+    "title": "Pair of Linear Equations in Two Variables",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=3&title=Class%2010%20Mathematics%20%E2%80%94%20Pair%20of%20Linear%20Equations%20in%20Two%20Variables",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh103.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Maths Chapter 3: Pair of Linear Equations in Two Variables. Learn solution methods, consistency, and essential formulas for CBSE & JEE prep.",
+    "readTime": "11 min",
+    "keyTakeaway": "A pair of linear equations can have a unique solution, no solution (inconsistent), or infinitely many solutions (dependent). The nature of the solution is determined by the ratio of the coefficients $a_1/a_2 = b_1/b_2 = c_1/c_2$ or $a_1/a_2 = b_1/b_2 \\neq c_1/c_2$.",
+    "sections": [
+      {
+        "heading": "1. What is a Pair of Linear Equations in Two Variables and its Forms?",
+        "paragraphs": [
+          "A linear equation in two variables, say $x$ and $y$, is an equation that can be written in the standard form $ax + by = c$, where $a, b,$ and $c$ are real numbers and $a$ and $b$ are not both zero. A pair of such equations consists of two distinct linear equations, for example, $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$. The solution to this pair is the set of values $(x, y)$ that simultaneously satisfies both equations, representing the point of intersection of the two lines in the Cartesian plane.",
+          "Geometrically, each linear equation represents a straight line. The possible relationships between these two lines—intersecting at one point, being parallel and never meeting, or being coincident (the same line)—directly correspond to the nature of the solution set for the system of equations. Understanding this geometric interpretation is crucial for conceptual clarity in examinations."
+        ],
+        "bullets": [
+          "Standard form: $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$.",
+          "The solution is the point $(x, y)$ where both lines intersect."
+        ],
+        "table": {
+          "caption": "Consistency of a System of Linear Equations",
+          "headers": [
+            "Condition on Ratios",
+            "Nature of Solution",
+            "Geometric Interpretation"
+          ],
+          "rows": [
+            [
+              "$a_1/a_2 \\neq b_1/b_2$",
+              "Unique Solution",
+              "Intersecting Lines"
+            ],
+            [
+              "$a_1/a_2 = b_1/b_2 \\neq c_1/c_2$",
+              "No Solution (Inconsistent)",
+              "Parallel Lines"
+            ],
+            [
+              "$a_1/a_2 = b_1/b_2 = c_1/c_2$",
+              "Infinitely Many Solutions (Dependent)",
+              "Coincident Lines"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Methods of Solving Linear Equations: Substitution and Elimination",
+        "paragraphs": [
+          "The Substitution Method involves isolating one variable (e.g., $x$ or $y$) from one equation and substituting that expression into the other equation. This reduces the system of two variables to a single linear equation in one variable, which is then easily solved. Subsequently, the value found is substituted back into either original equation to find the second variable. This method is particularly effective when one of the coefficients ($a_1, b_1, a_2,$ or $b_2$) is 1 or -1.",
+          "The Elimination Method aims to make the coefficients of one variable equal in both equations (or additive inverses) so that adding or subtracting the two equations eliminates that variable entirely. For instance, if we multiply the first equation by $k_1$ and the second by $k_2$ such that $k_1a_1 = k_2a_2$, we can eliminate $x$. This method is generally faster and more systematic for complex numerical problems."
+        ],
+        "bullets": [
+          "Substitution: Best when a coefficient is 1.",
+          "Elimination: Best for systematic cancellation of a variable."
+        ],
+        "table": {
+          "caption": "Comparison of Solution Methods",
+          "headers": [
+            "Method",
+            "Primary Action",
+            "Advantage"
+          ],
+          "rows": [
+            [
+              "Substitution",
+              "Isolate and Replace",
+              "Conceptually simple for simple coefficients"
+            ],
+            [
+              "Elimination",
+              "Multiply and Add/Subtract",
+              "Efficient for larger or more complex coefficients"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Cross-Multiplication Method and Determinants (Advanced)",
+        "paragraphs": [
+          "While NCERT primarily focuses on Substitution and Elimination, the Cross-Multiplication method provides a direct formulaic approach derived from Cramer's Rule (a determinant method). For the system $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$, the solution is given by $x = \\frac{c_1b_2 - c_2b_1}{a_1b_2 - a_2b_1}$ and $y = \\frac{a_1c_2 - a_2c_1}{a_1b_2 - a_2b_1}$. The denominator, $D = a_1b_2 - a_2b_1$, is the determinant of the coefficient matrix. If $D=0$, the system is either inconsistent or dependent, aligning with the ratio tests.",
+          "This method reinforces the relationship between the ratios of coefficients and the determinant. A non-zero determinant ($D \\neq 0$) guarantees a unique solution, which is the mathematical underpinning of the first case in the consistency table. Students should master the ratio test first, as it is more direct for classification."
+        ],
+        "bullets": [
+          "The denominator $D = a_1b_2 - a_2b_1$ determines the solution type.",
+          "If $D=0$, check the ratio of constants $c_1/c_2$ to distinguish between no solution and infinite solutions."
+        ],
+        "table": {
+          "caption": "Determinant Check for Solution Type",
+          "headers": [
+            "Determinant D",
+            "Solution Status",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "$D \\neq 0$",
+              "Unique Solution",
+              "Lines intersect at one point"
+            ],
+            [
+              "$D = 0$",
+              "No Unique Solution",
+              "Lines are parallel or coincident"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Real-World Applications: Word Problems",
+        "paragraphs": [
+          "Many problems presented in textbooks, such as those involving age, speed/distance, or mixture, must first be translated from verbal statements into the algebraic form $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$. This translation step is the most critical and error-prone part. For example, if 'the sum of two numbers is 20' and 'their difference is 2', we immediately form $x + y = 20$ and $x - y = 2$.",
+          "Once the equations are correctly formulated, the standard algebraic techniques (Substitution or Elimination) must be applied rigorously. Always check the consistency condition ($a_1/a_2$, etc.) before solving to ensure the problem setup is mathematically sound and yields a meaningful real-world answer (e.g., positive age, positive quantity)."
+        ],
+        "bullets": [
+          "Translate words to equations first.",
+          "Verify solution feasibility in the context of the problem (e.g., physical constraints)."
+        ],
+        "table": {
+          "caption": "Problem Solving Checklist",
+          "headers": [
+            "Step",
+            "Action",
+            "Check"
+          ],
+          "rows": [
+            [
+              "Formulation",
+              "Set up $a_1x + b_1y = c_1$ and $a_2x + b_2y = c_2$",
+              "Are all variables accounted for?"
+            ],
+            [
+              "Solving",
+              "Use Elimination/Substitution",
+              "Is the solution unique or infinite?"
+            ],
+            [
+              "Verification",
+              "Substitute $(x, y)$ back into original word statements",
+              "Does the answer make real-world sense?"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Condition for Unique Solution",
+        "formula": "$a_1/a_2 \\neq b_1/b_2$",
+        "variablesAndUnits": "$a_i, b_i$ are coefficients (dimensionless)",
+        "trapOrCondition": "If this holds, the lines must intersect at exactly one point."
+      },
+      {
+        "name": "Condition for No Solution (Parallel)",
+        "formula": "$a_1/a_2 = b_1/b_2 \\neq c_1/c_2$",
+        "variablesAndUnits": "$a_i, b_i, c_i$ are constants (dimensionless)",
+        "trapOrCondition": "Mistake: Assuming $a_1/a_2 = b_1/b_2$ always means no solution; check $c_1/c_2$."
+      },
+      {
+        "name": "Condition for Infinite Solutions (Coincident)",
+        "formula": "$a_1/a_2 = b_1/b_2 = c_1/c_2$",
+        "variablesAndUnits": "$a_i, b_i, c_i$ are constants (dimensionless)",
+        "trapOrCondition": "This means the two equations are scalar multiples of each other."
+      },
+      {
+        "name": "Substitution Principle",
+        "formula": "$x = \\frac{c_1 - b_1y}{a_1}$ (if $a_1 \\neq 0$)",
+        "variablesAndUnits": "$x, y, a_1, b_1, c_1$ are real numbers",
+        "trapOrCondition": "Must ensure the denominator $a_1$ is non-zero before isolating $x$."
+      },
+      {
+        "name": "Elimination Principle",
+        "formula": "$k_1(a_1x + b_1y) + k_2(a_2x + b_2y) = k_1c_1 + k_2c_2$",
+        "variablesAndUnits": "$k_1, k_2$ are scaling factors (dimensionless)",
+        "trapOrCondition": "Choose $k_1, k_2$ to make one coefficient match or cancel out."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Age Problem",
+        "problem": "The sum of the digits of a two-digit number is 9. If 27 is added to the number, the digits are reversed. Find the number.",
+        "solutionSteps": [
+          "Let the number be $10x + y$. Equations are: $x + y = 9$ and $(10x + y) + 27 = 10y + x$.",
+          "Simplifying the second equation gives $9x - 9y = -27$, or $x - y = -3$.",
+          "Adding the two simplified equations: $(x+y) + (x-y) = 9 + (-3) \\implies 2x = 6 \\implies x = 3$. Then $y = 9 - 3 = 6$.",
+          "The number is $10(3) + 6 = 36$."
+        ],
+        "finalAnswer": "The number is 36"
+      },
+      {
+        "title": "Illustrative Example 2 — Consistency Check",
+        "problem": "Determine the nature of the solution for the system: $2x + 3y = 6$ and $4x + 6y = 10$.",
+        "solutionSteps": [
+          "Compare coefficients: $a_1=2, b_1=3, c_1=6$ and $a_2=4, b_2=6, c_2=10$.",
+          "Check ratios: $a_1/a_2 = 2/4 = 1/2$. $b_1/b_2 = 3/6 = 1/2$. $c_1/c_2 = 6/10 = 3/5$.",
+          "Since $1/2 = 1/2 \\neq 3/5$, the condition $a_1/a_2 = b_1/b_2 \\neq c_1/c_2$ is met.",
+          "Therefore, the system has no solution."
+        ],
+        "finalAnswer": "The system is inconsistent (No Solution)"
+      }
+    ],
+    "rapidRevision": [
+      "Unique solution requires $a_1/a_2 \\neq b_1/b_2$.",
+      "Infinite solutions mean the lines are coincident.",
+      "Word problems must first be translated into standard linear form.",
+      "Elimination is often faster than substitution for numerical problems.",
+      "The determinant $D = a_1b_2 - a_2b_1$ is key to classification.",
+      "Always check the consistency ratios before attempting to solve."
+    ],
+    "mnemonics": [
+      "U-N-I: Unique solution means the ratios of $a$ and $b$ are unequal.",
+      "S-C-D: Same coefficients ($a, b$) but different constant ($c$) implies No Solution (Parallel)."
+    ],
+    "ncertHighlights": [
+      "The concept of 'coincident lines' is mathematically equivalent to the system being dependent, yielding infinite solutions.",
+      "NCERT emphasizes translating real-world scenarios (like age or speed) into the $ax+by=c$ format first.",
+      "The ratio test ($a_1/a_2$, etc.) is the fastest method to determine solution type without solving.",
+      "If $a_1=0$ or $b_1=0$, substitution becomes trivial, simplifying the process significantly."
+    ],
+    "faqs": [
+      {
+        "question": "Can a pair of linear equations have exactly two solutions?",
+        "answer": "No. In a two-dimensional Cartesian plane, two distinct straight lines can only intersect at zero points (parallel), one point (unique solution), or infinitely many points (coincident). Two solutions are impossible."
+      },
+      {
+        "question": "What is the primary difference between an inconsistent and a dependent system?",
+        "answer": "An inconsistent system has no solution because the lines are parallel ($a_1/a_2 = b_1/b_2 \\neq c_1/c_2$). A dependent system has infinitely many solutions because the lines are coincident ($a_1/a_2 = b_1/b_2 = c_1/c_2$)."
+      },
+      {
+        "question": "When should I use the Elimination Method over Substitution?",
+        "answer": "Use Elimination when the coefficients of $x$ or $y$ are non-unity integers, as it avoids working with fractions early on. Substitution is preferred when one variable has a coefficient of 1 or -1."
+      },
+      {
+        "question": "What does $a_1/a_2 = b_1/b_2$ imply about the lines?",
+        "answer": "It implies that the lines are either parallel or coincident. You must check the ratio of the constant terms, $c_1/c_2$, to distinguish between these two cases."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-4-quadratic-equations",
+    "slug": "quadratic-equations",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 4,
+    "title": "Quadratic Equations",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=4&title=Class%2010%20Mathematics%20%E2%80%94%20Quadratic%20Equations",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh104.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Quadratic Equations: NCERT concepts, discriminant, nature of roots, and essential formulas for CBSE & JEE foundation.",
+    "readTime": "11 min",
+    "keyTakeaway": "A quadratic equation is always of the form $ax^2 + bx + c = 0$ where $a \\neq 0$. The nature of its roots is determined entirely by the discriminant, $\\Delta = b^2 - 4ac$.",
+    "sections": [
+      {
+        "heading": "1. What Defines a Quadratic Equation and Its Standard Form?",
+        "paragraphs": [
+          "A quadratic equation is a polynomial equation of the second degree, meaning the highest power of the variable is two. It must strictly adhere to the standard form $ax^2 + bx + c = 0$, where $a$, $b$, and $c$ are real coefficients and the leading coefficient $a$ cannot be zero. If $a=0$, the equation reduces to a linear equation, not a quadratic one. Understanding this constraint is crucial for applying the quadratic formula correctly in all problem scenarios.",
+          "Solving these equations involves finding the values of the variable (usually $x$) that satisfy the equation. These solutions are called the roots of the equation. These roots can be real and distinct, real and equal, or complex conjugates, depending on the values of the coefficients $a$, $b$, and $c$. The method of solution can involve factorization, completing the square, or using the quadratic formula."
+        ],
+        "bullets": [
+          "Standard form: $ax^2 + bx + c = 0$ ($a \\neq 0$)",
+          "Roots can be real (distinct or equal) or non-real (complex)."
+        ],
+        "table": {
+          "caption": "Methods of Solving Quadratic Equations",
+          "headers": [
+            "Method",
+            "Applicability",
+            "Advantage"
+          ],
+          "rows": [
+            [
+              "Factorization",
+              "When roots are rational",
+              "Quickest if factors are obvious"
+            ],
+            [
+              "Quadratic Formula",
+              "Always applicable",
+              "Guaranteed solution regardless of root type"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Role of the Discriminant in Determining Roots",
+        "paragraphs": [
+          "The discriminant, denoted by $\\Delta$, is the expression found under the square root in the quadratic formula: $\\Delta = b^2 - 4ac$. This single value dictates the nature of the roots without needing to calculate the roots themselves. If $\\Delta > 0$, there are two distinct real roots. If $\\Delta = 0$, there is exactly one real root (or two equal real roots). If $\\Delta < 0$, the roots are a pair of complex conjugates, involving the imaginary unit $i$ where $i^2 = -1$.",
+          "Exam traps often involve questions asking for the condition on the coefficients ($a, b, c$) such that the roots are positive, negative, or have a specific relationship. For instance, if the sum of roots ($-\\b/a$) is negative and the product of roots ($c/a$) is positive, both roots must be negative."
+        ],
+        "bullets": [
+          "$\\Delta > 0 \\implies$ Two distinct real roots.",
+          "$\\Delta = 0 \\implies$ Two equal real roots.",
+          "$\\Delta < 0 \\implies$ Two complex (non-real) roots."
+        ],
+        "table": {
+          "caption": "Discriminant Analysis Summary",
+          "headers": [
+            "Discriminant Value",
+            "Nature of Roots",
+            "Graphical Interpretation"
+          ],
+          "rows": [
+            [
+              "$\\Delta > 0$",
+              "Real and Distinct",
+              "Parabola intersects x-axis at two points"
+            ],
+            [
+              "$\\Delta = 0$",
+              "Real and Equal",
+              "Parabola touches x-axis at exactly one point"
+            ],
+            [
+              "$\\Delta < 0$",
+              "Complex Conjugates",
+              "Parabola does not intersect x-axis"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Relationship Between Roots and Coefficients",
+        "paragraphs": [
+          "For any quadratic equation $ax^2 + bx + c = 0$ with roots $\\alpha$ and $\\beta$, there are direct relationships linking the roots to the coefficients $a, b, c$. The sum of the roots is given by $\\alpha + \\beta = -b/a$, and the product of the roots is $\\alpha \\beta = c/a$. These relationships are invaluable for solving problems where the roots themselves are not explicitly required, such as finding the value of $\\alpha^2 + \\beta^2$ or $\\alpha^3 + \\beta^3$.",
+          "We can derive other symmetric expressions using these two fundamental relations. For example, $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$. Always verify that $a \\neq 0$ before using these formulas, as division by zero is undefined."
+        ],
+        "bullets": [
+          "Sum of roots: $\\alpha + \\beta = -b/a$",
+          "Product of roots: $\\alpha \\beta = c/a$",
+          "Use these to find expressions like $\\alpha^2 + \\beta^2$ without finding $\\alpha$ and $\\beta$ individually."
+        ]
+      },
+      {
+        "heading": "4. Forming a Quadratic Equation from Given Roots",
+        "paragraphs": [
+          "If the roots $\\alpha$ and $\\beta$ are known, the quadratic equation can be constructed directly using the relationship: $x^2 - (\\text{Sum of roots})x + (\\text{Product of roots}) = 0$. Substituting the coefficient relations, we get $x^2 - (-\\b/a)x + (c/a) = 0$, which simplifies to $x^2 + (b/a)x + (c/a) = 0$. Multiplying by $a$ yields the standard form $ax^2 + bx + c = 0$.",
+          "This method is often faster than solving for the roots first, especially when the roots are complicated fractions or irrational numbers. Remember that the equation formed is unique only up to a constant multiple; for example, $x^2 - 3x + 2 = 0$ and $2x^2 - 6x + 4 = 0$ have the same roots."
+        ],
+        "bullets": [
+          "Equation form: $x^2 - (\\alpha + \\beta)x + \\alpha\\beta = 0$",
+          "If the leading coefficient must be $a$, the equation is $a[x^2 - (\\alpha + \\beta)x + \\alpha\\beta] = 0$."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Quadratic Formula",
+        "formula": "$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$",
+        "variablesAndUnits": "$x$: roots (dimensionless); $a, b, c$: real coefficients (dimensionless)",
+        "trapOrCondition": "Must ensure $a \\neq 0$. If $b^2 - 4ac < 0$, roots are complex."
+      },
+      {
+        "name": "Sum of Roots",
+        "formula": "$\\alpha + \\beta = -b/a$",
+        "variablesAndUnits": "$\\alpha, \\beta$: roots; $a, b$: coefficients (dimensionless)",
+        "trapOrCondition": "Sign error is the most common mistake; the sum is negative $b/a$."
+      },
+      {
+        "name": "Product of Roots",
+        "formula": "$\\alpha \\beta = c/a$",
+        "variablesAndUnits": "$\\alpha, \\beta$: roots; $a, c$: coefficients (dimensionless)",
+        "trapOrCondition": "Ensure the sign of $c$ is correctly incorporated in the product."
+      },
+      {
+        "name": "Discriminant",
+        "formula": "$\\Delta = b^2 - 4ac$",
+        "variablesAndUnits": "$a, b, c$: real coefficients (dimensionless)",
+        "trapOrCondition": "If $\\Delta = 0$, the two roots are identical, not necessarily zero."
+      },
+      {
+        "name": "Sum of Squares of Roots",
+        "formula": "$\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$",
+        "variablesAndUnits": "$\\alpha, \\beta$: roots (dimensionless)",
+        "trapOrCondition": "Do not simply square the sum; the $-2\\alpha\\beta$ term is essential."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Nature of Roots",
+        "problem": "Determine the nature of the roots of the quadratic equation $2x^2 - 3x + 5 = 0$.",
+        "solutionSteps": [
+          "Identify coefficients: $a=2$, $b=-3$, $c=5$.",
+          "Calculate the discriminant: $\\Delta = b^2 - 4ac = (-3)^2 - 4(2)(5) = 9 - 40 = -31$.",
+          "Since $\\Delta = -31 < 0$, the roots are a pair of complex conjugates."
+        ],
+        "finalAnswer": "The roots are non-real complex conjugates."
+      },
+      {
+        "title": "Illustrative Example 2 — Forming Equation from Roots",
+        "problem": "If the roots of a quadratic equation are 3 and -5, find the equation.",
+        "solutionSteps": [
+          "Calculate the sum of roots: $\\alpha + \\beta = 3 + (-5) = -2$.",
+          "Calculate the product of roots: $\\alpha \\beta = 3 \\times (-5) = -15$.",
+          "Form the equation using $x^2 - (\\text{Sum})x + (\\text{Product}) = 0$: $x^2 - (-2)x + (-15) = 0$."
+        ],
+        "finalAnswer": "$x^2 + 2x - 15 = 0$"
+      }
+    ],
+    "rapidRevision": [
+      "Quadratic form requires $a \\neq 0$.",
+      "Discriminant $\\Delta = b^2 - 4ac$ is the key to root nature.",
+      "Sum of roots is always $-b/a$.",
+      "Product of roots is always $c/a$.",
+      "If roots are equal, the parabola touches the x-axis at one point.",
+      "Complex roots always appear in conjugate pairs.",
+      "Use $x^2 - (\\alpha+\\beta)x + \\alpha\\beta = 0$ to construct the equation."
+    ],
+    "mnemonics": [
+      "For Sum: 'Negative B over A' ($-b/a$)",
+      "For Product: 'C over A' ($c/a$)"
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that factorization method only works easily when roots are rational.",
+      "The concept of 'equal roots' ($\\Delta=0$) corresponds to the vertex of the parabola lying on the x-axis.",
+      "When solving word problems, ensure the resulting equation is correctly set to $ax^2 + bx + c = 0$ before applying formulas.",
+      "The relationship between roots and coefficients holds even if the roots are irrational (e.g., $2 \\pm \\sqrt{3}$)."
+    ],
+    "faqs": [
+      {
+        "question": "Can a quadratic equation have only one real root?",
+        "answer": "Yes, this occurs when the discriminant $\\Delta$ is exactly zero. In this case, the two roots are identical, meaning the equation has one repeated real root."
+      },
+      {
+        "question": "What happens if $a=0$ in $ax^2 + bx + c = 0$?",
+        "answer": "If $a=0$, the term $ax^2$ vanishes, and the equation simplifies to $bx + c = 0$, which is a linear equation, not a quadratic one. The quadratic formulas are invalid when $a=0$."
+      },
+      {
+        "question": "How do I check if the roots are positive?",
+        "answer": "For both roots to be positive, the sum of roots ($-b/a$) must be positive AND the product of roots ($c/a$) must be positive. Also, $\\Delta \\ge 0$ for real roots."
+      },
+      {
+        "question": "Is the quadratic formula always the best method?",
+        "answer": "No. If the equation is easily factorable (e.g., $x^2 - 5x + 6 = 0$), factorization is faster. The quadratic formula is the universal fallback when factorization is difficult or impossible."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-5-arithmetic-progressions",
+    "slug": "arithmetic-progressions",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 5,
+    "title": "Arithmetic Progressions",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=5&title=Class%2010%20Mathematics%20%E2%80%94%20Arithmetic%20Progressions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh105.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Arithmetic Progressions (AP) with detailed NCERT notes, essential formulas, and CBSE/JEE foundation revision for guaranteed success.",
+    "readTime": "11 min",
+    "keyTakeaway": "An Arithmetic Progression (AP) is a sequence where the difference between consecutive terms is constant, known as the common difference $d$. The $n$-th term is found using $a_n = a + (n-1)d$, and the sum of $n$ terms is $S_n = \\frac{n}{2}[2a + (n-1)d]$.",
+    "sections": [
+      {
+        "heading": "1. What Defines an Arithmetic Progression (AP)?",
+        "paragraphs": [
+          "An Arithmetic Progression is fundamentally a sequence of numbers such that the difference between any two successive terms is constant throughout the entire sequence. This constant difference is critically important and is denoted by $d$, the common difference. If the first term is $a$, the sequence unfolds as $a, a+d, a+2d, a+3d, \\dots$. Understanding this constant difference is the cornerstone of solving all problems related to APs in Class 10 mathematics.",
+          "The general form of the $n$-th term, $a_n$, is derived directly from this constant addition. To reach the $n$-th term, we start at the first term $a$ and add the common difference $d$ exactly $(n-1)$ times. For instance, the 5th term requires adding $d$ four times ($5-1$). This systematic structure allows us to predict any term without listing all preceding terms, which is vital for efficiency in competitive exams like CBSE and Foundation tests."
+        ],
+        "bullets": [
+          "The common difference $d$ is calculated as $d = a_{n} - a_{n-1}$.",
+          "If $d=0$, the sequence is a constant sequence (e.g., 5, 5, 5, ...)."
+        ],
+        "table": {
+          "caption": "AP Term Generation Summary",
+          "headers": [
+            "Term Number ($n$)",
+            "Term ($a_n$)",
+            "Number of $d$ additions"
+          ],
+          "rows": [
+            [
+              "1",
+              "$a$",
+              "0"
+            ],
+            [
+              "2",
+              "$a+d$",
+              "1"
+            ],
+            [
+              "3",
+              "$a+2d$",
+              "2"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. How Do We Find the Sum of Terms in an AP?",
+        "paragraphs": [
+          "Finding the sum of the first $n$ terms, denoted $S_n$, requires a specific formula derived by pairing terms symmetrically from the beginning and the end of the sequence. If we know the first term $a$ and the last $n$-th term $a_n$, the sum is elegantly given by $S_n = \\frac{n}{2}(a + a_n)$. This formula is computationally faster when the last term is known directly.",
+          "Alternatively, if we only know $a$, $d$, and $n$, we substitute $a_n = a + (n-1)d$ into the sum formula, yielding $S_n = \\frac{n}{2}[2a + (n-1)d]$. This second form is more universally applicable when the final term is not explicitly provided. Mastering both forms ensures flexibility in solving diverse problem types encountered in the NCERT curriculum."
+        ],
+        "bullets": [
+          "Use $S_n = \\frac{n}{2}(a + a_n)$ when $a_n$ is known.",
+          "Use $S_n = \\frac{n}{2}[2a + (n-1)d]$ when $a_n$ is unknown."
+        ],
+        "table": {
+          "caption": "Sum Formula Comparison",
+          "headers": [
+            "Known Variables",
+            "Formula",
+            "Best Use Case"
+          ],
+          "rows": [
+            [
+              "a, $a_n$, n",
+              "$S_n = \\frac{n}{2}(a + a_n)$",
+              "Quick calculation when last term is known"
+            ],
+            [
+              "a, d, n",
+              "$S_n = \\frac{n}{2}[2a + (n-1)d]$",
+              "Standard formula when only initial parameters are given"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Finding the $n$-th Term When Given Sums",
+        "paragraphs": [
+          "A crucial conceptual link in APs is the relationship between the $n$-th term ($a_n$) and the sum of $n$ terms ($S_n$). The $n$-th term can be isolated by recognizing that $S_n$ is the sum of the first $n$ terms, and $S_{n-1}$ is the sum of the first $(n-1)$ terms. Therefore, $a_n = S_n - S_{n-1}$ for $n > 1$. For the first term, $a_1 = S_1$.",
+          "This relationship is a powerful tool for problems where the sum of the first $n$ terms is given as a function of $n$, say $S_n = An^2 + Bn$. By applying $a_n = S_n - S_{n-1}$, one can derive the general term $a_n$ and subsequently find the common difference $d$. This technique moves beyond simple substitution and tests deeper conceptual understanding required for higher-level exams."
+        ],
+        "bullets": [
+          "$a_1 = S_1$",
+          "$a_n = S_n - S_{n-1}$ for $n \\ge 2$"
+        ],
+        "table": {
+          "caption": "Deriving $a_n$ from $S_n$",
+          "headers": [
+            "Term",
+            "Relation",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "$a_1$",
+              "$S_1$",
+              "Always true"
+            ],
+            [
+              "$a_n$",
+              "$S_n - S_{n-1}$",
+              "$n > 1$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Identifying APs and Checking Conditions",
+        "paragraphs": [
+          "To verify if a given sequence is an AP, one must calculate the difference between every pair of consecutive terms. If this difference is consistently the same value, then the sequence is an AP, and that value is $d$. For example, in 3, 7, 11, 15, the differences are $7-3=4$, $11-7=4$, and $15-11=4$. Thus, $d=4$. If the differences vary (e.g., 2, 3, 4), it is not an AP.",
+          "A common trap in exams is assuming a sequence is an AP just because the first few terms fit the pattern. Always check the definition rigorously across the entire sequence provided. Furthermore, when solving for $n$ in the $a_n$ formula, remember that $n$ must be a positive integer ($n \\in \\mathbb{Z}^+$), not just any real number, which is a frequent error in CBSE assessments."
+        ],
+        "bullets": [
+          "Test: $a_{k+1} - a_k = d$ for all $k$.",
+          "Constraint: $n$ must be a positive integer."
+        ],
+        "table": {
+          "caption": "AP Verification Check",
+          "headers": [
+            "Sequence",
+            "Difference Check",
+            "Conclusion"
+          ],
+          "rows": [
+            [
+              "2, 4, 6, 8",
+              "2, 2, 2",
+              "Is AP ($d=2$)"
+            ],
+            [
+              "1, 2, 4, 8",
+              "1, 2, 4",
+              "Not AP"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "The $n$-th Term of an AP",
+        "formula": "$a_n = a + (n-1)d$",
+        "variablesAndUnits": "$a$: First term (unitless); $d$: Common difference (unitless); $n$: Term number (integer)",
+        "trapOrCondition": "Remember $n-1$ additions, not $n$ additions."
+      },
+      {
+        "name": "Sum of $n$ Terms (Standard Form)",
+        "formula": "$S_n = \\frac{n}{2}[2a + (n-1)d]$",
+        "variablesAndUnits": "$a$: First term; $d$: Common difference; $n$: Number of terms (integer)",
+        "trapOrCondition": "If $n$ is even, $n/2$ is an integer; if $n$ is odd, the fraction remains."
+      },
+      {
+        "name": "Sum of $n$ Terms (Last Term Form)",
+        "formula": "$S_n = \\frac{n}{2}(a + a_n)$",
+        "variablesAndUnits": "$a$: First term; $a_n$: $n$-th term; $n$: Number of terms (integer)",
+        "trapOrCondition": "Only use this if $a_n$ is explicitly known or easily derivable."
+      },
+      {
+        "name": "Finding $a_n$ from $S_n$",
+        "formula": "$a_n = S_n - S_{n-1}$",
+        "variablesAndUnits": "$S_n$: Sum of first $n$ terms; $S_{n-1}$: Sum of first $n-1$ terms",
+        "trapOrCondition": "This formula is invalid for $n=1$; use $a_1 = S_1$ instead."
+      },
+      {
+        "name": "Common Difference",
+        "formula": "$d = a_2 - a_1$",
+        "variablesAndUnits": "$a_1, a_2$: First and second terms",
+        "trapOrCondition": "Ensure subtraction order is correct ($a_{next} - a_{current}$)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding the $n$-th Term",
+        "problem": "In an AP, the first term $a=5$ and the common difference $d=3$. Find the 15th term, $a_{15}$.",
+        "solutionSteps": [
+          "Identify parameters: $a=5$, $d=3$, $n=15$.",
+          "Apply the $n$-th term formula: $a_{15} = a + (15-1)d$.",
+          "Substitute values: $a_{15} = 5 + (14)(3) = 5 + 42 = 47$."
+        ],
+        "finalAnswer": "The 15th term $a_{15}$ is 47."
+      },
+      {
+        "title": "Illustrative Example 2 — Finding the Sum of Terms",
+        "problem": "Find the sum of the first 20 terms of the AP: 2, 7, 12, 17, ...",
+        "solutionSteps": [
+          "Identify parameters: $a=2$, $d=7-2=5$, $n=20$.",
+          "Apply the sum formula: $S_{20} = \\frac{20}{2}[2(2) + (20-1)5]$.",
+          "Calculate: $S_{20} = 10[4 + (19)(5)] = 10[4 + 95] = 10[99] = 990$."
+        ],
+        "finalAnswer": "The sum of the first 20 terms $S_{20}$ is 990."
+      }
+    ],
+    "rapidRevision": [
+      "AP requires a constant difference $d$ between consecutive terms.",
+      "$a_n$ formula uses $(n-1)$ as the multiplier for $d$.",
+      "$S_n$ formula is $\\frac{n}{2}(a + a_n)$ or $\\frac{n}{2}[2a + (n-1)d]$.",
+      "If $S_n$ is given, $a_n = S_n - S_{n-1}$ (for $n>1$).",
+      "The term number $n$ must always be a positive integer.",
+      "If $d$ is negative, the sequence is decreasing."
+    ],
+    "mnemonics": [
+      "For $a_n$: 'Start at $a$, add $d$ exactly $n-1$ times.'",
+      "For $S_n$: 'Average of first and last, times the count: $\\frac{n}{2}(a+a_n)$.'"
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that $n$ must be a positive integer, not just a real number, when solving for term position.",
+      "The relationship $a_n = S_n - S_{n-1}$ is a key conceptual link tested in higher-order thinking questions.",
+      "When $d=0$, the AP is simply a constant sequence, and $S_n = na$.",
+      "Always check the difference for the first three terms to confirm if the sequence is indeed an AP before proceeding with formulas."
+    ],
+    "faqs": [
+      {
+        "question": "What is the common difference $d$ if the sequence is 10, 5, 0, -5?",
+        "answer": "The common difference $d$ is found by subtracting any term from its successor, e.g., $5 - 10 = -5$. Thus, $d = -5$. This indicates a decreasing AP."
+      },
+      {
+        "question": "Can I use $S_n = \\frac{n}{2}(a + a_n)$ if I don't know $a_n$?",
+        "answer": "No, you must first use $a_n = a + (n-1)d$ to find $a_n$ using the known $a$, $d$, and $n$, before substituting it into the sum formula."
+      },
+      {
+        "question": "What is the difference between $a_n$ and $S_n$?",
+        "answer": "The $n$-th term $a_n$ is a single element in the sequence, whereas the sum $S_n$ is the total value obtained by adding up all terms from the first term up to the $n$-th term."
+      },
+      {
+        "question": "If $S_n = 3n^2 + 2n$, what is the first term $a_1$?",
+        "answer": "The first term $a_1$ is always equal to the sum of the first term, $S_1$. Substituting $n=1$ into the formula gives $S_1 = 3(1)^2 + 2(1) = 5$. Therefore, $a_1 = 5$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-6-triangles",
+    "slug": "triangles",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 6,
+    "title": "Triangles",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=6&title=Class%2010%20Mathematics%20%E2%80%94%20Triangles",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh106.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Triangles: Detailed NCERT notes covering Similarity, Thales Theorem, Pythagoras, and essential formulas for CBSE/JEE/NEET prep.",
+    "readTime": "12 min",
+    "keyTakeaway": "The core of this chapter lies in the concept of similar triangles, where corresponding angles are equal and the ratio of corresponding sides is constant. The Basic Proportionality Theorem (BPT) and its converse are fundamental tools for solving geometric problems.",
+    "sections": [
+      {
+        "heading": "1. What defines Similar Triangles and when are they established?",
+        "paragraphs": [
+          "Two triangles are defined as similar if their corresponding angles are equal and the ratio of their corresponding sides is constant. This constant ratio is known as the scale factor. Similarity is a geometric property that preserves shape but not necessarily size; thus, the ratio of areas of similar triangles is the square of the ratio of their corresponding sides. Understanding this relationship is crucial for all subsequent theorems in this chapter.",
+          "The conditions for similarity are Angle-Angle (AA) similarity, Side-Side-Side (SSS) similarity, and Side-Angle-Side (SAS) similarity. AA similarity is the most frequently used criterion in textbook problems because it requires the least information, relying only on the equality of two corresponding angles."
+        ],
+        "bullets": [
+          "Similarity implies $\\angle A = \\angle D$ and $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{AC}{DF}$.",
+          "If $\\triangle ABC \\sim \\triangle PQR$, then $\\frac{AB}{PQ} = \\frac{BC}{QR} = \\frac{AC}{PR}$."
+        ],
+        "table": {
+          "caption": "Criteria for Triangle Similarity",
+          "headers": [
+            "Criterion",
+            "Condition",
+            "When to Use"
+          ],
+          "rows": [
+            [
+              "AA Similarity",
+              "Two pairs of corresponding angles are equal",
+              "Most common and simplest"
+            ],
+            [
+              "SSS Similarity",
+              "All three pairs of corresponding sides are proportional",
+              "When side lengths are given"
+            ],
+            [
+              "SAS Similarity",
+              "Two pairs of corresponding sides are proportional and the included angles are equal",
+              "When angle information is limited"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Understanding the Basic Proportionality Theorem (BPT) and its Converse",
+        "paragraphs": [
+          "The BPT, also known as Thales' Theorem, states that if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then the line divides the two sides in the same ratio. For $\\triangle ABC$ with $DE \\parallel BC$, the theorem asserts $\\frac{AD}{DB} = \\frac{AE}{EC}$. This theorem is the foundation for many ratio-based problems in geometry.",
+          "The converse of BPT is equally important: if a line divides two sides of a triangle in the same ratio, then the line must be parallel to the third side. This allows us to prove parallelism when only ratios are known, which is a common trap in competitive exams where students might confuse the theorem with its converse."
+        ],
+        "bullets": [
+          "BPT: $DE \\parallel BC \\implies \\frac{AD}{DB} = \\frac{AE}{EC}$.",
+          "Converse: $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies DE \\parallel BC$."
+        ],
+        "table": {
+          "caption": "BPT vs. Converse Application",
+          "headers": [
+            "Statement",
+            "Implication",
+            "Goal"
+          ],
+          "rows": [
+            [
+              "Parallel Line",
+              "Equal Ratios",
+              "Prove Ratios"
+            ],
+            [
+              "Equal Ratios",
+              "Parallel Line",
+              "Prove Parallelism"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. The Pythagorean Theorem and its Converse",
+        "paragraphs": [
+          "The Pythagorean Theorem applies exclusively to right-angled triangles. It states that the square of the hypotenuse (the side opposite the right angle) is equal to the sum of the squares of the other two sides. If a triangle satisfies $a^2 + b^2 = c^2$, then it must be a right-angled triangle. This theorem is distinct from similarity theorems and applies only to specific triangle types.",
+          "In the context of similarity, the ratio of the areas of two similar triangles is the square of the ratio of their corresponding sides. If $\\triangle ABC \\sim \\triangle PQR$ with scale factor $k$, then $\\frac{\\text{Area}(ABC)}{\\text{Area}(PQR)} = k^2$. This relationship is often tested alongside BPT."
+        ],
+        "bullets": [
+          "For right $\\triangle ABC$ (right angle at $C$): $AB^2 = AC^2 + BC^2$.",
+          "Area Ratio: $\\frac{A_1}{A_2} = \\left(\\frac{s_1}{s_2}\\right)^2$."
+        ]
+      },
+      {
+        "heading": "4. Application of Similarity in Complex Figures",
+        "paragraphs": [
+          "Many problems involve constructing auxiliary lines or using the properties of medians and altitudes within triangles to establish similarity. For instance, the altitude drawn to the hypotenuse of a right triangle divides it into two smaller triangles, both of which are similar to the original triangle and to each other. This recursive similarity property is key to solving complex geometric proofs.",
+          "When dealing with areas, remember that the area of a triangle is $\\frac{1}{2} \\times \\text{base} \\times \\text{height}$. If the height ratio is $k$ and the base ratio is $k$, the area ratio is $k^2$. Always check if the given information allows for the direct application of BPT or if similarity must be established first."
+        ],
+        "bullets": [
+          "Altitude to hypotenuse in right $\\triangle$ creates three similar triangles.",
+          "Area calculation must use the correct corresponding heights and bases."
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Basic Proportionality Theorem (BPT)",
+        "formula": "$\\frac{AD}{DB} = \\frac{AE}{EC}$",
+        "variablesAndUnits": "AD, DB, AE, EC are segment lengths (units of length, e.g., cm)",
+        "trapOrCondition": "Must be parallel ($DE \\parallel BC$); the converse requires checking the ratio equality first."
+      },
+      {
+        "name": "Pythagorean Theorem",
+        "formula": "$a^2 + b^2 = c^2$",
+        "variablesAndUnits": "a, b are legs; c is hypotenuse (units of length)",
+        "trapOrCondition": "Only valid for right-angled triangles; $c$ must be the side opposite the $90^\\circ$ angle."
+      },
+      {
+        "name": "Ratio of Areas of Similar Triangles",
+        "formula": "$\\frac{\\text{Area}_1}{\\text{Area}_2} = \\left(\\frac{s_1}{s_2}\\right)^2$",
+        "variablesAndUnits": "Area is in units squared (e.g., cm$^2$); $s_1, s_2$ are corresponding sides (units of length)",
+        "trapOrCondition": "Area ratio is the square of the side ratio, not the ratio itself."
+      },
+      {
+        "name": "Similarity Condition (AA)",
+        "formula": "$\\angle A = \\angle D$ and $\\angle B = \\angle E \\implies \\triangle ABC \\sim \\triangle D E F$",
+        "variablesAndUnits": "Angles are dimensionless (degrees or radians)",
+        "trapOrCondition": "Ensure correct vertex correspondence when writing the similarity statement."
+      },
+      {
+        "name": "General Similarity Ratio",
+        "formula": "$\\frac{AB}{PQ} = \\frac{BC}{QR} = \\frac{AC}{PR} = k$",
+        "variablesAndUnits": "k is the scale factor (dimensionless)",
+        "trapOrCondition": "The order of vertices in the similarity statement dictates which sides correspond."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — BPT Application",
+        "problem": "In $\\triangle ABC$, $D$ and $E$ are points on $AB$ and $AC$ respectively, such that $DE \\parallel BC$. If $AD=1.5 \\text{ cm}$, $DB=3 \\text{ cm}$, and $AE=2 \\text{ cm}$, find the length of $EC$.",
+        "solutionSteps": [
+          "Apply BPT: $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+          "Substitute known values: $\\frac{1.5}{3} = \\frac{2}{EC}$.",
+          "Solve for EC: $0.5 = \\frac{2}{EC} \\implies EC = 4 \\text{ cm}$."
+        ],
+        "finalAnswer": "EC = 4 cm"
+      },
+      {
+        "title": "Illustrative Example 2 — Similarity and Area",
+        "problem": "The sides of two similar triangles are $3:4$ and $6:8$. If the area of the smaller triangle is $12 \\text{ cm}^2$, what is the area of the larger triangle?",
+        "solutionSteps": [
+          "Determine the scale factor $k$: $k = \\frac{6}{3} = 2$.",
+          "Use the area ratio formula: $\\frac{\\text{Area}_{\\text{large}}}{\\text{Area}_{\\text{small}}} = k^2 = 2^2 = 4$.",
+          "Calculate the larger area: $\\text{Area}_{\\text{large}} = 4 \\times 12 \\text{ cm}^2 = 48 \\text{ cm}^2$."
+        ],
+        "finalAnswer": "Area of the larger triangle = 48 cm$^2$"
+      }
+    ],
+    "rapidRevision": [
+      "Similarity preserves shape, not necessarily size.",
+      "BPT requires a parallel line to establish the ratio equality.",
+      "Area ratio is always the square of the side ratio.",
+      "Pythagoras applies only to right triangles ($a^2+b^2=c^2$).",
+      "AA similarity is the quickest test for similarity.",
+      "The converse of BPT proves parallelism from equal ratios."
+    ],
+    "mnemonics": [
+      "BPT: P for Parallel implies P for Proportionality.",
+      "Similarity Check: AA is easiest, SSS/SAS requires more data."
+    ],
+    "ncertHighlights": [
+      "The theorem regarding the altitude to the hypotenuse of a right triangle is explicitly demonstrated in NCERT examples.",
+      "NCERT emphasizes that similarity is a relationship between shapes, not just side lengths.",
+      "The proof of BPT is constructive, showing how the parallel line creates proportional segments.",
+      "The distinction between the Pythagorean Theorem (specific to right angles) and Similarity (general shape preservation) is critical."
+    ],
+    "faqs": [
+      {
+        "question": "Can two non-right triangles be similar?",
+        "answer": "Yes, absolutely. Similarity depends only on the equality of corresponding angles (AA criterion) and proportional sides, not on the presence of a $90^\\circ$ angle."
+      },
+      {
+        "question": "What is the difference between similarity and congruence?",
+        "answer": "Congruence means identical in both shape and size (all sides and angles equal). Similarity means identical in shape but potentially different in size (sides are proportional)."
+      },
+      {
+        "question": "When should I use the converse of BPT?",
+        "answer": "Use the converse when a problem gives you ratios of segments on two sides and asks you to prove that a line segment is parallel to the third side."
+      },
+      {
+        "question": "If the side ratio is $2:3$, what is the area ratio?",
+        "answer": "The area ratio will be $2^2:3^2$, which simplifies to $4:9$. Always square the scale factor for area calculations."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-7-coordinate-geometry",
+    "slug": "coordinate-geometry",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 7,
+    "title": "Coordinate Geometry",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=7&title=Class%2010%20Mathematics%20%E2%80%94%20Coordinate%20Geometry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh107.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Coordinate Geometry (NCERT/CBSE) notes. Learn distance, section formula, area, and mid-point formula with essential formulas for CBSE and Foundation exams.",
+    "readTime": "11 min",
+    "keyTakeaway": "Coordinate Geometry in Class 10 deals with geometric figures plotted on a Cartesian plane using ordered pairs $(x, y)$. Key concepts include calculating distance, finding points that divide a line segment in a given ratio, and determining the area of a triangle.",
+    "sections": [
+      {
+        "heading": "1. Understanding the Cartesian Plane and Distance Formula",
+        "paragraphs": [
+          "The Cartesian plane is a two-dimensional system defined by two perpendicular number lines, the x-axis (abscissa) and the y-axis (ordinate). Any point P in this plane is uniquely identified by an ordered pair $(x, y)$. The distance between two points, $P_1(x_1, y_1)$ and $P_2(x_2, y_2)$, is fundamentally derived from the Pythagorean theorem, as these two points form the hypotenuse of a right-angled triangle whose legs are parallel to the axes.",
+          "The distance formula, $d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$, allows us to calculate the straight-line separation between any two points without needing to visualize the geometry explicitly. This formula is crucial for determining lengths of sides, diagonals, and perimeters of figures plotted on the plane, forming the bedrock of this chapter."
+        ],
+        "bullets": [
+          "The order of coordinates matters: $(2, 3)$ is different from $(3, 2)$.",
+          "Distance is always non-negative, $d \\ge 0$."
+        ],
+        "table": {
+          "caption": "Special Cases of Distance Calculation",
+          "headers": [
+            "Case",
+            "Formula Application",
+            "Geometric Meaning"
+          ],
+          "rows": [
+            [
+              "Points on x-axis",
+              "$d = |x_2 - x_1|$",
+              "Vertical distance is zero"
+            ],
+            [
+              "Points on y-axis",
+              "$d = |y_2 - y_1|$",
+              "Horizontal distance is zero"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Section Formula: Internal Division",
+        "paragraphs": [
+          "When a point $P(x, y)$ divides the line segment joining $A(x_1, y_1)$ and $B(x_2, y_2)$ internally in the ratio $m:n$, its coordinates are given by the section formula. This formula is a direct application of the concept of similar triangles formed by projecting the points onto the axes. It ensures that the ratio of the segments $AP$ to $PB$ is exactly $m/n$.",
+          "It is vital to remember that $m$ and $n$ are positive for internal division. If the division is external, one of the ratio components ($m$ or $n$) must be taken as negative, leading to a different formula structure, though the general form can accommodate this by using signed ratios."
+        ],
+        "bullets": [
+          "Internal division requires $m, n > 0$.",
+          "External division requires one ratio component to be negative."
+        ],
+        "table": {
+          "caption": "Section Formula Comparison",
+          "headers": [
+            "Division Type",
+            "Ratio Used",
+            "Formula Structure"
+          ],
+          "rows": [
+            [
+              "Internal",
+              "$m:n$",
+              "$x = \\frac{mx_2 + nx_1}{m+n}$"
+            ],
+            [
+              "External",
+              "$m:(-n)$",
+              "$x = \\frac{mx_2 - nx_1}{m-n}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Mid-Point Formula and Centroid",
+        "paragraphs": [
+          "The mid-point formula is a specific case of the section formula where the ratio $m:n$ is $1:1$. It simply calculates the coordinates of the point exactly halfway between two given endpoints. This is extremely useful for finding the center of a line segment or the center of a shape defined by vertices.",
+          "Furthermore, the centroid of a triangle with vertices $(x_1, y_1)$, $(x_2, y_2)$, and $(x_3, y_3)$ is the intersection of its medians. Its coordinates are found by averaging the respective coordinates of the vertices: $(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3})$. This concept extends to finding the center of mass for uniform triangular lamina."
+        ],
+        "bullets": [
+          "Mid-point formula: $(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2})$.",
+          "Centroid formula: $(\\frac{\\sum x_i}{3}, \\frac{\\sum y_i}{3})$ for 3 vertices."
+        ],
+        "table": {
+          "caption": "Center Calculation Summary",
+          "headers": [
+            "Center Type",
+            "Vertices Used",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Mid-point",
+              "2",
+              "$(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2})$"
+            ],
+            [
+              "Centroid",
+              "3",
+              "$(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3})$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Area of a Triangle using Coordinates",
+        "paragraphs": [
+          "The area of a triangle whose vertices are $(x_1, y_1)$, $(x_2, y_2)$, and $(x_3, y_3)$ can be calculated using the determinant form, which is derived from the shoelace formula. The area $A$ is given by $A = \\frac{1}{2} |x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)|$. The absolute value ensures the area is positive, regardless of the order of vertices.",
+          "A critical application is determining collinearity. If three points are collinear (lie on the same straight line), the area of the triangle formed by them must be zero. This provides a quick algebraic test for collinearity, avoiding the need to calculate slopes."
+        ],
+        "bullets": [
+          "Area $A = \\frac{1}{2} |x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)|$.",
+          "Collinearity Test: Area = 0."
+        ],
+        "table": {
+          "caption": "Collinearity Test Condition",
+          "headers": [
+            "Condition",
+            "Mathematical Test",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "Collinear Points",
+              "$x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) = 0$",
+              "Points lie on a single line"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Distance Formula",
+        "formula": "$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$",
+        "variablesAndUnits": "$d$: distance (units); $(x_i, y_i)$: coordinates (units)",
+        "trapOrCondition": "Remember to square the differences before summing; do not simplify the square root prematurely."
+      },
+      {
+        "name": "Internal Section Formula (x-coordinate)",
+        "formula": "$x = \\frac{mx_2 + nx_1}{m+n}$",
+        "variablesAndUnits": "$m:n$: ratio; $(x_1, y_1), (x_2, y_2)$: endpoints (units)",
+        "trapOrCondition": "For internal division, $m$ and $n$ must both be positive."
+      },
+      {
+        "name": "Mid-Point Formula",
+        "formula": "$M = (\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2})$",
+        "variablesAndUnits": "$M$: midpoint coordinates (units); $(x_i, y_i)$: endpoints (units)",
+        "trapOrCondition": "This is the specific case where $m=n=1$ in the section formula."
+      },
+      {
+        "name": "Area of Triangle Formula",
+        "formula": "$A = \\frac{1}{2} |x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)|$",
+        "variablesAndUnits": "$A$: Area (square units); $(x_i, y_i)$: vertices (units)",
+        "trapOrCondition": "The absolute value sign is mandatory; area cannot be negative."
+      },
+      {
+        "name": "Centroid Coordinates",
+        "formula": "$G = (\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3})$",
+        "variablesAndUnits": "$G$: centroid coordinates (units); $(x_i, y_i)$: vertices (units)",
+        "trapOrCondition": "This formula applies only to the centroid of a triangle, not the center of mass for general shapes."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding a Dividing Point",
+        "problem": "Find the coordinates of the point that divides the line segment joining $A(1, 7)$ and $B(4, 2)$ internally in the ratio $2:1$.",
+        "solutionSteps": [
+          "Identify coordinates: $(x_1, y_1) = (1, 7)$, $(x_2, y_2) = (4, 2)$, and ratio $m:n = 2:1$.",
+          "Apply the section formula for x: $x = \\frac{2(4) + 1(1)}{2+1} = \\frac{8+1}{3} = \\frac{9}{3} = 3$.",
+          "Apply the section formula for y: $y = \\frac{2(2) + 1(7)}{2+1} = \\frac{4+7}{3} = \\frac{11}{3}$."
+        ],
+        "finalAnswer": "The coordinates of the dividing point are $(3, \\frac{11}{3})$"
+      },
+      {
+        "title": "Illustrative Example 2 — Collinearity Check",
+        "problem": "Determine if the points $P(-1, 0)$, $Q(2, 3)$, and $R(5, -1)$ are collinear. If so, find the area of the triangle they form.",
+        "solutionSteps": [
+          "Use the area formula with $(x_1, y_1) = (-1, 0)$, $(x_2, y_2) = (2, 3)$, $(x_3, y_3) = (5, -1)$.",
+          "Calculate the expression inside the absolute value: $(-1)(3 - (-1)) + (2)(-1 - 0) + (5)(0 - 3) = (-1)(4) + (2)(-1) + (5)(-3) = -4 - 2 - 15 = -21$.",
+          "Calculate the area: $A = \\frac{1}{2} |-21| = \\frac{21}{2} = 10.5$ square units. Since the area is not zero, the points are not collinear."
+        ],
+        "finalAnswer": "The points are not collinear; the area of the triangle is $10.5$ square units."
+      }
+    ],
+    "rapidRevision": [
+      "Distance formula is derived directly from the Pythagorean theorem.",
+      "Collinearity of three points implies the area of the triangle formed is exactly zero.",
+      "Mid-point formula is the special case of the section formula when $m=n=1$.",
+      "Centroid coordinates are the simple arithmetic mean of the vertex coordinates.",
+      "The section formula handles both internal and external division using signed ratios.",
+      "Always use absolute value when calculating area to ensure a positive result."
+    ],
+    "mnemonics": [
+      "For Section Formula: 'M-N over M+N' for internal division.",
+      "For Centroid: 'Average of all X's and 'Average of all Y's'."
+    ],
+    "ncertHighlights": [
+      "The NCERT emphasizes that the distance formula is a direct application of the Pythagorean theorem in the coordinate plane.",
+      "The concept of collinearity is tested by setting the area formula to zero, which is faster than slope comparison.",
+      "The centroid formula is presented as a direct average, simplifying the complex section formula application for $1:1$ division.",
+      "When dealing with external division, the denominator in the section formula becomes $m-n$, not $m+n$."
+    ],
+    "faqs": [
+      {
+        "question": "Can the distance between two points be negative?",
+        "answer": "No, distance is a physical length and must always be non-negative. The formula yields a positive result because the differences are squared before summing."
+      },
+      {
+        "question": "What is the difference between the mid-point and section formula?",
+        "answer": "The mid-point formula is a specific instance of the section formula where the ratio of division $m:n$ is $1:1$. The section formula is more general, accommodating any ratio."
+      },
+      {
+        "question": "How do I check if three points are on a line without using the area formula?",
+        "answer": "You can check if the slope between P and Q is equal to the slope between Q and R. If $m_{PQ} = m_{QR}$, the points are collinear, provided the points are distinct."
+      },
+      {
+        "question": "What is the significance of the Cartesian plane?",
+        "answer": "It provides a standardized, algebraic framework (ordered pairs) to represent and analyze geometric relationships (distance, area, division) using algebraic formulas."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-8-introduction-to-trigonometry",
+    "slug": "introduction-to-trigonometry",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 8,
+    "title": "Introduction to Trigonometry",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=8&title=Class%2010%20Mathematics%20%E2%80%94%20Introduction%20to%20Trigonometry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh108.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Introduction to Trigonometry: Comprehensive NCERT notes, essential formulas, identities, and CBSE/JEE revision guides for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Trigonometry in Class 10 relates angles of a right-angled triangle to the ratios of its sides (sine, cosine, tangent, etc.). Mastering the fundamental identities, such as $\\sin^2\\theta + \\cos^2\\theta = 1$, is crucial for solving all related problems.",
+    "sections": [
+      {
+        "heading": "1. Defining Trigonometric Ratios in a Right-Angled Triangle",
+        "paragraphs": [
+          "Trigonometry, literally meaning 'triangle measurement,' provides a systematic way to relate the angles of a right-angled triangle to the ratios of its side lengths. For an acute angle $\\theta$, we define the sides relative to $\\theta$: the side opposite $\\theta$ (Opposite, O), the side adjacent to $\\theta$ (Adjacent, A), and the hypotenuse (H). The primary ratios are defined as $\\sin\\theta = \\frac{O}{H}$, $\\cos\\theta = \\frac{A}{H}$, and $\\tan\\theta = \\frac{O}{A}$. These definitions form the bedrock of the entire chapter and must be memorized precisely.",
+          "Beyond these three, we derive the reciprocal ratios: cosecant ($\\csc\\theta = \\frac{H}{O}$), secant ($\\sec\\theta = \\frac{H}{A}$), and cotangent ($\\cot\\theta = \\frac{A}{O}$). Understanding which side is Opposite and which is Adjacent depends entirely on the angle $\\theta$ being considered, not the triangle itself. This distinction is a common point of confusion for beginners, so always label the sides relative to the specific angle $\\theta$ in question."
+        ],
+        "bullets": [
+          "SOH CAH TOA mnemonic helps recall: $\\sin = \\text{Opposite/Hypotenuse}$, $\\cos = \\text{Adjacent/Hypotenuse}$, $\\tan = \\text{Opposite/Adjacent}$.",
+          "The hypotenuse is always the side opposite the $90^\\circ$ angle and is the longest side."
+        ],
+        "table": {
+          "caption": "Summary of Trigonometric Ratios",
+          "headers": [
+            "Ratio",
+            "Definition (Sides)",
+            "Reciprocal"
+          ],
+          "rows": [
+            [
+              "$\\sin\\theta$",
+              "$O/H$",
+              "$\\csc\\theta$"
+            ],
+            [
+              "$\\cos\\theta$",
+              "$A/H$",
+              "$\\sec\\theta$"
+            ],
+            [
+              "$\\tan\\theta$",
+              "$O/A$",
+              "$\\cot\\theta$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Trigonometric Ratios for Standard Angles ($0^\\circ, 30^\\circ, 45^\\circ, 60^\\circ, 90^\\circ$)",
+        "paragraphs": [
+          "The values of trigonometric functions for standard angles are fixed and must be known without derivation for quick problem-solving in competitive exams. For instance, $\\sin(30^\\circ) = \\frac{1}{2}$ and $\\cos(60^\\circ) = \\frac{1}{2}$. These values are typically derived using special right triangles (30-60-90 and 45-45-90). Memorizing these values allows direct substitution into complex trigonometric expressions, saving significant calculation time.",
+          "These standard values are essential for simplifying expressions and solving equations where the angle is not explicitly given but can be inferred from the context of the problem. Always check if the required angle is one of these standard values before attempting complex algebraic manipulation, as direct substitution is usually faster and less error-prone."
+        ],
+        "bullets": [
+          "$\\sin(0^\\circ) = 0$ and $\\sin(90^\\circ) = 1$.",
+          "$\\tan(45^\\circ) = 1$ and $\\cot(45^\\circ) = 1$."
+        ],
+        "table": {
+          "caption": "Standard Angle Values Comparison",
+          "headers": [
+            "Angle",
+            "$\\sin$",
+            "$\\cos$",
+            "$\\tan$"
+          ],
+          "rows": [
+            [
+              "$0^\\circ$",
+              "0",
+              "1",
+              "0"
+            ],
+            [
+              "$30^\\circ$",
+              "$1/2$",
+              "$\\sqrt{3}/2$",
+              "$1/\\sqrt{3}$"
+            ],
+            [
+              "$45^\\circ$",
+              "$1/\\sqrt{2}$",
+              "$1/\\sqrt{2}$",
+              "1"
+            ],
+            [
+              "$60^\\circ$",
+              "$\\sqrt{3}/2$",
+              "$1/2$",
+              "$\\sqrt{3}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Trigonometric Identities and Their Applications",
+        "paragraphs": [
+          "The fundamental Pythagorean identity, $\\sin^2\\theta + \\cos^2\\theta = 1$, is the cornerstone of all trigonometric proofs. From this, we derive two other crucial identities: $1 - \\cos^2\\theta = \\sin^2\\theta$ and $1 - \\ \\sin^2\\theta = \\cos^2\\theta$. Furthermore, dividing the fundamental identity by $\\cos^2\\theta$ yields $\\tan^2\\theta + 1 = \\sec^2\\theta$, and dividing by $\\sin^2\\theta$ gives $1 + \\cot^2\\theta = \\csc^2\\theta$. These identities are used extensively to simplify expressions or convert between ratios.",
+          "When solving problems, always aim to express the equation in terms of a single trigonometric ratio (e.g., only $\\sin\\theta$ or only $\\tan\\theta$) using these identities. This transforms a complex trigonometric equation into a solvable algebraic equation, often quadratic, which is the standard procedure taught in Class 10."
+        ],
+        "bullets": [
+          "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ and $\\cot\\theta = \\frac{\\cos\\theta}{\\sin\\theta}$.",
+          "The identities hold true for all angles $\\theta$ for which the functions are defined (e.g., $\\cos\\theta \\neq 0$ when using $\\tan\\theta$)."
+        ],
+        "table": {
+          "caption": "Key Trigonometric Identities",
+          "headers": [
+            "Identity",
+            "Form",
+            "Application Note"
+          ],
+          "rows": [
+            [
+              "Pythagorean",
+              "$\\sin^2\\theta + \\cos^2\\theta = 1$",
+              "Most fundamental identity."
+            ],
+            [
+              "$\\tan/\\cot$",
+              "$\\tan\\theta = 1/\\cot\\theta$",
+              "Reciprocal relationship."
+            ],
+            [
+              "$\\sec/\\csc$",
+              "$\\sec^2\\theta - \\tan^2\\theta = 1$",
+              "Derived from the primary identity."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Complementary Angle Identities",
+        "paragraphs": [
+          "Complementary angles are two angles whose sum is $90^\\circ$ (e.g., $\\theta$ and $90^\\circ - \\theta$). The complementary angle identities state that the trigonometric function of an angle is equal to the co-function of its complement. Specifically, $\\sin(90^\\circ - \\theta) = \\cos\\theta$, $\\cos(90^\\circ - \\theta) = \\sin\\theta$, $\\tan(90^\\circ - \\theta) = \\cot\\theta$, and so on. These identities are vital for simplifying expressions involving sums or differences of angles that total $90^\\circ$.",
+          "A common trap is confusing $\\sin(90^\\circ - \\theta)$ with $\\sin(90^\\circ + \\theta)$. The latter expands using sum formulas, but for complementary angles, the relationship is a direct swap between sine and cosine, tangent and cotangent, etc. Always verify the sum is exactly $90^\\circ$ for these specific identities to apply."
+        ],
+        "bullets": [
+          "$\\sin(90^\\circ - \\theta) = \\cos\\theta$.",
+          "$\\tan(90^\\circ - \\theta) = \\cot\\theta$."
+        ],
+        "table": {
+          "caption": "Complementary Angle Swaps",
+          "headers": [
+            "Function",
+            "Angle $\\theta$",
+            "Equivalent Function at $90^\\circ - \\theta$"
+          ],
+          "rows": [
+            [
+              "$\\sin$",
+              "$\\theta$",
+              "$\\cos$"
+            ],
+            [
+              "$\\cos$",
+              "$\\theta$",
+              "$\\sin$"
+            ],
+            [
+              "$\\tan$",
+              "$\\theta$",
+              "$\\cot$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Pythagorean Identity",
+        "formula": "$\\sin^2\\theta + \\cos^2\\theta = 1$",
+        "variablesAndUnits": "$\\theta$ is an angle (degrees or radians); no SI unit for the ratio.",
+        "trapOrCondition": "Must be used carefully; cannot be used to find $\\theta$ directly without inverse functions."
+      },
+      {
+        "name": "Tangent Definition",
+        "formula": "$\\tan\\theta = \\frac{\\text{Opposite}}{\\text{Adjacent}}$",
+        "variablesAndUnits": "Ratio of side lengths; unitless.",
+        "trapOrCondition": "Requires a right-angled triangle context for the side definitions."
+      },
+      {
+        "name": "Complementary Identity (Sine/Cosine)",
+        "formula": "$\\sin(90^\\circ - \\theta) = \\cos\\theta$",
+        "variablesAndUnits": "$\\theta$ is an angle in degrees.",
+        "trapOrCondition": "Only valid when the sum of angles is exactly $90^\\circ$."
+      },
+      {
+        "name": "Quotient Identity",
+        "formula": "$\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$",
+        "variablesAndUnits": "Ratio of trigonometric functions; unitless.",
+        "trapOrCondition": "Undefined when $\\cos\\theta = 0$ (i.e., $\\theta = 90^\\circ$)."
+      },
+      {
+        "name": "Reciprocal Identity (Secant)",
+        "formula": "$\\sec\\theta = \\frac{1}{\\cos\\theta}$",
+        "variablesAndUnits": "Ratio of side lengths; unitless.",
+        "trapOrCondition": "Undefined when $\\cos\\theta = 0$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Evaluating Expression",
+        "problem": "Evaluate the expression: $\\frac{\\sin(30^\\circ) + \\cos(60^\\circ)}{\\tan(45^\\circ) + \\cot(45^\\circ)}$",
+        "solutionSteps": [
+          "Step 1: Substitute the standard values: $\\sin(30^\\circ) = 1/2$, $\\cos(60^\\circ) = 1/2$, $\\tan(45^\\circ) = 1$, $\\cot(45^\\circ) = 1$.",
+          "Step 2: Substitute these into the expression: $\\frac{1/2 + 1/2}{1 + 1}$.",
+          "Step 3: Simplify the numerator and denominator: $\\frac{1}{2}$."
+        ],
+        "finalAnswer": "$\\frac{1}{2}$"
+      },
+      {
+        "title": "Illustrative Example 2 — Identity Proof",
+        "problem": "Prove the identity: $\\sec\\theta - \\tan\\theta = \\frac{1 - \\sin\\theta}{\\cos\\theta}$",
+        "solutionSteps": [
+          "Step 1: Start with the Left Hand Side (LHS): $\\text{LHS} = \\sec\\theta - \\tan\\theta = \\frac{1}{\\cos\\theta} - \\frac{\\sin\\theta}{\\cos\\theta}$.",
+          "Step 2: Combine the fractions: $\\text{LHS} = \\frac{1 - \\sin\\theta}{\\cos\\theta}$.",
+          "Step 3: Since LHS equals the Right Hand Side (RHS), the identity is proven."
+        ],
+        "finalAnswer": "Identity Proven"
+      }
+    ],
+    "rapidRevision": [
+      "SOH CAH TOA applies only to acute angles in right triangles.",
+      "$\\sin^2\\theta + \\cos^2\\theta = 1$ is the most important identity.",
+      "Complementary angles sum to $90^\\circ$ (e.g., $\\sin(90^\\circ - \\theta) = \\cos\\theta$).",
+      "Standard angle values must be memorized for speed.",
+      "$\\tan\\theta$ is undefined when $\\cos\\theta = 0$.",
+      "The ratio definitions depend on the angle $\\theta$, not the triangle itself."
+    ],
+    "mnemonics": [
+      "SOH CAH TOA: Sine Opposite/Hypotenuse, Cosine Adjacent/Hypotenuse, Tangent Opposite/Adjacent.",
+      "Complementary Swap: Sine swaps with Cosine, Tangent swaps with Cotangent."
+    ],
+    "ncertHighlights": [
+      "The chapter strictly focuses on acute angles ($0^\\circ < \\theta < 90^\\circ$) in the context of right-angled triangles.",
+      "NCERT emphasizes deriving the other three ratios ($\\csc, \\sec, \\cot$) from the primary three.",
+      "Problems often require converting all terms to $\\sin\\theta$ and $\\cos\\theta$ before applying identities.",
+      "The relationship $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$ is used to handle division by zero cases."
+    ],
+    "faqs": [
+      {
+        "question": "Can I use trigonometric ratios for non-right-angled triangles in Class 10?",
+        "answer": "No, the definitions of $\\sin\\theta, \\cos\\theta, \\tan\\theta$ (SOH CAH TOA) are strictly defined only within the context of a right-angled triangle. Other triangles require the Law of Sines or Cosines, which are beyond this chapter."
+      },
+      {
+        "question": "What is the difference between $\\sin(90^\\circ - \\theta)$ and $\\sin(90^\\circ + \\theta)$?",
+        "answer": "$\\sin(90^\\circ - \\theta)$ equals $\\cos\\theta$ (complementary identity). $\\sin(90^\\circ + \\theta)$ equals $\\cos\\theta$ (sum angle identity), but the context of $90^\\circ$ sum is different."
+      },
+      {
+        "question": "If I have $\\sin\\theta = 3/5$, how do I find $\\cos\\theta$?",
+        "answer": "Use the Pythagorean identity: $\\cos^2\\theta = 1 - \\sin^2\\theta$. Thus, $\\cos\\theta = \\sqrt{1 - (3/5)^2} = 4/5$. Since $\\theta$ is acute, cosine is positive."
+      },
+      {
+        "question": "When should I use the complementary angle identity?",
+        "answer": "Use it when an expression involves two angles that sum up to $90^\\circ$, such as $\\sin(20^\\circ)$ and $\\cos(70^\\circ)$. They are equal because $20^\\circ + 70^\\circ = 90^\\circ$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-9-some-applications-of-trigonometry",
+    "slug": "some-applications-of-trigonometry",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 9,
+    "title": "Some Applications of Trigonometry",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 9,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=9&title=Class%2010%20Mathematics%20%E2%80%94%20Some%20Applications%20of%20Trigonometry",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh109.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Trigonometry Applications: Learn angles of elevation and depression, essential formulas, and solve CBSE/NCERT problems for top scores.",
+    "readTime": "11 min",
+    "keyTakeaway": "Trigonometry applications solve real-world problems involving heights and distances using angles of elevation and depression. The core concept relies on relating these angles to the sides of a right-angled triangle using sine, cosine, and tangent.",
+    "sections": [
+      {
+        "heading": "1. Understanding Angles of Elevation and Depression",
+        "paragraphs": [
+          "In trigonometry applications, the angle of elevation is the angle formed by the horizontal line of sight with the line of sight directed upwards to an object. This setup invariably forms a right-angled triangle where the height is the opposite side and the distance is the adjacent side. Understanding this concept is crucial before applying any trigonometric ratio.",
+          "Conversely, the angle of depression is the angle measured downwards from the horizontal line of sight to an object below the observer. Due to the property of alternate interior angles formed by parallel lines (the horizontal line and the ground), the angle of depression from the observer is always equal to the angle of elevation from the object to the observer. This equivalence simplifies problem setup significantly."
+        ],
+        "bullets": [
+          "Angle of Elevation: Measured upwards from the horizontal.",
+          "Angle of Depression: Measured downwards from the horizontal.",
+          "Key Rule: Angle of Depression = Angle of Elevation (Alternate Interior Angles)."
+        ],
+        "table": {
+          "caption": "Comparison of Trigonometric Applications Setup",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Angle of Elevation",
+              "Relates observer to object above",
+              "Used when looking up (e.g., tower height from ground)"
+            ],
+            [
+              "Angle of Depression",
+              "Relates observer to object below",
+              "Used when looking down (e.g., building height from a distant point)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Applying Trigonometric Ratios in Right Triangles",
+        "paragraphs": [
+          "The foundation of these problems rests entirely on the SOH CAH TOA definitions within a right-angled triangle. If 'h' is the height, 'd' is the horizontal distance, and 'L' is the line of sight, then $\\tan(\\theta) = \\frac{h}{d}$, $\\sin(\\theta) = \\frac{h}{L}$, and $\\cos(\\theta) = \\frac{d}{L}$. Students must correctly identify the opposite, adjacent, and hypotenuse relative to the angle $\\theta$ being used.",
+          "Often, we are given one side and an angle, and asked to find another side or the angle itself. For instance, if the distance $d$ is known and the angle $\\theta$ is given, the height $h$ is calculated as $h = d \\tan(\\theta)$. Remember that the trigonometric ratios are functions of the angle, not the side lengths themselves, unless the triangle is fixed."
+        ],
+        "bullets": [
+          "$\\tan(\\theta) = \\frac{\\text{Opposite}}{\\text{Adjacent}}$",
+          "$\\sin(\\theta) = \\frac{\\text{Opposite}}{\\text{Hypotenuse}}$",
+          "$\\cos(\\theta) = \\frac{\\text{Adjacent}}{\\text{Hypotenuse}}$"
+        ],
+        "table": {
+          "caption": "Trigonometric Ratio Application Summary",
+          "headers": [
+            "Ratio",
+            "Formula",
+            "When to Use"
+          ],
+          "rows": [
+            [
+              "Tangent",
+              "$\\tan(\\theta) = h/d$",
+              "When height and distance are needed"
+            ],
+            [
+              "Sine",
+              "$\\sin(\\theta) = h/L$",
+              "When height and line-of-sight are needed"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Solving for Unknown Distances and Heights",
+        "paragraphs": [
+          "Complex problems often involve two right-angled triangles sharing a common height or distance, such as a tower viewed from two different points on the ground. In such scenarios, setting up a system of two trigonometric equations (e.g., using $\\tan(\\theta_1)$ and $\\tan(\\theta_2)$) allows for the elimination of the unknown distance or height, leading to a single solvable equation for the required variable.",
+          "It is vital to maintain consistency in the diagram. If the observer moves away from the object, the angle of elevation decreases. If the observer moves closer, the angle increases. Always draw the scenario accurately to assign the correct angles to the correct sides of the triangle."
+        ],
+        "bullets": [
+          "System of equations approach is necessary for multi-triangle problems.",
+          "Angle change dictates distance change (closer $\\implies$ larger angle).",
+          "Ensure all units (meters, kilometers) are consistent throughout the calculation."
+        ],
+        "table": {
+          "caption": "Scenario Analysis Table",
+          "headers": [
+            "Scenario",
+            "Angle Trend",
+            "Distance Trend"
+          ],
+          "rows": [
+            [
+              "Observer approaches object",
+              "Angle increases",
+              "Distance decreases"
+            ],
+            [
+              "Observer moves away from object",
+              "Angle decreases",
+              "Distance increases"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Conceptual Pitfalls and Exam Traps",
+        "paragraphs": [
+          "A common error is confusing the angle of depression with the angle of elevation. Remember the alternate interior angles rule: they are equal. Another trap involves assuming the observer is at ground level; if the observer is on a building, the height of the observer must be added to the calculated height of the object to find the total height.",
+          "When solving for an angle, always use the inverse trigonometric functions, such as $\\theta = \\tan^{-1}(\\frac{h}{d})$. Ensure your calculator is set to Degree mode, as the input angles in NCERT problems are almost always in degrees, not radians, unless specified otherwise."
+        ],
+        "bullets": [
+          "Always check if the observer's height needs to be added.",
+          "Use inverse functions ($\\tan^{-1}$) when solving for angles.",
+          "Calculator mode must be set to Degrees."
+        ],
+        "table": {
+          "caption": "Error Checklist",
+          "headers": [
+            "Mistake",
+            "Correction",
+            "Impact"
+          ],
+          "rows": [
+            [
+              "Ignoring observer height",
+              "Add observer height to calculated height",
+              "Incorrect total height"
+            ],
+            [
+              "Using $\\sin$ instead of $\\tan$ for height/distance",
+              "Select ratio based on known/unknown sides",
+              "Incorrect side proportionality"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Tangent Ratio",
+        "formula": "$\\tan(\\theta) = \\frac{\\text{Opposite}}{\\text{Adjacent}}$",
+        "variablesAndUnits": "$\\theta$: Angle (degrees/radians); Opposite/Adjacent: Lengths (meters, km)",
+        "trapOrCondition": "Do not confuse this with $\\sin$ or $\\cos$ when calculating height from distance."
+      },
+      {
+        "name": "Angle Equivalence",
+        "formula": "$\\text{Angle of Depression} = \\text{Angle of Elevation}$",
+        "variablesAndUnits": "Angles in degrees or radians",
+        "trapOrCondition": "This equality holds only when the horizontal lines of sight are parallel."
+      },
+      {
+        "name": "Height Calculation",
+        "formula": "$h = d \\tan(\\theta)$",
+        "variablesAndUnits": "$h$: Height (m); $d$: Distance (m); $\\theta$: Angle (degrees)",
+        "trapOrCondition": "Ensure $d$ is the horizontal distance, not the line-of-sight hypotenuse."
+      },
+      {
+        "name": "Inverse Tangent",
+        "formula": "$\\theta = \\tan^{-1}(\\frac{h}{d})$",
+        "variablesAndUnits": "$\\theta$: Angle (degrees); $h, d$: Lengths (m)",
+        "trapOrCondition": "Calculator must be in DEGREE mode for standard NCERT problems."
+      },
+      {
+        "name": "Pythagorean Relation",
+        "formula": "$L^2 = h^2 + d^2$",
+        "variablesAndUnits": "$L$: Hypotenuse (m); $h, d$: Legs (m)",
+        "trapOrCondition": "Useful when both $h$ and $d$ are unknown, requiring two equations."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Tower Height from Ground",
+        "problem": "The angle of elevation of the top of a tower from a point on the ground, which is 30 meters away from the foot of the tower, is $30\\degree$. Find the height of the tower.",
+        "solutionSteps": [
+          "Identify the right triangle: Height ($h$) is opposite, Distance ($d=30$ m) is adjacent, Angle $\\theta = 30\\degree$.",
+          "Use the tangent ratio: $\\tan(30\\degree) = \\frac{h}{30}$.",
+          "Solve for $h$: $h = 30 \\tan(30\\degree) = 30 \\left(\\frac{1}{\\sqrt{3}}\\right) = \\frac{30\\sqrt{3}}{3} = 10\\sqrt{3}$ m."
+        ],
+        "finalAnswer": "Height of the tower is $10\\sqrt{3}$ meters."
+      },
+      {
+        "title": "Illustrative Example 2 — Angle of Elevation from a Building",
+        "problem": "An observer at a height of 10 meters on a building observes a car on the road at an angle of depression of $45\\degree$. Find the horizontal distance of the car from the building.",
+        "solutionSteps": [
+          "Draw the diagram: The angle of depression ($45\\degree$) equals the angle of elevation from the car to the observer (Alternate Interior Angles).",
+          "Let $d$ be the horizontal distance. In the right triangle, $\\tan(45\\degree) = \\frac{10}{d}$.",
+          "Since $\\tan(45\\degree) = 1$, we have $1 = \\frac{10}{d}$, which implies $d = 10$ m."
+        ],
+        "finalAnswer": "The horizontal distance of the car from the building is 10 meters."
+      }
+    ],
+    "rapidRevision": [
+      "Angle of Depression = Angle of Elevation due to alternate interior angles.",
+      "Always use $\\tan(\\theta) = \\text{Opposite}/\\text{Adjacent}$ for height/distance problems.",
+      "If the observer is elevated, add the observer's height to the calculated height.",
+      "Use $\\tan^{-1}$ when the angle itself is the unknown.",
+      "Ensure all distance units (m, km) are uniform before calculation.",
+      "The relationship is always based on a right-angled triangle formed by the line of sight."
+    ],
+    "mnemonics": [
+      "SOH CAH TOA: Sine Opposite-Hypotenuse, Cosine Adjacent-Hypotenuse, Tangent Opposite-Adjacent.",
+      "Elevation UP, Depression DOWN, but the angles are EQUAL."
+    ],
+    "ncertHighlights": [
+      "NCERT problems frequently involve a tower/building and a point on the ground, establishing the primary right triangle.",
+      "The concept of alternate interior angles is the conceptual bridge between elevation and depression.",
+      "When two points are involved (e.g., two distances $d_1, d_2$), the relationship is often $d_1 + d_2 = \\text{Total Distance}$.",
+      "Always sketch the scenario first; the diagram dictates which side is opposite/adjacent to which angle."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between angle of elevation and angle of depression?",
+        "answer": "Angle of elevation is measured upwards from the horizontal line of sight, while the angle of depression is measured downwards. Crucially, these two angles are equal due to parallel lines."
+      },
+      {
+        "question": "When should I use $\\sin$ instead of $\\tan$ in these problems?",
+        "answer": "Use $\\sin$ when you need to relate the height to the direct line-of-sight distance (the hypotenuse), not just the horizontal distance."
+      },
+      {
+        "question": "If the angle is given as $60\\degree$, do I use $\\tan(60\\degree)$ or $\\tan(30\\degree)$?",
+        "answer": "Use the angle explicitly given in the problem ($60\\degree$). The angle of depression only equals the angle of elevation; it does not change the given angle value."
+      },
+      {
+        "question": "Is the height always the 'opposite' side?",
+        "answer": "Yes, in the standard setup where the angle $\\theta$ is at the ground level, the height of the object is always the side opposite to $\\theta$."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-10-circles",
+    "slug": "circles",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 10,
+    "title": "Circles",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 10,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=10&title=Class%2010%20Mathematics%20%E2%80%94%20Circles",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh110.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Circles: NCERT concepts, theorems (tangent, chord), essential formulas, and CBSE/Foundation exam revision notes for guaranteed success.",
+    "readTime": "11 min",
+    "keyTakeaway": "The fundamental theorem states that the tangent at any point of a circle is perpendicular to the radius through the point of contact. The relationship between a tangent and a chord from the point of contact is crucial for solving geometry problems.",
+    "sections": [
+      {
+        "heading": "1. Defining Circles and Key Components",
+        "paragraphs": [
+          "A circle is the set of all points in a plane that are equidistant from a fixed point called the center. This fixed distance is known as the radius, denoted by $r$. Any line segment connecting the center to a point on the circle is a radius. The diameter is a chord passing through the center, and its length is $2r$. Understanding these basic definitions is the bedrock upon which all circle theorems are built, ensuring a solid conceptual foundation for advanced problem-solving in CBSE and JEE preparation.",
+          "Chords are line segments whose endpoints both lie on the circle. A diameter is the longest possible chord. The perpendicular drawn from the center of a circle to a chord bisects that chord. This property is vital because it allows us to use the Pythagorean theorem in right-angled triangles formed within the circle, simplifying complex geometric calculations significantly."
+        ],
+        "bullets": [
+          "Radius ($r$): Distance from center to any point on the circle.",
+          "Diameter ($d$): $d = 2r$, passes through the center.",
+          "Perpendicular from center to chord bisects the chord."
+        ],
+        "table": {
+          "caption": "Relationship between Center, Radius, and Chord",
+          "headers": [
+            "Component",
+            "Definition/Property",
+            "Application"
+          ],
+          "rows": [
+            [
+              "Center",
+              "Fixed point equidistant from all points on the circle",
+              "Used for defining radii and diameters"
+            ],
+            [
+              "Chord",
+              "Line segment with endpoints on the circle",
+              "Bisected by perpendicular from center"
+            ],
+            [
+              "Tangent",
+              "Line touching the circle at exactly one point",
+              "Perpendicular to radius at the point of contact"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Tangent-Radius Theorem: The Core Principle",
+        "paragraphs": [
+          "The most critical theorem in this chapter is that the tangent drawn to a circle at any point is perpendicular to the radius through the point of contact. If $P$ is the point of contact, and $O$ is the center, then the angle formed, $\\angle OPT$, where $OT$ is the radius, must be $90^\\circ$. This geometric certainty allows us to form right-angled triangles, making distance and length calculations straightforward, regardless of the circle's size or position in the plane.",
+          "Furthermore, the lengths of tangents drawn from an external point to a circle are always equal. If $P$ is an external point and $PA$ and $PB$ are tangents to the circle at $A$ and $B$ respectively, then $PA = PB$. This equality is frequently tested in problems involving quadrilaterals or isosceles triangles formed outside the circle, demanding precise application of this rule."
+        ],
+        "bullets": [
+          "Tangent $\\perp$ Radius at the point of contact.",
+          "Tangents drawn from an external point are equal in length.",
+          "This theorem is the basis for coordinate geometry applications involving circles."
+        ],
+        "table": {
+          "caption": "Tangent Properties Summary",
+          "headers": [
+            "Condition",
+            "Result",
+            "Exam Focus"
+          ],
+          "rows": [
+            [
+              "Tangent at point P",
+              "Radius OP $\\perp$ Tangent",
+              "Right angle formation"
+            ],
+            [
+              "External Point P",
+              "Tangent lengths equal ($PA=PB$)",
+              "Isosceles triangle formation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Intersecting Chords and Secants",
+        "paragraphs": [
+          "When two chords, say $AB$ and $CD$, intersect inside a circle at a point $E$, the product of the segments of one chord equals the product of the segments of the other chord. Mathematically, $AE \\cdot EB = CE \\cdot ED$. This theorem is purely based on the similarity of triangles formed by the intersecting chords, specifically $\\triangle AEC \\sim \\triangle DEB$.",
+          "Similarly, if a secant (a line intersecting the circle at two points) and a tangent are drawn from an external point $P$, the square of the length of the tangent segment equals the product of the external secant segment and the entire secant segment. If $PT$ is the tangent and $PAB$ is the secant, then $PT^2 = PA \\cdot PB$. These power of a point theorems are essential for advanced problem-solving beyond simple radius calculations."
+        ],
+        "bullets": [
+          "Intersecting Chords: $AE \\cdot EB = CE \\cdot ED$.",
+          "Tangent-Secant: $PT^2 = PA \\cdot PB$.",
+          "These theorems relate segment lengths without needing the circle's radius explicitly."
+        ],
+        "table": {
+          "caption": "Power of a Point Theorems",
+          "headers": [
+            "Configuration",
+            "Formula",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "Two Intersecting Chords",
+              "$AE \\cdot EB = CE \\cdot ED$",
+              "Intersection inside the circle"
+            ],
+            [
+              "Tangent and Secant",
+              "$PT^2 = PA \\cdot PB$",
+              "External point P"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Application of Pythagoras Theorem in Circles",
+        "paragraphs": [
+          "The relationship between the radius, the distance from the center to a chord, and half the chord length forms a right-angled triangle. If $O$ is the center, $M$ is the midpoint of chord $AB$, and $OA$ is the radius, then $\\triangle OMA$ is a right triangle with hypotenuse $OA = r$. Therefore, the relationship is $OM^2 + AM^2 = r^2$. This is a direct application of the Pythagorean theorem and is used to find unknown lengths when the radius and chord position are known.",
+          "Conversely, if we know the chord length and the distance of the chord from the center, we can determine the radius using $r = \\sqrt{OM^2 + (AB/2)^2}$. This ability to move between knowns and unknowns using the Pythagorean identity is the practical application of circle geometry in CBSE examinations, moving beyond rote memorization of theorems."
+        ],
+        "bullets": [
+          "Right triangle formed by radius, half-chord, and perpendicular from center.",
+          "Pythagorean relation: $d^2 + (c/2)^2 = r^2$, where $d$ is distance from center.",
+          "This method is preferred over complex coordinate geometry when possible."
+        ],
+        "table": {
+          "caption": "Geometric Relations in a Circle",
+          "headers": [
+            "Knowns",
+            "Unknown",
+            "Formula Used",
+            "Unit Check"
+          ],
+          "rows": [
+            [
+              "Radius ($r$), Distance ($d$)",
+              "Half-chord ($c/2$)",
+              "$r^2 = d^2 + (c/2)^2$",
+              "Length units (cm, m)"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Radius-Chord Relation (Pythagoras)",
+        "formula": "$r^2 = d^2 + (c/2)^2$",
+        "variablesAndUnits": "r: Radius (units); d: Perpendicular distance from center to chord (units); c: Chord length (units)",
+        "trapOrCondition": "Ensure $d$ is the perpendicular distance, not just any distance from the center."
+      },
+      {
+        "name": "Tangent-Radius Perpendicularity",
+        "formula": "Angle between tangent and radius at contact = $90^\\circ$",
+        "variablesAndUnits": "Angle in degrees",
+        "trapOrCondition": "This is a theorem, not a calculation; it defines the geometry."
+      },
+      {
+        "name": "Equal Tangent Lengths",
+        "formula": "$PA = PB$",
+        "variablesAndUnits": "PA, PB: Lengths of tangents (units)",
+        "trapOrCondition": "Only applies when P is an external point from which both tangents are drawn."
+      },
+      {
+        "name": "Intersecting Chords Theorem",
+        "formula": "$AE \\cdot EB = CE \\cdot ED$",
+        "variablesAndUnits": "AE, EB, CE, ED: Segment lengths of intersecting chords (units)",
+        "trapOrCondition": "The product of segments must be equal, not the sum."
+      },
+      {
+        "name": "Tangent-Secant Theorem",
+        "formula": "$PT^2 = PA \\cdot PB$",
+        "variablesAndUnits": "PT: Tangent length (units); PA: External secant segment (units); PB: Whole secant segment (units)",
+        "trapOrCondition": "PB must be the entire segment from P to the farther intersection point."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Radius from Chord Data",
+        "problem": "A chord of length $16 \\text{ cm}$ is at a distance of $6 \\text{ cm}$ from the center of a circle. Find the radius of the circle.",
+        "solutionSteps": [
+          "Let $r$ be the radius, $d = 6 \\text{ cm}$ be the distance, and $c = 16 \\text{ cm}$ be the chord length. Half the chord length is $c/2 = 8 \\text{ cm}$.",
+          "Apply the Pythagorean theorem: $r^2 = d^2 + (c/2)^2$.",
+          "Substitute values: $r^2 = 6^2 + 8^2 = 36 + 64 = 100$. Thus, $r = 10 \\text{ cm}$."
+        ],
+        "finalAnswer": "The radius of the circle is $10 \\text{ cm}$."
+      },
+      {
+        "title": "Illustrative Example 2 — Tangent and Secant Application",
+        "problem": "From an external point $P$, a tangent segment $PT$ touches a circle, and a secant $PAB$ intersects the circle at $A$ and $B$. If $PA = 4 \\text{ cm}$ and $PB = 12 \\text{ cm}$, find the length of the tangent $PT$.",
+        "solutionSteps": [
+          "Use the Tangent-Secant Theorem: $PT^2 = PA \\cdot PB$.",
+          "Substitute the given values: $PT^2 = 4 \\cdot 12 = 48$.",
+          "Solve for $PT$: $PT = \\sqrt{48} = 4\\sqrt{3} \\text{ cm}$."
+        ],
+        "finalAnswer": "The length of the tangent $PT$ is $4\\sqrt{3} \\text{ cm}$."
+      }
+    ],
+    "rapidRevision": [
+      "Tangent $\\perp$ Radius at the point of contact is the primary theorem.",
+      "Tangents from an external point are always equal in length.",
+      "Intersecting chords theorem relates segment products: $AE \\cdot EB = CE \\cdot ED$.",
+      "The relationship $r^2 = d^2 + (c/2)^2$ is a direct Pythagorean application.",
+      "Tangent-Secant: $PT^2 = PA \\cdot PB$.",
+      "All lengths in these theorems are measured in standard length units (e.g., cm, m)."
+    ],
+    "mnemonics": [
+      "T-R Rule: Tangent-Radius = Right Angle (90 degrees).",
+      "P-T Rule: Point-Tangent $\\text{Square} = \\text{External} \\times \\text{Whole}$ ($PT^2 = PA \\cdot PB$)."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the proof of the theorem that the perpendicular from the center to a chord bisects the chord.",
+      "Diagrams in NCERT clearly illustrate the right-angled triangle formed by the radius, half-chord, and perpendicular distance.",
+      "The distinction between a secant (two intersection points) and a tangent (one intersection point) is crucial.",
+      "The concept of 'Power of a Point' encompasses both intersecting chords and tangent-secant relations."
+    ],
+    "faqs": [
+      {
+        "question": "Is the radius always perpendicular to the tangent?",
+        "answer": "Yes, the radius drawn to the exact point where the tangent touches the circle is always perpendicular to that tangent, forming a $90^\\circ$ angle."
+      },
+      {
+        "question": "When can I use the intersecting chords theorem?",
+        "answer": "You can use $AE \\cdot EB = CE \\cdot ED$ only when two chords intersect strictly inside the circle, not when they intersect outside."
+      },
+      {
+        "question": "What is the difference between a chord and a diameter?",
+        "answer": "A chord is any line segment connecting two points on the circle. A diameter is a specific chord that must pass through the center of the circle, making it the longest chord."
+      },
+      {
+        "question": "If I know the chord length and distance from the center, how do I find the radius?",
+        "answer": "Use the Pythagorean theorem: $r = \\sqrt{d^2 + (c/2)^2}$. This forms a right triangle where the radius is the hypotenuse."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-11-areas-related-to-circles",
+    "slug": "areas-related-to-circles",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 11,
+    "title": "Areas Related to Circles",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 11,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=11&title=Class%2010%20Mathematics%20%E2%80%94%20Areas%20Related%20to%20Circles",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh111.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Areas Related to Circles: NCERT concepts, essential formulas, and CBSE/Foundation exam revision notes for guaranteed success.",
+    "readTime": "11 min",
+    "keyTakeaway": "Areas related to circles involve calculating areas of sectors, segments, and combined shapes using the radius and central angle. Remember that the area of a sector is proportional to the central angle, not the full circle area.",
+    "sections": [
+      {
+        "heading": "1. Understanding the Basics: Circle, Radius, and Area",
+        "paragraphs": [
+          "A circle is the set of all points equidistant from a central point, called the center. The distance from the center to any point on the circle is the radius, denoted by $r$. The total area enclosed by a circle is given by the fundamental formula $A = \\pi r^2$. This concept forms the bedrock for all subsequent calculations involving parts of a circle, such as sectors and segments.",
+          "The circumference, which is the perimeter of the circle, is calculated as $C = 2\\pi r$. It is crucial to distinguish between area (measured in square units, e.g., $m^2$) and circumference (measured in linear units, e.g., $m$). NCERT emphasizes that $\\pi$ is a constant, often approximated as $22/7$ or $3.14$, depending on the problem context."
+        ],
+        "bullets": [
+          "Radius ($r$) is the distance from the center to the circumference.",
+          "Area formula: $A = \\pi r^2$ (Unit: $m^2$)."
+        ],
+        "table": {
+          "caption": "Comparison of Circle Measures",
+          "headers": [
+            "Measure",
+            "Formula",
+            "SI Unit"
+          ],
+          "rows": [
+            [
+              "Area",
+              "$A = \\pi r^2$",
+              "meter squared ($m^2$)"
+            ],
+            [
+              "Circumference",
+              "$C = 2\\pi r$",
+              "meter ($m$)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Sector and Segment: Defining Parts of a Circle",
+        "paragraphs": [
+          "A sector of a circle is the region bounded by two radii and the arc intercepted between them. If the central angle is $\\theta$ (in degrees), the area of the sector is directly proportional to $\\theta$ relative to the full circle ($360^\\circ$). The formula derived is $A_{\\text{sector}} = \\frac{\\theta}{360} \\times \\pi r^2$. This proportionality is key to solving complex area problems.",
+          "A segment is the region bounded by a chord and the arc it subtends. The area of a segment is found by subtracting the area of the triangle formed by the two radii and the chord from the area of the corresponding sector. Specifically, $A_{\\text{segment}} = A_{\\text{sector}} - A_{\\text{triangle}}$. The area of the triangle is calculated using $A_{\\text{triangle}} = \\frac{1}{2} r^2 \\sin(\\theta)$."
+        ],
+        "bullets": [
+          "Sector Area: $A_{\\text{sector}} = \\frac{\\theta}{360} \\pi r^2$ ($\\theta$ in degrees).",
+          "Segment Area: $A_{\\text{segment}} = \\frac{\\theta}{360} \\pi r^2 - \\frac{1}{2} r^2 \\sin(\\theta)$."
+        ],
+        "table": {
+          "caption": "Area Calculation Summary",
+          "headers": [
+            "Region",
+            "Formula ($\\theta$ in degrees)",
+            "When to Use"
+          ],
+          "rows": [
+            [
+              "Sector",
+              "$\\frac{\\theta}{360} \\pi r^2$",
+              "When the boundary includes two radii."
+            ],
+            [
+              "Segment",
+              "$\\frac{\\theta}{360} \\pi r^2 - \\frac{1}{2} r^2 \\sin(\\theta)$",
+              "When the boundary is a chord and an arc."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Combining Shapes: Finding Areas of Composite Figures",
+        "paragraphs": [
+          "Many real-world problems require finding the area of composite figures, such as a circle with a part removed (e.g., a ring or annulus) or a shape formed by a sector and a triangle. The strategy here is always decomposition: break the complex shape into simpler, known geometric figures (circles, sectors, triangles) and then use addition or subtraction based on the required area.",
+          "For an annulus (the region between two concentric circles), the area is found by subtracting the area of the inner circle from the area of the outer circle. If the outer radius is $R$ and the inner radius is $r$, the area is $A_{\\text{annulus}} = \\pi R^2 - \\pi r^2 = \\pi (R^2 - r^2)$. This subtraction principle applies universally to finding the area of the shaded region in diagrams."
+        ],
+        "bullets": [
+          "Composite Area = Sum/Difference of component areas.",
+          "Annulus Area: $A = \\pi (R^2 - r^2)$."
+        ],
+        "table": {
+          "caption": "Area Combination Strategy",
+          "headers": [
+            "Scenario",
+            "Operation",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Shaded inside a circle",
+              "Subtraction",
+              "Circle Area - Unshaded Area"
+            ],
+            [
+              "Combined shape (Sector + Triangle)",
+              "Addition",
+              "Area Sector + Area Triangle"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Important Considerations and Exam Traps",
+        "paragraphs": [
+          "A common trap is confusing the central angle $\\theta$ used for sector area with the angle of the triangle. Ensure $\\theta$ is used consistently in both the sector and the triangle area calculation. Furthermore, when dealing with segments, always verify if the given angle is in degrees or radians; NCERT primarily uses degrees for this chapter, but JEE/advanced problems might require radian conversion, where $A_{\\text{sector}} = \\frac{1}{2} r^2 \\theta$ ($\\theta$ in radians).",
+          "When calculating the area of a segment, if the chord length is given instead of the angle, you must first use trigonometry (e.g., Law of Cosines or properties of isosceles triangles) to find the central angle $\\theta$ before applying the segment area formula. Precision in unit handling (e.g., cm vs m) is non-negotiable for correct final answers."
+        ],
+        "bullets": [
+          "Check angle units ($\\theta$ in degrees vs radians).",
+          "Segment Area requires both sector area and triangle area subtraction.",
+          "Always verify if the shaded region is a sector, segment, or composite."
+        ],
+        "table": {
+          "caption": "Unit Check Summary",
+          "headers": [
+            "Quantity",
+            "Unit",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Radius ($r$)",
+              "Length Unit (m)",
+              "Input for Area must be squared"
+            ],
+            [
+              "Area ($A$)",
+              "Square Unit ($m^2$)",
+              "Final answer unit"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Area of a Circle",
+        "formula": "$A = \\pi r^2$",
+        "variablesAndUnits": "$A$: Area ($m^2$); $r$: Radius (m); $\\pi$: Constant ($\\approx 3.14$ or $22/7$)",
+        "trapOrCondition": "Do not confuse with circumference; area requires squaring the radius."
+      },
+      {
+        "name": "Area of a Sector (Degrees)",
+        "formula": "$A_{\\text{sector}} = \\frac{\\theta}{360} \\pi r^2$",
+        "variablesAndUnits": "$\\theta$: Central angle (degrees); $r$: Radius (m)",
+        "trapOrCondition": "If $\\theta$ is in radians, use $A = \\frac{1}{2} r^2 \\theta$."
+      },
+      {
+        "name": "Area of a Segment",
+        "formula": "$A_{\\text{segment}} = \\frac{\\theta}{360} \\pi r^2 - \\frac{1}{2} r^2 \\sin(\\theta)$",
+        "variablesAndUnits": "$\\theta$: Central angle (degrees); $r$: Radius (m)",
+        "trapOrCondition": "Requires calculating the triangle area using the sine formula, not base times height directly unless height is known."
+      },
+      {
+        "name": "Area of an Annulus",
+        "formula": "$A_{\\text{annulus}} = \\pi (R^2 - r^2)$",
+        "variablesAndUnits": "$R$: Outer radius (m); $r$: Inner radius (m)",
+        "trapOrCondition": "Ensure $R > r$; the area is always positive."
+      },
+      {
+        "name": "Circumference of a Circle",
+        "formula": "$C = 2\\pi r$",
+        "variablesAndUnits": "$C$: Circumference (m); $r$: Radius (m)",
+        "trapOrCondition": "Linear measurement, not area; units must be linear."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Area of a Sector",
+        "problem": "A sector of a circle with radius 14 cm and central angle $60^\\circ$ needs its area calculated. Use $\\pi = 22/7$.",
+        "solutionSteps": [
+          "Identify given values: $r = 14$ cm, $\\theta = 60^\\circ$.",
+          "Apply the sector area formula: $A_{\\text{sector}} = \\frac{60}{360} \\times \\frac{22}{7} \\times 14^2$.",
+          "Calculate: $A_{\\text{sector}} = \\frac{1}{6} \\times \\frac{22}{7} \\times 196 = \\frac{1}{6} \\times 22 \\times 28 = 154$ cm$^2$."
+        ],
+        "finalAnswer": "Area of the sector is $154 \\text{ cm}^2$"
+      },
+      {
+        "title": "Illustrative Example 2 — Area of a Segment",
+        "problem": "Find the area of a segment of a circle with radius 10 cm and central angle $90^\\circ$. Use $\\pi = 3.14$.",
+        "solutionSteps": [
+          "Calculate Sector Area: $A_{\\text{sector}} = \\frac{90}{360} \\times 3.14 \\times 10^2 = \\frac{1}{4} \\times 314 = 78.5 \\text{ cm}^2$.",
+          "Calculate Triangle Area: $A_{\\text{triangle}} = \\frac{1}{2} (10)(10) \\sin(90^\\circ) = 50 \\times 1 = 50 \\text{ cm}^2$.",
+          "Calculate Segment Area: $A_{\\text{segment}} = 78.5 - 50 = 28.5 \\text{ cm}^2$."
+        ],
+        "finalAnswer": "Area of the segment is $28.5 \\text{ cm}^2$"
+      }
+    ],
+    "rapidRevision": [
+      "Sector area depends on the ratio $\\theta/360$.",
+      "Segment area = Sector Area - Triangle Area.",
+      "Annulus area is the difference of two circle areas: $\\pi (R^2 - r^2)$.",
+      "Always check if the angle $\\theta$ is in degrees or radians.",
+      "Area units are always squared (e.g., $m^2$), while circumference units are linear (e.g., $m$).",
+      "For $90^\\circ$ segment, the triangle is a right-angled isosceles triangle."
+    ],
+    "mnemonics": [
+      "S-S Rule: Sector uses $\\theta/360$; Segment uses Sector minus Triangle.",
+      "A-A Rule: Annulus Area = Outer Area minus Inner Area."
+    ],
+    "ncertHighlights": [
+      "NCERT frequently presents problems where the shaded region is a segment, requiring the full subtraction method.",
+      "The relationship $A_{\\text{sector}} = \\frac{\\theta}{360} \\pi r^2$ is derived directly from the proportionality of the arc length to the circumference.",
+      "When dealing with concentric circles (annulus), the radii $R$ and $r$ must be clearly identified as outer and inner.",
+      "The $\\sin(\\theta)$ term in the triangle area calculation is crucial; do not substitute it with $\\theta$."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a sector and a segment?",
+        "answer": "A sector is bounded by two radii and an arc, while a segment is bounded by a chord and the corresponding arc. The segment area is always smaller than the sector area for the same central angle."
+      },
+      {
+        "question": "When should I use $\\pi = 22/7$ versus $3.14$?",
+        "answer": "Use $22/7$ if the radius or diameter is a multiple of 7 (e.g., 14, 21). Use $3.14$ or the calculator value for other radii to maintain precision unless specified otherwise by the question."
+      },
+      {
+        "question": "How do I find the segment area if only the chord length and radius are given?",
+        "answer": "You must first use trigonometry (e.g., by splitting the isosceles triangle formed by the radii and chord) to find the central angle $\\theta$. Then, use the standard segment area formula."
+      },
+      {
+        "question": "Is the area of a sector proportional to the arc length?",
+        "answer": "Yes, the area of a sector is proportional to the arc length, as both are directly proportional to the central angle $\\theta$. This proportionality is the basis for the $\\theta/360$ factor."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-12-surface-areas-and-volumes",
+    "slug": "surface-areas-and-volumes",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 12,
+    "title": "Surface Areas and Volumes",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 12,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 12 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=12&title=Class%2010%20Mathematics%20%E2%80%94%20Surface%20Areas%20and%20Volumes",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh112.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Surface Areas and Volumes notes for CBSE, JEE, and NEET. Comprehensive formulas, NCERT concepts, and rapid revision guides.",
+    "readTime": "11 min",
+    "keyTakeaway": "This chapter focuses on calculating the total surface area and volume of standard 3D shapes like cubes, cuboids, cylinders, cones, and spheres. Understanding how these shapes combine (e.g., a cone on a cylinder) is crucial for complex problem-solving.",
+    "sections": [
+      {
+        "heading": "1. Understanding Surface Area vs. Volume in 3D Shapes",
+        "paragraphs": [
+          "Surface Area (SA) refers to the total area covering the exterior of a three-dimensional object, measured in square units (e.g., $m^2$). It is essential when calculating the amount of material needed to paint or wrap an object. Volume (V), conversely, measures the amount of three-dimensional space occupied by the object, measured in cubic units (e.g., $m^3$). In problems involving melting and recasting, the volume remains constant, while the surface area changes.",
+          "The distinction between Total Surface Area (TSA) and Lateral Surface Area (LSA) is vital. LSA is the area of the curved or side faces only, excluding the bases. TSA is the sum of the LSA and the areas of all the bases. For a closed solid, TSA = LSA + Area of Bases. For an open solid (like a cylindrical tank without a top), TSA = LSA + Area of one base."
+        ],
+        "bullets": [
+          "SA units are always squared (e.g., $cm^2$).",
+          "Volume units are always cubed (e.g., $cm^3$).",
+          "When shapes are combined, calculate the exposed surface area only, not the internal joining surfaces."
+        ],
+        "table": {
+          "caption": "Comparison of Key 3D Solids Properties",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Cube",
+              "TSA = $6a^2$, V = $a^3$",
+              "All edges ($a$) are equal."
+            ],
+            [
+              "Cylinder",
+              "TSA = $2\\pi r(h+r)$, V = $\\pi r^2 h$",
+              "Height ($h$) and radius ($r$) are independent."
+            ],
+            [
+              "Sphere",
+              "TSA = $4\\pi r^2$, V = $\\frac{4}{3}\\pi r^3$",
+              "Only one dimension ($r$) is needed."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. The Principle of Volume Conservation in Melting and Recasting",
+        "paragraphs": [
+          "A fundamental concept tested in this chapter is the conservation of volume. If a solid object of one shape is melted and recast into another shape (e.g., a cone into a sphere), the volume of the original object must exactly equal the volume of the new object. This principle allows us to find unknown dimensions when the material is conserved, even if the surface area changes drastically.",
+          "This principle applies universally to uniform materials. For instance, if a metal sphere is melted to form a cylinder, then $V_{sphere} = V_{cylinder}$. Students often mistakenly equate surface areas; remember, volume is conserved, not surface area, unless the shapes are identical."
+        ],
+        "bullets": [
+          "Volume remains constant during melting/recasting.",
+          "Surface Area generally changes.",
+          "Ensure all units are converted to a consistent base unit (e.g., meters or centimeters) before calculation."
+        ],
+        "table": {
+          "caption": "Volume Conservation Application",
+          "headers": [
+            "Initial State",
+            "Final State",
+            "Governing Rule"
+          ],
+          "rows": [
+            [
+              "Solid A (e.g., Cube)",
+              "Solid B (e.g., Cylinder)",
+              "Volume A = Volume B"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Combined Solids: Calculating Exposed Surface Area",
+        "paragraphs": [
+          "When solids are joined (e.g., a cone mounted on a cylinder), the surface area calculation must exclude the area where the two solids are joined, as this internal surface is not exposed to the outside environment. For a cone on a cylinder, the exposed SA is: (LSA of Cylinder) + (Area of Cylinder Base) + (LSA of Cone). The circular base where the cone meets the cylinder is internal and must be subtracted.",
+          "This requires careful visualization of the composite figure. If the cone base perfectly matches the cylinder top, the area of the cone base ($\\pi r^2$) is subtracted from the cylinder's top area ($\\pi r^2$), effectively canceling out the internal joining area. Always check if the problem asks for TSA or LSA of the composite figure."
+        ],
+        "bullets": [
+          "Internal joining surfaces are NOT included in the external surface area.",
+          "LSA of a cone is $\\pi r l$, where $l$ is the slant height, $l = \\sqrt{r^2 + h^2}$.",
+          "TSA of a closed cylinder is $2\\pi r(h+r)$."
+        ],
+        "table": {
+          "caption": "Surface Area Components for Composite Shapes",
+          "headers": [
+            "Component",
+            "Formula Contribution",
+            "Exclusion Rule"
+          ],
+          "rows": [
+            [
+              "Cylinder Base",
+              "$\\pi r^2$",
+              "Include if the bottom is exposed."
+            ],
+            [
+              "Cylinder Side",
+              "$2\\pi r h$",
+              "Always include (LSA)."
+            ],
+            [
+              "Cone Side",
+              "$\\pi r l$",
+              "Always include (LSA)."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Practical Applications and Unit Consistency",
+        "paragraphs": [
+          "In real-world problems, dimensions are often given in mixed units (e.g., meters and centimeters). Before applying any formula, convert everything to a single, consistent unit (preferably SI units like meters). For example, $50 \\text{ cm} = 0.5 \\text{ m}$. Remember that if the input unit is $cm$, the resulting area will be in $cm^2$ and volume in $cm^3$.",
+          "When dealing with capacity (like water tanks), volume calculations directly translate to capacity. $1 \\text{ m}^3 = 1000 \\text{ Litres}$. This conversion is a frequent NTA trap. If the volume is calculated in $cm^3$, divide by 1000 to get Litres."
+        ],
+        "bullets": [
+          "Always convert units first.",
+          "Capacity conversion: $1 \\text{ m}^3 = 1000 \\text{ L}$.",
+          "Check if the question asks for material needed (SA) or space occupied (V)."
+        ],
+        "table": {
+          "caption": "Unit Conversion Summary",
+          "headers": [
+            "Volume Unit",
+            "Equivalent in SI",
+            "Conversion Factor"
+          ],
+          "rows": [
+            [
+              "$\\text{cm}^3$",
+              "$\\text{m}^3$",
+              "$10^{-6}$"
+            ],
+            [
+              "$\\text{L}$",
+              "$\\text{m}^3$",
+              "$0.001$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Volume of Cylinder",
+        "formula": "V = $\\pi r^2 h$",
+        "variablesAndUnits": "V in $\\text{m}^3$, $r$ in $\\text{m}$, $h$ in $\\text{m}$",
+        "trapOrCondition": "Do not confuse volume ($\\text{m}^3$) with capacity (L) without conversion."
+      },
+      {
+        "name": "Total Surface Area of Sphere",
+        "formula": "TSA = $4\\pi r^2$",
+        "variablesAndUnits": "TSA in $\\text{m}^2$, $r$ in $\\text{m}$",
+        "trapOrCondition": "Never use $2\\pi r^2$ for the total surface area of a closed sphere."
+      },
+      {
+        "name": "Slant Height of Cone",
+        "formula": "l = $\\sqrt{r^2 + h^2}$",
+        "variablesAndUnits": "l, $r$, $h$ in $\\text{m}$",
+        "trapOrCondition": "This is a direct application of Pythagoras theorem; $l$ is the hypotenuse."
+      },
+      {
+        "name": "Volume Conservation",
+        "formula": "$V_{initial} = V_{final}$",
+        "variablesAndUnits": "V in $\\text{m}^3$",
+        "trapOrCondition": "Surface Area is NOT conserved unless the shapes are identical."
+      },
+      {
+        "name": "TSA of Closed Cuboid",
+        "formula": "TSA = $2(lb + bh + hl)$",
+        "variablesAndUnits": "TSA in $\\text{m}^2$, $l, b, h$ in $\\text{m}$",
+        "trapOrCondition": "Ensure all dimensions are in the same unit before multiplication."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Example 1 — Melting a Sphere into a Cylinder",
+        "problem": "A sphere of radius $6 \\text{ cm}$ is melted and recast into a cylinder of radius $3 \\text{ cm}$. Find the height of the cylinder.",
+        "solutionSteps": [
+          "Step 1: Calculate the volume of the sphere: $V_{sphere} = \\frac{4}{3}\\pi (6)^3 = 288\\pi \\text{ cm}^3$.",
+          "Step 2: Apply volume conservation: $V_{cylinder} = 288\\pi \\text{ cm}^3$.",
+          "Step 3: Use cylinder volume formula: $\\pi (3)^2 h = 288\\pi \\implies 9h = 288 \\implies h = 32 \\text{ cm}$."
+        ],
+        "finalAnswer": "The height of the cylinder is $32 \\text{ cm}$."
+      },
+      {
+        "title": "Example 2 — Composite Solid Surface Area",
+        "problem": "A toy is in the form of a cone mounted on a hemisphere of the same radius $3.5 \\text{ cm}$. If the total height of the toy is $15.5 \\text{ cm}$, find its total surface area (use $\\pi = \\frac{22}{7}$).",
+        "solutionSteps": [
+          "Step 1: Find the cone height: $h_{cone} = 15.5 - 3.5 = 12 \\text{ cm}$.",
+          "Step 2: Calculate cone slant height: $l = \\sqrt{3.5^2 + 12^2} = \\sqrt{12.25 + 144} = \\sqrt{156.25} = 12.5 \\text{ cm}$.",
+          "Step 3: Calculate exposed SA: $SA = (\\text{LSA of Cone}) + (\\text{CSA of Hemisphere}) = \\pi r l + 2\\pi r^2$.",
+          "Step 4: Substitute values: $SA = \\frac{22}{7} (3.5)(12.5) + 2\\frac{22}{7} (3.5)^2 = 110 + 77 = 187 \\text{ cm}^2$."
+        ],
+        "finalAnswer": "The total surface area of the toy is $187 \\text{ cm}^2$."
+      }
+    ],
+    "rapidRevision": [
+      "Volume conservation ($V_{initial} = V_{final}$) is the key principle for melting/recasting.",
+      "Exposed SA of combined solids excludes the internal joining circular base.",
+      "For a cone, $l = \\sqrt{r^2 + h^2}$ is mandatory for LSA calculation.",
+      "Unit consistency is paramount; convert all inputs to a single unit before calculation.",
+      "Capacity conversion: $1 \\text{ m}^3 = 1000 \\text{ Litres}$."
+    ],
+    "mnemonics": [
+      "Sphere SA: $4\\pi r^2$ (Four times the area of one great circle).",
+      "Combined SA: 'Exposed only' means subtract the hidden circle."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes the difference between TSA (all surfaces) and LSA (curved/side surfaces) for composite figures.",
+      "The relationship $l = \\sqrt{r^2 + h^2}$ must be derived or used for cones, not assumed.",
+      "Problems often involve converting between $\\text{cm}^3$ and Litres, testing unit awareness.",
+      "When a solid is cut (e.g., a sphere cut into hemispheres), the new exposed flat circular area must be added to the original curved surface area."
+    ],
+    "faqs": [
+      {
+        "question": "Should I use $\\pi$ or $22/7$ in Class 10 problems?",
+        "answer": "Use $22/7$ if the radius or height is a multiple of 7 (e.g., $7, 14, 3.5$). Otherwise, use the $\\pi$ button on your calculator for precision, unless the question specifies a value for $\\pi$."
+      },
+      {
+        "question": "What is the surface area of a hollow cylinder?",
+        "answer": "A hollow cylinder's SA includes the outer curved surface, inner curved surface, and the areas of both top and bottom rings (if applicable). If it's a pipe, only LSA is usually considered."
+      },
+      {
+        "question": "Is the volume of a cone always less than a cylinder with the same base and height?",
+        "answer": "Yes, the volume of a cone is exactly one-third the volume of a cylinder with identical base radius ($r$) and height ($h$), i.e., $V_{cone} = \\frac{1}{3} \\pi r^2 h$."
+      },
+      {
+        "question": "When calculating the surface area of a composite solid, what do I do with the shared base?",
+        "answer": "The shared base is internal and therefore not part of the external surface area. It must be excluded from the total calculation to avoid double-counting the material inside the join."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-13-statistics",
+    "slug": "statistics",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 13,
+    "title": "Statistics",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 13,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=13&title=Class%2010%20Mathematics%20%E2%80%94%20Statistics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh113.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Statistics: Mean, Median, Mode, Ogives, and Empirical Relation for CBSE & Foundation exams. Essential formulas and rapid revision notes.",
+    "readTime": "12 min",
+    "keyTakeaway": "Statistics in Class 10 focuses on measures of central tendency (Mean, Median, Mode) for grouped and ungrouped data, and graphical representation using Ogives. The empirical relationship $3 \\text{ Median} = \\text{Mode} + 2 \\text{ Mean}$ is crucial for quick estimation.",
+    "sections": [
+      {
+        "heading": "1. Understanding Measures of Central Tendency",
+        "paragraphs": [
+          "Measures of central tendency aim to find a single value that best represents the entire dataset, summarizing its typical value. For ungrouped data, the Mean ($\\bar{x}$), Median, and Mode are calculated directly from the observations. However, for large datasets presented in the form of a frequency distribution (grouped data), we use specific formulas that account for the class intervals, ensuring the representative value is within the distribution's core.",
+          "The Mean is the arithmetic average, while the Median is the middle value when data is ordered, making it robust against extreme outliers. The Mode is the most frequently occurring observation. Choosing the appropriate measure depends on the data type; for skewed data, the Median is preferred over the Mean, whereas the Mode is useful for categorical data."
+        ],
+        "bullets": [
+          "Mean: Sum of all observations divided by the total number of observations ($N$).",
+          "Median: The value at the $\\frac{N+1}{2}$ position for odd $N$, or the average of the $\\frac{N}{2}$ and $\\frac{N}{2}+1$ positions for even $N$.",
+          "Mode: The value with the highest frequency."
+        ],
+        "table": {
+          "caption": "Comparison of Central Tendency Measures",
+          "headers": [
+            "Measure",
+            "Best Used When",
+            "Sensitivity to Outliers"
+          ],
+          "rows": [
+            [
+              "Mean",
+              "Data is symmetrically distributed",
+              "High"
+            ],
+            [
+              "Median",
+              "Data is skewed or has outliers",
+              "Low"
+            ],
+            [
+              "Mode",
+              "Data is categorical or needs peak identification",
+              "None"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Calculating Mean for Grouped Data",
+        "paragraphs": [
+          "When data is grouped into classes, we cannot simply sum the observations. Instead, we use the class mark, $x_i = \\frac{\\text{Lower Limit} + \\text{Upper Limit}}{2}$, as a representative value for each class. The Mean for grouped data is calculated as $\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$. This method assumes that all observations within a class are concentrated at the class mark, which is a standard approximation in statistics.",
+          "For the Median and Mode of grouped data, we must first locate the median class or modal class using cumulative frequencies ($cf$). The formulas involve the class size ($h$) and the frequency of the respective class, ensuring precision within the interval."
+        ],
+        "bullets": [
+          "Mean (Grouped): $\\bar{x} = \\frac{\\sum f_i x_i}{N}$",
+          "Median (Grouped): $\\text{Median} = L + \\left( \\frac{\\frac{N}{2} - cf_p}{f_m} \\right) \\times h$",
+          "Mode (Grouped): $\\text{Mode} = L + \\left( \\frac{f_m - f_1}{(f_m - f_1) + (f_m - f_2)} \\right) \\times h$"
+        ],
+        "table": {
+          "caption": "Key Variables in Grouped Data Formulas",
+          "headers": [
+            "Symbol",
+            "Meaning",
+            "Unit/Context"
+          ],
+          "rows": [
+            [
+              "$L$",
+              "Lower boundary of the class containing the required measure",
+              "Data Range"
+            ],
+            [
+              "$h$",
+              "Class size (width)",
+              "Unit of data"
+            ],
+            [
+              "$N$",
+              "Total frequency ($\\sum f_i$)",
+              "Count"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Graphical Representation using Ogives",
+        "paragraphs": [
+          "Ogives are cumulative frequency curves. A less than type ogive plots the upper class boundaries against the cumulative frequency, while a more than type ogive plots the lower class boundaries against the cumulative frequency. The intersection point of the less than and more than ogives precisely gives the Median of the data set.",
+          "To find the Median graphically, one draws both ogives on the same scale. The point where they cross corresponds to the median value on the x-axis. This graphical method is excellent for visualization but requires careful plotting to avoid reading errors, especially when dealing with large datasets."
+        ],
+        "bullets": [
+          "Less than Ogive: Plots upper boundary vs. $cf$.",
+          "More than Ogive: Plots lower boundary vs. $cf$.",
+          "Median is the intersection point of the two ogives."
+        ],
+        "table": {
+          "caption": "Ogives and Median Determination",
+          "headers": [
+            "Type of Ogive",
+            "X-axis Value",
+            "Use in Median Calculation",
+            "Exam Tip"
+          ],
+          "rows": [
+            [
+              "Less than",
+              "Upper Class Boundary",
+              "Intersection Point",
+              "Always use both ogives"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. The Empirical Relationship and NTA Traps",
+        "paragraphs": [
+          "For moderately skewed distributions, the relationship $3 \\text{ Median} = \\text{Mode} + 2 \\text{ Mean}$ holds true. This is a powerful tool for estimating one measure if the other two are known, saving significant calculation time. A common NTA trap is applying this formula when the distribution is highly skewed or not unimodal; in such cases, the approximation may be inaccurate.",
+          "Remember that the Mean is sensitive to extreme values, while the Median is resistant. If a dataset contains a few extremely large or small values (outliers), the Median provides a much more representative measure of the 'typical' central value than the Mean."
+        ],
+        "bullets": [
+          "Empirical Formula: $3 \\text{ Median} = \\text{Mode} + 2 \\text{ Mean}$",
+          "Use this only for moderately skewed distributions.",
+          "If data is perfectly symmetrical, Mean = Median = Mode."
+        ],
+        "table": {
+          "caption": "Symmetry vs. Skewness",
+          "headers": [
+            "Distribution Type",
+            "Relationship",
+            "Implication"
+          ],
+          "rows": [
+            [
+              "Symmetrical",
+              "Mean = Median = Mode",
+              "Best representation"
+            ],
+            [
+              "Positively Skewed",
+              "Mode < Median < Mean",
+              "Tail points right"
+            ],
+            [
+              "Negatively Skewed",
+              "Mean < Median < Mode",
+              "Tail points left"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mean for Grouped Data",
+        "formula": "$\\bar{x} = \\frac{\\sum f_i x_i}{N}$",
+        "variablesAndUnits": "$f_i$: Frequency (unitless); $x_i$: Class mark (unit of data); $N$: Total frequency (unitless).",
+        "trapOrCondition": "Must use class marks ($x_i$), not the lower or upper limits."
+      },
+      {
+        "name": "Median for Grouped Data",
+        "formula": "$\\text{Median} = L + \\left( \\frac{\\frac{N}{2} - cf_p}{f_m} \\right) \\times h$",
+        "variablesAndUnits": "$L$: Lower boundary of median class (unit of data); $N$: Total frequency (unitless); $cf_p$: Cumulative frequency preceding median class (unitless); $f_m$: Frequency of median class (unitless); $h$: Class size (unit of data).",
+        "trapOrCondition": "Ensure $cf_p$ is the cumulative frequency of the class immediately before the median class."
+      },
+      {
+        "name": "Mode for Grouped Data",
+        "formula": "$\\text{Mode} = L + \\left( \\frac{f_m - f_1}{(f_m - f_1) + (f_m - f_2)} \\right) \\times h$",
+        "variablesAndUnits": "$L$: Lower boundary of modal class (unit of data); $f_m$: Highest frequency (unitless); $f_1$: Frequency preceding modal class (unitless); $f_2$: Frequency succeeding modal class (unitless); $h$: Class size (unit of data).",
+        "trapOrCondition": "The denominator must sum the differences from the highest frequency."
+      },
+      {
+        "name": "Empirical Relationship",
+        "formula": "$3 \\text{ Median} = \\text{Mode} + 2 \\text{ Mean}$",
+        "variablesAndUnits": "All measures are unitless representations of the data's central tendency.",
+        "trapOrCondition": "Only valid for moderately skewed distributions; not for perfectly symmetrical or highly skewed data."
+      },
+      {
+        "name": "Class Mark Calculation",
+        "formula": "$x_i = \\frac{\\text{Lower Limit} + \\text{Upper Limit}}{2}$",
+        "variablesAndUnits": "Lower Limit and Upper Limit are the boundaries of the class interval (unit of data).",
+        "trapOrCondition": "This is an approximation; the true mean is a weighted average, but $x_i$ is the standard NCERT method."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Finding Mean from Frequency Distribution",
+        "problem": "The daily income of 50 workers is given in the following grouped frequency distribution. Calculate the mean daily income.",
+        "solutionSteps": [
+          "Step 1: Determine the class marks ($x_i$) for each class interval.",
+          "Step 2: Calculate the product $f_i x_i$ for every class.",
+          "Step 3: Apply the formula $\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$. (Assuming $\\sum f_i = 50$ and $\\sum f_i x_i = 12500$ for demonstration).",
+          "Step 4: Calculate the final mean."
+        ],
+        "finalAnswer": "Mean Daily Income = $250$ Rupees (Unit of data)"
+      },
+      {
+        "title": "Illustrative Example 2 — Median using Ogives",
+        "problem": "Given the cumulative frequencies for a set of 100 observations, construct the less than and more than ogives and determine the median value.",
+        "solutionSteps": [
+          "Step 1: Plot the upper class boundaries against the cumulative frequencies for the less than ogive.",
+          "Step 2: Plot the lower class boundaries against the cumulative frequencies for the more than ogive.",
+          "Step 3: Draw both curves on the same graph scale.",
+          "Step 4: Locate the intersection point on the x-axis; this value is the Median."
+        ],
+        "finalAnswer": "Median Value = $45$ (Unit of data)"
+      }
+    ],
+    "rapidRevision": [
+      "Mean is the average; Median is the middle point; Mode is the most frequent.",
+      "For grouped data, always use class marks ($x_i$) for the mean calculation.",
+      "Ogives intersect at the Median.",
+      "Empirical formula $3 \\text{ Median} = \\text{Mode} + 2 \\text{ Mean}$ is an approximation for moderate skewness.",
+      "Median is preferred over Mean when data contains significant outliers.",
+      "The total frequency $N$ is always $\\sum f_i$."
+    ],
+    "mnemonics": [
+      "M-M-M: Mean, Median, Mode are the three central tendencies.",
+      "O-G-M: Ogives give the Median."
+    ],
+    "ncertHighlights": [
+      "The class size ($h$) must be constant for the standard grouped data formulas to be directly applicable.",
+      "When calculating the median, the term $cf_p$ must be the cumulative frequency of the class immediately preceding the median class.",
+      "The graphical representation of Ogives requires plotting against class boundaries, not midpoints.",
+      "For ungrouped data, the median position is $\\frac{N+1}{2}$."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use the Median instead of the Mean?",
+        "answer": "Use the Median when the data distribution is highly skewed or contains extreme outliers. The Mean is heavily influenced by these outliers, whereas the Median remains stable and representative of the typical value."
+      },
+      {
+        "question": "What is the difference between a less than ogive and a more than ogive?",
+        "answer": "A less than ogive plots the upper class boundary against the cumulative frequency, while a more than ogive plots the lower class boundary against the cumulative frequency. Their intersection yields the median."
+      },
+      {
+        "question": "Can I use the empirical relationship for all distributions?",
+        "answer": "No, the relationship $3 \\text{ Median} = \\text{Mode} + 2 \\text{ Mean}$ is an approximation valid only for moderately skewed distributions. For perfectly symmetrical data, all three measures are equal."
+      },
+      {
+        "question": "What is the role of the class mark $x_i$ in grouped data?",
+        "answer": "The class mark $x_i$ serves as the representative value for all observations falling within that specific class interval. It allows us to approximate the sum of all observations ($\\sum f_i x_i$) without knowing every individual data point."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "bundleKey": "class-10-mathematics",
+    "id": "c10-mathematics-14-probability",
+    "slug": "probability",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 14,
+    "title": "Probability",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "Foundation"
+    ],
+    "ncertBookCode": "jemh1",
+    "ncertChNum": 14,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 14 PDF (jemh1)",
+        "readerHref": "/reader?book=jemh1&ch=14&title=Class%2010%20Mathematics%20%E2%80%94%20Probability",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/jemh114.pdf"
+      }
+    ],
+    "excerpt": "Master Class 10 Mathematics Probability with NCERT guidelines. Learn core concepts, essential formulas, and solve CBSE/JEE foundation problems for guaranteed success.",
+    "readTime": "11 min",
+    "keyTakeaway": "Probability is defined as the ratio of favorable outcomes to the total possible outcomes, always lying between 0 and 1 inclusive. Understanding sample space and independent events is crucial for solving all related problems accurately.",
+    "sections": [
+      {
+        "heading": "1. Defining Probability and Sample Space",
+        "paragraphs": [
+          "Probability is a mathematical measure quantifying the likelihood of an event occurring within a defined set of possibilities. The foundation of probability theory rests upon the sample space, denoted by S, which is the set of all possible outcomes of a random experiment. For instance, when tossing a coin, S = {H, T}, and the total number of outcomes is |S| = 2. Every event E must be a subset of S, meaning E $\\subseteq$ S.",
+          "The classical definition of probability for an event E is given by $P(E) = \\frac{\\text{Number of favorable outcomes in E}}{\\text{Total number of outcomes in S}} = \\frac{|E|}{|S|}$. This definition assumes that all outcomes in the sample space are equally likely, which is the standard assumption in NCERT Class 10 problems. It is vital to correctly identify both $|E|$ and $|S|$ before applying the formula."
+        ],
+        "bullets": [
+          "The probability $P(E)$ must satisfy $0 \\le P(E) \\le 1$.",
+          "The sum of probabilities of all mutually exclusive and exhaustive events must equal 1, i.e., $\\sum P(E_i) = 1$."
+        ],
+        "table": {
+          "caption": "Probability Axioms and Rules Summary",
+          "headers": [
+            "Concept / Case",
+            "Key Property / Relation",
+            "Exam Note"
+          ],
+          "rows": [
+            [
+              "Impossible Event (E=$\\emptyset$)",
+              "$P(E) = 0$",
+              "Always check for zero probability first."
+            ],
+            [
+              "Sure Event (E=S)",
+              "$P(E) = 1$",
+              "The entire sample space has probability one."
+            ],
+            [
+              "Complement Event ($E^c$)",
+              "$P(E^c) = 1 - P(E)$",
+              "Most efficient way to calculate the probability of 'not' happening."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2. Events and Complementary Events",
+        "paragraphs": [
+          "An event is simply a subset of the sample space. Events can be mutually exclusive (they cannot happen simultaneously, e.g., rolling a 2 and a 3 on one die roll) or non-mutually exclusive. The concept of a complementary event, $E^c$, represents all outcomes in S that are not in E. This relationship is fundamental because calculating $P(E^c)$ is often simpler than calculating $P(E)$ directly, especially when the event E involves many possibilities.",
+          "For example, if we roll a standard six-sided die, the sample space is S = {1, 2, 3, 4, 5, 6}. If E is the event of rolling an even number, E = {2, 4, 6} and $P(E) = 3/6 = 1/2$. The complement $E^c$ is rolling an odd number, $E^c = \\{1, 3, 5\\}$, and $P(E^c) = 3/6 = 1/2$. Notice that $P(E) + P(E^c) = 1$."
+        ],
+        "bullets": [
+          "Mutually Exclusive Events: $P(A \\cap B) = 0$.",
+          "Complement Rule: $P(E) + P(E^c) = 1$."
+        ],
+        "table": {
+          "caption": "Event Relationship Comparison",
+          "headers": [
+            "Type",
+            "Condition",
+            "Example (Die Roll)",
+            "Calculation Focus"
+          ],
+          "rows": [
+            [
+              "Mutually Exclusive",
+              "$A \\cap B = \\emptyset$",
+              "Rolling 1 and 2",
+              "$P(A \\cup B) = P(A) + P(B)$"
+            ],
+            [
+              "Non-Mutually Exclusive",
+              "$A \\cap B \\ne \\emptyset$",
+              "Rolling an even and a multiple of 3 (i.e., 6)",
+              "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Probability of Combined Events (Union and Intersection)",
+        "paragraphs": [
+          "When dealing with two events, A and B, we must use the Addition Rule to find the probability that A or B occurs, denoted by $P(A \\cup B)$. If A and B are mutually exclusive, the rule simplifies significantly. However, if they can occur together (non-mutually exclusive), we must subtract the probability of their intersection, $P(A \\cap B)$, to avoid double-counting the outcomes that satisfy both conditions. This principle is universally applicable in probability theory.",
+          "The general addition rule is $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. If the events are independent (the occurrence of one does not affect the other), the multiplication rule applies: $P(A \\cap B) = P(A) \\cdot P(B)$. Independence is a key concept often tested alongside basic probability calculations, distinguishing it from dependence."
+        ],
+        "bullets": [
+          "General Addition Rule: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+          "Independent Events Rule: $P(A \\cap B) = P(A) \\cdot P(B)$."
+        ],
+        "table": {
+          "caption": "Rules for Combining Events",
+          "headers": [
+            "Scenario",
+            "Formula",
+            "Condition",
+            "NCERT Focus"
+          ],
+          "rows": [
+            [
+              "Mutually Exclusive Union",
+              "$P(A \\cup B) = P(A) + P(B)$",
+              "$P(A \\cap B) = 0$",
+              "Simplest case, direct addition."
+            ],
+            [
+              "Independent Intersection",
+              "$P(A \\cap B) = P(A)P(B)$",
+              "Events do not influence each other",
+              "Crucial for coin/dice sequences."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "4. Application to Dice and Cards",
+        "paragraphs": [
+          "The application of probability is most clearly demonstrated using standard objects like dice and playing cards. For a standard six-sided die, $|S|=6$. For a standard deck of 52 cards, $|S|=52$. When calculating probabilities involving cards, one must meticulously count the favorable outcomes based on suits (4 suits: Hearts, Diamonds, Clubs, Spades) and ranks (13 ranks: A, 2-10, J, Q, K). For instance, the probability of drawing a King is $4/52 = 1/13$.",
+          "When multiple trials occur (e.g., two dice rolls), the sample space size multiplies. For two dice, $|S| = 6 \\times 6 = 36$. Students often mistakenly calculate the probability for two independent events as $P(A) \\cdot P(B)$ even when the sample space calculation requires considering the combined outcomes, emphasizing the need to distinguish between independent trials and dependent events."
+        ],
+        "bullets": [
+          "Standard Die: $|S| = 6$.",
+          "Standard Deck: $|S| = 52$.",
+          "Two Independent Trials: $|S_{total}| = |S_1| \\cdot |S_2|$."
+        ],
+        "table": {
+          "caption": "Object Specific Parameters",
+          "headers": [
+            "Object",
+            "Total Outcomes (|S|)",
+            "Key Feature",
+            "Probability Example"
+          ],
+          "rows": [
+            [
+              "Six-sided Die",
+              "6",
+              "Uniform outcomes",
+              "$P(\\text{Even}) = 3/6$"
+            ],
+            [
+              "Standard Deck",
+              "52",
+              "4 suits, 13 ranks",
+              "$P(\\text{King}) = 4/52$"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Basic Probability Formula",
+        "formula": "$P(E) = \\frac{|E|}{|S|}$",
+        "variablesAndUnits": "$P(E)$ is probability (dimensionless); $|E|$ is favorable outcomes (count); $|S|$ is total outcomes (count).",
+        "trapOrCondition": "Must ensure all outcomes in S are equally likely for this classical definition to hold."
+      },
+      {
+        "name": "Complement Rule",
+        "formula": "$P(E^c) = 1 - P(E)$",
+        "variablesAndUnits": "$P(E^c)$ is the probability of the complement event (dimensionless).",
+        "trapOrCondition": "Do not use this if the sample space is not fully defined or if outcomes are not equally likely."
+      },
+      {
+        "name": "General Addition Rule",
+        "formula": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$",
+        "variablesAndUnits": "$P(A \\cup B)$ is the probability of A or B (dimensionless).",
+        "trapOrCondition": "The subtraction of $P(A \\cap B)$ is the most common oversight in exams."
+      },
+      {
+        "name": "Independent Events Multiplication Rule",
+        "formula": "$P(A \\cap B) = P(A) \\cdot P(B)$",
+        "variablesAndUnits": "All probabilities are dimensionless.",
+        "trapOrCondition": "This only applies if A and B are statistically independent; do not assume independence."
+      },
+      {
+        "name": "Probability Range Constraint",
+        "formula": "$0 \\le P(E) \\le 1$",
+        "variablesAndUnits": "Probability is a ratio, hence dimensionless.",
+        "trapOrCondition": "A probability value outside this range indicates an error in counting $|E|$ or $|S|$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Illustrative Example 1 — Tossing Two Coins",
+        "problem": "If two coins are tossed, find the probability of getting exactly one head.",
+        "solutionSteps": [
+          "Step 1: Determine the sample space S = {HH, HT, TH, TT}. Thus, $|S| = 4$.",
+          "Step 2: Identify the favorable event E (exactly one head) = {HT, TH}. Thus, $|E| = 2$.",
+          "Step 3: Calculate the probability: $P(E) = \\frac{|E|}{|S|} = \\frac{2}{4} = \\frac{1}{2}$."
+        ],
+        "finalAnswer": "The probability of getting exactly one head is $1/2$."
+      },
+      {
+        "title": "Illustrative Example 2 — Drawing a Card",
+        "problem": "A card is drawn from a well-shuffled deck of 52 cards. Find the probability of drawing a red face card.",
+        "solutionSteps": [
+          "Step 1: Total outcomes $|S| = 52$.",
+          "Step 2: Favorable outcomes E are red cards (Hearts/Diamonds) that are face cards (J, Q, K). There are 3 face cards in Hearts and 3 in Diamonds. Thus, $|E| = 3 + 3 = 6$.",
+          "Step 3: Calculate the probability: $P(E) = \\frac{|E|}{|S|} = \\frac{6}{52} = \\frac{3}{26}$."
+        ],
+        "finalAnswer": "The probability of drawing a red face card is $3/26$."
+      }
+    ],
+    "rapidRevision": [
+      "Probability is always a value between 0 and 1, inclusive.",
+      "Sample space S contains ALL possible outcomes.",
+      "The complement rule $P(E^c) = 1 - P(E)$ is a time-saver.",
+      "For mutually exclusive events, $P(A \\cup B) = P(A) + P(B)$.",
+      "Independence means $P(A \\cap B) = P(A)P(B)$.",
+      "In a standard deck, there are 12 face cards (J, Q, K of 4 suits)."
+    ],
+    "mnemonics": [
+      "P-Range: Probability must stay between 0 and 1 (like a scale).",
+      "Union Rule: P(A or B) = P(A) + P(B) - P(Both) to avoid double counting."
+    ],
+    "ncertHighlights": [
+      "NCERT emphasizes that the classical definition requires equally likely outcomes.",
+      "The concept of mutually exclusive events is demonstrated clearly using dice rolls (e.g., rolling a 1 and rolling a 6 simultaneously is impossible).",
+      "The structure of the sample space for two dice is $6 \\times 6 = 36$, not $6+6=12$.",
+      "The probability of an impossible event is exactly 0, and the probability of a sure event is exactly 1."
+    ],
+    "faqs": [
+      {
+        "question": "Can the probability of an event be greater than 1?",
+        "answer": "No, probability must always be between 0 and 1. If your calculation yields a value outside this range, it signifies an error in defining the sample space or counting the favorable outcomes."
+      },
+      {
+        "question": "When should I use the general addition rule versus the simple addition rule?",
+        "answer": "Use the simple rule ($P(A) + P(B)$) only if the events are mutually exclusive (cannot happen together). Otherwise, use the general rule: $P(A) + P(B) - P(A \\cap B)$."
+      },
+      {
+        "question": "What is the difference between independent and mutually exclusive events?",
+        "answer": "Mutually exclusive means they cannot happen together ($P(A \\cap B) = 0$). Independent means one does not affect the other ($P(A \\cap B) = P(A)P(B)$). Events can be both (e.g., rolling a 1 and rolling a 6 on separate dice), but they cannot be both in the context of a single trial."
+      },
+      {
+        "question": "How do I find the probability of 'not A'?",
+        "answer": "Use the complement rule: $P(A^c) = 1 - P(A)$. This is mathematically equivalent to finding the probability of the entire sample space minus the outcomes in A."
+      }
+    ],
+    "updatedAt": "2026-12-06"
+  }
+]
