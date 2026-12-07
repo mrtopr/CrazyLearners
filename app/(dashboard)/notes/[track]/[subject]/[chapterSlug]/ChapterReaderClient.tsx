@@ -20,9 +20,10 @@ import { ChapterNoteEntry } from '@/lib/chapter-notes';
 import { useStudyStore } from '@/lib/study-store';
 import { MathText } from '@/app/components/MathText';
 import { ChapterDiagram, FormulaCutoutCard, StickyNote } from '@/app/components/ChapterVisuals';
-import { Printer, Route } from 'lucide-react';
+import { FlashcardDeck, type Flashcard } from '@/app/components/FlashcardDeck';
+import { Printer, Route, Layers } from 'lucide-react';
 
-type FocusView = 'all' | 'notes' | 'formulas' | 'revision';
+type FocusView = 'all' | 'notes' | 'formulas' | 'revision' | 'flashcards';
 
 export default function ChapterReaderClient({
   note,
@@ -41,6 +42,29 @@ export default function ChapterReaderClient({
   const showFormulas = focusView === 'all' || focusView === 'formulas';
   const showRevision = focusView === 'all' || focusView === 'revision';
 
+  const flashCards: Flashcard[] = [
+    ...note.formulas.map((f) => ({
+      front: `${f.name} — recall its formula`,
+      back: `${f.formula} · ${f.variablesAndUnits} · Trap: ${f.trapOrCondition}`,
+      tag: 'Formula',
+    })),
+    ...note.rapidRevision.map((pt) => ({
+      front: 'Rapid recall — complete this point',
+      back: pt,
+      tag: 'Rapid recall',
+    })),
+    ...(note.ncertHighlights ?? []).map((hl) => ({
+      front: 'NCERT trap — recall the key line',
+      back: hl,
+      tag: 'NCERT trap',
+    })),
+    ...(note.mnemonics ?? []).map((m) => ({
+      front: 'Memory hook — recall it',
+      back: m,
+      tag: 'Memory hook',
+    })),
+  ];
+
   return (
     <div className="space-y-8">
       {/* Study Controls & Section Switcher */}
@@ -51,6 +75,7 @@ export default function ChapterReaderClient({
             { id: 'notes', label: 'Detailed Notes', icon: BookOpen },
             { id: 'formulas', label: `Important Formulas (${note.formulas.length})`, icon: Sigma },
             { id: 'revision', label: 'Rapid Revision (5-Min)', icon: Zap },
+            { id: 'flashcards', label: `Flashcards (${flashCards.length})`, icon: Layers },
           ].map(({ id, label, icon: Icon }) => {
             const active = focusView === id;
             return (
@@ -341,6 +366,22 @@ export default function ChapterReaderClient({
               )}
             </div>
           </div>
+        </section>
+      )}
+
+      {/* ACTIVE RECALL FLASHCARDS */}
+      {focusView === 'flashcards' && (
+        <section id="flashcards" className="pt-6 border-t space-y-4" style={{ borderColor: 'var(--border-1)' }}>
+          <div>
+            <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+              <Layers className="w-5 h-5" style={{ color: 'var(--accent)' }} />
+              Active-Recall Flashcards
+            </h2>
+            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+              Built from this chapter&apos;s formulas, rapid-revision points and NCERT traps. Think of the answer, flip the card, and mark yourself honestly.
+            </p>
+          </div>
+          <FlashcardDeck cards={flashCards} />
         </section>
       )}
 

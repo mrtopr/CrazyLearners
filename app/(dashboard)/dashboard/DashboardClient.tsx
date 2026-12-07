@@ -31,6 +31,7 @@ import {
 import { useStudyStore, StreamType, ClassGrade } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 import { useAuth } from '@/lib/auth-context';
+import { FocusTimer } from '@/app/components/FocusTimer';
 
 export default function DashboardClient() {
   const { user, profile: authProfile } = useAuth();
@@ -222,8 +223,9 @@ export default function DashboardClient() {
 
       {/* Main Two-Column Workbench */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* Left 8 cols: Today's Study Queue + CBT Trend */}
+        {/* Left 8 cols: Focus Timer + Today's Study Queue + CBT Trend */}
         <div className="lg:col-span-8 space-y-6">
+          <FocusTimer />
           <section className="surface-card p-5 sm:p-6 space-y-4">
             <div className="flex items-center justify-between gap-2">
               <div>
