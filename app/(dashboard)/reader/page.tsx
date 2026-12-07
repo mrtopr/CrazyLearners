@@ -227,7 +227,7 @@ function ReaderContent() {
               style={{
                 backgroundColor: activeChapter === 0 ? 'var(--brand)' : 'var(--surface-card)',
                 borderColor: activeChapter === 0 ? 'var(--brand)' : 'var(--border-1)',
-                color: activeChapter === 0 ? '#FFFFFF' : 'var(--text-2)',
+                color: activeChapter === 0 ? 'var(--brand-contrast)' : 'var(--text-2)',
               }}
             >
               Prelims
@@ -243,7 +243,7 @@ function ReaderContent() {
                   style={{
                     backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
                     borderColor: active ? 'var(--brand)' : 'var(--border-1)',
-                    color: active ? '#FFFFFF' : 'var(--text-2)',
+                    color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                   }}
                 >
                   Ch {chNum}

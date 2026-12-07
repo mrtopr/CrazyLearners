@@ -176,7 +176,7 @@ export default function NCERTHubClient() {
               style={{
                 backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
                 borderColor: active ? 'var(--brand)' : 'var(--border-2)',
-                color: active ? '#FFFFFF' : 'var(--text-2)',
+                color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
               }}
             >
               <Icon className="w-3.5 h-3.5" />
@@ -213,7 +213,7 @@ export default function NCERTHubClient() {
                   style={{
                     backgroundColor: active ? 'var(--brand)' : 'var(--surface-inset)',
                     borderColor: active ? 'var(--brand)' : 'var(--border-1)',
-                    color: active ? '#FFFFFF' : 'var(--text-2)',
+                    color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                   }}
                 >
                   {cls === 'All' ? 'All Classes' : `Class ${cls}`}

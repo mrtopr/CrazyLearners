@@ -128,7 +128,7 @@ export default function LibraryPage() {
                 style={{
                   backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
                   borderColor: active ? 'var(--brand)' : 'var(--border-1)',
-                  color: active ? '#FFFFFF' : 'var(--text-2)',
+                  color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                 }}
               >
                 {tab}
@@ -263,7 +263,7 @@ export default function LibraryPage() {
                   style={{
                     backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
                     borderColor: active ? 'var(--brand)' : 'var(--border-1)',
-                    color: active ? '#FFFFFF' : 'var(--text-2)',
+                    color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                   }}
                 >
                   {sub}

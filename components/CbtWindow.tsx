@@ -326,7 +326,7 @@ export function CbtWindow({
         <button
           type="button"
           onClick={onExit}
-          className="mt-4 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+          className="mt-4 rounded-xl bg-zinc-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-zinc-700"
         >
           Back to setup
         </button>
@@ -359,7 +359,7 @@ export function CbtWindow({
       <div className="mx-auto w-full max-w-5xl pb-20">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
           <div>
-            <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600 dark:text-indigo-400">
+            <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-zinc-900 dark:text-zinc-400">
               Test submitted
             </p>
             <h1 className="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
@@ -380,7 +380,7 @@ export function CbtWindow({
             <button
               type="button"
               onClick={onExit}
-              className="rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-500"
+              className="rounded-xl bg-zinc-900 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-zinc-700"
             >
               New test
             </button>
@@ -391,7 +391,7 @@ export function CbtWindow({
           <ScoreStat
             label="Score (MCQ)"
             value={`${scorecard.mcqMarks} / ${scorecard.mcqTotal * 4}`}
-            accent="text-indigo-600 dark:text-indigo-400"
+            accent="text-zinc-900 dark:text-zinc-400"
           />
           <ScoreStat label="Correct" value={String(scorecard.mcqCorrect)} accent="text-emerald-600 dark:text-emerald-400" />
           <ScoreStat label="Wrong (−1)" value={String(scorecard.mcqWrong)} accent="text-rose-600 dark:text-rose-400" />
@@ -602,8 +602,8 @@ export function CbtWindow({
                 )}
 
                 {item.explanation && (
-                  <div className="mt-4 rounded-xl border border-indigo-100 bg-indigo-50/60 p-4 dark:border-indigo-500/20 dark:bg-indigo-500/5">
-                    <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-indigo-600 dark:text-indigo-400">
+                  <div className="mt-4 rounded-xl border border-zinc-100 bg-zinc-100/60 p-4 dark:border-zinc-700/20 dark:bg-zinc-700/5">
+                    <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-900 dark:text-zinc-400">
                       Solution
                     </p>
                     <RichContent html={item.explanation} />
@@ -645,7 +645,7 @@ export function CbtWindow({
               ? "bg-zinc-50 text-zinc-600 ring-zinc-200 dark:bg-zinc-800 dark:text-zinc-300 dark:ring-zinc-700"
               : timerUrgent
                 ? "animate-pulse bg-rose-50 text-rose-600 ring-rose-300 dark:bg-rose-500/10 dark:ring-rose-500/40"
-                : "bg-indigo-50 text-indigo-700 ring-indigo-200 dark:bg-indigo-500/10 dark:text-indigo-300 dark:ring-indigo-500/30"
+                : "bg-zinc-100 text-zinc-800 ring-zinc-200 dark:bg-zinc-700/10 dark:text-zinc-300 dark:ring-zinc-700/30"
           }`}
           title={timeLeft === null ? "Elapsed time" : "Time left"}
         >
@@ -690,7 +690,7 @@ export function CbtWindow({
                   {question.difficulty}
                 </span>
               )}
-              <span className="rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-200 dark:bg-indigo-500/10 dark:text-indigo-300 dark:ring-indigo-500/30">
+              <span className="rounded-lg bg-zinc-100 px-2.5 py-1 text-xs font-semibold text-zinc-800 ring-1 ring-zinc-200 dark:bg-zinc-700/10 dark:text-zinc-300 dark:ring-zinc-700/30">
                 {isNumeric
                   ? "Numerical · +4 / 0"
                   : isMulti
@@ -727,7 +727,7 @@ export function CbtWindow({
                   }
                   placeholder="Type a number…"
                   inputMode="numeric"
-                  className="mt-2 w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 font-mono text-lg outline-none transition focus:border-indigo-400 focus:ring-2 focus:ring-indigo-100 dark:border-zinc-600 dark:bg-zinc-800 dark:text-white dark:focus:border-indigo-500"
+                  className="mt-2 w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 font-mono text-lg outline-none transition focus:border-zinc-400 focus:ring-2 focus:ring-zinc-100 dark:border-zinc-600 dark:bg-zinc-800 dark:text-white dark:focus:border-zinc-700"
                 />
                 <div className="mt-3 grid max-w-[240px] grid-cols-3 gap-2">
                   {["7", "8", "9", "4", "5", "6", "1", "2", "3", "-", "0", "backspace"].map(
@@ -746,7 +746,7 @@ export function CbtWindow({
                 <button
                   type="button"
                   onClick={() => appendNumeric("clear")}
-                  className="mt-2 text-sm font-medium text-indigo-600 hover:text-indigo-500 dark:text-indigo-400"
+                  className="mt-2 text-sm font-medium text-zinc-900 hover:text-zinc-700 dark:text-zinc-400"
                 >
                   Clear input
                 </button>
@@ -768,8 +768,8 @@ export function CbtWindow({
                       aria-pressed={isSelected}
                       className={`flex w-full items-start gap-3 rounded-xl border px-4 py-3 text-left transition ${
                         isSelected
-                          ? "border-indigo-500 bg-indigo-50 ring-1 ring-indigo-200 dark:border-indigo-400 dark:bg-indigo-500/10 dark:ring-indigo-500/30"
-                          : "border-zinc-200 bg-white hover:border-indigo-300 dark:border-zinc-700 dark:bg-zinc-800/40 dark:hover:border-indigo-600"
+                          ? "border-zinc-700 bg-zinc-100 ring-1 ring-zinc-200 dark:border-zinc-400 dark:bg-zinc-700/10 dark:ring-zinc-700/30"
+                          : "border-zinc-200 bg-white hover:border-zinc-300 dark:border-zinc-700 dark:bg-zinc-800/40 dark:hover:border-zinc-900"
                       }`}
                     >
                       <span
@@ -777,7 +777,7 @@ export function CbtWindow({
                           isMulti ? "rounded-md" : "rounded-full"
                         } ${
                           isSelected
-                            ? "bg-indigo-600 text-white ring-indigo-600"
+                            ? "bg-zinc-900 text-white ring-zinc-900"
                             : "bg-white text-zinc-500 ring-zinc-300 dark:bg-zinc-900 dark:text-zinc-400 dark:ring-zinc-600"
                         }`}
                       >
@@ -824,7 +824,7 @@ export function CbtWindow({
             <button
               type="button"
               onClick={goNext}
-              className="ml-auto rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-indigo-500"
+              className="ml-auto rounded-xl bg-zinc-900 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-zinc-700"
             >
               {isLast ? "Save & submit →" : "Save & next →"}
             </button>
@@ -836,7 +836,7 @@ export function CbtWindow({
           className={`${paletteOpen ? "block" : "hidden"} rounded-2xl border border-zinc-200 bg-white shadow-sm dark:border-zinc-800 dark:bg-zinc-900 lg:sticky lg:top-20 lg:block`}
         >
           <div className="flex items-center gap-3 border-b border-zinc-100 px-4 py-3.5 dark:border-zinc-800">
-            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-indigo-600 to-fuchsia-500 text-sm font-bold text-white">
+            <span className="flex h-10 w-10 items-center justify-center rounded-full bg-zinc-900 text-sm font-bold text-white dark:bg-zinc-100 dark:text-zinc-900">
               CL
             </span>
             <div className="min-w-0">

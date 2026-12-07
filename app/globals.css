@@ -1,17 +1,18 @@
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════════
-   CRAZYLEARNERS — DEEP TEAL & VIOLET THEME
-   Light: Mint Paper (#F7FAF9) & Teal Ink (#0B1F1C)
-   Dark:  Deep Lagoon (#071A17) & Seafoam Bone (#F0FAF8)
-   Brand: Deep Teal (#0D9488) · Accent Violet (#7C3AED) · Sage Emerald (#059669)
+   CRAZYLEARNERS — MINIMAL INK THEME
+   Light: Paper White (#FAFAFA) & Ink (#18181B)
+   Dark:  Near Black (#0A0A0B) & Bone (#FAFAFA)
+   One quiet accent (ink buttons, zinc text); color only for semantic
+   states (success green, warning amber, danger red) — CBT palette aside.
    ═══════════════════════════════════════════════════ */
 
 @theme {
-  --color-brand:      #0D9488;
-  --color-brand-dark: #0F766E;
-  --color-accent:     #7C3AED;
-  --color-sage:       #059669;
+  --color-brand:      #18181B;
+  --color-brand-dark: #27272A;
+  --color-accent:     #52525B;
+  --color-sage:       #16A34A;
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-instrument), var(--font-lora), Georgia, serif;
   --font-serif: var(--font-lora), Georgia, Cambria, "Times New Roman", Times, serif;
@@ -22,78 +23,80 @@
 
 @layer base {
   :root {
-    --surface-bg:      #F7FAF9;
+    --surface-bg:      #FAFAFA;
     --surface-card:    #FFFFFF;
-    --surface-inset:   #EDF4F1;
+    --surface-inset:   #F4F4F5;
     --surface-input:   #FFFFFF;
-    --surface-nav:     rgba(247, 250, 249, 0.94);
-    --surface-hover:   rgba(13, 148, 136, 0.07);
-    --surface-overlay: rgba(11, 31, 28, 0.50);
+    --surface-nav:     rgba(250, 250, 250, 0.92);
+    --surface-hover:   rgba(24, 24, 27, 0.045);
+    --surface-overlay: rgba(24, 24, 27, 0.45);
 
-    --text-1: #0B1F1C;
-    --text-2: #1E3A35;
-    --text-3: #43605A;
-    --text-4: #6E8B84;
+    --text-1: #18181B;
+    --text-2: #3F3F46;
+    --text-3: #71717A;
+    --text-4: #A1A1AA;
 
-    --border-1: #DCE8E3;
-    --border-2: #C3D6CF;
+    --border-1: #ECECEC;
+    --border-2: #D4D4D8;
 
-    --brand:       #0D9488;
-    --brand-hover: #0F766E;
-    --brand-soft:  rgba(13, 148, 136, 0.10);
+    --brand:       #18181B;
+    --brand-hover: #27272A;
+    --brand-soft:  rgba(24, 24, 27, 0.06);
+    --brand-contrast: #FAFAFA;
 
-    --accent:      #7C3AED;
-    --accent-soft: rgba(124, 58, 237, 0.10);
+    --accent:      #52525B;
+    --accent-soft: rgba(82, 82, 91, 0.08);
 
-    --sage:        #059669;
-    --sage-soft:   rgba(5, 150, 105, 0.10);
+    --sage:        #16A34A;
+    --sage-soft:   rgba(22, 163, 74, 0.08);
 
-    --amber:       #D97706;
-    --amber-soft:  rgba(217, 119, 6, 0.11);
+    --amber:       #B45309;
+    --amber-soft:  rgba(217, 119, 6, 0.08);
 
     --danger:      #DC2626;
-    --danger-soft: rgba(220, 38, 38, 0.10);
+    --danger-soft: rgba(220, 38, 38, 0.08);
 
-    --shadow-card: 0 1px 2px rgba(11, 31, 28, 0.04), 0 4px 12px rgba(11, 31, 28, 0.04);
-    --shadow-pop:  0 14px 36px rgba(11, 31, 28, 0.12);
+    --shadow-card: 0 1px 2px rgba(24, 24, 27, 0.04);
+    --shadow-pop:  0 8px 24px rgba(24, 24, 27, 0.08);
     --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
   }
 
   .dark {
-    --surface-bg:      #071A17;
-    --surface-card:    #0C2420;
-    --surface-inset:   #12332C;
-    --surface-input:   #0E2924;
-    --surface-nav:     rgba(7, 26, 23, 0.94);
-    --surface-hover:   rgba(45, 212, 191, 0.12);
-    --surface-overlay: rgba(3, 12, 10, 0.72);
+    --surface-bg:      #0A0A0B;
+    --surface-card:    #131315;
+    --surface-inset:   #1C1C1F;
+    --surface-input:   #141416;
+    --surface-nav:     rgba(10, 10, 11, 0.92);
+    --surface-hover:   rgba(255, 255, 255, 0.06);
+    --surface-overlay: rgba(0, 0, 0, 0.70);
 
-    --text-1: #F0FAF8;
-    --text-2: #D5E8E2;
-    --text-3: #8FB3A9;
-    --text-4: #5F857B;
+    --text-1: #FAFAFA;
+    --text-2: #E4E4E7;
+    --text-3: #A1A1AA;
+    --text-4: #71717A;
 
-    --border-1: #1B3A34;
-    --border-2: #2A5249;
+    --border-1: #232326;
+    --border-2: #34343A;
 
-    --brand:       #2DD4BF;
-    --brand-hover: #5EEAD4;
-    --brand-soft:  rgba(45, 212, 191, 0.15);
+    --brand:       #FAFAFA;
+    --brand-hover: #E4E4E7;
+    --brand-soft:  rgba(255, 255, 255, 0.10);
+    --brand-contrast: #0A0A0B;
 
-    --accent:      #C4B5FD;
-    --accent-soft: rgba(196, 181, 253, 0.15);
+    --accent:      #A1A1AA;
+    --accent-soft: rgba(161, 161, 170, 0.12);
 
-    --sage:        #34D399;
-    --sage-soft:   rgba(52, 211, 153, 0.14);
+    --sage:        #4ADE80;
+    --sage-soft:   rgba(74, 222, 128, 0.12);
 
     --amber:       #FBBF24;
-    --amber-soft:  rgba(251, 191, 36, 0.14);
+    --amber-soft:  rgba(251, 191, 36, 0.12);
 
     --danger:      #F87171;
-    --danger-soft: rgba(248, 113, 113, 0.14);
+    --danger-soft: rgba(248, 113, 113, 0.12);
 
-    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.4), 0 6px 18px rgba(0, 0, 0, 0.28);
-    --shadow-pop:  0 18px 44px rgba(0, 0, 0, 0.6);
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-pop:  0 12px 32px rgba(0, 0, 0, 0.45);
   }
 
   *, *::before, *::after {
@@ -138,7 +141,7 @@
 
   ::selection {
     background-color: var(--brand);
-    color: #FFFFFF;
+    color: var(--surface-bg);
   }
 
   :focus-visible {
@@ -265,7 +268,7 @@
 
 .btn-primary {
   background-color: var(--brand);
-  color: #FFFFFF;
+  color: var(--brand-contrast);
 }
 .btn-primary:hover:not(:disabled) {
   background-color: var(--brand-hover);
@@ -346,10 +349,10 @@
   .cl-loader-bar { animation-duration: 2.5s; }
 }
 
-.badge-terracotta { background-color: var(--brand-soft); color: var(--brand); border-color: rgba(13, 148, 136, 0.25); }
-.badge-cobalt     { background-color: var(--accent-soft); color: var(--accent); border-color: rgba(124, 58, 237, 0.25); }
-.badge-sage       { background-color: var(--sage-soft); color: var(--sage); border-color: rgba(5, 150, 105, 0.25); }
-.badge-amber      { background-color: var(--amber-soft); color: var(--amber); border-color: rgba(217, 119, 6, 0.25); }
+.badge-terracotta { background-color: var(--brand-soft); color: var(--brand); border-color: rgba(24, 24, 27, 0.16); }
+.badge-cobalt     { background-color: var(--accent-soft); color: var(--accent); border-color: rgba(82, 82, 91, 0.18); }
+.badge-sage       { background-color: var(--sage-soft); color: var(--sage); border-color: rgba(22, 163, 74, 0.20); }
+.badge-amber      { background-color: var(--amber-soft); color: var(--amber); border-color: rgba(217, 119, 6, 0.20); }
 .badge-danger     { background-color: var(--danger-soft); color: var(--danger); border-color: rgba(220, 38, 38, 0.25); }
 .badge-neutral    { background-color: var(--surface-inset); color: var(--text-2); border-color: var(--border-1); }
 

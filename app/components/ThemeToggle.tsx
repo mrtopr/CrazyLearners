@@ -66,7 +66,7 @@ export function ThemeToggle() {
         style={{
           transform: isDark ? 'translateX(20px)' : 'translateX(0px)',
           backgroundColor: isDark ? 'var(--brand)' : '#FFFFFF',
-          color: isDark ? '#FFFFFF' : 'var(--brand)',
+          color: isDark ? 'var(--brand-contrast)' : 'var(--brand)',
         }}
       >
         {isDark ? <Moon className="w-3 h-3" /> : <Sun className="w-3 h-3" />}

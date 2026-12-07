@@ -178,7 +178,7 @@ export default function HomePage() {
                             className="px-3 py-1.5 rounded-md text-xs font-semibold transition-colors cursor-pointer"
                             style={{
                               backgroundColor: selected ? 'var(--brand)' : 'var(--surface-inset)',
-                              color: selected ? '#FFFFFF' : 'var(--text-2)',
+                              color: selected ? 'var(--brand-contrast)' : 'var(--text-2)',
                             }}
                           >
                             {track}
@@ -443,7 +443,7 @@ export default function HomePage() {
                     style={{
                       backgroundColor: activeTrack === track ? 'var(--brand)' : 'var(--surface-card)',
                       borderColor: activeTrack === track ? 'var(--brand)' : 'var(--border-2)',
-                      color: activeTrack === track ? '#FFFFFF' : 'var(--text-2)',
+                      color: activeTrack === track ? 'var(--brand-contrast)' : 'var(--text-2)',
                     }}
                   >
                     {track}

@@ -60,7 +60,7 @@ export function PyqExplorer({ meta, questions, initialSubject }: PyqExplorerProp
             key={sub}
             onClick={() => setSubject(sub as SubjectId)}
             className={`px-4 py-2 border rounded ${
-              subject === sub ? "bg-indigo-600 text-white" : "text-zinc-600 hover:bg-zinc-100"
+              subject === sub ? "bg-zinc-900 text-white" : "text-zinc-600 hover:bg-zinc-100"
             }`}
           >
             {sub === "physics"
@@ -110,7 +110,7 @@ export function PyqExplorer({ meta, questions, initialSubject }: PyqExplorerProp
           }}
           placeholder="Search questions, topics, paper titles…"
           value={searchInput}
-          className="w-full rounded-xl border px-4 py-2 text-sm outline-none focus:ring-2 focus:ring-indigo-400"
+          className="w-full rounded-xl border px-4 py-2 text-sm outline-none focus:ring-2 focus:ring-zinc-400"
         />
       </div>
 
@@ -123,7 +123,7 @@ export function PyqExplorer({ meta, questions, initialSubject }: PyqExplorerProp
             {subjectQuestions.map((q) => (
               <div
                 key={q.id}
-                className="rounded-xl border p-4 hover:border-indigo-300 transition"
+                className="rounded-xl border p-4 hover:border-zinc-300 transition"
               >
                 <h3 className="font-medium text-sm mb-2">
                   {q.chapter} — {q.year}

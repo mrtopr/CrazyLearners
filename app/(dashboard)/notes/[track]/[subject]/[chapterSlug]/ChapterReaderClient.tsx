@@ -62,7 +62,7 @@ export default function ChapterReaderClient({
                 style={{
                   backgroundColor: active ? 'var(--brand)' : 'var(--surface-inset)',
                   borderColor: active ? 'var(--brand)' : 'var(--border-1)',
-                  color: active ? '#FFFFFF' : 'var(--text-2)',
+                  color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                 }}
               >
                 <Icon className="w-3.5 h-3.5" />

@@ -608,7 +608,7 @@ function CBTInner() {
                 className="px-3 py-1 rounded-md text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer"
                 style={{
                   backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
-                  color: active ? '#FFFFFF' : 'var(--text-2)',
+                  color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                   border: `1px solid ${active ? 'var(--brand)' : 'var(--border-1)'}`,
                 }}
               >
@@ -705,7 +705,7 @@ function CBTInner() {
                       style={{
                         backgroundColor: selected ? 'var(--brand)' : 'var(--surface-card)',
                         borderColor: selected ? 'var(--brand)' : 'var(--border-2)',
-                        color: selected ? '#FFFFFF' : 'var(--text-2)',
+                        color: selected ? 'var(--brand-contrast)' : 'var(--text-2)',
                       }}
                     >
                       {opt.key}

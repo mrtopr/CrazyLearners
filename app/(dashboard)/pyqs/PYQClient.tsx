@@ -195,7 +195,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
 
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
-      <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-indigo-600">
+      <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-zinc-900">
         JEE Main previous year questions
       </p>
       <h1 className="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
@@ -213,7 +213,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
           <h2 className="text-xl font-bold text-zinc-900 dark:text-white">
             Test setup
           </h2>
-          <span className="rounded-lg bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700 ring-1 ring-indigo-200 dark:bg-indigo-500/10 dark:text-indigo-300 dark:ring-indigo-500/30">
+          <span className="rounded-lg bg-zinc-100 px-2.5 py-1 text-xs font-semibold text-zinc-800 ring-1 ring-zinc-200 dark:bg-zinc-700/10 dark:text-zinc-300 dark:ring-zinc-700/30">
             NTA-style window
           </span>
         </div>
@@ -242,8 +242,8 @@ export default function PyqClient({ meta }: PyqClientProps) {
                 }}
                 className={`rounded-xl border px-4 py-3 text-left transition ${
                   scope === value
-                    ? "border-indigo-500 bg-indigo-50 ring-1 ring-indigo-200 dark:border-indigo-400 dark:bg-indigo-500/10 dark:ring-indigo-500/30"
-                    : "border-zinc-200 bg-white hover:border-indigo-300 dark:border-zinc-700 dark:bg-zinc-800/40 dark:hover:border-indigo-500"
+                    ? "border-zinc-700 bg-zinc-100 ring-1 ring-zinc-200 dark:border-zinc-400 dark:bg-zinc-700/10 dark:ring-zinc-700/30"
+                    : "border-zinc-200 bg-white hover:border-zinc-300 dark:border-zinc-700 dark:bg-zinc-800/40 dark:hover:border-zinc-700"
                 }`}
               >
                 <span className="block text-sm font-bold text-zinc-900 dark:text-white">
@@ -352,7 +352,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
               type="checkbox"
               checked={shuffle}
               onChange={(event) => setShuffle(event.target.checked)}
-              className="mt-0.5 h-4 w-4 accent-indigo-600"
+              className="mt-0.5 h-4 w-4 accent-zinc-900"
             />
             <span className="text-sm text-zinc-600 dark:text-zinc-300">
               Shuffle questions
@@ -388,7 +388,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
             type="button"
             disabled={loadingPaper || matching === 0}
             onClick={() => void startTest()}
-            className="rounded-xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40 sm:ml-auto"
+            className="rounded-xl bg-zinc-900 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-zinc-900/20 transition hover:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-40 sm:ml-auto"
           >
             {loadingPaper ? (loadProgress || "Loading…") : "Start CBT test →"}
           </button>
@@ -427,7 +427,7 @@ function FilterSelect({
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 text-sm text-zinc-800 outline-none transition focus:border-indigo-400 focus:bg-white focus:ring-2 focus:ring-indigo-100 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-100 dark:focus:border-indigo-500"
+        className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 text-sm text-zinc-800 outline-none transition focus:border-zinc-400 focus:bg-white focus:ring-2 focus:ring-zinc-100 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-100 dark:focus:border-zinc-700"
       >
         {children}
       </select>

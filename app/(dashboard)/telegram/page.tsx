@@ -61,7 +61,7 @@ export default function TelegramHubPage() {
                 style={{
                   backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
                   borderColor: active ? 'var(--brand)' : 'var(--border-2)',
-                  color: active ? '#FFFFFF' : 'var(--text-2)',
+                  color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
                 }}
               >
                 {c === 'CrazyLearners' ? 'Official CL' : c}
