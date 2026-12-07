@@ -1,14 +1,16 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { CbtWindow } from "@/components/CbtWindow";
-import type { DatasetMeta, Question, SubjectId } from "@/lib/types";
+import type {
+  DatasetMeta,
+  Question,
+  QuestionsResponse,
+  SubjectId,
+} from "@/lib/types";
 
 interface PyqClientProps {
   meta: DatasetMeta;
-  physicsQuestions: Question[];
-  chemistryQuestions: Question[];
-  mathematicsQuestions: Question[];
 }
 
 type CbtScope = SubjectId | "all";
@@ -29,21 +31,7 @@ function shuffled<T>(items: T[]): T[] {
   return copy;
 }
 
-export default function PyqClient({
-  meta,
-  physicsQuestions,
-  chemistryQuestions,
-  mathematicsQuestions,
-}: PyqClientProps) {
-  const poolBySubject = useMemo<Record<SubjectId, Question[]>>(
-    () => ({
-      physics: physicsQuestions,
-      chemistry: chemistryQuestions,
-      mathematics: mathematicsQuestions,
-    }),
-    [physicsQuestions, chemistryQuestions, mathematicsQuestions],
-  );
-
+export default function PyqClient({ meta }: PyqClientProps) {
   const [scope, setScope] = useState<CbtScope>("all");
   const [chapter, setChapter] = useState("");
   const [topic, setTopic] = useState("");
@@ -58,6 +46,10 @@ export default function PyqClient({
   const [session, setSession] = useState(0);
   const [title, setTitle] = useState("");
   const [duration, setDuration] = useState<number | null>(null);
+  const [matching, setMatching] = useState<number | null>(null);
+  const [loadingPaper, setLoadingPaper] = useState(false);
+  const [loadProgress, setLoadProgress] = useState("");
+  const [loadError, setLoadError] = useState("");
 
   const scopedSubjects: SubjectId[] =
     scope === "all" ? ["physics", "chemistry", "mathematics"] : [scope];
@@ -77,75 +69,109 @@ export default function PyqClient({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [subjectMeta, chapter]);
 
-  const filteredPool = useMemo(() => {
-    const result: Record<SubjectId, Question[]> = {
-      physics: [],
-      chemistry: [],
-      mathematics: [],
-    };
-    for (const subjectId of scopedSubjects) {
-      result[subjectId] = poolBySubject[subjectId].filter((question) => {
-        if (scope !== "all") {
-          if (chapter && question.chapter !== chapter) return false;
-          if (topic && question.topic !== topic) return false;
-        }
-        if (year && question.year !== Number(year)) return false;
-        if (difficulty && question.difficulty !== difficulty) return false;
-        if (type && question.type !== type) return false;
-        return true;
-      });
+  const buildParams = (subjectId: SubjectId, limit: string) => {
+    const params = new URLSearchParams({ subject: subjectId, page: "0", limit });
+    if (scope !== "all") {
+      if (chapter) params.set("chapter", chapter);
+      if (topic) params.set("topic", topic);
     }
-    return result;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [poolBySubject, scope, chapter, topic, year, difficulty, type]);
+    if (year) params.set("year", year);
+    if (difficulty) params.set("difficulty", difficulty);
+    if (type) params.set("type", type);
+    return params;
+  };
 
-  const matching = scopedSubjects.reduce(
-    (sum, subjectId) => sum + filteredPool[subjectId].length,
-    0,
-  );
-
-  const startTest = () => {
-    const built: Question[] = [];
-    const totalWanted = count === "all" ? null : count;
-    const quotaBase = totalWanted
-      ? Math.floor(totalWanted / scopedSubjects.length)
-      : 0;
-    const quotaExtra = totalWanted
-      ? totalWanted - quotaBase * scopedSubjects.length
-      : 0;
-
-    scopedSubjects.forEach((subjectId, index) => {
-      const pool = shuffle
-        ? shuffled(filteredPool[subjectId])
-        : filteredPool[subjectId];
-      if (totalWanted === null) {
-        built.push(...pool);
-      } else {
-        const quota = quotaBase + (index < quotaExtra ? 1 : 0);
-        built.push(...pool.slice(0, quota));
+  // Live matching-count preview (limit=1 probes, one per scoped subject).
+  useEffect(() => {
+    if (paper) return;
+    let cancelled = false;
+    setMatching(null);
+    void (async () => {
+      try {
+        const totals = await Promise.all(
+          scopedSubjects.map(async (subjectId) => {
+            const response = await fetch(
+              `/api/questions?${buildParams(subjectId, "1").toString()}`,
+            );
+            if (!response.ok) throw new Error("probe failed");
+            const data = (await response.json()) as QuestionsResponse;
+            return data.total;
+          }),
+        );
+        if (!cancelled) {
+          setMatching(totals.reduce((sum, value) => sum + value, 0));
+        }
+      } catch {
+        if (!cancelled) setMatching(null);
       }
-    });
+    })();
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [paper, scope, chapter, topic, year, difficulty, type]);
 
-    const chapterName = chapter
-      ? (chapterOptions.find((item) => item.id === chapter)?.name ??
-        prettyLabel(chapter))
-      : "";
-    const scopeLabel =
-      scope === "all"
-        ? "Full mock (Physics · Chemistry · Maths)"
-        : `${prettyLabel(scope)} PYQ mock`;
-    setTitle(
-      `${scopeLabel}${chapterName ? ` — ${chapterName}` : ""} · ${built.length} questions`,
-    );
-    setDuration(
-      timer === "none"
-        ? null
-        : timer === "full-paper"
-          ? 180 * 60
-          : built.length * 60,
-    );
-    setSession((value) => value + 1);
-    setPaper(built);
+  const startTest = async () => {
+    setLoadingPaper(true);
+    setLoadError("");
+    setLoadProgress("Building your question paper…");
+    try {
+      const built: Question[] = [];
+      const totalWanted = count === "all" ? null : count;
+      const quotaBase = totalWanted
+        ? Math.floor(totalWanted / scopedSubjects.length)
+        : 0;
+      const quotaExtra = totalWanted
+        ? totalWanted - quotaBase * scopedSubjects.length
+        : 0;
+
+      for (let s = 0; s < scopedSubjects.length; s += 1) {
+        const subjectId = scopedSubjects[s];
+        setLoadProgress(`Loading ${prettyLabel(subjectId)} questions…`);
+        const response = await fetch(
+          `/api/questions?${buildParams(subjectId, "all").toString()}`,
+        );
+        if (!response.ok) {
+          throw new Error(`Request failed (${response.status})`);
+        }
+        const data = (await response.json()) as QuestionsResponse;
+        const pool = shuffle ? shuffled(data.questions) : data.questions;
+        if (totalWanted === null) {
+          built.push(...pool);
+        } else {
+          const quota = quotaBase + (s < quotaExtra ? 1 : 0);
+          built.push(...pool.slice(0, quota));
+        }
+      }
+
+      const chapterName = chapter
+        ? (chapterOptions.find((item) => item.id === chapter)?.name ??
+          prettyLabel(chapter))
+        : "";
+      const scopeLabel =
+        scope === "all"
+          ? "Full mock (Physics · Chemistry · Maths)"
+          : `${prettyLabel(scope)} PYQ mock`;
+      setTitle(
+        `${scopeLabel}${chapterName ? ` — ${chapterName}` : ""} · ${built.length} questions`,
+      );
+      setDuration(
+        timer === "none"
+          ? null
+          : timer === "full-paper"
+            ? 180 * 60
+            : built.length * 60,
+      );
+      setSession((value) => value + 1);
+      setPaper(built);
+    } catch (cause) {
+      setLoadError(
+        cause instanceof Error ? cause.message : "Could not build the test paper",
+      );
+    } finally {
+      setLoadingPaper(false);
+      setLoadProgress("");
+    }
   };
 
   if (paper) {
@@ -157,11 +183,15 @@ export default function PyqClient({
           title={title}
           durationSeconds={duration}
           onExit={() => setPaper(null)}
-          onRetake={startTest}
+          onRetake={() => void startTest()}
         />
       </div>
     );
   }
+
+  const subjectCount = (id: SubjectId) =>
+    meta.subjects.find((item) => item.id === id)?.count.toLocaleString() ??
+    "";
 
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
@@ -196,9 +226,9 @@ export default function PyqClient({
             {(
               [
                 ["all", "Full mock", "Split across 3 subjects"],
-                ["physics", "Physics", `${physicsQuestions.length.toLocaleString()} questions`],
-                ["chemistry", "Chemistry", `${chemistryQuestions.length.toLocaleString()} questions`],
-                ["mathematics", "Mathematics", `${mathematicsQuestions.length.toLocaleString()} questions`],
+                ["physics", "Physics", `${subjectCount("physics")} questions`],
+                ["chemistry", "Chemistry", `${subjectCount("chemistry")} questions`],
+                ["mathematics", "Mathematics", `${subjectCount("mathematics")} questions`],
               ] as [CbtScope, string, string][]
             ).map(([value, label, hint]) => (
               <button
@@ -335,28 +365,37 @@ export default function PyqClient({
 
         <div className="mt-7 flex flex-col gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800 sm:flex-row sm:items-center">
           <p className="text-sm text-zinc-500 dark:text-zinc-400">
-            <strong className="text-zinc-900 dark:text-white">
-              {matching.toLocaleString()}
-            </strong>{" "}
-            questions match these filters
-            {count !== "all" && matching > 0 && (
+            {matching === null ? (
+              "Counting matching questions…"
+            ) : (
               <>
-                {" "}· paper will have{" "}
                 <strong className="text-zinc-900 dark:text-white">
-                  {Math.min(count, matching)}
-                </strong>
+                  {matching.toLocaleString()}
+                </strong>{" "}
+                questions match these filters
+                {count !== "all" && matching > 0 && (
+                  <>
+                    {" "}· paper will have{" "}
+                    <strong className="text-zinc-900 dark:text-white">
+                      {Math.min(count, matching)}
+                    </strong>
+                  </>
+                )}
               </>
             )}
           </p>
           <button
             type="button"
-            disabled={matching === 0}
-            onClick={startTest}
+            disabled={loadingPaper || matching === 0}
+            onClick={() => void startTest()}
             className="rounded-xl bg-indigo-600 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-500 disabled:cursor-not-allowed disabled:opacity-40 sm:ml-auto"
           >
-            Start CBT test →
+            {loadingPaper ? (loadProgress || "Loading…") : "Start CBT test →"}
           </button>
         </div>
+        {loadError && (
+          <p className="mt-3 text-sm text-rose-600 dark:text-rose-400">{loadError}</p>
+        )}
 
         <ul className="mt-5 grid gap-1.5 text-xs leading-5 text-zinc-400 sm:grid-cols-2">
           <li>• Palette: green = answered, red = visited, violet = marked for review.</li>

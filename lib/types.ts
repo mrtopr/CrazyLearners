@@ -49,3 +49,22 @@ export interface DatasetMeta {
   types: string[];
   subjects: SubjectMeta[];
 }
+
+export interface QuestionFilters {
+  subject: SubjectId;
+  chapter?: string;
+  topic?: string;
+  year?: number;
+  difficulty?: string;
+  type?: string;
+  search?: string;
+}
+
+export interface QuestionsResponse {
+  questions: Question[];
+  total: number;
+  page: number;
+  limit: number;
+  hasMore: boolean;
+  applied: QuestionFilters & { page: number; limit: number };
+}
