@@ -1,4 +1,764 @@
 {
+  "c10-socialscience-1-nationalism-in-india": [
+    {
+      "question": "Source: A 1919 law allows detention without trial and trial without a jury, and protests in Punjab end with firing on an unarmed Baisakhi gathering at Amritsar on 13 April 1919. Which sequence is correct?",
+      "options": [
+        "Rowlatt Act, then Jallianwala Bagh firing under General Dyer",
+        "Jallianwala Bagh firing, then Rowlatt Act passed afterwards",
+        "Simon Commission boycott, then Rowlatt Act",
+        "Poona Pact, then Jallianwala Bagh firing"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Rowlatt Act of 1919 permitted detention without trial, and repression in Punjab culminated in the Amritsar firing on 13 April 1919.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Gandhi withdrew Non-Cooperation immediately because he was arrested. Reason (R): At Chauri Chaura on 5 February 1922 violence violated satyagraha. Choose the correct option.",
+      "options": [
+        "A is true, R is false",
+        "A is false, R is true",
+        "Both A and R are true, and R explains A",
+        "Both A and R are false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Withdrawal followed Chauri Chaura violence in which 22 policemen were killed, because Gandhi held that violence violated satyagraha, not because of his arrest.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why was the Simon Commission boycotted in 1928?",
+      "options": [
+        "It had no Indian member, symbolised by Simon Go Back",
+        "It declared Purna Swaraj at Lahore",
+        "It abolished separate electorates under the Poona Pact",
+        "It banned the Salt March to Dandi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Indians opposed the all-white Simon Commission because it had no Indian member; Lala Lajpat Rai was injured and later died during the boycott.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-10-industries": [
+    {
+      "question": "Case: TISCO in 1907 chooses Sakchi near Jamshedpur with nearby iron ore, Jharia coal, limestone, manganese, the Subarnarekha river and rail to Kolkata. What type of location does this show?",
+      "options": [
+        "Market-only location for consumer goods",
+        "Mineral-based heavy industry location combining inputs, water and transport",
+        "Coastal location mainly to import coking coal",
+        "Agro-based location near sugarcane fields"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jamshedpur combined iron ore, coal, limestone, manganese, water and rail-port links, classic factors for a mineral-based basic steel industry.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: After Partition, Hugli jute mills remain in India but most raw jute areas go to East Pakistan. What problem arises?",
+      "options": [
+        "India had surplus raw jute and no need to import",
+        "Mills lost nearby raw material and depended on imports and domestic expansion",
+        "Kolkata mills moved to Ahmedabad as Manchester of India",
+        "Jute became a mineral-based industry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Partition separated Kolkata-Hugli mills from raw jute in Bangladesh, forcing imports and encouragement of jute cultivation in West Bengal, Assam and Bihar.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Visakhapatnam steel plant is coastal mainly to import coking coal. Reason (R): Coastal plants can receive imported coal by sea. Choose correctly.",
+      "options": [
+        "Both A and R are true and R explains A",
+        "A is true, R is false",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 0,
+      "explanation": "Visakhapatnam is a SAIL coastal plant that can import coking coal, unlike inland plants such as Bhilai and Jamshedpur located near ore and coal.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-11-lifelines-of-national-economy": [
+    {
+      "question": "Case: A steel plant needs millions of tonnes of coal moved from a distant mine. Which modes suit bulk movement best and why?",
+      "options": [
+        "Airways only, because coal is perishable and high-value",
+        "Personal post and mobile phones, because they carry freight",
+        "Roads only for passengers, never for freight",
+        "Railways, navigable waterways or slurry pipelines, because bulk weight matters more than speed"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rail and waterways carry heavy bulk economically over distance; pipelines can move slurry with low recurring cost, while air suits urgent light cargo.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: A super-highway joins Delhi, Mumbai, Chennai and Kolkata and links ports with industrial hinterlands. Name the project.",
+      "options": [
+        "Pradhan Mantri Gram Sadak Yojana",
+        "North-South corridor only",
+        "Golden Quadrilateral",
+        "HVJ gas pipeline"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Golden Quadrilateral connects the four metros, reduces travel time and freight cost and integrates ports, industry and agricultural regions.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Pipelines are ideal for carrying general passengers long distances. Reason (R): Pipelines specialise in oil, gas and slurry in fixed routes. Choose correctly.",
+      "options": [
+        "Both A and R are true",
+        "A is false, R is true",
+        "A is true, R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pipelines transport crude oil, products, natural gas and slurry efficiently with low loss; they are specialised freight systems, not passenger transport.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-12-power-sharing": [
+    {
+      "question": "Case: French-speaking parents in Brussels, located in the Dutch-speaking region, want French-medium schools. Which Belgian institution primarily settles this?",
+      "options": [
+        "Community government elected by the language community for education and culture",
+        "Horizontal judiciary as legislature",
+        "Indian-style reservation for Scheduled Castes",
+        "Prudential sharing by the Union List"
+      ],
+      "correctIndex": 0,
+      "explanation": "Belgiums community government controls cultural, educational and language matters for its members, preventing the regional majority deciding alone in Brussels.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Prudential power sharing means democracy gives citizens a right to participate. Reason (R): Moral power sharing reduces conflict for stability. Choose correctly.",
+      "options": [
+        "Both A and R are true",
+        "A is true, R is false",
+        "Both A and R are swapped: prudential reduces conflict, moral values democratic participation",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prudential sharing is based on caution and stability; moral sharing values democracy because citizens affected by decisions deserve a voice.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A panchayat with reserved seats for women spends local funds on a water scheme. Identify two forms of power sharing shown.",
+      "options": [
+        "Community government and horizontal checks only",
+        "Reservation for representation and federal decentralisation to the third tier",
+        "Coming-together federation and residuary powers",
+        "Caretaker government and anti-defection law"
+      ],
+      "correctIndex": 1,
+      "explanation": "Women have reserved participation, and the panchayat is a local third tier under the 73rd and 74th Amendments, bringing governance closer to citizens.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-13-federalism": [
+    {
+      "question": "Case: Parliament and a state legislature both legislate on education, but their laws conflict. Which list applies and which law generally prevails?",
+      "options": [
+        "State List; state law always prevails",
+        "Concurrent List; Union law generally prevails in conflict",
+        "Residuary subjects; no government can legislate",
+        "Union List only; states cannot legislate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Education is a Concurrent subject where both levels can legislate; in a direct conflict the Union law generally prevails under constitutional priority.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): A demand for a linguistic state is automatically anti-national. Reason (R): India reorganised states mainly on linguistic lines in 1956 within holding-together federalism. Choose correctly.",
+      "options": [
+        "Both A and R are true",
+        "A is false, R is true",
+        "A is true, R is false",
+        "Both A and R are false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Linguistic reorganisation made administration closer and reduced alienation; federal claims are settled constitutionally and are not automatically disloyal.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: Independent states voluntarily pool sovereignty to form a union with a limited centre, as in the United States. Which federation type is illustrated?",
+      "options": [
+        "Holding-together federation only",
+        "Unitary government with no states",
+        "Coming-together federation",
+        "Asymmetric Union Territory without legislature"
+      ],
+      "correctIndex": 2,
+      "explanation": "The United States, Switzerland and Australia developed by sovereign units voluntarily uniting; India is a holding-together federation reorganising power internally.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-14-gender-religion-and-caste": [
+    {
+      "question": "Case: A woman elected through a reserved panchayat seat raises unsafe travel to school. Which ideas explain her participation?",
+      "options": [
+        "Patriarchy limited women, and reservation gives an institutional route into governance",
+        "Women have equal votes, so representation is automatic everywhere",
+        "Caste reservation under Article 17 elects panchayat women",
+        "Secularism requires women not to contest elections"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reservation in local bodies counters gender disadvantage, and her intervention links representation to safety and public services, showing democratic voice.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A campaign says one religion is superior and urges its voters to dominate others. How is this judged under Indian secularism?",
+      "options": [
+        "Valid religious freedom to profess any belief",
+        "Protected minority right under Article 30",
+        "A form of reservation for a majority community",
+        "Communal and anti-secular because India has no official religion and equality is required"
+      ],
+      "correctIndex": 3,
+      "explanation": "Religious freedom protects practice within limits, but superiority appeals seek domination and violate constitutional equality and secular principles.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Caste identity fully determines every persons vote mechanically. Reason (R): Parties, class, region, leadership and issues also shape electoral choices. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Caste, religion and gender influence politics without determinism; mobilisation may seek equality or domination, and many other factors shape votes.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-15-political-parties": [
+    {
+      "question": "Case: A party wins 8 per cent votes in one large state and two Lok Sabha seats there, but little support elsewhere. Is it automatically a national party?",
+      "options": [
+        "Yes, because registration alone gives national status",
+        "No, national status needs support spread across states; it may be a state party",
+        "Yes, because 8 per cent in one state exceeds any threshold",
+        "No party system exists in multiparty India"
+      ],
+      "correctIndex": 1,
+      "explanation": "National recognition requires 6 per cent votes in four or more states plus four Lok Sabha seats, or 2 per cent Lok Sabha seats from three or more states.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: An MLA elected on one party ticket defects to another for office. Which reform applies and why?",
+      "options": [
+        "Anti-defection law of 1985, to discourage opportunistic switching and stabilise governments",
+        "Affidavit rule on assets, to elect the defector",
+        "National party recognition criteria",
+        "One-party system under which switching is required"
+      ],
+      "correctIndex": 0,
+      "explanation": "Defection means abandoning the party on whose ticket a legislator was elected; the 1985 law introduced disqualification, though it may restrict dissent.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Registration with the Election Commission is the same as recognition as a national party. Reason (R): Recognition depends on vote and seat thresholds across states. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Registration gives legal identity, while national or state recognition is granted by the Election Commission on specified vote and seat criteria.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-16-outcomes-of-democracy": [
+    {
+      "question": "Case: A bill is debated for months and amended before passing, and critics call democracy slow. How should this be evaluated?",
+      "options": [
+        "Delay proves democracy is always inferior",
+        "Consultation lets affected groups be heard and improves legitimacy, though it costs time",
+        "Amendments make the government unelected",
+        "China shows fast decisions remove need for debate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Debate and negotiation slow decisions but increase acceptance and accountability; delay is the price of legitimacy in democratic law-making.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A non-democratic country records rapid growth for a decade, as China did. Does this prove democracy is economically inferior?",
+      "options": [
+        "Yes, because democracy guarantees slower growth",
+        "No, growth depends on many factors and does not settle dignity, freedom and accountability",
+        "Yes, because poverty disappears without democracy",
+        "No, because democracies always grow faster than all others"
+      ],
+      "correctIndex": 1,
+      "explanation": "Growth depends on investment, labour, resources and policy; China shows democracy does not guarantee faster growth, but its core advantage is accountable rule with dignity.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Democracy removes poverty and inequality automatically through elections. Reason (R): One person-one vote creates political equality, not automatic economic equality. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Poverty and inequality persist in democracies and dictatorships; democracy raises expectations and allows peaceful correction rather than promising automatic prosperity.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-17-sectors-of-the-indian-economy": [
+    {
+      "question": "Case: Classify a fisher, a garment factory worker and a bus driver, and state the sectoral warning for India.",
+      "options": [
+        "Tertiary, primary, secondary; services employ most workers",
+        "Primary, secondary, tertiary; services lead GDP but primary still employs the largest share",
+        "Secondary, tertiary, primary; output and jobs move together",
+        "All organised; all unorganised by activity"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fishing produces a natural product, garment making transforms material and bus driving is a service; nevertheless primary work employed about 49 per cent in NCERT 2011-12 data.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case calculation: Cotton sells for Rs 100, cloth sells to retailer for Rs 180, final sale is Rs 250. What is total value addition counted in GDP?",
+      "options": [
+        "Rs 530, adding every sale price",
+        "Rs 250, as Rs 100 plus Rs 80 plus Rs 70",
+        "Rs 180, as the mill sale only",
+        "Rs 70, as retailer addition only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Value added at each stage sums to the final value: farmer 100, mill 80 and retailer 70 equals Rs 250, avoiding double counting.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Because tertiary leads GDP, it must employ the most people in India. Reason (R): Output share and employment share can differ, with primary still employing a very large share. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Services became the largest GDP contributor, but about 49 per cent of workers remained in primary activities in the chapter data, often in low-productivity jobs.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-18-money-and-credit": [
+    {
+      "question": "Case calculation: Customers deposit Rs 1,00,000 and the chapter illustration keeps 15 per cent as cash reserve. How much can be lent?",
+      "options": [
+        "Rs 1,00,000, lending all deposits",
+        "Rs 15,000, keeping the rest as reserve",
+        "Rs 85,000, after keeping Rs 15,000 reserve",
+        "Rs 50,000, after keeping half as reserve"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reserve is 15 per cent of Rs 1,00,000, namely Rs 15,000, leaving Rs 85,000 for loans in this simplified bank illustration.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A borrower needs Rs 50,000 for one year: bank at 10 per cent annually versus moneylender at 3 per cent monthly simple interest. Compare repayment.",
+      "options": [
+        "Bank Rs 68,000; moneylender Rs 55,000",
+        "Bank interest only Rs 500 for the year",
+        "Both cost the same after one year",
+        "Bank Rs 55,000; moneylender Rs 68,000, creating higher debt-trap risk"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bank repayment is Rs 55,000; moneylender interest is Rs 1,500 monthly or Rs 18,000 yearly, so repayment is Rs 68,000.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Only coins and notes are modern money, and RBI issues one-rupee notes. Reason (R): Bank deposits are modern money, while Government of India issues one-rupee notes and coins. Choose correctly.",
+      "options": [
+        "Both A and R are true",
+        "A is true, R is false",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Modern money includes bank deposits transferable by cheque or electronic payment; RBI issues notes and regulates banks, but one-rupee notes and coins are issued by Government of India.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-19-globalisation-and-the-indian-economy": [
+    {
+      "question": "Case: A car company builds a plant in a country with growing demand, skills, ports and investment incentives, importing components and exporting vehicles. Explain it.",
+      "options": [
+        "A purely domestic firm engaging only in barter",
+        "An MNC making foreign investment for markets, labour, infrastructure and policy advantages, linked to trade",
+        "A government tariff barrier reducing all imports",
+        "A self-help group borrowing for seeds"
+      ],
+      "correctIndex": 1,
+      "explanation": "MNCs own production across countries and choose locations for advantage; capital placed abroad is foreign investment, while cross-border component and vehicle movement is trade.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: Imported toys become cheaper after barriers fall. State consumer gain, producer problem and one fair-policy response.",
+      "options": [
+        "Consumers lose choice; makers gain automatically",
+        "Consumers gain, therefore no worker faces insecurity",
+        "Fair policy means permanent rejection of all trade",
+        "Consumers gain price and choice, makers face competition, so support credit, skills or technology"
+      ],
+      "correctIndex": 3,
+      "explanation": "Liberalisation lowered prices and widened choice, but small makers could lose sales; fair policy eases adjustment through credit, skills, technology and infrastructure.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Globalisation means only imports of finished consumer goods. Reason (R): It also includes MNC production, foreign investment, technology and services across borders. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Globalisation is interconnection through trade, investment, technology and movement of people and ideas, led by MNCs spreading production across countries.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-2-the-rise-of-nationalism-in-europe": [
+    {
+      "question": "Source: A map of the 1815 settlement shows the Netherlands joined with Belgium and Luxembourg, Prussia enlarged and France reduced to its 1790 borders. What was its purpose?",
+      "options": [
+        "To create a German Empire under Bismarck",
+        "To stop Napoleon being crowned emperor",
+        "To form a conservative balance of power and contain France",
+        "To elect the Frankfurt Parliament"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Congress of Vienna under Metternich restored monarchies, created buffer states around France and strengthened neighbouring states to preserve conservative balance.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: The Frankfurt Parliament offered the imperial crown to Frederick William IV in 1848, but Germany was unified only in 1871. What best explains both facts?",
+      "options": [
+        "Garibaldi unified Germany through Red Shirts in 1860",
+        "Napoleon defeated Austria and France and proclaimed the Empire in 1848",
+        "The Treaty of Constantinople recognised German independence in 1832",
+        "Frederick William IV refused the crown, and unification later came through Prussia under Bismarcks blood and iron"
+      ],
+      "correctIndex": 3,
+      "explanation": "Frederick William IV refused the crown offered in 1848; Bismarck later unified Germany by strengthening Prussias army and defeating Denmark, Austria and France.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Garibaldi alone created the Italian state. Reason (R): Cavour, Sardinia-Piedmont diplomacy and Victor Emmanuel II were also central. Choose correctly.",
+      "options": [
+        "A is true and R explains A",
+        "A is false, R is true",
+        "Both A and R are false",
+        "A is true, R is false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Garibaldis Red Shirts conquered Sicily in 1860, but Cavour used diplomacy and war and Victor Emmanuel II became king of united Italy in 1861.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-20-sustainability-of-development": [
+    {
+      "question": "Case: A citys wells deepen yearly because pumping exceeds monsoon recharge. Classify groundwater and identify sustainable action.",
+      "options": [
+        "Non-renewable like coal; no recharge is possible",
+        "Conditionally renewable; reduce use to recharge through harvesting and regulation",
+        "Inexhaustible renewable; pumping can rise without limit",
+        "Stock resource because technology never exists"
+      ],
+      "correctIndex": 1,
+      "explanation": "Groundwater renews through recharge, but extraction above recharge depletes it; use must fall to long-term recharge for sustainability.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A factory can burn coal or install solar panels for part of its power. Which choice is more sustainable and why?",
+      "options": [
+        "Coal, because fossil fuels replenish within a year",
+        "Solar, because it substitutes a renewable flow for a finite polluting fuel stock",
+        "Both are identical because energy has no resource cost",
+        "Neither, because recycling creates new coal deposits"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coal is finite and polluting on burning, while solar energy is renewable; investment costs remain practical considerations but resource pressure falls.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Renewable resources can never be exhausted. Reason (R): Groundwater, forests and soil are depleted if use exceeds regeneration. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Renewable does not mean unlimited; conditionally renewable resources stay renewable only when extraction and damage remain within regeneration limits.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-3-the-making-of-a-global-world": [
+    {
+      "question": "Source: An Indian worker signs a girmit contract for a Fiji sugar plantation and can be punished for leaving work. Identify the system and its condition.",
+      "options": [
+        "Free factory labour with full freedom to resign",
+        "Indentured labour binding the girmitiya to the estate despite formal consent",
+        "Bretton Woods fixed exchange employment",
+        "Silk Route merchant guild membership"
+      ],
+      "correctIndex": 1,
+      "explanation": "Girmitiyas migrated under indenture after slavery was abolished, facing low wages, poor housing and penalties for breach, creating legal bondage despite consent.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: After the 1929 New York crash, American demand falls, Indian cotton prices drop while debts remain, and countries raise tariffs. What is the best conclusion?",
+      "options": [
+        "The Depression spread through trade and finance and tariffs worsened the collapse",
+        "Tariffs increased world trade and protected Indian farmers fully",
+        "The crash affected only American bankers, not colonies",
+        "Bretton Woods was created immediately in 1929 to stop it"
+      ],
+      "correctIndex": 0,
+      "explanation": "Falling demand and prices hurt primary producers, while tariffs and quotas shrank trade further, deepening unemployment in colonies and other producers.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing of institutions and dates is correct?",
+      "options": [
+        "Bretton Woods 1944 created the United Nations only",
+        "GATT began in 1995 and replaced the WTO",
+        "WTO replaced GATT in 1995; GATT began in 1947",
+        "IMF and World Bank were created in 1929 after the crash"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bretton Woods in 1944 created the IMF and World Bank; GATT from 1947 promoted tariff reductions and was replaced by the WTO in 1995.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-4-the-age-of-industrialisation": [
+    {
+      "question": "Source: A merchant supplies yarn to a weaver at home, pays per piece, and controls design and sale without a factory building. Name the system.",
+      "options": [
+        "Factory system with steam power",
+        "Proto-industrial putting-out system",
+        "Jobber recruitment in a Bombay mill",
+        "American Civil War cotton speculation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Merchants put work out to rural households, combining farming with cloth production, while retaining control of materials and markets before factories dominated.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: Bombay cotton exports boom during 1861-65 and crash soon afterwards. What caused this sequence?",
+      "options": [
+        "The American Civil War disrupted United States supplies, then resumed supply lowered prices",
+        "Railways from the 1850s permanently doubled Deccan cotton prices",
+        "Handloom weavers demanded higher tariffs in Britain",
+        "The first Bombay cotton mill closed in 1854 causing the boom"
+      ],
+      "correctIndex": 0,
+      "explanation": "War disrupted American cotton to Britain, raising Indian prices; resumption after the war caused a crash and speculative debts in Bombay and the Deccan.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Factory machines immediately abolished cottage and hand production. Reason (R): Hand labour was often cheaper and required less capital. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "Both A and R are true",
+        "A is false, R is true and explains persistence of hand work",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Technological change was gradual; hand tools persisted for decades because they were cheaper, flexible and needed less capital, producing a mixed economy.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-5-work-life-and-leisure": [
+    {
+      "question": "Source: Cholera cases in 1854 cluster around one Broad Street pump, and Dr John Snow traces the outbreak to contaminated water. What does this show?",
+      "options": [
+        "Disease could be investigated through evidence and linked to water and sanitation",
+        "London suburbs caused cholera by commuting",
+        "Music halls spread cholera through leisure",
+        "Smoke laws alone removed the pump"
+      ],
+      "correctIndex": 0,
+      "explanation": "Snow mapped cases to the contaminated pump; removing exposure showed urban disease was tied to water and sewer infrastructure and could be addressed practically.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A middle-class family moves to a cleaner suburb but must pay high train fares, while a dock worker lives in one crowded room near casual work. What explains the contrast?",
+      "options": [
+        "Suburbs and the 1863 Underground were accessible equally to all Londoners",
+        "Slums existed because residents preferred shared toilets",
+        "Parks replaced the need for suburban railways",
+        "Rail commuting enabled suburbs, but fares and costs excluded the poorest"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Paddington-Farringdon Underground segment in 1863 enabled commuting and cleaner suburbs, but fares excluded many poor workers who lived near jobs.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing is correct for industrial London leisure?",
+      "options": [
+        "Libraries and museums were promoted as respectable leisure by reformers",
+        "Music halls were promoted only by temperance campaigners",
+        "Seaside excursions by train ended working-class leisure",
+        "Sunday observance campaigns promoted pubs and gambling"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reformers promoted libraries, museums, parks and temperance as improving leisure, contrasting with working-class pubs, music halls and gambling.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-6-resources-and-development": [
+    {
+      "question": "Case: A Marathwada farmer grows cotton on dark clayey soil that retains moisture and cracks when dry. Identify the soil and suitable crops.",
+      "options": [
+        "Laterite soil; cashew and tea only",
+        "Arid sandy soil; millets without irrigation",
+        "Alluvial soil; rice and sugarcane in deltas",
+        "Black regur soil; cotton, soybean and sunflower"
+      ],
+      "correctIndex": 3,
+      "explanation": "Black soil from Deccan lava is clayey and moisture-retentive, suited to cotton, soybean and sunflower in Maharashtra, Gujarat and Madhya Pradesh.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: A 1992 document from Rio de Janeiro proposes balanced development protecting the environment for future generations. Identify summit and programme.",
+      "options": [
+        "Kyoto conference; stock resources",
+        "Rio Earth Summit; Agenda 21 for sustainable development",
+        "Bretton Woods; IMF fixed exchange rates",
+        "Congress of Vienna; legitimacy principle"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Rio Earth Summit in June 1992 adopted Agenda 21, emphasising sustainable development, participation and intergenerational equity.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): A stock resource is the same as a reserve. Reason (R): A stock lacks usable technology, whereas a reserve is usable but kept for future. Choose correctly.",
+      "options": [
+        "Both A and R are true",
+        "A is true, R is false",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hydrogen in water illustrates a stock lacking technology; a reserve can be used with existing technology but is deliberately saved for later.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-7-forest-and-wildlife-resources": [
+    {
+      "question": "Source: In Chamoli in 1973 villagers hug trees to stop contractors, led notably by Gaura Devi. Identify the movement and aim.",
+      "options": [
+        "Silent Valley movement to stop a dam in Kerala",
+        "Beej Bachao Andolan for seed diversity",
+        "Chipko Movement to protect Himalayan forests and hill livelihoods",
+        "Project Tiger reserve creation in 1972"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chipko began in Garhwal, Uttarakhand, in 1973; hugging trees linked forest protection with community rights and non-violent protest.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A reserve protects tigers by restricting hunting and deforestation, also saving grasslands and prey. Why is this called umbrella protection?",
+      "options": [
+        "Only tiger skins were protected from poachers",
+        "Project Tiger began in 1972 under the Wildlife Act only",
+        "Reserved forests allow unrestricted grazing for tigers",
+        "Protecting the tiger habitat safeguarded the wider ecosystem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Project Tiger, launched in 1973, used the tiger as an umbrella species; reserves also protected forests, grasslands, prey and wider habitats.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly distinguishes reserved and protected forests?",
+      "options": [
+        "Protected forests have stricter protection than reserved forests",
+        "Reserved forests are unclassified and lightly regulated",
+        "Reserved forests have strict protection; protected forests allow limited regulated use",
+        "Both categories ban all wildlife protection"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reserved forests are strictly protected and largest in area in textbook classification, while protected forests permit limited use with safeguards.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-8-water-resources": [
+    {
+      "question": "Case: A Narmada dam promises irrigation and power for Gujarat but protests cite submergence of villages and forests. Which project and evaluation fits?",
+      "options": [
+        "Tehri on the Ganga; only benefits, no costs",
+        "Hirakud on the Sutlej; tidal power project",
+        "Bhakra-Nangal on the Mahanadi; rooftop harvesting dam",
+        "Sardar Sarovar; weigh multipurpose gains against displacement and ecology"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sardar Sarovar on the Narmada illustrates development trade-offs: water and power gains versus tribal displacement, submergence, sedimentation and river ecology.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: New Tamil Nadu houses must direct roof rainwater to recharge pits. What is the main urban benefit?",
+      "options": [
+        "It mainly stores floodwater for hydroelectricity",
+        "It replaces all multipurpose dams permanently",
+        "It captures runoff and recharges groundwater near wells",
+        "It increases groundwater pumping in Punjab"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rooftop harvesting turns urban rainfall into groundwater storage, reducing runoff and demand on distant supplies through decentralised recharge.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Hirakud is on the Ganga in Uttarakhand. Reason (R): Hirakud is on the Mahanadi in Odisha, while Tehri is on the Ganga. Choose correctly.",
+      "options": [
+        "A is true, R is false",
+        "A is false, R is true",
+        "Both A and R are true and R explains A",
+        "Both A and R are false"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hirakud is on the Mahanadi in Odisha for flood control, irrigation and power; Tehri is the Ganga project in Uttarakhand.",
+      "tag": "Board"
+    }
+  ],
+  "c10-socialscience-9-agriculture": [
+    {
+      "question": "Case: A Punjab farmer has irrigation, winter temperatures of 15-20 degrees Celsius and moderate rainfall. Which season and crop fit best?",
+      "options": [
+        "Kharif rice, requiring above 25 degrees and over 100 cm rain",
+        "Zaid watermelon sown in March-June",
+        "Rabi wheat using alluvial soil and irrigation",
+        "Jhoom shifting cultivation in the north-east"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wheat needs 15-20 degrees Celsius and 50-75 cm rain, sown in winter as a rabi crop; Punjab alluvial plains and irrigation support high yields.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: A district reports bumper wheat but a falling water table and saline soil after years of intensive HYV farming. Best evaluation?",
+      "options": [
+        "Green Revolution gains were real, but input-intensive methods created ecological costs",
+        "Falling water tables prove HYV seeds failed everywhere",
+        "Salinity is caused by organic farming and crop rotation",
+        "Punjab gained nothing from the Green Revolution"
+      ],
+      "correctIndex": 0,
+      "explanation": "HYV wheat, fertilisers and tubewell irrigation raised production, but continuous intensive cultivation depleted groundwater and caused salinity, needing diversification and water management.",
+      "tag": "Board"
+    },
+    {
+      "question": "Assertion (A): Jhoom is terrace farming on Himalayan slopes. Reason (R): Jhoom is shifting slash-and-burn cultivation mainly in the north-east. Choose correctly.",
+      "options": [
+        "Both A and R are true",
+        "A is true, R is false",
+        "A is false, R is true",
+        "Both A and R are false"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jhoom involves clearing and burning forest patches, cropping for two to three years and moving on with family labour and low inputs.",
+      "tag": "Board"
+    }
+  ],
   "c11-biology-1-the-living-world": [
     {
       "question": "Which statement correctly distinguishes a defining feature of life?",

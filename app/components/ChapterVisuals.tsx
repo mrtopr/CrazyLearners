@@ -256,6 +256,18 @@ function DiagramArt({ kind }: { kind: string }) {
           <Lbl x={170} y={185}>double helix · base pairs A=T, G≡C</Lbl>
         </>
       );
+    case 'globe':
+      return (
+        <>
+          <circle cx="170" cy="95" r="62" strokeWidth="2.5" />
+          <ellipse cx="170" cy="95" rx="30" ry="62" stroke={FAINT} strokeWidth="1.6" />
+          <ellipse cx="170" cy="95" rx="62" ry="22" stroke={FAINT} strokeWidth="1.6" />
+          <path d="M116 62 C140 44, 200 44, 224 62 M116 128 C140 146, 200 146, 224 128" stroke={FAINT} strokeWidth="1.6" />
+          <circle cx="205" cy="72" r="5" fill={ACCENT} stroke="none" />
+          <circle cx="140" cy="118" r="5" fill={ACCENT} stroke="none" />
+          <Lbl x={170} y={180}>themes, timelines & maps</Lbl>
+        </>
+      );
     default:
       return (
         <>
@@ -283,6 +295,7 @@ function pickDiagramKind(subjectSlug: string, title: string): string {
   if (has('chemical bonding', 'molecule', 'periodic')) return 'molecule';
   if (has('organic', 'hydrocarbon', 'carbon')) return 'molecule';
   if (has('solution', 'equilibrium', 'salt', 'p-block', 'd-block', 'coordination')) return 'flask';
+  if (has('nationalism', 'global world', 'industrialisation', 'resources and development', 'agriculture', 'industries', 'lifelines', 'federalism', 'democracy', 'globalisation', 'sectors of')) return 'globe';
   if (has('cell cycle', 'cell division', 'mitosis', 'meiosis')) return 'cell';
   if (has('photosynthesis', 'plant', 'respiration in plants')) return 'leaf';
   if (has('human', 'body fluids', 'health', 'disease', 'circulation', 'breathing')) return 'heart';

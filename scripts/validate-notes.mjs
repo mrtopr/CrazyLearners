@@ -68,7 +68,9 @@ function main() {
 
       const words = estimateWords(actual);
       if ((actual.sections || []).length < 4) errors.push(`${actual.id}: <4 sections`);
-      if ((actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
+      // Social Science chapters legitimately carry no formulas (key terms
+      // live in sections/rapid-revision instead).
+      if (actual.subjectSlug !== 'socialscience' && (actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
       if ((actual.rapidRevision || []).length < 5) errors.push(`${actual.id}: <5 rapidRevision items`);
       if ((actual.faqs || []).length < 3) errors.push(`${actual.id}: <3 FAQs`);
       if (words < 550) errors.push(`${actual.id}: thin content (${words} words < 550)`);

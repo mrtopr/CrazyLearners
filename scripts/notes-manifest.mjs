@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (151 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (177 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -15,8 +15,8 @@ export const TRACK_CONFIG = [
     slug: 'class-10',
     title: 'Class 10 Boards & Foundation',
     shortTitle: 'Class 10',
-    description: 'Board-aligned NCERT Class 10 Science and Mathematics complete readable notes, equations, diagrams-in-text, and rapid revision summaries.',
-    subjects: ['science', 'mathematics'],
+    description: 'Board-aligned NCERT Class 10 Science, Mathematics and Social Science complete readable notes, equations, diagrams-in-text, and rapid revision summaries.',
+    subjects: ['science', 'mathematics', 'socialscience'],
   },
   {
     slug: 'class-11',
@@ -54,6 +54,7 @@ export const SUBJECT_LABELS = {
   physics: 'Physics',
   chemistry: 'Chemistry',
   biology: 'Biology',
+  socialscience: 'Social Science',
 };
 
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -177,6 +178,37 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-10-mathematics', 10, 'mathematics', 12, 'Surface Areas and Volumes', 'jemh1', 12, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-mathematics', 10, 'mathematics', 13, 'Statistics', 'jemh1', 13, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-mathematics', 10, 'mathematics', 14, 'Probability', 'jemh1', 14, 'Medium', ['CBSE', 'Foundation']),
+    ],
+  },
+  {
+    bundleKey: 'class-10-socialscience',
+    classGrade: 10,
+    subjectSlug: 'socialscience',
+    chapters: [
+      // History — India and the Contemporary World II (kess1)
+      chEntry('class-10-socialscience', 10, 'socialscience', 1, 'Nationalism in India', 'kess1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 2, 'The Rise of Nationalism in Europe', 'kess1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 3, 'The Making of a Global World', 'kess1', 3, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 4, 'The Age of Industrialisation', 'kess1', 4, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 5, 'Work Life and Leisure', 'kess1', 5, 'Foundation', ['CBSE', 'Foundation']),
+      // Geography — Contemporary India II (kess2)
+      chEntry('class-10-socialscience', 10, 'socialscience', 6, 'Resources and Development', 'kess2', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 7, 'Forest and Wildlife Resources', 'kess2', 2, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 8, 'Water Resources', 'kess2', 3, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 9, 'Agriculture', 'kess2', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 10, 'Industries', 'kess2', 5, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 11, 'Lifelines of National Economy', 'kess2', 6, 'Medium', ['CBSE', 'Foundation']),
+      // Civics — Democratic Politics II (kess3)
+      chEntry('class-10-socialscience', 10, 'socialscience', 12, 'Power Sharing', 'kess3', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 13, 'Federalism', 'kess3', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 14, 'Gender Religion and Caste', 'kess3', 3, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 15, 'Political Parties', 'kess3', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 16, 'Outcomes of Democracy', 'kess3', 5, 'Medium', ['CBSE', 'Foundation']),
+      // Economics — Understanding Economic Development (kess4)
+      chEntry('class-10-socialscience', 10, 'socialscience', 17, 'Sectors of the Indian Economy', 'kess4', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 18, 'Money and Credit', 'kess4', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 19, 'Globalisation and the Indian Economy', 'kess4', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-socialscience', 10, 'socialscience', 20, 'Sustainability of Development', 'kess4', 4, 'Medium', ['CBSE', 'Foundation']),
     ],
   },
 

@@ -69,7 +69,9 @@ export default function ChapterReaderClient({
           {[
             { id: 'all', label: 'Complete Chapter (All-in-One)', icon: BookOpen },
             { id: 'notes', label: 'Detailed Notes', icon: BookOpen },
-            { id: 'formulas', label: `Important Formulas (${note.formulas.length})`, icon: Sigma },
+            ...(note.formulas.length > 0
+              ? [{ id: 'formulas', label: `Important Formulas (${note.formulas.length})`, icon: Sigma }]
+              : []),
             { id: 'revision', label: 'Rapid Revision (5-Min)', icon: Zap },
             { id: 'flashcards', label: `Flashcards (${flashCards.length})`, icon: Layers },
           ].map(({ id, label, icon: Icon }) => {
@@ -140,7 +142,9 @@ export default function ChapterReaderClient({
             </h2>
             <div className="flex flex-wrap gap-1.5 mt-3">
               <span className="badge badge-neutral">{note.sections.length} sections</span>
-              <span className="badge badge-neutral">{note.formulas.length} formula cutouts</span>
+              {note.formulas.length > 0 && (
+                <span className="badge badge-neutral">{note.formulas.length} formula cutouts</span>
+              )}
               <span className="badge badge-neutral">{note.solvedExamples?.length ?? 0} worked examples</span>
               {(note.importantQuestions?.length ?? 0) > 0 && (
                 <span className="badge badge-neutral">{note.importantQuestions?.length} important questions</span>

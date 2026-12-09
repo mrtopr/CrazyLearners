@@ -378,7 +378,7 @@ export const TELEGRAM_CHANNELS: TelegramChannel[] = [
 
 export interface SyllabusChapter {
   id: string;
-  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology' | 'Science';
+  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology' | 'Science' | 'Social Science';
   classGrade: 9 | 10 | 11 | 12;
   title: string;
   weightage: 'High' | 'Medium' | 'Foundation';
