@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getAllBlogPosts } from '@/lib/blog-store';
+import { getAllExamCorners } from '@/lib/exams';
 import {
   getAllPublishedChapterUrls,
   getStaticTrackParams,
@@ -18,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/cbt',
     '/library',
     '/planner',
+    '/exams',
     '/doubts',
     '/blog',
     '/announcements',
@@ -63,5 +65,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticEntries, ...trackEntries, ...subjectEntries, ...chapterEntries, ...blogEntries];
+  const examEntries: MetadataRoute.Sitemap = getAllExamCorners().map((exam) => ({
+    url: `${baseUrl}/exams/${exam.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }));
+
+  return [...staticEntries, ...trackEntries, ...subjectEntries, ...chapterEntries, ...blogEntries, ...examEntries];
 }

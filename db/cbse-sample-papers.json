@@ -1,0 +1,49 @@
+{
+  "note": "Official CBSE Sample Question Papers (SQP) + Marking Schemes (MS) for Exam 2025-26, linked from cbseacademic.nic.in (researched 2026-12-09). Papers stay on the board's server; always re-check the source for the latest cycle.",
+  "baseUrl": "https://cbseacademic.nic.in/web_material/SQP",
+  "classes": [
+    {
+      "classLabel": "Class X",
+      "folder": "ClassX_2025_26",
+      "subjects": [
+        { "name": "Science", "sqp": "Science-SQP.pdf", "ms": "Science-MS.pdf" },
+        { "name": "Mathematics (Standard)", "sqp": "MathsStandard-SQP.pdf", "ms": "MathsStandard-MS.pdf" },
+        { "name": "Mathematics (Basic)", "sqp": "MathsBasic-SQP.pdf", "ms": "MathsBasic-MS.pdf" },
+        { "name": "Social Science", "sqp": "SocialScience-SQP.pdf", "ms": "SocialScience-MS.pdf" },
+        { "name": "English (Language & Literature)", "sqp": "EnglishL-SQP.pdf", "ms": "EnglishL-MS.pdf" },
+        { "name": "English (Communicative)", "sqp": "EnglishComm-SQP.pdf", "ms": "EnglishComm-MS.pdf" },
+        { "name": "Hindi A", "sqp": "HindiCourseA-SQP.pdf", "ms": "HindiCourseA-MS.pdf" },
+        { "name": "Hindi B", "sqp": "HindiCourseB-SQP.pdf", "ms": "HindiCourseB-MS.pdf" },
+        { "name": "Sanskrit", "sqp": "Sanskrit-SQP.pdf", "ms": "Sanskrit-MS.pdf" },
+        { "name": "Computer Application", "sqp": "ComputerApplication-SQP.pdf", "ms": "ComputerApplication-MS.pdf" },
+        { "name": "Home Science", "sqp": "HomeScience-SQP.pdf", "ms": "HomeScience-MS.pdf" }
+      ]
+    },
+    {
+      "classLabel": "Class XII",
+      "folder": "ClassXII_2025_26",
+      "subjects": [
+        { "name": "Physics", "sqp": "Physics-SQP.pdf", "ms": "Physics-MS.pdf" },
+        { "name": "Chemistry", "sqp": "Chemistry-SQP.pdf", "ms": "Chemistry-MS.pdf" },
+        { "name": "Mathematics", "sqp": "Maths-SQP.pdf", "ms": "Maths-MS.pdf" },
+        { "name": "Applied Mathematics", "sqp": "Applied-Maths-SQP.pdf", "ms": "Applied-Maths-MS.pdf" },
+        { "name": "Biology", "sqp": "Biology-SQP.pdf", "ms": "Biology-MS.pdf" },
+        { "name": "English Core", "sqp": "EnglishCore-SQP.pdf", "ms": "EnglishCore-MS.pdf" },
+        { "name": "English Elective", "sqp": "EnglishElective-SQP.pdf", "ms": "EnglishElective-MS.pdf" },
+        { "name": "Computer Science", "sqp": "ComputerScience-SQP.pdf", "ms": "ComputerScience-MS.pdf" },
+        { "name": "Informatics Practices", "sqp": "InformaticsPractices-SQP.pdf", "ms": "InformaticsPractices-MS.pdf" },
+        { "name": "Accountancy", "sqp": "Accountancy-SQP.pdf", "ms": "Accountancy-MS.pdf" },
+        { "name": "Business Studies", "sqp": "BusinessStudies-SQP.pdf", "ms": "BusinessStudies-MS.pdf" },
+        { "name": "Economics", "sqp": "Economics-SQP.pdf", "ms": "Economics-MS.pdf" },
+        { "name": "History", "sqp": "History-SQP.pdf", "ms": "History-MS.pdf" },
+        { "name": "Geography", "sqp": "Geography-SQP.pdf", "ms": "Geography-MS.pdf" },
+        { "name": "Political Science", "sqp": "PolSci-SQP.pdf", "ms": "PolSci-MS.pdf" },
+        { "name": "Psychology", "sqp": "Psychology-SQP.pdf", "ms": "Psychology-MS.pdf" },
+        { "name": "Sociology", "sqp": "Sociology-SQP.pdf", "ms": "Sociology-MS.pdf" },
+        { "name": "Legal Studies", "sqp": "LegalStudies-SQP.pdf", "ms": "LegalStudies-MS.pdf" },
+        { "name": "Hindi Core", "sqp": "HindiCore-SQP.pdf", "ms": "HindiCore-MS.pdf" },
+        { "name": "Hindi Elective", "sqp": "HindiElective-SQP.pdf", "ms": "HindiElective-MS.pdf" }
+      ]
+    }
+  ]
+}

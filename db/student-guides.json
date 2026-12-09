@@ -1,5 +1,83 @@
 [
   {
+    "slug": "state-entrance-cet-guide",
+    "title": "State CET Exams After Class 12: KCET, WBJEE, COMEDK & MHT-CET Compared",
+    "excerpt": "KCET, WBJEE, COMEDK and MHT-CET compared simply, with syllabus overlap, state rules and why you must check each official CET cell before applying.",
+    "date": "2026-12-08",
+    "readTime": "8 min",
+    "category": "Resources",
+    "tags": [
+      "KCET",
+      "WBJEE",
+      "COMEDK",
+      "State CET guide",
+      "MHT-CET comparison"
+    ],
+    "featured": false,
+    "keyTakeaway": "State CETs like KCET, WBJEE, COMEDK and MHT-CET open valuable government and private college seats, but patterns, eligibility and counselling differ sharply by state. Prepare NCERT and Class 12 concepts as the common base, then always check the respective CET cell bulletin for current rules.",
+    "sections": [
+      {
+        "heading": "Why State CETs Matter Alongside National Exams",
+        "paragraphs": [
+          "JEE Main and NEET dominate national discussions, but many of the best value engineering and pharmacy seats in India are filled through state CET counselling. Government colleges in Karnataka, West Bengal, Maharashtra and other states offer strong placements, lower fees and state quota advantages that a national rank alone cannot replace. Ignoring state exams can mean ignoring seats your family can actually afford and access.",
+          "State CETs are not identical exams with different names. Each state has its own conducting authority, syllabus source, domicile or eligibility conditions, reservation rules and counselling process. A student must therefore build a common NCERT and Class 12 foundation first, then add state-specific pattern practice. The biggest mistake is assuming one state brochure explains another state admission process."
+        ]
+      },
+      {
+        "heading": "KCET and COMEDK: Karnataka Pathways Explained",
+        "paragraphs": [
+          "KCET is the Karnataka state entrance conducted through KEA for professional courses in the state, and it is central for Karnataka students seeking government seat advantages through counselling. The syllabus is broadly linked to Class 11 and 12 concepts prescribed in Karnataka, with Physics, Chemistry, Mathematics and Biology papers according to stream. Eligibility, domicile and seat matrix rules must be checked in the current KEA notification.",
+          "COMEDK UGET is a separate consortium route for member private engineering colleges in Karnataka and attracts students from across India. Its pattern and counselling are different from KCET, so do not mix the two in preparation notes. For both, NCERT-based Class 12 mastery helps, but previous papers of the specific exam are essential because speed, question style and option traps differ."
+        ]
+      },
+      {
+        "heading": "WBJEE and MHT-CET: Eastern and Western State Models",
+        "paragraphs": [
+          "WBJEE is conducted by WBJEEB for engineering and technology admissions in West Bengal and related institutes, with its own paper structure that has historically included categories with different marking features. Mathematics weightage and rank calculation therefore need careful attention. Because patterns have been revised over time, treat any summary here as orientation and rely only on the current WBJEEB information bulletin.",
+          "MHT-CET serves Maharashtra admissions through the state CET system, with PCM and PCB streams, two hundred marks and a Class 12-heavy weightage in PCM as discussed in many student guides. Its counselling, cap rounds and document rules are state-specific. Students often prepare NCERT and Maharashtra-oriented material together, but final eligibility and schedule decisions must come from the Maharashtra CET cell notification."
+        ],
+        "bullets": [
+          "KCET: Karnataka state route through KEA counselling and eligibility rules",
+          "COMEDK: separate consortium route for member private colleges",
+          "WBJEE: West Bengal exam by WBJEEB with its own paper categories",
+          "MHT-CET: Maharashtra PCM and PCB route through state counselling"
+        ]
+      },
+      {
+        "heading": "NCERT Overlap: Your Common Preparation Base",
+        "paragraphs": [
+          "Across state CETs, the safest common base is strong Class 11 and 12 concepts taught through NCERT and state textbooks. Physics formulae and graphs, Chemistry NCERT facts and mechanisms, Mathematics practice and Biology diagrams appear in different proportions, but weak fundamentals hurt everywhere. Previous year papers then teach you how a particular state asks familiar concepts in unfamiliar speed conditions.",
+          "Build preparation in layers. First, complete Class 12 chapters thoroughly because boards and most CETs reward them heavily. Second, cover high-weightage Class 11 chapters that recur in previous papers. Third, solve state-specific mocks for timing, marking and omission strategy. This layered method prevents the common error of solving only JEE Main material and then discovering that a state paper expects faster, more direct recall."
+        ]
+      },
+      {
+        "heading": "How to Choose and Apply Without Missing Rules",
+        "paragraphs": [
+          "Shortlist exams using four questions: Is the college quality worth relocation or fees? Am I eligible under domicile and category rules? Does counselling happen before or after national results? Can I realistically prepare the pattern without harming JEE Main or NEET? A state seat is valuable only when eligibility, budget, hostel, branch and placement outcomes all make sense for your family.",
+          "Applications, correction windows, hall tickets, answer key challenges and counselling documents are announced separately by each authority such as KEA, WBJEEB, COMEDK or the Maharashtra CET cell. Keep scanned photographs, signatures, income and caste documents if applicable, and mark all dates in one calendar. Dates vary every year, so check the official bulletin repeatedly and never trust forwarded screenshots as final authority."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I apply for KCET, WBJEE and MHT-CET together?",
+        "answer": "Only if you meet each eligibility and can follow separate counselling. Shortlist by domicile rules, colleges, fees and preparation time."
+      },
+      {
+        "question": "Is NCERT enough for state CET exams?",
+        "answer": "NCERT and Class 12 concepts form the base, but each state pattern needs previous papers and timed mocks for its speed and style."
+      },
+      {
+        "question": "Are KCET and COMEDK the same exam?",
+        "answer": "No. KCET is the Karnataka state route through KEA, while COMEDK is a consortium exam for member colleges with different eligibility and counselling."
+      },
+      {
+        "question": "Where should I confirm dates and eligibility?",
+        "answer": "Always check the respective CET cell or conducting authority bulletin for your exam year. Dates, fees, syllabus and counselling rules vary, and official notifications override any guide or blog."
+      }
+    ]
+  },
+  {
     "slug": "bounce-back-after-bad-result",
     "title": "Failure Is Not Final: How to Bounce Back After a Bad Result",
     "excerpt": "A bad result feels final, but it is information. Learn how students can process disappointment, analyse honestly and rebuild momentum without toxic positivity.",
@@ -1121,6 +1199,84 @@
     ]
   },
   {
+    "slug": "icse-vs-cbse-for-jee-neet",
+    "title": "ICSE vs CBSE for JEE & NEET: Which Board Prepares You Better?",
+    "excerpt": "Honest ICSE vs CBSE comparison for JEE and NEET aspirants covering NCERT alignment, English depth, board load and practical suitability explained.",
+    "date": "2026-12-06",
+    "readTime": "8 min",
+    "category": "Resources",
+    "tags": [
+      "ICSE vs CBSE",
+      "Board for JEE NEET",
+      "NCERT alignment",
+      "ICSE preparation",
+      "CBSE preparation"
+    ],
+    "featured": false,
+    "keyTakeaway": "CBSE aligns more directly with NCERT-based JEE Main and NEET, while ICSE often builds deeper English and broader science concepts. Neither board decides success alone; the better board is the one where you master NCERT, practise PYQs and manage coaching load without burning out.",
+    "sections": [
+      {
+        "heading": "The Honest Starting Point: Board Is Not Destiny",
+        "paragraphs": [
+          "Students often ask whether ICSE or CBSE guarantees an advantage in JEE or NEET. The honest answer is that neither board guarantees selection, and toppers emerge from both systems every year. What differs is alignment: how closely school study matches the language, syllabus and question style of national entrance examinations that dominate admissions after Class 12.",
+          "Your school quality, teachers, laboratory access, library, timetable and family support usually matter more than the board name printed on your certificate. A motivated ICSE student who systematically studies NCERT and practises previous year questions will outperform a distracted CBSE student with the same coaching. Board comparison should guide your supplementary effort, not become an excuse for delay."
+        ]
+      },
+      {
+        "heading": "NCERT Alignment: CBSE Advantage for NEET and JEE Main",
+        "paragraphs": [
+          "CBSE schooling is closely linked to NCERT textbooks, and NEET Biology and Chemistry draw heavily from NCERT lines, tables, diagrams and examples. CBSE students therefore meet many NEET favourite statements during regular school and board preparation. JEE Main also rewards NCERT-style clarity in Chemistry and basic concepts in Physics and Mathematics, though it needs additional problem practice beyond school books.",
+          "ICSE students often study prescribed textbooks that explain concepts well but use different wording and sequencing from NCERT. This is not a weakness in understanding, but it creates extra work for NEET. An ICSE Biology student must additionally map every chapter to NCERT, highlight examiners favourite exceptions and practise NCERT-based multiple choice questions until the wording becomes automatic."
+        ]
+      },
+      {
+        "heading": "English Depth and Broader Concepts: ICSE Strength",
+        "paragraphs": [
+          "ICSE is widely respected for strong English language teaching, literature reading, composition skills and detailed science explanations. Students often develop better expression, comprehension and confidence in interviews, presentations and descriptive answers. For engineering and medicine careers, this communication strength is valuable long after entrance ranks are forgotten, especially in group discussions and professional writing.",
+          "ICSE science teaching can also encourage broader reading beyond minimum formulae, which helps concept formation in Physics and Chemistry theory. The caution is depth without entrance mapping. Reading advanced explanations is useful only when followed by NCERT revision, previous year solving and timed mocks. Without that bridge, broad knowledge may remain slow recall during a three-hour NEET paper."
+        ],
+        "bullets": [
+          "ICSE often develops stronger English and expression skills",
+          "CBSE aligns closely with NCERT wording used in NEET",
+          "JEE Main needs extra problem practice under both boards",
+          "School teaching quality matters more than board label alone"
+        ]
+      },
+      {
+        "heading": "Board Load, Practicals and Coaching Compatibility",
+        "paragraphs": [
+          "CBSE Class 11 and 12 timetables often sync smoothly with JEE and NEET coaching because school chapters, NCERT and entrance chapters move together. This reduces duplication and lets students use one revision cycle for boards and entrances. ICSE students in a coaching institute may face double coverage: detailed school textbooks for boards plus NCERT and entrance material separately, demanding stricter weekly planning.",
+          "Practical workload and project expectations also differ by school more than by board slogan. Some CBSE schools are extremely demanding, while some ICSE schools protect study time well. Before choosing or staying in a board, visit the school, speak to senior students and check how many laboratory hours, tests and holidays actually exist. A sustainable timetable beats a prestigious board with an impossible daily routine."
+        ]
+      },
+      {
+        "heading": "Decision Framework for Students Choosing Now",
+        "paragraphs": [
+          "Choose CBSE if your clear goal is NEET or JEE Main and you want maximum NCERT alignment with less duplicate study. Choose ICSE if your school is strong, English development matters to your family, and you are ready to add a disciplined NCERT bridge programme from Class 11 itself for Biology and Chemistry statement practice and diagram orientation.",
+          "If you are already in Class 11 or 12, do not change boards casually for entrance advantage. Switching schools creates documentation, syllabus and friendship disruption that rarely repays the benefit. Instead, fix the bridge: daily NCERT reading for NEET, chapter-wise PYQs for both exams, monthly mocks and honest tracking of school-versus-entrance marks. Selection depends on executed preparation, not on board branding."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is CBSE always better for NEET than ICSE?",
+        "answer": "CBSE has an alignment advantage because NEET follows NCERT closely. An ICSE student can overcome this gap with systematic NCERT line mapping and chapter-wise previous year practice."
+      },
+      {
+        "question": "Does ICSE help in JEE Advanced concepts?",
+        "answer": "ICSE can build strong fundamentals and English comprehension, which supports concept reading. JEE Advanced still needs separate advanced problem solving, previous year practice and mock analysis under both boards."
+      },
+      {
+        "question": "Should I switch from ICSE to CBSE in Class 11 for NEET?",
+        "answer": "Switching is disruptive and rarely necessary. Staying in a good school and adding NCERT-focused bridge study usually gives a better return than changing boards midstream."
+      },
+      {
+        "question": "Which board gives better board marks?",
+        "answer": "Board marks depend on school teaching, your writing practice and subject strength, not only board name. Use sample papers and marking schemes under either board to protect presentation marks."
+      }
+    ]
+  },
+  {
     "slug": "exam-day-panic-first-10-minutes",
     "title": "Exam-Day Panic: What to Do in the First 10 Minutes of the Paper",
     "excerpt": "Exam-day panic often peaks in the first ten minutes. Learn a calm opening routine for boards and competitive papers so a shaky start does not ruin your paper.",
@@ -1869,6 +2025,90 @@
       {
         "question": "Can both compartment preparation and next class study run together?",
         "answer": "Yes, but with a fixed daily compartment block so the subject does not drift. Two to three focused hours daily is usually enough for one subject revision. Protect next-class foundation separately rather than ending each day in confusion between both syllabi."
+      }
+    ]
+  },
+  {
+    "slug": "jee-advanced-shift-plan",
+    "title": "JEE Main to JEE Advanced: The 60-Day Shift Plan After Main Results",
+    "excerpt": "A practical 60-day plan to shift from JEE Main to JEE Advanced with multi-correct practice, deeper concepts, mock analysis and paper strategy.",
+    "date": "2026-12-05",
+    "readTime": "8 min",
+    "category": "JEE Advanced",
+    "tags": [
+      "JEE Advanced preparation",
+      "60 day study plan",
+      "JEE Main to Advanced",
+      "Mock analysis",
+      "Partial marking"
+    ],
+    "featured": false,
+    "keyTakeaway": "JEE Advanced is not a harder JEE Main; it tests deeper application, multi-correct reasoning and partial-marking discipline. In the sixty days after Main results, shift to Advanced-pattern mocks, chapter depth work and ruthless mock analysis instead of starting new books.",
+    "sections": [
+      {
+        "heading": "The Mindset Shift After JEE Main Results",
+        "paragraphs": [
+          "Clearing JEE Main cutoff is an achievement, but Advanced preparation begins with a different mindset. Main largely rewards speed, NCERT familiarity and elimination of options. Advanced rewards first-principles thinking, multi-step proofs, graphs, experimental reasoning and the stamina to stay with a difficult question without panicking. Increasing only Main mock speed often stagnates in Advanced.",
+          "The sixty-day window after Main results is short, so the plan must be selective. You are not meant to become a topper in every chapter. You are meant to convert your strong Main chapters into Advanced-ready depth, fix repeated mock errors and learn the marking rules so well that you never lose marks due to format confusion. Always check the official Advanced information brochure for the current pattern."
+        ]
+      },
+      {
+        "heading": "Understanding Multi-Correct and Partial Marking",
+        "paragraphs": [
+          "One of the biggest shocks for Main students is the multi-correct question type in Advanced, where more than one option may be correct and partial marking may be available for correct combinations without wrong selections, according to the pattern of that paper. Because marking schemes change, never assume last year rules. Read the instructions printed on your paper during mocks as seriously as during the real exam.",
+          "Partial marking changes decision making completely. In a single-correct question, a doubtful guess may be worth eliminating risk. In a multi-correct question, selecting two sure options and skipping uncertain ones can earn partial credit in some patterns, while adding a wrong option can cancel the benefit. Train this judgement in Advanced-pattern tests, not in Main-style single-answer drills."
+        ],
+        "bullets": [
+          "Read the marking scheme in every Advanced mock carefully",
+          "In multi-correct questions, protect sure options from risky additions",
+          "Practise integer and numerical precision without option elimination",
+          "Skip decisions must become faster under partial marking rules"
+        ]
+      },
+      {
+        "heading": "How to Deepen Physics, Chemistry and Mathematics",
+        "paragraphs": [
+          "Physics depth means deriving results, reading graphs, handling approximations and solving problems with changed conditions. Take your best Main chapters and solve Advanced previous year questions, estimation problems and multi-concept sets. Chemistry depth means connecting organic mechanisms, inorganic exceptions and physical calculations instead of memorising isolated facts from Main shortcut notes.",
+          "Mathematics is where Advanced separates ranks most sharply. Integrals, vectors, probability, algebra and calculus questions often need a clever transformation before calculation begins. Spend one daily deep block on hard problems by subject rotation, writing full solutions on paper. Watching solutions passively creates familiarity, but rank needs production stamina under time pressure."
+        ]
+      },
+      {
+        "heading": "Mock Analysis: Turn Every Test Into Rank Improvement",
+        "paragraphs": [
+          "Write at least one Advanced-pattern full mock every four days in the first month and increase frequency later if recovery time allows. Analysis should take almost as much time as the test itself. For every wrong or skipped question, record the chapter, concept gap, calculation error, misread instruction or time decision. Then solve similar previous year questions the next morning before new theory.",
+          "Track three numbers beyond score: accuracy in attempted questions, marks lost in multi-correct over-selection, and time wasted on unsolvable questions. Most students discover they lose more to over-attempting than to ignorance. Your final paper strategy should be personal: which section you start with, when you switch subjects and which question types you never guess in Advanced conditions."
+        ],
+        "bullets": [
+          "Analyse every mock for chapter, concept and decision errors",
+          "Track accuracy, partial-marking losses and time wasted separately",
+          "Solve similar previous year questions next morning after tests",
+          "Write a personal paper strategy before the final two weeks"
+        ]
+      },
+      {
+        "heading": "The 60-Day Week-by-Week Shift Plan",
+        "paragraphs": [
+          "Days one to twenty focus on depth repair: one hard chapter block daily, previous year Advanced questions and two full mocks with deep analysis. Days twenty-one to forty shift to mixed sets, multi-correct training and error-log revision, while protecting sleep and board or other exam commitments if applicable. Avoid buying new material after day twenty unless a teacher specifically recommends it for a weak chapter.",
+          "Days forty-one to sixty become paper rehearsal. Write mocks at the actual exam timing, practise OMR or computer habits as applicable, revise formula sheets and error logs, and reduce new hard problems in the final week. Advanced is a two-paper thinking marathon, so stamina and calm switching matter as much as formulas."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is sixty days enough to move from Main to Advanced level?",
+        "answer": "Sixty days can improve depth, marking discipline and strategy if Main concepts are strong. It cannot rebuild weak chapters from zero, so prioritise high-return chapters."
+      },
+      {
+        "question": "How is partial marking useful in Advanced?",
+        "answer": "In multi-correct questions, correct selections without wrong options may earn partial credit, depending on that year scheme. Sure knowledge is rewarded; careless extras are punished."
+      },
+      {
+        "question": "Should I start a new book after Main results?",
+        "answer": "Usually no. Previous year Advanced papers, coaching material and error logs give better returns than a new book in sixty days."
+      },
+      {
+        "question": "How often should I take full Advanced mocks?",
+        "answer": "One full mock every three to four days, with equal analysis time, is a strong rhythm. More mocks without analysis do not improve performance."
       }
     ]
   },
@@ -3038,6 +3278,90 @@
     ]
   },
   {
+    "slug": "neet-pyq-strategy-ysk",
+    "title": "NEET PYQ Strategy: How to Practise Previous Year Questions Chapter-Wise",
+    "excerpt": "Chapter-wise NEET previous year question strategy with NCERT line mapping, the 180 question pattern, full mocks and a simple error log system.",
+    "date": "2026-12-03",
+    "readTime": "8 min",
+    "category": "NEET",
+    "tags": [
+      "NEET PYQ strategy",
+      "NEET previous year questions",
+      "NCERT line mapping",
+      "NEET error log",
+      "NEET Biology preparation"
+    ],
+    "featured": false,
+    "keyTakeaway": "NEET rewards NCERT-mapped previous year questions because the 180-question, 720-mark paper repeats concepts and statement styles. Practise chapter-wise, map every question back to NCERT lines, maintain an error log and link chapter tests to full mocks for a rank-oriented revision system.",
+    "sections": [
+      {
+        "heading": "Why Previous Year Questions Decide NEET Rank",
+        "paragraphs": [
+          "NEET UG has one hundred eighty questions for seven hundred twenty marks, split as forty-five questions each in Physics and Chemistry and ninety questions in Biology, which includes Botany and Zoology. This pattern means Biology alone decides half the paper, yet Physics numerical accuracy decides many ranks because small calculation errors separate government college aspirants from others every year.",
+          "Previous year questions, PYQs, show you favoured chapters, repeated facts, diagram styles and assertion patterns. NTA does not guarantee repetition, and students should not chase rumours about guaranteed repeats. Their honest value is different: they teach examiner language and reveal whether reading became answerable knowledge."
+        ]
+      },
+      {
+        "heading": "NCERT Line Mapping: The Core NEET Skill",
+        "paragraphs": [
+          "For every PYQ you solve, open the NCERT page and mark the exact line, diagram label, table row or example from which the question came. In Biology this is essential because terms like exception, incorrect statement and all of the above often hinge on one highlighted observation. In Chemistry, NCERT tables, named reactions and statement lines are repeated in altered form.",
+          "Physics needs a slightly different mapping. Note the formula, the condition where it applies and the typical graph or unit trap used in the question. Over weeks, your NCERT book becomes personalised: highlighted lines tell you what the examiner loves. During final revision you no longer reread everything equally, you revise mapped lines, tables and diagrams that produced questions earlier."
+        ],
+        "bullets": [
+          "Mark the exact NCERT line behind every Biology and Chemistry PYQ",
+          "Note formula, condition and unit trap for every Physics PYQ",
+          "Revise highlighted NCERT lines in the final month daily",
+          "Treat diagrams, tables and examples as question sources"
+        ]
+      },
+      {
+        "heading": "The Chapter-Wise PYQ Method Step by Step",
+        "paragraphs": [
+          "Finish reading a chapter once, then solve its PYQs in a timed set before moving ahead. Do not solve fifty questions casually with the book open, because that creates recognition without recall. Attempt closed-book, mark doubtful questions, then instantly map corrections to NCERT. If you score below sixty percent in a chapter test, reread the chapter before collecting more questions.",
+          "After two chapters, mix twenty questions from older chapters to fight forgetting. NEET day will not announce subject chapter names before each question, so interleaving is important. Keep three batches: direct NCERT facts, statement-based questions and application or numerical questions. Students improve fastest when weakness is only one batch, not the whole subject."
+        ]
+      },
+      {
+        "heading": "Build an Error Log That Actually Reduces Mistakes",
+        "paragraphs": [
+          "An error log is a notebook or spreadsheet where you record every wrong or guessed PYQ with five details: chapter, NCERT page or line, reason for mistake, correct concept in one line and retest date. Reason categories should be honest, such as concept gap, NCERT line missed, diagram confusion, calculation slip, option trap or time pressure. Vague entries like silly mistake teach nothing.",
+          "Every Sunday, retest twenty logged errors without seeing answers. Move a question out of the log only after you solve it correctly twice on different days. This one habit prevents the most common NEET failure: students solve thousands of questions but repeat the same fifty traps in mock after mock, including incorrect statement traps in Biology and sign errors in Physics."
+        ],
+        "bullets": [
+          "Log chapter, NCERT reference, mistake reason and retest date",
+          "Use specific causes like diagram confusion or calculation slip",
+          "Retest twenty errors every Sunday without seeing solutions",
+          "Remove an error only after two correct retests"
+        ]
+      },
+      {
+        "heading": "Connecting Chapter PYQs to Full Mock Performance",
+        "paragraphs": [
+          "Chapter-wise PYQs build knowledge, but full mocks build rank temperament. Once you finish major chapters, write one full NEET mock every week in the same time slot you expect on exam day, with OMR practice if possible. Analyse mocks subject-wise: attempted, correct, wrong, unattempted and time spent. A Biology-heavy attempt strategy often fails if Physics guesses destroy the score through negative marking.",
+          "In the last forty-five days, shift weightage towards repeated PYQ sets, NCERT highlighted revision and two mocks per week. Avoid starting a brand new book in the final month. NEET is not won by the student who saw the most material, but by the student whose NCERT lines, PYQ traps and error log became automatic under three hours of pressure."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many years of NEET PYQs should I solve?",
+        "answer": "Solve recent years chapter-wise after each chapter, then repeat favourite chapters through mocks. Older papers still teach repeated concepts and traps."
+      },
+      {
+        "question": "Is NCERT enough for Physics numericals?",
+        "answer": "NCERT concepts are the base, but Physics also needs formula practice and numerical drills. Map every numerical to its concept and practise accuracy separately."
+      },
+      {
+        "question": "What should I do when I keep forgetting Biology facts?",
+        "answer": "Use NCERT line mapping and an error log, and revise diagrams, tables and exceptions daily. Active retesting beats rereading full chapters repeatedly."
+      },
+      {
+        "question": "When should full mocks start?",
+        "answer": "Start weekly full mocks after major chapters, and increase frequency in the last forty-five days. Analyse every mock and link it to PYQ revision."
+      }
+    ]
+  },
+  {
     "slug": "low-marks-periodic-test-recovery",
     "title": "Low Marks in Periodic Test? Your 30-Day Recovery Plan",
     "excerpt": "Scored low in a periodic test? Do not panic or cram randomly. Follow this 30-day recovery plan to fix concepts, revision habits and test skills step by step.",
@@ -4005,6 +4329,90 @@
     ]
   },
   {
+    "slug": "cbse-sample-papers-marking-scheme-guide",
+    "title": "How to Use CBSE Sample Papers & Marking Schemes to Score 95%+",
+    "excerpt": "Learn how to use CBSE sample papers and marking schemes with timed practice and honest self-checking to target 95 percent in boards step by step.",
+    "date": "2026-12-01",
+    "readTime": "8 min",
+    "category": "Board Exams",
+    "tags": [
+      "CBSE sample papers",
+      "CBSE marking scheme",
+      "Board exam strategy",
+      "Score 95 percent",
+      "CBSE 2026"
+    ],
+    "featured": false,
+    "keyTakeaway": "CBSE sample papers show the exact paper design, while marking schemes show how examiners award step marks. If you solve papers in exam timing, self-mark strictly with the official marking scheme and fix presentation gaps, you convert revision into board-ready writing speed and accuracy.",
+    "sections": [
+      {
+        "heading": "What Sample Papers and Marking Schemes Actually Tell You",
+        "paragraphs": [
+          "CBSE sample papers are released for each subject to show the latest question paper design, section structure, marks distribution and internal choices. They are prepared following the curriculum and assessment framework hosted through CBSE academic resources, conceptually linked to cbseacademic.nic.in, which students should check for current circulars. Solving random guess papers without understanding this design wastes the main advantage.",
+          "The marking scheme is equally valuable. It tells you which steps carry marks, which keywords examiners look for, and how alternative correct methods are treated. In subjects like Science and Mathematics, a correct final answer without steps may lose marks, while in Social Science a well-structured answer with headings and points can earn even if the language is simple."
+        ]
+      },
+      {
+        "heading": "The Timed Solving Method That Builds Exam Speed",
+        "paragraphs": [
+          "Treat every sample paper like the real board examination. Sit in a quiet room, keep only pens and allowed materials, switch your phone off and start the clock. Read the paper for the given reading time, plan your order of sections and finish within the full duration. Writing speed, rough work planning and answer length control can only be trained under real timing.",
+          "After the timer ends, do not immediately check answers. Take a ten minute break, then check with the marking scheme. Count how many marks you lost due to concept errors, calculation slips, incomplete steps and presentation issues. Classifying every lost mark helps you fix the exact weakness before the next paper."
+        ],
+        "bullets": [
+          "Solve one full paper in strict three-hour timing",
+          "Use the reading time to mark easy, medium and tough questions",
+          "Do not pause the clock",
+          "Record lost marks by cause, not only by total score"
+        ]
+      },
+      {
+        "heading": "How to Self-Mark With the Official Marking Scheme",
+        "paragraphs": [
+          "Open the marking scheme and mark your answer copy exactly as an examiner would. Tick each step that matches, cross mistakes clearly and total step marks honestly. If the scheme gives one mark for a formula, one for substitution and one for the correct unit, award yourself alike. Strict self-marking feels harsh for two days and becomes a huge advantage in the hall.",
+          "Maintain a correction notebook with four columns: question type, mistake category, correct presentation and chapter to revise. Calculation errors need drill practice, concept errors need textbook revision, and presentation errors need model answers. Reattempt them after forty-eight hours without seeing corrections, because boards reward reproduced answers."
+        ]
+      },
+      {
+        "heading": "Competency-Based Questions: What Examiners Now Expect",
+        "paragraphs": [
+          "Recent CBSE papers include competency-based questions based on application, case studies, assertion-reasoning, data handling and real-life situations. These questions look unfamiliar at first, but they usually test the same chapter concepts in a new story format. The way to prepare is to read the passage or graph carefully, underline given data and connect it to the formula or concept you revised.",
+          "Do not panic and skip case-based questions. They often carry easy step marks for identifying the correct principle, substituting values or writing one justified line. Practise assertion-reasoning by checking both statements independently before choosing the option, and practise source-based Social Science questions by quoting evidence from the passage rather than writing memorised paragraphs that ignore the source."
+        ],
+        "bullets": [
+          "Underline data and keywords in case and passage questions first",
+          "Check assertion and reason independently before deciding",
+          "Write evidence-based lines for source questions, not only notes",
+          "Attempt competency questions in mocks so they feel familiar"
+        ]
+      },
+      {
+        "heading": "A Thirty-Day Plan to Convert Revision Into 95 Percent",
+        "paragraphs": [
+          "In the first ten days, finish textbook revision chapter-wise and solve previous board questions subject by subject. In the next ten days, solve full sample papers on alternate days with strict marking and correction notebooks. In the final ten days, repeat weakest chapters, revise formulae and diagrams, and sleep early before every mock.",
+          "Ninety-five percent is not guaranteed by any strategy, because paper difficulty and checking conditions vary. What an honest plan guarantees is fewer avoidable losses. Students lose most marks on presentation, skipped steps and silly calculation errors, not on completely unknown concepts. Fix those three leaks with sample papers and marking schemes, and your prepared knowledge finally appears on the answer sheet."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many sample papers should I solve before boards?",
+        "answer": "Five to eight full papers per subject with honest marking beat twenty unchecked papers. Quality of correction matters more than total quantity."
+      },
+      {
+        "question": "Should I follow the marking scheme exactly during self-checking?",
+        "answer": "Yes, be strict. Award step marks only where your answer shows the required step, formula, keyword or diagram, like an examiner would."
+      },
+      {
+        "question": "How do I prepare for competency-based questions?",
+        "answer": "Practise case studies, assertion-reasoning and data questions regularly, and connect each situation to chapter concepts instead of memorising only definitions."
+      },
+      {
+        "question": "Where do I get genuine CBSE sample papers?",
+        "answer": "Use CBSE academic resources and school circulars for current papers and marking schemes. Avoid random websites mixing old patterns."
+      }
+    ]
+  },
+  {
     "slug": "stop-comparing-marks-toppers",
     "title": "The Comparison Trap: Stop Comparing Your Marks With Classmates",
     "excerpt": "Comparing marks with classmates quietly destroys confidence. Learn why toppers are not your benchmark and how to measure your own progress instead with peace.",
@@ -4765,6 +5173,90 @@
     ]
   },
   {
+    "slug": "mht-cet-vs-jee-main",
+    "title": "MHT-CET vs JEE Main: Pattern, Difficulty & Which to Focus On",
+    "excerpt": "MHT-CET vs JEE Main compared on pattern, marks, negative marking, syllabus weightage and how Maharashtra students should divide time and choose.",
+    "date": "2026-11-29",
+    "readTime": "8 min",
+    "category": "JEE Main",
+    "tags": [
+      "MHT-CET vs JEE Main",
+      "MHT CET pattern",
+      "JEE Main preparation",
+      "Maharashtra CET",
+      "PCM CET"
+    ],
+    "featured": false,
+    "keyTakeaway": "JEE Main is the national engineering entrance with deeper application and numeric questions, while MHT-CET is a Maharashtra state PCM or PCB test with 200 marks, faster questions and no negative marking. Most serious students prepare for JEE Main concepts and add CET speed practice in the final months.",
+    "sections": [
+      {
+        "heading": "Purpose and Reach of the Two Examinations",
+        "paragraphs": [
+          "JEE Main is the national gateway for engineering institutes across India, including NITs, IIITs and many government and private colleges that accept JEE Main scores. For a student willing to study outside Maharashtra, JEE Main opens far more options than any single state test.",
+          "MHT-CET is conducted for admission to professional courses in Maharashtra, mainly engineering and pharmacy related programmes through the state CET process. Its importance is highest for students targeting government and aided colleges in Maharashtra through the cap round system. The real question is which seats you actually want."
+        ]
+      },
+      {
+        "heading": "Pattern and Marking You Must Know",
+        "paragraphs": [
+          "In MHT-CET PCM, there are 150 questions for 200 marks, with Physics and Chemistry carrying one mark each and Mathematics carrying two marks per question. In PCB, there are 200 questions for 200 marks, generally one mark per question across Physics, Chemistry and Biology. There is no negative marking in MHT-CET, so leaving a question blank gives the same result as a wrong answer.",
+          "JEE Main has a different balance with Physics, Chemistry and Mathematics sections containing multiple choice and numerical value questions, and negative marking applicable to wrong multiple choice answers in recent patterns. Always check exact counts in the NTA bulletin. JEE Main rewards depth and stamina; MHT-CET rewards breadth, recall and fast elimination."
+        ],
+        "bullets": [
+          "MHT-CET PCM: 150 questions, 200 marks, Mathematics at 2 marks each",
+          "MHT-CET PCB: 200 questions, 200 marks",
+          "MHT-CET has no negative marking according to recent patterns",
+          "JEE Main includes numerical questions and negative marking for wrong MCQs"
+        ]
+      },
+      {
+        "heading": "Syllabus Weightage: Class 11 and Class 12 Balance",
+        "paragraphs": [
+          "MHT-CET generally draws roughly twenty percent from Class 11 and eighty percent from Class 12 in PCM, following the Maharashtra state board aligned syllabus. This makes Class 12 revision powerful for CET, but Class 11 still appears and cannot be ignored entirely.",
+          "JEE Main also covers Classes 11 and 12, but coaching institutes often emphasise a wider and deeper treatment, especially in Physics and Mathematics. Chemistry in JEE Main rewards NCERT line-based inorganic and organic knowledge plus physical chemistry calculations. For CET success, NCERT and state textbook style examples are central, so your common preparation base should be NCERT followed by CET-specific previous papers."
+        ]
+      },
+      {
+        "heading": "Difficulty, Speed and the Real Difference in Skill",
+        "paragraphs": [
+          "JEE Main questions are designed to test application under time pressure, and Mathematics in particular can be lengthy. A student may know the concept yet lose marks because the calculation needs five careful steps. CET questions are generally more direct, but there are simply too many questions for the time available, especially in PCM where Mathematics carries extra weight and every minute counts.",
+          "CET toppers eliminate options instantly and attempt almost every question because there is no penalty. JEE Main toppers are selective, skip risky guesses and protect accuracy in numeric questions. Training for both means building two habits: CET speed with full attempts, and JEE accuracy with disciplined selection."
+        ],
+        "bullets": [
+          "JEE Main: deeper application, longer calculations, selective attempts",
+          "MHT-CET: direct questions, high volume, attempt almost everything",
+          "No negative marking in CET means never leave a question blank",
+          "Speed practice must be separate from concept learning practice"
+        ]
+      },
+      {
+        "heading": "Which to Focus On: A Decision Framework for Maharashtra Students",
+        "paragraphs": [
+          "If your dream colleges are NITs, IIITs or top institutes outside Maharashtra, JEE Main must be your primary target and MHT-CET becomes a useful backup with high return for little extra syllabus effort. Prepare JEE-level Physics, Chemistry and Mathematics, then in the last six to eight weeks add CET previous papers for speed, Class 12 weightage and the two-mark Mathematics pattern.",
+          "If your realistic goal is a strong government engineering college in Maharashtra and your JEE Main preparation is average, reversing the priority can be wiser. Focus first on Class 12 boards, NCERT mastery and CET chapter tests, while keeping JEE Main practice limited to strong chapters. Finally, check the official CET cell and NTA bulletins every year, because state counselling rules, eligibility and exam schedules change and no blog can replace them."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I prepare for both MHT-CET and JEE Main together?",
+        "answer": "Yes, the syllabus overlaps heavily in Classes 11 and 12 PCM. Learn concepts at JEE Main level first, then add CET speed mocks in the final phase."
+      },
+      {
+        "question": "Is there negative marking in MHT-CET?",
+        "answer": "Recent MHT-CET patterns have had no negative marking. Verify the current CET brochure, and if there is no penalty, attempt every question."
+      },
+      {
+        "question": "How much Class 11 syllabus comes in MHT-CET?",
+        "answer": "Broad weightage is around twenty percent from Class 11 and eighty percent from Class 12, though chapter weightage varies. Do not ignore Class 11 formulas entirely."
+      },
+      {
+        "question": "Which exam is easier, MHT-CET or JEE Main?",
+        "answer": "MHT-CET questions are more direct, but volume and speed make it demanding. JEE Main is deeper and calculation-heavy, so difficulty depends on your strength area."
+      }
+    ]
+  },
+  {
     "slug": "exam-anxiety-how-to-stay-calm",
     "title": "Exam Fear & Anxiety: Science-Backed Ways to Stay Calm Before Big Exams",
     "excerpt": "Exam anxiety is normal, manageable and common among Indian students. Learn calm, practical ways to steady your mind before boards, NEET, JEE and term exams.",
@@ -5521,6 +6013,90 @@
     ]
   },
   {
+    "slug": "olympiad-roadmap-ioqm-nsejs-sof",
+    "title": "Olympiad Roadmap for Class 8–12: IOQM, NSEJS, SOF IMO & ISO Explained",
+    "excerpt": "Olympiad roadmap for Class 8 to 12 covering IOQM, NSE science exams and SOF school olympiads with a clear yearly plan for parents and students.",
+    "date": "2026-11-27",
+    "readTime": "8 min",
+    "category": "Study Plans",
+    "tags": [
+      "IOQM",
+      "NSEJS",
+      "SOF IMO",
+      "Olympiad preparation",
+      "Class 8 to 12 roadmap"
+    ],
+    "featured": false,
+    "keyTakeaway": "Olympiads fall into two tracks: serious national science and mathematics olympiads like IOQM through HBCSE and MTA and NSE exams through IAPT, and school-based exams like SOF IMO and ISO that build confidence and concepts. A good roadmap uses school olympiads early and national olympiads for deeper selection.",
+    "sections": [
+      {
+        "heading": "Two Types of Olympiads and Why Both Exist",
+        "paragraphs": [
+          "Many parents hear the word olympiad and imagine one single national contest. In India there are actually two broad tracks. School-based olympiads such as SOF IMO for mathematics and SOF ISO for science are held in schools and help students build early interest, problem solving habits and examination confidence at a manageable competition level.",
+          "National olympiads are different in purpose and depth. They identify students for national camps and international olympiad training, and they expect much deeper conceptual understanding than school examinations. Students should treat school olympiads as foundation and national olympiads as a selective long-term pathway."
+        ]
+      },
+      {
+        "heading": "IOQM: The Indian Olympiad Qualifier in Mathematics",
+        "paragraphs": [
+          "IOQM stands for Indian Olympiad Qualifier in Mathematics and is a key early stage in the mathematics olympiad pathway connected with HBCSE and MTA. Students who perform well move towards further stages and camps conducted under the national olympiad programme. The qualifier uses integer-type answers in recent editions, which means you cannot rely on guessing from four options.",
+          "Preparation for IOQM needs more than Class 10 mathematics revision. You need number theory basics, combinatorics, geometry reasoning, inequalities and careful proof-style thinking taught through problem books. Start with NCERT in Class 8, then move to olympiad problem collections in Class 9 and 10."
+        ],
+        "bullets": [
+          "IOQM is a qualifier stage in the HBCSE and MTA mathematics olympiad pathway",
+          "Integer answers mean exact calculation and checking are essential",
+          "Build number theory, combinatorics and geometry reasoning early",
+          "Check the official HBCSE schedule for eligibility classes and dates"
+        ]
+      },
+      {
+        "heading": "NSE Exams in Physics, Chemistry, Biology and Astronomy",
+        "paragraphs": [
+          "The NSE series, including the National Standard Examination in Junior Science, NSEJS, and subject examinations for physics, chemistry, biology and astronomy, are conducted through IAPT for school students. These exams test deeper science understanding than board papers and select students for Orientation and INPhO or INChO related national stages and camps in relevant subjects.",
+          "NSEJS is especially useful for Class 8 to 10 students who enjoy science beyond the textbook. Questions connect school concepts to experiments, astronomical observations, logical inference and real-life phenomena. To prepare, read NCERT carefully, solve previous papers, and write reasoned answers rather than memorising facts."
+        ]
+      },
+      {
+        "heading": "SOF IMO, ISO and the Role of School Olympiads",
+        "paragraphs": [
+          "SOF olympiads such as IMO for mathematics, ISO for science, NSO for science reasoning and IEO for English are conducted through participating schools for Classes 1 to 12. Their syllabus largely follows school classes, with higher-order thinking questions added. This makes them a good first competition for Class 8 and 9 students who may not yet be ready for national olympiad depth.",
+          "Treat SOF exams as structured practice, not as a final destination. Use them to learn time management, marking discipline and confidence in a hall full of students. If a student ranks high in school olympiads and enjoys hard problems, that signals readiness for IOQM or NSE papers next year."
+        ]
+      },
+      {
+        "heading": "A Practical Class 8 to 12 Roadmap and the NTSE Note",
+        "paragraphs": [
+          "In Class 8, focus on strong NCERT concepts, school olympiads and daily reading in mathematics and science. In Class 9 and 10, add previous IOQM and NSEJS papers, one problem-solving book per subject and a weekly timed test. In Class 11 and 12, align olympiad work with JEE or NEET only if it does not damage board preparation.",
+          "Families often ask about NTSE, the National Talent Search Examination, which historically supported talented Class 10 students through scholarships. Its conduct has not been regular in recent years, so never build a plan assuming NTSE will definitely return. Check current official announcements, state talent search alternatives and school notices, and keep olympiad and board preparation as your reliable core plan."
+        ],
+        "bullets": [
+          "Class 8: NCERT strength plus school olympiads like SOF IMO and ISO",
+          "Class 9 to 10: previous IOQM and NSEJS papers with weekly timed practice",
+          "Class 11 to 12: olympiad depth only alongside JEE or NEET goals",
+          "NTSE status has been irregular recently, so verify official announcements"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is IOQM only for Class 11 students?",
+        "answer": "Eligibility classes can change by year and are announced officially. Check current HBCSE conditions, and use IOQM papers for practice even if your main stage is later."
+      },
+      {
+        "question": "Should a Class 8 student start with SOF or NSEJS?",
+        "answer": "SOF is gentler and school-aligned, while NSEJS expects deeper reasoning. Start with SOF in Class 8 and build towards NSEJS if school load allows."
+      },
+      {
+        "question": "Do olympiads help in JEE and NEET?",
+        "answer": "They build concepts and problem stamina, especially in physics and mathematics. But olympiad depth must not replace NCERT revision and PYQ practice for JEE Main or NEET."
+      },
+      {
+        "question": "How many hours should I study for olympiads weekly?",
+        "answer": "Quality matters more than hours. Two focused ninety-minute problem-solving sessions weekly, with mistakes reviewed, beat daily passive reading without solving questions."
+      }
+    ]
+  },
+  {
     "slug": "neet-650-plus-accuracy-first-strategy",
     "title": "Scoring 650+ in NEET: The Accuracy-First Attempt Strategy",
     "excerpt": "Scoring 650+ in NEET needs accuracy more than extra attempts. Learn attempt selection, time division, Biology speed and guessing rules used by top scorers.",
@@ -6267,6 +6843,90 @@
       {
         "question": "Is my sample paper score my board score?",
         "answer": "It is a close estimate only if attempted in full timing and checked strictly with the marking scheme. Generous self-marking inflates the forecast. Use the average of your last three honest papers as the most realistic prediction."
+      }
+    ]
+  },
+  {
+    "slug": "cuet-ug-complete-guide-2026",
+    "title": "CUET UG 2026 Complete Guide: Pattern, Domain Subjects & Preparation Strategy",
+    "excerpt": "CUET UG 2026 pattern, domain subjects, marking scheme and smart subject choice explained simply for Class 12 students seeking admission today.",
+    "date": "2026-11-25",
+    "readTime": "8 min",
+    "category": "Study Plans",
+    "tags": [
+      "CUET UG 2026",
+      "CUET domain subjects",
+      "CUET pattern",
+      "CUET preparation",
+      "Class 12 UG admission"
+    ],
+    "featured": false,
+    "keyTakeaway": "CUET UG is a computer-based entrance test for central university UG admissions, with language, domain subject and aptitude sections based largely on Class 12 NCERT. Choose up to five subjects carefully based on course rules and prepare NCERT-first to score well.",
+    "sections": [
+      {
+        "heading": "What CUET UG Is and Who Should Take It",
+        "paragraphs": [
+          "The Common University Entrance Test, CUET UG, is conducted at the national level for admission to undergraduate programmes in participating central universities and many other institutions. Instead of each university holding its own separate entrance examination, students take one common test and use their scores to apply to courses where they meet the eligibility conditions.",
+          "CUET matters most for students who want central universities or courses that accept CUET scores. Class 12 marks still matter because universities can apply minimum percentage criteria, subject combinations and other eligibility rules. Always check the official bulletin and university notice before choosing subjects."
+        ]
+      },
+      {
+        "heading": "Exam Pattern at a Glance",
+        "paragraphs": [
+          "CUET UG is delivered as a computer-based test, CBT. The structure has three broad parts: Section I covers language subjects, Section II covers domain subjects, and Section III is the General Aptitude Test. A candidate can generally choose up to five subjects or papers in total, subject to the bulletin rules for that year.",
+          "Domain subjects in Section II are linked to NCERT Class 12 concepts, and the domain list has included 23 subjects in recent patterns. Marking is typically plus five for a correct answer and minus one for an incorrect answer. Because the pattern can be revised, treat this as a guide and always verify durations, choice limits and marking in the official bulletin."
+        ],
+        "bullets": [
+          "Section I: language subjects chosen as per course eligibility",
+          "Section II: up to domain subjects from the official list, Class 12 NCERT based",
+          "Section III: General Aptitude Test for reasoning, numerical and general awareness skills",
+          "Marking scheme in recent patterns: plus 5 for correct, minus 1 for incorrect"
+        ]
+      },
+      {
+        "heading": "How to Choose Your Subjects Without Confusing Admission",
+        "paragraphs": [
+          "Subject selection should start from your target course, not from what feels easy. Make a short list of the universities and programmes you want, then note which Class 12 subjects they require at Class 12 level and whether CUET requires the same domain paper. If a university insists on Physics for a science programme, a high score in a different subject will not replace that requirement.",
+          "Use your five choices wisely. Most students combine one language, two or three domain subjects that match their Class 12 stream, and the General Aptitude Test if it helps their target courses. Avoid selecting a subject only because friends are taking it, and avoid difficult combinations that leave no revision time before the examination window."
+        ]
+      },
+      {
+        "heading": "Preparation Strategy for NCERT-Based Domain Papers",
+        "paragraphs": [
+          "Because domain papers are NCERT Class 12 based, your first revision cycle should be textbook-first. Read each chapter, underline definitions, formulas, diagrams and examples, then solve NCERT exercises and previous CUET papers. For language papers, focus on reading comprehension practice, vocabulary in context, grammar rules and frequent timed practice rather than only memorising notes.",
+          "For the General Aptitude Test, build speed in short daily drills. Practise number series, percentages, ratio problems, logical reasoning and data interpretation in timed sets, because accuracy without speed wastes the advantage of a well-prepared domain paper. Keep a mistake notebook for silly errors and guesses, revised every Sunday."
+        ],
+        "bullets": [
+          "Revise NCERT Class 12 line by line for every domain subject",
+          "Solve one full mock per subject weekly in CBT timing",
+          "Maintain an error log for negative marking mistakes",
+          "Practise General Aptitude daily in short 20-minute drills"
+        ]
+      },
+      {
+        "heading": "Application, Normalisation and Admission Realities",
+        "paragraphs": [
+          "The application process usually asks for personal details, photographs, category documents and subject selection in one form, so keep your Class 10 and Class 11 documents ready early. Exam cities, shifts and dates are allotted by the testing agency, and results and scorecards are released through the official portal mentioned in the bulletin, not through random websites or agents.",
+          "When CUET is held in multiple shifts, scores may be normalised through a statistical process prescribed by the agency. After results, each university publishes its own counselling, merit list and document verification schedule. Read every university notice carefully, because CUET score alone does not guarantee a seat, and missing a counselling date can mean losing an otherwise good score."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I choose up to five subjects in CUET UG?",
+        "answer": "Recent patterns allowed up to five subjects in total across sections. Confirm the exact choice limit in the current official bulletin before filling the form."
+      },
+      {
+        "question": "Are domain subjects based on Class 12 NCERT?",
+        "answer": "Yes, domain subjects are broadly based on the Class 12 NCERT syllabus. Textbook concepts, diagrams, formulas and examples should be your first preparation priority."
+      },
+      {
+        "question": "Does a good CUET score guarantee admission?",
+        "answer": "No. You must also meet each university course eligibility, Class 12 subject requirements and counselling deadlines. CUET score is one major criterion, not the only criterion."
+      },
+      {
+        "question": "How should I handle negative marking?",
+        "answer": "With plus 5 and minus 1 marking, random guessing damages your score. Attempt only questions you can reason through confidently and review guesses in your error log."
       }
     ]
   },

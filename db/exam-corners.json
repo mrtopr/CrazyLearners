@@ -1,0 +1,180 @@
+{
+  "generatedNote": "Patterns from official NTA/CBSE/state sources researched 2026-12-09. Always re-check the linked bulletin — patterns change between cycles.",
+  "exams": [
+    {
+      "slug": "jee-main",
+      "name": "JEE Main",
+      "shortName": "JEE Main",
+      "tagline": "B.E./B.Tech entrance to NITs, IIITs & GFTIs",
+      "conductingBody": "National Testing Agency (NTA)",
+      "officialUrl": "https://jeemain.nta.nic.in",
+      "officialLabel": "jeemain.nta.nic.in",
+      "mode": "Computer-Based Test (CBT)",
+      "duration": "3 hours",
+      "pattern": [
+        { "label": "Subjects", "value": "Physics · Chemistry · Mathematics (Paper 1)" },
+        { "label": "Questions", "value": "25 per subject to attempt (20 MCQ + numerical-value section)" },
+        { "label": "Total marks", "value": "300 (100 per subject)" },
+        { "label": "Marking", "value": "+4 correct · −1 incorrect (MCQ); numericals per NTA bulletin" },
+        { "label": "Syllabus base", "value": "NCERT Class 11 + 12" }
+      ],
+      "searchTopics": ["JEE Main 2026 pattern", "most important chapters JEE Main", "JEE Main mock test analysis", "negative marking traps"],
+      "internalLinks": [
+        { "label": "PYQ Bank — 14,973 questions", "href": "/pyqs" },
+        { "label": "CBT Test window", "href": "/pyqs?mode=cbt" },
+        { "label": "JEE-track notes", "href": "/notes/jee/physics" },
+        { "label": "JEE guides", "href": "/blog" }
+      ],
+      "status": "live"
+    },
+    {
+      "slug": "jee-advanced",
+      "name": "JEE Advanced",
+      "shortName": "JEE Advanced",
+      "tagline": "IIT entrance — Paper 1 & Paper 2, part-marking",
+      "conductingBody": "IIT (rotational conducting institute)",
+      "officialUrl": "https://jeeadv.ac.in",
+      "officialLabel": "jeeadv.ac.in",
+      "mode": "Computer-Based Test (CBT)",
+      "duration": "3 hours per paper (×2 papers)",
+      "pattern": [
+        { "label": "Subjects", "value": "Physics · Chemistry · Mathematics" },
+        { "label": "Question types", "value": "Single-correct MCQ, multi-correct MCQ (partial marking), numerical/integer" },
+        { "label": "Eligibility", "value": "Top qualifiers of JEE Main (category-wise) + Class 12 criteria" },
+        { "label": "Syllabus base", "value": "NCERT Class 11 + 12, deeper application level" }
+      ],
+      "searchTopics": ["JEE Advanced pattern", "partial marking strategy", "Main to Advanced shift"],
+      "internalLinks": [
+        { "label": "JEE-track notes", "href": "/notes/jee/physics" },
+        { "label": "PYQ Bank", "href": "/pyqs" },
+        { "label": "CBT simulator", "href": "/cbt" }
+      ],
+      "status": "live"
+    },
+    {
+      "slug": "neet-ug",
+      "name": "NEET UG",
+      "shortName": "NEET UG",
+      "tagline": "MBBS/BDS entrance — Physics, Chemistry, Biology",
+      "conductingBody": "National Testing Agency (NTA)",
+      "officialUrl": "https://neet.nta.nic.in",
+      "officialLabel": "neet.nta.nic.in",
+      "mode": "Pen-and-paper (OMR), single shift",
+      "duration": "3 hours (180 minutes)",
+      "pattern": [
+        { "label": "Physics", "value": "45 questions · 180 marks" },
+        { "label": "Chemistry", "value": "45 questions · 180 marks" },
+        { "label": "Biology (Botany + Zoology)", "value": "90 questions · 360 marks" },
+        { "label": "Total", "value": "180 compulsory questions · 720 marks" },
+        { "label": "Marking", "value": "+4 correct · −1 incorrect · 0 unattempted" },
+        { "label": "Syllabus base", "value": "NCERT Class 11 + 12 (rationalised)" }
+      ],
+      "searchTopics": ["NEET most scoring topics", "NCERT Biology line by line", "NEET 650+ strategy", "NEET mock analysis"],
+      "internalLinks": [
+        { "label": "NEET-track notes", "href": "/notes/neet/biology" },
+        { "label": "Flashcards in every chapter", "href": "/notes/neet/biology" },
+        { "label": "CBT practice", "href": "/cbt" },
+        { "label": "NEET guides", "href": "/blog" }
+      ],
+      "status": "live"
+    },
+    {
+      "slug": "cuet-ug",
+      "name": "CUET UG",
+      "shortName": "CUET UG",
+      "tagline": "Undergraduate admissions to central & participating universities",
+      "conductingBody": "National Testing Agency (NTA)",
+      "officialUrl": "https://cuet.nta.nic.in",
+      "officialLabel": "cuet.nta.nic.in",
+      "mode": "Computer-Based Test (CBT)",
+      "duration": "Per subject paper (see bulletin)",
+      "pattern": [
+        { "label": "Section I — Languages", "value": "13 mediums + 20 other languages; comprehension, verbal ability, grammar, vocabulary" },
+        { "label": "Section II — Domain subjects", "value": "23 subjects (Physics, Chemistry, Maths, Biology, Accountancy, History, Geography, Psychology, CS…), NCERT Class 12 based" },
+        { "label": "Section III — General Aptitude Test", "value": "GK & current affairs, quantitative & logical reasoning, numerical ability" },
+        { "label": "Subjects selectable", "value": "Up to 5, per university eligibility" },
+        { "label": "Marking", "value": "+5 correct · −1 incorrect (per NTA pattern)" },
+        { "label": "Syllabus base", "value": "NCERT Class 12 for domain subjects" }
+      ],
+      "searchTopics": ["CUET syllabus 2026", "CUET domain subjects list", "CUET general test preparation"],
+      "internalLinks": [
+        { "label": "Class 12 notes (domain base)", "href": "/notes/class-12/physics" },
+        { "label": "NCERT textbooks", "href": "/ncert" },
+        { "label": "Study guides", "href": "/blog" }
+      ],
+      "status": "live"
+    },
+    {
+      "slug": "cbse-boards",
+      "name": "CBSE Board Exams",
+      "shortName": "CBSE Boards",
+      "tagline": "Class X & XII — official sample papers with marking schemes",
+      "conductingBody": "Central Board of Secondary Education",
+      "officialUrl": "https://cbseacademic.nic.in",
+      "officialLabel": "cbseacademic.nic.in",
+      "mode": "Pen-and-paper",
+      "duration": "3 hours (most subjects)",
+      "pattern": [
+        { "label": "Class XII science split", "value": "Theory 70 + Practical 30 (Mathematics 80 + 20)" },
+        { "label": "Question styles", "value": "Competency-based, case studies, assertion–reason, MCQ" },
+        { "label": "Best practice", "value": "Solve the official SQP timed, then mark with the official marking scheme" }
+      ],
+      "searchTopics": ["CBSE sample paper 2026", "class 10 important questions", "how to score 95% in boards", "previous year board papers"],
+      "internalLinks": [
+        { "label": "Class 12 notes", "href": "/notes/class-12/physics" },
+        { "label": "Class 10 notes", "href": "/notes/class-10/science" },
+        { "label": "Important questions in every chapter", "href": "/notes/class-12/physics" },
+        { "label": "Board-exam guides", "href": "/blog" }
+      ],
+      "status": "live"
+    },
+    {
+      "slug": "olympiads",
+      "name": "Olympiads & Scholarships",
+      "shortName": "Olympiads",
+      "tagline": "IOQM, NSEJS/NSEP/NSEC/NSEB, SOF IMO & ISO, NTSE",
+      "conductingBody": "HBCSE-TIFR · IAPT · SOF · NCERT (varies)",
+      "officialUrl": "https://hbcse.tifr.res.in",
+      "officialLabel": "hbcse.tifr.res.in",
+      "mode": "Pen-and-paper (varies by olympiad)",
+      "duration": "Varies (IOQM: 3 hours, 30 integer-answer questions)",
+      "pattern": [
+        { "label": "IOQM (Maths qualifier)", "value": "Class 8–12 · integer answers · pathway to IMO" },
+        { "label": "NSEJS / NSEP / NSEC / NSEB / NSEA", "value": "Junior & senior science olympiads via IAPT/HBCSE" },
+        { "label": "SOF IMO / ISO / IEO", "value": "Class 1–12 school olympiads (Maths / Science / English)" },
+        { "label": "NTSE", "value": "NCERT scholarship exam for Class 10 — check current cycle at ncert.nic.in" }
+      ],
+      "searchTopics": ["IOQM preparation", "NSO syllabus class 9", "IMO NSO difference", "NTSE how to prepare"],
+      "internalLinks": [
+        { "label": "Class 9–10 notes (foundation)", "href": "/notes/class-10/mathematics" },
+        { "label": "Important questions", "href": "/notes/class-10/mathematics" },
+        { "label": "Study-habit guides", "href": "/blog" }
+      ],
+      "status": "live"
+    },
+    {
+      "slug": "state-entrances",
+      "name": "State Entrances",
+      "shortName": "State Entrances",
+      "tagline": "MHT-CET, KCET, WBJEE & other state-level entrances",
+      "conductingBody": "Respective State CET Cells",
+      "officialUrl": "https://cetcell.mahacet.org",
+      "officialLabel": "cetcell.mahacet.org (Maharashtra)",
+      "mode": "Computer-Based Test (most states)",
+      "duration": "Varies by state",
+      "pattern": [
+        { "label": "MHT-CET PCM", "value": "150 questions · 200 marks (Maths 2 marks/Q) · no negative marking" },
+        { "label": "MHT-CET PCB", "value": "200 questions · 200 marks · no negative marking" },
+        { "label": "MHT-CET split", "value": "≈20% Class 11 + 80% Class 12 (Maharashtra board, NCERT-aligned)" },
+        { "label": "KCET / WBJEE / others", "value": "State-specific patterns — see the official CET cell of your state" }
+      ],
+      "searchTopics": ["MHT CET pattern 2026", "KCET syllabus", "state CET vs JEE Main"],
+      "internalLinks": [
+        { "label": "Class 11–12 notes", "href": "/notes/class-12/physics" },
+        { "label": "PYQ Bank", "href": "/pyqs" },
+        { "label": "CBT simulator", "href": "/cbt" }
+      ],
+      "status": "live"
+    }
+  ]
+}

@@ -19,6 +19,7 @@ import {
   Menu,
   X,
   Settings,
+  GraduationCap,
 } from 'lucide-react';
 import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
@@ -33,6 +34,7 @@ const PRIMARY_NAV = [
   { label: 'CBT Mock', href: '/cbt', icon: MonitorCheck },
   { label: 'Library', href: '/library', icon: Library },
   { label: 'Planner', href: '/planner', icon: CalendarCheck },
+  { label: 'Exams', href: '/exams', icon: GraduationCap },
   { label: 'Blog', href: '/blog', icon: BookMarked },
 ];
 

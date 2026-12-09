@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
     "/blog": ["./db/*.json"],
     "/blog/[slug]": ["./db/*.json"],
     "/sitemap.xml": ["./db/*.json"],
+    // Notes bundles are fs-read by lib/chapter-notes at request time.
+    "/notes": ["./db/notes/*.json"],
+    "/notes/[track]": ["./db/notes/*.json"],
+    "/notes/[track]/[subject]": ["./db/notes/*.json"],
+    "/notes/[track]/[subject]/[chapterSlug]": ["./db/notes/*.json"],
   },
   experimental: {
     cpus: 4,
