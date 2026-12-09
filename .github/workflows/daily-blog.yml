@@ -26,8 +26,7 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: node crazy-learners-platform/scripts/generate-daily-blog.mjs
-        # If your repo root IS crazy-learners-platform, change working-directory or path accordingly
+        run: node scripts/generate-daily-blog.mjs
 
       - name: Commit and push new article
         run: |

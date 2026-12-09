@@ -667,7 +667,7 @@ export const GITHUB_NCERT_CHAPTER_SETS: GitHubChapterSet[] = [
 export interface FullShiftPaper {
   slug: string;
   title: string;
-  exam: 'JEE Main 2024' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET';
+  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET';
   shiftLabel: string;
   durationMin: number;
 }
@@ -683,6 +683,25 @@ export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
   { slug: '31s2', title: 'JEE Main 2024 — 31 Jan Shift 2', exam: 'JEE Main 2024', shiftLabel: 'Evening Shift', durationMin: 180 },
   { slug: '1s1', title: 'JEE Main 2024 — 01 Feb Shift 1', exam: 'JEE Main 2024', shiftLabel: 'Morning Shift', durationMin: 180 },
   { slug: '1s2', title: 'JEE Main 2024 — 01 Feb Shift 2', exam: 'JEE Main 2024', shiftLabel: 'Evening Shift', durationMin: 180 },
+{ slug: 'jm25-22jans2', title: 'JEE Main 2025 — 22 Jan Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-22jans1', title: 'JEE Main 2025 — 22 Jan Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-23jans2', title: 'JEE Main 2025 — 23 Jan Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-23jans1', title: 'JEE Main 2025 — 23 Jan Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-24jans2', title: 'JEE Main 2025 — 24 Jan Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-24jans1', title: 'JEE Main 2025 — 24 Jan Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-28jans2', title: 'JEE Main 2025 — 28 Jan Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-28jans1', title: 'JEE Main 2025 — 28 Jan Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-29jans2', title: 'JEE Main 2025 — 29 Jan Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-29jans1', title: 'JEE Main 2025 — 29 Jan Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-2aprs2', title: 'JEE Main 2025 — 2 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-2aprs1', title: 'JEE Main 2025 — 2 Apr Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-3aprs2', title: 'JEE Main 2025 — 3 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-3aprs1', title: 'JEE Main 2025 — 3 Apr Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-4aprs2', title: 'JEE Main 2025 — 4 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-4aprs1', title: 'JEE Main 2025 — 4 Apr Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-7aprs2', title: 'JEE Main 2025 — 7 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm25-7aprs1', title: 'JEE Main 2025 — 7 Apr Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm25-8aprs2', title: 'JEE Main 2025 — 8 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
   { slug: 'jee-advance-2023', title: 'JEE Advanced 2023 — Full Mock Set', exam: 'JEE Advanced', shiftLabel: 'IIT Paper', durationMin: 180 },
   { slug: 'neet-2023', title: 'NEET UG Official Question Set', exam: 'NEET UG', shiftLabel: 'Medical Entrance', durationMin: 200 },
   { slug: 'bitsat-2022', title: 'BITSAT 2022 Full Paper', exam: 'BITSAT', shiftLabel: 'BITS Pilani', durationMin: 180 },

@@ -628,7 +628,7 @@ function CBTInner() {
           className="input-base w-auto text-xs py-1.5 font-semibold"
           aria-label="Load full official exam shift paper"
         >
-          <option value="">Load Full Exam Paper (15 Sets)…</option>
+          <option value="">Load Full Exam Paper ({JEEHUB_SHIFT_PAPERS.length} Sets)…</option>
           {JEEHUB_SHIFT_PAPERS.map((sp) => (
             <option key={sp.slug} value={sp.slug}>
               {sp.title}

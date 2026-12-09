@@ -13,7 +13,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     '',
     '/notes',
-    '/dashboard',
     '/ncert',
     '/pyqs',
     '/cbt',
