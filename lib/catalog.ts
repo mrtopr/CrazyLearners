@@ -378,61 +378,114 @@ export const TELEGRAM_CHANNELS: TelegramChannel[] = [
 
 export interface SyllabusChapter {
   id: string;
-  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology';
-  classGrade: 11 | 12;
+  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology' | 'Science';
+  classGrade: 9 | 10 | 11 | 12;
   title: string;
   weightage: 'High' | 'Medium' | 'Foundation';
   estHours: number;
+  slug: string;
+  subjectSlug: string;
+  href: string;
 }
 
-export const SYLLABUS_CHAPTERS: SyllabusChapter[] = [
-  { id: 'phy-kinematics', subject: 'Physics', classGrade: 11, title: 'Kinematics (1D & 2D Projectile)', weightage: 'High', estHours: 8 },
-  { id: 'phy-laws', subject: 'Physics', classGrade: 11, title: 'Laws of Motion & Friction', weightage: 'High', estHours: 9 },
-  { id: 'phy-wep', subject: 'Physics', classGrade: 11, title: 'Work, Energy, Power & Circular Motion', weightage: 'High', estHours: 9 },
-  { id: 'phy-rotational', subject: 'Physics', classGrade: 11, title: 'Rotational Motion & Moment of Inertia', weightage: 'High', estHours: 14 },
-  { id: 'phy-gravitation', subject: 'Physics', classGrade: 11, title: 'Gravitation & Orbital Satellites', weightage: 'Medium', estHours: 6 },
-  { id: 'phy-thermo', subject: 'Physics', classGrade: 11, title: 'Thermodynamics & KTG', weightage: 'High', estHours: 10 },
-  { id: 'phy-shm-waves', subject: 'Physics', classGrade: 11, title: 'SHM Oscillations & Mechanical Waves', weightage: 'Medium', estHours: 9 },
-  { id: 'phy-electro', subject: 'Physics', classGrade: 12, title: 'Electrostatics & Capacitance', weightage: 'High', estHours: 12 },
-  { id: 'phy-current', subject: 'Physics', classGrade: 12, title: 'Current Electricity', weightage: 'High', estHours: 9 },
-  { id: 'phy-magnetism', subject: 'Physics', classGrade: 12, title: 'Moving Charges & Magnetism', weightage: 'High', estHours: 10 },
-  { id: 'phy-emi-ac', subject: 'Physics', classGrade: 12, title: 'EMI & Alternating Current', weightage: 'High', estHours: 9 },
-  { id: 'phy-optics', subject: 'Physics', classGrade: 12, title: 'Ray & Wave Optics', weightage: 'High', estHours: 12 },
-  { id: 'phy-modern', subject: 'Physics', classGrade: 12, title: 'Modern Physics, Nuclei & Semiconductors', weightage: 'High', estHours: 10 },
-  { id: 'chem-mole', subject: 'Chemistry', classGrade: 11, title: 'Mole Concept & Stoichiometry', weightage: 'Foundation', estHours: 7 },
-  { id: 'chem-atomic', subject: 'Chemistry', classGrade: 11, title: 'Atomic Structure & Quantum Numbers', weightage: 'Medium', estHours: 7 },
-  { id: 'chem-bonding', subject: 'Chemistry', classGrade: 11, title: 'Chemical Bonding & Molecular Structure', weightage: 'High', estHours: 11 },
-  { id: 'chem-thermo', subject: 'Chemistry', classGrade: 11, title: 'Chemical Thermodynamics & Enthalpy', weightage: 'High', estHours: 10 },
-  { id: 'chem-equil', subject: 'Chemistry', classGrade: 11, title: 'Chemical & Ionic Equilibrium', weightage: 'High', estHours: 12 },
-  { id: 'chem-goc', subject: 'Chemistry', classGrade: 11, title: 'General Organic Chemistry (GOC) & Isomerism', weightage: 'High', estHours: 14 },
-  { id: 'chem-hydrocarbons', subject: 'Chemistry', classGrade: 11, title: 'Hydrocarbons (Alkanes, Alkenes, Alkynes, Benzene)', weightage: 'High', estHours: 10 },
-  { id: 'chem-solutions', subject: 'Chemistry', classGrade: 12, title: 'Solutions & Colligative Properties', weightage: 'Medium', estHours: 7 },
-  { id: 'chem-electrochem', subject: 'Chemistry', classGrade: 12, title: 'Electrochemistry & Conductance', weightage: 'High', estHours: 9 },
-  { id: 'chem-kinetics', subject: 'Chemistry', classGrade: 12, title: 'Chemical Kinetics & Arrhenius Eqns', weightage: 'High', estHours: 8 },
-  { id: 'chem-dfblock', subject: 'Chemistry', classGrade: 12, title: 'p, d & f-Block Elements (NCERT Trends)', weightage: 'High', estHours: 11 },
-  { id: 'chem-coord', subject: 'Chemistry', classGrade: 12, title: 'Coordination Compounds', weightage: 'High', estHours: 8 },
-  { id: 'chem-carbonyl', subject: 'Chemistry', classGrade: 12, title: 'Aldehydes, Ketones & Carboxylic Acids', weightage: 'High', estHours: 12 },
-  { id: 'chem-amines-bio', subject: 'Chemistry', classGrade: 12, title: 'Amines & Biomolecules', weightage: 'Medium', estHours: 8 },
-  { id: 'math-quad', subject: 'Maths', classGrade: 11, title: 'Quadratic Equations & Sequences', weightage: 'Medium', estHours: 8 },
-  { id: 'math-trig', subject: 'Maths', classGrade: 11, title: 'Trigonometric Functions & Equations', weightage: 'Foundation', estHours: 8 },
-  { id: 'math-pnc-bin', subject: 'Maths', classGrade: 11, title: 'Permutations, Combinations & Binomial Theorem', weightage: 'High', estHours: 11 },
-  { id: 'math-conic', subject: 'Maths', classGrade: 11, title: 'Straight Lines, Circles & Conic Sections', weightage: 'High', estHours: 16 },
-  { id: 'math-limits', subject: 'Maths', classGrade: 12, title: 'Limits, Continuity & Differentiability', weightage: 'High', estHours: 12 },
-  { id: 'math-aod', subject: 'Maths', classGrade: 12, title: 'Applications of Derivatives (Maxima & Tangents)', weightage: 'High', estHours: 10 },
-  { id: 'math-matrices', subject: 'Maths', classGrade: 12, title: 'Matrices & Determinants', weightage: 'High', estHours: 10 },
-  { id: 'math-calculus', subject: 'Maths', classGrade: 12, title: 'Definite Integration & Differential Eqns', weightage: 'High', estHours: 16 },
-  { id: 'math-vectors', subject: 'Maths', classGrade: 12, title: 'Vectors & 3D Geometry', weightage: 'High', estHours: 12 },
-  { id: 'math-prob', subject: 'Maths', classGrade: 12, title: 'Probability & Statistics', weightage: 'Medium', estHours: 9 },
-  { id: 'bio-class', subject: 'Biology', classGrade: 11, title: 'Biological Classification & Plant/Animal Kingdom', weightage: 'High', estHours: 12 },
-  { id: 'bio-cell', subject: 'Biology', classGrade: 11, title: 'Cell: The Unit of Life & Biomolecules', weightage: 'High', estHours: 9 },
-  { id: 'bio-plant', subject: 'Biology', classGrade: 11, title: 'Plant Physiology (Photosynthesis & Respiration)', weightage: 'Medium', estHours: 10 },
-  { id: 'bio-human', subject: 'Biology', classGrade: 11, title: 'Human Physiology (Neural, Cardiac, Renal)', weightage: 'High', estHours: 15 },
-  { id: 'bio-repro', subject: 'Biology', classGrade: 12, title: 'Sexual Reproduction & Human Reproduction', weightage: 'High', estHours: 10 },
-  { id: 'bio-genetics', subject: 'Biology', classGrade: 12, title: 'Molecular Basis of Inheritance & Principles', weightage: 'High', estHours: 13 },
-  { id: 'bio-health', subject: 'Biology', classGrade: 12, title: 'Human Health, Disease & Microbes', weightage: 'Medium', estHours: 7 },
-  { id: 'bio-biotech', subject: 'Biology', classGrade: 12, title: 'Biotechnology: Principles & Applications', weightage: 'High', estHours: 8 },
-  { id: 'bio-ecology', subject: 'Biology', classGrade: 12, title: 'Organisms, Populations & Biodiversity', weightage: 'Medium', estHours: 7 },
-];
+// Planner syllabus is generated from the notes manifest (157 real chapters,
+// Class 9-12) so tracker, notes and dashboard always agree.
+import { SUBJECT_BUNDLES } from '@/scripts/notes-manifest.mjs';
+
+const SYLLABUS_SUBJECT_LABEL: Record<string, SyllabusChapter['subject']> = {
+  Physics: 'Physics',
+  Chemistry: 'Chemistry',
+  Mathematics: 'Maths',
+  Maths: 'Maths',
+  Biology: 'Biology',
+  Science: 'Science',
+};
+
+const SYLLABUS_EST_HOURS: Record<SyllabusChapter['weightage'], number> = {
+  High: 10,
+  Medium: 7,
+  Foundation: 5,
+};
+
+export const SYLLABUS_CHAPTERS: SyllabusChapter[] = (
+  SUBJECT_BUNDLES as Array<{
+    bundleKey: string;
+    classGrade: 9 | 10 | 11 | 12;
+    subjectSlug: string;
+    chapters: Array<{
+      id: string;
+      slug: string;
+      classGrade: 9 | 10 | 11 | 12;
+      subjectSlug: string;
+      subject: string;
+      title: string;
+      weightage: 'High' | 'Medium' | 'Foundation';
+    }>;
+  }>
+).flatMap((bundle) =>
+  bundle.chapters.map((ch) => ({
+    id: ch.id,
+    subject: SYLLABUS_SUBJECT_LABEL[ch.subject] ?? 'Science',
+    classGrade: ch.classGrade,
+    title: ch.title,
+    weightage: ch.weightage,
+    estHours: SYLLABUS_EST_HOURS[ch.weightage] ?? 6,
+    slug: ch.slug,
+    subjectSlug: ch.subjectSlug,
+    href: `/notes/class-${ch.classGrade}/${ch.subjectSlug}/${ch.slug}`,
+  })),
+);
+
+/** Old condensed planner ids (pre-expansion syllabus) → real chapter ids.
+ *  Used to migrate progress already saved in students' browsers. */
+export const LEGACY_CHAPTER_MAP: Record<string, string> = {
+  'phy-kinematics': 'c11-physics-2-motion-in-a-straight-line',
+  'phy-laws': 'c11-physics-4-laws-of-motion',
+  'phy-wep': 'c11-physics-5-work-energy-and-power',
+  'phy-rotational': 'c11-physics-6-system-of-particles-and-rotational-motion',
+  'phy-gravitation': 'c11-physics-7-gravitation',
+  'phy-thermo': 'c11-physics-11-thermodynamics',
+  'phy-shm-waves': 'c11-physics-13-oscillations',
+  'phy-electro': 'c12-physics-2-electrostatic-potential-and-capacitance',
+  'phy-current': 'c12-physics-3-current-electricity',
+  'phy-magnetism': 'c12-physics-4-moving-charges-and-magnetism',
+  'phy-emi-ac': 'c12-physics-6-electromagnetic-induction',
+  'phy-optics': 'c12-physics-9-ray-optics-and-optical-instruments',
+  'phy-modern': 'c12-physics-11-dual-nature-of-radiation-and-matter',
+  'chem-mole': 'c11-chemistry-1-some-basic-concepts-of-chemistry',
+  'chem-atomic': 'c11-chemistry-2-structure-of-atom',
+  'chem-bonding': 'c11-chemistry-4-chemical-bonding-and-molecular-structure',
+  'chem-thermo': 'c11-chemistry-5-thermodynamics-chemistry',
+  'chem-equil': 'c11-chemistry-6-equilibrium',
+  'chem-goc': 'c11-chemistry-8-organic-chemistry-basic-principles-and-techniques',
+  'chem-hydrocarbons': 'c11-chemistry-9-hydrocarbons',
+  'chem-solutions': 'c12-chemistry-1-solutions',
+  'chem-electrochem': 'c12-chemistry-2-electrochemistry',
+  'chem-kinetics': 'c12-chemistry-3-chemical-kinetics',
+  'chem-dfblock': 'c12-chemistry-4-the-d-and-f-block-elements',
+  'chem-coord': 'c12-chemistry-5-coordination-compounds',
+  'chem-carbonyl': 'c12-chemistry-8-aldehydes-ketones-and-carboxylic-acids',
+  'chem-amines-bio': 'c12-chemistry-9-amines',
+  'math-quad': 'c11-mathematics-4-complex-numbers-and-quadratic-equations',
+  'math-trig': 'c11-mathematics-3-trigonometric-functions',
+  'math-pnc-bin': 'c11-mathematics-6-permutations-and-combinations',
+  'math-conic': 'c11-mathematics-10-conic-sections',
+  'math-limits': 'c12-mathematics-5-continuity-and-differentiability',
+  'math-aod': 'c12-mathematics-6-application-of-derivatives',
+  'math-matrices': 'c12-mathematics-3-matrices',
+  'math-calculus': 'c12-mathematics-7-integrals',
+  'math-vectors': 'c12-mathematics-10-vector-algebra',
+  'math-prob': 'c12-mathematics-13-probability-class-12',
+  'bio-class': 'c11-biology-2-biological-classification',
+  'bio-cell': 'c11-biology-8-cell-the-unit-of-life',
+  'bio-plant': 'c11-biology-11-photosynthesis-in-higher-plants',
+  'bio-human': 'c11-biology-18-neural-control-and-coordination',
+  'bio-repro': 'c12-biology-2-human-reproduction',
+  'bio-genetics': 'c12-biology-5-molecular-basis-of-inheritance',
+  'bio-health': 'c12-biology-7-human-health-and-disease',
+  'bio-biotech': 'c12-biology-9-biotechnology-principles-and-processes',
+  'bio-ecology': 'c12-biology-11-organisms-and-populations',
+};
 
 export interface BlogArticleTable {
   caption?: string;
@@ -722,12 +775,14 @@ export const GITHUB_EXEMPLAR_SETS: ExemplarSet[] = [
 
 export interface OpenTextbook {
   id: string;
-  provider: 'NIOS Official' | 'OpenStax (CC-BY 4.0)';
+  provider: 'NIOS Official' | 'OpenStax (CC BY-NC-SA 4.0)';
   subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology';
   title: string;
   desc: string;
   url: string;
   inlinePdf: boolean;
+  /** Which CrazyLearners track/chapters this open textbook supports (link-out only). */
+  mapsTo?: string;
 }
 
 export const OPEN_REFERENCE_TEXTBOOKS: OpenTextbook[] = [
@@ -787,39 +842,43 @@ export const OPEN_REFERENCE_TEXTBOOKS: OpenTextbook[] = [
   },
   {
     id: 'openstax-phy-1',
-    provider: 'OpenStax (CC-BY 4.0)',
+    provider: 'OpenStax (CC BY-NC-SA 4.0)',
     subject: 'Physics',
     title: 'University Physics Volume 1 — Mechanics, Sound & Thermo',
-    desc: 'Peer-reviewed open-license textbook (Rice University) — deep calculus-based Physics supplement for JEE Advanced.',
+    desc: 'Peer-reviewed open textbook (Rice University) — deep calculus-based Physics supplement for JEE Advanced. Read free at OpenStax; content stays under its licence.',
     url: 'https://openstax.org/books/university-physics-volume-1',
     inlinePdf: false,
+    mapsTo: 'JEE track · Class 11 Physics (Mechanics, SHM, Thermo)',
   },
   {
     id: 'openstax-calc-1',
-    provider: 'OpenStax (CC-BY 4.0)',
+    provider: 'OpenStax (CC BY-NC-SA 4.0)',
     subject: 'Maths',
     title: 'Calculus Volume 1 — OpenStax Complete Reference',
-    desc: 'Open-license peer-reviewed Limits, Derivatives, Applications & Definite Integration textbook.',
+    desc: 'Peer-reviewed Limits, Derivatives, Applications & Definite Integration textbook — read free at OpenStax under its licence.',
     url: 'https://openstax.org/books/calculus-volume-1',
     inlinePdf: false,
+    mapsTo: 'JEE track · Class 12 Maths (Limits, AOD, Integrals)',
   },
   {
     id: 'openstax-chem-2e',
-    provider: 'OpenStax (CC-BY 4.0)',
+    provider: 'OpenStax (CC BY-NC-SA 4.0)',
     subject: 'Chemistry',
     title: 'Chemistry 2e — OpenStax Complete Reference',
-    desc: 'Open-license peer-reviewed General & Physical Chemistry textbook with worked conceptual examples.',
+    desc: 'Peer-reviewed General & Physical Chemistry textbook with worked examples — read free at OpenStax under its licence.',
     url: 'https://openstax.org/books/chemistry-2e',
     inlinePdf: false,
+    mapsTo: 'JEE/NEET tracks · Physical Chemistry (Mole, Equilibrium, Thermo)',
   },
   {
     id: 'openstax-bio-2e',
-    provider: 'OpenStax (CC-BY 4.0)',
+    provider: 'OpenStax (CC BY-NC-SA 4.0)',
     subject: 'Biology',
     title: 'Biology 2e — OpenStax Cell, Genetics & Physiology',
-    desc: 'High-clarity diagrams and conceptual explanations complementing NCERT Class 11–12 Biology for NEET.',
+    desc: 'High-clarity diagrams complementing NCERT Class 11–12 Biology for NEET — read free at OpenStax under its licence.',
     url: 'https://openstax.org/books/biology-2e',
     inlinePdf: false,
+    mapsTo: 'NEET track · Class 11–12 Biology (Cell, Genetics, Physiology)',
   },
 ];
 

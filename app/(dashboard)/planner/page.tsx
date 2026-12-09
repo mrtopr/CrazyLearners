@@ -55,7 +55,7 @@ const SYLLABUS_NOTES_HREF: Record<string, string> = {
   'bio-ecology': '/notes/class-12/biology/organisms-and-populations',
 };
 
-const SUBJECT_TABS = ['All', 'Physics', 'Chemistry', 'Maths', 'Biology'] as const;
+const SUBJECT_TABS = ['All', 'Physics', 'Chemistry', 'Maths', 'Biology', 'Science'] as const;
 
 export default function PlannerPage() {
   const [subject, setSubject] = useState<string>('All');
@@ -160,6 +160,7 @@ export default function PlannerPage() {
         {filtered.map((ch) => {
           const done = completedChapters.includes(ch.id);
           const notesHref =
+            ch.href ||
             SYLLABUS_NOTES_HREF[ch.id] ||
             `/notes/class-${ch.classGrade}/${ch.subject === 'Maths' ? 'mathematics' : ch.subject.toLowerCase()}`;
           return (

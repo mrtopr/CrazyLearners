@@ -20,7 +20,8 @@ import { ChapterNoteEntry } from '@/lib/chapter-notes';
 import { useStudyStore } from '@/lib/study-store';
 import { MathText } from '@/app/components/MathText';
 import { ChapterDiagram, FormulaCutoutCard, StickyNote } from '@/app/components/ChapterVisuals';
-import { FlashcardDeck, type Flashcard } from '@/app/components/FlashcardDeck';
+import { FlashcardDeck } from '@/app/components/FlashcardDeck';
+import { deriveFlashcards } from '@/lib/flashcards';
 import { Printer, Route, Layers, ChevronDown, ListChecks } from 'lucide-react';
 
 type FocusView = 'all' | 'notes' | 'formulas' | 'revision' | 'flashcards';
@@ -50,33 +51,7 @@ export default function ChapterReaderClient({
   const showFormulas = focusView === 'all' || focusView === 'formulas';
   const showRevision = focusView === 'all' || focusView === 'revision';
 
-  const flashCards: Flashcard[] = [
-    ...note.formulas.map((f) => ({
-      front: `${f.name} — recall its formula`,
-      back: `${f.formula} · ${f.variablesAndUnits} · Trap: ${f.trapOrCondition}`,
-      tag: 'Formula',
-    })),
-    ...note.rapidRevision.map((pt) => ({
-      front: 'Rapid recall — complete this point',
-      back: pt,
-      tag: 'Rapid recall',
-    })),
-    ...(note.ncertHighlights ?? []).map((hl) => ({
-      front: 'NCERT trap — recall the key line',
-      back: hl,
-      tag: 'NCERT trap',
-    })),
-    ...(note.mnemonics ?? []).map((m) => ({
-      front: 'Memory hook — recall it',
-      back: m,
-      tag: 'Memory hook',
-    })),
-    ...(note.importantQuestions ?? []).map((q) => ({
-      front: q.question,
-      back: q.answer,
-      tag: 'Exam favourite',
-    })),
-  ];
+  const flashCards = deriveFlashcards(note);
 
   return (
     <div className="space-y-8">

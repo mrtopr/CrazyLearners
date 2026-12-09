@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import { LEGACY_CHAPTER_MAP } from './catalog';
 
 export type StreamType = 'JEE' | 'NEET' | 'Both' | 'Foundation';
 export type ClassGrade = '9' | '10' | '11' | '12';
@@ -126,7 +127,13 @@ function readStoredState(): StudyState {
       bookmarks: withoutSeeds(parsed.bookmarks),
       tasks: withoutSeeds(parsed.tasks),
       completedChapters: Array.isArray(parsed.completedChapters)
-        ? parsed.completedChapters.filter((id: string) => !SEED_IDS.has(id))
+        ? [
+            ...new Set(
+              parsed.completedChapters
+                .map((id: string) => LEGACY_CHAPTER_MAP[id] ?? id)
+                .filter((id: string) => !SEED_IDS.has(id)),
+            ),
+          ]
         : [],
       attemptedPapers: Array.isArray(parsed.attemptedPapers)
         ? parsed.attemptedPapers.filter((id: string) => !SEED_IDS.has(id))

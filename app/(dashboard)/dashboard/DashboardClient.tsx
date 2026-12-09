@@ -18,6 +18,8 @@ import {
   BookMarked,
   ChevronDown,
   ChevronUp,
+  Layers,
+  GraduationCap,
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -196,14 +198,16 @@ export default function DashboardClient() {
       </div>
 
       {/* Quick access tiles */}
-      <div className="grid grid-cols-3 lg:grid-cols-6 gap-3">
+      <div className="grid grid-cols-4 lg:grid-cols-8 gap-3">
         {[
           { href: '/notes', label: 'Notes', icon: BookOpenCheck },
-          { href: '/ncert', label: 'NCERT Books', icon: BookOpen },
+          { href: '/ncert', label: 'NCERT', icon: BookOpen },
           { href: '/pyqs', label: 'PYQ Bank', icon: FileText },
           { href: '/cbt', label: 'CBT Mock', icon: MonitorCheck },
+          { href: '/flashcards', label: 'Flashcards', icon: Layers },
           { href: '/planner', label: 'Planner', icon: CalendarCheck },
-          { href: '/blog', label: 'Study Guides', icon: BookMarked },
+          { href: '/exams', label: 'Exam Corners', icon: GraduationCap },
+          { href: '/blog', label: 'Guides', icon: BookMarked },
         ].map(({ href, label, icon: Icon }) => (
           <Link
             key={href}

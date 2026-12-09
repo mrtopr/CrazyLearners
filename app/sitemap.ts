@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/library',
     '/planner',
     '/exams',
+    '/flashcards',
     '/doubts',
     '/blog',
     '/announcements',

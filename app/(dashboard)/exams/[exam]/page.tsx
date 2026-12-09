@@ -136,6 +136,33 @@ export default async function ExamCornerPage({
             </table>
           </section>
 
+          {/* CBSE official Question Bank + latest SQP cycle */}
+          {showPapers && (
+            <section className="surface-card p-5 sm:p-6 space-y-3">
+              <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>
+                Official CBSE Question Bank &amp; latest sample papers
+              </h2>
+              <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                Topic-wise official question banks and the newest (2026-27) sample papers live on
+                cbseacademic.nic.in — the board&apos;s own practice sets, marked with official schemes.
+              </p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                <a href="https://cbseacademic.nic.in/qbclass10.html" target="_blank" rel="noopener noreferrer" className="btn btn-primary text-xs py-2 px-3.5 inline-flex items-center gap-1.5">
+                  Class X Question Bank <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+                <a href="https://cbseacademic.nic.in/qbclass12.html" target="_blank" rel="noopener noreferrer" className="btn btn-primary text-xs py-2 px-3.5 inline-flex items-center gap-1.5">
+                  Class XII Question Bank <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+                <a href="https://cbseacademic.nic.in/SQP_CLASSX_2026-27.html" target="_blank" rel="noopener noreferrer" className="btn btn-secondary text-xs py-2 px-3.5 inline-flex items-center gap-1.5">
+                  SQP 2026-27 · Class X <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+                <a href="https://cbseacademic.nic.in/SQP_CLASSXII_2026-27.html" target="_blank" rel="noopener noreferrer" className="btn btn-secondary text-xs py-2 px-3.5 inline-flex items-center gap-1.5">
+                  SQP 2026-27 · Class XII <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </section>
+          )}
+
           {/* CBSE official sample papers */}
           {showPapers && (
             <section className="space-y-6">

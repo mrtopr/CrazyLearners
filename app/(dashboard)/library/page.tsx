@@ -320,7 +320,7 @@ export default function LibraryPage() {
               100% free, legally open-licensed Physics, Chemistry, Maths, and Biology textbooks for deep self-study.
             </p>
           </div>
-          <span className="badge badge-sage shrink-0">Direct PDF &amp; CC-BY 4.0</span>
+          <span className="badge badge-sage shrink-0">Direct PDF &amp; Open Licences</span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -345,6 +345,11 @@ export default function LibraryPage() {
                   <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
                     {book.desc}
                   </p>
+                  {book.mapsTo && (
+                    <p className="text-[11px] font-semibold" style={{ color: 'var(--text-2)' }}>
+                      Maps to: {book.mapsTo}
+                    </p>
+                  )}
                 </div>
 
                 {book.inlinePdf ? (
