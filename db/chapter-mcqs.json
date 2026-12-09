@@ -2887,6 +2887,614 @@
       "tag": "Mixed"
     }
   ],
+  "c11-geography-1-geography-as-a-discipline": [
+    {
+      "question": "Which statement best describes geography as an integrating discipline?",
+      "options": [
+        "It links physical processes with human life using natural and social science evidence",
+        "It studies only physical features and map drawing",
+        "It mixes every school subject randomly",
+        "It studies only population distribution"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relief, climate, water and vegetation are linked to settlement and farming, and human action modifies physical systems; that bridge role is the integrating character.",
+      "tag": "Board"
+    },
+    {
+      "question": "Comparing river discharge in the Ganga, Amazon and Mississippi is an example of which approach?",
+      "options": [
+        "Regional approach",
+        "Political approach only",
+        "Environmental determinism only",
+        "Systematic approach"
+      ],
+      "correctIndex": 3,
+      "explanation": "One element, discharge, compared across many regions is systematic; studying all elements together inside the Ganga basin alone would be regional.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which branch studies distribution of plants and animals at the physical-human junction?",
+      "options": [
+        "Geomorphology",
+        "Climatology",
+        "Biogeography",
+        "Oceanography"
+      ],
+      "correctIndex": 2,
+      "explanation": "Biogeography explains how life forms are distributed and sustained under physical conditions and human use or disturbance of habitats.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-geography-2-the-origin-and-evolution-of-the-earth": [
+    {
+      "question": "Who proposed the Big Bang account used by NCERT, and what is the stated age of the universe?",
+      "options": [
+        "Georges Lemaitre; about 13.7 billion years",
+        "George Darwin; 4.6 billion years",
+        "Kant; 3,800 million years",
+        "Wegener; 200 million years"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lemaitre proposed expansion from a hot dense state about 13.7 billion years ago; 4.6 billion years is Earth age, a common trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Differentiation of Earth refers to:",
+      "options": [
+        "Splitting of Pangaea into Laurasia and Gondwanaland",
+        "Formation of magnetic stripes at mid-ocean ridges",
+        "Condensation of oceans after outgassing",
+        "Separation by density with iron-nickel sinking to core while hot"
+      ],
+      "correctIndex": 3,
+      "explanation": "While young and hot, heavy materials sank and lighter silicates rose forming core, mantle and crust; it is not continental drift.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which is the widely followed account of Moon origin?",
+      "options": [
+        "Moon always co-formed identically everywhere",
+        "Moon separated by fission only",
+        "Debris from giant impact with a Mars-sized body accreted into Moon",
+        "Moon was captured fully formed from another galaxy"
+      ],
+      "correctIndex": 2,
+      "explanation": "George Darwin proposed fission, but giant-impact debris accretion is widely followed and helps explain Earth-Moon compositional similarities.",
+      "tag": "Board"
+    }
+  ],
+  "c11-geography-3-interior-of-the-earth": [
+    {
+      "question": "Absence of direct S-waves beyond about 105 degrees from an epicentre proves that the:",
+      "options": [
+        "Core is absent",
+        "Mantle is liquid everywhere",
+        "Outer core is liquid",
+        "Crust extends to centre"
+      ],
+      "correctIndex": 2,
+      "explanation": "S-waves are shear waves passing only through solids, so their absence indicates a liquid outer core blocking them.",
+      "tag": "Board"
+    },
+    {
+      "question": "The P-wave shadow zone, about 105 to 145 degrees, is caused mainly by:",
+      "options": [
+        "P-waves stopping in liquid",
+        "Refraction at the core boundary bending P-rays inward",
+        "P-waves travelling only on surface",
+        "Crust thickness variation only"
+      ],
+      "correctIndex": 1,
+      "explanation": "P-waves enter liquid but refract at mantle-core boundary, diverting rays away from that angular zone.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which discontinuity separates mantle from core near 2,900 km?",
+      "options": [
+        "Mohorovicic",
+        "Repetti",
+        "Lehmann",
+        "Gutenberg"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gutenberg lies near 2,900 km; Mohorovicic is crust-mantle, Repetti is within mantle and Lehmann is within core.",
+      "tag": "Board"
+    }
+  ],
+  "c11-geography-4-distribution-of-oceans-and-continents": [
+    {
+      "question": "Mesosaurus fossils in South America and Africa support Wegener because:",
+      "options": [
+        "A freshwater reptile occurrence implies lands were once joined then drifted apart",
+        "The reptile swam across the Atlantic easily",
+        "Fossils prove sea-floor spreading directly",
+        "It shows glacial climate in both places"
+      ],
+      "correctIndex": 0,
+      "explanation": "A freshwater animal could not cross the wide ocean, so matching fossils imply former land connection within Pangaea.",
+      "tag": "Board"
+    },
+    {
+      "question": "Glossopteris is correctly described as:",
+      "options": [
+        "A freshwater reptile fossil",
+        "A magnetic stripe pattern",
+        "A type of ocean trench",
+        "A plant fossil flora across southern continents including India"
+      ],
+      "correctIndex": 3,
+      "explanation": "Glossopteris is plant flora found across South America, Africa, Antarctica, India and Australia; Mesosaurus is the reptile trap pair.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "On a plate map, the Mid-Atlantic Ridge is a:",
+      "options": [
+        "Convergent trench consuming crust",
+        "Transform boundary only",
+        "Divergent boundary creating new oceanic crust",
+        "Continental shelf with no movement"
+      ],
+      "correctIndex": 2,
+      "explanation": "Magma rises at ridges forming new crust and spreading outward, unlike Pacific Ring of Fire subduction trenches.",
+      "tag": "Board"
+    }
+  ],
+  "c11-geography-5-movements-of-ocean-water": [
+    {
+      "question": "Spring tides occur at:",
+      "options": [
+        "Quarter moons only",
+        "New and full moon alignment of Sun, Earth and Moon",
+        "Full moon only in every case",
+        "When Moon is farthest only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aligned solar and lunar pulls add at both new and full moon giving highest range; quarters give neap tides.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pair correctly matches warm currents?",
+      "options": [
+        "Labrador and Canary",
+        "Humboldt and Labrador",
+        "Kuroshio and Gulf Stream",
+        "Canary and Humboldt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kuroshio off Japan and Gulf Stream in North Atlantic are warm poleward currents; the others listed are cold currents.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Rich fisheries and fog at Grand Banks result from meeting of:",
+      "options": [
+        "Warm Gulf Stream and cold Labrador water",
+        "Cold Humboldt and warm Kuroshio waters",
+        "Two cold desert currents only",
+        "Tidal bulges at quarter moon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mixing nutrients supports plankton and fish while chilled moist air creates fog off Newfoundland.",
+      "tag": "Board"
+    }
+  ],
+  "c11-geography-6-climate": [
+    {
+      "question": "Winter rain in Punjab and north-west India is mainly from:",
+      "options": [
+        "South-west monsoon branches",
+        "Retreating north-east monsoon",
+        "Western disturbances steered by subtropical westerly jet",
+        "Tropical easterly jet in summer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Temperate cyclones from the Mediterranean side bring winter rain and snow; they are not monsoon branches.",
+      "tag": "Board"
+    },
+    {
+      "question": "Tamil Nadu coast receives much rain in October-November because:",
+      "options": [
+        "Retreating north-east monsoon picks moisture over Bay of Bengal",
+        "Western disturbances cross peninsula then",
+        "Arabian Sea branch hits it directly in winter",
+        "Loo winds carry sea moisture inland"
+      ],
+      "correctIndex": 0,
+      "explanation": "North-east winds moving land to ocean gain Bay moisture and rain on south-eastern peninsula, opposite most of India timing.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which isohyet contrast is correct?",
+      "options": [
+        "Western Rajasthan wettest, Meghalaya driest",
+        "Rainfall uniform due to Himalaya wall",
+        "Deccan rain-shadow gets Arabian Sea heaviest rain",
+        "Western Ghats windward and Meghalaya over 200 cm, western Rajasthan under 50 cm"
+      ],
+      "correctIndex": 3,
+      "explanation": "Orographic lifting over Ghats and Meghalaya hills concentrates rain while interior west remains dry away from moist flow.",
+      "tag": "Board"
+    }
+  ],
+  "c11-geography-7-natural-vegetation": [
+    {
+      "question": "Tropical evergreen forests in India are associated with rainfall:",
+      "options": [
+        "Below about 70 cm",
+        "About 100-200 cm only",
+        "Above about 200 cm",
+        "Only in saline deltas"
+      ],
+      "correctIndex": 2,
+      "explanation": "Windward Western Ghats, north-east and islands above about 200 cm support tall layered evergreen canopy.",
+      "tag": "Board"
+    },
+    {
+      "question": "Evergreen forest stays green all year because:",
+      "options": [
+        "Trees never shed any leaves",
+        "Leaves are shed at different times and replaced continuously",
+        "All trees shed leaves together in winter",
+        "Rainfall stops leaf fall completely"
+      ],
+      "correctIndex": 1,
+      "explanation": "Staggered shedding means canopy never becomes bare together; permanent leaves is the trap.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Thorn scrub below about 70 cm in western Rajasthan is adapted by:",
+      "options": [
+        "Breathing roots in saline mud",
+        "Tall multi-layer canopy",
+        "Sparse spacing, small thick leaves and deep roots",
+        "Leaves shed only in monsoon together"
+      ],
+      "correctIndex": 2,
+      "explanation": "Acacia type plants conserve scarce water through spacing, reduced leaf surface and deep roots.",
+      "tag": "Board"
+    }
+  ],
+  "c11-geography-8-natural-hazards-and-disasters": [
+    {
+      "question": "A hazard becomes a disaster when:",
+      "options": [
+        "It overwhelms coping capacity of exposed vulnerable people and property",
+        "Any natural event occurs anywhere",
+        "Rainfall exceeds a fixed global limit",
+        "An earthquake is predicted exactly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exposure and vulnerability convert a process into severe loss; building on floodplains raises disaster scale.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement about earthquakes and tsunami is correct?",
+      "options": [
+        "Earthquakes are now reliably predicted days ahead",
+        "Tsunami are caused by high tides at full moon",
+        "Tsunami form from abrupt sea-floor displacement and need evacuation to high ground",
+        "Highest seismic risk in India is stable peninsula only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prediction remains unreliable so resistant buildings matter; 2004 tsunami came from sea-floor displacement.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Correct sequence of disaster management phases is:",
+      "options": [
+        "Relief, then preparedness, then rescue only",
+        "Recovery only, with no warning needed",
+        "Evacuation after rebuilding safer houses",
+        "Preparedness before, response during, recovery after"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mitigation and preparedness before, evacuation and rescue during, and relief and rehabilitation after form the cycle.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-1-from-the-early-societies": [
+    {
+      "question": "According to the chapter timeline, where and when did anatomically modern Homo sapiens first emerge?",
+      "options": [
+        "In West Asia around 100,000 BP",
+        "In Africa roughly 200,000 years ago",
+        "In Europe after the last Ice Age",
+        "In South Asia around 7000 BCE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Modern Homo sapiens emerged in Africa roughly 200,000 years ago and later dispersed; West Asian fossils are placed at a later stage in the timeline.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which site provides early evidence of farming and herding in South Asia by about the seventh millennium BCE?",
+      "options": [
+        "Mehrgarh in Baluchistan",
+        "Jericho in the Jordan valley as a literate city",
+        "Catalhoyuk as a kingdom ruled by scribes",
+        "Lascaux as a farming settlement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mehrgarh shows early South Asian Neolithic farming and herding by about 7000 BCE, while Jericho and Catalhoyuk were large settlements that were not yet literate cities.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does radiocarbon dating primarily provide to archaeologists studying pre-literate societies?",
+      "options": [
+        "The name of the ruler who ordered a building",
+        "Written proof that cave art records a historical battle",
+        "An absolute calendar age estimate for organic remains",
+        "Evidence that a settlement must have been a city"
+      ],
+      "correctIndex": 2,
+      "explanation": "Radiocarbon dating is an absolute method estimating calendar ages, whereas relative dating and stratigraphy mainly place finds in sequence; it does not by itself prove city status or political rule.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-2-writing-and-city-life": [
+    {
+      "question": "Mesopotamia in this chapter refers to which geographical setting and modern country?",
+      "options": [
+        "The Nile valley in present-day Egypt",
+        "The Indus valley in present-day Pakistan",
+        "The land between the Tigris and Euphrates in present-day Iraq",
+        "The plateau of Iran between the Caspian and Gulf"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mesopotamia means land between rivers and lay between the Tigris and Euphrates in present-day Iraq; confusion with Egypt and hieroglyphic writing is a noted trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly places the early Mesopotamian law code in chronological order?",
+      "options": [
+        "Hammurabi's code came before any other surviving code",
+        "Ur-Nammu's code, around 2100 BCE, predates Hammurabi's",
+        "Both codes were issued in the same year at Mari",
+        "The Mari letters predate the invention of cuneiform"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Ur-Nammu code of about 2100 BCE is earlier than Hammurabi's code of about 1750 BCE, so Hammurabi was not the first lawmaker.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "In Akkadian texts, Meluhha is generally identified with which region supplying carnelian and ivory?",
+      "options": [
+        "Egypt along the Nile",
+        "Dilmun in the Gulf as a local farming town",
+        "Anatolia as a source of tin only",
+        "The Indus region"
+      ],
+      "correctIndex": 3,
+      "explanation": "Meluhha is generally identified with the Indus region; Dilmun, in the Bahrain area, was the Gulf entrepot linking Mesopotamia with that trade.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-3-an-empire-across-three-continents": [
+    {
+      "question": "Why is it incorrect to say that the Roman Empire simply ended everywhere in 476 CE?",
+      "options": [
+        "Augustus founded the eastern empire in 27 BCE",
+        "The western provinces were never part of Rome",
+        "The eastern empire continued as Byzantium after the west fell",
+        "Iran annexed Constantinople in the fifth century"
+      ],
+      "correctIndex": 2,
+      "explanation": "The western empire fell in the fifth and sixth centuries, but the eastern empire centred on Constantinople continued for many centuries thereafter.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which ruler is associated with Constantinople, the gold solidus and the legalisation of Christianity in 313 CE?",
+      "options": [
+        "Augustus",
+        "Constantine",
+        "Trajan",
+        "Justinian"
+      ],
+      "correctIndex": 1,
+      "explanation": "Constantine legalised Christianity in 313, founded Constantinople around 330 and introduced the gold solidus; Augustus founded the empire and Trajan reached the Gulf earlier.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pair correctly lists Rome's principal Iranian rivals before and after 224 CE?",
+      "options": [
+        "Parthians first, then Sasanians from 224 CE",
+        "Sasanians first, then Parthians from 224 CE",
+        "Romans and Byzantines as two Iranian dynasties",
+        "Goths and Vandals as rulers of Persia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Parthian Iran rivalled Rome until 224 CE, when Sasanians replaced them and remained the stronger eastern rival along the frontier.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-4-the-central-islamic-lands": [
+    {
+      "question": "What event in 622 CE begins the Islamic era counted as year one AH?",
+      "options": [
+        "The first revelation to Muhammad in Mecca",
+        "Muhammad's death and Abu Bakr becoming caliph",
+        "The Hijra from Mecca to Medina",
+        "The building of the Dome of the Rock"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Hijra to Medina in 622 CE is year one AH; the first revelation was in 610 CE, a distinction frequently tested.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which pair correctly matches the Abbasid takeover and the founding of their capital city?",
+      "options": [
+        "Takeover in 750 CE and Baghdad founded in 762 CE",
+        "Takeover in 661 CE and Baghdad founded in 750 CE",
+        "Takeover in 750 CE and Damascus founded in 762 CE",
+        "Takeover in 691 CE and Baghdad founded in 762 CE"
+      ],
+      "correctIndex": 0,
+      "explanation": "Abbasids overthrew the Umayyads in 750, but Baghdad itself was founded later, in 762, on the Tigris.",
+      "tag": "Board"
+    },
+    {
+      "question": "Who built the Dome of the Rock in Jerusalem and under which caliphate did it arise?",
+      "options": [
+        "Al-Mansur under the Abbasids in Baghdad",
+        "Abd al-Malik under the Umayyads in 691 CE",
+        "Saladin after retaking Jerusalem in 1187",
+        "Harun al-Rashid during the Crusades"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Dome of the Rock was built in 691 under the Umayyad ruler Abd al-Malik, before the Abbasid capital at Baghdad was founded.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-5-nomadic-empires": [
+    {
+      "question": "Which statement correctly distinguishes Temujin from Genghis Khan in Mongol history?",
+      "options": [
+        "Genghis Khan was Temujin's birth name and title alike",
+        "Temujin was proclaimed Genghis Khan at the kuriltai of 1206",
+        "Genghis Khan ruled before Temujin was born",
+        "Temujin became Genghis Khan only after capturing Baghdad"
+      ],
+      "correctIndex": 1,
+      "explanation": "Temujin was the personal name; in 1206 a kuriltai proclaimed him Genghis Khan, after which decimal reorganisation began.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Who captured Baghdad in 1258 and thereby ended the Abbasid caliphate there?",
+      "options": [
+        "Genghis Khan personally during the Khwarizm campaign",
+        "Kublai Khan after completing the conquest of Song China",
+        "Hulagu, a grandson in the succession after Genghis",
+        "Batu during his campaign in Hungary and Poland"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hulagu captured Baghdad in 1258, decades after Genghis Khan's death in 1227; Kublai completed the conquest of China in 1279.",
+      "tag": "Board"
+    },
+    {
+      "question": "What function did the Mongol yam system perform across Eurasia?",
+      "options": [
+        "It collected taxes in grain from peasant villages",
+        "It supplied couriers with relay horses, food and lodging",
+        "It issued passports solely to merchants at ports",
+        "It organised decimal units of ten thousand soldiers"
+      ],
+      "correctIndex": 1,
+      "explanation": "The yam was a relay network of stations with fresh horses, food and lodging for couriers and officials, distinct from the paiza passport tablet.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-6-the-three-orders": [
+    {
+      "question": "In Bishop Adalberon's scheme, which functions were assigned to the three orders of medieval society?",
+      "options": [
+        "Clergy pray, nobility fight and peasants work",
+        "Clergy fight, nobility work and peasants pray",
+        "Merchants trade, clergy govern and knights farm",
+        "Peasants rule, clergy fight and nobles pray"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adalberon's clerical ideal assigned prayer to clergy, fighting and government to nobility, and land work to peasants, although townspeople and merchants complicate this picture in reality.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which description best captures the legal and social position of a medieval serf?",
+      "options": [
+        "A free tenant who could leave at will",
+        "A chattel slave sold separately from the land",
+        "An unfree peasant bound to lord and estate",
+        "A town craftsman protected by a guild charter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Serfs were bound to the lord and estate and needed permission for key decisions, but they were not chattel slaves in the legal sense stressed in the chapter.",
+      "tag": "Board"
+    },
+    {
+      "question": "How was land used each year under the three-field system that spread from the eleventh century?",
+      "options": [
+        "One field for wheat, one permanently waste and one for grazing only",
+        "Autumn wheat or rye, spring legumes or oats and one fallow field",
+        "Two fields cropped continuously and a third converted to forest",
+        "All fields sown with the same crop every year"
+      ],
+      "correctIndex": 1,
+      "explanation": "Three-field rotation placed grain in autumn, legumes and oats in spring, and left one field fallow, replacing the earlier two-field pattern and raising output.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-7-changing-cultural-traditions": [
+    {
+      "question": "Which pairing correctly distinguishes the voyages of Columbus and Vasco da Gama?",
+      "options": [
+        "Columbus reached Calicut in 1492 and da Gama the Caribbean in 1498",
+        "Columbus reached the Caribbean in 1492 and da Gama Calicut in 1498",
+        "Both sailors reached India in the same year",
+        "Columbus rounded the Cape of Good Hope in 1492"
+      ],
+      "correctIndex": 1,
+      "explanation": "Columbus reached Caribbean islands in 1492 while seeking Asia, whereas da Gama reached Calicut in India in 1498; Bartolomeu Dias had rounded the Cape in 1488.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Where and around when did Johannes Gutenberg develop movable-type printing?",
+      "options": [
+        "In Florence, Italy, around 1450s",
+        "In Rome in 1341 as poet laureate",
+        "In Mainz, Germany, around the 1450s",
+        "In Calicut, India, in 1498"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gutenberg's printing developed at Mainz around the 1450s; humanism began earlier in Italy, and confusing Mainz with Italy is a common trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "What did Luther's Ninety-Five Theses of 1517 primarily attack, and how did the Catholic Church respond institutionally?",
+      "options": [
+        "Heliocentric astronomy, opposed at Padua University",
+        "Printing presses, suppressed by German princes",
+        "Vernacular Bibles, defended by the Medici",
+        "Sale of indulgences, followed by the Council of Trent"
+      ],
+      "correctIndex": 3,
+      "explanation": "Luther attacked the sale of indulgences in 1517, after which Protestant reformations spread; the Council of Trent from 1545 to 1563 was the Catholic reforming response.",
+      "tag": "Board"
+    }
+  ],
+  "c11-history-8-confrontation-of-cultures": [
+    {
+      "question": "How did Cortes succeed in capturing Tenochtitlan in 1521 despite commanding far fewer Spaniards than the Aztec population?",
+      "options": [
+        "By Spanish force alone, without any Indigenous allies",
+        "With Tlaxcalan allies, Dona Marina's mediation and smallpox during the siege",
+        "By agreement with Atahuallpa after Cajamarca",
+        "Because the Inca civil war destroyed Tenochtitlan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cortes relied on Tlaxcalan allies against Aztec rule, on Marina as interpreter and negotiator, and on siege conditions worsened by smallpox; conquest was not Spaniards alone.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which set of crops originated in the Americas and transformed diets after the Columbian exchange?",
+      "options": [
+        "Wheat, sugarcane, horses and cattle",
+        "Rice, tea, silk and porcelain",
+        "Olives, grapes and steel weapons",
+        "Potatoes, tomatoes, maize and tobacco"
+      ],
+      "correctIndex": 3,
+      "explanation": "Potatoes, tomatoes, maize, tobacco and chocolate moved from the Americas to other continents, while horses, cattle, wheat and sugarcane moved in the opposite direction.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which episode best shows that strong Asian states controlled European access during the sixteenth and seventeenth centuries?",
+      "options": [
+        "Japan adopted muskets after 1543 and later restricted foreign trade in 1637",
+        "Portuguese seized Goa in 1510 without any Asian resistance",
+        "Macau was freely governed by Portugal from 1492",
+        "Albuquerque colonised China by capturing Beijing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Japan adopted firearms rapidly after Portuguese contact in 1543 yet Tokugawa rulers later limited trade, and Macau was held under Chinese oversight from 1557, showing selective Asian control.",
+      "tag": "Board"
+    }
+  ],
   "c11-mathematics-1-sets": [
     {
       "question": "In a class of $50$ students, $30$ like Math ($M$) and $25$ like Science ($S$). If $10$ students like both, how many students like neither subject?",
@@ -3951,6 +4559,386 @@
       "tag": "Mixed"
     }
   ],
+  "c11-politicalscience-1-the-constitution-why-and-how": [
+    {
+      "question": "Which pair of dates is correct for Indian Constitution?",
+      "options": [
+        "Adopted 26 Jan 1950, enforced 26 Nov 1949",
+        "Adopted 26 Nov 1949, enforced 26 Jan 1950",
+        "Adopted and enforced both 26 Jan 1950",
+        "Adopted Dec 1946, enforced Dec 1946"
+      ],
+      "correctIndex": 1,
+      "explanation": "26 November 1949 is adoption and Constitution Day; 26 January 1950 is enforcement and Republic Day.",
+      "tag": "Board"
+    },
+    {
+      "question": "Indian Constitution is best described as:",
+      "options": [
+        "Unwritten and wholly flexible",
+        "Written and wholly rigid with no ordinary-law route",
+        "Written, largely rigid yet partly flexible",
+        "Unwritten but rigid like a statute"
+      ],
+      "correctIndex": 2,
+      "explanation": "Special majority and state ratification make it mostly rigid, but Constitution authorises ordinary legislation for many matters.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The Constituent Assembly was:",
+      "options": [
+        "Directly elected by universal adult franchise",
+        "Indirectly elected by provincial legislatures under Cabinet Mission Plan",
+        "Appointed by British Parliament alone",
+        "Elected only by property owners"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indirect election through provincial legislatures drafted it, yet universal franchise was adopted for future elections.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-10-the-philosophy-of-the-constitution": [
+    {
+      "question": "Words socialist, secular and integrity in Preamble were inserted by:",
+      "options": [
+        "First Amendment 1951",
+        "86th Amendment",
+        "42nd Amendment 1976",
+        "44th Amendment 1978"
+      ],
+      "correctIndex": 2,
+      "explanation": "42nd Amendment during Emergency added those words; 44th later corrected several Emergency-era changes.",
+      "tag": "Board"
+    },
+    {
+      "question": "Indian secularism differs from strict separation because State may:",
+      "options": [
+        "Establish official religion and discriminate",
+        "Engage with religion on principled basis for reform and equality while having no state religion",
+        "Ban all religious practice in public",
+        "Fund only majority religion from taxes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Principled distance allows regulation of secular activity and social reform under Articles 25-30, not hostility or wall in every matter.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Constitutional morality primarily requires institutions to:",
+      "options": [
+        "Follow social prejudice over rights",
+        "Uphold dignity, equality and procedure even against majoritarian excess",
+        "Treat Preamble alone as enforceable claim",
+        "Ignore federal accommodation"
+      ],
+      "correctIndex": 1,
+      "explanation": "It counters prevailing prejudice and excess, balancing liberty, equality and community claims through rights and justified public reasons.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-2-rights-in-the-indian-constitution": [
+    {
+      "question": "After the 44th Amendment, property right is:",
+      "options": [
+        "A Fundamental Right under Article 19",
+        "Removed from Constitution entirely",
+        "A legal right under Article 300A, not a Fundamental Right",
+        "Enforceable only under Article 32 as FR"
+      ],
+      "correctIndex": 2,
+      "explanation": "44th Amendment removed property from Part III; Article 300A provides constitutional legal protection.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which rights protect citizens only, while Articles 14 and 21 generally protect any person?",
+      "options": [
+        "Article 19 and Articles 29-30 for citizens; Articles 14 and 21 for persons generally",
+        "Article 14 and 21 only",
+        "All Part III rights protect only citizens",
+        "Article 32 protects only foreigners"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beneficiary matters: Article 19 freedoms and minority cultural rights are citizen specific, equality and life-liberty are broader.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Directive Principles in Part IV differ from Fundamental Rights because they are:",
+      "options": [
+        "Enforceable directly like Article 32 rights in every case",
+        "Superior to all Fundamental Rights after Minerva Mills",
+        "Only about elections",
+        "Non-justiciable under Article 37 but fundamental in governance"
+      ],
+      "correctIndex": 3,
+      "explanation": "Courts cannot enforce DPSP directly, yet legislatures and interpretation use them; Minerva Mills restored FR-DPSP harmony.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-3-election-and-representation": [
+    {
+      "question": "Article 326 and the 61st Amendment relate to:",
+      "options": [
+        "Voting age reduced to 18 under adult suffrage",
+        "Rajya Sabha proportional election",
+        "Delimitation Commission creation",
+        "NOTA mandating fresh polls"
+      ],
+      "correctIndex": 0,
+      "explanation": "Article 326 provides adult suffrage; voting age fell from 21 to 18 by 61st Amendment effective 1989.",
+      "tag": "Board"
+    },
+    {
+      "question": "Lok Sabha elections generally use ______ while Rajya Sabha uses _____:",
+      "options": [
+        "Proportional list; first-past-the-post",
+        "First-past-the-post; proportional by single transferable vote",
+        "Both use single transferable vote",
+        "Both use plurality with NOTA veto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Territorial Lok Sabha and assembly seats use FPTP plurality; indirect Rajya Sabha elections use PR-STV ranked transfers.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "In a reserved SC/ST constituency, who votes?",
+      "options": [
+        "Only SC/ST voters",
+        "Only candidates of reserved category",
+        "All voters of the constituency; reservation controls who may contest that seat",
+        "Only nominated Anglo-Indian members"
+      ],
+      "correctIndex": 2,
+      "explanation": "Articles 330 and 332 reserve eligibility to contest proportionally, but election is by general electorate of seat.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-4-executive": [
+    {
+      "question": "In Indian parliamentary system, the real executive is:",
+      "options": [
+        "Prime Minister-led Council of Ministers responsible to Lok Sabha",
+        "President acting alone",
+        "Vice-President as head of government",
+        "Permanent civil service"
+      ],
+      "correctIndex": 0,
+      "explanation": "President is constitutional head of state; Council headed by PM makes decisions while retaining Lok Sabha confidence.",
+      "tag": "Board"
+    },
+    {
+      "question": "An ordinance under Article 123 ceases, if not approved, at:",
+      "options": [
+        "Six months after promulgation",
+        "One year after presidential assent",
+        "Six weeks after Parliament reassembles",
+        "Next general election automatically"
+      ],
+      "correctIndex": 2,
+      "explanation": "It must be laid before Parliament and lapses six weeks after reassembly, earlier if disapproved.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Council of Ministers size is capped at:",
+      "options": [
+        "10 percent of Lok Sabha strength",
+        "15 percent under Article 75(1A)",
+        "No constitutional cap",
+        "One-third of Rajya Sabha strength"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 75(1A) limits total ministers including PM to 15 percent of Lok Sabha strength.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-5-legislature": [
+    {
+      "question": "Rajya Sabha is permanent because:",
+      "options": [
+        "It is never dissolved; one-third elected members retire every two years",
+        "Its members have no fixed term",
+        "Lok Sabha cannot meet during its tenure",
+        "President dissolves it every five years"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maximum 250 with staggered retirement ensures continuity; whole-House dissolution applies to Lok Sabha, not Rajya Sabha.",
+      "tag": "Board"
+    },
+    {
+      "question": "A Money Bill certified by Speaker is delayed 20 days by Rajya Sabha. Correct position is:",
+      "options": [
+        "Bill lapses automatically",
+        "Lok Sabha may proceed after 14-day recommendatory window",
+        "Joint sitting must be called first",
+        "Rajya Sabha amendments become binding"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 110: Rajya Sabha must return within 14 days with recommendations Lok Sabha may accept or reject.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Joint sitting under Article 108 is unavailable for:",
+      "options": [
+        "Ordinary bills only",
+        "Money Bills and constitutional amendment bills",
+        "All financial bills in every form",
+        "Bills passed by Rajya Sabha first"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 368 amendments need each House separately; Money Bills follow Lok Sabha predominance route.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-6-judiciary": [
+    {
+      "question": "India has an integrated judiciary meaning:",
+      "options": [
+        "Separate federal and state court hierarchies like USA",
+        "One hierarchy with Supreme Court apex applying Union and state law",
+        "Only Supreme Court decides all cases at first instance",
+        "High Courts appoint Supreme Court judges alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Integrated system maintains national legal unity through Supreme Court, High Courts and subordinate courts.",
+      "tag": "Board"
+    },
+    {
+      "question": "Kesavananda Bharati (1973) held that Parliament may:",
+      "options": [
+        "Amend but not destroy basic structure",
+        "Abolish judicial review by special majority",
+        "Amend without any limits at all",
+        "Dissolve courts during emergency"
+      ],
+      "correctIndex": 0,
+      "explanation": "Amend-versus-abrogate distinction limits Article 368; judicial review and constitutional supremacy are basic features.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Article 131 original jurisdiction covers:",
+      "options": [
+        "Advisory opinion sought by President",
+        "Appeal from High Court by special leave",
+        "Specified Union-state disputes involving legal rights heard directly by Supreme Court",
+        "Review of Supreme Court own judgment"
+      ],
+      "correctIndex": 2,
+      "explanation": "Original means first forum for federal legal disputes; advisory is Article 143 and review is Article 137.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-7-federalism": [
+    {
+      "question": "Article 248 residuary powers vest in:",
+      "options": [
+        "Parliament",
+        "State legislatures",
+        "Supreme Court",
+        "GST Council alone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unlisted subjects including unspecified taxation go to Union, unlike United States residuary to states.",
+      "tag": "Board"
+    },
+    {
+      "question": "In a Concurrent List conflict, ordinarily which law prevails under Article 254?",
+      "options": [
+        "State law always",
+        "Later law of whichever passes first",
+        "Law with larger expenditure",
+        "Union law, subject to presidential-assent state law exception for that state"
+      ],
+      "correctIndex": 3,
+      "explanation": "Union predominance applies generally; a reserved state law assented by President can prevail locally until Parliament changes it.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Union of States in Article 1 means:",
+      "options": [
+        "India is unitary and states are departments",
+        "Federation not formed by sovereign compact and states have no secession right, yet India remains federal",
+        "States may secede by resolution",
+        "Parliament and states have equal residuary power"
+      ],
+      "correctIndex": 1,
+      "explanation": "Terminology reflects Constitution-created federation, not treaty among sovereigns; it does not erase federal division.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-8-local-governments": [
+    {
+      "question": "73rd Amendment mainly concerns ______ with ______ Schedule, while 74th concerns ______ with ______ Schedule:",
+      "options": [
+        "Panchayats; Eleventh 29 subjects, Municipalities; Twelfth 18 subjects",
+        "Municipalities; Twelfth, Panchayats; Eleventh",
+        "Panchayats; Seventh, Municipalities; Ninth",
+        "Both under Seventh Schedule lists"
+      ],
+      "correctIndex": 0,
+      "explanation": "Part IX Panchayats effective 1993 pair with 29 subjects; Part IXA municipalities pair with 18 urban subjects.",
+      "tag": "Board"
+    },
+    {
+      "question": "Gram Sabha is:",
+      "options": [
+        "Elected village executive only",
+        "District Planning Committee",
+        "State Election Commission",
+        "Body of all registered voters in village area"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gram Sabha differs from Gram Panchayat executive body; it reviews plans and expenditure under state law.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Local body elections are conducted by:",
+      "options": [
+        "Election Commission of India in all cases",
+        "State Election Commissions under Articles 243K and 243ZA",
+        "Delimitation Commission",
+        "Finance Commission"
+      ],
+      "correctIndex": 1,
+      "explanation": "State Election Commissions conduct local polls, while State Finance Commissions under 243I and 243Y review finances.",
+      "tag": "Board"
+    }
+  ],
+  "c11-politicalscience-9-constitution-as-a-living-document": [
+    {
+      "question": "Special majority for Article 368 amendment means in each House:",
+      "options": [
+        "Majority of total membership plus two-thirds present and voting",
+        "Simple majority of members present only",
+        "Combined joint sitting majority",
+        "Unanimous states ratification in every case"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each House separately must meet both thresholds; no joint sitting and ratification only for specified federal matters.",
+      "tag": "Board"
+    },
+    {
+      "question": "After 24th Amendment, presidential assent to a duly passed constitutional amendment bill is:",
+      "options": [
+        "Discretionary and may be withheld permanently",
+        "Replaced by state ratification",
+        "Available by joint sitting override",
+        "Mandatory"
+      ],
+      "correctIndex": 3,
+      "explanation": "24th Amendment expressly made assent mandatory, unlike ordinary bill return procedure.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Changing state boundaries under Articles 2-3 ordinarily requires:",
+      "options": [
+        "Article 368 special majority plus half-state ratification always",
+        "Ordinary parliamentary law route authorised by Constitution, views but not consent of state",
+        "Unanimous consent of affected state",
+        "Presidential emergency proclamation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 4(2) treats such law as not Article 368 amendment for that purpose, showing partly flexible design.",
+      "tag": "Board"
+    }
+  ],
   "c12-biology-1-sexual-reproduction-in-flowering-plants": [
     {
       "question": "In double fertilization in angiosperms, the fusion of one sperm with the egg and the other sperm with the polar nuclei respectively produces:",
@@ -4823,6 +5811,1374 @@
       "correctIndex": 2,
       "explanation": "The reaction converts $\\text{RCONH}_2$ to $\\text{RNH}_2$ with net loss of carbon as $\\text{CO}_2$. Thus the amine product contains one carbon fewer than the starting amide.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-economics-1-national-income-and-related-aggregates": [
+    {
+      "question": "If GDP at MP is Rs 600 crore, NFIA is minus Rs 40 crore, depreciation Rs 60 crore and net indirect taxes Rs 20 crore, national income is:",
+      "options": [
+        "Rs 640 crore",
+        "Rs 580 crore",
+        "Rs 480 crore",
+        "Rs 540 crore"
+      ],
+      "correctIndex": 2,
+      "explanation": "NNP at FC equals 600 minus 40 minus 60 minus 20, giving Rs 480 crore. Negative NFIA lowers GNP below GDP.",
+      "tag": "Board"
+    },
+    {
+      "question": "Broker commission on resale of an old house counts in GDP, but house price does not because:",
+      "options": [
+        "Houses are never final goods",
+        "Commission is a transfer payment",
+        "Only exports count in GDP",
+        "House value was counted when first produced; commission is current service production"
+      ],
+      "correctIndex": 3,
+      "explanation": "Second-hand sales would double count old production. Only the dealer's current brokerage is new production, like counting bread but not intermediate wheat fully.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Market price to factor cost conversion subtracts:",
+      "options": [
+        "Net indirect taxes (indirect taxes minus subsidies)",
+        "Depreciation only",
+        "NFIA",
+        "Mixed income of self-employed"
+      ],
+      "correctIndex": 0,
+      "explanation": "MP includes indirect taxes to government and excludes subsidies. Subtracting NIT gives incomes received by factors; depreciation converts gross to net separately.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-10-employment-growth-informalisation-and-other-issues": [
+    {
+      "question": "A person without work but not seeking or available for work is:",
+      "options": [
+        "Unemployed in labour force",
+        "Outside labour force, not counted as unemployed",
+        "Formal salaried worker",
+        "Self-employed worker"
+      ],
+      "correctIndex": 1,
+      "explanation": "Labour force equals workers plus unemployed seeking and available. Unemployment rate uses labour force as base, with principal and subsidiary statuses measured separately.",
+      "tag": "Board"
+    },
+    {
+      "question": "Formal sector establishment criterion is:",
+      "options": [
+        "Any household enterprise",
+        "Casual daily labour only",
+        "Public sector or private establishment with 10 or more hired workers",
+        "Own-farm self-employment only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Formal jobs usually bring regular salary, contracts and social security. A casual contractor worker inside a formal firm can still be informally employed.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Jobless growth with automation means:",
+      "options": [
+        "Employment grows faster than output always",
+        "Casual share necessarily falls to zero",
+        "MGNREGA guarantees 100 days to urban firms",
+        "GDP grows without proportionate employment, often via labour-saving technology"
+      ],
+      "correctIndex": 3,
+      "explanation": "Capital-intensive modernisation raised output per worker while formal job creation lagged in the 1990s. MGNREGA guarantees up to 100 days per rural household yearly.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-11-environment-and-sustainable-development": [
+    {
+      "question": "Environmental crisis arises when:",
+      "options": [
+        "Extraction exceeds regeneration or waste exceeds absorptive capacity",
+        "Renewable use stays below regeneration and waste below absorption",
+        "Development meets present needs within limits",
+        "Solar replaces fossil fuels fully"
+      ],
+      "correctIndex": 0,
+      "explanation": "Renewable does not mean unlimited. Harvest above regeneration depletes even fisheries and forests, while waste above assimilation damages life-support systems.",
+      "tag": "Board"
+    },
+    {
+      "question": "Ozone depletion differs from global warming because it is caused mainly by:",
+      "options": [
+        "Carbon dioxide trapping heat",
+        "CFCs thinning stratospheric ozone and raising ultraviolet radiation",
+        "Methane from deforestation only",
+        "LPG and CNG clean fuels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Greenhouse gases drive warming through heat trapping. CFCs from refrigeration and aerosols deplete ozone, addressed by Montreal phase-out, a distinct problem.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which is a sustainable strategy NOT a renewable resource itself?",
+      "options": [
+        "Solar energy",
+        "Wind power",
+        "LPG and CNG as cleaner fuels",
+        "Mini-hydel plants"
+      ],
+      "correctIndex": 2,
+      "explanation": "LPG and CNG reduce pollution but are fossil clean fuels, not renewables. Bio-composting, recycling and integrated pest management also lower environmental load.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-12-development-experience-of-india": [
+    {
+      "question": "Country introducing reforms in 1978 with SEZs is:",
+      "options": [
+        "India (1991 reforms)",
+        "Pakistan (first plan mid-1950s)",
+        "All three simultaneously in 1978",
+        "China"
+      ],
+      "correctIndex": 3,
+      "explanation": "China combined 1978 opening, export manufacturing and one-child norm from late 1970s. India liberalised comprehensively only in 1991 and grew through services.",
+      "tag": "Board"
+    },
+    {
+      "question": "One-child norm effect highlighted is:",
+      "options": [
+        "Raised per capita growth with slower population but adverse sex ratio concerns",
+        "No demographic effect at all",
+        "Guaranteed services-led growth like India",
+        "Interrupted reforms in Pakistan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Slower population lifted per capita income alongside industry and exports. The policy carried social costs, so comparative gains were not costless.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "India generally ahead of Pakistan contrast is based on:",
+      "options": [
+        "Single year GDP figure only",
+        "Income and several literacy, health and human-development indicators broadly",
+        "Colonial raw-material trade structure",
+        "Identical one-child policy adoption"
+      ],
+      "correctIndex": 1,
+      "explanation": "Broad indicators show China ahead of India ahead of Pakistan on many measures. Pakistan's late-1970s and 1988 reforms were repeatedly interrupted by instability.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-2-money-and-banking": [
+    {
+      "question": "LRR is 20 percent and a fresh deposit is Rs 1,000 crore. Total deposits in the simple model are:",
+      "options": [
+        "Rs 1,200 crore",
+        "Rs 5,000 crore",
+        "Rs 4,000 crore",
+        "Rs 1,000 crore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplier equals 1 divided by 0.20, giving 5. Total deposits equal 5 times 1,000, while credit created is 4,000 after subtracting the initial deposit.",
+      "tag": "Board"
+    },
+    {
+      "question": "CRR kept with RBI versus SLR maintained by banks themselves means raising CRR:",
+      "options": [
+        "Increases lendable funds and expands credit",
+        "Pays depositors the repo rate directly",
+        "Leaves less lendable funds and tends to contract credit",
+        "Issues one-rupee notes by government"
+      ],
+      "correctIndex": 2,
+      "explanation": "Higher CRR lowers the multiplier 1/LRR. RBI issues currency notes except one-rupee notes and coins, and repo is borrowing cost for banks, not a depositor payment.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which of the following correctly defines the narrow money measure M1?",
+      "options": [
+        "Currency in bank vaults plus time deposits",
+        "M3 minus demand deposits",
+        "Post office deposits only",
+        "Currency with public plus demand deposits plus other deposits with RBI"
+      ],
+      "correctIndex": 3,
+      "explanation": "CU excludes vault cash already inside deposits. M3 adds net time deposits to M1 for broad money, which cannot be withdrawn by cheque on demand.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-3-determination-of-income-and-employment": [
+    {
+      "question": "MPC is 0.8. Multiplier k and MPS are:",
+      "options": [
+        "k=5, MPS=0.20",
+        "k=4, MPS=0.25",
+        "k=2, MPS=0.50",
+        "k=10, MPS=0.10"
+      ],
+      "correctIndex": 0,
+      "explanation": "MPS equals 1 minus MPC, 0.20, so k equals 1/MPS, giving 5. Table values trap swaps with MPC 0.75, 0.5 and 0.9.",
+      "tag": "Board"
+    },
+    {
+      "question": "At zero income APC is problematic because:",
+      "options": [
+        "MPC exceeds 1 necessarily",
+        "Autonomous consumption is positive, so C/Y is undefined or effectively infinite",
+        "MPS is zero at zero income",
+        "Equilibrium requires APC equals MPC always"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consumption continues via borrowing or dissaving with intercept C-bar. APC can exceed 1 at low income, but MPC stays between 0 and 1 and drives the multiplier.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Excess demand at full employment creates:",
+      "options": [
+        "Deflationary gap below full-employment output",
+        "Paradox of thrift raising income",
+        "Inflationary gap measured over full-employment output with price pressure",
+        "Ex ante S greater than I only at equilibrium"
+      ],
+      "correctIndex": 2,
+      "explanation": "When AD at full employment exceeds full-employment output, prices are pulled up. Deficient demand instead leaves involuntary unemployment and slack below full employment.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-4-government-budget-and-the-economy": [
+    {
+      "question": "Fiscal deficit Rs 300 crore and interest payments Rs 120 crore give primary deficit:",
+      "options": [
+        "Rs 420 crore",
+        "Rs 300 crore",
+        "Minus Rs 120 crore",
+        "Rs 180 crore"
+      ],
+      "correctIndex": 3,
+      "explanation": "Primary deficit equals fiscal deficit minus interest payments, 300 minus 120. It isolates borrowing from current policies excluding past debt interest.",
+      "tag": "Board"
+    },
+    {
+      "question": "Disinvestment proceeds are capital receipts but reduce fiscal deficit without adding debt because they:",
+      "options": [
+        "Reduce government assets without creating liability",
+        "Create a repayment liability like borrowings",
+        "Are revenue receipts from taxes",
+        "Count as interest payments"
+      ],
+      "correctIndex": 0,
+      "explanation": "Borrowings are debt-creating capital receipts. Selling PSU shares is non-debt capital receipt, entering receipts excluding borrowings in fiscal deficit calculation.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Revenue deficit equals:",
+      "options": [
+        "Total expenditure minus borrowings",
+        "Revenue expenditure minus revenue receipts",
+        "Fiscal deficit minus interest payments",
+        "Capital expenditure minus disinvestment"
+      ],
+      "correctIndex": 1,
+      "explanation": "It shows dissaving on current account and borrowing for day-to-day spending. Capital receipts never enter revenue deficit, unlike fiscal deficit which uses total expenditure.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-5-open-economy-macroeconomics": [
+    {
+      "question": "Goods exports Rs 400 crore, imports Rs 550 crore, net invisibles minus Rs 20 crore. Current account is:",
+      "options": [
+        "Plus Rs 130 crore",
+        "Minus Rs 150 crore",
+        "Minus Rs 170 crore",
+        "Plus Rs 170 crore"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trade balance equals 400 minus 550, minus 150. Current account adds net invisibles minus 20, giving minus 170, including services, income and transfers.",
+      "tag": "Board"
+    },
+    {
+      "question": "Rise from Rs 75 to Rs 82 per dollar is:",
+      "options": [
+        "Appreciation of rupee",
+        "Managed float abolished",
+        "Forward premium necessarily",
+        "Depreciation of rupee; imports costlier, exports cheaper in dollars"
+      ],
+      "correctIndex": 3,
+      "explanation": "More rupees per dollar means weaker rupee. Demand for forex slopes down and supply up; RBI intervention under managed float only dampens volatility.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Interest paid abroad and remittances received belong respectively to:",
+      "options": [
+        "Current account income flow; current transfers in invisibles",
+        "Capital account; capital account",
+        "Trade balance goods only; FDI",
+        "Reserves; errors and omissions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Current account covers goods, services, income and unilateral transfers. FDI and new loans changing liabilities belong to capital account, not trade balance.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-6-development-experience-1947-90": [
+    {
+      "question": "Import substitution in early plans meant:",
+      "options": [
+        "Free imports with no tariffs to maximise exports",
+        "Producing formerly imported goods at home behind tariffs and quotas for self-reliance",
+        "Abolishing public sector industry in 1956",
+        "Only agricultural HYV seeds without industry"
+      ],
+      "correctIndex": 1,
+      "explanation": "IPR 1956 reserved strategic industries for the public sector while licensing private industry. Protection built capability but weakened competitiveness and efficiency by 1990.",
+      "tag": "Board"
+    },
+    {
+      "question": "Green Revolution concentrated in Punjab, Haryana and western UP because HYV needed:",
+      "options": [
+        "Rain-fed land with no inputs",
+        "Land ceilings implemented uniformly everywhere",
+        "Assured irrigation plus fertiliser, pesticides and credit package",
+        "Colonial landlord intermediaries intact"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seeds alone were insufficient. Regions lacking assured water could not realise potential, raising food output nationally while widening regional disparities.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Land reforms unevenness is shown by:",
+      "options": [
+        "All pillars fully implemented identically in every state",
+        "Planning abolished private industry completely",
+        "First Plan stressed heavy industry only",
+        "Abolition of intermediaries relatively successful; ceilings and cooperatives uneven"
+      ],
+      "correctIndex": 3,
+      "explanation": "Intermediary abolition brought tenants directly to the state most successfully. Ceiling and cooperative measures varied sharply by state implementation and resistance.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-7-economic-reforms-since-1991": [
+    {
+      "question": "Reserves for about two weeks of imports with gold pledged in 1991 indicate:",
+      "options": [
+        "Balance-of-payments crisis met by stabilisation plus LPG reforms",
+        "Routine budget surplus year",
+        "Green Revolution food self-sufficiency",
+        "WTO founding year in 1991 itself"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fiscal deficits, inflation, downgrade and Gulf War shock forced IMF and World Bank approach. India joined WTO from 1995, not 1991.",
+      "tag": "Board"
+    },
+    {
+      "question": "Outward outsourcing of call centres to Bengaluru is:",
+      "options": [
+        "FDI ownership of a plant",
+        "Globalisation in services contracting business processes to India",
+        "Privatisation by disinvestment",
+        "Industrial licensing for security industries"
+      ],
+      "correctIndex": 1,
+      "explanation": "Outsourcing earns foreign exchange and skilled jobs but depends on foreign demand cycles. Privatisation means disinvestment and PSU autonomy, distinct from service contracting.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Liberalisation after 1991 kept licensing mainly for:",
+      "options": [
+        "All manufacturing without exception",
+        "Most industries with no regulation at all",
+        "A few security and environment-related industries while ending most licensing",
+        "Only village industries"
+      ],
+      "correctIndex": 2,
+      "explanation": "MRTP limits were removed, tariffs cut and interest deregulated. Security and environment licensing remained, so claiming complete deregulation oversimplifies reform.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-8-human-capital-formation": [
+    {
+      "question": "Human capital differs from physical capital because it is:",
+      "options": [
+        "Tangible and separable like machines",
+        "Population without any acquired skills",
+        "Only buildings owned by firms",
+        "Embodied in the owner and cannot be sold separately, though services can be hired"
+      ],
+      "correctIndex": 3,
+      "explanation": "Skills from education, health, training, migration and information stay with the person. Human resource includes undeveloped abilities not yet formed through investment.",
+      "tag": "Board"
+    },
+    {
+      "question": "A nurse migrating abroad sending remittances while home hospital loses staff shows:",
+      "options": [
+        "Migration raising migrant returns and remittances but possible brain drain at home",
+        "Brain gain for home system only",
+        "Physical capital formation in hospitals",
+        "Human development guaranteed by income alone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Migration matches skills to higher earnings. Remittances benefit families, yet loss of scarce trained personnel is a social cost for the source system.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Human development is broader than human capital because it:",
+      "options": [
+        "Measures only factory output per worker",
+        "Values capabilities to live long, healthy, educated lives as ends in themselves",
+        "Counts every person as human capital automatically",
+        "Ignores health and education access"
+      ],
+      "correctIndex": 1,
+      "explanation": "HDI combines longevity, knowledge and income. Higher income as a means does not by itself ensure equitable clinics or schooling for all.",
+      "tag": "Board"
+    }
+  ],
+  "c12-economics-9-rural-development": [
+    {
+      "question": "NABARD (1982) primarily:",
+      "options": [
+        "Lends directly to every individual farmer",
+        "Sets APMC auction rules in mandis",
+        "Refinances and promotes agriculture and rural development through formal agencies",
+        "Announces MSP and procures all crops"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cooperative banks, commercial banks and RRBs (1975) lend to farmers. NABARD is apex refinancer, while APMCs regulate markets and MSP working depends on procurement.",
+      "tag": "Board"
+    },
+    {
+      "question": "SHG microcredit advantage over moneylender loans is:",
+      "options": [
+        "Very high interest with flexible exploitation",
+        "Large loans requiring land mortgage always",
+        "No repayment expectation at all",
+        "Collateral-free small loans with joint liability and saving discipline, mainly women-centred"
+      ],
+      "correctIndex": 3,
+      "explanation": "Self-help groups use peer guarantee and instalments suited to incomes, building empowerment versus high-interest informal debt traps from traders and landlords.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Golden Revolution refers to:",
+      "options": [
+        "Rapid horticulture growth",
+        "HYV wheat and rice foodgrains",
+        "Organic certification costs only",
+        "Green Revolution irrigation package"
+      ],
+      "correctIndex": 0,
+      "explanation": "Horticulture diversification contrasts with Green Revolution foodgrains. Livestock, fisheries and processing also diversify income, though organic methods face transition yield loss.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-1-human-geography-nature-and-purpose": [
+    {
+      "question": "Which school argues that the environment offers possibilities and societies choose differently within them?",
+      "options": [
+        "Possibilism",
+        "Environmental determinism",
+        "Pure environmental control",
+        "No human choice at all"
+      ],
+      "correctIndex": 0,
+      "explanation": "Possibilism links with French school thinking and says nature offers options while culture and technology guide selection. Determinism instead claims environment controls human action, so similar climates should produce similar outcomes, which this definition rejects.",
+      "tag": "Board"
+    },
+    {
+      "question": "Terrace farming on slopes and embankments along rivers best illustrate which process?",
+      "options": [
+        "Naturalisation of humans",
+        "Humanisation of nature",
+        "Environmental determinism",
+        "Regional determinism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Humanisation means people modify nature through terraces, drainage, canals and embankments. Naturalisation is the opposite adjustment by people in dress, housing and food. The trap is reversing the pair, although irrigation and ports also count as humanisation, not only destruction.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A systematic study differs from a regional study because it:",
+      "options": [
+        "Examines all elements in one region only",
+        "Ignores maps and field data",
+        "Examines one element across many regions",
+        "Studies only physical landforms"
+      ],
+      "correctIndex": 2,
+      "explanation": "Systematic work follows one theme such as population across regions, while regional work examines all themes within one bounded area. Good answers combine comparison across regions with explanation inside a single region as a whole.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-10-geographical-perspective-on-selected-issues-and-problems": [
+    {
+      "question": "In source-pathway-impact analysis, upstream town sewage affecting downstream farmers shows:",
+      "options": [
+        "Pollution stays at source",
+        "No remedy is needed",
+        "Only noise matters",
+        "Pathway through river to distant receptors"
+      ],
+      "correctIndex": 3,
+      "explanation": "Effluent travels through drains into rivers and then reaches fisheries, irrigation and drinking users downstream. Treatment at source towns along Ganga-Hooghly systems such as Namami Gange interrupts the pathway. Polluting place and affected village may differ geographically.",
+      "tag": "Board"
+    },
+    {
+      "question": "Slums grow mainly where:",
+      "options": [
+        "Migration demand outruns affordable housing",
+        "Formal housing is cheap and plentiful",
+        "Rural jobs are abundant",
+        "Water and sanitation are universal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rural push from drought and land pressure meets urban job pull, but costly formal housing forces settlement on marginal land with weak services. Upgrading water, sanitation and tenure plus rural employment works better than demolition or removal alone as policy.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which remedy correctly matches urban air pollution?",
+      "options": [
+        "More waste burning",
+        "Public transport, cleaner fuels and dust control",
+        "Open dumping near homes",
+        "Higher vehicle emissions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vehicle emissions, construction dust, industry and waste burning build up especially during winter inversions in dense basins. Public transport reduces traffic load, cleaner fuels cut emissions and dust control plus green buffers lower exposure in affected city areas.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-2-world-population-distribution-density-and-growth": [
+    {
+      "question": "A region has 6 million people, total area 20,000 sq km and cultivable area 10,000 sq km. Physiological density is:",
+      "options": [
+        "300 persons per sq km",
+        "60 persons per sq km",
+        "1,200 persons per sq km",
+        "600 persons per sq km"
+      ],
+      "correctIndex": 3,
+      "explanation": "Physiological density divides population by cultivable area: 6,000,000 divided by 10,000 equals 600. The 300 figure is arithmetic density using total area. Examiners test whether students notice pressure on farmable land is double the simple average here.",
+      "tag": "Board"
+    },
+    {
+      "question": "Rapid population growth in demographic transition occurs mainly in stage two because:",
+      "options": [
+        "Deaths fall faster than births",
+        "Births fall before deaths",
+        "Migration stops completely",
+        "Both births and deaths rise"
+      ],
+      "correctIndex": 0,
+      "explanation": "In stage two sanitation, medicine and food supply lower deaths while births remain high, widening natural increase. Stage three later brings falling births. Reversing the order is a common trap, since fertility decline usually follows mortality decline with a lag.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which set is a sparse population zone?",
+      "options": [
+        "Ganga plain and East Asian plains",
+        "Sahara, polar lands and high mountains",
+        "Temperate industrial belts",
+        "Western European lowlands"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hot deserts, cold polar lands, high mountains and dense equatorial forests have sparse populations despite large areas because water, climate or terrain restrict settlement. River valleys and coastal industrial lowlands are favoured dense clusters by contrast in world distribution maps.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-3-human-activities": [
+    {
+      "question": "Nomadic herding is best distinguished from commercial ranching by:",
+      "options": [
+        "Fixed ranching for export markets",
+        "Use of only machinery",
+        "Seasonal movement for pasture and water",
+        "Permanent fenced settlements"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nomadic herders move seasonally with herds for pasture and water, mainly for subsistence in dry belts. Commercial ranching is fixed, managed production for meat, wool or dairy markets. Movement versus fixed infrastructure is the defining contrast examiners expect students to state.",
+      "tag": "Board"
+    },
+    {
+      "question": "A sugar factory locates in the cane district mainly because cane is:",
+      "options": [
+        "Light and non-perishable",
+        "Available only in metros",
+        "Free from transport cost",
+        "Bulky, perishable and weight-losing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sugarcane loses weight and sours after harvest, so processing must stay near cane fields and refined sugar then travels cheaply. This strong raw-material pull contrasts with market-oriented or footloose industries whose inputs are light or knowledge-based.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Quaternary activities deal primarily with:",
+      "options": [
+        "Knowledge, research and information processing",
+        "Farming and mining",
+        "Manufacturing steel",
+        "Top-level political decisions only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Quaternary work creates and processes knowledge through research, software and higher education. Quinary work is the highest decision layer of executives and policymakers. Both use mental skill, but authority over decisions distinguishes quinary from ordinary knowledge work in examinations.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-4-transport-and-communication-world": [
+    {
+      "question": "Which mode is normally cheapest for iron ore in bulk over long distance?",
+      "options": [
+        "Air freight",
+        "Water transport",
+        "Road only",
+        "Pipeline for solid ore"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ships carry very large loads at low energy use per tonne-kilometre, making water cheapest for bulk despite slow speed. Air suits perishables and urgent value, pipelines suit fluids only. Mode must match cargo rather than praising speed in general.",
+      "tag": "Board"
+    },
+    {
+      "question": "The Suez Canal connects:",
+      "options": [
+        "Atlantic with Pacific",
+        "Baltic with North Sea only",
+        "Mediterranean with Red Sea",
+        "Pacific with Indian Ocean"
+      ],
+      "correctIndex": 2,
+      "explanation": "Suez links Mediterranean and Red Sea, shortening Europe to Asia voyages by avoiding Africa. Panama links Atlantic and Pacific across Central America. Swapping the two canal pairs is a standard map trap, while Rhine and St Lawrence are inland waterways.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Pipelines are best suited to:",
+      "options": [
+        "Cut flowers overseas",
+        "Village-to-town passengers",
+        "Coal from mine to mill",
+        "Continuous movement of crude oil and gas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pipelines move liquids and gases continuously with low handling loss on fixed field-to-market routes. Their inflexibility is the trap: they cannot serve flexible door-to-door routes, solid coal, or perishables needing speed. Road collection and air freight suit flowers instead.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-5-international-trade-world": [
+    {
+      "question": "A country exports goods worth 80 units and imports worth 110 units. Its balance of trade is:",
+      "options": [
+        "Deficit of 30",
+        "Surplus of 30",
+        "Exactly balanced",
+        "Determined by tonnage only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Balance compares export and import values, so imports exceeding exports means deficit by 30. Large ore tonnage measures volume, not necessarily high value, because expensive fuel or machinery imports can outweigh cheap bulk exports in monetary terms.",
+      "tag": "Board"
+    },
+    {
+      "question": "A gateway port grows mainly when it has:",
+      "options": [
+        "Only a scenic coast",
+        "Deep water plus productive hinterland links",
+        "No inland transport",
+        "Only passenger traffic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Port success needs harbour plus hinterland plus handling: deep sheltered water joined to rail, road, storage and customs serving farms, mines and factories. Without inland connectivity even a fine harbour remains limited, however favourable its natural coast may appear.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Bulk cargo dominating sea tonnage normally includes:",
+      "options": [
+        "Medicines by air",
+        "Software services",
+        "Oil, ore, coal and grain",
+        "Letters and parcels"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ocean ships move oil, ore, coal and grain at lowest unit cost in huge quantities. Containerised manufactures, perishables and electronics carry higher value per kilogram through ports and airports. Volume rankings by tonnage therefore differ from rankings by trade value.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-6-india-population-distribution-density-and-growth": [
+    {
+      "question": "In the 2011 textbook ranking, the highest-density and lowest-density major states are:",
+      "options": [
+        "Uttar Pradesh and Bihar",
+        "Arunachal Pradesh and Bihar",
+        "Uttar Pradesh and Arunachal Pradesh",
+        "Bihar and Arunachal Pradesh"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bihar on the Ganga plain ranks highest in density, Arunachal Pradesh in the eastern Himalaya lowest, while Uttar Pradesh has largest total population. Examiners deliberately swap density and total population facts, so all three statements must be kept separate.",
+      "tag": "Board"
+    },
+    {
+      "question": "A pyramid with narrowing base and widening top mainly signals:",
+      "options": [
+        "Falling fertility and ageing",
+        "Rising fertility",
+        "Only migration",
+        "Higher child population"
+      ],
+      "correctIndex": 0,
+      "explanation": "A narrowing base means fewer children from falling fertility, a wide middle shows large working-age population, and a widening top indicates ageing. Policy must create jobs and skills now while expanding health and pension support for older people later.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The northern plains are densely populated chiefly because of:",
+      "options": [
+        "Desert climate and steep slopes",
+        "Flat land, fertile alluvium and perennial rivers",
+        "Polar cold and forest cover",
+        "Sparse farmland and poor transport"
+      ],
+      "correctIndex": 1,
+      "explanation": "Flat terrain, perennial rivers, fertile alluvium and irrigation support intensive farming and dense rural-urban settlement in the northern plains and deltas. By contrast, Thar water scarcity, Himalayan slope and cold, and hill forest isolation keep other zones sparse in India.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-7-india-human-activities": [
+    {
+      "question": "Gross cropped area exceeds net sown area when:",
+      "options": [
+        "Land is left fallow",
+        "Forest expands",
+        "Same land is cropped twice in a year",
+        "Rainfall fails"
+      ],
+      "correctIndex": 2,
+      "explanation": "Net sown area is physical cropped area, while gross cropped area counts multiple cropping on the same field in two seasons. Double cropping therefore makes gross area larger. Fallow land is temporarily uncropped to recover fertility and is counted differently.",
+      "tag": "Board"
+    },
+    {
+      "question": "Jute concentration in the West Bengal delta reflects:",
+      "options": [
+        "Black soil and moderate rain",
+        "Cool winter and low humidity",
+        "Shaded hill uplands",
+        "Humid alluvium and water for retting"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jute needs high humidity, alluvial soil and abundant water to rette fibres apart from stems in the Ganga-Brahmaputra delta. Black soil suits Deccan cotton, while shaded western Ghats uplands in Karnataka lead coffee and Assam slopes lead tea.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Falling groundwater in Punjab, Haryana and western Uttar Pradesh is linked mainly to:",
+      "options": [
+        "Water-intensive crops and subsidised pumping",
+        "Excess recharge structures",
+        "Reduced irrigation demand",
+        "Afforestation drives"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intensive paddy and wheat irrigation with cheap pumping extracts more groundwater than monsoon and canal recharge replaces in north-western plains. Responses include less thirsty crops, micro-irrigation, metering and recharge structures, rather than continuing water-intensive cropping unchanged.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-8-india-transport-and-communication": [
+    {
+      "question": "The Golden Quadrilateral connects which four metros?",
+      "options": [
+        "Kandla, Mumbai, Kochi, Chennai",
+        "Delhi, Mumbai, Chennai, Kolkata",
+        "Chennai, Kochi, Goa, Mumbai",
+        "Delhi, Kanpur, Patna, Kolkata"
+      ],
+      "correctIndex": 1,
+      "explanation": "The high-capacity highway network joins Delhi, Mumbai, Chennai and Kolkata metros with north-south and east-west corridors. It is not a quadrilateral of four sea ports. Placing Kandla on Gulf of Kutch is a separate port-location fact tested in map work.",
+      "tag": "Board"
+    },
+    {
+      "question": "The Konkan Railway is notable because it runs:",
+      "options": [
+        "Through Himalayan snowfields",
+        "Across Thar Desert only",
+        "Along west coast through Sahyadri slopes",
+        "On Ganga waterway"
+      ],
+      "correctIndex": 2,
+      "explanation": "Konkan tackles steep Sahyadri terrain, heavy monsoon and river crossings on the west coast, unlike cheap plain railways. Placing it in Himalaya is a common trap. Northern plains rail density instead reflects flat land and heavy agricultural and industrial traffic.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which port lies on the Gulf of Kutch serving northern hinterland?",
+      "options": [
+        "Kochi",
+        "Paradwip",
+        "Tuticorin",
+        "Kandla"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kandla in Gujarat on Gulf of Kutch is a major west-coast gateway for bulk and container traffic. Kochi is Kerala west coast, Paradwip Odisha east coast, and Tuticorin Tamil Nadu east coast. Coast direction must be checked before labelling.",
+      "tag": "Board"
+    }
+  ],
+  "c12-geography-9-india-international-trade": [
+    {
+      "question": "Paradwip port is located on:",
+      "options": [
+        "Odisha east coast",
+        "Gujarat west coast",
+        "Kerala west coast",
+        "Hooghly in West Bengal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Paradwip on Odisha east coast exports iron ore and coal linked to eastern mineral belts. Haldia serves Kolkata-Hooghly system, Kandla Gulf of Kutch, and Kochi Kerala. Examiners trap west-east confusion, so state and coast direction earn map marks.",
+      "tag": "Board"
+    },
+    {
+      "question": "Fresh grapes for export by air and iron ore by sea illustrate the rule:",
+      "options": [
+        "All cargo by sea",
+        "Heavy cheap by sea, light urgent by air",
+        "All cargo by pipeline",
+        "Only land ports for both"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grapes lose freshness quickly and need speed with cold chain, while ore is bulky and low value per tonne suited to cheap shiploads. Airports complement sea ports by speed and value, handling medicines and electronics as well as perishables.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which group correctly lists imports important in India's trade?",
+      "options": [
+        "Software services only",
+        "Only jute and tea",
+        "Crude oil, gold, electronics, coal and machinery",
+        "Only seeds and manure"
+      ],
+      "correctIndex": 2,
+      "explanation": "India imports crude petroleum, gold, electronic goods, coal, fertilisers and machinery, while exporting manufactures, chemicals, textiles and engineering goods. Energy imports drive much merchandise deficit. Boards reward categorical composition and gateways rather than memorised yearly values without a source year.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-1-bricks-beads-and-bones": [
+    {
+      "question": "What is the safest inference from cubical chert weights and 1:2:4 bricks found across Harappan sites?",
+      "options": [
+        "Shared standards for exchange and building across sites",
+        "Proof of a single emperor issuing orders from Mohenjo-daro",
+        "Evidence that every town had an identical temple-palace plan",
+        "Deciphered royal inscriptions naming trade officials"
+      ],
+      "correctIndex": 0,
+      "explanation": "Standard weights and brick ratio show shared conventions. No deciphered text names rulers, and layouts varied by place, so imperial or temple claims are unsafe.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing is correct?",
+      "options": [
+        "Great Bath at Lothal; dockyard at Mohenjo-daro",
+        "Meluhha linked to Harappan region; Dilmun to Bahrain area",
+        "Priest-King as a confirmed Harappan king; script deciphered",
+        "Mother-goddess label as certainty; burials as royal tombs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Great Bath is at Mohenjo-daro, Lothal has the debated dockyard, the stone figure label is modern, and burials lacked obvious royal tombs. Meluhha, Dilmun and Magan are the Mesopotamian trade links.",
+      "tag": "Board"
+    },
+    {
+      "question": "After 1900 BCE Harappan change is best described as:",
+      "options": [
+        "One sudden invasion destroying all cities at once",
+        "Complete abandonment with no continuity in any settlement",
+        "Gradual, uneven decline with eastward shifts and Late Harappan regional cultures",
+        "Only a change in script direction with cities unchanged"
+      ],
+      "correctIndex": 2,
+      "explanation": "Large cities declined unevenly, populations shifted east and south, trade contracted and regional cultures continued. River shifts, drying Ghaggar-Hakra, climate and resource pressure may all have contributed.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-10-colonialism-and-the-countryside": [
+    {
+      "question": "Permanent Settlement (1793) fixed:",
+      "options": [
+        "Peasant rent forever at 1793 levels",
+        "Ryotwari demand directly on each ryot in Bengal",
+        "Mahal joint liability in the North-Western Provinces",
+        "State demand from zamindars as proprietors, while rents could rise"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cornwallis fixed Company demand; sunset law auctions followed default. Zamindars shifted pressure through subinfeudation and cesses, so peasant rent was not fixed.",
+      "tag": "Board"
+    },
+    {
+      "question": "Ryotwari and Mahalwari are correctly matched with:",
+      "options": [
+        "Munro ryotwari in Madras/Bombay with individual ryots; Mackenzie mahalwari with village mahals",
+        "Cornwallis ryotwari in Bengal; Munro mahalwari in Punjab",
+        "Both settled only with zamindars as proprietors",
+        "Both abolished surveys and written records"
+      ],
+      "correctIndex": 0,
+      "explanation": "Direct ryotwari settlement still empowered village officials and moneylenders. Surveys rewrote custom in all systems, making villages legible for tax collection.",
+      "tag": "Board"
+    },
+    {
+      "question": "Deccan Riots of 1875 targeted:",
+      "options": [
+        "Zamindar sunset auctions in Bengal",
+        "Moneylenders' bonds and grain stores in Poona and Ahmednagar",
+        "Indigo planter factories in Bihar only",
+        "Fifth Report collectors in Parliament"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ryotwari demand, commercial crops and cotton price fall after 1865 fed sahukar debt. Attacking bonds led to inquiry and the 1879 Relief Act.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-11-rebels-and-the-raj": [
+    {
+      "question": "Doctrine of Lapse annexations included:",
+      "options": [
+        "Only Barrackpore sepoy lines",
+        "Rangoon exile of Bahadur Shah in 1857",
+        "Satara, Jhansi and Nagpur; Awadh annexed in 1856 for misgovernance",
+        "Punjab loyal recruitment zones"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dalhousie annexed states without recognised heirs, while Awadh fell in 1856. Cartridge fears were a trigger symbol atop annexation, land and service grievances.",
+      "tag": "Board"
+    },
+    {
+      "question": "10 May 1857 Meerut sepoys marched to Delhi and proclaimed:",
+      "options": [
+        "Nana Saheb emperor",
+        "Queen Victoria as ruler of India",
+        "Rani Lakshmibai as empress of Jhansi",
+        "Bahadur Shah Zafar as symbolic emperor"
+      ],
+      "correctIndex": 3,
+      "explanation": "Delhi became the rebel seat until its September recapture. Effective leadership varied: Nana Saheb at Kanpur, Hazrat Mahal at Lucknow, Lakshmibai at Jhansi-Kalpi.",
+      "tag": "Board"
+    },
+    {
+      "question": "Government of India Act 1858 and Queen's Proclamation signalled:",
+      "options": [
+        "Crown takeover, respect for princes and non-interference in religion",
+        "Continuation of annexation by lapse",
+        "Company rule continuing unchanged",
+        "Immediate Indian self-government in provinces"
+      ],
+      "correctIndex": 0,
+      "explanation": "After suppression through 1858, Crown rule replaced the Company. Policy turned conservative toward princely alliances even as racial and economic hierarchy continued.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-12-colonial-cities": [
+    {
+      "question": "White Town and Black Town labels in Madras/Calcutta indicate:",
+      "options": [
+        "Equal municipal investment across races",
+        "Intended racial segregation with privileged European quarters near forts",
+        "Absence of Indian merchants in colonial cities",
+        "Complete social separation with no daily crossing of zones"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maps prove differential planning and services. Servants, traders and workers still crossed daily, and Black Town was a colonial label, not a single ethnicity.",
+      "tag": "Board"
+    },
+    {
+      "question": "Bombay plague of 1896 is remembered because municipal measures included:",
+      "options": [
+        "Free voluntary vaccination only with no protest",
+        "Demolition of Fort William in Calcutta",
+        "Segregation camps and house searches seen as coercive racial policing",
+        "Transfer of capital to Delhi in that year"
+      ],
+      "correctIndex": 2,
+      "explanation": "Alongside water, drainage and railways from 1853, plague control violated caste, gender and home privacy. Intrusive searches shaped public-health politics in mill cities.",
+      "tag": "Board"
+    },
+    {
+      "question": "Correct chronology is:",
+      "options": [
+        "Capital shifted 1927; railway 1896; plague 1853",
+        "Fort William after New Delhi; railway before forts existed",
+        "Shahjahanabad cleared in 1911 for Lutyens plan",
+        "New Delhi inaugurated 1927; capital shifted 1911; Bombay-Thane railway 1853"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fort William anchored presidency Calcutta, the 1853 railway linked Bombay port to cotton tracts, Delhi was cleared after 1857, and New Delhi followed the 1911 transfer.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-13-mahatma-gandhi-and-the-nationalist-movement": [
+    {
+      "question": "Champaran (1917) concerned:",
+      "options": [
+        "Tinkathia forced indigo cultivation in Bihar",
+        "Salt monopoly at Dandi",
+        "Khilafat grievance and Rowlatt Act nationwide",
+        "Separate electorates at Poona"
+      ],
+      "correctIndex": 0,
+      "explanation": "Champaran was an early Indian satyagraha before Non-Cooperation. Kheda revenue and Ahmedabad wages in 1918 similarly grounded swaraj in land, tax and livelihood rights.",
+      "tag": "Board"
+    },
+    {
+      "question": "Non-Cooperation was withdrawn in February 1922 because:",
+      "options": [
+        "Gandhi was first arrested in 1920",
+        "Chauri Chaura killing of 22 policemen violated non-violence",
+        "Congress ministries resigned over war policy",
+        "Salt law was repealed at Dandi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gandhi prioritised discipline over momentum after Chauri Chaura on 5 February 1922. Rowlatt protests, Jallianwala Bagh and Khilafat issues had converged in the 1920 Nagpur programme.",
+      "tag": "Board"
+    },
+    {
+      "question": "Poona Pact (1932) provided:",
+      "options": [
+        "Separate electorates for Depressed Classes",
+        "Purna Swaraj declaration at Lahore",
+        "Reserved seats within joint electorates",
+        "Immediate Quit India launch"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reserved seats in joint electorates settled the Gandhi-Ambedkar dispute without separate electorates. Lahore demanded complete independence in 1929; Quit India followed Cripps failure in 1942.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-14-independence-and-partition": [
+    {
+      "question": "Cabinet Mission Plan failed mainly over:",
+      "options": [
+        "Date of midnight independence ceremony",
+        "Radcliffe boundary awards in Punjab",
+        "INA trials at Red Fort alone",
+        "Compulsory grouping of provinces and parity safeguards between Congress and League"
+      ],
+      "correctIndex": 3,
+      "explanation": "The federated Union with grouped provinces collapsed on grouping and parity distrust after 1945-46 elections. Direct Action Day violence in August 1946 hardened deadlock.",
+      "tag": "Board"
+    },
+    {
+      "question": "Radcliffe awards published 16-17 August 1947:",
+      "options": [
+        "Divided Punjab and Bengal, splitting canals, villages and markets",
+        "United Punjab and Bengal canals under one province",
+        "Granted dominion status without partition",
+        "Fixed death toll at exactly one million officially"
+      ],
+      "correctIndex": 0,
+      "explanation": "Awards arrived close to independence amid migration of ten to fifteen million. Death estimates vary widely and need careful handling, unlike precise map lines.",
+      "tag": "Board"
+    },
+    {
+      "question": "Tryst with Destiny speech trap is:",
+      "options": [
+        "Delivered at noon on 15 August as celebration only",
+        "At midnight 14-15 August welcoming freedom while warning of unfinished tasks",
+        "By Gandhi on 30 January 1948",
+        "Lahore Resolution text using the word Pakistan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nehru addressed the Constituent Assembly at midnight. Gandhi was assassinated on 30 January 1948 after peace fasts, and the 1940 Lahore Resolution avoided the word Pakistan.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-2-kings-farmers-and-towns": [
+    {
+      "question": "Which factor did NOT directly explain Magadha's rise?",
+      "options": [
+        "Fertile land and river trade control",
+        "Timber, elephants and iron near Rajgir and Patna",
+        "Fortifications, armies and officials extracting grain and cash",
+        "Abolition of all village assemblies in the sixth century BCE"
+      ],
+      "correctIndex": 3,
+      "explanation": "Resources plus armies and fortifications explain Magadha. Village bodies and local groups persisted and negotiated with states, so abolishing assemblies is incorrect.",
+      "tag": "Board"
+    },
+    {
+      "question": "Ashokan edicts in Prakrit, Brahmi, Kharosthi, Greek and Aramaic primarily show:",
+      "options": [
+        "A public moral message of dhamma and welfare across the empire",
+        "Private court poetry never meant for subjects",
+        "Only punishment rates from the Arthashastra verbatim",
+        "Proof that Ashoka ruled only from Pataliputra district"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inscribed edicts addressed subjects in accessible languages and stressed respect, toleration, wells and shade trees. The Arthashastra is a separate layered prescriptive text, not the edicts themselves.",
+      "tag": "Board"
+    },
+    {
+      "question": "The Arthashastra attributed to Kautilya is best used as:",
+      "options": [
+        "A day-by-day Mauryan administrative archive",
+        "Prescriptive, layered statecraft literature on officials, taxes and penalties",
+        "Census data for Mauryan villages",
+        "Ashoka's inscribed orders to provincial viceroys"
+      ],
+      "correctIndex": 1,
+      "explanation": "It describes how a state should function and was layered over time. Treating it as a simple administrative report or archive misreads its genre.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-3-kinship-caste-and-class": [
+    {
+      "question": "Varna and jati differ because:",
+      "options": [
+        "Varna has hundreds of local groups; jati has four ranks",
+        "Both words mean gotra exogamy",
+        "Varna is a fourfold ideal; jati numbered in hundreds by occupation and region",
+        "Jati was invented only in the Purusha Sukta"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Purusha Sukta in Rigveda Book 10 presents four varnas as an ideal. Lived jatis linked to region, occupation, ancestry and custom numbered in hundreds.",
+      "tag": "Board"
+    },
+    {
+      "question": "Draupadi's question in court is valuable evidence for:",
+      "options": [
+        "A verbatim transcript of one historical trial date",
+        "Proof Vyasa wrote the whole epic in one year",
+        "Archaeological proof that Hastinapura identification needs no testing",
+        "Contemporary anxieties on dharma, gambling kingship and women's property"
+      ],
+      "correctIndex": 3,
+      "explanation": "The layered Mahabharata, critically edited at Pune, lets later audiences question patriarchal authority. It is not an eyewitness chronicle of a single war or court.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement about gotra and stridhana is correct?",
+      "options": [
+        "Gotra exogamy barred same-gotra marriage; stridhana was a woman's special property",
+        "Gotra required marrying within the same rishi lineage",
+        "Stridhana was land tax paid by Shudras only",
+        "Women could hold no property in any text or inscription"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gotra traced descent from a claimed rishi ancestor and required exogamy, though exceptions existed. Stridhana gifts at marriage or from kin could be held by women, as Sanchi donors show.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-4-thinkers-beliefs-and-buildings": [
+    {
+      "question": "Gargi debating Yajnavalkya in Janaka's court illustrates:",
+      "options": [
+        "A single-authored Upanishadic textbook",
+        "Upanishadic inquiry into atman and brahman beyond sacrifice alone",
+        "Gupta stone temple ritual at Deogarh",
+        "Ashokan pillar edicts in Greek"
+      ],
+      "correctIndex": 1,
+      "explanation": "Early Upanishads are diverse dialogues questioning ritual and self amid urbanisation. They are not one book by one author, and temples and edicts came later.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing matches the chapter table?",
+      "options": [
+        "Buddha: 24th Tirthankara; Mahavira: first sermon at Sarnath",
+        "Chaitya as residence; vihara as prayer hall with stupa",
+        "Buddhism goal nirvana; Jainism liberation of jiva from karma",
+        "Ajanta paintings as Mauryan pillar inscriptions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mahavira is the 24th Tirthankara, the Buddha preached first at Sarnath, and chaitya is the prayer hall while vihara is residence. Ajanta painting is much later rock-cut art.",
+      "tag": "Board"
+    },
+    {
+      "question": "Sanchi donative inscriptions by nuns and ivory workers from Vidisha show that stupas were built by:",
+      "options": [
+        "Ashoka alone with royal funds only",
+        "Foreign sculptors in human Buddha form from the start",
+        "Temple priests through land revenue only",
+        "Collective small donations by monks, nuns, merchants and artisans"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gateways and railings carry Jatakas and symbols funded by many named donors. Early art used wheel, tree and footprints rather than later human-form Buddha images.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-5-through-the-eyes-of-travellers": [
+    {
+      "question": "Al-Biruni is correctly described as:",
+      "options": [
+        "A scholar who learned Sanskrit and compared Greek and Indian ideas in Kitab-ul-Hind c.1030",
+        "A merchant diarist recording prices only",
+        "A French physician writing letters on Aurangzeb's succession",
+        "Qazi under Muhammad bin Tughlaq who dictated Rihla"
+      ],
+      "correctIndex": 0,
+      "explanation": "Al-Biruni grappled with translating dharma, varna and moksha and separated observation from reported belief. The other descriptions fit Bernier and Ibn Battuta.",
+      "tag": "Board"
+    },
+    {
+      "question": "Bernier's claim that the Mughal emperor owned all land must be qualified because:",
+      "options": [
+        "Mughal crown claimed no revenue at all",
+        "Zamindars, peasants, temples and merchants held layered rights despite heavy crown demand",
+        "Bernier never visited India",
+        "Land was owned only by European companies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bernier captured heavy extraction but overstated total royal ownership to contrast India with Europe. Rights were layered and negotiated, recorded in sanads and documents.",
+      "tag": "Board"
+    },
+    {
+      "question": "Before using Ibn Battuta, historians check location and date because Rihla:",
+      "options": [
+        "Was printed in Paris in 1650 as letters",
+        "Is a Sanskrit critical edition from Pune",
+        "Mixes eyewitnessing, hearsay and later dictation from memory",
+        "Contains only archaeology with no court narrative"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dictated years later, the Rihla blends observation and report shaped by Islamic norms and service under Muhammad bin Tughlaq. Independent corroboration is required.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-6-bhakti-sufi-traditions": [
+    {
+      "question": "Andal and Karaikkal Ammaiyar are correctly identified as:",
+      "options": [
+        "Chishti saints of Ajmer and Delhi",
+        "Lingayat court ministers at Kalyana",
+        "Authors of the Adi Granth in 1604",
+        "Woman saints: Andal an Alvar linked to Tiruppavai, Karaikkal a Nayanar poet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tamil Alvar and Nayanar women composed enduring hymns centuries before northern vernacular movements. Basavanna was the Lingayat minister and Guru Arjan compiled the Adi Granth.",
+      "tag": "Board"
+    },
+    {
+      "question": "Basavanna's vachanas in Kannada challenged:",
+      "options": [
+        "Brahmin ritual authority, caste and temple pilgrimage through devotion to Shiva as linga",
+        "Chishti sama music in Delhi khanqahs",
+        "Mughal zabt measurement of land",
+        "Portuguese trade at Vijayanagara"
+      ],
+      "correctIndex": 0,
+      "explanation": "Twelfth-century Lingayat teachers including Akka Mahadevi used occupational metaphors and kaya-kailasa ideas linking work to worship, though later institutions formed hierarchies.",
+      "tag": "Board"
+    },
+    {
+      "question": "Kabir differs from Guru Nanak chiefly because:",
+      "options": [
+        "Kabir was a Tamil Alvar saint",
+        "Nanak founded a continuing community and Guru lineage, while Kabir remained a poet-saint",
+        "Both were Chishti pirs at Multan",
+        "Kabir compiled the Adi Granth in 1604"
+      ],
+      "correctIndex": 1,
+      "explanation": "Both criticised ritualism in vernacular idiom around the formless God. Nanak built an institutional community at Kartarpur; Kabir's verses were carried by followers into later collections.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-7-an-imperial-vision": [
+    {
+      "question": "Vijayanagara's fortifications and waterworks show the capital was:",
+      "options": [
+        "A single palace grid with no markets",
+        "Built only after Talikota in 1565 at Hampi",
+        "Composed of royal, sacred, bazaar and water zones adapted to hills and boulders",
+        "A Portuguese factory port on the Malabar coast"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiple walls linked reservoirs, market streets and Virupaksha and Vitthala temples. Tanks and channels made water part of imperial infrastructure, not palace display alone.",
+      "tag": "Board"
+    },
+    {
+      "question": "Krishnadevaraya's Amuktamalyada combines:",
+      "options": [
+        "Mughal mansab regulations in Persian",
+        "A Portuguese account of bazaar prices",
+        "Nayaka temple inscriptions in Tamil only",
+        "Advice on kingship with devotion to Vishnu in Telugu court poetry"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ruling 1509-1529, Krishnadevaraya campaigned against Gajapatis and Deccan Sultanates while presenting himself as protector of dharma and literary patron at Mahanavami festivals.",
+      "tag": "Board"
+    },
+    {
+      "question": "After Talikota (1565), correct statement is:",
+      "options": [
+        "Aravidu successors and nayakas continued regional rule despite loss of capital primacy",
+        "Every Vijayanagara successor state vanished instantly",
+        "Krishnadevaraya began ruling from Penukonda",
+        "Hampi ceased to preserve streets and water systems"
+      ],
+      "correctIndex": 0,
+      "explanation": "Talikota destroyed the capital's primacy, not all successor authority. Aravidu kings and nayakas continued in the south while Hampi remains a UNESCO landscape.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-8-peasants-zamindars-and-the-state": [
+    {
+      "question": "In zabt, jama and hasil respectively mean:",
+      "options": [
+        "Cash crop; village headman; measuring rod",
+        "Assessed demand on paper; revenue actually collected",
+        "Temporary jagir; permanent milkiyat; fort retainer",
+        "Resident ryot; outsider ryot; panchayat fine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Todar Mal's system measured land with jarib and averaged rates, producing jama demand. Drought, flight and negotiation reduced hasil, revealing bargaining rather than automatic extraction.",
+      "tag": "Board"
+    },
+    {
+      "question": "Khudkashta and pahi-kashta ryots differed in that:",
+      "options": [
+        "Khudkashta were outsiders; pahi-kashta held village rights",
+        "Both were zamindars with milkiyat forts",
+        "Khudkashta were resident cultivators; pahi-kashta were outsiders cultivating on terms",
+        "Both paid only in labour, never cash"
+      ],
+      "correctIndex": 2,
+      "explanation": "Resident status affected rights in village revenue apportionment through muqaddam and panchayat. Cash demand pushed superior crops jins-i-kamil such as cotton, indigo and sugarcane.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why did the empire retain armed zamindars?",
+      "options": [
+        "Akbar abolished all intermediaries in core provinces",
+        "Zamindars owned all village land with no ryot rights",
+        "Jagirs were permanent proprietary estates unlike milkiyat",
+        "They supplied local knowledge, troops and collection machinery under sanads exchanged for revenue"
+      ],
+      "correctIndex": 3,
+      "explanation": "Layered sovereignty relied on zamindar milkiyat, forts and retainers. Jagirs were temporary revenue assignments, distinct from hereditary superior rights.",
+      "tag": "Board"
+    }
+  ],
+  "c12-history-9-kings-and-chronicles": [
+    {
+      "question": "Abul Fazl's Akbarnama (c.1602) presents Akbar through:",
+      "options": [
+        "Farr-i izidi and sulh-i kul as divinely illumined, tolerant sovereign",
+        "Secret criticism of court heterodoxy like Badayuni",
+        "Only revenue tables with no ideology",
+        "Succession war narrative of 1657-59"
+      ],
+      "correctIndex": 0,
+      "explanation": "The official panegyric legitimises dynasty and defends jizya abolition in 1564 and mahzar of 1579. Badayuni, the dissenter, must be read beside it.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which painting sequence is correct?",
+      "options": [
+        "Shah Jahan Hamzanama; Jahangir Ain-i-Akbari; Akbar Mansur birds only",
+        "Jahangir naturalism under Mansur; Akbar Hamzanama large folios in 1560s-1570s; Shah Jahan formal enthronement images",
+        "All ateliers at Lahore only under Aurangzeb",
+        "Miniatures unrelated to court ideology"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ateliers at Fatehpur Sikri, Agra and Lahore shifted from Akbar narrative manuscripts to Jahangir portraits and natural history, then Shah Jahan formal jewel-like balance.",
+      "tag": "Board"
+    },
+    {
+      "question": "Mughal succession worked by:",
+      "options": [
+        "Automatic primogeniture to eldest son",
+        "Election by mansabdars at Agra",
+        "Contest among princes with nobles and armies, as in 1657-59",
+        "Appointment by the kitabkhana"
+      ],
+      "correctIndex": 2,
+      "explanation": "No fixed primogeniture existed. After Shah Jahan's illness princes competed and Aurangzeb won in 1657-59, showing contest was structural.",
+      "tag": "Board"
     }
   ],
   "c12-mathematics-1-relations-and-functions-class-12": [
@@ -5849,6 +8205,576 @@
       "correctIndex": 0,
       "explanation": "TIR requires travel from optically denser ($n_1$) to rarer ($n_2$), with $\\sin\\theta_c=\\frac{n_2}{n_1}$. The incident angle must exceed $\\theta_c$ for TIR to occur.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-politicalscience-1-the-cold-war-era": [
+    {
+      "question": "The correct sequence of rival alliances is:",
+      "options": [
+        "Warsaw Pact 1949, NATO 1955",
+        "Both formed in 1961",
+        "NATO 1949, Warsaw Pact 1955",
+        "NATO after Cold War"
+      ],
+      "correctIndex": 2,
+      "explanation": "NATO was formed by Washington Treaty in 1949 to defend Western Europe. Warsaw Pact followed in 1955 after West Germany joined NATO. Reversing 49 and 55 is the standard trap in assertion-reason and matching questions on bipolar Europe.",
+      "tag": "Board"
+    },
+    {
+      "question": "NAM was formally founded at:",
+      "options": [
+        "Bandung 1955",
+        "Yalta 1945",
+        "Geneva 1968",
+        "Belgrade 1961"
+      ],
+      "correctIndex": 3,
+      "explanation": "Belgrade in 1961 launched NAM under Tito, Nehru, Nasser, Sukarno and Nkrumah, refusing either military bloc. Bandung in 1955 was an Afro-Asian conference stressing coexistence and anti-colonialism. Confusing the two conferences is a high-frequency examination trap.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The Cuban Missile Crisis of October 1962 ended with:",
+      "options": [
+        "Missiles withdrawn from Cuba with secret Turkey assurance",
+        "Direct US-Soviet war",
+        "Soviet missiles staying permanently",
+        "Cuba joining NATO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kennedy imposed naval quarantine against Soviet missiles near Florida. Settlement withdrew missiles from Cuba alongside private assurance about US Jupiter missiles in Turkey. No direct superpower war occurred, although the episode was closest approach to nuclear conflict during Cold War rivalry.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-10-politics-and-the-economy": [
+    {
+      "question": "The Second Five Year Plan heavy-industry strategy is associated with:",
+      "options": [
+        "Green Revolution HYV",
+        "Mahalanobis model",
+        "1991 delicensing",
+        "Garibi Hatao"
+      ],
+      "correctIndex": 1,
+      "explanation": "P. C. Mahalanobis shaped Second Plan emphasis on capital goods and heavy industry in a mixed economy. First Plan prioritised agriculture and refugees. Green Revolution came mid-1960s, Garibi Hatao 1971, and delicensing only after 1991 payments crisis under Rao-Manmohan.",
+      "tag": "Board"
+    },
+    {
+      "question": "Green Revolution gains were concentrated mainly in:",
+      "options": [
+        "Bihar and eastern rainfed areas",
+        "Desert tracts only",
+        "Punjab, Haryana and western UP irrigated belts",
+        "Hill tribal areas"
+      ],
+      "correctIndex": 2,
+      "explanation": "High-yielding seeds with fertilisers and tubewells from 1966-67 raised wheat and rice where irrigation, credit and procurement existed. National food security improved after PL-480 dependence, but regional inequality widened because water-poor areas benefited much less from the package.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Bank nationalisation occurred in:",
+      "options": [
+        "1951 under Nehru",
+        "1991 under Rao",
+        "1957 under Kamaraj",
+        "1969 under Indira Gandhi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Fourteen major banks were nationalised in July 1969 during Indira conflict with Syndicate bosses and privy purse abolition politics. Planning Commission creation in 1950 and First Plan in 1951 belonged to Nehru era. Dating nationalisation correctly separates planning from later populist turn.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-11-party-system-in-india": [
+    {
+      "question": "Anti-defection law was introduced by the:",
+      "options": [
+        "52nd Amendment 1985 Tenth Schedule",
+        "44th Amendment 1978",
+        "73rd Amendment 1992",
+        "42nd Amendment 1976"
+      ],
+      "correctIndex": 0,
+      "explanation": "The 1985 amendment disqualifies legislators voluntarily leaving parties or defying whips, with speakers deciding and limited judicial review. It stabilised governments after Aaya Ram Gaya Ram switching but strengthened leaders over legislators and constrained conscience and dissent in legislatures.",
+      "tag": "Board"
+    },
+    {
+      "question": "Aaya Ram Gaya Ram refers to Haryana MLA:",
+      "options": [
+        "Devi Lal",
+        "Gaya Lal in 1967",
+        "Bansi Lal",
+        "Chaudhary Charan Singh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gaya Lal switched thrice in 1967, symbolising opportunistic floor-crossing that betrayed mandates and toppled governments. The abuse led eventually to Tenth Schedule provisions in 1985. Examiners test person, state and year together against later coalition defection procedures and speaker decisions.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Recognised party status in India is granted by:",
+      "options": [
+        "Parliament",
+        "Supreme Court",
+        "Election Commission under Symbols Order",
+        "President"
+      ],
+      "correctIndex": 2,
+      "explanation": "Election Commission recognises national and state parties using vote and seat criteria and allots symbols. National status needs multi-state performance, while state parties can still decide central majorities as coalition kingmakers after 1989 in hung parliaments.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-12-congress-and-after-nehru": [
+    {
+      "question": "Tashkent Agreement January 1966 was mediated by:",
+      "options": [
+        "United States",
+        "United Kingdom",
+        "United Nations",
+        "Soviet Union"
+      ],
+      "correctIndex": 3,
+      "explanation": "Shastri and Ayub Khan signed restoration after 1965 war in Soviet Tashkent, mediated by USSR. Shastri died there next day creating succession crisis. Substituting USA is a standard trap, distinct from later Shimla Agreement after Bangladesh war in 1971.",
+      "tag": "Board"
+    },
+    {
+      "question": "Congress split in 1969 produced:",
+      "options": [
+        "Congress (R) under Indira and Congress (O) organisation",
+        "Congress (I) and Congress (S)",
+        "Janata Party immediately",
+        "BJP and Congress"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bank nationalisation, privy purses and support for V. V. Giri against official nominee triggered expulsion and rival Congress (R) versus (O). Indira direct populist appeal then won 1971 Garibi Hatao landslide and Bangladesh war victory consolidated her personal mandate.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Syndicate bosses initially backed Indira Gandhi in 1966 expecting:",
+      "options": [
+        "She would dissolve Congress",
+        "She would follow their counsel",
+        "War with Pakistan",
+        "Bank privatisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kamaraj and fellow bosses including Nijalingappa, Patil, Ghosh and Reddy supported her after Shastri death hoping for influence, with Morarji Desai rival becoming deputy premier. Policy and presidential defiance by 1969 broke control expectations into open organisational split.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-13-democratic-upsurge": [
+    {
+      "question": "Emergency was proclaimed on 25 June 1975 following:",
+      "options": [
+        "1962 war defeat",
+        "Mandal implementation",
+        "Allahabad judgment against Indira election and JP unrest",
+        "Babri demolition"
+      ],
+      "correctIndex": 2,
+      "explanation": "Inflation, railway strike, JP total revolution and June 1975 High Court verdict formed context for proclamation on presidential advice. Liberties were suspended until 1977. Mandal came in 1990 and Babri demolition in 1992, belonging to later democratic upsurge phases.",
+      "tag": "Board"
+    },
+    {
+      "question": "Janata prime minister in 1977 was:",
+      "options": [
+        "Jayaprakash Narayan",
+        "Charan Singh initially",
+        "Indira Gandhi",
+        "Morarji Desai"
+      ],
+      "correctIndex": 3,
+      "explanation": "JP led movement but Desai became prime minister of victorious Janata Party in March 1977. Coalition lifted censorship and appointed Shah Commission, then split by 1979 over Desai-Charan rivalry and dual membership. Indira returned to power only in 1980 elections.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Mandal Commission was appointed in 1979, while 27 percent OBC reservation was implemented in:",
+      "options": [
+        "1990",
+        "1979",
+        "1984",
+        "1992"
+      ],
+      "correctIndex": 0,
+      "explanation": "B. P. Mandal commission recommended reservation, and V. P. Singh implemented it in August 1990 amid protests reshaping northern party competition. Keeping appointment and implementation eleven years apart is essential. BSP founding came in 1984 and local-body amendments in 1992 separately.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-14-regional-aspirations": [
+    {
+      "question": "Assam Accord cutoff year for detecting migrants was:",
+      "options": [
+        "1947",
+        "1971",
+        "1960",
+        "1985"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assam Movement from 1979 led by AASU produced August 1985 accord setting 1971 cutoff, regularising earlier arrivals and promising safeguards. AGP formed government but implementation through registers and courts remained disputed. Confusing cutoff with Partition or accord signing year loses marks.",
+      "tag": "Board"
+    },
+    {
+      "question": "Operation Blue Star took place in:",
+      "options": [
+        "August 1985 Assam",
+        "July 1985 Mizoram",
+        "June 1984 Golden Temple complex",
+        "1987 Kashmir election"
+      ],
+      "correctIndex": 2,
+      "explanation": "Army cleared Bhindranwale occupation damaging Akal Takht in June 1984 after autonomy militancy grew. Rajiv-Longowal Accord followed in July 1985. Assam Accord came August 1985 and Mizo Accord in 1986, completely separate settlements with different regional contexts and outcomes.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Anandpur Sahib Resolution 1973 officially demanded:",
+      "options": [
+        "Immediate secession",
+        "Portuguese rule",
+        "Separate citizenship cutoff",
+        "Greater autonomy within Indian union"
+      ],
+      "correctIndex": 3,
+      "explanation": "Akali text focused on Chandigarh, river waters and fiscal autonomy within India. Khalistan separatism developed later separately under militancy. Examiners test chronology because treating 1973 resolution as secessionist declaration misreads both stated demand and escalation toward 1984 conflict.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-15-recent-developments-in-indian-politics": [
+    {
+      "question": "Pokhran-II weapons tests in May 1998 were conducted under:",
+      "options": [
+        "Atal Bihari Vajpayee NDA",
+        "Indira Gandhi",
+        "Manmohan Singh UPA",
+        "P. V. Narasimha Rao"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vajpayee government tested shortly after taking power in 1998, followed by Kargil in 1999. Pokhran-I belonged to Indira in 1974. Rao era instead began 1991 reforms, while Manmohan later pursued nuclear deal waiver in 2008 amid Left withdrawal and trust vote.",
+      "tag": "Board"
+    },
+    {
+      "question": "In 2014 Lok Sabha results, BJP won 282 seats and Congress won:",
+      "options": [
+        "282 seats",
+        "44 seats",
+        "166 seats",
+        "99 seats"
+      ],
+      "correctIndex": 1,
+      "explanation": "BJP achieved first single-party majority since 1984 under Narendra Modi, while Congress collapsed to 44, its lowest tally then. Regional parties retained state strongholds. The figures mark systemic break from quarter-century coalition-only centres after 1989 despite continuing federal bargaining.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Mumbai 26/11 attacks occurred in:",
+      "options": [
+        "1999 Kargil year",
+        "2011 Lokpal year",
+        "2008 killing 166 people",
+        "2014 election year"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lashkar-e-Taiba attackers came by sea in November 2008, killing 166 over three days, suspending composite dialogue with Pakistan. Kargil was 1999, Anna movement 2011 with Act in 2013, and BJP majority arrived in 2014 election separately.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-2-the-end-of-bipolarity": [
+    {
+      "question": "Glasnost means:",
+      "options": [
+        "Restructuring economy only",
+        "Openness in discussion and media",
+        "Military expansion",
+        "Price freedom in 1992"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gorbachev paired glasnost openness with perestroika restructuring from 1985 to revive socialism. Freer press exposed failures and elections empowered republican sovereignty demands. Shock therapy price freedom belonged to Yeltsin Russia in 1992, not to Gorbachev original reform vocabulary or intent.",
+      "tag": "Board"
+    },
+    {
+      "question": "The correct sequence is:",
+      "options": [
+        "USSR ends 1989, Wall falls 1990, Germany reunifies 1991",
+        "Germany reunifies 1989, Wall 1991",
+        "Berlin Wall falls 1989, Germany reunifies 1990, USSR ends 1991",
+        "All three in 1985"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wall fell 9 November 1989, German reunification completed 3 October 1990, and USSR disintegrated in December 1991 into fifteen republics. Keeping 89, 90 and 91 separate prevents the commonest chronology error in end-of-bipolarity questions and source passages.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Shock therapy in Russia involved:",
+      "options": [
+        "Gradual five-year planning",
+        "Restoring Warsaw Pact",
+        "Banning elections",
+        "Rapid price freedom, privatisation and subsidy cuts"
+      ],
+      "correctIndex": 3,
+      "explanation": "From 1992 Yeltsin rapidly freed prices, privatised state firms and opened trade, causing output collapse, hyperinflation and cheap asset acquisition by a few. It was a Russian market transition, unlike Gorbachev perestroika which sought restructured socialism within the union.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-3-us-hegemony-in-world-politics": [
+    {
+      "question": "Soft power works primarily through:",
+      "options": [
+        "Attraction of culture, universities and model",
+        "Military occupation",
+        "Economic sanctions",
+        "Naval blockade"
+      ],
+      "correctIndex": 0,
+      "explanation": "Joseph Nye popularised soft power as attraction through values, technology, popular culture and successful political-economic example that others voluntarily emulate. Hard power coerces by force or sanctions. Structural power shapes rules through institutions such as IMF, World Bank and WTO.",
+      "tag": "Board"
+    },
+    {
+      "question": "The difference between Gulf War 1991 and Iraq War 2003 is that the latter:",
+      "options": [
+        "Had UN Security Council mandate",
+        "Lacked second explicit UN resolution",
+        "Occurred in 1991",
+        "Found WMD stockpiles"
+      ],
+      "correctIndex": 1,
+      "explanation": "1991 coalition expelled Iraq from Kuwait under UN mandate. In 2003 Washington invaded without a second explicit resolution claiming WMD that were not found, damaging legitimacy despite battlefield victory. Chronology and authorisation together explain contrasting assessments of American hegemony.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which is NOT listed among three constraints on US power?",
+      "options": [
+        "International institutions",
+        "Need for allied cooperation",
+        "Permanent world government",
+        "Domestic Congress and public opinion"
+      ],
+      "correctIndex": 2,
+      "explanation": "NCERT analysis lists institutional architecture, mutual interests with allies and states, and US domestic politics through Congress, courts and voters. No world government commands Washington. Even a hegemon faces vetoes, partners who obstruct and elections that limit presidents.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-4-alternative-centres-of-power": [
+    {
+      "question": "ASEAN headquarters is in Jakarta, although it was founded in:",
+      "options": [
+        "Jakarta 1967",
+        "Shanghai 2001",
+        "Rome 1957",
+        "Bangkok 1967"
+      ],
+      "correctIndex": 3,
+      "explanation": "Founders Indonesia, Malaysia, Philippines, Singapore and Thailand met in Bangkok in 1967, with headquarters later in Jakarta. Shanghai 2001 is SCO and Rome 1957 created European Economic Community. Swapping founding city and headquarters is a deliberate matching trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "The euro was introduced for electronic transactions in 1999 and as notes and coins in:",
+      "options": [
+        "2002",
+        "1992",
+        "1997",
+        "2005"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maastricht in 1992 planned monetary union, euro transactions began in 1999, and cash arrived in 2002. The 2005 referendums in France and Netherlands instead rejected a proposed constitution, showing members retained sovereignty despite supranational trade, law and currency rules.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "China joined the WTO in:",
+      "options": [
+        "1978",
+        "2001",
+        "1992",
+        "1967"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reforms under Deng Xiaoping began in 1978 with special economic zones and foreign investment. WTO entry came only in 2001 after sustained export growth funded infrastructure and military modernisation. Japan earlier combined technology growth with American alliance and constitutional military limits.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-5-contemporary-south-asia": [
+    {
+      "question": "SAARC was founded at Dhaka in 1985. Its secretariat is at:",
+      "options": [
+        "Islamabad",
+        "Dhaka",
+        "Kathmandu",
+        "Colombo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dhaka decided founding while Kathmandu houses the secretariat, a pair examiners swap deliberately. SAFTA was signed at Islamabad in 2004, distinct from both founding and secretariat locations. Remembering the city pair prevents errors in region and organisation matching questions.",
+      "tag": "Board"
+    },
+    {
+      "question": "The Indus Waters Treaty of 1960 is remarkable because it:",
+      "options": [
+        "Settled Kashmir dispute",
+        "Created SAARC",
+        "Ended nuclear tests",
+        "Survived wars through a permanent commission"
+      ],
+      "correctIndex": 3,
+      "explanation": "The treaty allocated eastern and western rivers between India and Pakistan with technical protections and continued through 1965, 1971 and 1999 conflicts. It did not settle Kashmir, showing resource cooperation can persist amid unresolved strategic rivalry between the two states.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Bangladesh emerged in 1971 from:",
+      "options": [
+        "East Pakistan",
+        "India",
+        "West Pakistan",
+        "Nepal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Indian intervention in the 1971 war helped East Pakistan become independent Bangladesh after Pakistan surrendered in Dhaka. Partition in 1947 had created India and Pakistan; Shimla Agreement followed in 1972. Misattributing Bangladesh origin to India is a frequent factual trap.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-6-international-organisations": [
+    {
+      "question": "A Security Council draft with 14 votes in favour fails if the one against is from:",
+      "options": [
+        "Any elected member",
+        "A permanent P5 member exercising veto",
+        "General Assembly president",
+        "Secretary-General"
+      ],
+      "correctIndex": 1,
+      "explanation": "Substantive Council decisions need nine votes including P5 concurrence. One permanent negative vote from US, Russia, UK, France or China vetoes adoption despite majority support. This 1945 design kept great powers inside UN while departing from Assembly one-state-one-vote equality.",
+      "tag": "Board"
+    },
+    {
+      "question": "Headquarters matching: WTO is at Geneva, while IMF and World Bank are at:",
+      "options": [
+        "Geneva",
+        "The Hague",
+        "Washington DC",
+        "New York"
+      ],
+      "correctIndex": 2,
+      "explanation": "WTO succeeded GATT in 1995 at Geneva with trade dispute panels. Bretton Woods institutions IMF and World Bank sit in Washington DC using weighted voting. ICJ at The Hague and Security Council in New York are separate location traps in matching sets.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The G4 group seeking permanent Security Council seats comprises:",
+      "options": [
+        "US, Russia, UK, France",
+        "India, Pakistan, China, Nepal",
+        "African Union states only",
+        "India, Brazil, Germany, Japan"
+      ],
+      "correctIndex": 3,
+      "explanation": "G4 claims changed power realities through population, economy and contributions, while African states demand at least two permanent seats. Any Charter reform needs P5 ratification, so privilege persists. India, a founding member and major peacekeeper contributor, supports non-permanent expansion and veto restraint.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-7-environment-and-natural-resources": [
+    {
+      "question": "Stockholm 1972 and Rio 1992 are correctly distinguished as:",
+      "options": [
+        "Stockholm first environment summit, Rio Earth Summit",
+        "Rio first summit, Stockholm Earth Summit",
+        "Both ozone meetings",
+        "Both Kyoto rounds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stockholm in 1972 first linked development with ecology and created UNEP. Rio Earth Summit in 1992 produced Agenda 21 and climate frameworks. Montreal 1987 addressed ozone chemicals, while Kyoto 1997 later set binding emission cuts for developed states.",
+      "tag": "Board"
+    },
+    {
+      "question": "The Montreal Protocol succeeded mainly because:",
+      "options": [
+        "Climate cuts are costless",
+        "Specific chemicals had available substitutes",
+        "US ratified Kyoto immediately",
+        "Science was unclear"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clear science named chlorofluorocarbons harming Antarctic ozone and industry could adapt profitably with substitutes. Kyoto touched energy and growth everywhere and lacked American ratification. Montreal dealt with ozone substances, not general greenhouse gases, explaining its status as most successful treaty.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Common but differentiated responsibilities means:",
+      "options": [
+        "Only South must act",
+        "North sets no targets",
+        "All share concern but historic emitters bear greater duty",
+        "Environment ignores development"
+      ],
+      "correctIndex": 2,
+      "explanation": "Affirmed at Rio, CBDR balances shared planetary responsibility with unequal historic emissions and capacity. Developing countries accept protection but resist caps freezing poverty, seeking finance and technology transfer. India pressed this principle at Rio and Kyoto while expanding clean energy domestically.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-8-challenges-of-nation-building": [
+    {
+      "question": "Andhra was created in 1953 following the death fast of:",
+      "options": [
+        "Sardar Patel",
+        "V. P. Menon",
+        "Maulana Azad",
+        "Potti Sriramulu"
+      ],
+      "correctIndex": 3,
+      "explanation": "Potti Sriramulu died in December 1952 demanding a Telugu state after Congress linguistic-province fears delayed action. Andhra formation in 1953 forced appointment of States Reorganisation Commission leading to the 1956 Act with fourteen states and six union territories.",
+      "tag": "Board"
+    },
+    {
+      "question": "Junagadh joined India ultimately because:",
+      "options": [
+        "Plebiscite favoured India",
+        "Ruler choice was final",
+        "Police action in 1948",
+        "Portuguese surrender"
+      ],
+      "correctIndex": 0,
+      "explanation": "Junagadh ruler acceded to Pakistan against Hindu majority wishes, but plebiscite in 1948 chose India. Hyderabad instead required police action in September 1948, Kashmir accession in October 1947 followed invasion, and Goa left Portuguese rule only in 1961 separately.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Goa joined India in 1961 after ending:",
+      "options": [
+        "Princely state rule",
+        "Portuguese colonial rule",
+        "Partition displacement",
+        "Linguistic reorganisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Goa was a Portuguese colony, not a princely state integrating through Patel accession diplomacy. Most princely states joined on defence, foreign affairs and communications by 1950. Distinguishing colonial liberation from accession avoids conflating Goa 1961 with Hyderabad action in 1948.",
+      "tag": "Board"
+    }
+  ],
+  "c12-politicalscience-9-era-of-one-party-dominance": [
+    {
+      "question": "Congress won how many Lok Sabha seats in 1951-52?",
+      "options": [
+        "200 of 489",
+        "489 of 489",
+        "364 of 489",
+        "44 of 489"
+      ],
+      "correctIndex": 2,
+      "explanation": "First elections under universal franchise gave Congress 364 of 489 seats despite vote share under half nationally. First-past-the-post magnified pluralities while divided opposition split anti-Congress votes. The tally is a high-yield figure proving dominance within competitive democracy, not one-party rule.",
+      "tag": "Board"
+    },
+    {
+      "question": "Kerala communist ministry illustrates dominance era because it was:",
+      "options": [
+        "Formed in 1962 at centre",
+        "Banned from elections",
+        "Led by Nehru",
+        "Elected in state in 1957 and dismissed in 1959"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kerala chose E. M. S. Namboodiripad government in 1957 showing real federal contest under central dominance. Dismissal in 1959 raised centre-state intervention debates. Together victory and dismissal prove opposition existed and could win states while remaining limited nationally during 1952-67.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The Kamaraj Plan of 1963 asked senior ministers to:",
+      "options": [
+        "Resign cabinets for party organisation work",
+        "Join opposition",
+        "Dissolve Parliament",
+        "Adopt socialism abroad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kamaraj used resignations to strengthen Congress organisation, marginalise rivals like Morarji Desai ambitions and position himself as kingmaker. It revealed factional bargaining inside the dominant party. The plan year 1963 must not be confused with election years 1952, 1957 or 1962.",
+      "tag": "Board"
     }
   ],
   "c9-english-1-the-fun-they-had": [

@@ -68,9 +68,10 @@ function main() {
 
       const words = estimateWords(actual);
       if ((actual.sections || []).length < 4) errors.push(`${actual.id}: <4 sections`);
-      // Social Science & English chapters legitimately carry no formulas
+      // Humanities/English chapters legitimately carry few/no formulas
       // (key terms live in sections/rapid-revision instead).
-      if (actual.subjectSlug !== 'socialscience' && actual.subjectSlug !== 'english' && (actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
+      const FORMULA_EXEMPT = ['socialscience', 'english', 'history', 'politicalscience', 'geography', 'economics'];
+      if (!FORMULA_EXEMPT.includes(actual.subjectSlug) && (actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
       if ((actual.rapidRevision || []).length < 5) errors.push(`${actual.id}: <5 rapidRevision items`);
       if ((actual.faqs || []).length < 3) errors.push(`${actual.id}: <3 FAQs`);
       if (words < 550) errors.push(`${actual.id}: thin content (${words} words < 550)`);

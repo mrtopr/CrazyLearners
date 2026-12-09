@@ -1,0 +1,1712 @@
+[
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-1-human-geography-nature-and-purpose",
+    "slug": "human-geography-nature-and-purpose",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 1,
+    "title": "Human Geography: Nature and Purpose",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (legy1)",
+        "readerHref": "/reader?book=legy1&ch=1&title=Class%2012%20Geography%20%E2%80%94%20Human%20Geography%3A%20Nature%20and%20Purpose",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy101.pdf"
+      }
+    ],
+    "excerpt": "What human geography studies, how people and environment shape each other, and why the subject is integrative, empirical and practical.",
+    "readTime": "8 min",
+    "keyTakeaway": "Human geography studies human activities and their spatial patterns in relation to the physical environment. It explains how nature offers possibilities and limits, while societies, technology, economy and culture transform landscapes. Its approaches and sub-fields help CUET and board answers move beyond description to explanation.",
+    "sections": [
+      {
+        "heading": "Human Geography Within Geography",
+        "paragraphs": [
+          "Geography studies the earth surface as the home of human beings. Physical geography foregrounds landforms, climate, water and soils, while human geography foregrounds population, settlement, livelihoods, trade and culture. The two are not sealed boxes: a farmer, a port city or a flood plain can only be understood through their interaction.",
+          "Human geography is described as integrative because it links natural conditions with social processes, empirical because it relies on observation and data, and practical because its findings guide planning, resource use and policy. A purely descriptive list of places is weak in examinations; examiners reward explanation of why a pattern occurs and where it changes."
+        ],
+        "bullets": [
+          "Core concern: human activities distributed and changing over space and time",
+          "Integrative: connects physical setting with social, economic and political processes",
+          "Empirical: uses field observation, census, maps and statistics",
+          "Practical: supports planning for settlement, resources, transport and environment"
+        ],
+        "callout": "Exam trap: determinism says the environment controls people; possibilism says people choose among possibilities offered by nature. Neo-determinism stresses that technology shifts those limits, but nature still constrains choices."
+      },
+      {
+        "heading": "Schools of Thought and Their Logic",
+        "paragraphs": [
+          "Environmental determinism, associated in textbook discussions with ideas that climate and terrain decide human progress, was used historically to rank societies unfairly. Possibilism, linked with French school thinking, replied that environments offer a range of possibilities and human groups select, adapt and innovate differently within them. The contrast is a favourite CUET and long-answer comparison.",
+          "Later approaches widened the lens. Welfare approaches ask whose needs are met, radical approaches examine power and capitalism, and humanistic approaches value lived experience of place. The point is not to memorise labels alone but to show how each school asks a different question of the same landscape."
+        ],
+        "bullets": [
+          "Determinism: nature as controlling force",
+          "Possibilism: nature as offering possibilities, humans as choosers",
+          "Neo-determinism: technology modifies but does not abolish environmental limits",
+          "Welfare, radical and humanistic schools focus on equity, power and experience"
+        ],
+        "table": {
+          "caption": "Schools of thought compared",
+          "headers": [
+            "Approach",
+            "View of environment",
+            "Typical question"
+          ],
+          "rows": [
+            [
+              "Environmental determinism",
+              "Environment decides human action",
+              "Why do societies differ with climate and terrain?"
+            ],
+            [
+              "Possibilism",
+              "Environment offers options; culture chooses",
+              "How do different groups use similar environments differently?"
+            ],
+            [
+              "Neo-determinism",
+              "Technology changes possibilities within limits",
+              "How do irrigation or transport technology alter constraints?"
+            ],
+            [
+              "Humanistic and welfare",
+              "Place, needs and lived experience matter",
+              "Who benefits from development and who is left out?"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Naturalisation of Humans and Humanisation of Nature",
+        "paragraphs": [
+          "Naturalisation of humans means people adapt their bodies, clothing, food and houses to climate and resources. High-altitude populations, desert pastoralists and coastal fishing communities each show learned adjustments to heat, cold, water scarcity or marine resources. Adaptation is cultural and technological, not a claim that environment fixes ability.",
+          "Humanisation of nature is the reverse process. People build terraces on slopes, drain wetlands, canal-irrigate dry plains, tunnel mountains and create ports where coasts allow trade. Together the two processes produce cultural landscapes: fields, cities, roads and reservoirs layered over natural settings."
+        ],
+        "bullets": [
+          "Naturalisation: housing, dress, food and livelihood adjusted to local conditions",
+          "Humanisation: nature modified by technology and labour",
+          "Cultural landscape: visible human imprint on natural landscape",
+          "Example pair: stilt houses in flood-prone areas and embankments along rivers"
+        ]
+      },
+      {
+        "heading": "Systematic, Regional and Sub-fields",
+        "paragraphs": [
+          "A systematic study examines one element, such as population or transport, across many regions. A regional study examines all elements together within a defined area, such as a country or river basin. Good answers combine both: they compare a phenomenon across regions and explain its place in one region as a whole.",
+          "Sub-fields include population geography, settlement geography, economic geography, political geography, urban geography, medical and historical geography, among others. Their overlap with demography, planning, economics and history shows why human geography is interdisciplinary and why board questions often ask for applied, planning-linked conclusions."
+        ],
+        "bullets": [
+          "Systematic: one theme across regions, for example world population",
+          "Regional: all themes within one region, for example India",
+          "Sub-fields link geography with demography, planning, politics and health",
+          "Map focus in words: contrast a dense river plain settlement belt with a sparse desert or mountain tract and explain the human and physical reasons"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Two settlements in similar climate",
+        "problem": "Two coastal fishing villages share temperature and rainfall but differ in port development, boat technology and market links. Which school best explains the difference?",
+        "solutionSteps": [
+          "Similar physical conditions rule out simple environmental control",
+          "Technology, capital, trade links and institutions differ between the villages",
+          "Possibilism with neo-determinist technology explains why similar environments produce different outcomes"
+        ],
+        "finalAnswer": "Possibilism and neo-determinism fit better: nature sets possibilities, but technology and society decide how fully they are used."
+      },
+      {
+        "title": "Source: Integrative nature of geography",
+        "problem": "A passage describes a flood plain as fertile but flood-prone, densely settled and dependent on embankments. State how geography is integrative here.",
+        "solutionSteps": [
+          "Fertility and flood hazard are physical characteristics",
+          "Dense settlement reflects water, soil and farming livelihoods",
+          "Embankments show human modification and risk management, linking physical and human processes"
+        ],
+        "finalAnswer": "The case integrates physical environment, livelihood, settlement and technology, which is the integrative core of human geography."
+      }
+    ],
+    "rapidRevision": [
+      "Human geography: spatial patterns of human activities and human-environment relations",
+      "Geography is integrative, empirical and practical",
+      "Determinism controls; possibilism offers choice; neo-determinism adds technology within limits",
+      "Naturalisation of humans: adaptation to environment; humanisation of nature: modification by people",
+      "Cultural landscape: human imprint layered on natural landscape",
+      "Systematic study: one element across regions; regional study: all elements in one region",
+      "Sub-fields include population, settlement, urban, political, economic and medical geography",
+      "Strong answers explain why and for whom a pattern occurs, not only where it is"
+    ],
+    "mnemonics": [
+      "D-P-N sequence: Determinism controls, Possibilism offers, Neo-determinism adds technology",
+      "N-H pair: Naturalisation is people adapting, Humanisation is people modifying nature"
+    ],
+    "ncertHighlights": [
+      "Trap: possibilism does not mean humans can do anything anywhere; limits remain",
+      "Trap: humanisation is not only destruction; irrigation, terraces and ports are also humanisation",
+      "Map focus in words: locate and contrast a fertile river plain, an arid tract and a high mountain tract as contrasting human-environment settings",
+      "CUET focus: schools of thought, systematic versus regional approach, and sub-fields"
+    ],
+    "faqs": [
+      {
+        "question": "What is the nature of human geography?",
+        "answer": "It is integrative, empirical and practical: it connects natural and human processes, uses observed data and maps, and informs planning and policy."
+      },
+      {
+        "question": "How does possibilism differ from determinism?",
+        "answer": "Determinism claims the environment controls human action, whereas possibilism argues the environment offers possibilities and societies choose differently, aided by technology and culture."
+      },
+      {
+        "question": "What is a cultural landscape?",
+        "answer": "It is the landscape produced as human groups modify the natural environment through settlement, agriculture, industry, transport and other activities over time."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-2-world-population-distribution-density-and-growth",
+    "slug": "world-population-distribution-density-and-growth",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 2,
+    "title": "World Population: Distribution, Density and Growth",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (legy1)",
+        "readerHref": "/reader?book=legy1&ch=2&title=Class%2012%20Geography%20%E2%80%94%20World%20Population%3A%20Distribution%2C%20Density%20and%20Growth",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy102.pdf"
+      }
+    ],
+    "excerpt": "Why most people live in a few favourable regions, how density is measured, and what drives population growth and decline.",
+    "readTime": "9 min",
+    "keyTakeaway": "World population is very unevenly distributed, concentrated where water, fertile land, moderate climate, minerals and economic opportunity coincide. Density describes crowding, growth describes change over time through births, deaths and migration, and demographic transition explains how societies move from high to low growth rates.",
+    "sections": [
+      {
+        "heading": "Distribution: Where People Concentrate",
+        "paragraphs": [
+          "More than a small share of humanity lives on a limited share of land. River plains, coastal lowlands and industrially advanced temperate regions attract dense settlement because they combine farmable soil, reliable water, accessible transport and jobs. By contrast, hot deserts, cold polar lands, high mountains and dense equatorial forests have sparse populations despite large areas.",
+          "Physical factors set the first filter: water availability, land suitability, climate and mineral resources. Economic and social factors then reinforce or weaken that filter. Ports, factories, irrigation, political stability and urban services can draw millions into a region, while conflict, disease or poor connectivity can keep people away from otherwise usable land."
+        ],
+        "bullets": [
+          "Favoured: river valleys, coastal plains, temperate industrial regions",
+          "Sparse: deserts, polar regions, high mountains, dense forests",
+          "Water and fertile soil are the strongest initial attractors",
+          "Jobs, ports, stability and services can further concentrate population"
+        ],
+        "callout": "Exam trap: distribution is where people live; density is how crowded that place is per unit area. A large country can have huge total population but low density over deserts and mountains."
+      },
+      {
+        "heading": "Density and Population Growth",
+        "paragraphs": [
+          "Arithmetic density divides total population by total area and is the measure most often asked in boards. Physiological density divides population by cultivable area, and agricultural density relates farmers to cultivable land. The same region can look moderately dense arithmetically but very crowded physiologically if little land is farmable.",
+          "Population change has three components: births, deaths and migration. Natural increase is births minus deaths; growth rate expresses change over a period. Public health, nutrition and education usually lower deaths first, producing rapid growth, while later family size falls and growth slows. Migration redistributes people toward cities and opportunity regions."
+        ],
+        "bullets": [
+          "Arithmetic density: population divided by total area",
+          "Physiological density: population divided by cultivable area",
+          "Components of change: births, deaths and migration",
+          "Natural increase: births minus deaths, before migration is counted"
+        ],
+        "table": {
+          "caption": "Factors shaping world population distribution",
+          "headers": [
+            "Factor",
+            "Attracts settlement when",
+            "Example setting in words"
+          ],
+          "rows": [
+            [
+              "Water and fertile soil",
+              "Irrigation and farming are reliable",
+              "Ganga plain in South Asia and other great river plains"
+            ],
+            [
+              "Climate and terrain",
+              "Moderate temperature and gentle land",
+              "Temperate coastal lowlands of East Asia and Western Europe"
+            ],
+            [
+              "Minerals and industry",
+              "Jobs and urban services cluster",
+              "Industrial belts of Europe and eastern North America"
+            ],
+            [
+              "Harsh environment",
+              "Water scarce, cold extreme or land steep",
+              "Sahara, polar lands, Himalaya and other high ranges"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Demographic Transition and Growth Phases",
+        "paragraphs": [
+          "In the early stage, high birth and death rates produce slow, fluctuating growth because epidemics, famine and poor sanitation keep deaths high. In the second stage deaths fall faster than births as medicine, food supply and sanitation improve, so population grows rapidly. This stage explains much of the rapid growth experienced by many developing regions in the twentieth century.",
+          "In the third stage birth rates fall due to urbanisation, education, women employment and access to family planning, so growth slows. Some countries reach a fourth stage of low births and low deaths, and a few face ageing or natural decrease. Transition timing differs by region, which is why a single global growth story is misleading."
+        ],
+        "bullets": [
+          "Stage 1: high births and deaths, slow growth",
+          "Stage 2: deaths fall first, rapid growth",
+          "Stage 3: births fall, growth slows",
+          "Stage 4: low births and deaths, ageing becomes prominent"
+        ]
+      },
+      {
+        "heading": "Population Control and Spatial Patterns",
+        "paragraphs": [
+          "Population policies try to influence fertility through education, health services, women empowerment and access to contraception, rather than by coercion alone. The aim in textbook discussion is a planned balance between population, resources and quality of life. High growth can strain land, water, housing and services, while very low fertility can create ageing and labour shortages.",
+          "Spatial patterns also change over time. Rural to urban migration, international migration and suburban growth reshape density maps. For map work, students should be able to identify the major high-density regions of the world and explain them with water, soil, climate and economic opportunity in the same answer."
+        ],
+        "bullets": [
+          "Map focus in words: East and South-East Asia, South Asia around the Ganga plain, Western Europe and eastern North America as dense clusters",
+          "Map focus in words: Sahara Desert, Amazon-Congo forest belts, polar lands and high mountains as sparse zones",
+          "Policy levers: education, health, women agency and family-planning access",
+          "Migration moves people from low-opportunity to high-opportunity regions"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Density calculation and interpretation",
+        "problem": "A region has 6 million people on 20,000 square kilometres, but only 10,000 square kilometres is cultivable. Calculate arithmetic and physiological density and interpret them.",
+        "solutionSteps": [
+          "Arithmetic density is population divided by total area: 6,000,000 divided by 20,000 equals 300 persons per square kilometre",
+          "Physiological density is population divided by cultivable area: 6,000,000 divided by 10,000 equals 600 persons per square kilometre",
+          "The higher physiological value shows farming land is under greater pressure than the total-area figure suggests"
+        ],
+        "finalAnswer": "Arithmetic density is 300 and physiological density is 600 persons per square kilometre; pressure on cultivable land is double the simple average."
+      },
+      {
+        "title": "Case: Deaths fall before births",
+        "problem": "A country brings down infant deaths through sanitation and immunisation, but family size remains large for a generation. Predict its population trend using demographic transition.",
+        "solutionSteps": [
+          "Death rates fall while birth rates stay high, as in stage 2",
+          "The gap between births and deaths widens, causing rapid natural increase",
+          "Only later, with education and urban jobs, do births usually fall"
+        ],
+        "finalAnswer": "Rapid population growth is expected in the short run because mortality decline precedes fertility decline."
+      }
+    ],
+    "rapidRevision": [
+      "Distribution uneven: most people on a small share of land",
+      "Physical pull: water, fertile soil, moderate climate, mineral wealth",
+      "Arithmetic density uses total area; physiological density uses cultivable area",
+      "Change components: births, deaths, migration",
+      "Stage 2 transition: deaths fall first, fastest growth",
+      "Stage 3: births fall, growth slows; stage 4 brings ageing concerns",
+      "Dense clusters: East Asia, South Asia, Western Europe, eastern North America",
+      "Sparse zones: deserts, polar lands, high mountains, dense equatorial forests"
+    ],
+    "mnemonics": [
+      "WATER pull spell: Water, Arable land, Temperature moderate, Economic jobs, Relief gentle",
+      "Transition order: High-High slow, Deaths fall fast, Births fall later, Low-Low ageing"
+    ],
+    "ncertHighlights": [
+      "Trap: high total population does not automatically mean high density",
+      "Trap: physiological density matters where cultivable land is scarce",
+      "Map points: Ganga plain and East Asian plains dense; Sahara and polar regions sparse",
+      "CUET focus: demographic transition stages and components of population change"
+    ],
+    "faqs": [
+      {
+        "question": "Why is world population distribution uneven?",
+        "answer": "Because water, fertile land, climate, terrain, minerals and economic opportunity are unevenly spread, and infrastructure and jobs reinforce initial physical advantages."
+      },
+      {
+        "question": "What is demographic transition?",
+        "answer": "It is the movement from high birth and death rates to low birth and death rates, with rapid growth in between when deaths fall before births."
+      },
+      {
+        "question": "How do migration and natural increase differ?",
+        "answer": "Natural increase is births minus deaths within a population, while migration changes population through people moving into or out of a place."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-3-human-activities",
+    "slug": "human-activities",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 3,
+    "title": "Human Activities",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (legy1)",
+        "readerHref": "/reader?book=legy1&ch=4&title=Class%2012%20Geography%20%E2%80%94%20Human%20Activities",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy104.pdf"
+      }
+    ],
+    "excerpt": "Primary, secondary, tertiary, quaternary and quinary activities compared through farming, herding, industry and services.",
+    "readTime": "9 min",
+    "keyTakeaway": "Human activities are classified by how they obtain, process and exchange goods and services. Primary activities extract from nature, secondary activities manufacture, tertiary activities provide services, quaternary activities handle knowledge and quinary activities take top-level decisions. Location factors differ sharply across sectors, which is the core board and CUET skill.",
+    "sections": [
+      {
+        "heading": "Primary Activities: Gathering, Herding and Farming",
+        "paragraphs": [
+          "Primary activities use natural resources directly. Gathering collects forest, coastal or uncultivated products for food, fibre, medicine or sale, and remains important for some tribal and forest-edge communities. Nomadic herding moves livestock seasonally in search of pasture and water, while commercial livestock rearing is organised ranching for meat, wool and dairy in fenced or managed systems.",
+          "Farming ranges from subsistence and shifting cultivation in tropical forest margins to intensive subsistence farming in densely populated monsoon Asia, where small plots are worked with high labour input. Extensive commercial grain farming dominates the temperate grasslands with large fields, machinery and low labour per hectare. Mixed farming combines crops and livestock, commonly in north-western Europe and parts of North America."
+        ],
+        "bullets": [
+          "Gathering: direct collection from nature, often for subsistence or local sale",
+          "Nomadic herding: seasonal movement with herds for pasture and water",
+          "Commercial livestock rearing: ranch-based production for market",
+          "Intensive subsistence: small land, high labour, multiple cropping in monsoon Asia"
+        ],
+        "callout": "Exam trap: nomadic herding is movement in search of pasture, whereas commercial livestock rearing is fixed ranch production for the market. Always state movement versus fixed infrastructure."
+      },
+      {
+        "heading": "Secondary Activities and Industrial Location",
+        "paragraphs": [
+          "Secondary activities transform raw materials into manufactured goods. Textiles, steel, cement, chemicals and food processing differ in their pull toward raw materials, energy, labour, markets and ports. Weight-losing industries locate near materials, market-oriented industries locate near consumers, and high-technology or footloose industries are freer because their inputs are light or knowledge-based.",
+          "Industrial regions grow where coal, iron, ports, capital and skilled labour once combined, as in classic coalfield belts. Their logic has changed with container transport, cleaner technology and services, but many old industrial areas still shape employment and urbanisation. Board answers should name at least four location factors and apply them to the industry asked."
+        ],
+        "bullets": [
+          "Raw-material pull: sugar near cane, steel near ore and coal historically",
+          "Market pull: beverages, printing and assembly near consumers",
+          "Power, labour, capital, transport and policy decide final location",
+          "Footloose industries are less tied to a single raw-material site"
+        ],
+        "table": {
+          "caption": "Sectors of economic activity compared",
+          "headers": [
+            "Sector",
+            "Main work",
+            "Location clue"
+          ],
+          "rows": [
+            [
+              "Primary",
+              "Farming, herding, mining, gathering",
+              "Resource and climate dependent"
+            ],
+            [
+              "Secondary",
+              "Manufacturing and processing",
+              "Raw material, power, labour and market pull"
+            ],
+            [
+              "Tertiary",
+              "Trade, transport, health, education services",
+              "Market size and accessibility"
+            ],
+            [
+              "Quaternary and quinary",
+              "Research, information and top decision-making",
+              "Universities, headquarters and skilled labour"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Tertiary, Quaternary and Quinary Activities",
+        "paragraphs": [
+          "Tertiary activities provide services such as retail, banking, transport, tourism, health and education. They grow as incomes rise and as production itself needs logistics, finance and communication. Tourism is both tertiary and spatially specific: it depends on attractions, accessibility, accommodation and environmental quality, and it can also create pressure on fragile coasts and heritage sites.",
+          "Quaternary activities handle knowledge creation and processing: research, software, data services and higher education. Quinary activities are the highest decision-making layer, such as senior executives, government policymakers and strategic consultants. Examiners like the distinction because both use brains rather than hands, but quinary work involves authority over decisions."
+        ],
+        "bullets": [
+          "Tertiary: services to people and businesses",
+          "Quaternary: knowledge, research and information processing",
+          "Quinary: top-level decision-making and policy",
+          "Tourism needs attraction, access, stay facilities and a manageable environment"
+        ]
+      },
+      {
+        "heading": "Map Patterns of World Activities",
+        "paragraphs": [
+          "Board map work expects broad agricultural and pastoral belts, not precise farm boundaries. Students should shade or locate subsistence gathering regions in tropical forests, nomadic herding belts in dry Saharan and Central Asian climates, commercial grain farming in temperate grasslands, and mixed farming in maritime north-western Europe. Each needs a one-line physical reason in the answer or legend note.",
+          "Industrial and service maps follow a similar logic. Old manufacturing cores follow coalfields and ports, while modern service and technology hubs cluster in large metropolitan regions with airports, universities and skilled labour. Reading the map means linking activity, environment, transport and market together."
+        ],
+        "bullets": [
+          "Map focus in words: Amazon, Congo and South-East Asian forests for gathering and shifting cultivation",
+          "Map focus in words: dry Sahara and Central Asian steppes for nomadic herding",
+          "Map focus in words: North American prairies, Eurasian steppes and Argentine pampas for commercial grain farming",
+          "Map focus in words: north-western Europe for mixed farming, and major metropolitan regions for tertiary and quaternary services"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Sugar factory location",
+        "problem": "A sugar factory is proposed either in a cane-growing district or in a distant metropolitan market. Use location factors to decide the stronger pull.",
+        "solutionSteps": [
+          "Sugarcane is bulky, perishable and loses weight in processing, so the factory must be near cane",
+          "Transporting cane long distances raises cost and reduces sugar recovery",
+          "Refined sugar can then move to markets more cheaply than cane"
+        ],
+        "finalAnswer": "The factory should locate in the cane-growing district because weight loss and perishability create a strong raw-material pull."
+      },
+      {
+        "title": "Compare nomadic herding and commercial ranching",
+        "problem": "State three differences between nomadic herding and commercial livestock rearing and give one map region for each.",
+        "solutionSteps": [
+          "Nomadic herders move seasonally with animals for pasture and water; ranching is fixed on managed land",
+          "Nomadic production is mainly subsistence and local exchange; ranching produces meat, wool or dairy for national and export markets",
+          "Dry Saharan and Central Asian belts fit nomadic herding, while temperate grasslands fit commercial ranching"
+        ],
+        "finalAnswer": "The contrast is movement and subsistence versus fixed ranching and market production, explained by aridity in the first and temperate grassland commercial systems in the second."
+      }
+    ],
+    "rapidRevision": [
+      "Primary: extract from nature; secondary: manufacture; tertiary: services",
+      "Quaternary: knowledge and research; quinary: top decision-making",
+      "Nomadic herding moves; commercial ranching is fixed and market-oriented",
+      "Intensive subsistence: monsoon Asia, small plots, high labour",
+      "Extensive commercial grain: temperate grasslands, large fields, machinery",
+      "Industry pull: raw material, market, power, labour, transport, policy",
+      "Weight-losing industries locate near materials; footloose industries are freer",
+      "Tourism needs attraction, access, accommodation and environmental quality"
+    ],
+    "mnemonics": [
+      "P-S-T-Q-Q ladder: Primary extract, Secondary make, Tertiary serve, Quaternary know, Quinary decide",
+      "Factor list for industry: RM-P-L-T-K for Raw Material, Power, Labour, Transport, Capital and market"
+    ],
+    "ncertHighlights": [
+      "Trap: quaternary is knowledge work; quinary is highest decision-making, not merely office work",
+      "Trap: gathering is not farming; shifting cultivation involves clearing and cropping forest plots",
+      "Map points: temperate grasslands for commercial grain, north-western Europe for mixed farming",
+      "CUET focus: sector definitions, footloose industry and industrial location factors"
+    ],
+    "faqs": [
+      {
+        "question": "What is a footloose industry?",
+        "answer": "It is an industry weakly tied to raw-material location because its inputs are light or widely available, so it can locate near markets, labour or technology centres."
+      },
+      {
+        "question": "How does intensive subsistence farming differ from extensive commercial grain farming?",
+        "answer": "Intensive subsistence uses small plots, high labour and multiple crops for family needs, while extensive commercial grain farming uses large fields, machinery and low labour per hectare for market sale."
+      },
+      {
+        "question": "Why do tertiary activities grow with development?",
+        "answer": "Rising incomes increase demand for transport, finance, health, education and tourism, and factories and farms also need logistics and business services to operate."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-4-transport-and-communication-world",
+    "slug": "transport-and-communication-world",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 4,
+    "title": "Transport and Communication (World)",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (legy1)",
+        "readerHref": "/reader?book=legy1&ch=7&title=Class%2012%20Geography%20%E2%80%94%20Transport%20and%20Communication%20%28World%29",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy107.pdf"
+      }
+    ],
+    "excerpt": "Roads, railways, waterways, air routes and pipelines compared, with the canals and ports that link global trade.",
+    "readTime": "9 min",
+    "keyTakeaway": "Transport moves goods and people, communication moves information, and together they shrink distance for trade and society. Each mode wins on a different combination of cost, speed, capacity and terrain, so board answers must match mode to cargo and route rather than praise one mode in general.",
+    "sections": [
+      {
+        "heading": "Modes of Transport and Their Strengths",
+        "paragraphs": [
+          "Roads reach almost every settlement and give door-to-door service for passengers and light freight, but they are costly per tonne-kilometre for bulk cargo. Railways carry heavy bulk loads efficiently over land and serve industrial cores, yet they need fixed tracks and terminals. Airways are fastest and vital for perishables, passengers and urgent high-value goods, but capacity and cost limit bulk use.",
+          "Water transport is cheapest and slowest for large volumes, especially on oceans, great lakes and navigable rivers. Pipelines move liquids and gases continuously with low handling loss, though they are fixed-route systems. Intermodal transport links these modes so a container can move by ship, rail and truck with one handling system."
+        ],
+        "bullets": [
+          "Roads: flexible and door-to-door, costly for heavy bulk",
+          "Railways: strong for bulk over land, fixed terminal points",
+          "Airways: fastest, best for perishables and high-value urgent cargo",
+          "Waterways: cheapest for bulk; pipelines best for fluids and gases"
+        ],
+        "callout": "Exam trap: cheapest mode is not best for every cargo. Boards expect a fit argument: speed for flowers, water for iron ore, pipeline for crude oil, road for last-mile delivery."
+      },
+      {
+        "heading": "Canals, Ports and Inland Waterways",
+        "paragraphs": [
+          "Artificial waterways change world routes. The Suez Canal links the Mediterranean with the Red Sea and shortens Europe-Asia voyages by avoiding the long route around Africa. The Panama Canal links the Atlantic and Pacific across Central America, serving Americas and Asia-Pacific trade. Both are strategic chokepoints where depth, locks, tolls and congestion shape shipping.",
+          "Natural inland waterways such as the Rhine in Europe and the St Lawrence Seaway in North America connect industrial interiors to ports. Ocean ports act as gateways where ships, rails, roads and warehouses meet. Their hinterlands extend inland along rivers, canals and transport corridors."
+        ],
+        "bullets": [
+          "Suez: Mediterranean to Red Sea, Europe-Asia shortcut",
+          "Panama: Atlantic to Pacific across Central America",
+          "Rhine and St Lawrence: major inland-industrial waterway systems",
+          "Ports link sea transport with rail, road and storage in the hinterland"
+        ],
+        "table": {
+          "caption": "Choosing a transport mode",
+          "headers": [
+            "Need",
+            "Suited mode",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Iron ore in bulk to a port",
+              "Rail and sea",
+              "High capacity and low cost per tonne"
+            ],
+            [
+              "Cut flowers overseas",
+              "Air freight",
+              "Speed protects value and freshness"
+            ],
+            [
+              "Crude oil over long distance",
+              "Pipeline to refinery or port",
+              "Continuous flow with low handling"
+            ],
+            [
+              "Village to town goods",
+              "Road transport",
+              "Flexible door-to-door reach"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Communication and Digital Networks",
+        "paragraphs": [
+          "Communication began with postal, telegraph and telephone systems and now rests heavily on mobile networks, fibre cables, satellites and the internet. Satellite communication supports television, weather observation, navigation and remote sensing over oceans, deserts and mountains where ground lines are costly. Digital networks reduce the need for physical travel in banking, education, administration and business services.",
+          "These networks are uneven. Dense broadband, data centres and mobile coverage cluster in wealthy and urban regions, while remote and low-income areas face gaps in speed, affordability and electricity. Geography therefore studies not only technology but also the digital divide between connected and poorly connected spaces."
+        ],
+        "bullets": [
+          "Satellites serve remote areas, navigation, weather and broadcasting",
+          "Internet and mobile networks move information instantly at low marginal cost",
+          "Digital divide follows income, urbanisation and infrastructure gaps",
+          "Communication can substitute for some travel but not for bulk freight"
+        ]
+      },
+      {
+        "heading": "World Transport Map Focus",
+        "paragraphs": [
+          "A world outline map answer should identify both physical gateways and lines of movement. Major sea ports to locate include London and Hamburg in Europe, New York-New Orleans side ports in Americas in broad terms, Yokohama, Shanghai and Hong Kong in Asia, and Sydney and Perth in Australia. Canals and straits matter because a small water link can redirect trade between oceans.",
+          "Major air routes concentrate on wealthy metropolitan pairs, while pipelines follow oil and gas fields to refineries and ports. When locating an item, add its function in one phrase: port on a coast, canal between seas, river waterway serving an industrial interior, or airport hub serving long-distance passengers and cargo."
+        ],
+        "bullets": [
+          "Map focus in words: London and Hamburg on the North Sea side of Europe",
+          "Map focus in words: Yokohama, Shanghai and Hong Kong on the East Asian Pacific coast",
+          "Map focus in words: Suez Canal at the Mediterranean-Red Sea link and Panama Canal across Central America",
+          "Map focus in words: Rhine river route in Western Europe and St Lawrence Seaway in eastern North America"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Route choice: Europe to Asia cargo",
+        "problem": "A shipping firm compares sending bulk cargo from Western Europe to East Asia through Suez versus around the Cape of Good Hope route in Africa. Choose and justify.",
+        "solutionSteps": [
+          "Suez connects the Mediterranean and Red Sea, cutting distance and voyage time",
+          "Shorter distance lowers fuel, crew time and inventory cost for regular cargo",
+          "The firm must still plan for canal tolls, traffic and vessel size limits"
+        ],
+        "finalAnswer": "Suez is normally preferred for Europe-East Asia bulk trade because it shortens distance, subject to canal fees and capacity limits."
+      },
+      {
+        "title": "Mode case: perishable exports",
+        "problem": "Cut flowers from a highland region must reach overseas buyers fresh within two days. Recommend a transport chain.",
+        "solutionSteps": [
+          "Freshness and value loss make speed the main criterion",
+          "Road collection to an airport plus air freight gives the fastest chain",
+          "Cold storage at airport and destination preserves quality"
+        ],
+        "finalAnswer": "Use refrigerated road transport to an international airport followed by air freight, because speed and cold-chain handling protect value."
+      }
+    ],
+    "rapidRevision": [
+      "Roads flexible; railways bulk land; air fastest; water cheapest bulk",
+      "Pipelines move fluids continuously with low handling loss",
+      "Suez: Mediterranean-Red Sea; Panama: Atlantic-Pacific",
+      "Rhine and St Lawrence are key inland industrial waterways",
+      "Ports are gateways linking sea, rail, road and warehouses",
+      "Satellites help remote communication, navigation and weather",
+      "Intermodal container transport links ship, rail and truck",
+      "Match mode to cargo: speed, cost, capacity and terrain decide"
+    ],
+    "mnemonics": [
+      "Mode match: Road door, Rail bulk land, Air fast fare, Water cheap mass, Pipe fluid flow",
+      "Canal pair: Suez saves Europe-Asia, Panama passes Americas across"
+    ],
+    "ncertHighlights": [
+      "Trap: air transport is fast but cannot economically carry low-value bulk like ore",
+      "Trap: pipeline is not flexible; it serves fixed field-to-market routes",
+      "Map points: Suez and Panama canals, Rhine waterway, major East Asian and European ports",
+      "CUET focus: intermodal transport, satellite communication and digital divide"
+    ],
+    "faqs": [
+      {
+        "question": "Why is water transport cheap for bulk cargo?",
+        "answer": "Ships carry very large loads with low energy use per tonne-kilometre and ports aggregate flows, so unit cost is low even though speed is slow."
+      },
+      {
+        "question": "What is intermodal transport?",
+        "answer": "It is carriage by more than one mode, often using containers that transfer between ship, rail and road without repacking the cargo."
+      },
+      {
+        "question": "How has satellite communication changed geography?",
+        "answer": "It connects remote oceans, deserts and mountains, supports navigation and weather monitoring, and reduces the friction of distance for information."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-5-international-trade-world",
+    "slug": "international-trade-world",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 5,
+    "title": "International Trade (World)",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (legy1)",
+        "readerHref": "/reader?book=legy1&ch=8&title=Class%2012%20Geography%20%E2%80%94%20International%20Trade%20%28World%29",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy108.pdf"
+      }
+    ],
+    "excerpt": "Why countries trade, how balance of trade is judged, and how sea ports and air cargo act as gateways.",
+    "readTime": "8 min",
+    "keyTakeaway": "International trade arises because resources, skills, climate and costs differ across places. Its geography is read through ports, routes, cargo type and trade balance. Sea ports dominate volume, airports handle high-value and perishable cargo, and agreements shape which goods move easily between regions.",
+    "sections": [
+      {
+        "heading": "Why Countries Trade",
+        "paragraphs": [
+          "No region produces everything it needs at lowest cost. Climate favours crops in some places, minerals occur unevenly, and labour skills, technology and capital differ. Trade lets a country export what it produces relatively efficiently and import what it lacks or cannot make cheaply, raising total output compared with self-sufficiency.",
+          "Trade also moves ideas, standards and investment. Container shipping, global supply chains and multinational production split a single product across many countries: design in one, components in others, assembly near ports or markets. Geography asks where each stage locates and which routes bind them."
+        ],
+        "bullets": [
+          "Basis: uneven resources, climate, skills and production costs",
+          "Comparative efficiency matters more than absolute self-sufficiency",
+          "Supply chains split production across countries and ports",
+          "Trade links markets, technology and investment as well as goods"
+        ],
+        "callout": "Exam trap: trade balance is about value of exports versus imports. A country can send a huge volume of cheap bulk cargo yet still have a trade deficit if costly imports dominate value."
+      },
+      {
+        "heading": "Balance, Volume and Cargo Types",
+        "paragraphs": [
+          "When exports exceed imports in value, the balance of trade is favourable or surplus; when imports exceed exports, it is unfavourable or deficit. Volume is the physical quantity of goods, while value is their monetary worth, so the two rankings of major traders or ports may differ. Bulk cargo such as oil, ore and grain dominates tonnage at sea ports.",
+          "Non-bulk cargo includes containerised manufactures, perishables and high-value goods moving by ship and air. Break-bulk cargo is handled in individual units, while containers standardise loads and cut handling time and theft. These distinctions explain why a port can be first in tonnage but not first in value."
+        ],
+        "bullets": [
+          "Surplus: exports greater than imports in value",
+          "Deficit: imports greater than exports in value",
+          "Volume measures quantity; value measures worth",
+          "Bulk cargo dominates sea tonnage; containers and air freight dominate many high-value flows"
+        ],
+        "table": {
+          "caption": "Trade terms examiners test",
+          "headers": [
+            "Term",
+            "Meaning",
+            "Caution"
+          ],
+          "rows": [
+            [
+              "Balance of trade",
+              "Exports minus imports in value",
+              "Not the same as total trade volume"
+            ],
+            [
+              "Bulk cargo",
+              "Oil, ore, coal and grain in large quantities",
+              "High tonnage, often lower value per tonne"
+            ],
+            [
+              "Container cargo",
+              "Standardised boxes of varied goods",
+              "Fast handling links ship, rail and road"
+            ],
+            [
+              "Gateway port",
+              "Port serving a large inland hinterland",
+              "Importance depends on connections, not coast alone"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Sea Ports, Airports and Hinterlands",
+        "paragraphs": [
+          "Sea ports are chief gateways of international trade because ocean shipping carries bulk and container cargo at low unit cost. A port succeeds when it has deep water, shelter, inland rail and road links, storage, customs and a productive hinterland. Without hinterland connections, even a fine harbour remains limited.",
+          "International airports complement ports by carrying passengers, mail, perishables, medicines and electronics quickly. Their geography follows metropolitan demand, airline networks and hub strategy. Land ports and border crossings matter for neighbouring trade where roads and railways cross frontiers."
+        ],
+        "bullets": [
+          "Port quality needs depth, shelter and hinterland links",
+          "Hinterland: inland area served through a port",
+          "Airports specialise in speed and high value per kilogram",
+          "Border trade uses land ports between neighbouring economies"
+        ]
+      },
+      {
+        "heading": "Agreements, Blocs and Map Focus",
+        "paragraphs": [
+          "Trade is shaped by tariffs, quotas, subsidies and agreements. Free-trade arrangements reduce barriers among members, while protection may shelter domestic producers but raise prices. Global rules through trade institutions seek predictable market access, though disputes over agriculture, services, intellectual property and standards continue.",
+          "For map work, locate major sea ports and international airports by function and coast. In Asia this includes Yokohama, Shanghai and Hong Kong on the Pacific coast, Karachi on the northern Arabian Sea side, and Kolkata linked to the Hooghly river system. In Europe London and Hamburg are classic gateways; in the Americas Vancouver, San Francisco and New Orleans serve Pacific and Gulf faces."
+        ],
+        "bullets": [
+          "Map focus in words: Yokohama, Shanghai and Hong Kong on East Asia Pacific coast",
+          "Map focus in words: Karachi in South Asia and Kolkata on the Hooghly in eastern India",
+          "Map focus in words: London and Hamburg in Europe; Vancouver and San Francisco on North America Pacific side",
+          "Map focus in words: Rio de Janeiro in South America and Sydney-Perth pair in Australia as contrasting east-west ports"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Balance of trade interpretation",
+        "problem": "Country A exports goods worth 80 units and imports goods worth 110 units in a year, while handling very large ore tonnage. State its balance and the likely explanation.",
+        "solutionSteps": [
+          "Imports exceed exports in value, so the balance is deficit by 30 units",
+          "Large ore tonnage measures volume, not necessarily high value",
+          "Expensive imports such as fuel or machinery can outweigh cheap bulk exports in value"
+        ],
+        "finalAnswer": "Country A has a trade deficit of 30 units; heavy bulk volume does not guarantee a value surplus."
+      },
+      {
+        "title": "Why a port needs a hinterland",
+        "problem": "Two natural harbours exist, but only one becomes a major trading port. Explain using hinterland and connectivity.",
+        "solutionSteps": [
+          "A harbour needs deep, sheltered water for ships",
+          "Major trade also needs rail, road, storage and customs to move cargo inland",
+          "The port connected to productive industrial and agricultural regions gains traffic and grows further"
+        ],
+        "finalAnswer": "The successful port combines harbour conditions with inland connectivity and a productive hinterland."
+      }
+    ],
+    "rapidRevision": [
+      "Trade basis: uneven resources, climate, skills and costs",
+      "Balance: surplus if exports value exceeds imports value",
+      "Volume is quantity; value is worth; rankings can differ",
+      "Bulk cargo: oil, ore, grain; container cargo: standardised manufactures",
+      "Sea ports dominate tonnage; airports dominate speed and high value",
+      "Hinterland connection decides port success beyond natural harbour",
+      "Agreements lower barriers; protection raises barriers",
+      "Supply chains split production across countries and ports"
+    ],
+    "mnemonics": [
+      "Trade balance check: Export minus Import decides surplus or deficit",
+      "Port success formula in words: Harbour plus Hinterland plus Handling equals gateway"
+    ],
+    "ncertHighlights": [
+      "Trap: favourable balance means export value above import value, not largest tonnage",
+      "Trap: an airport can be vital for value while a port dominates volume",
+      "Map points: East Asian ports, London-Hamburg, Karachi, Kolkata, Sydney and Perth",
+      "CUET focus: bulk versus non-bulk cargo, gateway ports and trade blocs"
+    ],
+    "faqs": [
+      {
+        "question": "What is balance of trade?",
+        "answer": "It is the difference between the value of a country exports and imports; a positive result is a surplus and a negative result is a deficit."
+      },
+      {
+        "question": "Why do sea ports carry bulk cargo?",
+        "answer": "Ocean ships move very large quantities at low cost per tonne, making them suitable for oil, ore, coal and grain over long distances."
+      },
+      {
+        "question": "What is a hinterland of a port?",
+        "answer": "It is the inland region connected to and served by the port through railways, roads, rivers, pipelines and storage facilities."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-6-india-population-distribution-density-and-growth",
+    "slug": "india-population-distribution-density-and-growth",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 6,
+    "title": "India: Population Distribution, Density and Growth",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (legy2)",
+        "readerHref": "/reader?book=legy2&ch=1&title=Class%2012%20Geography%20%E2%80%94%20India%3A%20Population%20Distribution%2C%20Density%20and%20Growth",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy201.pdf"
+      }
+    ],
+    "excerpt": "Dense northern plains, sparse Himalaya and desert tracts, slowing growth, and the age, sex and rural-urban composition of India.",
+    "readTime": "9 min",
+    "keyTakeaway": "India population pattern follows water and farmland most strongly: the northern plains and major deltas are densely settled, while the Himalaya, north-eastern hills and Thar desert are sparse. Growth has slowed as fertility falls, and composition by age, sex, residence and occupation is changing rapidly, with implications for jobs, cities and services.",
+    "sections": [
+      {
+        "heading": "Distribution and Density in India",
+        "paragraphs": [
+          "The latest census data used in the school textbook is the 2011 Census, and board map questions still ask for the states with highest and lowest density in that census. Bihar ranks highest in density among major states, while Arunachal Pradesh ranks lowest, reflecting the contrast between the fertile Ganga plain and the rugged, forested Himalayan east. Uttar Pradesh has the largest total population.",
+          "At a regional scale, the northern plains, Bengal delta, coastal plains and irrigated valleys are dense. The Himalayan belt, the Thar Desert in the west, and parts of the central tribal highlands and north-east hills are sparse because of slope, water shortage, forest, transport difficulty or limited farmland. Density therefore cannot be explained by area alone."
+        ],
+        "bullets": [
+          "Highest density state in 2011 terms: Bihar on the Ganga plain",
+          "Lowest density state in 2011 terms: Arunachal Pradesh in the eastern Himalaya",
+          "Largest total population state: Uttar Pradesh",
+          "Dense zones: northern plains, deltas and irrigated coastal plains"
+        ],
+        "callout": "Board map trap: Bihar is the highest-density state but Uttar Pradesh has the largest total population. Examiners deliberately swap these two facts."
+      },
+      {
+        "heading": "Growth: From Rapid Rise to Slowing Increase",
+        "paragraphs": [
+          "India population grew rapidly after independence as death rates fell through better food supply, disease control and medical services. Birth rates remained high for decades, producing a large gap and fast growth. In recent decades fertility has declined unevenly across states due to education, urbanisation, health access and changing family norms, so national growth has slowed.",
+          "Regional variation remains sharp. Southern states generally moved earlier to lower fertility, while several northern and central states retain higher growth. This divergence matters for future labour force, school and health demand, migration and the political weight of states. Qualitative comparison is safer in examinations than memorising long census tables, except for high-low rankings."
+        ],
+        "bullets": [
+          "Rapid growth followed falling death rates after independence",
+          "Fertility decline is uneven by state and residence",
+          "Slower national growth does not mean population falls immediately",
+          "Regional divergence shapes migration, services and employment needs"
+        ],
+        "table": {
+          "caption": "Regional population pattern in India",
+          "headers": [
+            "Region",
+            "Density tendency",
+            "Main reason in words"
+          ],
+          "rows": [
+            [
+              "Northern plains and Bengal delta",
+              "Very high",
+              "Flat land, perennial rivers, fertile alluvium and irrigation"
+            ],
+            [
+              "Eastern and western coastal plains",
+              "High to moderate",
+              "Ports, fishing, fertile deltas and urban industries"
+            ],
+            [
+              "Thar Desert and high Himalaya",
+              "Very low",
+              "Water scarcity, slope, cold and sparse farmland"
+            ],
+            [
+              "Central highlands and north-east hills",
+              "Low to moderate",
+              "Forests, tribal terrain and limited transport access"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Composition: Age, Sex and Residence",
+        "paragraphs": [
+          "A population pyramid shows age and sex structure. India has a large young and working-age population, but ageing is rising as fertility falls and life expectancy improves. The child sex ratio and overall sex ratio remain important policy concerns because they reflect social preferences, health and access to services. Sex composition also varies sharply between states.",
+          "Rural-urban composition is changing as towns and cities grow through natural increase and migration. Urban areas offer jobs, education and services, but rapid growth also strains housing, water and transport. Linguistic, religious and occupational composition adds further layers: a large share still depends on agriculture, though non-farm and service work is expanding."
+        ],
+        "bullets": [
+          "Pyramid divides population by age groups for males and females",
+          "Large working-age share creates both opportunity and job pressure",
+          "Urban share rising through migration and city growth",
+          "Agricultural dependence remains important despite service-sector growth"
+        ]
+      },
+      {
+        "heading": "Data Sources and Map Focus",
+        "paragraphs": [
+          "The Census of India is the main source for population distribution, density, growth and composition at village, town and state levels. Sample Registration and national surveys supplement it for fertility, mortality and health indicators between censuses. Students should state the source and year when quoting a figure, because mixing census years creates errors.",
+          "For board map work, locate Bihar in the east on the Ganga plain as the highest-density state and Arunachal Pradesh in the far north-east Himalaya as the lowest-density state. Also be ready to locate Uttar Pradesh as the most populous state in the northern plain belt. Each location should be justified by terrain, water and farmland."
+        ],
+        "bullets": [
+          "Main source: Census of India, with 2011 as the textbook census base",
+          "Map focus in words: Bihar in eastern Ganga plain, highest density",
+          "Map focus in words: Arunachal Pradesh in eastern Himalaya, lowest density",
+          "Map focus in words: Uttar Pradesh in middle Ganga plain, largest total population"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Map fact check: density versus total",
+        "problem": "A student writes that Uttar Pradesh has the highest density because it has the largest population. Correct the answer for a board map question.",
+        "solutionSteps": [
+          "Uttar Pradesh has the largest total population, mainly in the Ganga plain",
+          "Highest density in the 2011 textbook ranking is Bihar, also on the Ganga plain",
+          "Lowest density is Arunachal Pradesh in the eastern Himalaya"
+        ],
+        "finalAnswer": "Bihar is highest-density, Arunachal Pradesh lowest-density, and Uttar Pradesh largest in total population; the three facts must not be merged."
+      },
+      {
+        "title": "Pyramid interpretation",
+        "problem": "A state pyramid shows a narrowing base, wide working-age middle and gradually widening top. Identify the demographic stage and two implications.",
+        "solutionSteps": [
+          "A narrowing base means fewer children and falling fertility",
+          "A wide middle gives a large workforce needing jobs and skills",
+          "A widening top signals ageing and greater need for health and pension support"
+        ],
+        "finalAnswer": "The pyramid shows a transition to lower fertility with ageing; policy must focus on jobs and skills now and health care for older people later."
+      }
+    ],
+    "rapidRevision": [
+      "2011 Census is the textbook base for state rankings",
+      "Highest density: Bihar (Ganga plain); lowest: Arunachal Pradesh (eastern Himalaya)",
+      "Largest total population: Uttar Pradesh",
+      "Dense: northern plains, deltas, coastal plains; sparse: Himalaya, Thar, hills",
+      "Growth slowed as fertility fell, unevenly across states",
+      "Composition covers age, sex, rural-urban, language, religion and occupation",
+      "Working-age share large; ageing rising",
+      "Census is primary source; surveys supplement fertility and health data"
+    ],
+    "mnemonics": [
+      "B-A-U trio: Bihar highest density, Arunachal lowest, Uttar Pradesh largest total",
+      "Plain pull: Plains plus Water plus Soil equals dense settlement in India"
+    ],
+    "ncertHighlights": [
+      "Trap: largest population state is not the highest-density state",
+      "Trap: density ranking must cite census year, commonly 2011 in textbooks",
+      "Map points: Bihar (east), Arunachal Pradesh (north-east Himalaya), Uttar Pradesh (north-central plain)",
+      "CUET focus: population composition, demographic dividend and regional variation"
+    ],
+    "faqs": [
+      {
+        "question": "Which state has the highest population density in India?",
+        "answer": "In the 2011 Census ranking used in textbooks, Bihar has the highest density, while Arunachal Pradesh has the lowest."
+      },
+      {
+        "question": "Why is the northern plain densely populated?",
+        "answer": "Flat terrain, perennial rivers, fertile alluvium, irrigation and long agricultural settlement make farming and dense rural-urban settlement possible."
+      },
+      {
+        "question": "What does a population pyramid show?",
+        "answer": "It shows the number or share of males and females in successive age groups, revealing child, working-age and older populations."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-7-india-human-activities",
+    "slug": "india-human-activities",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 7,
+    "title": "India: Human Activities",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (legy2)",
+        "readerHref": "/reader?book=legy2&ch=3&title=Class%2012%20Geography%20%E2%80%94%20India%3A%20Human%20Activities",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy203.pdf"
+      }
+    ],
+    "excerpt": "Land use, cropping seasons and major crops, water stress, mineral belts and planning for sustainable development in India.",
+    "readTime": "10 min",
+    "keyTakeaway": "This combined India human-activities unit links land, water, minerals and energy to farming and planning. Crop geography, irrigation pressure and mining belts are asked repeatedly, while sustainable development questions test whether students can connect resource use with equity and environmental limits.",
+    "sections": [
+      {
+        "heading": "Land Resources and Land Use",
+        "paragraphs": [
+          "Land-use categories in India include forest, land not available for cultivation, other uncultivated land, fallow lands and net sown area. Reporting area, encroachments and differences in records mean categories must be compared carefully. Net sown area is the cropped physical area, while gross cropped area counts multiple cropping on the same land within a year.",
+          "Common property resources such as village grazing lands, forests and water bodies support poorer households and livestock, but they are vulnerable to encroachment and degradation. Land degradation from erosion, salinity, waterlogging and overuse reduces productivity. Afforestation, watershed management and proper grazing control are therefore both environmental and livelihood measures."
+        ],
+        "bullets": [
+          "Net sown area versus gross cropped area differ when land is cropped twice",
+          "Fallow land is temporarily uncropped to recover fertility",
+          "Common property resources support grazing, fuel and minor produce",
+          "Degradation drivers: erosion, salinity, waterlogging and overgrazing"
+        ],
+        "callout": "Exam trap: net sown area is physical cropped area; gross cropped area can be larger because the same field cropped in two seasons is counted twice."
+      },
+      {
+        "heading": "Agriculture: Seasons, Types and Major Crops",
+        "paragraphs": [
+          "India has kharif crops sown with the monsoon and harvested in autumn, rabi crops sown in winter and harvested in spring, and zaid short-season crops in summer. Rice dominates kharif in high-rainfall and irrigated eastern and southern regions. Wheat is the leading rabi food crop of the cooler northern plains, especially Uttar Pradesh and Punjab side belts in broad terms.",
+          "Commercial crops follow specific ecologies. Cotton needs black soils and moderate rainfall in the Deccan; jute favours the humid Ganga-Brahmaputra delta; sugarcane needs a long warm season with assured irrigation; tea needs well-drained slopes and heavy rainfall in Assam and the hills; coffee favours shaded western Ghats uplands, led by Karnataka. Types of farming range from primitive subsistence and shifting plots to intensive subsistence, commercial plantations and mixed farming."
+        ],
+        "bullets": [
+          "Kharif with monsoon, rabi in winter, zaid in summer",
+          "Rice east and south watered belts; wheat northern rabi plains",
+          "Cotton Deccan black soils; jute Bengal delta; sugarcane irrigated north",
+          "Tea Assam slopes and coffee Karnataka western Ghats uplands"
+        ],
+        "table": {
+          "caption": "Leading crop regions for board map work",
+          "headers": [
+            "Crop",
+            "Leading state belt in words",
+            "Key condition"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "West Bengal, Punjab and Uttar Pradesh side belts",
+              "Abundant water or irrigation"
+            ],
+            [
+              "Wheat",
+              "Uttar Pradesh and Punjab plain belt",
+              "Cool winter growth and moderate rain or irrigation"
+            ],
+            [
+              "Cotton",
+              "Gujarat and Maharashtra Deccan belt",
+              "Black soil and moderate rainfall"
+            ],
+            [
+              "Jute",
+              "West Bengal delta",
+              "High humidity, alluvium and water for retting"
+            ],
+            [
+              "Sugarcane, tea, coffee",
+              "Uttar Pradesh cane belt; Assam tea; Karnataka coffee uplands",
+              "Irrigated warmth; slope drainage; shaded hill conditions"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Water, Minerals and Energy Resources",
+        "paragraphs": [
+          "Irrigation is the largest user of water in India, followed by domestic and industrial uses. Surface water comes from rivers, reservoirs and lagoons, while groundwater is vital in the north-western plains. Excessive groundwater pumping in parts of Punjab, Haryana and western Uttar Pradesh has lowered water tables, and poor drainage has caused salinity and waterlogging elsewhere. Watershed works, rainwater harvesting and efficient irrigation address both scarcity and excess.",
+          "Minerals are regionally concentrated. Iron ore is associated with Odisha-Jharkhand belts, Chhattisgarh, Karnataka and Goa side areas; coal with Jharia-Bokaro in Jharkhand, Raniganj in West Bengal and Neyveli lignite in Tamil Nadu. Copper, manganese and bauxite occur in distinct belts, and petroleum refining clusters at Mathura inland, Jamnagar on the Gujarat coast and Barauni in Bihar side refining geography."
+        ],
+        "bullets": [
+          "Irrigation dominates water demand; cities and industry follow",
+          "Groundwater depletion is severe in intensively irrigated north-western plains",
+          "Coal belts: Jharia-Bokaro, Raniganj; Neyveli lignite in Tamil Nadu",
+          "Refinery examples: Mathura, Jamnagar and Barauni in textbook map work"
+        ]
+      },
+      {
+        "heading": "Planning and Sustainable Development",
+        "paragraphs": [
+          "Planning in India moved from broad national plans to targeted area and regional programmes. Drought-prone areas, desert tracts using canal irrigation, hill regions, tribal sub-plan areas and command areas of irrigation projects receive special attention because uniform investment does not remove regional imbalance. Watershed development links soil, water and vegetation at a local scale.",
+          "Sustainable development means meeting present needs without compromising future generations. In Indian geography it includes judicious resource use, pollution control, afforestation, equitable access to water and land, and livelihoods that do not destroy the resource base. Board answers score when a measure is tied to a specific problem-region pair."
+        ],
+        "bullets": [
+          "Target programmes: drought-prone, desert, hill, tribal and command areas",
+          "Watershed development treats land and water together locally",
+          "Map focus in words: leading rice, wheat, cotton, jute, sugarcane, tea and coffee states listed in the table",
+          "Map focus in words: iron-ore Mayurbhanj-Bailadila-Bellary, coal Jharia-Raniganj-Neyveli, refineries Mathura-Jamnagar-Barauni"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Crop-region reasoning",
+        "problem": "A delta experiences heavy monsoon rain, alluvial soil and abundant water for retting fibres. Identify the crop and state belt.",
+        "solutionSteps": [
+          "High humidity, alluvium and standing water suit jute",
+          "The Ganga-Brahmaputra delta of West Bengal is the classic jute belt",
+          "Retting requires water to separate fibre from stem"
+        ],
+        "finalAnswer": "The crop is jute, concentrated in the West Bengal delta under humid alluvial conditions."
+      },
+      {
+        "title": "Problem-region-measure in planning",
+        "problem": "North-western irrigated plains show falling groundwater. Give a sustainable planning response linked to region and crop.",
+        "solutionSteps": [
+          "Cause: water-intensive paddy and wheat with free or cheap pumping over-extracts groundwater",
+          "Measures: crop diversification toward less thirsty crops, micro-irrigation, recharge structures and metering",
+          "Result aims to protect aquifers while sustaining farm income"
+        ],
+        "finalAnswer": "Combine less water-intensive cropping, efficient irrigation and groundwater recharge in the north-western plains to restore balance."
+      }
+    ],
+    "rapidRevision": [
+      "Net sown area is physical; gross cropped area counts multiple cropping",
+      "Kharif monsoon, rabi winter-spring, zaid summer",
+      "Rice watered east-south; wheat northern rabi plain",
+      "Cotton Deccan, jute Bengal delta, cane irrigated north, tea Assam, coffee Karnataka",
+      "Irrigation is the largest water user; groundwater stress in north-west",
+      "Coal: Jharia-Bokaro, Raniganj, Neyveli lignite; iron ore Odisha-Chhattisgarh-Karnataka belts",
+      "Planning targets drought, desert, hill, tribal and command areas",
+      "Sustainable development balances present needs with future resource base"
+    ],
+    "mnemonics": [
+      "Season chant: Kharif rains, Rabi cools, Zaid heats in short summer gap",
+      "Crop map line: Rice waters east, Wheat cools north, Cotton blacks Deccan, Jute wets Bengal"
+    ],
+    "ncertHighlights": [
+      "Trap: gross cropped area exceeds net sown area where double cropping is common",
+      "Trap: tea and coffee both are plantation hill crops, but textbook leading belts differ: Assam tea, Karnataka coffee",
+      "Map points: crop states; mines Mayurbhanj, Bailadila, Bellary, Jharia, Raniganj, Neyveli; refineries Mathura, Jamnagar, Barauni",
+      "CUET focus: land-use categories, common property resources and cropping seasons"
+    ],
+    "faqs": [
+      {
+        "question": "Why is groundwater falling in parts of north-west India?",
+        "answer": "Intensive irrigation of water-demanding crops, subsidised power for pumping and low recharge have extracted more groundwater than monsoon and canal recharge replaces."
+      },
+      {
+        "question": "What are common property resources?",
+        "answer": "They are community resources such as grazing lands, village forests and ponds used collectively, especially by poorer households and livestock keepers."
+      },
+      {
+        "question": "What is sustainable development in Indian planning?",
+        "answer": "It is development that meets current needs, particularly food, water and livelihoods, without degrading land, water and forests needed by future generations."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-8-india-transport-and-communication",
+    "slug": "india-transport-and-communication",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 8,
+    "title": "India: Transport and Communication",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy2",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (legy2)",
+        "readerHref": "/reader?book=legy2&ch=7&title=Class%2012%20Geography%20%E2%80%94%20India%3A%20Transport%20and%20Communication",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy207.pdf"
+      }
+    ],
+    "excerpt": "Golden Quadrilateral highways, dense northern railways, national waterways, ports, pipelines and satellite networks across India.",
+    "readTime": "9 min",
+    "keyTakeaway": "India transport geography reflects terrain and economic density: roads and railways are densest in the northern plains and industrial corridors, water transport uses major rivers and coasts, and pipelines link energy fields to refineries and cities. Communication through postal, telecom and satellite systems binds remote regions to national markets.",
+    "sections": [
+      {
+        "heading": "Roads: Golden Quadrilateral and Corridors",
+        "paragraphs": [
+          "Roads are the most widespread mode in India because they reach villages, towns and industrial estates and support door-to-door movement. National highways link state capitals, ports and industrial regions. The Golden Quadrilateral connects Delhi, Mumbai, Chennai and Kolkata with high-capacity highways, while north-south and east-west corridors improve links between distant regions.",
+          "Road density is higher in the fertile northern plains and developed southern and western belts than in Himalayan, desert and forested tracts. Mountain roads face snow, landslides and maintenance costs, while desert roads face sand and long distances. State and district roads matter because highways alone cannot provide village accessibility."
+        ],
+        "bullets": [
+          "Golden Quadrilateral: Delhi-Mumbai-Chennai-Kolkata high-capacity network",
+          "North-south and east-west corridors link far regions",
+          "Densest road networks in northern plains and advanced industrial belts",
+          "Hill and desert roads cost more and face seasonal disruption"
+        ],
+        "callout": "Exam trap: Golden Quadrilateral joins four metros Delhi, Mumbai, Chennai and Kolkata; it is not a quadrilateral of four ports."
+      },
+      {
+        "heading": "Railways, Waterways and Pipelines",
+        "paragraphs": [
+          "Indian Railways is one of the world largest networks and is dense in the northern plains where population, agriculture and industry generate traffic. The Konkan Railway along the west coast shows engineering through steep Sahyadri slopes and heavy monsoon conditions. Railways carry passengers and bulk freight such as coal, ore, cement and foodgrains efficiently by land.",
+          "Inland waterways use navigable rivers such as the Ganga and Brahmaputra and coastal canals, where cargo can move cheaply in bulk but speed and depth vary seasonally. Pipelines transport crude oil, petroleum products and natural gas from fields and ports to refineries and consumption centres with continuous flow and low transport loss after high construction cost."
+        ],
+        "bullets": [
+          "Rail density highest in northern plains and industrial corridors",
+          "Konkan Railway: west-coast route through difficult terrain",
+          "National waterways on Ganga and Brahmaputra systems aid bulk movement",
+          "Pipelines link oil and gas fields and ports to refineries and cities"
+        ],
+        "table": {
+          "caption": "India transport modes and textbook examples",
+          "headers": [
+            "Mode",
+            "Best textbook example",
+            "Regional logic"
+          ],
+          "rows": [
+            [
+              "Roads",
+              "Golden Quadrilateral highways",
+              "Connect metros, ports and industrial regions"
+            ],
+            [
+              "Railways",
+              "Northern plain network and Konkan Railway",
+              "Dense traffic on plains; engineering on west coast"
+            ],
+            [
+              "Waterways",
+              "Ganga and Brahmaputra navigation",
+              "Slow cheap bulk where rivers are navigable"
+            ],
+            [
+              "Pipelines and air",
+              "Energy pipelines; major international airports",
+              "Continuous fluids; fast passengers and high-value cargo"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Ports, Airports and Communication",
+        "paragraphs": [
+          "Major sea ports on the west coast include Kandla in Gujarat, Mumbai in Maharashtra, Marmagao in Goa, Mangalore in Karnataka and Kochi in Kerala. East-coast ports include Tuticorin in Tamil Nadu, Chennai, Visakhapatnam in Andhra Pradesh, Paradwip in Odisha and Haldia linked to Kolkata in West Bengal. Each serves a different hinterland of minerals, agriculture and industry.",
+          "International airports such as Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Hyderabad, Ahmedabad, Guwahati, Amritsar and Thiruvananthapuram handle passengers and cargo. Communication has shifted from post and telegraph to mobile telephony, internet, television and satellites. INSAT and remote-sensing satellites support communication, weather, disaster warning and resource surveys in remote Himalayan and island regions."
+        ],
+        "bullets": [
+          "West-coast ports: Kandla, Mumbai, Marmagao, Mangalore, Kochi",
+          "East-coast ports: Tuticorin, Chennai, Visakhapatnam, Paradwip, Haldia",
+          "Airports support passengers, perishables and high-value cargo",
+          "Satellites aid telecom, weather, navigation and remote sensing"
+        ]
+      },
+      {
+        "heading": "Spatial Patterns and Map Focus",
+        "paragraphs": [
+          "Transport density closely follows population and production. The Ganga plain has dense roads and railways because cities, farms and industries generate daily flows. Mineral belts in Jharkhand, Odisha and Chhattisgarh generate heavy rail and port traffic for coal and ore. Border and Himalayan areas need strategic roads despite low commercial traffic.",
+          "For map work, students should locate the Golden Quadrilateral metros, the Konkan coast route in broad terms, Ganga and Brahmaputra waterway belts, and the listed west and east coast ports. A correct location plus one functional phrase, such as Gulf of Kutch port or Hooghly-linked port, earns full credit more reliably than the name alone."
+        ],
+        "bullets": [
+          "Map focus in words: Delhi-Mumbai-Chennai-Kolkata quadrilateral of metros",
+          "Map focus in words: Kandla on Gulf of Kutch and Mumbai on Maharashtra coast",
+          "Map focus in words: Kochi on Kerala coast and Chennai on Tamil Nadu east coast",
+          "Map focus in words: Visakhapatnam, Paradwip and Haldia-Kolkata along the east coast and Hooghly system"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Mode choice for coal movement",
+        "problem": "Coal must move in bulk from an eastern coalfield to distant thermal plants and ports. Recommend transport modes and justify.",
+        "solutionSteps": [
+          "Coal is heavy and low value per tonne, so unit transport cost matters",
+          "Railways are efficient for bulk land movement to plants and ports",
+          "Sea shipping can then carry export or coastal cargo cheaply, with pipelines unsuitable for solid coal"
+        ],
+        "finalAnswer": "Use railways for inland bulk movement and sea transport for coastal or export legs; pipelines do not suit solid coal."
+      },
+      {
+        "title": "Map identification: west coast port",
+        "problem": "A port is marked on the Gulf of Kutch in Gujarat serving bulk and container traffic for northern hinterland. Identify it and state its advantage.",
+        "solutionSteps": [
+          "The Gulf of Kutch location in Gujarat is Kandla, now Deendayal Port",
+          "It is a major west-coast gateway for bulk cargo and containers",
+          "Its hinterland includes northern and north-western industrial and agricultural regions"
+        ],
+        "finalAnswer": "The port is Kandla on the Gulf of Kutch, a major west-coast gateway serving a large northern hinterland."
+      }
+    ],
+    "rapidRevision": [
+      "Golden Quadrilateral: Delhi, Mumbai, Chennai, Kolkata metros",
+      "Roads and railways densest in northern plains and industrial belts",
+      "Konkan Railway tackles west-coast Sahyadri terrain and monsoon",
+      "Waterways: Ganga and Brahmaputra bulk movement, seasonal limits",
+      "Pipelines: crude, products and gas from fields or ports to refineries",
+      "West ports: Kandla, Mumbai, Marmagao, Mangalore, Kochi",
+      "East ports: Tuticorin, Chennai, Visakhapatnam, Paradwip, Haldia",
+      "Satellites support communication, weather and remote sensing"
+    ],
+    "mnemonics": [
+      "Quadrilateral metros in order: Delhi-Mumbai-Chennai-Kolkata around the country",
+      "Port coast chant: West Kandla-Mumbai-Goa-Mangalore-Kochi; East Tuticorin-Chennai-Vizag-Paradwip-Haldia"
+    ],
+    "ncertHighlights": [
+      "Trap: Golden Quadrilateral is metro-to-metro highway network, not four sea ports",
+      "Trap: Konkan Railway is on the west coast through Sahyadri, not in Himalaya",
+      "Map points: Kandla, Mumbai, Kochi, Chennai, Visakhapatnam, Paradwip, Haldia",
+      "CUET focus: national waterways, pipelines and satellite uses"
+    ],
+    "faqs": [
+      {
+        "question": "Why are railways dense in the northern plains?",
+        "answer": "Flat terrain lowers construction cost, while dense population, agriculture and industry generate high passenger and freight demand."
+      },
+      {
+        "question": "What advantage do pipelines have?",
+        "answer": "Pipelines move oil, gas and petroleum products continuously with low handling loss and low operating cost after construction, though routes are fixed."
+      },
+      {
+        "question": "How do satellites help India geographically?",
+        "answer": "They support communication to remote areas, television and mobile links, weather forecasting, disaster warning, navigation and natural-resource surveys."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-9-india-international-trade",
+    "slug": "india-international-trade",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 9,
+    "title": "India: International Trade",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy2",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (legy2)",
+        "readerHref": "/reader?book=legy2&ch=8&title=Class%2012%20Geography%20%E2%80%94%20India%3A%20International%20Trade",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy208.pdf"
+      }
+    ],
+    "excerpt": "Composition and direction of India trade, sea-port gateways, international airports and land-border trade points.",
+    "readTime": "8 min",
+    "keyTakeaway": "India imports mainly energy and high-value inputs while exporting manufactures, services-linked goods, agricultural products and processed items through sea ports and airports. Trade geography is best learned through gateways: major ports on both coasts, international airports, and land ports with neighbouring countries.",
+    "sections": [
+      {
+        "heading": "Composition and Direction of Trade",
+        "paragraphs": [
+          "India trade has shifted over time from primary commodities toward manufactures, engineering goods, chemicals, textiles, gems and jewellery, petroleum products and technology-linked exports. Imports include crude petroleum and products, gold, electronic goods, coal, fertilisers and machinery. The exact shares change yearly, so board answers should focus on categories and reasons rather than memorising a single year table.",
+          "Direction matters as much as composition. India trades with West Asia for energy, East and South-East Asia for manufactures and electronics supply chains, Europe and North America for markets and services, and neighbouring South Asian countries through land and sea routes. Petroleum imports are a major reason for an overall merchandise trade deficit in many years."
+        ],
+        "bullets": [
+          "Exports: manufactures, chemicals, textiles, engineering and processed goods",
+          "Imports: crude oil, gold, electronics, coal, fertilisers and machinery",
+          "Energy imports drive much of the merchandise deficit",
+          "Direction spans West Asia, Asia-Pacific, Europe, North America and neighbours"
+        ],
+        "callout": "Exam trap: do not quote a precise trade value or share unless the question paper provides the year. Boards reward categorical composition and gateway geography."
+      },
+      {
+        "heading": "Sea Ports as Chief Gateways",
+        "paragraphs": [
+          "Sea ports handle the bulk of India international cargo by volume. On the west coast, Kandla serves the Gulf of Kutch and northern hinterland, Mumbai is a major general-cargo and petroleum-linked port, Marmagao exports ore and cargo from Goa side, Mangalore serves Karnataka coastal trade, and Kochi is the principal Kerala gateway. On the east coast, Tuticorin, Chennai, Visakhapatnam, Paradwip and Haldia serve southern, eastern and mineral-industrial hinterlands.",
+          "A port grows when its hinterland produces exportable goods and when rail, road, pipelines and warehouses connect it efficiently. Paradwip and Visakhapatnam are linked to Odisha-Andhra mineral and steel belts, while Haldia extends Kolkata trade along the Hooghly to eastern industrial regions. Port-led development therefore appears repeatedly in planning questions."
+        ],
+        "bullets": [
+          "West gateways: Kandla, Mumbai, Marmagao, Mangalore, Kochi",
+          "East gateways: Tuticorin, Chennai, Visakhapatnam, Paradwip, Haldia",
+          "Mineral belts feed Paradwip and Visakhapatnam traffic",
+          "Haldia supports Kolkata and Hooghly industrial hinterland"
+        ],
+        "table": {
+          "caption": "Major sea ports to locate on India outline map",
+          "headers": [
+            "Port",
+            "Coast or setting in words",
+            "Hinterland clue"
+          ],
+          "rows": [
+            [
+              "Kandla",
+              "Gulf of Kutch, Gujarat, west coast",
+              "Northern and north-western bulk and container traffic"
+            ],
+            [
+              "Mumbai",
+              "Maharashtra west coast",
+              "Industrial and commercial capital hinterland"
+            ],
+            [
+              "Kochi",
+              "Kerala west coast",
+              "Kerala and southern trade gateway"
+            ],
+            [
+              "Chennai and Visakhapatnam",
+              "Tamil Nadu and Andhra Pradesh east coast",
+              "Southern industry and Andhra mineral-industrial belt"
+            ],
+            [
+              "Paradwip and Haldia",
+              "Odisha coast; Hooghly-linked West Bengal",
+              "Mineral exports and eastern industrial region"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Airports, Land Ports and Services",
+        "paragraphs": [
+          "International airports in textbook map work include Ahmedabad, Mumbai, Bengaluru, Chennai, Kolkata, Guwahati, Delhi, Amritsar, Thiruvananthapuram and Hyderabad. They move passengers, perishable farm products, medicines, electronics and urgent business cargo. Guwahati serves the north-east, Amritsar connects north-western border tourism and trade traffic, and southern airports link Gulf and South-East Asian routes.",
+          "Land-border trade centres and inland container depots connect Nepal, Bangladesh, Bhutan and Pakistan-side flows where political conditions permit, besides trade with Myanmar and China-facing routes. Services trade, especially software and business services delivered electronically, earns foreign exchange without physical cargo movement and is a strength of Indian trade geography."
+        ],
+        "bullets": [
+          "Textbook international airports include Delhi, Mumbai, Chennai, Kolkata, Bengaluru and Hyderabad",
+          "Guwahati is the north-eastern airport gateway",
+          "Land ports serve neighbouring-country trade",
+          "Software and business services trade electronically across borders"
+        ]
+      },
+      {
+        "heading": "Map Work and Board Strategy",
+        "paragraphs": [
+          "For a five-mark map question, accuracy of state-coast location matters more than decorative detail. First place the port or airport in the correct state and coastal direction, then label it clearly. West-coast answers should not be placed on the Bay of Bengal side, and east-coast answers should not be placed in the Arabian Sea.",
+          "A useful revision method is to trace the coast clockwise: start at Kandla in Kutch, move down the west coast through Mumbai, Goa-side Marmagao, Mangalore and Kochi, round Kanyakumari to Tuticorin, then north through Chennai, Visakhapatnam and Paradwip to Haldia-Kolkata. Airports can be marked as inland or coastal metros with the same directional check."
+        ],
+        "bullets": [
+          "Map focus in words: Kandla-Gujarat, Mumbai-Maharashtra, Marmagao-Goa, Mangalore-Karnataka, Kochi-Kerala down west coast",
+          "Map focus in words: Tuticorin-Tamil Nadu, Chennai, Visakhapatnam-Andhra Pradesh, Paradwip-Odisha, Haldia-West Bengal up east coast",
+          "Map focus in words: Guwahati in Assam as north-eastern international airport",
+          "Check coast direction before labelling any port"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Identify port by hinterland",
+        "problem": "A port on the Odisha coast mainly exports iron ore and coal linked to eastern mineral belts. Identify the port and its coast.",
+        "solutionSteps": [
+          "Odisha coast location points to Paradwip",
+          "Iron ore and coal traffic connects it to Jharkhand-Odisha mineral belts",
+          "Paradwip is an east-coast port facing the Bay of Bengal"
+        ],
+        "finalAnswer": "The port is Paradwip on the Odisha east coast, serving the eastern mineral hinterland."
+      },
+      {
+        "title": "Sea versus air cargo",
+        "problem": "Fresh grapes and heavy iron ore both need export. Assign sea port or airport to each and justify.",
+        "solutionSteps": [
+          "Grapes lose freshness quickly and have high value per weight for their shelf life, so air freight with cold chain is suitable",
+          "Iron ore is heavy, bulky and low value per tonne, so sea shipping gives lowest unit cost",
+          "Both use ports or airports in the respective producing regions"
+        ],
+        "finalAnswer": "Send grapes mainly by air with cold handling and iron ore by sea port owing to bulk and low unit value."
+      }
+    ],
+    "rapidRevision": [
+      "Imports led by crude oil, gold, electronics, coal and machinery categories",
+      "Exports include manufactures, chemicals, textiles and engineering goods",
+      "Sea ports carry bulk volume; airports carry speed and high value",
+      "West ports: Kandla, Mumbai, Marmagao, Mangalore, Kochi",
+      "East ports: Tuticorin, Chennai, Visakhapatnam, Paradwip, Haldia",
+      "Major airports include Delhi, Mumbai, Bengaluru, Chennai, Kolkata, Guwahati",
+      "Land ports serve neighbouring-country trade",
+      "Services trade earns foreign exchange electronically"
+    ],
+    "mnemonics": [
+      "Clockwise coast chant: Kandla to Kochi down west, Tuticorin to Haldia up east",
+      "Cargo rule: Heavy cheap goes sea, light urgent goes air"
+    ],
+    "ncertHighlights": [
+      "Trap: place Paradwip on Odisha east coast, not west coast",
+      "Trap: Haldia serves Kolkata-Hooghly system in West Bengal, eastern side",
+      "Map points: all listed major sea ports and Guwahati airport for north-east",
+      "Avoid exact yearly trade values unless source year is given in question"
+    ],
+    "faqs": [
+      {
+        "question": "Why do sea ports dominate India trade by volume?",
+        "answer": "Ships move bulk commodities such as oil, ore and coal at the lowest cost per tonne over long distances, and ports connect these flows to large inland hinterlands."
+      },
+      {
+        "question": "Which are the major sea ports of India?",
+        "answer": "Textbook lists include Kandla, Mumbai, Marmagao, Kochi and Mangalore on the west coast, and Tuticorin, Chennai, Visakhapatnam, Paradwip and Haldia on the east coast."
+      },
+      {
+        "question": "What is the role of international airports in trade?",
+        "answer": "They move passengers, perishables, medicines and high-value urgent cargo quickly, complementing sea ports that carry heavy bulk volume."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-geography",
+    "id": "c12-geography-10-geographical-perspective-on-selected-issues-and-problems",
+    "slug": "geographical-perspective-on-selected-issues-and-problems",
+    "classGrade": 12,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 10,
+    "title": "Geographical Perspective on Selected Issues and Problems",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "legy2",
+    "ncertChNum": 9,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (legy2)",
+        "readerHref": "/reader?book=legy2&ch=9&title=Class%2012%20Geography%20%E2%80%94%20Geographical%20Perspective%20on%20Selected%20Issues%20and%20Problems",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/legy209.pdf"
+      }
+    ],
+    "excerpt": "Water, air and noise pollution, urban waste, slums and rural-urban migration seen as linked geographical problems.",
+    "readTime": "8 min",
+    "keyTakeaway": "Environmental and urban problems in India are spatial: rivers, industries, cities and migration link cause and effect across places. Geographical perspective means tracing source, pathway, affected people and feasible remedy together, rather than treating pollution or slums as isolated civic failures.",
+    "sections": [
+      {
+        "heading": "Water, Air and Noise Pollution",
+        "paragraphs": [
+          "Water pollution comes from untreated sewage, industrial effluents, agricultural chemicals and solid waste entering rivers, lakes and groundwater. The Ganga plain illustrates the pattern: densely settled cities and industries along the river return waste to the same water used downstream for drinking, bathing and irrigation. Programmes such as Namami Gange aim to intercept sewage, treat effluents and clean river stretches.",
+          "Air pollution in large cities rises from vehicles, construction dust, industry, waste burning and winter temperature inversions that trap pollutants. Noise pollution concentrates near traffic arterials, airports, markets and industrial zones, affecting sleep, learning and health. Both problems intensify where transport, energy and housing growth outpace regulation and public transport."
+        ],
+        "bullets": [
+          "Water pollution sources: sewage, effluents, farm chemicals and waste",
+          "Ganga cities return waste to a river used downstream by millions",
+          "Air pollution drivers: vehicles, dust, industry and waste burning",
+          "Noise hotspots: traffic junctions, airports and industrial areas"
+        ],
+        "callout": "Exam trap: a problem is not solved by naming it. Boards expect cause, affected area or group, and a location-linked measure in the same answer."
+      },
+      {
+        "heading": "Urban Waste and Land Degradation",
+        "paragraphs": [
+          "Urban centres generate large volumes of municipal, plastic, construction and hazardous waste. Collection may be irregular, segregation at source is weak, and open dumping contaminates soil and groundwater while breeding flies and disease. Informal waste pickers recover recyclables but face health risks, showing that waste is also a livelihood and equity issue.",
+          "Land degradation in rural areas includes erosion, gullying, salinity, waterlogging, nutrient mining and desertification in arid tracts. Overgrazing, deforestation and poor irrigation practices accelerate decline. Watershed development, contour bunding, afforestation, proper drainage and balanced fertiliser use are geographical remedies because they treat the local land-water system together."
+        ],
+        "bullets": [
+          "Waste streams: municipal, plastic, construction and hazardous",
+          "Open dumping affects soil, groundwater and nearby poor settlements",
+          "Land degradation: erosion, salinity, waterlogging and desertification",
+          "Remedies work at watershed and city-system scale, not single plots"
+        ],
+        "table": {
+          "caption": "Issue, cause and remedy pattern for answers",
+          "headers": [
+            "Issue",
+            "Spatial cause",
+            "Remedy to state"
+          ],
+          "rows": [
+            [
+              "River pollution",
+              "Sewage and effluents from riverbank cities and industries",
+              "Sewage treatment, effluent control and river-cleaning programmes such as Namami Gange"
+            ],
+            [
+              "Urban air pollution",
+              "Vehicle and construction emissions trapped in dense city basins",
+              "Public transport, cleaner fuels, dust control and green buffers"
+            ],
+            [
+              "Urban waste",
+              "High consumption with weak segregation and dumping",
+              "Source segregation, sanitary processing and recycling support"
+            ],
+            [
+              "Slums and migration stress",
+              "Rural push and urban job pull with costly formal housing",
+              "Affordable housing, services and rural development to balance migration"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Rural-Urban Migration and Slums",
+        "paragraphs": [
+          "Migration is driven by push factors such as land pressure, drought, indebtedness and lack of non-farm jobs, and pull factors such as city wages, education, health care and transport links. Migrants are often young workers and contribute labour to construction, transport, factories and services. Remittances support rural households, but separation and insecure work create social costs.",
+          "When affordable formal housing cannot keep pace, migrants and the urban poor settle on vacant, marginal or hazardous land, forming slums with crowding, poor water and sanitation, and health risks. Slums also show enterprise and community networks, so policy must upgrade services and tenure rather than only demolish. Rural development that creates local jobs reduces distress migration."
+        ],
+        "bullets": [
+          "Push: land pressure, drought, debt and few rural jobs",
+          "Pull: wages, education, services and transport in cities",
+          "Slums grow where formal housing is unaffordable or absent",
+          "Upgrading water, sanitation and tenure works better than removal alone"
+        ]
+      },
+      {
+        "heading": "Geographical Perspective and Map Focus",
+        "paragraphs": [
+          "A geographical answer moves from source to pathway to impact. Industrial effluent, for example, travels through a drain into a river, then affects fisheries, irrigation and drinking water downstream in other settlements. This source-pathway-impact-receptor method helps in water, air, waste and land-degradation questions and prevents vague moral statements.",
+          "For descriptive map focus, trace the Ganga river plain cities in words: Kanpur, Prayagraj, Varanasi, Patna and Kolkata lie along or near the Ganga-Hooghly system where waste loads accumulate downstream. Contrast this with a Himalayan headwater stretch where population and industry are sparse but landslides and tourist waste create local pressures."
+        ],
+        "bullets": [
+          "Method: source, pathway, impact, receptor, remedy",
+          "Map focus in words: Kanpur-Prayagraj-Varanasi-Patna-Kolkata along Ganga-Hooghly plain",
+          "Map focus in words: sparse Himalayan headwaters with landslide and tourist-waste pressure",
+          "Regional balance needs rural jobs plus urban services together"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "River pollution case",
+        "problem": "Towns on an upper river stretch discharge untreated sewage, and farmers downstream complain of foul irrigation water. Explain geographically and suggest remedies.",
+        "solutionSteps": [
+          "Source is untreated sewage and possible effluents from riverbank towns",
+          "Pathway is the river flow carrying pollutants downstream",
+          "Impact reaches farmers and households who use the water, so treatment at source towns and industrial controls are required"
+        ],
+        "finalAnswer": "This is a source-pathway problem: control sewage and effluents at upstream towns, especially along the Ganga system, to protect downstream users."
+      },
+      {
+        "title": "Migration and slum formation",
+        "problem": "A drought-prone rural district sends workers to a metro city, where they settle in crowding near a rail yard. Identify push, pull and policy in one paragraph.",
+        "solutionSteps": [
+          "Push includes drought, crop failure and limited non-farm work",
+          "Pull includes city construction and service jobs with higher wages",
+          "Policy combines rural watershed and employment support with urban water, sanitation and secure housing instead of eviction alone"
+        ],
+        "finalAnswer": "Distress push and job pull create migration, while housing shortage produces slums; balanced rural development and urban upgrading are both needed."
+      }
+    ],
+    "rapidRevision": [
+      "Use source-pathway-impact-receptor-remedy for every issue",
+      "Water pollution: sewage, effluents, farm chemicals, waste",
+      "Namami Gange addresses river pollution in Ganga basin",
+      "Air pollution: vehicles, dust, industry, waste burning, inversions",
+      "Noise: traffic, airports, markets and industrial zones",
+      "Urban waste needs segregation, processing and safe disposal",
+      "Land degradation: erosion, salinity, waterlogging, desertification",
+      "Migration push-pull explains slums; upgrade services, do not only remove"
+    ],
+    "mnemonics": [
+      "SPIR frame: Source, Pathway, Impact, Receptor, Remedy for problem answers",
+      "Push-Pull pair: Rural hardship pushes, City opportunity pulls"
+    ],
+    "ncertHighlights": [
+      "Trap: slums are a housing-services-tenure problem, not only a law-and-order issue",
+      "Trap: river pollution affects downstream users, so the polluting town and affected village may differ",
+      "Map focus in words: Ganga-Hooghly cities Kanpur, Prayagraj, Varanasi, Patna, Kolkata along the river plain",
+      "CUET focus: pollution types, waste management and rural-urban migration"
+    ],
+    "faqs": [
+      {
+        "question": "What is the geographical perspective on environmental problems?",
+        "answer": "It traces where a problem originates, how it travels through air, water or land, who is affected, and which place-based remedy can interrupt that pathway."
+      },
+      {
+        "question": "Why do slums develop in Indian cities?",
+        "answer": "Migration and natural growth create demand for cheap shelter faster than formal affordable housing expands, so poor households settle on marginal land with weak services."
+      },
+      {
+        "question": "How can land degradation be reduced?",
+        "answer": "By watershed treatment, contour and terrace measures, afforestation, controlled grazing, proper drainage and balanced nutrient and irrigation management suited to local terrain."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

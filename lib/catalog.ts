@@ -379,7 +379,18 @@ export const TELEGRAM_CHANNELS: TelegramChannel[] = [
 
 export interface SyllabusChapter {
   id: string;
-  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology' | 'Science' | 'Social Science' | 'English';
+  subject:
+    | 'Physics'
+    | 'Chemistry'
+    | 'Maths'
+    | 'Biology'
+    | 'Science'
+    | 'Social Science'
+    | 'English'
+    | 'History'
+    | 'Political Science'
+    | 'Geography'
+    | 'Economics';
   classGrade: 9 | 10 | 11 | 12;
   title: string;
   weightage: 'High' | 'Medium' | 'Foundation';
@@ -402,6 +413,10 @@ const SYLLABUS_SUBJECT_LABEL: Record<string, SyllabusChapter['subject']> = {
   Science: 'Science',
   'Social Science': 'Social Science',
   English: 'English',
+  History: 'History',
+  'Political Science': 'Political Science',
+  Geography: 'Geography',
+  Economics: 'Economics',
 };
 
 const SYLLABUS_EST_HOURS: Record<SyllabusChapter['weightage'], number> = {
@@ -670,12 +685,36 @@ export const GITHUB_NCERT_CHAPTER_SETS: GitHubChapterSet[] = [
 export interface FullShiftPaper {
   slug: string;
   title: string;
-  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET';
+  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Main 2023' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET';
   shiftLabel: string;
   durationMin: number;
 }
 
 export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
+{ slug: 'jm23-10aprs2', title: 'JEE Main 2023 — 10 Apr Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-10aprs1', title: 'JEE Main 2023 — 10 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-11aprs2', title: 'JEE Main 2023 — 11 Apr Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-11aprs1', title: 'JEE Main 2023 — 11 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-12aprs1', title: 'JEE Main 2023 — 12 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-13aprs2', title: 'JEE Main 2023 — 13 Apr Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-13aprs1', title: 'JEE Main 2023 — 13 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-15aprs1', title: 'JEE Main 2023 — 15 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-1febs2', title: 'JEE Main 2023 — 1 Feb Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-1febs1', title: 'JEE Main 2023 — 1 Feb Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-24jans2', title: 'JEE Main 2023 — 24 Jan Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-24jans1', title: 'JEE Main 2023 — 24 Jan Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-25jans2', title: 'JEE Main 2023 — 25 Jan Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-25jans1', title: 'JEE Main 2023 — 25 Jan Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-29jans2', title: 'JEE Main 2023 — 29 Jan Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-29jans1', title: 'JEE Main 2023 — 29 Jan Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-30jans2', title: 'JEE Main 2023 — 30 Jan Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-30jans1', title: 'JEE Main 2023 — 30 Jan Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-31jans2', title: 'JEE Main 2023 — 31 Jan Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-31jans1', title: 'JEE Main 2023 — 31 Jan Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-6aprs2', title: 'JEE Main 2023 — 6 Apr Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-6aprs1', title: 'JEE Main 2023 — 6 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm23-8aprs2', title: 'JEE Main 2023 — 8 Apr Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm23-8aprs1', title: 'JEE Main 2023 — 8 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: '27s1', title: 'JEE Main 2024 — 27 Jan Shift 1', exam: 'JEE Main 2024', shiftLabel: 'Morning Shift', durationMin: 180 },
   { slug: '27s2', title: 'JEE Main 2024 — 27 Jan Shift 2', exam: 'JEE Main 2024', shiftLabel: 'Evening Shift', durationMin: 180 },
   { slug: '29s1', title: 'JEE Main 2024 — 29 Jan Shift 1', exam: 'JEE Main 2024', shiftLabel: 'Morning Shift', durationMin: 180 },

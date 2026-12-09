@@ -1,0 +1,2142 @@
+[
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-1-national-income-and-related-aggregates",
+    "slug": "national-income-and-related-aggregates",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 1,
+    "title": "National Income and Related Aggregates",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (leec1)",
+        "readerHref": "/reader?book=leec1&ch=1&title=Class%2012%20Economics%20%E2%80%94%20National%20Income%20and%20Related%20Aggregates",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec101.pdf"
+      }
+    ],
+    "excerpt": "Gross or net, domestic or national, at market price or factor cost: how GDP becomes national income without double counting.",
+    "readTime": "10 min",
+    "keyTakeaway": "National income aggregates measure the value of final production in an accounting year. Every aggregate is obtained by choosing gross or net of depreciation, domestic territory or residents, and market price or factor cost, and by counting only value added to avoid double counting.",
+    "sections": [
+      {
+        "heading": "What the Aggregates Measure",
+        "paragraphs": [
+          "National income accounting records the flow of final goods and services produced during an accounting year, usually one year. GDP at market price is the value of all final goods and services produced within the domestic territory of a country in that year, whether production is by residents or non-residents.",
+          "Only final goods are counted in total output. Intermediate goods are used up in further production, so counting both them and the final product would double count the same value. Value added at each stage of production avoids this error."
+        ],
+        "bullets": [
+          "Flow concept: production during a period, not wealth owned at a point of time",
+          "Domestic territory includes economic territory, embassies and ships operating abroad",
+          "Final goods are ready for consumption or investment, not for resale into production",
+          "Value added = value of output - value of intermediate consumption"
+        ],
+        "callout": "Exam trap: GDP measures production inside the territory. A foreign-owned factory producing in India adds to India's GDP but not fully to India's national income."
+      },
+      {
+        "heading": "From GDP to National Income",
+        "paragraphs": [
+          "Adding net factor income from abroad (NFIA) converts a domestic aggregate into a national aggregate. NFIA is factor income earned by residents from the rest of the world minus factor income earned by non-residents in the domestic territory, and it can be negative.",
+          "Subtracting depreciation (consumption of fixed capital) converts gross into net. Subtracting net indirect taxes, that is indirect taxes minus subsidies, converts market price into factor cost, which is the income received by factors of production."
+        ],
+        "bullets": [
+          "$GNP_{MP} = GDP_{MP} + NFIA$",
+          "$NNP_{MP} = GNP_{MP} - \\text{Depreciation}$",
+          "$NNP_{FC} = NNP_{MP} - \\text{Net Indirect Taxes}$ and is called national income",
+          "$NDP_{MP} = GDP_{MP} - \\text{Depreciation}$ gives domestic income at market price in net terms"
+        ],
+        "table": {
+          "caption": "The four crossings that produce every aggregate",
+          "headers": [
+            "Aggregate",
+            "Territory or residents",
+            "Gross or net",
+            "Price basis"
+          ],
+          "rows": [
+            [
+              "$GDP_{MP}$",
+              "Domestic territory",
+              "Gross",
+              "Market price"
+            ],
+            [
+              "$GNP_{MP}$",
+              "Residents (normal)",
+              "Gross",
+              "Market price"
+            ],
+            [
+              "$NNP_{FC}$ = National Income",
+              "Residents (normal)",
+              "Net",
+              "Factor cost"
+            ],
+            [
+              "$NDP_{FC}$",
+              "Domestic territory",
+              "Net",
+              "Factor cost"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Three Methods and Related Income Concepts",
+        "paragraphs": [
+          "The value added method sums gross value added of farms, firms and service providers. The income method sums compensation of employees, rent, interest, profit and mixed income of the self-employed, and the expenditure method sums consumption, investment, government purchases and net exports. In principle all three give the same GDP.",
+          "Private income is the income accruing to the private sector from domestic production plus NFIA and net current transfers. Personal income deducts corporation tax and undistributed corporate profits, and disposable income deducts personal taxes such as income tax from personal income."
+        ],
+        "bullets": [
+          "Value added method starts from production and excludes double counting",
+          "Income method counts factor incomes, including mixed income of own-account workers",
+          "Expenditure method: $GDP_{MP} = C + I + G + (X - M)$ for the whole economy",
+          "Transfer payments are not factor incomes because no production is received in return"
+        ]
+      },
+      {
+        "heading": "Exclusions and Limits of GDP",
+        "paragraphs": [
+          "Transfer payments, second-hand sales (except a dealer's commission or brokerage), purely financial transactions and intermediate purchases are excluded because they do not add current production. Services of owner-occupied houses are treated specially through imputation in national accounts.",
+          "GDP is a measure of production, not welfare. It does not by itself show income distribution, unpaid household work, leisure, environmental damage or externalities, so a rise in GDP need not mean an equal rise in well-being for every household."
+        ],
+        "bullets": [
+          "Second-hand car sale: only the current commission of the dealer is current production",
+          "Old-age pension and unemployment allowance are transfers, excluded from factor income",
+          "Illegal activities and unpaid domestic services are generally outside measured GDP",
+          "Per capita income ($NNP_{FC}$ divided by population) improves comparability across countries"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "GDP at Market Price by Value Added",
+        "formula": "$GDP_{MP} = \\sum \\text{Gross Value Added}$",
+        "variablesAndUnits": "$GDP_{MP}$: gross domestic product at market price (Rs crore); value added = output - intermediate consumption, in Rs crore",
+        "trapOrCondition": "Count value added at each stage, not the full sales value of every intermediate transaction."
+      },
+      {
+        "name": "GNP at Market Price",
+        "formula": "$GNP_{MP} = GDP_{MP} + NFIA$",
+        "variablesAndUnits": "$GNP_{MP}, GDP_{MP}$ (Rs crore); $NFIA$: net factor income from abroad (Rs crore), may be negative",
+        "trapOrCondition": "NFIA is a flow of primary incomes, not capital flows such as FDI or foreign loans."
+      },
+      {
+        "name": "NNP at Factor Cost (National Income)",
+        "formula": "$NNP_{FC} = GDP_{MP} + NFIA - \\text{Depreciation} - \\text{Net Indirect Taxes}$",
+        "variablesAndUnits": "All terms in Rs crore; depreciation = consumption of fixed capital; net indirect taxes = indirect taxes - subsidies",
+        "trapOrCondition": "Do not subtract indirect taxes before subtracting depreciation when starting from $GDP_{MP}$; the order of the two adjustments does not change the result, but both must be made."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Value added to national income",
+        "problem": "An economy has sales of Rs 500 crore, a net fall in stock of Rs 20 crore, intermediate purchases of Rs 180 crore, depreciation of Rs 30 crore, net indirect taxes of Rs 20 crore and NFIA of minus Rs 10 crore. Find $GDP_{MP}$ and national income ($NNP_{FC}$).",
+        "solutionSteps": [
+          "Value of output = sales + net change in stock = $500 - 20 = 480$ crore",
+          "$GDP_{MP}$ = value added = $480 - 180 = 300$ crore",
+          "National income = $GDP_{MP} + NFIA - \\text{depreciation} - \\text{NIT} = 300 - 10 - 30 - 20 = 240$ crore"
+        ],
+        "finalAnswer": "$GDP_{MP}$ = Rs 300 crore; $NNP_{FC}$ (national income) = Rs 240 crore."
+      },
+      {
+        "title": "Case: Count it or exclude it?",
+        "problem": "Decide whether each item adds to current GDP: (i) wheat bought by a flour mill, (ii) bread sold to households, (iii) a broker's commission on sale of an old house, (iv) unemployment allowance paid by government.",
+        "solutionSteps": [
+          "(i) Wheat is intermediate consumption of the mill, so only the mill's value added counts",
+          "(ii) Bread sold for final consumption is a final good and counts at its value",
+          "(iii) The commission is a current service, so it counts; the price of the old house does not",
+          "(iv) Unemployment allowance is a transfer payment with no current production in return, so it is excluded"
+        ],
+        "finalAnswer": "Count (ii) fully and (iii) only for commission; exclude (i) as an intermediate and (iv) as a transfer from GDP."
+      }
+    ],
+    "rapidRevision": [
+      "GDP: production within domestic territory in an accounting year, at market price, gross of depreciation",
+      "GNP = GDP + NFIA; NFIA = residents' factor income from abroad minus non-residents' income here",
+      "NNP = GNP - depreciation; NDP = GDP - depreciation",
+      "NNP at FC = national income; convert MP to FC by subtracting net indirect taxes",
+      "Value added = output - intermediate consumption; avoids double counting",
+      "Three methods: value added, income, expenditure $C + I + G + (X - M)$",
+      "Personal income = private income - corporation tax - undistributed profits",
+      "Disposable income = personal income - personal taxes; per capita income = income divided by population"
+    ],
+    "mnemonics": [
+      "G-D-N crossing: Gross to Net subtract Depreciation; Domestic to National add NFIA; Market to Factor subtract NIT",
+      "FINAL check for inclusion: Final good, Current production, no double count, value Added counted, transfers Left out"
+    ],
+    "ncertHighlights": [
+      "Trap: remittances sent by residents working abroad are factor income only to the extent they are earnings; capital transfers and gifts are not NFIA",
+      "Trap: depreciation is not a cash payment to anyone in the current year; it is the wear and tear of fixed capital",
+      "Trap: subsidies are negative indirect taxes; net indirect taxes can fall when subsidies rise",
+      "Distinguish private income (sector that receives it) from personal income (households actually receive after corporate retention)"
+    ],
+    "faqs": [
+      {
+        "question": "Why is national income measured at factor cost and not market price?",
+        "answer": "Factor cost is the income actually received by labour, land, capital and enterprise. Market price includes indirect taxes that go to government and excludes subsidies, so it overstates or understates factor incomes."
+      },
+      {
+        "question": "Can GNP be less than GDP?",
+        "answer": "Yes. If NFIA is negative, meaning non-residents earn more factor income in the domestic territory than residents earn abroad, then $GNP_{MP} = GDP_{MP} + NFIA$ is smaller than GDP."
+      },
+      {
+        "question": "Why are second-hand goods excluded from GDP?",
+        "answer": "Their value was already counted in GDP in the year they were first produced. Counting the full resale price again would double count old production; only a current service such as brokerage is new production."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-2-money-and-banking",
+    "slug": "money-and-banking",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 2,
+    "title": "Money and Banking",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (leec1)",
+        "readerHref": "/reader?book=leec1&ch=2&title=Class%2012%20Economics%20%E2%80%94%20Money%20and%20Banking",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec102.pdf"
+      }
+    ],
+    "excerpt": "From barter's double coincidence of wants to the RBI and credit creation: what money does and how banks multiply deposits.",
+    "readTime": "9 min",
+    "keyTakeaway": "Money solves the barter problem of double coincidence of wants by acting as a medium of exchange, measure of value and store of value. In a modern economy the central bank controls credit conditions while commercial banks accept deposits and create credit through lending.",
+    "sections": [
+      {
+        "heading": "Why Money Exists: Functions of Money",
+        "paragraphs": [
+          "In barter, exchange requires a double coincidence of wants: the potter must want grain exactly when the farmer wants a pot. Money removes this problem because a generally acceptable medium of exchange need not be wanted by the seller for its own sake.",
+          "Money also serves as a unit of account in which prices and debts are expressed, a store of value that transfers purchasing power over time, and a standard of deferred payments for loans and future contracts."
+        ],
+        "bullets": [
+          "Medium of exchange: settles transactions without double coincidence of wants",
+          "Measure of value: one unit expresses prices of all goods in a common unit",
+          "Store of value: purchasing power can be held and spent later",
+          "Standard of deferred payment: loans and EMIs are written in money terms"
+        ],
+        "callout": "Exam trap: money has no intrinsic use value like a commodity; its acceptability rests on general trust and legal backing, and modern money is largely managed by the central bank and commercial banks."
+      },
+      {
+        "heading": "The Central Bank: Reserve Bank of India",
+        "paragraphs": [
+          "The Reserve Bank of India (RBI), established in 1935 and nationalised in 1949, is the apex monetary authority. It issues currency notes (except one-rupee notes and coins issued by the government), acts as banker to the government, and lends to commercial banks in emergencies as lender of last resort.",
+          "The RBI also controls credit through instruments such as the repo rate, bank rate, cash reserve ratio and open market operations, supervises banks, manages reserves and acts as custodian of foreign exchange."
+        ],
+        "bullets": [
+          "Authority of currency issue and banker to the central and state governments",
+          "Bankers' bank: holds reserves of commercial banks and rediscounts their bills",
+          "Controller of credit: quantitative and qualitative instruments affect lending",
+          "Custodian of foreign exchange reserves and manager of external value of the rupee"
+        ],
+        "table": {
+          "caption": "Key monetary instruments at a glance",
+          "headers": [
+            "Instrument",
+            "Meaning",
+            "Effect of a rise"
+          ],
+          "rows": [
+            [
+              "Repo rate",
+              "RBI lends to banks against securities",
+              "Borowing costlier; credit tends to contract"
+            ],
+            [
+              "Reverse repo rate",
+              "RBI absorbs funds from banks",
+              "Banks park more with RBI; liquidity falls"
+            ],
+            [
+              "Cash reserve ratio (CRR)",
+              "Share of deposits kept with RBI",
+              "Less lendable funds; credit contracts"
+            ],
+            [
+              "Bank rate",
+              "RBI rediscount rate for long-term funds",
+              "Costlier long-term funds; credit costly"
+            ],
+            [
+              "Open market purchase",
+              "RBI buys securities from market",
+              "Rupee liquidity injected; credit expands"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Commercial Banks and Credit Creation",
+        "paragraphs": [
+          "Commercial banks accept demand deposits (current and savings accounts, withdrawable by cheque) and time deposits for a fixed period, lend to firms and households, provide cheque and payment services and create credit. Deposits are their main liability and loans their main asset.",
+          "Banks keep only a fraction of deposits as reserves and lend the rest. The borrower spends the loan, the amount returns as a deposit in another bank, and fresh lending can occur again, so deposits and credit multiply up to the limit set by the reserve ratio."
+        ],
+        "bullets": [
+          "Demand deposits are part of money supply; time deposits are near-money in broad money",
+          "Lending power is limited by required reserves (CRR plus SLR in the simple school model)",
+          "Credit creation stops when loans leak out as cash or excess reserves are desired",
+          "Banks earn the spread between lending rates and deposit rates"
+        ]
+      },
+      {
+        "heading": "Money Supply and Credit Control",
+        "paragraphs": [
+          "Money supply in India is measured as currency with the public plus demand deposits and other deposits with the RBI ($M_1$, narrow money), and $M_3$ (broad money) adds net time deposits of banks to $M_1$. Wider measures add post office deposits and are less important for policy.",
+          "To restrain inflation the RBI raises rates or reserve ratios or sells securities; to support activity it does the reverse. Qualitative tools such as margin requirements and credit rationing affect specific uses of credit rather than its total volume."
+        ],
+        "bullets": [
+          "$M_1$ is the most liquid measure; $M_3$ is the headline broad money aggregate",
+          "CRR is held with the RBI; SLR is held by the bank itself in approved assets",
+          "Margin requirement: minimum own contribution borrowers must make for a loan",
+          "Selective controls can curb speculative lending without stopping all credit"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Narrow Money Supply (M1)",
+        "formula": "$M_1 = CU + DD + OD_{RBI}$",
+        "variablesAndUnits": "$CU$: currency with the public (Rs crore); $DD$: demand deposits with banks (Rs crore); $OD_{RBI}$: other deposits with RBI (Rs crore)",
+        "trapOrCondition": "$M_1$ includes currency with the public, not cash held in bank vaults, which is already counted inside deposits."
+      },
+      {
+        "name": "Broad Money Supply (M3)",
+        "formula": "$M_3 = M_1 + \\text{Net Time Deposits}$",
+        "variablesAndUnits": "$M_3, M_1$ and net time deposits (time deposits minus inter-bank deposits) in Rs crore",
+        "trapOrCondition": "Time deposits cannot be withdrawn by cheque on demand, so they belong to broad money, not $M_1$."
+      },
+      {
+        "name": "Credit (Deposit) Multiplier in the Simple Model",
+        "formula": "$\\text{Total Deposits} = \\frac{1}{LRR} \\times \\text{Initial Deposits}$",
+        "variablesAndUnits": "$LRR$: legal reserve ratio, taken as CRR + SLR in the simple model (dimensionless); deposits in Rs crore",
+        "trapOrCondition": "Valid only with no cash leakage, no desired excess reserves and willing borrowers; the multiplier is $1/LRR$ and credit created is total deposits minus the initial deposit."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Credit creation by banks",
+        "problem": "The legal reserve ratio is 20 percent and a fresh deposit of Rs 1,000 crore enters the banking system. Find total deposits and total credit created in the simple model.",
+        "solutionSteps": [
+          "Multiplier $= 1/LRR = 1/0.20 = 5$",
+          "Total deposits $= 5 \\times 1,000 = 5,000$ crore",
+          "Credit created = total deposits - initial deposit = $5,000 - 1,000 = 4,000$ crore"
+        ],
+        "finalAnswer": "Total deposits Rs 5,000 crore and credit created Rs 4,000 crore."
+      },
+      {
+        "title": "Case: RBI buys securities in the open market",
+        "problem": "Inflation is high, yet a newspaper reports the RBI purchased government securities worth Rs 10,000 crore. State the effect on liquidity and whether this fits the inflation situation.",
+        "solutionSteps": [
+          "When RBI buys securities it pays rupees to sellers, injecting reserve money into banks",
+          "Banks' lendable funds rise, so credit and money supply expand",
+          "This is expansionary and does not fit high inflation; containing inflation requires selling securities or raising rates and ratios"
+        ],
+        "finalAnswer": "The purchase expands liquidity and credit, so it works against inflation control; the RBI would normally sell securities instead."
+      }
+    ],
+    "rapidRevision": [
+      "Barter needs double coincidence of wants; money removes it as medium of exchange",
+      "Functions: medium of exchange, measure of value, store of value, deferred payments",
+      "$M_1 = CU + DD +$ other deposits with RBI; $M_3 = M_1 +$ net time deposits",
+      "RBI: currency authority, banker to government, bankers' bank, lender of last resort",
+      "CRR kept with RBI; SLR kept by banks themselves in specified liquid assets",
+      "Repo rise makes borrowing costlier; open market sale drains liquidity",
+      "Credit multiplier $= 1/LRR$; total deposits $=$ initial deposits times multiplier",
+      "Qualitative tools: margin requirements, moral suasion and credit rationing target specific uses"
+    ],
+    "mnemonics": [
+      "MMSD money jobs: Medium of exchange, Measure of value, Store of value, Deferred-payment standard",
+      "RBI as CRB-L: Currency issuer, Regulator of banks, Banker to government, Lender of last resort"
+    ],
+    "ncertHighlights": [
+      "Trap: CRR is deposited with the RBI, while SLR is maintained by the bank itself; do not interchange them",
+      "Trap: a higher repo rate discourages bank borrowing from RBI, it does not directly pay depositors more",
+      "Trap: credit creation multiplies deposits, but it is limited by reserves, cash leakage and demand for loans",
+      "Distinguish money supply (stock held by public) from money flow in transactions during a period"
+    ],
+    "faqs": [
+      {
+        "question": "How do commercial banks create money?",
+        "answer": "They lend most of each deposit while keeping required reserves. The loan is spent and redeposited in the banking system, allowing a fresh round of lending until total deposits reach the initial deposit divided by the reserve ratio."
+      },
+      {
+        "question": "Why is the central bank called the lender of last resort?",
+        "answer": "When commercial banks cannot get funds elsewhere in a crisis, the RBI lends to them against approved securities, preventing a liquidity shortage from turning into bank failures."
+      },
+      {
+        "question": "What is the difference between M1 and M3?",
+        "answer": "M1 is narrow money: currency with the public plus demand deposits and other deposits with the RBI. M3 is broad money and additionally includes net time deposits, which are less liquid because they cannot be withdrawn on demand by cheque."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-3-determination-of-income-and-employment",
+    "slug": "determination-of-income-and-employment",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 3,
+    "title": "Determination of Income and Employment",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (leec1)",
+        "readerHref": "/reader?book=leec1&ch=3&title=Class%2012%20Economics%20%E2%80%94%20Determination%20of%20Income%20and%20Employment",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec103.pdf"
+      }
+    ],
+    "excerpt": "Aggregate demand, the consumption function and the multiplier: how equilibrium income is determined below full employment.",
+    "readTime": "10 min",
+    "keyTakeaway": "In the Keynesian cross, equilibrium income is where aggregate demand equals aggregate supply (income). Autonomous consumption and investment, channelled through the marginal propensity to consume, determine output, and the multiplier magnifies any change in autonomous spending.",
+    "sections": [
+      {
+        "heading": "Aggregate Demand and the Consumption Function",
+        "paragraphs": [
+          "In a two-sector economy aggregate demand is $AD = C + I$, where $C$ is planned consumption expenditure and $I$ is planned investment. Consumption depends on income: $C = \\bar{C} + bY$, where $\\bar{C}$ is autonomous consumption spent even at zero income and $b$ is the marginal propensity to consume (MPC).",
+          "MPC is the fraction of an extra rupee of income spent on consumption, so $0 < MPC < 1$ in the standard model. The marginal propensity to save (MPS) is the fraction not spent, and $MPC + MPS = 1$ because extra income is either consumed or saved."
+        ],
+        "bullets": [
+          "Autonomous consumption $\\bar{C} > 0$: consumption continues at zero income by borrowing or dissaving",
+          "Slope of the consumption curve is MPC; slope of the saving curve is MPS",
+          "Average propensity to consume ($APC = C/Y$) falls as income rises and can exceed 1 at low income",
+          "MPS $= 1 - MPC$; a higher MPC means a steeper consumption curve and a larger multiplier"
+        ],
+        "callout": "Exam trap: at zero income APC is undefined or effectively infinite because consumption is positive while income is zero; MPC, not APC, drives the multiplier."
+      },
+      {
+        "heading": "Equilibrium Income and Saving-Investment",
+        "paragraphs": [
+          "Aggregate supply in the simple model is income $Y$, and equilibrium occurs where planned $AD$ equals $Y$. Equivalently, planned saving equals planned investment ($S = I$) in the two-sector model, because income not consumed is saved.",
+          "At equilibrium, ex ante (planned) saving and investment are equal, and ex post (actual) identities also hold. Out of equilibrium, unintended inventory changes signal firms to expand or contract output toward equilibrium."
+        ],
+        "bullets": [
+          "Equilibrium condition: $Y = C + I$, or $S = I$ (ex ante, two-sector model)",
+          "Excess inventory means AD is below output; firms cut production and income falls",
+          "Shortage of stock means AD exceeds output; firms expand production and income rises",
+          "Paradox of thrift: a universal rise in saving propensity can lower equilibrium income"
+        ],
+        "table": {
+          "caption": "MPC, MPS and the multiplier",
+          "headers": [
+            "MPC (b)",
+            "MPS (1 - b)",
+            "Multiplier k = 1/(1 - b)",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "0.50",
+              "0.50",
+              "2",
+              "Half of extra income is spent again"
+            ],
+            [
+              "0.75",
+              "0.25",
+              "4",
+              "Extra spending circulates four rounds"
+            ],
+            [
+              "0.80",
+              "0.20",
+              "5",
+              "Leakage into saving is small"
+            ],
+            [
+              "0.90",
+              "0.10",
+              "10",
+              "Very large multiplier as MPC approaches 1"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The Investment Multiplier",
+        "paragraphs": [
+          "An increase in investment raises income of producers of capital goods, who spend part of it on consumption, creating income for others, and the rounds continue with declining amounts. Total income therefore rises by more than the initial investment.",
+          "$k = \\Delta Y/\\Delta I = 1/(1 - MPC) = 1/MPS$. The multiplier is larger when MPC is higher because less of each round leaks into saving. In economies with taxes and imports, leakages are larger and the standard simple multiplier overstates the effect."
+        ],
+        "bullets": [
+          "Initial investment is autonomous spending; induced consumption sustains later rounds",
+          "$k = 1/MPS$: saving is the leakage in the two-sector model",
+          "Multiplier works in reverse too: a fall in investment cuts income by $k$ times",
+          "Time and capacity limits matter: full-employment ceilings stop real expansion"
+        ]
+      },
+      {
+        "heading": "Excess and Deficient Demand",
+        "paragraphs": [
+          "Equilibrium may lie below full employment, leaving involuntary unemployment, which is deficient demand. If aggregate demand at full employment exceeds full-employment output, prices are pulled up: this is excess demand, associated with an inflationary gap.",
+          "Deficient demand is corrected by raising aggregate demand through higher government spending, tax cuts or monetary easing. Excess demand is corrected by reducing demand through lower spending, higher taxes or monetary tightening, always considering lags and distribution effects."
+        ],
+        "bullets": [
+          "Deficient demand: $AD$ below full-employment output; unemployment and slack",
+          "Excess demand: $AD$ above full-employment output; demand-pull inflationary pressure",
+          "Inflationary gap is measured at full-employment output, not at actual output",
+          "Stabilisation tools work through fiscal policy and monetary policy together"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Consumption Function",
+        "formula": "$C = \\bar{C} + bY$",
+        "variablesAndUnits": "$C$: planned consumption (Rs crore); $\\bar{C}$: autonomous consumption (Rs crore); $b = MPC$ (dimensionless, $0<b<1$); $Y$: income (Rs crore)",
+        "trapOrCondition": "The intercept is autonomous consumption at zero income; $b$ is MPC, not APC ($C/Y$)."
+      },
+      {
+        "name": "Equilibrium Income (Two-Sector Model)",
+        "formula": "$Y = \\frac{\\bar{C} + \\bar{I}}{1 - b}$",
+        "variablesAndUnits": "$Y$: equilibrium income (Rs crore); $\\bar{C}, \\bar{I}$: autonomous consumption and investment (Rs crore); $b$: MPC",
+        "trapOrCondition": "Derived from $Y = \\bar{C} + bY + \\bar{I}$; valid for the simple two-sector model without taxes and government."
+      },
+      {
+        "name": "Investment Multiplier",
+        "formula": "$k = \\frac{\\Delta Y}{\\Delta I} = \\frac{1}{1 - MPC} = \\frac{1}{MPS}$",
+        "variablesAndUnits": "$k$: multiplier (dimensionless); $\\Delta Y, \\Delta I$: changes in income and investment (Rs crore); MPC and MPS dimensionless",
+        "trapOrCondition": "Assumes spare capacity and no price change; at full employment extra demand mainly raises prices."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Equilibrium income",
+        "problem": "Autonomous consumption is Rs 50 crore, MPC is 0.8 and autonomous investment is Rs 70 crore. Find equilibrium income and consumption.",
+        "solutionSteps": [
+          "Denominator $1 - b = 1 - 0.8 = 0.2$",
+          "$Y = (50 + 70)/0.2 = 120/0.2 = 600$ crore",
+          "Consumption $C = 50 + 0.8 \\times 600 = 530$ crore, and $C + I = 530 + 70 = 600 = Y$, checking equilibrium"
+        ],
+        "finalAnswer": "Equilibrium income is Rs 600 crore with consumption of Rs 530 crore."
+      },
+      {
+        "title": "Numerical: Multiplier effect",
+        "problem": "Investment rises by Rs 100 crore and MPC is 0.75. Calculate the change in equilibrium income, and state the saving leakage per round.",
+        "solutionSteps": [
+          "$MPS = 1 - 0.75 = 0.25$, so $k = 1/0.25 = 4$",
+          "$\\Delta Y = k \\times \\Delta I = 4 \\times 100 = 400$ crore",
+          "Each income round leaks 25 percent into saving, which limits the total expansion to four times the initial investment"
+        ],
+        "finalAnswer": "Income rises by Rs 400 crore; the multiplier is 4."
+      }
+    ],
+    "rapidRevision": [
+      "Two-sector $AD = C + I$; consumption $C = \\bar{C} + bY$ with $b = MPC$",
+      "MPC + MPS = 1; higher MPC gives steeper consumption curve and bigger multiplier",
+      "Equilibrium: $Y = AD$ or planned $S = I$ (ex ante)",
+      "Equilibrium income $Y = (\\bar{C} + \\bar{I})/(1-b)$ in the simple model",
+      "Multiplier $k = 1/(1-MPC) = 1/MPS = \\Delta Y/\\Delta I$",
+      "Excess demand at full employment creates an inflationary gap and price pressure",
+      "Deficient demand leaves involuntary unemployment; paradox of thrift lowers income",
+      "Correction: fiscal and monetary expansion for deficient demand, contraction for excess demand"
+    ],
+    "mnemonics": [
+      "MPC-MPS see-saw: MPC up, MPS down, multiplier up; they always sum to one",
+      "AD = AS at equilibrium, S = I planned; inventories push output to balance"
+    ],
+    "ncertHighlights": [
+      "Trap: APC can be above 1 at low incomes (dissaving), but MPC is always between 0 and 1 in this model",
+      "Trap: the multiplier relates changes in income to changes in autonomous investment, not total income levels",
+      "Trap: ex ante saving equals ex ante investment only at equilibrium; ex post they are always equal by definition",
+      "Inflationary gap is excess of anticipated demand over full-employment output, not over current output"
+    ],
+    "faqs": [
+      {
+        "question": "Why does income rise by more than the initial investment?",
+        "answer": "The investment creates income for its recipients, who consume a fraction MPC of it, creating income for others. Successive rounds of induced consumption add smaller amounts, and their sum is the initial investment multiplied by $1/(1-MPC)$."
+      },
+      {
+        "question": "What is the paradox of thrift?",
+        "answer": "If everyone tries to save more, consumption falls, aggregate demand and income fall, and total saving may end unchanged or lower. Increased thrift in a depressed economy contracts income rather than raising investment."
+      },
+      {
+        "question": "How is equilibrium reached when AD is below output?",
+        "answer": "Unsold stock piles up, signalling firms to cut production and employment. Income falls until planned consumption plus investment equals the reduced output."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-4-government-budget-and-the-economy",
+    "slug": "government-budget-and-the-economy",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 4,
+    "title": "Government Budget and the Economy",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (leec1)",
+        "readerHref": "/reader?book=leec1&ch=4&title=Class%2012%20Economics%20%E2%80%94%20Government%20Budget%20and%20the%20Economy",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec104.pdf"
+      }
+    ],
+    "excerpt": "Receipts, expenditure and the three deficits: how the budget allocates resources, redistributes income and stabilises demand.",
+    "readTime": "9 min",
+    "keyTakeaway": "The government budget is an annual statement of estimated receipts and expenditure. Classifying receipts and expenditure as revenue or capital reveals the revenue deficit, fiscal deficit and primary deficit, each measuring a different aspect of government borrowing and sustainability.",
+    "sections": [
+      {
+        "heading": "Receipts: Revenue and Capital",
+        "paragraphs": [
+          "Revenue receipts neither create a liability nor reduce government assets: tax revenue and non-tax revenue such as interest, dividends, fees and fines. They are recurring in nature and must be met from current resources.",
+          "Capital receipts either create a liability or reduce assets: borrowings (market loans, external loans), disinvestment proceeds from selling PSU shares, and recovery of loans previously given. Borrowings are debt-creating; disinvestment is not."
+        ],
+        "bullets": [
+          "Tax revenue: direct (income tax) and indirect (GST, customs) taxes",
+          "Non-tax revenue: dividends, interest received, fees, fines and escheat",
+          "Borrowings create repayment liability and interest burden",
+          "Disinvestment reduces government assets but creates no liability"
+        ],
+        "callout": "Exam trap: borrowings and disinvestment are both capital receipts, but only borrowings must be repaid with interest; classifying by source alone misleads deficit analysis."
+      },
+      {
+        "heading": "Expenditure and the Three Deficits",
+        "paragraphs": [
+          "Revenue expenditure neither creates an asset nor reduces a liability: salaries, subsidies, pensions and interest payments. Capital expenditure creates an asset (roads, schools) or reduces a liability (repayment of loans).",
+          "The revenue deficit is revenue expenditure minus revenue receipts, showing dissaving on current account. The fiscal deficit is total expenditure minus receipts other than borrowings, and equals the government's borrowing requirement. The primary deficit removes interest payments to show current policy borrowing."
+        ],
+        "bullets": [
+          "Interest payments are revenue expenditure but excluded to get the primary deficit",
+          "Fiscal deficit indicates total borrowing needed during the year",
+          "Revenue deficit is a subset of fiscal deficit; current dissaving must be financed by borrowing",
+          "Capital expenditure builds assets; capital receipts like loan recovery reduce government lending"
+        ],
+        "table": {
+          "caption": "Deficit concepts to distinguish in numerical questions",
+          "headers": [
+            "Deficit",
+            "Formula",
+            "What it shows"
+          ],
+          "rows": [
+            [
+              "Revenue deficit",
+              "Revenue expenditure - revenue receipts",
+              "Borrowing to meet day-to-day expenditure"
+            ],
+            [
+              "Fiscal deficit",
+              "Total expenditure - (revenue receipts + non-debt capital receipts)",
+              "Total borrowing requirement of government"
+            ],
+            [
+              "Primary deficit",
+              "Fiscal deficit - interest payments",
+              "Borrowing due to current policies, excluding past debt interest"
+            ],
+            [
+              "Balanced budget",
+              "Total receipts = total expenditure",
+              "No net borrowing; overall receipts cover spending"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Objectives of the Budget",
+        "paragraphs": [
+          "The budget allocates resources by funding public and merit goods such as roads, health and education that private markets underprovide, and by discouraging harmful or socially costly production through taxes. It redistributes income through progressive taxation and subsidies or transfers to the poor.",
+          "It stabilises the economy by managing aggregate demand: deficit spending supports demand in recession, while surpluses or restraint cool excess demand in inflation. Managing public enterprises is a further objective of budgetary policy."
+        ],
+        "bullets": [
+          "Allocation: public goods, infrastructure and merit goods; taxes on externalities",
+          "Redistribution: progressive direct taxes, subsidies and welfare spending",
+          "Stabilisation: counter-cyclical fiscal stance in booms and slumps",
+          "Public sector management through investment and disinvestment decisions"
+        ]
+      },
+      {
+        "heading": "Balance, Deficits and Sustainability",
+        "paragraphs": [
+          "A balanced budget has total receipts equal to total expenditure, a surplus budget has receipts greater, and a deficit budget has expenditure greater, with the gap termed fiscal deficit when borrowings are excluded from receipts. The desired stance depends on the economic situation.",
+          "Persistent revenue deficits are a concern because borrowings then finance consumption rather than assets, raising interest burden. Fiscal rules such as the FRBM framework aim to limit deficits and debt, but the appropriate path must balance growth needs with sustainability."
+        ],
+        "bullets": [
+          "Deficit is not automatically bad: borrowing for productive capital assets can raise future income",
+          "Revenue deficit financing current consumption by debt is generally viewed unfavourably",
+          "Interest payments can crowd out development expenditure over time",
+          "Debt sustainability depends on growth, interest rates and the primary balance"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Fiscal Deficit",
+        "formula": "$\\text{Fiscal Deficit} = \\text{Total Expenditure} - (\\text{Revenue Receipts} + \\text{Non-Debt Capital Receipts})$",
+        "variablesAndUnits": "All terms in Rs crore; non-debt capital receipts = disinvestment + loan recoveries; borrowings excluded from receipts",
+        "trapOrCondition": "Fiscal deficit equals the borrowing requirement including interest payments; it is not total expenditure minus total receipts including borrowings, which is zero by construction."
+      },
+      {
+        "name": "Revenue Deficit",
+        "formula": "$\\text{Revenue Deficit} = \\text{Revenue Expenditure} - \\text{Revenue Receipts}$",
+        "variablesAndUnits": "All terms in Rs crore; only revenue account items enter",
+        "trapOrCondition": "Capital receipts such as borrowings or disinvestment never enter the revenue deficit calculation."
+      },
+      {
+        "name": "Primary Deficit",
+        "formula": "$\\text{Primary Deficit} = \\text{Fiscal Deficit} - \\text{Interest Payments}$",
+        "variablesAndUnits": "All terms in Rs crore; interest payments are revenue expenditure on past debt",
+        "trapOrCondition": "A primary surplus (negative primary deficit) means current non-interest policies bring in more than they spend, even if total fiscal deficit remains positive."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Computing the three deficits",
+        "problem": "Revenue receipts are Rs 600 crore, revenue expenditure Rs 750 crore, non-debt capital receipts Rs 100 crore, capital expenditure Rs 150 crore and interest payments Rs 80 crore. Find revenue deficit, fiscal deficit and primary deficit.",
+        "solutionSteps": [
+          "Revenue deficit $= 750 - 600 = 150$ crore",
+          "Total expenditure $= 750 + 150 = 900$ crore; fiscal deficit $= 900 - (600 + 100) = 200$ crore",
+          "Primary deficit $= 200 - 80 = 120$ crore"
+        ],
+        "finalAnswer": "Revenue deficit Rs 150 crore, fiscal deficit Rs 200 crore and primary deficit Rs 120 crore."
+      },
+      {
+        "title": "Case: Classify receipts and expenditure",
+        "problem": "Classify: (i) GST collection, (ii) market borrowings, (iii) proceeds from selling PSU shares, (iv) interest paid on past loans, (v) building a national highway.",
+        "solutionSteps": [
+          "(i) GST is tax revenue receipt; (ii) borrowings are liability-creating capital receipts; (iii) disinvestment is a non-debt capital receipt reducing assets",
+          "(iv) Interest paid is revenue expenditure; (v) highway construction is capital expenditure creating an asset"
+        ],
+        "finalAnswer": "Revenue receipts: (i). Capital receipts: (ii) debt-creating and (iii) non-debt. Revenue expenditure: (iv). Capital expenditure: (v)."
+      }
+    ],
+    "rapidRevision": [
+      "Revenue receipts: no liability created, no asset reduced; taxes and non-tax income",
+      "Capital receipts: borrowings (liability) and disinvestment or loan recovery (asset reduction)",
+      "Revenue expenditure: no asset created, no liability reduced; salaries, subsidies, interest",
+      "Capital expenditure: creates asset or reduces liability",
+      "Revenue deficit = revenue expenditure - revenue receipts",
+      "Fiscal deficit = total expenditure - receipts excluding borrowings = borrowing requirement",
+      "Primary deficit = fiscal deficit - interest payments",
+      "Budget roles: allocation, redistribution, stabilisation, managing public enterprises"
+    ],
+    "mnemonics": [
+      "Revenue account repeats yearly; Capital account changes balance sheet (assets or liabilities)",
+      "Fiscal is Full borrowing, Primary removes Past interest, Revenue is Running (current) shortfall"
+    ],
+    "ncertHighlights": [
+      "Trap: disinvestment is a capital receipt but not a borrowing, so it reduces fiscal deficit without adding debt",
+      "Trap: interest receipts are revenue receipts, while interest payments are revenue expenditure",
+      "Trap: a balanced revenue budget can coexist with a fiscal deficit if capital expenditure exceeds non-debt capital receipts",
+      "Printed budget figures are estimates; revisions during the year are not the budgeted deficits"
+    ],
+    "faqs": [
+      {
+        "question": "Why is fiscal deficit called the borrowing requirement?",
+        "answer": "It is total expenditure minus all receipts other than borrowings. The government must borrow exactly this amount (plus other financing) to meet the excess of spending over non-borrowed receipts."
+      },
+      {
+        "question": "Is a fiscal deficit always harmful?",
+        "answer": "No. Borrowing to create productive assets can raise future income and debt-servicing capacity. Concern rises when borrowing finances current consumption through a revenue deficit or when interest burden grows faster than income."
+      },
+      {
+        "question": "How does the budget redistribute income?",
+        "answer": "Progressive taxes take a larger share from higher incomes, while subsidies, pensions and welfare expenditure transfer resources to poorer households, reducing inequality of disposable income and consumption."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-5-open-economy-macroeconomics",
+    "slug": "open-economy-macroeconomics",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 5,
+    "title": "Open Economy Macroeconomics",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (leec1)",
+        "readerHref": "/reader?book=leec1&ch=5&title=Class%2012%20Economics%20%E2%80%94%20Open%20Economy%20Macroeconomics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec105.pdf"
+      }
+    ],
+    "excerpt": "Exchange rates, the balance of payments and foreign exchange reserves: how an economy trades and borrows with the rest of the world.",
+    "readTime": "9 min",
+    "keyTakeaway": "An open economy trades goods, services and assets with the rest of the world. The exchange rate is determined by demand and supply of foreign exchange under a managed float in India, and the balance of payments records current and capital transactions, with reserves absorbing any overall imbalance.",
+    "sections": [
+      {
+        "heading": "Exchange Rate Systems",
+        "paragraphs": [
+          "The exchange rate is the price of one currency in terms of another, for example rupees per US dollar. Under a fixed system the central bank maintains a declared parity, under a flexible system market demand and supply determine the rate, and under a managed float (dirty float) the rate is market-determined with central bank intervention.",
+          "India follows a managed floating system: the Reserve Bank intervenes to curb excessive volatility without fixing a rate. Appreciation means domestic currency becomes stronger (fewer rupees per dollar), depreciation means it becomes weaker (more rupees per dollar)."
+        ],
+        "bullets": [
+          "Fixed rate: government or central bank sets and defends the parity",
+          "Flexible rate: determined by demand for and supply of foreign exchange",
+          "Managed float: market rate with periodic central bank intervention",
+          "Spot rate is for immediate delivery; forward rate is agreed today for future delivery"
+        ],
+        "callout": "Exam trap: a rise in rupees per dollar is depreciation of the rupee, not appreciation; always state whose unit is being priced."
+      },
+      {
+        "heading": "Foreign Exchange Market and Determination",
+        "paragraphs": [
+          "Demand for foreign exchange arises from imports, foreign travel and education, investment abroad and repayment obligations; its curve slopes downward because a cheaper foreign currency makes imports cheaper. Supply comes from exports, foreign investment, remittances and tourist spending in India, and slopes upward.",
+          "In a flexible system the equilibrium rate equates demand and supply. Increased import demand shifts demand right and depreciates the domestic currency; increased exports or capital inflow shifts supply right and appreciates it, other things equal."
+        ],
+        "bullets": [
+          "Demand curve slopes down; supply curve slopes up in foreign-currency quantity",
+          "Depreciation makes exports cheaper for foreigners and imports costlier at home",
+          "Appreciation has the opposite competitiveness effect",
+          "RBI intervention through buying or selling dollars limits sharp movements"
+        ],
+        "table": {
+          "caption": "Current account versus capital account",
+          "headers": [
+            "Account",
+            "Records",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Current account",
+              "Flows of goods, services, income and transfers",
+              "Merchandise exports and imports; IT services; remittances; interest paid abroad"
+            ],
+            [
+              "Capital account",
+              "Changes in foreign assets and liabilities",
+              "FDI, portfolio investment, external loans, NRI deposits, banking capital"
+            ],
+            [
+              "Reserves and errors",
+              "Financing of overall balance; statistical discrepancy",
+              "Sale or purchase of foreign currency assets by RBI; errors and omissions"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Balance of Payments Structure",
+        "paragraphs": [
+          "The balance of payments (BoP) is a systematic record of all economic transactions between residents and the rest of the world during a year, prepared on double-entry principles so that the accounting BoP always balances.",
+          "The current account covers visible trade in goods, invisibles such as services, investment income and unilateral transfers like gifts and remittances. The capital account covers transactions that change assets or liabilities, including FDI, portfolio flows and borrowings."
+        ],
+        "bullets": [
+          "Trade balance = exports of goods - imports of goods (visible balance)",
+          "Current account = trade balance + net invisibles",
+          "Overall balance = current account + capital account (before reserves and errors)",
+          "A current account deficit is financed by capital inflows or reserve drawdown"
+        ]
+      },
+      {
+        "heading": "Reserves, Trade and Capital Flows",
+        "paragraphs": [
+          "When the overall BoP is in surplus, reserves rise; in deficit they fall. The RBI buys foreign currency in surplus to prevent undue appreciation and sells it in deficit to prevent undue depreciation, within its managed float policy.",
+          "Trade in goods is only part of openness. Capital flows can finance development and stabilise payments, but volatile portfolio flows can reverse quickly, so reserve adequacy and exchange-rate flexibility together guard external stability."
+        ],
+        "bullets": [
+          "FDI is long-term direct investment; portfolio investment is more liquid and volatile",
+          "Remittances from Indians abroad are current transfers supporting the current account",
+          "Reserve accumulation is an asset purchase, shown below the overall balance",
+          "Persistent deficits financed by debt raise external vulnerability"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Trade Balance (Visible Balance)",
+        "formula": "$\\text{Trade Balance} = X_g - M_g$",
+        "variablesAndUnits": "$X_g$: exports of goods (Rs or USD crore); $M_g$: imports of goods (same currency units)",
+        "trapOrCondition": "Goods only; services and transfers are invisibles and belong with the current account, not the trade balance."
+      },
+      {
+        "name": "Current Account Balance",
+        "formula": "$\\text{Current Account} = (X_g - M_g) + \\text{Net Invisibles}$",
+        "variablesAndUnits": "Net invisibles = net services + net income + net unilateral transfers; currency units as for trade balance",
+        "trapOrCondition": "Remittances and gifts are unilateral transfers inside invisibles, not capital account items."
+      },
+      {
+        "name": "Overall Balance of Payments",
+        "formula": "$\\text{Overall BoP} = \\text{Current Account} + \\text{Capital Account}$",
+        "variablesAndUnits": "Current and capital account balances in a common currency; reserves and errors and omissions are financing or discrepancy items below this line",
+        "trapOrCondition": "By double entry the full BoP including reserves always balances; a BoP deficit means the position before reserve financing is negative."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Current account balance",
+        "problem": "Goods exports are Rs 300 crore, goods imports Rs 420 crore and net invisibles are a surplus of Rs 50 crore. Find the trade balance and the current account balance.",
+        "solutionSteps": [
+          "Trade balance $= 300 - 420 = -120$ crore (deficit)",
+          "Current account $= -120 + 50 = -70$ crore",
+          "The invisible surplus offsets part, but not all, of the merchandise deficit"
+        ],
+        "finalAnswer": "Trade balance is minus Rs 120 crore; current account balance is minus Rs 70 crore (a deficit)."
+      },
+      {
+        "title": "Case: Effect of rupee depreciation",
+        "problem": "The rupee depreciates from Rs 80 to Rs 88 per US dollar. Explain the likely effects on Indian exports and imports, other things equal.",
+        "solutionSteps": [
+          "Each dollar now costs more rupees, so foreign currency is dearer and the rupee is weaker",
+          "Indian goods become cheaper in dollar terms, supporting exports; imports priced in dollars become costlier in rupees",
+          "Demand for foreign exchange for imports falls and supply from exports tends to rise, moderating further depreciation"
+        ],
+        "finalAnswer": "Depreciation makes exports more competitive and imports costlier, tending to improve the trade balance over time, other things equal."
+      }
+    ],
+    "rapidRevision": [
+      "Exchange rate: price of foreign currency in domestic currency, e.g. Rs per dollar",
+      "Fixed, flexible and managed float; India follows managed floating",
+      "Appreciation: fewer rupees per dollar; depreciation: more rupees per dollar",
+      "Demand for forex slopes down, supply slopes up; equilibrium sets flexible rate",
+      "BoP records resident-rest of world transactions on double entry",
+      "Current account: goods, services, income and unilateral transfers",
+      "Capital account: FDI, portfolio flows, loans and changes in assets and liabilities",
+      "Overall surplus raises reserves; overall deficit draws reserves down"
+    ],
+    "mnemonics": [
+      "CTK accounts: Current = Trade + invisibles; Capital = assets-liabilities changes; Reserves fill the gap",
+      "Strong rupee, small number: appreciation lowers rupees per dollar"
+    ],
+    "ncertHighlights": [
+      "Trap: FDI improves the capital account, not the trade balance, even though the investing firm may later export",
+      "Trap: payments of interest to foreigners are current account income flows, while new foreign loans are capital account",
+      "Premium in forward market means foreign currency dearer forward; a discount means cheaper forward relative to spot",
+      "Effective exchange rates weight bilateral rates by trade shares; nominal rate alone can mislead competitiveness"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between trade balance and BoP?",
+        "answer": "Trade balance covers only exports and imports of goods. The balance of payments is comprehensive: it adds services, income and transfers in the current account and asset-liability transactions in the capital account."
+      },
+      {
+        "question": "Why does India not let the rupee float completely freely?",
+        "answer": "Free movement can produce excessive volatility that disrupts trade and inflation expectations. Under managed floating the market sets the rate, but the RBI intervenes by buying or selling foreign currency to dampen disorderly movements."
+      },
+      {
+        "question": "If the current account is in deficit, is the BoP necessarily in deficit?",
+        "answer": "Not necessarily. A current account deficit can be financed by capital inflows such as FDI or loans. The overall BoP is in deficit only if the current plus capital account is negative before reserve financing."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-6-development-experience-1947-90",
+    "slug": "development-experience-1947-90",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 6,
+    "title": "Development Experience (1947-90)",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keec1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (keec1)",
+        "readerHref": "/reader?book=keec1&ch=2&title=Class%2012%20Economics%20%E2%80%94%20Development%20Experience%20(1947-90)",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+      }
+    ],
+    "excerpt": "Colonial stagnation, planned development, land reforms and the Green Revolution: what four decades of state-led growth achieved and missed.",
+    "readTime": "10 min",
+    "keyTakeaway": "Independent India inherited a stagnant colonial economy and chose planned, state-led development. Growth revived and industry and agriculture diversified, but per capita gains were modest, equity goals were only partly met, and inefficiencies of protection and licensing accumulated by 1990.",
+    "sections": [
+      {
+        "heading": "The Economy on the Eve of Independence",
+        "paragraphs": [
+          "Under colonial rule Indian agriculture was characterised by low productivity, stagnant output in many regions and a commercial structure serving British industry. Traditional handicrafts declined under competition from imported manufactures and discriminatory policies, a process often described as deindustrialisation.",
+          "Per capita income showed little growth over the late colonial period, infrastructure was oriented to extraction and administration, and literacy and health indicators were low. At independence in 1947 the task was therefore both rebuilding production and creating institutions for equitable development."
+        ],
+        "bullets": [
+          "Colonial priorities: raw material supply and market for British manufactures",
+          "Agriculture: low yields, landlord intermediaries and insecurity of tenants",
+          "Limited modern industry, poor social indicators and widespread poverty",
+          "Partition and refugee rehabilitation added immediate resettlement challenges"
+        ],
+        "callout": "Exam trap: modest post-1950 growth should be judged against near-stagnation before independence, but per capita growth remained low because population also grew rapidly."
+      },
+      {
+        "heading": "Planning Goals and Policy Strategy",
+        "paragraphs": [
+          "India adopted Five-Year Plans through the Planning Commission set up in 1950, with goals of growth, equity, modernity and self-reliance, alongside social justice. The state took a commanding role in industry, infrastructure and banking, while private activity continued within a regulated framework.",
+          "The Industrial Policy Resolution of 1956 reserved strategic industries for the public sector and channelled private investment into licensed areas. Trade policy favoured import substitution: high tariffs and quotas protected domestic industry so that India could eventually produce what it imported."
+        ],
+        "bullets": [
+          "Goals: growth, equity/social justice, modernity and self-reliance",
+          "First Five-Year Plan (1951-56) stressed agriculture and rehabilitation",
+          "IPR 1956: public sector reserved for key industries; licensing for private industry",
+          "Import substitution and protection through tariffs and quantitative restrictions"
+        ],
+        "table": {
+          "caption": "Colonial inheritance versus planned strategy after 1947",
+          "headers": [
+            "Dimension",
+            "On the eve of independence",
+            "Strategy from 1950-51"
+          ],
+          "rows": [
+            [
+              "Agriculture",
+              "Stagnant productivity, intermediaries, food insecurity",
+              "Land reforms, irrigation, later Green Revolution technology"
+            ],
+            [
+              "Industry",
+              "Decline of handicrafts, limited modern industry",
+              "Public-sector heavy industry and licensed private industry"
+            ],
+            [
+              "Trade",
+              "Open to serve colonial needs, import competition",
+              "Import substitution, tariffs and quotas"
+            ],
+            [
+              "Main goal",
+              "Colonial revenue and commerce",
+              "Growth with equity, modernity and self-reliance"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Land Reforms and the Green Revolution",
+        "paragraphs": [
+          "Land reforms aimed to abolish intermediaries such as zamindars, confer ownership or security on tenants, impose ceilings on large holdings and promote cooperative farming. Abolition of intermediaries was relatively successful and brought many tenants into direct relation with the state, while ceiling and cooperative measures were unevenly implemented across states.",
+          "From the mid-1960s the Green Revolution introduced high-yielding variety (HYV) seeds of wheat and rice with assured irrigation, fertilisers and pesticides, concentrated first in Punjab, Haryana and western Uttar Pradesh. Foodgrain output rose sharply and India reduced dependence on food imports."
+        ],
+        "bullets": [
+          "Land reform pillars: abolish intermediaries, tenancy reform, ceilings, cooperatives",
+          "Green Revolution package: HYV seeds plus water, fertiliser and credit",
+          "Benefits: higher foodgrain output and food security, buffer stocks",
+          "Costs: regional disparities, water and soil stress, dependence on purchased inputs"
+        ]
+      },
+      {
+        "heading": "Achievements, Failures and the 1990 Context",
+        "paragraphs": [
+          "The planned period diversified the economy: industry, power, transport, banking and scientific institutions expanded, and agriculture moved from shortage toward self-sufficiency in foodgrains. GDP growth was markedly better than under colonial rule, though per capita income growth remained modest for several decades.",
+          "By the 1980s the costs of the strategy were visible: industrial inefficiency under licensing and protection, fiscal strain, regional imbalance, persistent poverty and unemployment, and limited export competitiveness. These weaknesses formed the background against which economic reforms were introduced in 1991."
+        ],
+        "bullets": [
+          "Achievements: industrial base, infrastructure, food security and institutions",
+          "Shortcomings: slow per capita income rise, poverty and unemployment persisted",
+          "Protection reduced competitive pressure and encouraged inefficiency",
+          "Public investment created assets but also fiscal and managerial burdens"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Identifying the planning goal",
+        "problem": "A policy document says India should produce domestically the goods it previously imported so that dependence on foreign suppliers falls. Identify the goal and strategy.",
+        "solutionSteps": [
+          "Reducing dependence on imports expresses the goal of self-reliance",
+          "Protecting domestic producers behind tariffs and quotas is import substitution",
+          "The strategy sought industrialisation and technological capability behind protection"
+        ],
+        "finalAnswer": "The goal is self-reliance pursued through an import-substitution strategy."
+      },
+      {
+        "title": "Case: Green Revolution contrasts",
+        "problem": "Punjab's wheat output surged after HYV seeds were adopted, while rain-fed eastern regions lagged. Explain using two features of the strategy.",
+        "solutionSteps": [
+          "HYV seeds need assured irrigation and complementary fertiliser and credit, which Punjab had through canals, tubewells and cooperative credit",
+          "Rain-fed areas without irrigation could not realise HYV potential, so gains were regionally concentrated",
+          "The result was higher national foodgrain output with inter-regional disparity"
+        ],
+        "finalAnswer": "The technology-input-assured-water package raised output where irrigation existed, widening regional differences."
+      }
+    ],
+    "rapidRevision": [
+      "1947: independence with colonial stagnation, low productivity and deindustrialisation",
+      "1950: Planning Commission established; planning goals growth, equity, modernity, self-reliance",
+      "1951-56: First Five-Year Plan emphasised agriculture and rehabilitation",
+      "1956: Industrial Policy Resolution gives public sector strategic role",
+      "Land reforms: abolish intermediaries, tenancy security, ceilings, cooperatives",
+      "Mid-1960s: Green Revolution HYV wheat and rice, mainly Punjab, Haryana, western UP",
+      "Import substitution behind tariffs and quotas built industry but weakened competitiveness",
+      "By 1990: diversified economy and food security, but modest per capita growth and inefficiencies"
+    ],
+    "mnemonics": [
+      "GEMS goals of planning: Growth, Equity, Modernity, Self-reliance (plus social justice)",
+      "LTC land reforms: Land to tiller aims through Tenancy security and Ceilings"
+    ],
+    "ncertHighlights": [
+      "Trap: abolition of intermediaries was more successful than land ceilings and cooperative farming, which were uneven",
+      "Trap: Green Revolution was a technology plus irrigation-input package, not seeds alone",
+      "Trap: planning did not abolish private industry; it regulated and licensed it alongside a large public sector",
+      "The roughly 3.5 percent overall growth of early plan decades still left per capita growth low with rapid population growth"
+    ],
+    "faqs": [
+      {
+        "question": "What were the main goals of Five-Year Plans?",
+        "answer": "Growth of output, equity and social justice, modernisation of technology and social outlook, and self-reliance by reducing dependence on imports and foreign aid."
+      },
+      {
+        "question": "Why did the Green Revolution benefit some regions more than others?",
+        "answer": "HYV varieties required assured irrigation, fertilisers, pesticides and credit. Punjab, Haryana and western Uttar Pradesh had these conditions first, while rain-fed regions could not fully use the package."
+      },
+      {
+        "question": "What is import substitution?",
+        "answer": "A trade and industry strategy that protects domestic producers with tariffs and quotas so goods formerly imported come to be produced at home, reducing import dependence."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-7-economic-reforms-since-1991",
+    "slug": "economic-reforms-since-1991",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 7,
+    "title": "Economic Reforms since 1991",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keec1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (keec1)",
+        "readerHref": "/reader?book=keec1&ch=3&title=Class%2012%20Economics%20%E2%80%94%20Economic%20Reforms%20since%201991",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+      }
+    ],
+    "excerpt": "A balance-of-payments crisis forced a new direction: liberalisation, privatisation and globalisation reshaped Indian industry, trade and finance.",
+    "readTime": "10 min",
+    "keyTakeaway": "The 1991 reforms, often called the New Economic Policy, responded to a severe external and fiscal crisis with liberalisation of industry and trade, privatisation and greater autonomy for public enterprises, and globalisation through foreign investment, freer trade and outsourcing.",
+    "sections": [
+      {
+        "heading": "The Crisis that Forced Reform in 1991",
+        "paragraphs": [
+          "By 1990-91 India faced large fiscal deficits, high inflation, falling foreign exchange reserves sufficient for only about two weeks of imports, a credit-rating downgrade and difficulty in borrowing abroad. The Gulf War raised oil prices and hit remittances and exports.",
+          "With reserves critically low, India approached the IMF and the World Bank and pledged gold as collateral while restructuring policy. The crisis discredited the old controls regime and opened space for systemic reform rather than piecemeal adjustment."
+        ],
+        "bullets": [
+          "External crisis: reserves fell to about two weeks of import cover",
+          "Fiscal deficit and inflation were high; foreign borrowing became difficult",
+          "Gulf War oil shock worsened the payments position",
+          "IMF and World Bank support was linked to stabilisation and reforms"
+        ],
+        "callout": "Exam trap: reforms were introduced under pressure of a payments crisis in 1991, not as a routine budget change years later; stabilisation (short-term) and structural reform (LPG) should be distinguished."
+      },
+      {
+        "heading": "Liberalisation and Privatisation",
+        "paragraphs": [
+          "Liberalisation deregulated industry by abolishing licensing for most industries except a few related to security and environment, removed MRTP restrictions on expansion, cut import tariffs and quotas, deregulated interest rates and widened private and foreign bank participation. Tax reform moved toward simpler direct taxes and broader indirect taxes.",
+          "Privatisation reduced the role of government ownership through disinvestment of PSU shares and conferred greater managerial and operational autonomy on profit-making enterprises, including Navratna status. Loss-making firms could be referred for restructuring or closure decisions through institutional mechanisms."
+        ],
+        "bullets": [
+          "Industrial licensing removed for most industries; automatic approvals widened",
+          "Trade: tariffs reduced and quantitative restrictions phased out",
+          "Financial sector: interest-rate deregulation, new private banks, foreign banks",
+          "Privatisation: disinvestment and Maharatna/Navratna autonomy for top PSUs"
+        ],
+        "table": {
+          "caption": "Liberalisation, privatisation and globalisation compared",
+          "headers": [
+            "Reform pillar",
+            "Core idea",
+            "Signature measures"
+          ],
+          "rows": [
+            [
+              "Liberalisation",
+              "Remove controls and regulations",
+              "End of most licensing, lower tariffs, interest-rate freedom"
+            ],
+            [
+              "Privatisation",
+              "Reduce state ownership and control",
+              "PSU disinvestment, autonomy to Navratnas"
+            ],
+            [
+              "Globalisation",
+              "Integrate with the world economy",
+              "FDI liberalisation, WTO membership, outsourcing, tech collaboration"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Globalisation and Outsourcing",
+        "paragraphs": [
+          "Globalisation linked India more closely to world markets through freer trade, foreign direct investment, portfolio flows, technology tie-ups and India's membership of the WTO from 1995. Multinational firms set up production and service operations and imported technology and managerial practices.",
+          "Outsourcing contracted business processes such as call centres, IT services, payroll and research support to firms in India, especially Bengaluru, Hyderabad and Pune. This leveraged English-speaking skilled labour and time-zone advantages, but exposed jobs to global demand cycles."
+        ],
+        "bullets": [
+          "FDI automatic routes expanded in many sectors",
+          "WTO rules committed India to gradual tariff and trade liberalisation",
+          "Outsourcing: BPO, IT-enabled services and back-office work located in India",
+          "Cheaper imports and technology raised consumer choice and competition"
+        ]
+      },
+      {
+        "heading": "Appraisal: Gains and Concerns",
+        "paragraphs": [
+          "Post-reform India achieved faster growth in many years, higher foreign investment and reserves, a larger services and IT sector, greater competition and wider consumer choice. Inflation and fiscal discipline improved relative to the crisis years in important periods, though deficits and external shocks remained recurrent issues.",
+          "Concerns persist: manufacturing and agriculture growth have often lagged services, employment creation has not always matched output growth, small farmers face global price competition, and inequality and regional gaps remain. Reforms are therefore appraised as necessary for efficiency and growth but incomplete on employment and inclusion."
+        ],
+        "bullets": [
+          "Gains: growth, investment, reserves, services exports and competition",
+          "Concerns: jobless or uneven growth, agricultural stress and inequality",
+          "Exposure to global cycles through trade and capital flows",
+          "Reform raised efficiency but social sectors and skills need continued public investment"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Diagnosing the 1991 crisis",
+        "problem": "A country has reserves for two weeks of imports, a downgrading by rating agencies and must pledge gold to obtain foreign funds. Identify the crisis type and the policy response India adopted.",
+        "solutionSteps": [
+          "Reserves for two weeks of imports indicate a balance-of-payments crisis",
+          "Gold pledging and IMF and World Bank approach confirm external financing difficulty",
+          "India responded with stabilisation plus LPG structural reforms in 1991"
+        ],
+        "finalAnswer": "A balance-of-payments crisis, met by liberalisation, privatisation and globalisation reforms."
+      },
+      {
+        "title": "Case: Outsourcing or FDI?",
+        "problem": "A US bank contracts its customer-support and software maintenance to a firm in Bengaluru. Classify the phenomenon and state one benefit and one risk for India.",
+        "solutionSteps": [
+          "Contracting business processes to a specialised firm abroad is outsourcing, here to India",
+          "Benefit: export earnings, employment for skilled workers and technology exposure",
+          "Risk: jobs depend on foreign demand and can shift when costs or policies change elsewhere"
+        ],
+        "finalAnswer": "Outward outsourcing of services to India; it earns foreign exchange and jobs but is exposed to global cycles."
+      }
+    ],
+    "rapidRevision": [
+      "1991: payments crisis, reserves about two weeks of imports, gold pledged, IMF and World Bank approached",
+      "New Economic Policy: liberalisation, privatisation and globalisation",
+      "Liberalisation: most industrial licensing ended, tariffs cut, interest rates deregulated",
+      "Privatisation: PSU disinvestment and Navratna autonomy",
+      "Globalisation: FDI liberalisation, WTO from 1995, technology tie-ups",
+      "Outsourcing: IT and BPO services contracted to India",
+      "Gains: faster growth, reserves, services exports, competition and consumer choice",
+      "Concerns: uneven sector growth, employment, agriculture stress and inequality"
+    ],
+    "mnemonics": [
+      "LPG 1991: Liberalise controls, Privatise ownership, Globalise markets",
+      "Crisis triggers: Reserves crash, Ratings cut, Gold pledged, IMF called"
+    ],
+    "ncertHighlights": [
+      "Trap: privatisation here includes disinvestment and PSU autonomy, not automatic closure of every public enterprise",
+      "Trap: liberalisation removed licensing for most industries, but security and environment-related licensing remained",
+      "Trap: outsourcing is globalisation in services; it is not the same as FDI ownership of a plant",
+      "Stabilisation measures are short-term responses to crisis, while LPG is structural reform of the policy regime"
+    ],
+    "faqs": [
+      {
+        "question": "Why were economic reforms introduced in 1991?",
+        "answer": "India faced a severe balance-of-payments and fiscal crisis with reserves covering about two weeks of imports, high inflation and loss of foreign creditworthiness. Reforms stabilised the economy and dismantled inefficient controls through LPG."
+      },
+      {
+        "question": "What does privatisation mean in the Indian reform context?",
+        "answer": "It means reducing direct government ownership and control, mainly through disinvestment of PSU shares and granting greater autonomy to profit-making public enterprises, so they operate more commercially."
+      },
+      {
+        "question": "What is globalisation?",
+        "answer": "Integration of a national economy with the world economy through freer trade, capital flows, technology transfer and movement of production and services across borders."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-8-human-capital-formation",
+    "slug": "human-capital-formation",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 8,
+    "title": "Human Capital Formation",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keec1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (keec1)",
+        "readerHref": "/reader?book=keec1&ch=4&title=Class%2012%20Economics%20%E2%80%94%20Human%20Capital%20Formation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keec104.pdf"
+      }
+    ],
+    "excerpt": "Education, health and skills embodied in people raise productivity and earnings: sources, benefits and the difference from human development.",
+    "readTime": "8 min",
+    "keyTakeaway": "Human capital is the stock of skills, knowledge and health embodied in people and formed through investment in education, training, health and migration. It raises individual earnings and national productivity, and is a necessary but not sufficient basis for broader human development.",
+    "sections": [
+      {
+        "heading": "Human Resource, Human Capital and Physical Capital",
+        "paragraphs": [
+          "Human resource refers to the population as a potential labour force with varying abilities. Human capital is specifically the acquired skills, knowledge, competence and health that make people more productive; like an asset built by investment, it yields future income.",
+          "Physical capital consists of tangible produced assets such as machines and buildings owned separately from their owners. Human capital is embodied in its owner and cannot be separated or sold like a machine, though its services can be hired."
+        ],
+        "bullets": [
+          "Human resource: population with abilities, whether developed or not",
+          "Human capital: skills, knowledge, health embodied in persons",
+          "Physical capital: tangible, separable and tradable produced assets",
+          "Education and training are investments because costs now yield future earnings"
+        ],
+        "callout": "Exam trap: every human resource is not human capital; only developed abilities acquired through investment count as human capital."
+      },
+      {
+        "heading": "Sources of Human Capital Formation",
+        "paragraphs": [
+          "Expenditure on education, health care, on-the-job training, migration for better opportunities and information about jobs and education are the recognised sources. Firms train workers to raise productivity, and individuals migrate when expected earnings elsewhere exceed costs of moving.",
+          "Government plays a major role because education and health have social benefits, credit constraints limit poor households, and returns accrue over long periods. Public spending on schools, universities, hospitals and skills programmes therefore complements private investment."
+        ],
+        "bullets": [
+          "Education expenditure: schools, colleges, scholarships and private fees",
+          "Health expenditure: preventive and curative care raising work capacity",
+          "On-the-job training: firm and worker investment in job-specific skills",
+          "Migration and information: moving or learning where skills earn more"
+        ],
+        "table": {
+          "caption": "Sources of human capital and what each builds",
+          "headers": [
+            "Source",
+            "Investment made",
+            "Main return"
+          ],
+          "rows": [
+            [
+              "Education",
+              "Schooling and higher education spending",
+              "Knowledge, skills and higher earnings"
+            ],
+            [
+              "Health",
+              "Nutrition, preventive and medical care",
+              "Longer working life and productivity"
+            ],
+            [
+              "Training",
+              "On-the-job and vocational learning",
+              "Job-specific competence and adaptability"
+            ],
+            [
+              "Migration and information",
+              "Cost of moving and searching for opportunities",
+              "Better matching of skills to higher-paying work"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Benefits and the Role of Government",
+        "paragraphs": [
+          "For individuals, human capital raises earnings, employment chances and ability to adopt new technology. For the economy, a skilled and healthy workforce raises productivity, innovation and competitiveness, and its benefits spill over to others who did not pay for the investment.",
+          "Because of these social benefits, market provision alone underinvests, especially for the poor. Government financing, regulation and public provision in education and health are therefore essential, alongside private and employer expenditure."
+        ],
+        "bullets": [
+          "Private benefits: higher wages and better jobs for the educated and trained",
+          "Social benefits: innovation, lower crime and better health externalities",
+          "India long underspent relative to the recommended 6 percent of GDP for education",
+          "NEP 2020 sets a policy aim of stepping public investment in education toward 6 percent of GDP"
+        ]
+      },
+      {
+        "heading": "Human Capital versus Human Development",
+        "paragraphs": [
+          "Human capital formation treats people as a means to higher productivity and income. Human development is broader: it values the expansion of people's capabilities to lead long, healthy, educated and dignified lives as ends in themselves.",
+          "Human capital is a means to human development, but income gains do not guarantee equitable access to health or education. Migration also has two faces: it can raise earnings and remittances, yet large-scale emigration of highly trained professionals can be brain drain for the source country."
+        ],
+        "bullets": [
+          "Human development includes health, education and living standards together",
+          "HDI combines longevity, knowledge and income dimensions",
+          "Brain drain: loss of skilled professionals abroad; remittances partly offset it",
+          "Human capital without equity can coexist with poor social indicators"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Nurse migration and human capital",
+        "problem": "An Indian-trained nurse migrates for a hospital post abroad at several times her domestic wage, sending remittances home. Identify the human capital source and one benefit and one concern.",
+        "solutionSteps": [
+          "Migration to a higher-paying labour market is a source of human capital formation for the worker",
+          "Benefit: higher earnings and remittances to family and the economy",
+          "Concern: domestic health system loses scarce trained personnel, a form of brain drain"
+        ],
+        "finalAnswer": "Migration raises the individual's return on human capital; remittances benefit, but loss of scarce skills is a concern."
+      },
+      {
+        "title": "Case: Human capital or human development?",
+        "problem": "A state raises incomes through industrial jobs but clinic access and girls' secondary schooling remain poor. Is human development achieved merely by higher income?",
+        "solutionSteps": [
+          "Human capital here rises through employment and income, a means to development",
+          "Human development requires capabilities in health and education for all, not income alone",
+          "Without equitable clinics and schooling, broader human development remains incomplete"
+        ],
+        "finalAnswer": "No; higher income is only one dimension and does not by itself ensure health and education capabilities."
+      }
+    ],
+    "rapidRevision": [
+      "Human capital: skills, knowledge and health embodied in people through investment",
+      "Physical capital is tangible and separable; human capital stays with its owner",
+      "Sources: education, health, on-job training, migration and information",
+      "Education spending has opportunity cost but yields future earnings",
+      "Returns: private wages and social spillovers through productivity and innovation",
+      "Government role: finance and provide education and health, correct underinvestment",
+      "Human development is broader and treats people as ends, measured also by HDI",
+      "Brain drain versus remittances is the migration trade-off"
+    ],
+    "mnemonics": [
+      "Sources HTMIE: Health, Training, Migration, Information, Education spending",
+      "Capital in people, Development for people: means versus end"
+    ],
+    "ncertHighlights": [
+      "Trap: human capital formation is a process of acquiring and increasing skills; the stock formed is human capital",
+      "Trap: expenditure on education is investment for the future even though part is consumed as a service today",
+      "Migration can be brain gain for the migrant and remittance earner and brain drain for the home system",
+      "Human capital and physical capital are complements: skilled workers use better machines more productively"
+    ],
+    "faqs": [
+      {
+        "question": "What are the sources of human capital formation?",
+        "answer": "Expenditure on education and health, on-the-job training, migration in search of better opportunities and acquisition of information about education and labour markets."
+      },
+      {
+        "question": "How does human capital differ from physical capital?",
+        "answer": "Physical capital is tangible and separable from its owner. Human capital is embodied in the person, cannot be sold separately from the owner, and its formation depends on the person's own participation and time."
+      },
+      {
+        "question": "Why is human development broader than human capital?",
+        "answer": "Human capital focuses on productivity and income. Human development values people's capabilities to live long, healthy and educated lives with dignity, using income only as one means among several."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-9-rural-development",
+    "slug": "rural-development",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 9,
+    "title": "Rural Development",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keec1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (keec1)",
+        "readerHref": "/reader?book=keec1&ch=5&title=Class%2012%20Economics%20%E2%80%94%20Rural%20Development",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+      }
+    ],
+    "excerpt": "Credit, marketing, diversification and organic farming: the agenda for raising incomes and reducing poverty in village India.",
+    "readTime": "9 min",
+    "keyTakeaway": "Rural development is comprehensive action for lagging village economies. Its core instruments are formal rural credit and microfinance through self-help groups, regulated agricultural marketing with price support, diversification into non-farm activities, and infrastructure with sustainable farming options such as organic methods.",
+    "sections": [
+      {
+        "heading": "Meaning and Key Issues",
+        "paragraphs": [
+          "Rural development focuses on areas lagging in the overall village economy and combines improvement in agriculture with non-farm employment, infrastructure, health and education. Agriculture alone cannot solve rural poverty because landholdings are small, seasonal and risky, and many rural workers lack enough farm work.",
+          "The central issues are inadequate and costly credit, poor marketing that leaves farmers at the mercy of middlemen, dependence on a single crop, weak infrastructure and low non-farm employment. Policy therefore works on credit, markets, diversification and public services together."
+        ],
+        "bullets": [
+          "Rural development is broader than agricultural growth alone",
+          "Small holdings, seasonality and monsoon risk limit farm incomes",
+          "Farmers need credit at reasonable cost and fair prices for output",
+          "Non-farm jobs reduce dependence on uncertain crop income"
+        ],
+        "callout": "Exam trap: rural development is comprehensive, so answers limited to crop production miss credit, marketing, infrastructure and diversification that examiners expect."
+      },
+      {
+        "heading": "Rural Credit: Formal, Informal and Microcredit",
+        "paragraphs": [
+          "Formal credit comes from cooperative banks and societies, commercial banks and regional rural banks established in 1975, refinanced at the apex by NABARD set up in 1982. Informal credit from moneylenders, landlords and input traders is accessible but often charges very high interest and can trap borrowers in debt.",
+          "Microcredit through self-help groups, largely of women, lends small amounts with collective responsibility, no collateral and regular saving discipline. It improves access for the poor and empowers women financially, though amounts and reach must still grow."
+        ],
+        "bullets": [
+          "Formal agencies: cooperative banks, commercial banks, regional rural banks",
+          "NABARD (1982) is the apex refinancing institution for agriculture and rural development",
+          "Informal moneylenders: quick loans but high interest and exploitation risk",
+          "SHG microcredit: small loans, group guarantee, women-centred thrift"
+        ],
+        "table": {
+          "caption": "Formal versus informal rural credit",
+          "headers": [
+            "Feature",
+            "Formal credit",
+            "Informal credit"
+          ],
+          "rows": [
+            [
+              "Sources",
+              "Banks, cooperatives, RRBs, NABARD refinance",
+              "Moneylenders, landlords, traders and relatives"
+            ],
+            [
+              "Interest rate",
+              "Regulated and generally lower",
+              "Often very high"
+            ],
+            [
+              "Records and purpose",
+              "Documented, production-linked lending",
+              "Flexible but undocumented and exploitative risk"
+            ],
+            [
+              "Access for poorest",
+              "Collateral and paperwork can exclude",
+              "Easy access but debt-trap risk"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Agricultural Marketing and Price Support",
+        "paragraphs": [
+          "Regulated markets or mandis under agricultural produce market committees were created to protect farmers from trader exploitation by ensuring proper weighing, grading and transparent bidding. Minimum support prices for major crops, procurement and buffer stocks under the public distribution system support farm incomes and food security.",
+          "Cooperative marketing societies, improved roads, cold storage and processing reduce the role of intermediaries and the wastage of perishables. Better connectivity lets farmers sell beyond the village and respond to urban demand, but market reform remains incomplete in many regions."
+        ],
+        "bullets": [
+          "APMC mandis: regulated weighing, grading and auction",
+          "MSP and public procurement support prices and food security stocks",
+          "Cooperative marketing reduces middleman margins for small producers",
+          "Infrastructure: roads, storage, electricity and information improve realised prices"
+        ]
+      },
+      {
+        "heading": "Diversification and Organic Farming",
+        "paragraphs": [
+          "Diversification shifts workers from overcrowded crop farming to animal husbandry, poultry, fisheries, horticulture, food processing, handicrafts, tourism and IT-enabled services in rural areas. The rapid growth of horticulture in India is often called the Golden Revolution, and livestock provides income when crops fail.",
+          "Organic farming avoids synthetic fertilisers and pesticides, uses compost and biological pest control, and can fetch premium prices while protecting soil and health. Its limitations are lower initial yields, certification costs, limited market access and labour-intensive methods."
+        ],
+        "bullets": [
+          "Non-farm diversification: livestock, fisheries, horticulture, processing, services",
+          "Golden Revolution refers to rapid horticulture growth in the 1990s and after",
+          "Organic farming: compost, crop rotation and bio-pest control, chemical-free produce",
+          "Organic benefits come with transition yield loss and certification challenges"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Self-help group credit",
+        "problem": "Twenty women save weekly, guarantee each other's small loans and use one loan to buy sewing machines. Identify the credit mechanism and its advantages over a moneylender loan.",
+        "solutionSteps": [
+          "The mechanism is microcredit through a self-help group with joint liability",
+          "Loans are small, collateral-free and repayable in instalments suited to their incomes",
+          "Unlike a moneylender at high interest, the group builds saving habits and bargaining power"
+        ],
+        "finalAnswer": "SHG microcredit gives collateral-free small loans with peer guarantee, cheaper and empowering compared with informal debt."
+      },
+      {
+        "title": "Case: Diversifying a farm household",
+        "problem": "A rain-fed small farmer adds two buffaloes and a small orchard besides paddy, reducing dependence on monsoon crop income. Name the strategy and its logic.",
+        "solutionSteps": [
+          "Adding livestock and horticulture is diversification into allied and non-crop activities",
+          "Milk and fruit sales give income flows when paddy fails or between harvests",
+          "Household risk and seasonal unemployment fall, raising rural income stability"
+        ],
+        "finalAnswer": "Diversification into animal husbandry and horticulture stabilises income against crop risk."
+      }
+    ],
+    "rapidRevision": [
+      "Rural development: comprehensive progress of lagging village economies",
+      "Formal credit: cooperatives, commercial banks, RRBs (1975), refinanced by NABARD (1982)",
+      "Informal credit: moneylenders charge high interest and exploit borrowers",
+      "Microcredit: SHGs give small collateral-free loans, mainly to women",
+      "Marketing: APMC regulated mandis, MSP, procurement, buffer stocks and food security",
+      "Cooperative marketing and infrastructure reduce middlemen and wastage",
+      "Diversification: livestock, fisheries, horticulture (Golden Revolution), processing, services",
+      "Organic farming: chemical-free, premium prices, but transition and certification costs"
+    ],
+    "mnemonics": [
+      "Credit-Market-Diversify (CMD) is the rural development prescription trio",
+      "NABARD 1982 apex bank, RRB 1975 rural banks, SHG women-led microcredit"
+    ],
+    "ncertHighlights": [
+      "Trap: NABARD refinances and promotes, it does not usually lend directly to individual farmers",
+      "Trap: MSP is a support price announced by government; actual procurement and mandi prices can differ",
+      "Golden Revolution refers to horticulture, while Green Revolution refers to foodgrains",
+      "Organic farming is not zero-cost: certification, transition yield loss and market access matter"
+    ],
+    "faqs": [
+      {
+        "question": "Why is rural credit important?",
+        "answer": "Farmers need working capital before harvest for seeds, fertiliser and equipment, when income is not yet received. Timely credit at reasonable interest raises investment and prevents dependence on exploitative moneylenders and distress sales."
+      },
+      {
+        "question": "What role do regulated markets play?",
+        "answer": "Agricultural produce market committees regulate mandis to ensure correct weighing, grading, transparent auctions and restriction of trader malpractices, so farmers receive fairer prices."
+      },
+      {
+        "question": "Why diversify rural activities?",
+        "answer": "Crop farming is seasonal and monsoon-dependent with surplus labour on small holdings. Livestock, horticulture, processing and services provide additional income, employ labour in the off-season and reduce risk."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-10-employment-growth-informalisation-and-other-issues",
+    "slug": "employment-growth-informalisation-and-other-issues",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 10,
+    "title": "Employment Growth, Informalisation and Other Issues",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keec1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (keec1)",
+        "readerHref": "/reader?book=keec1&ch=6&title=Class%2012%20Economics%20%E2%80%94%20Employment%20Growth%2C%20Informalisation%20and%20Other%20Issues",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keec106.pdf"
+      }
+    ],
+    "excerpt": "GDP can grow without enough jobs: formal-informal divides, casualisation, jobless growth and the search for quality employment.",
+    "readTime": "9 min",
+    "keyTakeaway": "Employment analysis distinguishes workers in the labour force from the unemployed, and formal jobs with security from informal work without it. India's experience shows rising output with slow formal job creation, growing casualisation and informalisation, making job quality as important as job numbers.",
+    "sections": [
+      {
+        "heading": "Worker, Workforce and Unemployment",
+        "paragraphs": [
+          "A worker is a person engaged in an economic activity that contributes to GDP, including self-employed persons and wage workers. The workforce is all persons working; the labour force adds persons available and seeking work, and unemployment is the part of the labour force without work.",
+          "Activity status is measured by principal status, the activity occupying most of the reference period, and subsidiary status, additional work done alongside it. Usual status combines both, and participation, unemployment and worker-population ratios express jobs relative to population."
+        ],
+        "bullets": [
+          "Worker: engaged in productive activity; includes self-employed and hired workers",
+          "Labour force = workforce/workers + unemployed seeking work",
+          "Unemployment rate = unemployed divided by labour force",
+          "Principal status: major activity; subsidiary status: secondary work"
+        ],
+        "callout": "Exam trap: a person not working and not seeking work is outside the labour force; unemployment requires being without work and available/seeking it."
+      },
+      {
+        "heading": "Formal, Informal and Self-Employment",
+        "paragraphs": [
+          "The formal or organised sector comprises public-sector establishments and private establishments employing ten or more hired workers, where workers typically get regular wages, job security and social benefits. The informal or unorganised sector comprises the rest, including self-employment, casual wage work and small establishments.",
+          "Self-employment is work in one's own enterprise or farm. Hired workers may be regular salaried, with relatively stable jobs, or casual wage workers hired for short periods, often in agriculture and construction, without continuity or benefits."
+        ],
+        "bullets": [
+          "Formal sector: 10 or more hired workers, or public sector; social security",
+          "Informal sector: small units, self-employment and casual work without security",
+          "Regular salaried workers have relatively permanent jobs",
+          "Casual workers are hired for a day or task and lack continuity"
+        ],
+        "table": {
+          "caption": "Formal and informal employment compared",
+          "headers": [
+            "Feature",
+            "Formal (organised)",
+            "Informal (unorganised)"
+          ],
+          "rows": [
+            [
+              "Establishment",
+              "Public sector or 10+ hired workers",
+              "Small units and household enterprises"
+            ],
+            [
+              "Job security",
+              "Regular salary, contracts and benefits",
+              "Irregular work, no assured tenure"
+            ],
+            [
+              "Social security",
+              "PF, pension, paid leave often available",
+              "Generally absent"
+            ],
+            [
+              "Examples",
+              "Government staff, large factory and office workers",
+              "Street vendors, own-farm workers, daily construction labour"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Jobless Growth and Casualisation",
+        "paragraphs": [
+          "India experienced jobless growth in periods, especially the 1990s, when output grew without a proportionate increase in employment. Capital-intensive technology, modernisation and labour-saving methods raised productivity while formal-sector job creation remained slow.",
+          "Casualisation refers to a rising share of casual wage workers in the workforce. Informalisation reinforced it as workers increasingly found employment without formal contracts or social protection, even when engaged by larger firms through contractors."
+        ],
+        "bullets": [
+          "Jobless growth: GDP rises fast, employment rises slowly",
+          "Casualisation: rising proportion of casual wage labour",
+          "Informalisation: growth of informal jobs even within formal enterprises",
+          "Public-sector employment growth slowed after the 1990s reforms"
+        ]
+      },
+      {
+        "heading": "Government Measures and the Quality of Jobs",
+        "paragraphs": [
+          "Policy responses include public works employment, rural wage-employment guarantee under MGNREGA (2005 law, launched from 2006) guaranteeing up to 100 days of wage employment per rural household per year, self-employment and skill programmes, and support to small enterprises that create jobs.",
+          "Raising employment is not only about numbers: secure contracts, social security, safe conditions, rising real wages and skills determine job quality. Education, labour-intensive growth and formalisation of enterprises are needed so growth translates into decent work."
+        ],
+        "bullets": [
+          "MGNREGA: 100 days guaranteed wage employment for rural households",
+          "Public works create assets while providing immediate income support",
+          "Skill formation raises employability and regular salaried opportunities",
+          "Decent work: security, fair wages, safety and social protection"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Classify three workers",
+        "problem": "Classify as formal or informal: (i) a railway clerk with salary and pension, (ii) a self-employed vegetable vendor, (iii) a daily-wage construction labourer hired by a contractor for a week.",
+        "solutionSteps": [
+          "(i) Railway clerk is in the public-sector formal organised sector with regular salary and pension",
+          "(ii) The vendor is self-employed in the informal sector with irregular income and no employer benefits",
+          "(iii) The construction labourer is a casual wage worker in the informal sector without continuity or security"
+        ],
+        "finalAnswer": "Formal: (i). Informal: (ii) self-employed and (iii) casual wage worker."
+      },
+      {
+        "title": "Case: Jobless growth in a factory",
+        "problem": "A factory's output doubles after installing automated machines, but its workforce stays the same. Name the phenomenon and explain the mechanism.",
+        "solutionSteps": [
+          "Output growth without employment growth is jobless growth",
+          "Capital-intensive automation raises output per worker while labour demand stagnates",
+          "Displaced or unhired workers may move into informal casual work, increasing informalisation"
+        ],
+        "finalAnswer": "Jobless growth through labour-saving technology; workers shift toward informal employment."
+      }
+    ],
+    "rapidRevision": [
+      "Labour force: workers plus unemployed seeking/available for work",
+      "Worker-population and unemployment rates use appropriate population bases",
+      "Formal sector: public sector or establishments with 10+ hired workers",
+      "Informal sector: self-employment, casual work, no job or social security",
+      "Regular salaried versus casual wage workers differ in continuity",
+      "Jobless growth: output grows without proportionate employment",
+      "Casualisation and informalisation rose with slow formal job creation",
+      "MGNREGA (2005): up to 100 days wage employment per rural household yearly"
+    ],
+    "mnemonics": [
+      "F10 formal rule: Formal means public sector or 10-plus hired workers with security",
+      "Jobless-Casual-Informal chain: output up, jobs stable, casual work expands"
+    ],
+    "ncertHighlights": [
+      "Trap: being out of work but not seeking it is not counted as unemployment in the labour-force sense",
+      "Trap: formal sector describes the establishment; a worker in a formal firm on a casual contract can still be informally employed",
+      "Self-employment is counted as employment even when income is low and irregular",
+      "GDP growth alone does not guarantee decent jobs; sector pattern and technology matter"
+    ],
+    "faqs": [
+      {
+        "question": "What is jobless growth?",
+        "answer": "It is a situation in which output or GDP grows rapidly but employment does not grow proportionately, often because firms adopt capital-intensive, labour-saving technology."
+      },
+      {
+        "question": "Distinguish formal and informal workers.",
+        "answer": "Formal workers are employed in the organised sector with regular salaries, job security and social benefits. Informal workers lack these protections, work irregularly as self-employed or casual labour, and face income insecurity."
+      },
+      {
+        "question": "What is casualisation of the workforce?",
+        "answer": "It is the rising share of casual wage workers, hired for short periods without continuity of employment, in total employment."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-11-environment-and-sustainable-development",
+    "slug": "environment-and-sustainable-development",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 11,
+    "title": "Environment and Sustainable Development",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keec1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (keec1)",
+        "readerHref": "/reader?book=keec1&ch=7&title=Class%2012%20Economics%20%E2%80%94%20Environment%20and%20Sustainable%20Development",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keec107.pdf"
+      }
+    ],
+    "excerpt": "Renewable and non-renewable resources, global warming and ozone loss: development that meets present needs without compromising the future.",
+    "readTime": "8 min",
+    "keyTakeaway": "Environment provides resources, absorbs waste and sustains life, but economic activity can exceed its absorptive and regenerating capacities. Sustainable development meets present needs without compromising future generations, through renewable energy, clean fuels, waste recycling and low-input agriculture.",
+    "sections": [
+      {
+        "heading": "Environment, Resources and Carrying Capacity",
+        "paragraphs": [
+          "The environment consists of renewable resources such as forests, fisheries and water systems that regenerate, and non-renewable resources such as fossil fuels and minerals that are exhaustible. It supplies materials and energy, absorbs wastes and provides life-supporting services.",
+          "Environmental crisis arises when extraction exceeds regeneration or waste discharged exceeds absorptive and assimilative capacity. Development is called sustainable when it meets the needs of the present without compromising the ability of future generations to meet their own needs."
+        ],
+        "bullets": [
+          "Renewable resources regenerate over time if managed within limits",
+          "Non-renewable resources are exhaustible stocks of fuels and minerals",
+          "Absorptive capacity: environment's ability to absorb degradation",
+          "Sustainable development balances present needs with future generations"
+        ],
+        "callout": "Exam trap: renewable does not mean unlimited; extraction above regeneration rate still degrades the resource stock."
+      },
+      {
+        "heading": "Global Problems: Warming and Ozone Depletion",
+        "paragraphs": [
+          "Global warming results from greenhouse gases such as carbon dioxide and methane trapping heat, raising temperatures, melting ice, altering rainfall and threatening coastal and agricultural systems. Fossil-fuel combustion, deforestation and industrial emissions are principal drivers.",
+          "Ozone depletion comes mainly from chlorofluorocarbons used in refrigeration and aerosols, thinning the stratospheric ozone shield and increasing harmful ultraviolet radiation, skin cancers and damage to crops and ecosystems. International protocols such as the Montreal framework phased out major ozone-depleting substances."
+        ],
+        "bullets": [
+          "Greenhouse gases: carbon dioxide and methane drive global warming",
+          "Impacts: sea-level rise, extreme weather, crop and water stress",
+          "CFCs deplete ozone, increasing ultraviolet exposure",
+          "Collective global action is needed because emissions cross borders"
+        ],
+        "table": {
+          "caption": "Major environmental problems and sustainable strategies",
+          "headers": [
+            "Problem",
+            "Cause or sign",
+            "Sustainable response"
+          ],
+          "rows": [
+            [
+              "Global warming",
+              "Fossil fuel emissions and greenhouse gases",
+              "Renewable energy, efficiency, fuel switching"
+            ],
+            [
+              "Ozone depletion",
+              "CFCs from refrigeration and aerosols",
+              "Phase-out of ozone-depleting substances"
+            ],
+            [
+              "Air and water pollution",
+              "Vehicle and industrial emissions, effluents",
+              "Cleaner fuels such as LPG and CNG, treatment of waste"
+            ],
+            [
+              "Resource depletion and waste",
+              "Over-extraction and disposables",
+              "Recycling, bio-composting, mini-hydel and solar power"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "State of the Environment in India",
+        "paragraphs": [
+          "Rapid industrialisation and urbanisation have placed pressure on Indian air and water quality, forests, grazing lands and soil. Vehicular emissions, industrial effluents, untreated sewage, deforestation and land degradation affect health, farm productivity and biodiversity, especially for poor households dependent on common resources.",
+          "Aggregate GDP growth has often been achieved at environmental cost, imposing health burdens and climate risks. Recognising natural resources as economic assets, not free waste sinks, is essential for development accounting and policy."
+        ],
+        "bullets": [
+          "Air pollution in metros harms respiratory health",
+          "Water pollution from sewage and industrial effluents",
+          "Deforestation and land degradation reduce farm security",
+          "Poor households bear disproportionate environmental costs"
+        ]
+      },
+      {
+        "heading": "Strategies for Sustainable Development",
+        "paragraphs": [
+          "Standard strategies include solar energy and wind power, mini-hydel plants in mountainous areas, use of cleaner fuels such as LPG and CNG in cities, traditional knowledge-based practices, and integrated pest management using biological controls.",
+          "Bio-composting converts organic waste into nutrient-rich manure, reducing chemical fertiliser dependence and waste, while recycling conserves non-renewable materials and energy. Together these raise output with lower environmental load and protect future productive capacity."
+        ],
+        "bullets": [
+          "Renewable energy: solar, wind and mini-hydel plants",
+          "Clean fuels: LPG and CNG in vehicles and households",
+          "Bio-composting and recycling reduce waste and conserve resources",
+          "Integrated pest management and bio-pest control cut chemical use"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Village biogas and compost",
+        "problem": "A village replaces fuelwood cooking and chemical fertiliser purchases with household biogas plants and compost from cattle dung and crop residue. Identify the sustainable strategies involved.",
+        "solutionSteps": [
+          "Biogas from dung is renewable household energy and reduces pressure on forests",
+          "Bio-composting turns organic waste into manure, reducing synthetic fertiliser dependence",
+          "Both recycle local waste and lower pollution while supporting farm productivity"
+        ],
+        "finalAnswer": "Renewable energy and bio-composting: sustainable strategies that conserve resources and cut waste."
+      },
+      {
+        "title": "Case: Renewable but overused",
+        "problem": "A fishery is renewable, yet catches collapse after boats double and mesh size shrinks. Explain why a renewable resource can be exhausted.",
+        "solutionSteps": [
+          "Renewability only means the stock can regenerate, not that it regenerates instantly",
+          "Harvest above the regeneration rate and capture of juveniles reduce future breeding stock",
+          "Once breeding stock falls, regeneration itself declines and the resource is depleted despite being classified renewable"
+        ],
+        "finalAnswer": "Extraction beyond regeneration depletes even renewable resources and can collapse the stock."
+      }
+    ],
+    "rapidRevision": [
+      "Environment: resources, waste absorption and life support",
+      "Renewable resources regenerate; non-renewable fuels and minerals are exhaustible",
+      "Crisis when extraction exceeds regeneration or waste exceeds absorption",
+      "Sustainable development: present needs without compromising future generations",
+      "Global warming: greenhouse gases, fossil fuels and deforestation",
+      "Ozone depletion: CFCs increase ultraviolet radiation risks",
+      "India pressures: air and water pollution, deforestation, land degradation",
+      "Strategies: solar, wind, mini-hydel, LPG/CNG, bio-composting, integrated pest management"
+    ],
+    "mnemonics": [
+      "Renewable needs Rate discipline: harvest at or below regeneration rate",
+      "Sustainable Solar-Wind-Hydro + Bio methods: clean energy plus recycling waste"
+    ],
+    "ncertHighlights": [
+      "Trap: absorptive capacity concerns waste assimilation, while regeneration concerns resource renewal; both can be exceeded",
+      "Trap: ozone depletion and global warming are distinct problems with different gases and effects",
+      "CNG and LPG are cleaner fuels, not renewable resources themselves",
+      "Sustainable development is about intergenerational equity, not stopping development altogether"
+    ],
+    "faqs": [
+      {
+        "question": "What is sustainable development?",
+        "answer": "Development that meets the needs of the present generation without compromising the ability of future generations to meet their own needs, by respecting resource regeneration and waste-absorption limits."
+      },
+      {
+        "question": "Distinguish global warming from ozone depletion.",
+        "answer": "Global warming is caused by greenhouse gases trapping heat in the lower atmosphere. Ozone depletion is thinning of the stratospheric ozone layer mainly by CFCs, allowing more harmful ultraviolet radiation to reach Earth."
+      },
+      {
+        "question": "Name four strategies for sustainable development.",
+        "answer": "Use of solar and wind energy, mini-hydel plants, cleaner fuels like LPG and CNG, bio-composting and recycling of waste, and integrated pest management with bio-pest control."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-economics",
+    "id": "c12-economics-12-development-experience-of-india",
+    "slug": "development-experience-of-india",
+    "classGrade": 12,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 12,
+    "title": "Development Experience of India",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Class 12 Indian Economic Development Books (keec1)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook.php?keec1=0-7"
+      }
+    ],
+    "excerpt": "Three neighbours, three paths: comparing India, Pakistan and China on reforms, sectors, demography and human development.",
+    "readTime": "9 min",
+    "keyTakeaway": "India, Pakistan and China began around 1950 with low incomes, yet their development paths diverged. China combined early reforms, export-oriented industry and demographic control to surge ahead; India reformed later and led through services; Pakistan lagged on several human-development and income indicators.",
+    "sections": [
+      {
+        "heading": "Common Starting Point and First Strategies",
+        "paragraphs": [
+          "Around 1950 all three countries had low per capita incomes and faced poverty, illiteracy and weak infrastructure. China began Five-Year Plans in 1953 under central planning, Pakistan launched its first plan in the mid-1950s, and India began planning in 1951 with a mixed economy and democratic institutions.",
+          "All three initially stressed state-led industrialisation and import substitution, but China also pursued radical campaigns such as the Great Leap Forward from 1958, which disrupted industry and agriculture. Similar starting problems did not guarantee similar outcomes because policy continuity and state capacity differed."
+        ],
+        "bullets": [
+          "Common 1950 problems: low income, poverty, illiteracy and weak infrastructure",
+          "China: central planning from 1953; Great Leap Forward from 1958",
+          "Pakistan: first Five-Year Plan in the mid-1950s",
+          "India: mixed economy with planning from 1951"
+        ],
+        "callout": "Exam trap: same starting poverty does not mean same outcome; reform timing, export strategy, demographic policy and political continuity explain much of the divergence."
+      },
+      {
+        "heading": "Reforms Timing and Sectoral Patterns",
+        "paragraphs": [
+          "China introduced major economic reforms in 1978, creating Special Economic Zones, inviting foreign investment, liberalising trade and allowing township enterprises, and thus integrated early with world markets. Pakistan introduced reforms in the late 1970s and again in 1988 but political instability interrupted them, while India liberalised comprehensively only in 1991.",
+          "Sectorally, China's manufacturing and industry grew strongly and its agriculture share fell; India's services sector expanded rapidly after reforms without an equally strong manufacturing base; Pakistan retained a relatively larger primary-sector share. These patterns affect jobs, exports and poverty reduction."
+        ],
+        "bullets": [
+          "China reform wave 1978 with SEZs and foreign investment",
+          "Pakistan reforms late 1970s and 1988, repeatedly interrupted",
+          "India LPG reforms in 1991, later than its neighbours",
+          "India services-led growth; China industry and exports-led growth"
+        ],
+        "table": {
+          "caption": "Comparing India, Pakistan and China: broad patterns",
+          "headers": [
+            "Dimension",
+            "China",
+            "India and Pakistan contrast"
+          ],
+          "rows": [
+            [
+              "Reform timing",
+              "Major reforms from 1978, SEZs and open trade",
+              "Pakistan late 1970s and 1988 with interruptions; India 1991"
+            ],
+            [
+              "Growth driver",
+              "Manufacturing, infrastructure and exports",
+              "India services after 1991; Pakistan primary-heavy structure"
+            ],
+            [
+              "Demography",
+              "One-child norm from late 1970s slowed population growth",
+              "India and Pakistan faced faster population growth pressure"
+            ],
+            [
+              "Broad indicator outcome",
+              "Ahead on income, infrastructure and human development",
+              "India generally ahead of Pakistan on income and many social indicators"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Demography and Human Development",
+        "paragraphs": [
+          "China's one-child norm, introduced in the late 1970s, sharply slowed population growth and raised per capita income growth, but contributed to adverse sex ratios and ageing concerns. India and Pakistan did not adopt such coercive population control and continued to face larger cohorts needing schools and jobs.",
+          "On human development indicators such as literacy, life expectancy, infant mortality and undernourishment, China recorded substantial gains through early public investment in health and education. India improved but lagged China, and Pakistan generally lagged India on several of these indicators in the comparative chapter."
+        ],
+        "bullets": [
+          "One-child norm slowed China's population growth and lifted per capita income",
+          "Adverse sex ratio is a social cost associated with that policy",
+          "Early mass education and health investment supported China's indicators",
+          "India middle path; Pakistan behind on many social indicators"
+        ]
+      },
+      {
+        "heading": "Lessons from the Comparison",
+        "paragraphs": [
+          "The comparison shows the value of early investment in infrastructure, education and health, stable and sustained reform, export orientation and demographic moderation. China benefited from sequencing reforms early with high savings and investment, while India's late reform compressed adjustment into a shorter period.",
+          "No single path is universal: India's democratic continuity and services strength are assets, but weak manufacturing, job creation and social indicators remain constraints. The lesson for India is to combine competitiveness and exports with skills, health, employment-intensive industry and equity."
+        ],
+        "bullets": [
+          "Early human-capital and infrastructure investment compounds over decades",
+          "Export orientation and foreign technology aided China's industry",
+          "Policy continuity matters: interrupted Pakistani reforms lost momentum",
+          "India needs manufacturing jobs and social-sector gains alongside services growth"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Match the country to the clue",
+        "problem": "Country X introduced reforms in 1978, set up Special Economic Zones and adopted a one-child norm; per capita income rose fastest. Country Y liberalised in 1991 and grew through services. Identify X and Y and one reason for X's per capita advantage.",
+        "solutionSteps": [
+          "1978 reforms, SEZs and one-child norm identify China",
+          "1991 liberalisation with services-led growth identifies India",
+          "Slower population growth plus industrial and export growth raised China's per capita income faster"
+        ],
+        "finalAnswer": "X is China and Y is India; China's per capita advantage came from early reforms, industry and slower population growth."
+      },
+      {
+        "title": "Case: Why timing mattered for Pakistan",
+        "problem": "Pakistan began reforms in the late 1970s and again in 1988, yet gains were modest. Give two comparative reasons from the chapter.",
+        "solutionSteps": [
+          "Political instability repeatedly interrupted reform implementation and investor confidence",
+          "Its economic structure remained more primary-sector dependent, with weaker human-development indicators than China and India in several comparisons",
+          "Unlike China's sustained outward orientation, Pakistani liberalisation lacked continuity"
+        ],
+        "finalAnswer": "Interrupted reforms amid political instability and a weaker social and sectoral base limited Pakistan's gains."
+      }
+    ],
+    "rapidRevision": [
+      "1950 start: all three low income, poor infrastructure and illiteracy",
+      "China: planning 1953, Great Leap 1958, reforms 1978, SEZs",
+      "Pakistan: first plan mid-1950s, reforms late 1970s and 1988, interrupted",
+      "India: planning 1951, LPG reforms 1991, services-led growth",
+      "China one-child norm late 1970s: slower population, adverse sex ratio",
+      "China ahead on industry, exports, infrastructure and human development",
+      "India generally ahead of Pakistan on income and several social indicators",
+      "Lesson: early education-health investment, stable reforms and export orientation"
+    ],
+    "mnemonics": [
+      "1978 China, 1988 Pakistan again, 1991 India: reform years in ascending order",
+      "SEZ-China, Services-India, Primary-heavy-Pakistan sector shortcuts"
+    ],
+    "ncertHighlights": [
+      "Trap: China reformed in 1978, not 1991; 1991 is India's LPG year (Pakistan had earlier reform episodes)",
+      "Trap: one-child norm raised per capita growth but worsened sex ratio concerns; it was not costless",
+      "India's post-1991 strength is services, unlike China's manufacturing and export surge",
+      "Comparative conclusions rest on broad indicators, not a single year's GDP figure"
+    ],
+    "faqs": [
+      {
+        "question": "Why did China's per capita income grow faster than India's and Pakistan's?",
+        "answer": "China reformed earlier in 1978, built export-oriented industry and infrastructure, invested early in health and education, and slowed population growth through the one-child norm, all raising income per person faster."
+      },
+      {
+        "question": "How does India's sectoral pattern differ from China's?",
+        "answer": "After 1991 India's services sector grew fastest without a matching manufacturing expansion, whereas China's growth was led by manufacturing and exports with a sharp fall in agriculture's share."
+      },
+      {
+        "question": "What is one major lesson from the three-country comparison?",
+        "answer": "Sustained investment in education, health and infrastructure, combined with stable market reforms and integration with world markets, produces much stronger long-run income and human-development gains."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

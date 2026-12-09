@@ -7,7 +7,18 @@ import importantQuestionsJson from '../db/important-questions.json';
 import chapterMcqsJson from '../db/chapter-mcqs.json';
 
 export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet';
-export type SubjectSlug = 'science' | 'mathematics' | 'physics' | 'chemistry' | 'biology' | 'socialscience' | 'english';
+export type SubjectSlug =
+  | 'science'
+  | 'mathematics'
+  | 'physics'
+  | 'chemistry'
+  | 'biology'
+  | 'socialscience'
+  | 'english'
+  | 'history'
+  | 'politicalscience'
+  | 'geography'
+  | 'economics';
 
 export interface ChapterTable {
   caption?: string;
@@ -110,7 +121,7 @@ export interface TrackConfigItem {
 }
 
 export const NOTES_TRACKS = TRACK_CONFIG as TrackConfigItem[];
-export const NOTES_SUBJECT_LABELS = SUBJECT_LABELS as Record<SubjectSlug, string>;
+export const NOTES_SUBJECT_LABELS = SUBJECT_LABELS as unknown as Record<SubjectSlug, string>;
 
 const NOTES_DIR = path.join(process.cwd(), 'db', 'notes');
 const BUNDLE_CACHE = new Map<string, ChapterNoteEntry[]>();

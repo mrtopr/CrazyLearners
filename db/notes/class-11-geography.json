@@ -1,0 +1,1395 @@
+[
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-1-geography-as-a-discipline",
+    "slug": "geography-as-a-discipline",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 1,
+    "title": "Geography as a Discipline",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kegy2)",
+        "readerHref": "/reader?book=kegy2&ch=1&title=Class%2011%20Geography%20%E2%80%94%20Geography%20as%20a%20Discipline",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy201.pdf"
+      }
+    ],
+    "excerpt": "What geography asks, how it links the physical and human worlds, and how to study a place systematically or regionally.",
+    "readTime": "7 min",
+    "keyTakeaway": "Geography studies spatial patterns and processes on Earth and integrates natural sciences with social sciences. Physical geography explains land, water, air and life systems, while human geography explains population, settlement and economic activity, so the same place can be read through many connected lenses.",
+    "sections": [
+      {
+        "heading": "Meaning and an Integrating Character",
+        "paragraphs": [
+          "The word comes from Greek roots joined to the idea of describing the Earth. Early Greek scholars used it for describing the known world, and modern geography asks where things occur, why they occur there, and how they relate to surroundings in space and over time.",
+          "Geography is called integrating because it links physical processes with human life. Relief, climate, water and vegetation help explain settlement and farming, while human actions in turn modify land, rivers, coasts and atmosphere."
+        ],
+        "bullets": [
+          "Core questions: where, why there, and so what for people and environment",
+          "Spatial synthesis: patterns across places at one time; temporal synthesis: change over time",
+          "Diagram in words: a centre circle labelled place, with spokes to relief, climate, water, vegetation, people and economy",
+          "Alexander von Humboldt is regarded as a founder of modern geography for systematic physical description"
+        ],
+        "callout": "Exam trap: geography is not only physical features or only maps. CUET expects the bridge role between natural sciences and social sciences, plus systematic and regional approaches."
+      },
+      {
+        "heading": "Systematic and Regional Approaches",
+        "paragraphs": [
+          "In the systematic approach one element is studied across the world and compared place to place, for example climate, rivers or population in many regions. This builds general principles that can be applied elsewhere.",
+          "In the regional approach all elements are studied together inside one region, so the Himalaya, a coastal plain or a river basin is explained as a combined whole. Most real problems need both: a principle from systematic study and local detail from regional study."
+        ],
+        "bullets": [
+          "Systematic: element first, many regions compared, general laws developed",
+          "Regional: region first, all elements combined for a complete picture",
+          "Map skill: compare the same feature on world maps, then combine layers for one region",
+          "Example: rainfall everywhere is systematic; rainfall, soil, crops and settlement in the Western Ghats is regional"
+        ]
+      },
+      {
+        "heading": "Branches of Geography",
+        "paragraphs": [
+          "Physical geography studies the lithosphere of landforms and rocks, the atmosphere of weather and climate, the hydrosphere of oceans and inland water, and the biosphere of plants, animals and soils. Its sub-fields include geomorphology, climatology, oceanography and biogeography.",
+          "Human geography studies population, settlement, agriculture, industry, transport and culture. Biogeography sits at the junction because life depends both on physical conditions and on human use and disturbance of habitats."
+        ],
+        "bullets": [
+          "Lithosphere: landforms, drainage, relief and physiography",
+          "Atmosphere: composition, temperature, pressure, winds and precipitation",
+          "Hydrosphere: oceans, seas, lakes, rivers and associated water features",
+          "Biosphere: life forms and the mechanisms that sustain them"
+        ],
+        "table": {
+          "caption": "Main branches and what each one explains",
+          "headers": [
+            "Branch",
+            "Focus",
+            "Typical map or diagram"
+          ],
+          "rows": [
+            [
+              "Physical geography",
+              "Landforms, climate, oceans, vegetation and soils",
+              "Relief, climate and ocean-current maps"
+            ],
+            [
+              "Human geography",
+              "Population, settlement, farming and industry",
+              "Density, settlement and land-use maps"
+            ],
+            [
+              "Biogeography",
+              "Distribution of plants and animals",
+              "Vegetation and wildlife habitat maps"
+            ],
+            [
+              "Systematic approach",
+              "One element compared across many places",
+              "World distribution map of one feature"
+            ],
+            [
+              "Regional approach",
+              "All elements combined in one region",
+              "Layered maps of a single basin or region"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Physical Geography Matters",
+        "paragraphs": [
+          "Physical geography supplies the base on which planning rests. Floodplains, seismic belts, rainfall regimes, ocean currents and fragile soils decide where roads, dams, farms and cities can succeed and where hazards will repeatedly strike.",
+          "It also helps judge environmental change. Deforestation, glacier retreat, sea-level rise and shifting rainfall can be located with maps and trends, then connected to livelihoods, food security and disaster preparation."
+        ],
+        "bullets": [
+          "Resource inventory: land, water, minerals, forests and energy sites",
+          "Hazard readiness: earthquakes, floods, cyclones, droughts and landslides",
+          "Climate response: rainfall, temperature and vegetation changes over time",
+          "Development planning needs physical evidence before human decisions are made"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Approach: systematic or regional?",
+        "problem": "A student compares river discharge in the Ganga, Amazon and Mississippi, then studies only the Ganga basin with its rainfall, tributaries, soils and settlements. Identify the two approaches.",
+        "solutionSteps": [
+          "Comparing one element, discharge, across three river systems is systematic",
+          "Studying all elements together inside the Ganga basin is regional",
+          "Both are valid: comparison gives principles, basin study gives local planning detail"
+        ],
+        "finalAnswer": "Discharge comparison is systematic; combined Ganga basin study is regional."
+      },
+      {
+        "title": "Case: a floodplain town",
+        "problem": "A town on a river floodplain floods every few years yet farms and houses keep expanding there. Use geography to explain the choice and the risk in three points.",
+        "solutionSteps": [
+          "Physical setting: flat fertile alluvium and water access attract farming and settlement",
+          "Process setting: heavy monsoon discharge naturally spills onto the floodplain",
+          "Human setting: houses and embankments raise losses unless land use respects floodplain processes"
+        ],
+        "finalAnswer": "Attraction is soil and water; risk is periodic inundation, so settlement needs hazard-aware planning."
+      }
+    ],
+    "rapidRevision": [
+      "Greek roots: describing the Earth; asks where and why things occur",
+      "Integrating discipline: joins natural sciences and social sciences",
+      "Spatial synthesis and temporal synthesis are the two basic syntheses",
+      "Systematic approach: one element, many places; regional: all elements, one place",
+      "Physical branches: geomorphology, climatology, oceanography, biogeography",
+      "Human branches: population, settlement, economic and cultural geography",
+      "Use physical geography for resources, hazards, climate and planning"
+    ],
+    "mnemonics": [
+      "L-A-H-B for physical realms: Lithosphere, Atmosphere, Hydrosphere, Biosphere",
+      "SR pair: Systematic compares, Regional combines in one region"
+    ],
+    "ncertHighlights": [
+      "Trap: integrating discipline means bridging two science families, not mixing every subject randomly",
+      "Humboldt is linked with modern systematic physical geography in the NCERT narrative",
+      "Map focus: one-feature world maps versus layered regional maps",
+      "Biogeography links physical conditions with living organisms and human effects"
+    ],
+    "faqs": [
+      {
+        "question": "Why is geography called an integrating discipline?",
+        "answer": "It connects physical systems such as relief, climate and water with human systems such as settlement and farming, using both natural-science and social-science evidence."
+      },
+      {
+        "question": "What is the difference between systematic and regional approaches?",
+        "answer": "Systematic study compares one element across many places, while regional study combines all elements within one bounded region."
+      },
+      {
+        "question": "Which branch studies plant and animal distribution?",
+        "answer": "Biogeography, which explains how life forms are distributed and sustained under physical and human influences."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-2-the-origin-and-evolution-of-the-earth",
+    "slug": "the-origin-and-evolution-of-the-earth",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 2,
+    "title": "The Origin and Evolution of the Earth",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kegy2)",
+        "readerHref": "/reader?book=kegy2&ch=2&title=Class%2011%20Geography%20%E2%80%94%20The%20Origin%20and%20Evolution%20of%20the%20Earth",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy202.pdf"
+      }
+    ],
+    "excerpt": "From the Big Bang and the solar nebula to a differentiated Earth with crust, oceans, atmosphere and life.",
+    "readTime": "8 min",
+    "keyTakeaway": "The universe began from an extremely hot, dense state about 13.7 billion years ago in the Big Bang account used by NCERT, and the Earth formed about 4.6 billion years ago from solar-nebula material. Cooling, differentiation, outgassing and photosynthesis then produced crust, oceans, atmosphere and life in stages.",
+    "sections": [
+      {
+        "heading": "Big Bang and Formation of Stars",
+        "paragraphs": [
+          "Georges Lemaitre proposed that the universe began with a huge explosion of a very large dense body. Matter expanded and cooled, light elements such as hydrogen and helium dominated early, and galaxies and stars later formed within the expanding universe.",
+          "Within a galaxy, a solar nebula of gas and dust contracted under gravity and began rotating. As it shrank its core heated, and most material collected into the Sun while leftover material around it became planetesimals, the building blocks of planets."
+        ],
+        "bullets": [
+          "Big Bang: proposed by Georges Lemaitre; universe about 13.7 billion years old in NCERT account",
+          "Nebular ideas were later developed by Kant and Laplace from rotating gas and dust",
+          "Diagram in words: cloud shrinking into a disc, hot centre becoming the Sun, particles sticking into planets",
+          "Planetesimals grew by collision and accretion into Earth-sized bodies"
+        ]
+      },
+      {
+        "heading": "Earth Accretion and Differentiation",
+        "paragraphs": [
+          "Earth formed by accretion of planetesimals. In its early hot stage, melting separated materials by density: heavy iron and nickel sank toward the centre, intermediate silicates formed the mantle, and the lightest materials rose to form the crust.",
+          "This separation is called differentiation. It explains why a relatively light crust, a dense metallic core and a silicate mantle coexist even though the planet began from mixed material."
+        ],
+        "bullets": [
+          "Earth age: about 4.6 billion years, or 460 crore years",
+          "Heavier metals sank to the core; lighter silicates formed crust and mantle",
+          "Differentiation happened while the young Earth was still hot and partly molten",
+          "Surface cooled faster than the interior, allowing a solid crust to form"
+        ],
+        "callout": "Exam trap: differentiation is separation by density during Earth's early hot phase, not the later splitting of continents. Do not confuse it with continental drift."
+      },
+      {
+        "heading": "Origin of the Moon",
+        "paragraphs": [
+          "Sir George Darwin suggested the Moon may have separated from Earth by fission, but that idea did not adequately explain its composition and orbit. A widely followed account is giant impact: a Mars-sized body collided with the early Earth.",
+          "Debris thrown from the collision collected in orbit and accreted into the Moon. The hypothesis also helps explain why Earth and Moon materials show close compositional similarities in several elements."
+        ],
+        "bullets": [
+          "Fission idea: Moon separated from Earth, proposed by George Darwin",
+          "Giant impact: collision with a Mars-sized body threw debris into orbit",
+          "Debris accreted into the Moon beyond the Roche region in the simplified NCERT account",
+          "Crust formed as the surface cooled; gases escaped and water later condensed"
+        ]
+      },
+      {
+        "heading": "Evolution of Atmosphere, Oceans and Life",
+        "paragraphs": [
+          "The first atmosphere of hydrogen and helium was largely lost from the hot young Earth. Volcanic outgassing and degassing from the interior then released water vapour, carbon dioxide, methane and ammonia, and water condensed as cooling proceeded to form oceans.",
+          "Life began in the oceans about 3,800 million years ago in the NCERT sequence. Photosynthesis by early organisms gradually added oxygen to the atmosphere, while the ozone layer later protected life and allowed it to spread onto land."
+        ],
+        "bullets": [
+          "Stage order: lose light gases, outgas water vapour and carbon gases, condense oceans",
+          "Cooling allowed liquid water; oceans formed before abundant land life",
+          "Photosynthesis raised oxygen; ozone shielded surface life from ultraviolet radiation",
+          "Diagram in words: volcano arrow out, rain arrow down, ocean pool, green algae releasing oxygen"
+        ],
+        "table": {
+          "caption": "Sequence from universe to life",
+          "headers": [
+            "Stage",
+            "Main process",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Big Bang",
+              "Expansion of hot dense matter",
+              "Universe, galaxies and stars"
+            ],
+            [
+              "Solar nebula",
+              "Gas and dust contracted and rotated",
+              "Sun and orbiting planetesimals"
+            ],
+            [
+              "Differentiation",
+              "Heavy material sank, light material rose",
+              "Core, mantle and crust"
+            ],
+            [
+              "Outgassing and cooling",
+              "Water vapour released and condensed",
+              "Atmosphere and oceans"
+            ],
+            [
+              "Life evolution",
+              "Photosynthesis added oxygen",
+              "Oxygen-rich air and land life"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Sequence: order the events",
+        "problem": "Arrange: oceans condense, planetesimals accrete, differentiation, oxygen rises. Give the correct order.",
+        "solutionSteps": [
+          "Planetesimals accrete first to build the young Earth",
+          "While hot, differentiation separates core, mantle and crust",
+          "Outgassing and cooling later let water vapour condense into oceans",
+          "Photosynthesis by life then raises atmospheric oxygen"
+        ],
+        "finalAnswer": "Accretion, differentiation, ocean condensation, then oxygen rise from photosynthesis."
+      },
+      {
+        "title": "Theory match: Moon origin",
+        "problem": "Two statements are given: (i) Moon split off by fission, (ii) Moon formed from debris after a giant impact. Which belongs to George Darwin and which is the widely followed account?",
+        "solutionSteps": [
+          "George Darwin proposed the fission separation idea",
+          "Giant impact involves collision with a Mars-sized body",
+          "Debris from that impact accreted into the Moon"
+        ],
+        "finalAnswer": "(i) George Darwin fission; (ii) giant impact debris accretion is the widely followed account."
+      }
+    ],
+    "rapidRevision": [
+      "Big Bang by Georges Lemaitre; universe about 13.7 billion years in NCERT account",
+      "Solar nebula contracted; Sun in centre, planetesimals around it",
+      "Earth about 4.6 billion years old; formed by accretion",
+      "Differentiation: iron-nickel to core, silicates to mantle and crust",
+      "Moon: fission by George Darwin versus giant-impact debris hypothesis",
+      "Outgassing released water vapour and gases; oceans condensed on cooling",
+      "Life in oceans about 3,800 million years ago; photosynthesis added oxygen"
+    ],
+    "mnemonics": [
+      "B-S-P-D-O-L sequence: Big Bang, Solar nebula, Planetesimals, Differentiation, Oceans, Life",
+      "Heavy sinks, light rises: iron down to core, silicate up to crust"
+    ],
+    "ncertHighlights": [
+      "Trap: 13.7 billion years is the universe in NCERT account; Earth is 4.6 billion years",
+      "Trap: differentiation is density separation inside Earth, not plate movement",
+      "Moon fission is Darwin; giant impact is the widely followed hypothesis",
+      "Diagram in words: shrinking nebula disc with hot centre and orbiting particles"
+    ],
+    "faqs": [
+      {
+        "question": "Who proposed the Big Bang theory?",
+        "answer": "Georges Lemaitre proposed that the universe originated from the explosion of a very large dense body and has been expanding and cooling since."
+      },
+      {
+        "question": "What is differentiation of the Earth?",
+        "answer": "When the young Earth was hot and molten, heavier materials sank to the core and lighter materials rose to form the mantle and crust."
+      },
+      {
+        "question": "How did oxygen enter the atmosphere in large amount?",
+        "answer": "Photosynthesis by early living organisms gradually released oxygen, which built up in the atmosphere and later helped form the ozone layer."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-3-interior-of-the-earth",
+    "slug": "interior-of-the-earth",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 3,
+    "title": "Interior of the Earth",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kegy2)",
+        "readerHref": "/reader?book=kegy2&ch=3&title=Class%2011%20Geography%20%E2%80%94%20Interior%20of%20the%20Earth",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy203.pdf"
+      }
+    ],
+    "excerpt": "How seismic waves, density clues and discontinuities reveal crust, mantle and core without drilling to the centre.",
+    "readTime": "8 min",
+    "keyTakeaway": "Direct evidence from mines, drilling and volcanic material reaches only the outer crust, so most knowledge of the interior comes indirectly from earthquake waves. Changes in wave speed and shadow zones reveal discontinuities and a layered Earth: thin crust, thick mantle and a metallic core with liquid outer and solid inner parts.",
+    "sections": [
+      {
+        "heading": "Sources of Information",
+        "paragraphs": [
+          "Direct sources include mining pits and boreholes, deepest drilling reaching roughly 12 km in the Kola Peninsula in the NCERT account, and volcanic eruptions that bring deep material to the surface as lava and rocks. These give real samples but only of the near-surface Earth.",
+          "Indirect sources are far more powerful for depth. Seismic waves generated by earthquakes travel through the whole planet, and their behaviour at boundaries, shown by refraction and shadow zones, reveals layering that no borehole can reach."
+        ],
+        "bullets": [
+          "Direct: mines, drilling and volcanic material, limited to shallow crust",
+          "Indirect: earthquake waves, density and pressure-temperature reasoning",
+          "Meteors help infer composition because some resemble terrestrial material",
+          "No human boring approaches the core; seismic evidence is decisive there"
+        ]
+      },
+      {
+        "heading": "Earthquake Waves and Shadow Zones",
+        "paragraphs": [
+          "Body waves travel through the interior: primary P-waves are compressional, faster, and pass through solids, liquids and gases, while secondary S-waves are shear waves, slower, and pass only through solids. Surface waves travel along the surface and cause much of the damage.",
+          "Because liquid outer core does not transmit S-waves, stations beyond about 105 degrees from an epicentre record no direct S-waves. P-waves are refracted at the core boundary, leaving a P-wave shadow zone roughly between 105 and 145 degrees."
+        ],
+        "bullets": [
+          "P before S in arrival; P faster and passes gases, liquids and solids",
+          "S absent beyond 105 degrees from epicentre: liquid outer core evidence",
+          "P shadow zone about 105-145 degrees due to refraction at core boundary",
+          "Diagram in words: epicentre at top, straight P paths bending inward at core, S stopping at core edge"
+        ],
+        "callout": "Exam trap: S-waves absent means liquid, because S-waves cannot travel through liquid. It does not mean the core is absent or empty."
+      },
+      {
+        "heading": "Crust, Mantle and Core",
+        "paragraphs": [
+          "The crust is the thin outer shell, about 5 km thick under oceans and about 30 km under continents in the NCERT simplification, made largely of silica and aluminium on continents and silica and magnesium in oceanic crust. Below it, the mantle extends to about 2,900 km depth and is denser silicate rock, partly weak in the upper asthenosphere.",
+          "The core below the mantle has radius about 3,470 km and is made mainly of iron and nickel. Its outer part is liquid, which is why S-waves stop, while the inner core is solid under immense pressure despite very high temperature."
+        ],
+        "bullets": [
+          "Crust: thinnest layer, continental about 30 km, oceanic about 5 km",
+          "Mantle: to about 2,900 km depth; upper weak asthenosphere moves slowly",
+          "Core radius about 3,470 km; iron-nickel, outer liquid and inner solid",
+          "Temperature and pressure rise with depth, but state also depends on composition"
+        ]
+      },
+      {
+        "heading": "Discontinuities in Words",
+        "paragraphs": [
+          "Sudden changes in seismic velocity mark boundaries between layers. The Mohorovicic discontinuity separates crust from mantle, the Gutenberg discontinuity separates mantle from core near 2,900 km, and the Repetti discontinuity lies within the mantle, while Lehmann marks the inner-core boundary within the core.",
+          "Drawing the Earth as a cut apple helps: skin is crust, thick white flesh is mantle, and the small metallic centre is core. Real thicknesses differ hugely, so diagrams are exaggerated vertically to remain readable."
+        ],
+        "bullets": [
+          "Mohorovicic: crust-mantle boundary, velocity rises downward",
+          "Gutenberg: mantle-core boundary near 2,900 km depth",
+          "Repetti: within mantle; Lehmann: outer-inner core boundary",
+          "Diagram in words: onion rings labelled crust, mantle, outer core, inner core with depth arrows"
+        ],
+        "table": {
+          "caption": "Layers of the Earth at a glance",
+          "headers": [
+            "Layer",
+            "Depth or size in NCERT account",
+            "Key evidence or trait"
+          ],
+          "rows": [
+            [
+              "Continental crust",
+              "About 30 km thick",
+              "Silica and aluminium rich; sampled by mines and drilling"
+            ],
+            [
+              "Oceanic crust",
+              "About 5 km thick",
+              "Denser, silica and magnesium rich"
+            ],
+            [
+              "Mantle",
+              "Down to about 2,900 km",
+              "S-waves pass; upper asthenosphere is weak"
+            ],
+            [
+              "Outer core",
+              "Part of 3,470 km radius core",
+              "Liquid iron-nickel; S-waves stop here"
+            ],
+            [
+              "Inner core",
+              "Central solid core",
+              "Solid iron-nickel under extreme pressure"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Shadow zone reasoning",
+        "problem": "Stations beyond 105 degrees from an earthquake epicentre receive P-waves after bending but no direct S-waves. What does this prove about the outer core?",
+        "solutionSteps": [
+          "S-waves are shear waves and travel only through solids",
+          "Their absence on the far side means a liquid layer blocks them",
+          "P-waves pass through liquid but refract at the boundary, creating the 105-145 degree shadow"
+        ],
+        "finalAnswer": "The outer core is liquid, because it transmits refracted P-waves but not S-waves."
+      },
+      {
+        "title": "Layer identification",
+        "problem": "A diagram shows a thin top layer, a very thick middle layer to 2,900 km, and a central metallic part split into liquid and solid zones. Name the layers.",
+        "solutionSteps": [
+          "Thin top layer is crust, thicker under continents than oceans",
+          "Thick middle layer to about 2,900 km is mantle",
+          "Central split metallic part is core, outer liquid, inner solid"
+        ],
+        "finalAnswer": "Crust, mantle, and core with liquid outer core and solid inner core."
+      }
+    ],
+    "rapidRevision": [
+      "Direct evidence reaches only shallow crust; Kola borehole about 12 km in NCERT account",
+      "P-waves: fast, compressional, through solid liquid gas; S-waves: only solids",
+      "S-wave shadow beyond 105 degrees proves liquid outer core",
+      "P-wave shadow about 105-145 degrees from refraction at core boundary",
+      "Crust about 5 km oceanic and 30 km continental; mantle to 2,900 km",
+      "Core radius about 3,470 km, iron-nickel, outer liquid inner solid",
+      "Mohorovicic, Gutenberg, Repetti and Lehmann are key discontinuities"
+    ],
+    "mnemonics": [
+      "P Passes, S Stops in liquid: remember P through all states, S only solids",
+      "Outer liquid, inner solid: OLS pair for core states"
+    ],
+    "ncertHighlights": [
+      "Trap: P shadow is caused by refraction, S absence by liquid outer core",
+      "Trap: inner core is solid despite heat because pressure is extreme",
+      "Map skill: epicentre angles 105 and 145 degrees locate shadow zones",
+      "Diagram in words: apple skin crust, thick flesh mantle, metallic centre core"
+    ],
+    "faqs": [
+      {
+        "question": "Why can scientists not drill to the core?",
+        "answer": "Even the deepest boreholes reach only about 12 km, negligible against a 6,371 km radius Earth, so seismic waves provide the main evidence for deep layers."
+      },
+      {
+        "question": "What does the S-wave shadow zone prove?",
+        "answer": "S-waves do not pass through liquids, so their absence beyond about 105 degrees from an epicentre shows the outer core is liquid."
+      },
+      {
+        "question": "Which discontinuity separates mantle and core?",
+        "answer": "The Gutenberg discontinuity, near 2,900 km depth, where seismic velocity changes sharply at the mantle-core boundary."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-4-distribution-of-oceans-and-continents",
+    "slug": "distribution-of-oceans-and-continents",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 4,
+    "title": "Distribution of Oceans and Continents",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kegy2)",
+        "readerHref": "/reader?book=kegy2&ch=4&title=Class%2011%20Geography%20%E2%80%94%20Distribution%20of%20Oceans%20and%20Continents",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy204.pdf"
+      }
+    ],
+    "excerpt": "Wegener's drift evidence, Pangaea to present continents, sea-floor spreading and the plate map to label.",
+    "readTime": "8 min",
+    "keyTakeaway": "Alfred Wegener argued in 1912 that continents were once joined in Pangaea and drifted apart, supported by coastline fit, matching fossils and rock belts, and glacial deposits. Later sea-floor spreading and plate tectonics supplied the mechanism Wegener lacked and explain mid-ocean ridges, trenches and the Ring of Fire.",
+    "sections": [
+      {
+        "heading": "Continental Drift by Alfred Wegener",
+        "paragraphs": [
+          "Wegener proposed that about 200 million years ago all continents formed one supercontinent, Pangaea, surrounded by the superocean Panthalassa. Pangaea later broke into northern Laurasia and southern Gondwanaland, whose parts drifted to their present positions.",
+          "He suggested tidal forces from the Moon and Sun and a polar-fleeing force from Earth's rotation drove drift. These forces were later found far too weak, so the idea was resisted until sea-floor evidence transformed the debate."
+        ],
+        "bullets": [
+          "Wegener proposed continental drift in 1912",
+          "Pangaea: one supercontinent; Panthalassa: surrounding superocean",
+          "Laurasia in north and Gondwanaland in south after breakup",
+          "Diagram in words: one puzzle-piece landmass splitting into two halves with an ocean opening between"
+        ]
+      },
+      {
+        "heading": "Evidence Across Oceans",
+        "paragraphs": [
+          "The bulge of Brazil fits the Gulf of Guinea in Africa, suggesting they were once joined. Identical fossil remains occur on now-separated coasts: Mesosaurus in South America and Africa, and Glossopteris plant fossils across South America, Africa, Antarctica, India and Australia.",
+          "Rock belts also match across oceans, such as gold-bearing deposits in Ghana and their continuations in Brazil, and glacial tillite deposits in India and Africa indicate landmasses were once joined over a polar region rather than separated by wide oceans."
+        ],
+        "bullets": [
+          "Jigsaw fit: Brazil coast matches West Africa",
+          "Mesosaurus: freshwater reptile fossils in South America and Africa",
+          "Glossopteris flora: South America, Africa, Antarctica, India, Australia",
+          "Tillites and matching gold rock belts strengthen the join-the-continents case"
+        ],
+        "callout": "Map focus: label the Mid-Atlantic Ridge between Brazil and West Africa and the Pacific Ring of Fire around ocean trenches and volcanoes; both are standard CUET map points."
+      },
+      {
+        "heading": "Sea-Floor Spreading",
+        "paragraphs": [
+          "Mapping of ocean floors after the Second World War revealed mid-oceanic ridges where new crust forms as magma rises and pushes older crust sideways. Magnetic stripes in rocks show symmetrical spreading away from ridges, like a conveyor opening in the centre.",
+          "This sea-floor spreading explained how continents could be carried apart without continents ploughing through ocean crust. Ocean crust is younger near ridges and older and colder farther away, and it is eventually renewed rather than permanent."
+        ],
+        "bullets": [
+          "Mid-ocean ridge: site of new oceanic crust formation",
+          "Magnetic stripes record spreading direction and age pattern",
+          "Ocean floor is youngest at ridges, oldest near trenches",
+          "Diagram in words: ridge in middle, arrows moving outward, stripes like tree rings on both sides"
+        ]
+      },
+      {
+        "heading": "Plate Tectonics Map",
+        "paragraphs": [
+          "Plate tectonics treats the rigid lithosphere as moving plates over the weaker asthenosphere. Divergent boundaries spread at ridges, convergent boundaries collide or subduct at trenches and mountain belts, and transform boundaries slide horizontally.",
+          "On a world map, major plates include Pacific, North and South American, African, Eurasian, Indo-Australian and Antarctic plates. The Ring of Fire around the Pacific marks intense subduction, volcanoes and earthquakes."
+        ],
+        "bullets": [
+          "Lithosphere plates move over asthenosphere; boundaries explain most deformation",
+          "Divergent: ridges and rifting; convergent: trenches, arcs and ranges; transform: sliding faults",
+          "Map points: Pacific Ring of Fire, Mid-Atlantic Ridge, Himalaya collision zone",
+          "Continents are passengers on plates, which solved Wegener's missing mechanism"
+        ],
+        "table": {
+          "caption": "Evidence and mechanism for moving continents",
+          "headers": [
+            "Idea",
+            "Key observation",
+            "What it proves"
+          ],
+          "rows": [
+            [
+              "Coastline fit",
+              "Brazil bulge fits West Africa",
+              "Continents were once joined"
+            ],
+            [
+              "Fossil match",
+              "Mesosaurus and Glossopteris on separated lands",
+              "Land connection existed despite oceans today"
+            ],
+            [
+              "Glacial deposits",
+              "Tillites in India and Africa",
+              "Formerly joined near a polar climate zone"
+            ],
+            [
+              "Sea-floor spreading",
+              "Young crust and magnetic stripes at ridges",
+              "Ocean floor itself moves and renews"
+            ],
+            [
+              "Plate tectonics",
+              "Ridges, trenches and fault boundaries",
+              "Plates carry continents and shape relief"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Evidence test: Mesosaurus",
+        "problem": "Mesosaurus fossils are found only in South America and southern Africa, lands now separated by the Atlantic. What conclusion did Wegener draw and why?",
+        "solutionSteps": [
+          "A freshwater reptile could not cross the wide Atlantic Ocean",
+          "Occurrence on both coasts implies the lands were once connected",
+          "After breakup the fossil-bearing regions drifted apart"
+        ],
+        "finalAnswer": "Mesosaurus supports former land connection within Pangaea followed by continental drift."
+      },
+      {
+        "title": "Map reading: ridges and trenches",
+        "problem": "On a plate map a ridge runs down the Atlantic centre while a trench and volcano chain border the Pacific. Name the boundary types and one feature each.",
+        "solutionSteps": [
+          "Atlantic centre ridge is divergent, creating new ocean crust",
+          "Pacific trench with volcano arc is convergent subduction",
+          "Ring of Fire labels this Pacific convergent belt"
+        ],
+        "finalAnswer": "Divergent ridge in the Atlantic; convergent trench and volcanic arc in the Pacific Ring of Fire."
+      }
+    ],
+    "rapidRevision": [
+      "Wegener 1912: Pangaea surrounded by Panthalassa, later broke up",
+      "Laurasia north and Gondwanaland south form after initial breakup",
+      "Fit evidence: Brazil-West Africa, Mesosaurus, Glossopteris, tillites, gold belts",
+      "Wegener forces tidal and polar-fleeing were too weak to be accepted",
+      "Sea-floor spreading at mid-ocean ridges with magnetic stripe symmetry",
+      "Plate tectonics: lithosphere plates over asthenosphere, three boundary types",
+      "Map points: Mid-Atlantic Ridge, Pacific Ring of Fire, trenches and arcs"
+    ],
+    "mnemonics": [
+      "Pangaea Puzzle: Pieces fitted, then Pulled apart; remember Brazil into Africa",
+      "Ridge creates, Trench consumes: new crust at ridges, old crust subducts at trenches"
+    ],
+    "ncertHighlights": [
+      "Trap: Wegener lacked a workable force; sea-floor spreading later supplied mechanism",
+      "Trap: Glossopteris is a plant fossil flora, Mesosaurus is the reptile fossil",
+      "Map points: Mid-Atlantic Ridge, Ring of Fire, Brazil and West Africa fit",
+      "Diagram in words: ridge centre with outward arrows and striped ocean crust"
+    ],
+    "faqs": [
+      {
+        "question": "What was Pangaea?",
+        "answer": "The former supercontinent proposed by Wegener, made of all present continents joined together and surrounded by the superocean Panthalassa."
+      },
+      {
+        "question": "Why was continental drift initially rejected?",
+        "answer": "Wegener's proposed tidal and polar-fleeing forces were judged too weak, and no convincing mechanism for moving continents through ocean crust was known then."
+      },
+      {
+        "question": "How does sea-floor spreading differ from drift?",
+        "answer": "Sea-floor spreading shows new ocean crust forming at ridges and moving outward, carrying continents on plates, whereas drift described continental movement without that ocean-floor mechanism."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-5-movements-of-ocean-water",
+    "slug": "movements-of-ocean-water",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 5,
+    "title": "Movements of Ocean Water",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy2",
+    "ncertChNum": 13,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 13 PDF (kegy2)",
+        "readerHref": "/reader?book=kegy2&ch=13&title=Class%2011%20Geography%20%E2%80%94%20Movements%20of%20Ocean%20Water",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy213.pdf"
+      }
+    ],
+    "excerpt": "Three ocean movements compared: wind waves at the surface, moon-driven tides, and vast warm and cold currents.",
+    "readTime": "8 min",
+    "keyTakeaway": "Ocean water moves as short-period waves driven mainly by wind, as tides driven mainly by the Moon's gravity and Earth's rotation, and as long-distance currents driven by winds, rotation, temperature and salinity differences. Currents redistribute heat and nutrients, so warm and cold currents strongly affect coastal climate and fisheries.",
+    "sections": [
+      {
+        "heading": "Waves: Wind Energy at the Surface",
+        "paragraphs": [
+          "Waves are oscillations of surface water, usually generated by wind blowing over the sea. Their height, length and period grow with wind speed, duration and fetch, the distance of open water over which wind acts.",
+          "A wave consists of a crest, the highest part, and a trough, the lowest part, with wavelength measured crest to crest. As waves enter shallow water they slow, steepen and break against the shore, producing surf and longshore drift."
+        ],
+        "bullets": [
+          "Main source: wind; also landslides, volcanic eruptions and earthquakes can generate waves",
+          "Crest is top, trough is bottom, wavelength is crest-to-crest distance",
+          "Longer fetch and stronger longer wind make larger waves",
+          "Diagram in words: sine curve moving right, water particles looping, crest breaking white at beach"
+        ]
+      },
+      {
+        "heading": "Tides: Moon, Sun and Alignment",
+        "paragraphs": [
+          "Tides are rhythmic rise and fall of sea level caused mainly by the Moon's gravitational pull and the centrifugal effect of the Earth-Moon system, with a smaller contribution from the Sun. The side facing the Moon bulges toward it and the opposite side bulges away, giving usually two high tides in a day at many coasts.",
+          "When Sun, Moon and Earth align at new and full moon, solar and lunar pulls add up and spring tides are highest. At quarter moons the pulls act at right angles and neap tides are weaker, so tide range depends on alignment, not merely distance."
+        ],
+        "bullets": [
+          "Moon dominates tides because it is much closer than the Sun",
+          "Spring tides: new and full moon alignment, highest range",
+          "Neap tides: quarter moon, pulls perpendicular, lowest range",
+          "Diagram in words: Earth ellipse with bulges left-right toward Moon, Sun aligned for spring"
+        ],
+        "callout": "Exam trap: spring tides occur at new and full moon, not only full moon. Neap tides occur at quarter moons when Sun and Moon pulls partly cancel."
+      },
+      {
+        "heading": "Currents: Rivers Within the Ocean",
+        "paragraphs": [
+          "Currents are continuous horizontal movements of ocean water, mainly driven by prevailing winds, Earth's rotation and Coriolis deflection, variation in temperature and salinity, and coastal shape. Warm currents flow from warmer equatorial waters toward colder regions, while cold currents move from polar toward equatorial regions.",
+          "Surface circulation forms large gyres: clockwise in the Northern Hemisphere and anticlockwise in the Southern Hemisphere under planetary winds. Boundary currents such as the warm Kuroshio and Gulf Stream carry large heat poleward along western coasts of ocean basins."
+        ],
+        "bullets": [
+          "Drivers: winds, Coriolis, temperature-salinity density contrast and coast shape",
+          "Warm: Kuroshio off Japan, Gulf Stream in North Atlantic",
+          "Cold: Labrador, Canary and Humboldt or Peru current",
+          "Map in words: clockwise loop in North Pacific and North Atlantic gyres"
+        ]
+      },
+      {
+        "heading": "Effects on Climate and Fisheries",
+        "paragraphs": [
+          "Warm currents raise temperature and humidity of nearby coasts and soften winters, while cold currents cool coasts, stabilise air and can contribute to dryness and fog. Where warm and cold currents meet, such as the Grand Banks off Newfoundland where Gulf Stream meets Labrador water, fog is frequent and plankton-rich mixing supports rich fisheries.",
+          "Cold currents along west coasts of continents in low latitudes often bring deserts, as cold Humboldt water helps keep the Atacama dry. Students should link a named current to direction, coast and effect rather than memorising names alone."
+        ],
+        "bullets": [
+          "Grand Banks: Gulf Stream meets Labrador, fog plus rich fishery ground",
+          "Humboldt current: cold, stabilises air along Peru-Chile coast, Atacama dryness",
+          "Warm currents moderate coastal winters; cold currents cool summer coasts",
+          "Diagram in words: two arrows meeting at Grand Banks with fish symbols in mixed water"
+        ],
+        "table": {
+          "caption": "Waves, tides and currents compared",
+          "headers": [
+            "Movement",
+            "Main driver",
+            "Scale and clue"
+          ],
+          "rows": [
+            [
+              "Waves",
+              "Wind over surface water",
+              "Short period crest and trough; break at shore"
+            ],
+            [
+              "Tides",
+              "Moon and Sun gravity with Earth rotation",
+              "Daily rise and fall; spring and neap cycle"
+            ],
+            [
+              "Currents",
+              "Winds, Coriolis, temperature and salinity",
+              "Long-distance warm or cold flow"
+            ],
+            [
+              "Warm current",
+              "Poleward movement from tropics",
+              "Kuroshio and Gulf Stream examples"
+            ],
+            [
+              "Cold current",
+              "Equatorward movement from polar zones",
+              "Labrador, Canary and Humboldt examples"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Tide prediction: spring or neap?",
+        "problem": "At full moon the Sun, Earth and Moon are aligned. A port expects unusually high and low tides that day. Identify the tide and reason.",
+        "solutionSteps": [
+          "Full moon is an alignment of Sun, Earth and Moon",
+          "Solar and lunar tidal pulls act in the same line and add",
+          "Added pull gives maximum range, a spring tide"
+        ],
+        "finalAnswer": "Spring tide, because aligned Sun and Moon pulls reinforce each other at full moon."
+      },
+      {
+        "title": "Current effect: Grand Banks",
+        "problem": "Fishing fleets concentrate near Newfoundland and fog is common there. Explain using named currents.",
+        "solutionSteps": [
+          "Warm Gulf Stream flows north-east across the Atlantic",
+          "Cold Labrador current flows south along Canada",
+          "Their meeting mixes nutrients and chills moist air to fog, supporting plankton and fish"
+        ],
+        "finalAnswer": "Meeting of warm Gulf Stream and cold Labrador water at Grand Banks creates rich fishing ground and fog."
+      }
+    ],
+    "rapidRevision": [
+      "Waves: wind-driven crest-trough oscillation; height grows with fetch, speed, duration",
+      "Tides: Moon main driver, Sun secondary; bulges on facing and opposite sides",
+      "Spring tides at new and full moon alignment; neap at quarters",
+      "Currents: winds, Coriolis, temperature-salinity differences and coasts",
+      "Warm currents Kuroshio and Gulf Stream; cold Labrador, Canary, Humboldt",
+      "Gyres clockwise in north hemisphere, anticlockwise in south",
+      "Grand Banks fishery and fog where Gulf Stream meets Labrador"
+    ],
+    "mnemonics": [
+      "Spring = Straight line Sun-Moon-Earth; Neap = Near right angle at quarters",
+      "Warm west, cold west coasts: warm boundary currents flow poleward on ocean west sides"
+    ],
+    "ncertHighlights": [
+      "Trap: spring at both new and full moon; neap at quarter moons",
+      "Trap: Moon dominates tides despite smaller mass because it is closer",
+      "Map points: Kuroshio, Gulf Stream, Labrador, Humboldt and Grand Banks",
+      "Diagram in words: tidal bulge ellipse and clockwise northern gyre loop"
+    ],
+    "faqs": [
+      {
+        "question": "What causes ocean tides?",
+        "answer": "Mainly the Moon's gravitational pull combined with Earth's rotation, with a smaller solar contribution, producing rhythmic bulges of sea water."
+      },
+      {
+        "question": "How do warm and cold currents affect coastal climate?",
+        "answer": "Warm currents generally warm and moisten nearby coasts, while cold currents cool them, stabilise air and can promote fog or coastal dryness."
+      },
+      {
+        "question": "Why is Grand Banks a rich fishing ground?",
+        "answer": "Warm Gulf Stream water meets cold Labrador water there, mixing nutrients and supporting abundant plankton and fish, despite frequent fog."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-6-climate",
+    "slug": "climate",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 6,
+    "title": "Climate",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kegy1)",
+        "readerHref": "/reader?book=kegy1&ch=4&title=Class%2011%20Geography%20%E2%80%94%20Climate",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy104.pdf"
+      }
+    ],
+    "excerpt": "India's monsoon climate: jet streams, western disturbances, the four seasons and the advancing and retreating monsoon.",
+    "readTime": "9 min",
+    "keyTakeaway": "India has a monsoon climate shaped by its tropical to subtropical location, the Himalaya barrier, the surrounding Indian Ocean and shifting jet streams. Most rainfall comes from the June to September south-west monsoon, while winter western disturbances, retreating monsoon rains and El Nino variations complete the seasonal pattern.",
+    "sections": [
+      {
+        "heading": "Location, Relief and Monsoon Setting",
+        "paragraphs": [
+          "India lies roughly between 8 and 37 degrees north latitude, with the Tropic of Cancer passing through its middle, so the south is tropical and the north subtropical. The Indian Ocean and its warm waters, plus the Himalaya acting as a wall against cold Central Asian air, make the subcontinent's climate distinctive.",
+          "The word monsoon comes from Arabic mausim, meaning season, referring to seasonal reversal of winds. Land heats faster than ocean in summer, drawing moist air inland, and cools faster in winter, reversing the flow."
+        ],
+        "bullets": [
+          "Tropic of Cancer divides tropical south from subtropical north",
+          "Himalaya blocks cold northern winds and traps monsoon moisture",
+          "Peninsular shape gives long coastline and two monsoon branches",
+          "Diagram in words: hot land low pressure in July, arrows of moist air rushing from ocean"
+        ]
+      },
+      {
+        "heading": "Jet Streams and Western Disturbances",
+        "paragraphs": [
+          "In winter the subtropical westerly jet stream blows south of the Himalaya and steers western disturbances, temperate cyclones from the Mediterranean region, into north-west India. They bring winter rain and snowfall important for rabi crops, the Himalaya and water storage.",
+          "In summer the subtropical westerly jet shifts north of the Himalaya and the tropical easterly jet stream develops over the peninsula. This reversal helps draw in the monsoon and dynamic changes in upper-air circulation control its onset and breaks."
+        ],
+        "bullets": [
+          "Winter: subtropical westerly jet south of Himalaya, western disturbances",
+          "Summer: westerly jet moves north, tropical easterly jet over peninsula",
+          "Western disturbances give winter rain to Punjab, Haryana, northwest and hills",
+          "Jet shift is a circulation switch, not a surface wind alone"
+        ],
+        "callout": "Exam trap: western disturbances are winter temperate cyclones from the Mediterranean side and mainly affect northwest India, not the south-west monsoon."
+      },
+      {
+        "heading": "South-West Monsoon and Its Breaks",
+        "paragraphs": [
+          "The advancing south-west monsoon reaches Kerala around 1 June and covers the country during June to September, bringing most of India's annual rainfall. The Arabian Sea branch strikes the Western Ghats heavily, while the Bay of Bengal branch moves inland and is funnelled by the Himalaya and low-pressure troughs.",
+          "Rainfall is not continuous: monsoon trough position shifts cause active and break spells, and orography concentrates rain on windward slopes such as the Western Ghats and Meghalaya hills. Mawsynram and Cherrapunji region in Meghalaya are among the wettest places, while western Rajasthan remains dry."
+        ],
+        "bullets": [
+          "Onset near Kerala around 1 June, then advances across India",
+          "Arabian Sea branch: heavy Western Ghats orographic rain",
+          "Bay of Bengal branch: inland rain helped by Himalaya and trough",
+          "Breaks occur when monsoon trough shifts; El Nino can weaken monsoon"
+        ]
+      },
+      {
+        "heading": "Seasons and Retreating Monsoon",
+        "paragraphs": [
+          "The cold weather season from December to February has low temperatures in the north and western-disturbance rain. Hot weather from March to May brings rising temperature and hot dry loo winds in the north Indian plains before monsoon arrival.",
+          "During October and November the retreating north-east monsoon moves from land to ocean and picks up moisture over the Bay of Bengal, bringing useful rain to Tamil Nadu coast and south-eastern peninsula. Cyclones are also frequent in this transition over the Bay of Bengal."
+        ],
+        "bullets": [
+          "Cold season: Dec-Feb, western disturbances, snow in Himalaya",
+          "Hot season: Mar-May, loo winds in northern plains",
+          "Advancing monsoon: Jun-Sep, about three quarters of annual rainfall",
+          "Retreating monsoon: Oct-Nov, Tamil Nadu coast receives rain"
+        ],
+        "table": {
+          "caption": "India's four seasons in NCERT terms",
+          "headers": [
+            "Season",
+            "Months",
+            "Defining feature"
+          ],
+          "rows": [
+            [
+              "Cold weather",
+              "December to February",
+              "Western disturbances; winter rain in northwest"
+            ],
+            [
+              "Hot weather",
+              "March to May",
+              "High temperature; loo in northern plains"
+            ],
+            [
+              "Advancing monsoon",
+              "June to September",
+              "South-west monsoon; most annual rainfall"
+            ],
+            [
+              "Retreating monsoon",
+              "October to November",
+              "North-east winds; rain on Tamil Nadu coast"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Season diagnosis: winter rain in Punjab",
+        "problem": "Punjab receives rain in January under cloudy skies while the south-west monsoon is absent. Name the system and its source region.",
+        "solutionSteps": [
+          "January is cold-weather season, before monsoon",
+          "Subtropical westerly jet steers temperate cyclones eastward",
+          "These western disturbances originate around the Mediterranean side"
+        ],
+        "finalAnswer": "Western disturbances in winter, steered by the subtropical westerly jet, bring rain to northwest India."
+      },
+      {
+        "title": "Map reading: wettest and driest zones",
+        "problem": "An isohyet map shows over 200 cm on the Western Ghats windward side and Meghalaya, but under 50 cm in western Rajasthan. Explain in two linked points.",
+        "solutionSteps": [
+          "Moist Arabian Sea and Bay branches rise over Ghats and Meghalaya hills, cooling and raining heavily",
+          "Western Rajasthan lies away from sea moisture pathways and under dry continental influence",
+          "Relief and wind direction therefore create the sharp rainfall contrast"
+        ],
+        "finalAnswer": "Orographic lifting makes windward coasts and hills wet, while interior west remains dry away from moist flow."
+      }
+    ],
+    "rapidRevision": [
+      "Mausim means season; monsoon is seasonal wind reversal from land-sea heating contrast",
+      "Himalaya blocks cold air and helps trap monsoon moisture",
+      "Winter subtropical westerly jet south of Himalaya brings western disturbances",
+      "Summer tropical easterly jet over peninsula accompanies monsoon advance",
+      "South-west monsoon Jun-Sep gives most annual rainfall; onset Kerala near 1 June",
+      "Arabian Sea branch hits Western Ghats; Bay branch moves inland",
+      "Retreating monsoon Oct-Nov brings rain to Tamil Nadu coast"
+    ],
+    "mnemonics": [
+      "Jet Switch: Winter West jet south, Summer East jet starts monsoon flow",
+      "Four seasons clock: Cold, Hot, Wet advancing, Wet retreating on Tamil coast"
+    ],
+    "ncertHighlights": [
+      "Trap: western disturbances are winter systems, not monsoon branches",
+      "Trap: Tamil Nadu rain peak is retreating north-east monsoon, unlike most of India",
+      "Map focus: Western Ghats and Meghalaya wettest; western Rajasthan driest",
+      "Diagram in words: July low over land drawing ocean arrows, winter high reversing flow"
+    ],
+    "faqs": [
+      {
+        "question": "What are western disturbances?",
+        "answer": "Temperate cyclones that bring winter rain and snow to northwest India and the Himalaya, steered eastward by the subtropical westerly jet stream."
+      },
+      {
+        "question": "Why does Tamil Nadu receive rain in October-November?",
+        "answer": "The retreating north-east monsoon picks up moisture over the Bay of Bengal and rains on the Tamil Nadu and south-eastern peninsula coast."
+      },
+      {
+        "question": "What is a monsoon break?",
+        "answer": "A temporary weakening or pause in monsoon rainfall when the monsoon trough shifts, often toward the Himalaya foothills, reducing rain over central India."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-7-natural-vegetation",
+    "slug": "natural-vegetation",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 7,
+    "title": "Natural Vegetation",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kegy1)",
+        "readerHref": "/reader?book=kegy1&ch=5&title=Class%2011%20Geography%20%E2%80%94%20Natural%20Vegetation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy105.pdf"
+      }
+    ],
+    "excerpt": "Matching rainfall and relief to evergreen, deciduous, thorn, mangrove and montane vegetation in India.",
+    "readTime": "8 min",
+    "keyTakeaway": "Natural vegetation in India changes mainly with rainfall amount and seasonal distribution, modified by temperature, relief and soil. Evergreen forests occupy the wettest zones, deciduous forests the moderate-rainfall belt, thorn scrub the arid west, mangroves salty deltas, and montane vegetation forms altitude belts in the Himalaya.",
+    "sections": [
+      {
+        "heading": "Controls of Vegetation Type",
+        "paragraphs": [
+          "Vegetation is the plant community of an area, while flora refers to plants of a particular region or period. Growth depends on temperature, water availability, soil depth and nutrients, altitude and slope, and human clearing or protection.",
+          "In India rainfall is the most visible control because it varies from over 200 cm in wet windward zones to under 70 cm in the Thar. Matching a rainfall map with a vegetation map is the central exam skill in this chapter."
+        ],
+        "bullets": [
+          "Controls: water, temperature, relief, soil and human activity",
+          "Rainfall map first, vegetation type second: this pairing is repeatedly asked",
+          "Vegetation means community; flora means plant list of a region",
+          "Diagram in words: rainfall gradient arrow from wet coast to dry interior with trees thinning"
+        ]
+      },
+      {
+        "heading": "Evergreen and Deciduous Forests",
+        "paragraphs": [
+          "Tropical evergreen forests grow where rainfall exceeds about 200 cm, as on the windward Western Ghats, in north-eastern hills and in island territories. Trees are tall, form multiple canopy layers and shed leaves at different times, so the forest looks green through the year.",
+          "Tropical deciduous forests grow in moderate rainfall areas and shed leaves in dry season to reduce water loss. Moist deciduous areas have teak, sal and shisham, while drier deciduous tracts have shorter trees and more open canopy toward the semi-arid margin."
+        ],
+        "bullets": [
+          "Evergreen over 200 cm: ebony, mahogany, rosewood type tall canopy",
+          "Moist deciduous: teak, sal, shisham in 100-200 cm zones",
+          "Dry deciduous toward 70-100 cm, leaves shed in dry season",
+          "Semi-evergreen forms a transition between evergreen and deciduous"
+        ],
+        "callout": "Exam trap: evergreen does not mean every tree keeps the same leaves forever; it means leaves are shed at different times so the forest never looks bare."
+      },
+      {
+        "heading": "Thorn, Littoral and Montane Vegetation",
+        "paragraphs": [
+          "Thorn forests and scrub occur where rainfall is below about 70 cm, especially western Rajasthan and dry Deccan margins. Plants such as acacia, cactus-like euphorbia and thorny bushes have small thick leaves, deep roots and wide spacing to survive drought.",
+          "Littoral and swamp vegetation grows in salty coastal deltas and estuaries, including mangroves in the Sundarbans and other deltas, with breathing roots and salt tolerance. Montane vegetation in the Himalaya changes with altitude from tropical foothills through temperate oak and conifer belts to alpine and tundra-like high zones."
+        ],
+        "bullets": [
+          "Thorn scrub under 70 cm: acacia and thorny bushes, sparse cover",
+          "Mangrove deltas: Sundarbans sundari trees, salt-tolerant roots",
+          "Montane belts rise with altitude: tropical to temperate to alpine",
+          "Map points: Sundarbans delta, Western Ghats evergreen, Thar thorn scrub"
+        ]
+      },
+      {
+        "heading": "Forest Use and Protection Categories",
+        "paragraphs": [
+          "Indian forests are classified in records as reserved forests, protected forests and unclassed forests, based on rights and protection. Reserved forests have the strictest protection, protected forests allow regulated use, and unclassed forests include areas not in those categories.",
+          "Forests supply timber, fodder, medicines, watershed protection and habitat, but clearing for farms, roads and towns fragments them. CUET questions often combine vegetation type, rainfall region and a protected-area or delta example."
+        ],
+        "bullets": [
+          "Reserved: strictest protection; protected: regulated use; unclassed: other recorded forest",
+          "Sundarbans: mangrove plus Royal Bengal tiger habitat example",
+          "Western Ghats and north-east: evergreen biodiversity hotspots in Indian context",
+          "Protection maintains soil, water regulation and wildlife habitat together"
+        ],
+        "table": {
+          "caption": "Vegetation by rainfall and region",
+          "headers": [
+            "Type",
+            "Rainfall clue",
+            "Region and example species"
+          ],
+          "rows": [
+            [
+              "Tropical evergreen",
+              "Above about 200 cm",
+              "Western Ghats windward, northeast; ebony, mahogany, rosewood"
+            ],
+            [
+              "Moist deciduous",
+              "About 100-200 cm",
+              "Widespread belt; teak, sal, shisham"
+            ],
+            [
+              "Dry deciduous and thorn",
+              "About 70 cm and below",
+              "Rajasthan and dry margins; acacia, thorny scrub"
+            ],
+            [
+              "Littoral and mangrove",
+              "Salty delta waterlogged soil",
+              "Sundarbans and coastal deltas; sundari"
+            ],
+            [
+              "Montane",
+              "Altitude belts, not rainfall alone",
+              "Himalaya oak and conifer to alpine zones"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Identify by rainfall",
+        "problem": "A station receives 60 cm annual rainfall in western Rajasthan and has sparse thorny bushes. Name the vegetation and one adaptation.",
+        "solutionSteps": [
+          "Rainfall below about 70 cm places it in thorn forest and scrub zone",
+          "Plants are widely spaced with small or thick leaves",
+          "Deep roots and reduced leaf surface limit water loss"
+        ],
+        "finalAnswer": "Thorn forest and scrub, adapted by sparse spacing, small thick leaves and deep roots."
+      },
+      {
+        "title": "Delta vegetation match",
+        "problem": "A coastal delta with saline mudflats supports trees with breathing roots and is home to swimming tigers. Identify vegetation and region.",
+        "solutionSteps": [
+          "Saline delta mudflats indicate littoral mangrove vegetation",
+          "Breathing roots help trees cope with waterlogged salty soil",
+          "Sundarbans in the Ganga-Brahmaputra delta fits both clues"
+        ],
+        "finalAnswer": "Mangrove littoral vegetation of the Sundarbans delta."
+      }
+    ],
+    "rapidRevision": [
+      "Rainfall is the master control; match vegetation type to rainfall amount",
+      "Evergreen above about 200 cm, tall layered canopy, Western Ghats windward",
+      "Moist deciduous teak sal shisham in moderate rainfall belt",
+      "Thorn scrub below about 70 cm in Rajasthan, acacia type plants",
+      "Mangrove in salty deltas, Sundarbans sundari example",
+      "Montane belts change with altitude in the Himalaya",
+      "Reserved, protected and unclassed are forest record categories"
+    ],
+    "mnemonics": [
+      "Wet Evergreen, Moderate Deciduous, Dry Thorn: W-M-D rainfall ladder",
+      "Sundarbans Sundari Swims: mangrove delta with tigers in saline swamp"
+    ],
+    "ncertHighlights": [
+      "Trap: evergreen shedding is staggered, so canopy stays green",
+      "Trap: thorn vegetation is a drought adaptation, not desert absence of plants",
+      "Map points: Western Ghats evergreen, Thar thorn, Sundarbans mangrove",
+      "Diagram in words: coast-to-desert rainfall arrow with canopy thinning"
+    ],
+    "faqs": [
+      {
+        "question": "Why do evergreen forests stay green all year?",
+        "answer": "Their trees shed leaves at different times in warm wet conditions, so new leaves replace old ones continuously and the canopy never becomes bare together."
+      },
+      {
+        "question": "Where is mangrove vegetation found in India?",
+        "answer": "In saline coastal deltas and estuaries such as the Sundarbans of the Ganga-Brahmaputra delta and other deltaic and coastal swamp areas."
+      },
+      {
+        "question": "How does montane vegetation differ from plain vegetation?",
+        "answer": "It changes in altitude belts, from tropical foothill forests through temperate and conifer zones to alpine vegetation at high Himalayan elevations."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-geography",
+    "id": "c11-geography-8-natural-hazards-and-disasters",
+    "slug": "natural-hazards-and-disasters",
+    "classGrade": 11,
+    "subjectSlug": "geography",
+    "subject": "Geography",
+    "chapterNumber": 8,
+    "title": "Natural Hazards and Disasters",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kegy1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (kegy1)",
+        "readerHref": "/reader?book=kegy1&ch=6&title=Class%2011%20Geography%20%E2%80%94%20Natural%20Hazards%20and%20Disasters",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kegy106.pdf"
+      }
+    ],
+    "excerpt": "Earthquakes, tsunami, cyclones, floods, droughts and landslides in India, and the before-during-after management cycle.",
+    "readTime": "8 min",
+    "keyTakeaway": "A hazard is a potentially damaging natural event, and it becomes a disaster when it strikes vulnerable people and property. India's earthquakes, tsunami risk, Bay of Bengal cyclones, floods, droughts and Himalayan landslides are managed best through mitigation and preparedness before, evacuation and rescue during, and relief and rehabilitation after the event.",
+    "sections": [
+      {
+        "heading": "Hazard Versus Disaster",
+        "paragraphs": [
+          "Natural hazards are natural phenomena that can cause loss of life, property and environmental damage, such as earthquakes, cyclones, floods, droughts and landslides. Disaster occurs when the hazard overwhelms a community's capacity to cope, so exposure and vulnerability convert a natural event into human loss.",
+          "Human actions can raise vulnerability by building on floodplains, steep slopes and unstable coasts, cutting mangroves that buffer storms, or using unsafe buildings in seismic zones. Management therefore targets both the hazard process and the risky settlement pattern."
+        ],
+        "bullets": [
+          "Hazard: dangerous process; disaster: damaging impact on people and assets",
+          "Vulnerability rises with dense settlement on floodplains, slopes and coasts",
+          "Classification clues: geological, weather-water related and biological processes",
+          "Diagram in words: hazard arrow hits exposed houses only where vulnerability box is present"
+        ]
+      },
+      {
+        "heading": "Earthquakes and Tsunami",
+        "paragraphs": [
+          "Earthquakes result mainly from plate movement and sudden release of strain along faults, shaking ground, triggering landslides and liquefaction and damaging buildings. India has seismic zones from lower risk to the highest zone in the north-east and Himalayan belt, so building design matters as much as prediction, which remains unreliable.",
+          "Tsunami are seismic sea waves generated when earthquakes or eruptions abruptly displace the sea floor. The 26 December 2004 Indian Ocean tsunami showed coastal inundation far from the epicentre, making early warning and evacuation to high ground essential for Indian Ocean coasts."
+        ],
+        "bullets": [
+          "Highest seismic risk: north-east and Himalayan regions in Indian zoning",
+          "Effects: cracking, collapse, landslides, liquefaction and possible tsunami",
+          "Tsunami source: abrupt sea-floor displacement by earthquake or eruption",
+          "Map in words: shading darkest in northeast and Himalaya, lightest in stable peninsula parts"
+        ],
+        "callout": "Exam trap: earthquakes cannot yet be predicted reliably; safety comes from earthquake-resistant buildings and preparedness, not exact forecasting."
+      },
+      {
+        "heading": "Cyclones, Floods and Droughts",
+        "paragraphs": [
+          "Tropical cyclones form over warm oceans and bring fierce winds, heavy rain and storm surge to coasts. The Bay of Bengal experiences more cyclones than the Arabian Sea, threatening Odisha, West Bengal, Andhra Pradesh and Tamil Nadu coasts, so warnings and evacuation save lives.",
+          "Floods occur when heavy rain, snowmelt and blocked drainage exceed river capacity, repeatedly affecting Bihar, Assam and Uttar Pradesh plains. Drought develops slowly where rainfall fails, especially in western Rajasthan and drought-prone Deccan tracts, affecting water, fodder and crops over a long period."
+        ],
+        "bullets": [
+          "Cyclone hazards: wind, rain and storm surge on east-coast deltas",
+          "Flood-prone plains: Bihar, Assam Brahmaputra valley, Uttar Pradesh",
+          "Drought-prone dry west and Deccan rain-shadow tracts",
+          "Floods are rapid; droughts unfold slowly but spread widely"
+        ]
+      },
+      {
+        "heading": "Landslides and Management Cycle",
+        "paragraphs": [
+          "Landslides are downslope movements of rock and debris on steep slopes weakened by heavy rain, earthquakes, road cutting and deforestation. They are common in the Himalaya and Western Ghats, blocking roads and burying settlements, as in the Malpa landslide in Uttarakhand cited in exercises.",
+          "Disaster management works in phases: mitigation and preparedness before with hazard maps, resistant buildings, embankments and early warning; response during with evacuation and rescue; and relief, rehabilitation and rebuilding after. The aim is to reduce exposure before the next event."
+        ],
+        "bullets": [
+          "Before: hazard zoning, safe construction, drills, early warning systems",
+          "During: evacuation, rescue, shelter and medical help",
+          "After: relief, rehabilitation, restoration and safer rebuilding",
+          "Diagram in words: three-stage loop labelled prepare, respond, recover with arrows returning"
+        ],
+        "table": {
+          "caption": "Major hazards in India: cause, risk zone and action",
+          "headers": [
+            "Hazard",
+            "Main cause",
+            "Risk zone and first action"
+          ],
+          "rows": [
+            [
+              "Earthquake",
+              "Plate strain release at faults",
+              "Himalaya and northeast; resistant buildings"
+            ],
+            [
+              "Tsunami",
+              "Sea-floor displacement",
+              "Indian Ocean coasts; warn and move inland high"
+            ],
+            [
+              "Cyclone",
+              "Warm ocean low pressure",
+              "Bay of Bengal coasts; evacuate storm-surge villages"
+            ],
+            [
+              "Flood",
+              "Excess rain and drainage overflow",
+              "Bihar, Assam and plains; embank and evacuate"
+            ],
+            [
+              "Drought",
+              "Prolonged rainfall failure",
+              "Western Rajasthan and dry Deccan; water planning"
+            ],
+            [
+              "Landslide",
+              "Steep weakened slope plus rain shaking",
+              "Himalaya and Ghats; slope protection, warn roads"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Tsunami response",
+        "problem": "After a strong undersea earthquake near the coast, sea water recedes unusually and a wall of water approaches. State the hazard and immediate action.",
+        "solutionSteps": [
+          "Abrupt sea-floor displacement generates seismic sea waves, tsunami",
+          "Receding water is a natural warning sign",
+          "Move immediately away from shore to high ground and await official warnings"
+        ],
+        "finalAnswer": "Tsunami onset; evacuate at once from the coast to higher inland ground."
+      },
+      {
+        "title": "Hazard to disaster: floodplain building",
+        "problem": "Houses multiply on a river floodplain and a moderate flood now destroys them. Explain why disaster increased though rainfall did not.",
+        "solutionSteps": [
+          "Floodplain inundation is a recurring natural hazard process",
+          "New houses and population increase exposure and vulnerability",
+          "Loss rises because more people and property lie in the hazard path"
+        ],
+        "finalAnswer": "Exposure on the floodplain converted a recurring hazard into a larger disaster."
+      }
+    ],
+    "rapidRevision": [
+      "Hazard is process; disaster is impact when vulnerable people are hit",
+      "Earthquakes from plate strain; highest risk Himalaya and northeast zones",
+      "Tsunami from abrupt sea-floor displacement; 2004 Indian Ocean event key example",
+      "Bay of Bengal cyclones more frequent than Arabian Sea; storm surge danger",
+      "Floods Bihar Assam plains; droughts western Rajasthan and dry Deccan",
+      "Landslides steep Himalaya and Ghats slopes weakened by rain and cutting",
+      "Manage in phases: prepare before, respond during, recover after"
+    ],
+    "mnemonics": [
+      "Prepare-Respond-Recover loop: PRR for before, during, after management",
+      "Quake shakes, Sea waves follow: earthquake first, tsunami second on coast"
+    ],
+    "ncertHighlights": [
+      "Trap: hazard is not automatically disaster; vulnerability decides impact",
+      "Trap: earthquakes are not reliably predictable; resistant building is key",
+      "Map points: high seismic northeast-Himalaya, Bay cyclone coast, Bihar-Assam floods",
+      "Diagram in words: three-stage management loop returning to safer preparation"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a hazard and a disaster?",
+        "answer": "A hazard is a potentially damaging natural process, while a disaster occurs when that process causes severe loss to people, property and environment beyond coping capacity."
+      },
+      {
+        "question": "How is a tsunami generated?",
+        "answer": "When an earthquake or eruption abruptly displaces the sea floor, huge volumes of ocean water move as high seismic sea waves called tsunami."
+      },
+      {
+        "question": "What are the stages of disaster management?",
+        "answer": "Mitigation and preparedness before, evacuation and rescue during, and relief, rehabilitation and safer rebuilding after the event."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

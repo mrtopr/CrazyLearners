@@ -8,10 +8,16 @@
 
 import fs from 'fs';
 import path from 'path';
+import { fileURLToPath } from 'url';
+
+// Resolve paths from this script's location (repo root = parent of scripts/),
+// not process.cwd(): invoking from a subfolder or a parent monorepo dir must
+// not silently read/write the wrong db/generated-blogs.json.
+const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function loadLocalEnv() {
   for (const filename of ['.env.local', '.env']) {
-    const envPath = path.join(process.cwd(), filename);
+    const envPath = path.join(REPO_ROOT, filename);
     if (!fs.existsSync(envPath)) continue;
     const lines = fs.readFileSync(envPath, 'utf8').split(/\r?\n/);
     for (const rawLine of lines) {
@@ -37,9 +43,9 @@ const NVIDIA_API_KEY = process.env.NVIDIA_API_KEY?.trim();
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY?.trim();
 const GROQ_API_KEY = process.env.GROQ_API_KEY?.trim();
 
-const BLOG_STORE_PATH = path.join(process.cwd(), 'db', 'generated-blogs.json');
-const CATALOG_PATH = path.join(process.cwd(), 'lib', 'catalog.ts');
-const BLOG_DATA_PATH = path.join(process.cwd(), 'lib', 'blog-posts-data.ts');
+const BLOG_STORE_PATH = path.join(REPO_ROOT, 'db', 'generated-blogs.json');
+const CATALOG_PATH = path.join(REPO_ROOT, 'lib', 'catalog.ts');
+const BLOG_DATA_PATH = path.join(REPO_ROOT, 'lib', 'blog-posts-data.ts');
 
 const FALLBACK_TOPICS = [
   { topic: 'High-Yield Electrochemistry & Nernst Equation Shortcuts for JEE Main & NEET', category: 'JEE Main' },
@@ -94,6 +100,30 @@ function readExistingSlugs() {
     }
   }
   return slugs;
+}
+
+/**
+ * Guard against corrupting the store: if db/generated-blogs.json exists but
+ * is unparseable or not a JSON array, refuse to run (and never overwrite it).
+ * Previously a parse failure was swallowed and the file was rewritten with
+ * only the new article, silently discarding all published posts.
+ */
+function assertExistingStoreValid() {
+  if (!fs.existsSync(BLOG_STORE_PATH)) return [];
+  const raw = fs.readFileSync(BLOG_STORE_PATH, 'utf8');
+  if (!raw.trim()) {
+    throw new Error(`${BLOG_STORE_PATH} exists but is empty — refusing to overwrite. Restore it or delete it intentionally.`);
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(raw);
+  } catch (err) {
+    throw new Error(`${BLOG_STORE_PATH} is not valid JSON (${err.message}) — refusing to overwrite. Fix or restore the file, then re-run.`);
+  }
+  if (!Array.isArray(parsed)) {
+    throw new Error(`${BLOG_STORE_PATH} must contain a JSON array (lib/blog-store.ts expects ExtendedBlogPost[]) — refusing to overwrite.`);
+  }
+  return parsed;
 }
 
 async function fetchTrendingTopic(existingSlugs) {
@@ -295,6 +325,8 @@ async function callOpenRouter(prompt) {
 }
 
 async function callGroq(prompt) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 60000);
   try {
     console.log('Trying Groq fallback (llama-3.3-70b-versatile)...');
     const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
@@ -312,7 +344,9 @@ async function callGroq(prompt) {
         temperature: 0.4,
         max_tokens: 2600,
       }),
+      signal: controller.signal,
     });
+    clearTimeout(timer);
     if (!res.ok) return null;
     const json = await res.json();
     const content = json?.choices?.[0]?.message?.content;
@@ -321,6 +355,8 @@ async function callGroq(prompt) {
     }
   } catch {
     // ignore
+  } finally {
+    clearTimeout(timer);
   }
   return null;
 }
@@ -338,7 +374,7 @@ async function generateWithProviders(prompt) {
     const res = await callGroq(prompt);
     if (res) return res;
   }
-  throw new Error('No configured AI provider succeeded. Set NVIDIA_API_KEY (recommended), OPENROUTER_API_KEY, or GROQ_API_KEY in .env.local.');
+  throw new Error('All configured AI providers failed or returned unusable output. Check the keys/quotas for NVIDIA_API_KEY, OPENROUTER_API_KEY, GROQ_API_KEY (GitHub Secrets in CI, .env.local locally). Nothing was written.');
 }
 
 function cleanPlainText(str) {
@@ -371,28 +407,33 @@ function parseAndValidateArticle(rawText, fallbackCategory, sourceTrend) {
     throw new Error('Article must contain at least 3 structured sections');
   }
 
-  const validCategories = ['JEE Main', 'NEET', 'JEE Advanced', 'Resources', 'Study Plans'];
-  const category = validCategories.includes(parsed.category) ? parsed.category : fallbackCategory;
+  // Must match the BlogPost['category'] union consumed by lib/blog-store.ts.
+  const validCategories = ['JEE Main', 'NEET', 'JEE Advanced', 'Resources', 'Study Plans', 'Board Exams', 'Study Habits', 'Mindset & Future'];
+  const category = validCategories.includes(parsed.category)
+    ? parsed.category
+    : validCategories.includes(fallbackCategory)
+      ? fallbackCategory
+      : 'Study Plans';
 
   const today = new Date().toISOString().slice(0, 10);
-  const slug = toSlug(parsed.slug || parsed.title) + '-' + today.slice(2, 7);
+  const slugBase = toSlug(parsed.slug || parsed.title);
+  if (!slugBase) {
+    throw new Error('Article title/slug produced an empty slug');
+  }
+  const slug = slugBase + '-' + today.slice(2, 7);
 
-  return {
-    slug,
-    title: cleanPlainText(parsed.title),
-    excerpt: cleanPlainText(parsed.excerpt || parsed.keyTakeaway || parsed.title).slice(0, 220),
-    date: today,
-    readTime: String(parsed.readTime || '9 min'),
-    category,
-    tags: Array.isArray(parsed.tags) && parsed.tags.length > 0 ? parsed.tags.slice(0, 5).map(cleanPlainText) : [category, 'NCERT', 'Strategy'],
-    featured: false,
-    keyTakeaway: cleanPlainText(parsed.keyTakeaway || parsed.excerpt || ''),
-    sourceTrend,
-    sections: parsed.sections.map((s) => ({
-      heading: cleanPlainText(s.heading || 'Key Strategy'),
-      paragraphs: Array.isArray(s.paragraphs) ? s.paragraphs.map(cleanPlainText) : [cleanPlainText(s.paragraphs || '')],
-      ...(Array.isArray(s.bullets) && s.bullets.length > 0 ? { bullets: s.bullets.map(cleanPlainText) } : {}),
-      ...(s.table && Array.isArray(s.table.headers) && Array.isArray(s.table.rows)
+  const title = cleanPlainText(parsed.title);
+  const excerpt = cleanPlainText(parsed.excerpt || parsed.keyTakeaway || parsed.title).slice(0, 220);
+  if (!title || !excerpt) {
+    throw new Error('Article title/excerpt must be non-empty');
+  }
+
+  const sections = parsed.sections
+    .map((s) => ({
+      heading: cleanPlainText(s?.heading || 'Key Strategy'),
+      paragraphs: (Array.isArray(s?.paragraphs) ? s.paragraphs.map(cleanPlainText) : [cleanPlainText(s?.paragraphs || '')]).filter(Boolean),
+      ...(Array.isArray(s?.bullets) && s.bullets.length > 0 ? { bullets: s.bullets.map(cleanPlainText).filter(Boolean) } : {}),
+      ...(s?.table && Array.isArray(s.table.headers) && Array.isArray(s.table.rows)
         ? {
             table: {
               ...(s.table.caption ? { caption: cleanPlainText(s.table.caption) } : {}),
@@ -401,7 +442,28 @@ function parseAndValidateArticle(rawText, fallbackCategory, sourceTrend) {
             },
           }
         : {}),
-    })),
+    }))
+    .filter((s) => s.heading && s.paragraphs.length > 0);
+  if (sections.length < 3) {
+    throw new Error('Article must contain at least 3 sections with non-empty paragraphs');
+  }
+
+  const tags = (Array.isArray(parsed.tags) && parsed.tags.length > 0
+    ? parsed.tags.slice(0, 5).map(cleanPlainText).filter(Boolean)
+    : [category, 'NCERT', 'Strategy']);
+
+  return {
+    slug,
+    title,
+    excerpt,
+    date: today,
+    readTime: String(parsed.readTime || '9 min'),
+    category,
+    tags: tags.length > 0 ? tags : [category, 'NCERT', 'Strategy'],
+    featured: false,
+    keyTakeaway: cleanPlainText(parsed.keyTakeaway || parsed.excerpt || ''),
+    sourceTrend,
+    sections,
     faqs: Array.isArray(parsed.faqs)
       ? parsed.faqs
           .slice(0, 5)
@@ -415,10 +477,27 @@ function parseAndValidateArticle(rawText, fallbackCategory, sourceTrend) {
 }
 
 async function main() {
-  if (!NVIDIA_API_KEY && !OPENROUTER_API_KEY && !GROQ_API_KEY) {
-    console.error('Missing API key. Set NVIDIA_API_KEY (https://build.nvidia.com) in .env.local or GitHub Secrets.');
+  // Fail fast, before any network call or file write, so a misconfigured
+  // workflow run goes red with an actionable log and commits nothing.
+  const configured = [
+    ['NVIDIA_API_KEY', NVIDIA_API_KEY],
+    ['OPENROUTER_API_KEY', OPENROUTER_API_KEY],
+    ['GROQ_API_KEY', GROQ_API_KEY],
+  ].filter(([, v]) => v).map(([k]) => k);
+  if (configured.length === 0) {
+    console.error('::error::No AI provider key configured — nothing was written and no commit should follow.');
+    console.error('Set at least one GitHub Actions secret (Settings → Secrets and variables → Actions):');
+    console.error('  NVIDIA_API_KEY     (recommended, primary — https://build.nvidia.com)');
+    console.error('  OPENROUTER_API_KEY (fallback, free models — https://openrouter.ai/keys)');
+    console.error('  GROQ_API_KEY       (fallback — https://console.groq.com/keys)');
+    console.error('Locally, put the same names in .env.local at the repo root. See docs/DAILY_BLOG_SETUP.md.');
     process.exit(1);
   }
+  console.log(`Configured AI provider(s): ${configured.join(', ')} (values redacted)`);
+
+  // Validate the existing store before spending API quota; abort (no write)
+  // if it is corrupt rather than overwriting published posts.
+  const current = assertExistingStoreValid();
 
   const existingSlugs = readExistingSlugs();
   const { topic, category, sourceTrend } = await fetchTrendingTopic(existingSlugs);
@@ -467,19 +546,15 @@ Include 5 detailed sections (include a helpful structured table in at least 1-2 
     article.slug = `${article.slug}-${Date.now().toString().slice(-4)}`;
   }
 
-  let current = [];
-  if (fs.existsSync(BLOG_STORE_PATH)) {
-    try {
-      const parsed = JSON.parse(fs.readFileSync(BLOG_STORE_PATH, 'utf8'));
-      if (Array.isArray(parsed)) current = parsed;
-    } catch {
-      current = [];
-    }
-  }
-
   const updated = [article, ...current].slice(0, 120);
-  fs.writeFileSync(BLOG_STORE_PATH, JSON.stringify(updated, null, 2) + '\n', 'utf8');
+  // Atomic write: a killed run must never leave a truncated store behind
+  // for the workflow to commit. Write to a sibling temp file, then rename.
+  fs.mkdirSync(path.dirname(BLOG_STORE_PATH), { recursive: true });
+  const tmpPath = `${BLOG_STORE_PATH}.${process.pid}.tmp`;
+  fs.writeFileSync(tmpPath, JSON.stringify(updated, null, 2) + '\n', 'utf8');
+  fs.renameSync(tmpPath, BLOG_STORE_PATH);
   console.log(`Published new article via ${model}: /blog/${article.slug}`);
+  console.log('::notice::Wrote 1 new post to db/generated-blogs.json');
 }
 
 main().catch((err) => {

@@ -1,0 +1,2448 @@
+[
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-1-bricks-beads-and-bones",
+    "slug": "bricks-beads-and-bones",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 1,
+    "title": "Bricks, Beads and Bones",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lehs1)",
+        "readerHref": "/reader?book=lehs1&ch=1&title=Class%2012%20History%20%E2%80%94%20Bricks%2C%20Beads%20and%20Bones",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs101.pdf"
+      }
+    ],
+    "excerpt": "Planned Harappan cities of bricks, bead workshops, standard weights and long-distance trade with Mesopotamia.",
+    "readTime": "9 min",
+    "keyTakeaway": "Between about 2600 and 1900 BCE Harappan settlements show striking urban planning, standardised weights and craft production. Their undeciphered script, absence of clearly identified palaces or temples, and gradual change after 1900 BCE warn against simplistic stories of sudden collapse.",
+    "sections": [
+      {
+        "heading": "Cities, Drains and Standard Measures",
+        "paragraphs": [
+          "Early Harappan roots from about 3300 BCE developed into a mature urban phase around 2600 BCE at sites such as Harappa, Mohenjo-daro, Dholavira, Lothal, Banawali, Kalibangan and Rakhigarhi. Many towns used grid-like streets, a citadel area and a lower town, though layouts varied by place.",
+          "Covered drains, wells, bathing platforms and the Great Bath at Mohenjo-daro reveal collective investment in water and sanitation. Bricks commonly followed a 1:2:4 proportion, while cubical chert weights formed binary and decimal series used in trade."
+        ],
+        "bullets": [
+          "Great Bath: Mohenjo-daro, linked cautiously to ritual bathing",
+          "Lothal: dockyard interpretation and bead-making activity",
+          "Dholavira: water reservoirs in an arid Kutch landscape",
+          "Mohenjo-daro houses often centred on a courtyard with wells"
+        ],
+        "callout": "Exam trap: do not call every large Harappan structure a palace or temple; function must be argued from plan and finds, not assumed."
+      },
+      {
+        "heading": "Food, Crafts and Trade Networks",
+        "paragraphs": [
+          "Residents ate wheat, barley, peas, sesame, lentils and millets, along with cattle, sheep, goat, pigs and fish. A terracotta plough model from Banawali and furrowed fields at Kalibangan suggest plough agriculture, while animal bones show what was eaten, not the whole diet.",
+          "Craft centres such as Chanhu-daro produced carnelian and steatite beads, shells, seals and metal objects. Lapis lazuli from Shortughai in present Afghanistan, carnelian, copper and long-distance routes point to networks reaching Mesopotamia, the Gulf and Central Asia."
+        ],
+        "bullets": [
+          "Seals: usually steatite, bearing animal motifs and an undeciphered script",
+          "Meluhha in Mesopotamian texts is often linked to the Harappan region",
+          "Dilmun is linked with Bahrain and Magan with the Oman area",
+          "Cotton was a notable Harappan textile fibre"
+        ],
+        "table": {
+          "caption": "Harappan evidence and what it can show",
+          "headers": [
+            "Evidence",
+            "Example",
+            "Safe inference"
+          ],
+          "rows": [
+            [
+              "Weights",
+              "Cubical chert weights",
+              "Standardised exchange across sites"
+            ],
+            [
+              "Bricks",
+              "Common 1:2:4 ratio",
+              "Shared building conventions"
+            ],
+            [
+              "Dockyard",
+              "Lothal basin",
+              "Water-linked trade activity, debated in detail"
+            ],
+            [
+              "Beads",
+              "Chanhu-daro workshops",
+              "Specialised craft production"
+            ],
+            [
+              "Seals",
+              "Unicorn motif seals",
+              "Identity or ownership marks remain partly unclear"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Beliefs, Burials and Authority",
+        "paragraphs": [
+          "Objects such as a stone figure sometimes called the Priest-King, terracotta figurines and trees or animals on seals suggest belief and status symbols, but identifications remain tentative. Burials were often simple pits or brick-lined graves with pots, jewellery or tools, without obvious royal tombs.",
+          "No writing has been deciphered and no text names rulers, so political organisation must be inferred from uniformity and planning. Authority may have been shared, corporate or exercised by merchant and craft groups rather than by one remembered king."
+        ],
+        "bullets": [
+          "Script: pictographic signs, written direction usually right to left",
+          "Burials at Harappa Cemetery R-37: extended bodies with grave goods",
+          "Mother-goddess figurine label is an interpretation, not a certainty",
+          "Absence of decipherment limits direct political history"
+        ]
+      },
+      {
+        "heading": "Change After 1900 BCE",
+        "paragraphs": [
+          "After about 1900 BCE many large cities declined as populations shifted east and south, trade contracted and regional Late Harappan cultures emerged. River shifts, drying of the Ghaggar-Hakra system, climate weakening and pressure on timber or grazing lands may all have contributed.",
+          "The change was uneven: some settlements continued, new agricultural patterns appeared and motifs changed. Historians therefore speak less of a single invasion or collapse and more of transformation, relocation and regionalisation."
+        ],
+        "bullets": [
+          "Mature phase: c.2600-1900 BCE is the core urban period",
+          "Decline was gradual and regionally varied",
+          "Shortughai shows Harappan reach into Afghanistan",
+          "Continuity and change matter more than a single cause"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: Ordering Harappan evidence",
+        "problem": "Place Early Harappan, mature cities, Shortughai and Late Harappan transformation in order and justify one link.",
+        "solutionSteps": [
+          "Early farming settlements develop from about 3300 BCE",
+          "Mature urban phase flourishes c.2600-1900 BCE with standard weights and seals",
+          "Shortughai in Afghanistan shows resource and trade reach during the mature phase",
+          "After 1900 BCE Late Harappan cultures shift settlement and decline in urban scale"
+        ],
+        "finalAnswer": "Early settlement precedes planned cities; trade reach belongs to the mature phase; decline is a later regional transformation."
+      },
+      {
+        "title": "Source: What does a seal actually prove?",
+        "problem": "A steatite seal shows a unicorn-like animal and undeciphered signs. State two safe conclusions and one unsafe one.",
+        "solutionSteps": [
+          "Seals were manufactured objects used in marking identity, ownership or goods",
+          "Standard material and motifs link distant sites into a shared cultural zone",
+          "It is unsafe to read a king's name or religion directly from signs no one can decipher"
+        ],
+        "finalAnswer": "Seals prove organised craft and exchange conventions, not a deciphered royal message."
+      }
+    ],
+    "rapidRevision": [
+      "c.3300 BCE: early Harappan farming settlements develop",
+      "c.2600-1900 BCE: mature Harappan urban phase",
+      "Mohenjo-daro: Great Bath, drains, wells and granary debate",
+      "Standard weights and 1:2:4 bricks show shared standards",
+      "Chanhu-daro: bead-making and craft workshops",
+      "Lapis lazuli source area includes Shortughai, Afghanistan",
+      "Meluhha, Dilmun and Magan name westward trade partners in Mesopotamian texts",
+      "After c.1900 BCE: gradual regional transformation, not one sudden collapse"
+    ],
+    "mnemonics": [
+      "Harappan toolkit: Bricks, Drains, Weights, Seals, Beads - remember BDWSB",
+      "Trade route west: Meluhha to Dilmun to Magan, then Mesopotamia"
+    ],
+    "ncertHighlights": [
+      "Trap: Priest-King is a modern label for a stone figure, not a known Harappan king",
+      "Trap: Lothal dockyard is strongly argued but details of use are debated",
+      "No deciphered Harappan text names a ruler, temple or war",
+      "Map points: Mohenjo-daro, Harappa, Dholavira, Lothal, Kalibangan, Banawali, Rakhigarhi"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the Harappan script central yet frustrating?",
+        "answer": "Seals and inscriptions show a writing system used for identity and exchange, but because it remains undeciphered historians cannot recover names, laws or events directly from it."
+      },
+      {
+        "question": "What agricultural evidence survives?",
+        "answer": "Charred grains, animal bones, a terracotta plough from Banawali and furrows at Kalibangan indicate crops and plough use, while irrigation methods remain less certain."
+      },
+      {
+        "question": "Did the civilisation simply collapse?",
+        "answer": "No. Large cities lost scale after 1900 BCE and people moved, but Late Harappan regional cultures continued with changed settlement, craft and subsistence patterns."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-2-kings-farmers-and-towns",
+    "slug": "kings-farmers-and-towns",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 2,
+    "title": "Kings, Farmers and Towns",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lehs1)",
+        "readerHref": "/reader?book=lehs1&ch=2&title=Class%2012%20History%20%E2%80%94%20Kings%2C%20Farmers%20and%20Towns",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs102.pdf"
+      }
+    ],
+    "excerpt": "Sixth-century BCE states, Mauryan administration, land grants, guilds and early towns between about 600 BCE and 600 CE.",
+    "readTime": "10 min",
+    "keyTakeaway": "From the sixth century BCE, expanding agriculture, iron tools, punch-marked coins and rival states transformed political life. Magadha and the Mauryas built large administrations, while land grants, local chiefs and guilds show that royal power always depended on negotiation with villages and towns.",
+    "sections": [
+      {
+        "heading": "Mahajanapadas and the Rise of Magadha",
+        "paragraphs": [
+          "Buddhist and Jaina texts list sixteen mahajanapadas around the sixth century BCE. Most were monarchies, but groups such as the Vajji confederacy were gana-sanghas led by councils; the terms gana and sangha are not exact synonyms in every text.",
+          "Magadha grew powerful through fertile land, timber, elephants, iron resources near Rajgir and Patna, and control of river trade. Its rulers used armies, fortifications and officials to extract grain and cash from expanding settlements."
+        ],
+        "bullets": [
+          "Pataliputra became a major Mauryan capital",
+          "Rajgir was an early Magadha capital ringed by hills",
+          "Punch-marked coins enabled monetised exchange",
+          "Gana-sangha example: Vajji or Licchavi-led confederacy"
+        ],
+        "callout": "Traps: do not call every early state a republic in the modern sense; gana-sangha leadership and rights were restricted, often to kshatriya clan heads."
+      },
+      {
+        "heading": "Mauryan Rule and Ashokan Inscriptions",
+        "paragraphs": [
+          "Chandragupta Maurya founded the empire in the late fourth century BCE. The Arthashastra, attributed to Kautilya and layered over time, describes officials, spies, mines, taxation and penalties, but it is prescriptive literature, not a simple administrative report.",
+          "Ashoka, who reigned from about 268 BCE, issued edicts in Prakrit and other languages, carved in Brahmi, Kharosthi and Greek or Aramaic on pillars and rocks. His dhamma stressed respect for elders, servants, animals and religious groups, and welfare works such as wells and shade trees."
+        ],
+        "bullets": [
+          "Major Rock Edict 13 after Kalinga expresses remorse and toleration",
+          "Lion Capital from Sarnath is now India's national emblem",
+          "Rummindei pillar records Ashoka's Lumbini visit",
+          "Officials such as rajuka and pradeshika appear in edicts"
+        ],
+        "table": {
+          "caption": "Ways royal power was organised and limited",
+          "headers": [
+            "Level",
+            "Agents",
+            "Evidence or limit"
+          ],
+          "rows": [
+            [
+              "Empire",
+              "King, ministers, inspectors",
+              "Arthashastra norms and edicts"
+            ],
+            [
+              "Province",
+              "Kumara or viceroy",
+              "Ashokan administration at Taxila and Ujjain"
+            ],
+            [
+              "Village",
+              "Gramika and household heads",
+              "Land and tax records are uneven"
+            ],
+            [
+              "Local groups",
+              "Guilds, chiefs, village assemblies",
+              "Negotiated grants and coin issues"
+            ],
+            [
+              "Religious donees",
+              "Brahmanas and monasteries",
+              "Land-grant charters survive increasingly after early centuries CE"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Farmers, Land Grants and Local Chiefs",
+        "paragraphs": [
+          "Iron axes and ploughshares helped clear forests in the Ganga valley and central India, though rice transplanting and irrigation also mattered earlier in some regions. Taxes in grain, labour and cash supported armies, officials and towns, while pastoralists and forest peoples were drawn into state claims.",
+          "From the early centuries CE kings granted land to Brahmanas and temples, creating agrahara settlements. Grants transferred tax rights and sometimes labour claims, but donees often had to negotiate with existing cultivators, chiefs and village bodies."
+        ],
+        "bullets": [
+          "Bhaga meant a share of produce taken as tax",
+          "Sudarshana lake repair under Rudradaman shows irrigation care",
+          "Sangam chiefs controlled ports, hills and pastoral zones",
+          "First firm sati inscription: Eran, 510 CE, Gupta period"
+        ]
+      },
+      {
+        "heading": "Towns, Guilds and Coins",
+        "paragraphs": [
+          "Guilds called shreni organised weavers, metalworkers, potters and merchants, set standards and sometimes acted as banks. Inscriptions at places such as Sanchi and Nasik record donations by guilds and householders, linking town wealth to religious patronage.",
+          "Kushana rulers issued abundant gold coins and ruled over trade routes through Gandhara and Taxila. Satavahanas in the Deccan supported ports and Buddhist caves, while Gupta coinage in the fourth to sixth centuries advertised royal titles and achievements."
+        ],
+        "bullets": [
+          "Taxila: northwestern trade and learning centre",
+          "Muziris on the Malabar coast: Roman trade in pepper",
+          "Kanishka's coins and stupas mark Kushana patronage",
+          "Punch-marked coins predate regular corporately issued royal coinage"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Reading Ashoka's edict",
+        "problem": "An edict orders respect toward parents, teachers, servants and animals and prohibits killing on certain days. What kind of royal claim is this?",
+        "solutionSteps": [
+          "Identify the medium and language: inscribed Prakrit for subjects across the empire",
+          "Note moral vocabulary of dhamma rather than only punishment",
+          "Connect public inscriptions to legitimation and welfare after Kalinga"
+        ],
+        "finalAnswer": "It is a public moral-political message: Ashoka presents kingship as welfare, toleration and social harmony, not merely coercion."
+      },
+      {
+        "title": "Timeline: From mahajanapadas to land grants",
+        "problem": "Arrange sixth-century BCE states, Mauryas, Sangam chiefs and Gupta land grants, and give one continuity.",
+        "solutionSteps": [
+          "Mahajanapadas emerge by the sixth century BCE",
+          "Mauryan empire follows from the late fourth century BCE",
+          "Sangam chiefdoms flourish in the first centuries CE",
+          "Gupta-period grants expand Brahmana settlements; taxation and local negotiation continue throughout"
+        ],
+        "finalAnswer": "States grow larger and more inscriptional, but kings still rely on local groups to collect revenue and govern land."
+      }
+    ],
+    "rapidRevision": [
+      "Sixth century BCE: sixteen mahajanapadas; Magadha rises",
+      "Late 4th century BCE: Maurya empire founded by Chandragupta",
+      "Arthashastra attributed to Kautilya; layered text on statecraft",
+      "Ashoka from c.268 BCE: edicts preach dhamma and toleration",
+      "Sudarshana lake: irrigation repaired under Rudradaman",
+      "Sangam chiefs: Chera, Chola and Pandya polities",
+      "Guilds (shreni) organise crafts, trade and donations",
+      "510 CE: Eran sati inscription, often cited as earliest firm epigraphic evidence"
+    ],
+    "mnemonics": [
+      "Magadha rise: Rivers, Iron, Timber, Elephants - RITE explains its resources",
+      "Ashoka pillars: Sarnath lions watch dhamma spread by rock and word"
+    ],
+    "ncertHighlights": [
+      "Trap: Arthashastra is ideal and layered, not a day-by-day Mauryan archive",
+      "Trap: Ashoka's dhamma is not one organised religion; it is an ethic of conduct",
+      "Land grants did not simply create feudalism everywhere; effects varied locally",
+      "Map points: Pataliputra, Taxila, Ujjain, Sarnath, Eran, Muziris"
+    ],
+    "faqs": [
+      {
+        "question": "Why did Magadha dominate other mahajanapadas?",
+        "answer": "Its location gave fertile agricultural land, river routes, timber and elephants, plus access to iron-rich regions; rulers converted these resources into armies, fortified capitals and revenue."
+      },
+      {
+        "question": "Were gana-sanghas democracies?",
+        "answer": "They were governed by councils of clan heads rather than a single king, but participation was limited and decisions could be dominated by powerful families."
+      },
+      {
+        "question": "What changed with land grants?",
+        "answer": "Kings transferred revenue rights to Brahmanas, temples or officials, extending cultivation and Brahmanical norms while creating new local intermediaries."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-3-kinship-caste-and-class",
+    "slug": "kinship-caste-and-class",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 3,
+    "title": "Kinship, Caste and Class",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lehs1)",
+        "readerHref": "/reader?book=lehs1&ch=3&title=Class%2012%20History%20%E2%80%94%20Kinship%2C%20Caste%20and%20Class",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs103.pdf"
+      }
+    ],
+    "excerpt": "Gotra rules, varna ideology, the Mahabharata tradition, women donors and the gap between prescriptive texts and lived society.",
+    "readTime": "9 min",
+    "keyTakeaway": "Between about 600 BCE and 600 CE texts prescribed varna duties and gotra exogamy, but inscriptions reveal many jatis, women donors, slaves, chiefs and occupational groups. The Mahabharata was compiled over centuries, making it evidence for changing ideals as much as for an older war story.",
+    "sections": [
+      {
+        "heading": "Rigvedic Kinship and the Varna Idea",
+        "paragraphs": [
+          "The Rigveda, composed roughly between 1500 and 1000 BCE in northwestern India, reflects pastoral and early farming society organised in families, clans and chiefdoms. The later Purusha Sukta in Book 10 presents four varnas as parts of a cosmic being: Brahmana, Kshatriya, Vaishya and Shudra.",
+          "Varna was an ideal model with four ranks, while jati in lived society numbered in hundreds and was linked to region, occupation, ancestry and customs. People could be Vaishya by varna claim yet belong to a specific jati of traders, farmers or artisans."
+        ],
+        "bullets": [
+          "Purusha Sukta: Rigveda Book 10, a later addition",
+          "Varna = fourfold ideal; jati = birth-based local groups",
+          "Gotra: exogamous clan claimed from a rishi ancestor",
+          "Patriliny dominated inheritance and succession in many texts"
+        ],
+        "callout": "Exam trap: varna and jati are not interchangeable; examiners expect the four-varna model contrasted with numerous jatis."
+      },
+      {
+        "heading": "Rules for Marriage, Property and Women",
+        "paragraphs": [
+          "Normative texts required gotra exogamy, discouraged close-kin unions and defined marriage forms, yet epigraphic and literary records show exceptions. Women could hold stridhana, gifts received at marriage or from kin, and inscriptions record nuns, queens and householders donating to stupas.",
+          "The Therigatha preserves verses attributed to Buddhist nuns who left household life. Such sources show women as religious actors, while law books also restricted women's independence, educational access and control over sexuality and property."
+        ],
+        "bullets": [
+          "Stridhana: a woman's special property in Dharmashastra",
+          "Sanchi donative inscriptions name women donors and nuns",
+          "Madhavi and other Sangam poems voice female longing and labour",
+          "Kanyadana emphasised gift of a daughter in ritual marriage"
+        ],
+        "table": {
+          "caption": "Prescription compared with early historical evidence",
+          "headers": [
+            "Domain",
+            "Textual norm",
+            "Counter-evidence"
+          ],
+          "rows": [
+            [
+              "Birth rank",
+              "Four varnas fixed by birth",
+              "Many jatis and climbing chiefs"
+            ],
+            [
+              "Marriage",
+              "Gotra exogamy",
+              "Cross-cousin unions in some southern traditions"
+            ],
+            [
+              "Women",
+              "Dependent status in law books",
+              "Nuns and donors at Sanchi"
+            ],
+            [
+              "Labour",
+              "Occupational varna duties",
+              "Guild, slave and pastoral work overlaps"
+            ],
+            [
+              "Knowledge",
+              "Vedic learning restricted",
+              "Therigatha nuns compose verses"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The Mahabharata as a Layered Text",
+        "paragraphs": [
+          "The Mahabharata narrates rivalry between Kauravas and Pandavas over Hastinapura and Kurukshetra, with episodes such as Draupadi's disrobing and the Bhagavadgita. Tradition credits Vyasa, but modern scholarship sees composition and redaction from about the mid-first millennium BCE into the early centuries CE.",
+          "The Bhandarkar Oriental Research Institute, Pune, produced a critical edition by comparing manuscripts. The surviving text exceeds 100,000 verses in traditional counting, and its layers combine heroic tale, moral instruction, genealogy and social prescription."
+        ],
+        "bullets": [
+          "Adi Parvan opens the epic tradition",
+          "Draupadi's question on dharma is a classic source point",
+          "Hastinapura identification is tested by archaeology, not text alone",
+          "Epics were performed, retold and localised regionally"
+        ]
+      },
+      {
+        "heading": "Class, Slavery and Social Mobility",
+        "paragraphs": [
+          "Societies included rulers, soldiers, priests, peasants, artisans, traders, pastoralists, forest peoples and dasas or slaves. Manusmriti prescribed harsher punishments for Shudras and women for similar offences, revealing how law encoded hierarchy.",
+          "Mobility occurred through chiefship, military service, wealth, guild position and royal grants, but birth claims mattered. Nishadas, hunters and forest groups appear as distinct communities, often placed low in Brahmanical ranking yet essential as labour and fighters."
+        ],
+        "bullets": [
+          "Dasa and dasi: slaves or servants in texts and inscriptions",
+          "Guild heads could gain wealth and status without high varna",
+          "Forest and pastoral groups were integrated unevenly",
+          "Sati is absent as a norm in early Vedic texts; later practice differs"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Draupadi's question",
+        "problem": "In court, Draupadi asks whether a husband who lost himself could stake her. What does the episode reveal?",
+        "solutionSteps": [
+          "The sabha debate frames dharma as procedure, kingship and gendered property",
+          "Elders' silence exposes conflict between rules and honour",
+          "Later redaction lets audiences question patriarchal authority inside the epic"
+        ],
+        "finalAnswer": "The episode is evidence for contemporary anxieties about law, gambling kingship and women's ownership, not a transcript of one court."
+      },
+      {
+        "title": "Case: Varna claim versus jati practice",
+        "problem": "A wealthy artisan guild leader seeks high status but belongs to a low-ranked jati. Explain two paths to recognition.",
+        "solutionSteps": [
+          "Wealth, guild office and donations can raise local prestige",
+          "Royal recognition, land or military service may support a varna claim",
+          "Brahmanical texts may still rank birth above occupation"
+        ],
+        "finalAnswer": "Status was negotiated: economic power and patronage could improve standing, but varna ideology limited how far birth hierarchy could be reshaped."
+      }
+    ],
+    "rapidRevision": [
+      "Rigveda c.1500-1000 BCE; Purusha Sukta in Book 10 presents four varnas",
+      "Gotra exogamy restricts marriage within claimed rishi lineages",
+      "Stridhana: women's special property recognised in law texts",
+      "Therigatha: verses of Buddhist nuns",
+      "Mahabharata compiled over centuries; critical edition at Pune by BORI",
+      "Sanchi inscriptions record women and nun donors",
+      "Manusmriti prescribes graded punishments by varna and gender",
+      "Eran 510 CE is often cited as first firm sati inscription"
+    ],
+    "mnemonics": [
+      "Varna body: Priests Brahmana head, rulers Kshatriya arms, producers Vaishya belly, labour Shudra feet",
+      "Gotra guard: same gotra marriages barred - remember G for gotra gate"
+    ],
+    "ncertHighlights": [
+      "Trap: Purusha Sukta is a late Rigvedic hymn, not the origin of all caste practice",
+      "Trap: Mahabharata is not a verbatim eyewitness chronicle of one war date",
+      "Women appear both as restricted by prescription and active as donors and nuns",
+      "Jati lists expanded over time; varna stayed at four in theory"
+    ],
+    "faqs": [
+      {
+        "question": "How did gotra regulate marriage?",
+        "answer": "Gotra traced descent from a claimed rishi ancestor; exogamy required marrying outside one's gotra, though regional custom and exceptions are also documented."
+      },
+      {
+        "question": "What does BORI's critical edition do?",
+        "answer": "Scholars at the Bhandarkar Oriental Research Institute, Pune, compared hundreds of manuscripts to reconstruct an early Pune text, showing how the epic was layered."
+      },
+      {
+        "question": "Were women only passive in this period?",
+        "answer": "Law books restricted them, but inscriptions and the Therigatha show nuns learning, composing and donating, and wives and queens making gifts in their own names."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-4-thinkers-beliefs-and-buildings",
+    "slug": "thinkers-beliefs-and-buildings",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 4,
+    "title": "Thinkers, Beliefs and Buildings",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lehs1)",
+        "readerHref": "/reader?book=lehs1&ch=4&title=Class%2012%20History%20%E2%80%94%20Thinkers%2C%20Beliefs%20and%20Buildings",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs104.pdf"
+      }
+    ],
+    "excerpt": "Upanishadic questioning, Mahavira and the Buddha, stupas, cave temples and the changing landscape of worship to 600 CE.",
+    "readTime": "10 min",
+    "keyTakeaway": "From about 600 BCE, thinkers challenged sacrifice and sought liberation through knowledge, discipline or devotion. Buddhist and Jaina institutions, stupas and cave art flourished with merchant and royal patronage, while stone temples and popular devotions gradually reshaped worship.",
+    "sections": [
+      {
+        "heading": "Upanishads and New Questions",
+        "paragraphs": [
+          "Early Upanishads, composed in the later Vedic period, ask what lies behind ritual and the self. Teachers such as Yajnavalkya and Gargi Vachaknavi debate atman and brahman in court settings, questioning whether sacrifice alone explains reality or liberation.",
+          "These debates occurred amid urbanisation, expanding states and new wealth. Kings were patrons and questioners, while wandering ascetics criticised ritual expense and inherited status, preparing ground for sharper sixth-century movements."
+        ],
+        "bullets": [
+          "Atman: self; brahman: ultimate reality in Upanishadic inquiry",
+          "Gargi debated Yajnavalkya in King Janaka's court",
+          "Moksha or liberation became a central goal",
+          "Karma and samsara ideas developed in this milieu"
+        ],
+        "callout": "Trap: Upanishads are not one book by one author; they are diverse dialogues and teachings accumulated over time."
+      },
+      {
+        "heading": "Mahavira, the Buddha and Renunciation",
+        "paragraphs": [
+          "Vardhamana Mahavira, traditionally the 24th Tirthankara, taught ahimsa, anekantavada and aparigraha within a Jaina order that recognised earlier teacher Parshvanatha. Jainas emphasised non-violence so strongly that monks and nuns filtered water and avoided harming minute life.",
+          "Siddhartha Gautama, the Buddha, renounced palace life, attained awakening at Bodh Gaya and gave his first sermon at Sarnath. His sangha admitted women as bhikkhunis, spread through towns and received support from kings such as Bimbisara and Ashoka."
+        ],
+        "bullets": [
+          "Buddha: four noble truths and noble eightfold path",
+          "Mahavira: five great vows including ahimsa and aparigraha",
+          "Lumbini: Buddha birthplace marked by Ashokan pillar",
+          "Sarnath: first sermon, dharmachakra pravartana"
+        ],
+        "table": {
+          "caption": "Buddhism and Jainism in early India",
+          "headers": [
+            "Feature",
+            "Buddhism",
+            "Jainism"
+          ],
+          "rows": [
+            [
+              "Founder figure",
+              "Siddhartha Gautama, the Buddha",
+              "Vardhamana Mahavira, 24th Tirthankara"
+            ],
+            [
+              "Goal",
+              "Nirvana from suffering",
+              "Liberation of jiva from karma"
+            ],
+            [
+              "Monastic ideal",
+              "Bhikkhus and bhikkhunis in sangha",
+              "Ascetics with strict ahimsa vows"
+            ],
+            [
+              "Royal patron",
+              "Ashoka, Kanishka",
+              "Chandragupta tradition, later regional kings"
+            ],
+            [
+              "Art sites",
+              "Sanchi, Bharhut stupas",
+              "Udayagiri-Khandagiri caves"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Stupas, Caves and Pilgrimage",
+        "paragraphs": [
+          "Stupas were mounds containing relics, focal points for circumambulation and donation. Ashoka is traditionally linked with distributing relics; Sanchi and Bharhut gateways and railings carry Jatakas, trees, wheels and yakshi figures, with donative inscriptions naming merchants, monks and nuns.",
+          "Chaityas were prayer halls and viharas residences for monks, often rock-cut in western Deccan caves such as Ajanta and Karle. Paintings at Ajanta, mainly Gupta and Vakataka-period work, depict Buddhas, bodhisattvas, court life and Jataka stories."
+        ],
+        "bullets": [
+          "Torana: gateway to a stupa",
+          "Pradakshina: clockwise circumambulation",
+          "Amaravati and Sanchi are major stupa complexes",
+          "Ajanta cave paintings include Padmapani bodhisattva"
+        ]
+      },
+      {
+        "heading": "God Worship and Temple Building",
+        "paragraphs": [
+          "Yakshas, yakshis, nagas and mother goddesses received local worship long before large stone temples. Images of Vishnu, Shiva and Devi became central, and myths linked gods to kingship, protection and fertility in temple rituals.",
+          "Early structural temples of brick and stone appear in the Gupta centuries, for example at Deogarh and Bhitargaon. Pilgrimage centres, incarnation myths and devotional hymns increasingly joined Brahmanical worship with local traditions."
+        ],
+        "bullets": [
+          "Deogarh Dashavatara temple: early stone temple with Vishnu imagery",
+          "Iconography of Vishnu, Shiva and Devi developed gradually",
+          "Chaitya arch motif entered temple design",
+          "Temple endowments linked religion to land and taxes"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: From Upanishads to stone temples",
+        "problem": "Order Upanishadic debates, Buddha and Mahavira, Ashokan stupas and Gupta temples, explaining continuity.",
+        "solutionSteps": [
+          "Early Upanishads question sacrifice before and around the sixth century BCE",
+          "Buddha and Mahavira preach in sixth-fifth century BCE towns and courts",
+          "Ashoka and later donors spread stupas from the third century BCE",
+          "Gupta-period stone temples emerge by the fifth-sixth centuries CE; enquiry into liberation continues across traditions"
+        ],
+        "finalAnswer": "Debate gives way to institutions and buildings, but concern with karma, liberation and devotion persists in new forms."
+      },
+      {
+        "title": "Source: A Sanchi donor inscription",
+        "problem": "A gateway railing bears a donation by a named nun and ivory workers from Vidisha. What can historians infer?",
+        "solutionSteps": [
+          "Donations funded sacred architecture through many small gifts",
+          "Women renouncers and craft guilds participated in Buddhist patronage",
+          "Inscriptions are records of merit and status as much as building accounts"
+        ],
+        "finalAnswer": "Religious building was collective: monks, nuns, merchants and artisans financed stupas and advertised devotion publicly."
+      }
+    ],
+    "rapidRevision": [
+      "c.600 BCE onward: Upanishadic inquiry into atman, brahman and liberation",
+      "Mahavira: 24th Tirthankara; ahimsa, anekantavada and aparigraha",
+      "Buddha: awakening at Bodh Gaya, first sermon at Sarnath",
+      "Ashoka: relic distribution tradition and pillar edicts",
+      "Sanchi and Bharhut: stupas with toranas, railings and Jataka scenes",
+      "Ajanta: rock-cut caves, chaityas, viharas and famed paintings",
+      "Gupta period: early stone temples at Deogarh and Bhitargaon",
+      "Yaksha, naga and goddess worship fed into later temple traditions"
+    ],
+    "mnemonics": [
+      "Sarnath first sermon: wheel turns once - dharmachakra begins",
+      "Stupa layers: relic core, dome, railing, gateways - remember Core Dome Rail Gate"
+    ],
+    "ncertHighlights": [
+      "Trap: Hinayana and Mahayana is a later sectarian label; early Buddhism had many schools",
+      "Trap: Sanchi gateway scenes are not labelled cartoons; symbols need context",
+      "Buddha images in human form develop later than early aniconic symbols",
+      "Map points: Lumbini, Bodh Gaya, Sarnath, Kushinagar, Sanchi, Ajanta, Deogarh"
+    ],
+    "faqs": [
+      {
+        "question": "Why did Buddhism and Jainism appeal to townspeople?",
+        "answer": "They offered disciplined monastic orders, ethics for merchants and rulers, and intellectual paths beyond expensive sacrifice, while trade routes carried monks and ideas."
+      },
+      {
+        "question": "What is a chaitya and a vihara?",
+        "answer": "A chaitya is a prayer hall, often with a stupa at one end; a vihara is a monastery residence for monks, both frequently rock-cut in the Deccan."
+      },
+      {
+        "question": "Why no early Buddha image at Sanchi?",
+        "answer": "Early sculptors often used symbols such as the wheel, footprints or tree under which awakening occurred; anthropomorphic Buddha images became common later."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-5-through-the-eyes-of-travellers",
+    "slug": "through-the-eyes-of-travellers",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 5,
+    "title": "Through the Eyes of Travellers",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lehs2)",
+        "readerHref": "/reader?book=lehs2&ch=1&title=Class%2012%20History%20%E2%80%94%20Through%20the%20Eyes%20of%20Travellers",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs201.pdf"
+      }
+    ],
+    "excerpt": "Al-Biruni, Ibn Battuta and Francois Bernier on caste, cities, slavery and the limits of traveller testimony, tenth to seventeenth centuries.",
+    "readTime": "9 min",
+    "keyTakeaway": "Travellers preserved vivid observations but filtered India through their languages, religions and purposes. Comparing Al-Biruni, Ibn Battuta and Bernier shows both valuable social detail and systematic misreading, especially when they turned unfamiliar customs into civilisational judgements.",
+    "sections": [
+      {
+        "heading": "Al-Biruni and the Problem of Translation",
+        "paragraphs": [
+          "Abu Rayhan al-Biruni, a Khwarizmian scholar who came with Mahmud of Ghazni's campaigns in the early eleventh century, wrote the Kitab-ul-Hind around 1030. He learned Sanskrit, compared Greek and Indian astronomy, and struggled to render terms such as dharma, varna and moksha into Arabic and Persian.",
+          "Al-Biruni distinguished verifiable observation from reported belief and noted differences between texts and practice. His account is therefore useful for intellectual history, measurement and distances, but it is selective, male, scholarly and focused on learned Brahmanical traditions."
+        ],
+        "bullets": [
+          "Kitab-ul-Hind: critical study of Indian learning and customs",
+          "Al-Biruni compared Indian and Greek scientific ideas",
+          "Translation problems shaped his caste description",
+          "Distance and route calculations appear in his geography"
+        ],
+        "callout": "Exam trap: Al-Biruni was not a merchant diarist; he was a scholar aware of linguistic and conceptual barriers."
+      },
+      {
+        "heading": "Ibn Battuta and the Delhi Sultanate",
+        "paragraphs": [
+          "Moroccan traveller Ibn Battuta reached India in the 1330s and served as a qazi under Muhammad bin Tughlaq. His Rihla describes Delhi's size, postal and courier systems, fruit abundance, slavery, sati and the Malabar coast, often recording wonder and personal survival.",
+          "Ibn Battuta judged practices through Islamic norms formed in North Africa and the Middle East, praising some rulers and criticising others whom he served. His narratives mix eyewitnessing, hearsay and later dictation, so each claim needs location and date checks."
+        ],
+        "bullets": [
+          "Rihla: account dictated later from travel notes and memory",
+          "Delhi under Muhammad bin Tughlaq: court, gifts and punishments",
+          "Sati and purdah observed with moral judgement",
+          "Malabar pepper ports and matrilineal customs challenged his assumptions"
+        ],
+        "table": {
+          "caption": "Three travellers, three lenses",
+          "headers": [
+            "Traveller",
+            "Period and route",
+            "Best use and limit"
+          ],
+          "rows": [
+            [
+              "Al-Biruni",
+              "Early 11th century, northwest India",
+              "Texts, science and translation; learned bias"
+            ],
+            [
+              "Ibn Battuta",
+              "1330s-1340s, Delhi and coasts",
+              "Cities, court and customs; hearsay and judgement"
+            ],
+            [
+              "Bernier",
+              "1650s-1660s, Mughal court",
+              "Comparison with Europe; property thesis overstated"
+            ],
+            [
+              "All three",
+              "10th-17th centuries",
+              "Social detail checked against inscriptions and archaeology"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Bernier and the Mughal Comparison",
+        "paragraphs": [
+          "French physician Francois Bernier spent about twelve years in India in the 1650s and 1660s, writing letters later published as Travels in the Mogul Empire. He witnessed Aurangzeb's succession war and compared Mughal taxation, crown land and urban poverty with France.",
+          "Bernier argued that the Mughal emperor owned all land and that this crushed private initiative. Historians qualify this because zamindars, peasants, temples and merchants held layered rights, even though heavy revenue demand and court extraction could be oppressive."
+        ],
+        "bullets": [
+          "Bernier arrived during Shah Jahan's reign and saw succession conflict",
+          "He criticised caste restrictions on learning and women's position",
+          "His letters addressed European readers hungry for comparisons",
+          "Sati, slavery and begging formed part of his urban description"
+        ]
+      },
+      {
+        "heading": "Reading Travel Accounts Critically",
+        "paragraphs": [
+          "Travel writing selects the unusual: processions, punishments, markets, harems and ceremonies. Short stays, interpreters, patronage and fear of rulers shaped what could be seen, while authors recycled older tropes about India's wealth, climate and cruelty.",
+          "Historians corroborate travellers with coins, buildings, revenue records, local literature and archaeology. Agreement between independent sources strengthens a claim; moral certainty in a traveller is not evidence by itself."
+        ],
+        "bullets": [
+          "Separate eyewitness detail from reported custom",
+          "Ask who paid, hosted and translated for the writer",
+          "Compare Arabic, Persian, French and Indian-language sources",
+          "Notice silence about women, peasants and interior villages"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Bernier on land ownership",
+        "problem": "Bernier says the Great Mughal owns all land, leaving subjects insecure. Give a qualified evaluation.",
+        "solutionSteps": [
+          "Mughal crown claimed a large revenue share and controlled khalisa lands",
+          "Zamindars and peasants held hereditary and customary rights recorded in documents",
+          "Bernier exaggerated to contrast India with European property and monarchy"
+        ],
+        "finalAnswer": "Bernier captures heavy state extraction and insecurity but overstates total royal ownership; rights in Mughal India were layered and negotiated."
+      },
+      {
+        "title": "Timeline: Three travellers",
+        "problem": "Place Al-Biruni (c.1030), Ibn Battuta (1330s) and Bernier (1650s) and state one change in genre.",
+        "solutionSteps": [
+          "Al-Biruni writes comparative scholarship after Ghaznavid campaigns",
+          "Ibn Battuta writes a court-centred rihla under the Delhi Sultanate",
+          "Bernier writes printed letters comparing Mughal India with Europe; print widens his audience"
+        ],
+        "finalAnswer": "From scholarly treatise to travel narrative to comparative polemic, audience and purpose change the evidence."
+      }
+    ],
+    "rapidRevision": [
+      "c.1030: Al-Biruni writes Kitab-ul-Hind after learning Sanskrit",
+      "1330s: Ibn Battuta serves Muhammad bin Tughlaq as qazi",
+      "1650s-60s: Bernier in Mughal India, writes Travels in the Mogul Empire",
+      "Al-Biruni tackles translation of dharma, varna and philosophical terms",
+      "Ibn Battuta describes Delhi, couriers, slavery and Malabar ports",
+      "Bernier claims crown ownership of land and contrasts India with Europe",
+      "All three observe sati, caste and urban inequality with different norms",
+      "Traveller testimony must be checked against local records"
+    ],
+    "mnemonics": [
+      "Traveller order: Scholar, Judge, Doctor - Al-Biruni, Ibn Battuta, Bernier",
+      "Three checks: Who hosted, who translated, what purpose - HTP"
+    ],
+    "ncertHighlights": [
+      "Trap: Bernier's absolute land-ownership claim is a polemic, not complete fact",
+      "Trap: Ibn Battuta's Rihla was dictated years later and mixes memory and report",
+      "Al-Biruni explicitly thought about concept translation between languages",
+      "Foreign accounts illuminate cities and courts more than remote villages"
+    ],
+    "faqs": [
+      {
+        "question": "Why did Al-Biruni find translation difficult?",
+        "answer": "Sanskrit concepts like dharma and moksha carried layers of meaning without exact Arabic or Persian equivalents, so he explained, compared and sometimes transliterated terms."
+      },
+      {
+        "question": "What did Ibn Battuta reveal about Delhi?",
+        "answer": "He described a vast capital with markets, scholars, slaves, couriers and royal punishments under Muhammad bin Tughlaq, while his judgements reflected his judicial and foreign background."
+      },
+      {
+        "question": "Why is Bernier still used if biased?",
+        "answer": "His detailed observations on court politics, taxation, towns and crafts are valuable once his European comparison and property thesis are treated critically."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-6-bhakti-sufi-traditions",
+    "slug": "bhakti-sufi-traditions",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 6,
+    "title": "Bhakti-Sufi Traditions",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lehs2)",
+        "readerHref": "/reader?book=lehs2&ch=2&title=Class%2012%20History%20%E2%80%94%20Bhakti-Sufi%20Traditions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs202.pdf"
+      }
+    ],
+    "excerpt": "Tamil Alvars and Nayanars, Lingayat vachanas, Chishti Sufis, Kabir, Mirabai and Guru Nanak between the eighth and eighteenth centuries.",
+    "readTime": "10 min",
+    "keyTakeaway": "Bhakti and Sufism grew through vernacular song, pilgrimage, charismatic teachers and local patronage, not by one founder or one anti-caste revolution. Their histories show devotion becoming institution, and institutions negotiating with temples, khanqahs, caste groups and rulers.",
+    "sections": [
+      {
+        "heading": "Alvars, Nayanars and Tamil Devotion",
+        "paragraphs": [
+          "Between the seventh and tenth centuries, Tamil Alvar saints devoted to Vishnu and Nayanar saints devoted to Shiva travelled between temples singing in Tamil. Appar, Sambandar and Sundarar identify Shiva with place and story, while women saints such as Karaikkal Ammaiyar and Andal composed enduring hymns.",
+          "Andal's Tiruppavai imagines intimate love and longing for Krishna, challenging distant ritual models. Hymns were later collected in canonical anthologies, sung in temples and linked to pilgrimage circuits supported by Chola royal patronage."
+        ],
+        "bullets": [
+          "Alvars: Vishnu devotees; Nayanars: Shiva devotees",
+          "Andal: Alvar woman saint, author-link to Tiruppavai",
+          "Karaikkal Ammaiyar: Nayanar woman poet of cremation grounds",
+          "Tevaram hymn collection preserves Nayanar songs"
+        ],
+        "callout": "Trap: Bhakti was not born once in the north; Tamil devotion is centuries earlier than many later vernacular movements."
+      },
+      {
+        "heading": "Lingayats and Vernacular Critique",
+        "paragraphs": [
+          "In twelfth-century Karnataka, Basavanna and other Lingayat or ViraShaiva teachers challenged Brahmin ritual authority through vachana poems in Kannada. They criticised caste, temple pilgrimage and ritual purity, declaring personal devotion to Shiva as linga on the body.",
+          "Vachana poets included women such as Akka Mahadevi and workers addressed through occupational metaphors. As Lingayat communities gained numbers and land, new hierarchies and institutions formed alongside the early critique."
+        ],
+        "bullets": [
+          "Basavanna: Kalyana court minister and Lingayat teacher",
+          "Vachana: short free verse in Kannada",
+          "Akka Mahadevi: woman saint-poet of wandering devotion",
+          "Kaya-kailasa idea linked work to worship"
+        ],
+        "table": {
+          "caption": "Devotional traditions and their centres",
+          "headers": [
+            "Tradition",
+            "Region and period",
+            "Key practice or text"
+          ],
+          "rows": [
+            [
+              "Alvars",
+              "Tamilakam, 7th-10th centuries",
+              "Tamil hymns to Vishnu, pilgrimage"
+            ],
+            [
+              "Nayanars",
+              "Tamilakam, 6th-9th centuries",
+              "Tevaram hymns to Shiva"
+            ],
+            [
+              "Lingayats",
+              "Karnataka, 12th century onward",
+              "Kannada vachanas, linga worship"
+            ],
+            [
+              "Chishtis",
+              "Delhi and Ajmer, 13th century onward",
+              "Khanqah, sama, langar"
+            ],
+            [
+              "Kabir and Nanak",
+              "North India, 15th-16th centuries",
+              "Vernacular dohas and hymns"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Sufi Orders, Khanqahs and Cities",
+        "paragraphs": [
+          "Sufis sought intimate love of God through discipline, music, service and a pir-murid relationship. In India the Chishti order, associated with Muinuddin Chishti at Ajmer and Nizamuddin Auliya at Delhi, maintained hospices or khanqahs open to travellers, the poor and seekers.",
+          "Sama musical assemblies, langar kitchens and tombs became pilgrimage sites. The Suhrawardi order at Multan tended to closer ties with rulers and landholding, showing that Sufism included both renunciant and court-connected paths."
+        ],
+        "bullets": [
+          "Nizamuddin Auliya: Chishti saint of Delhi, died 1325",
+          "Muinuddin Chishti: Ajmer shrine remains a major pilgrimage centre",
+          "Khanqah: Sufi hospice and lodge",
+          "Ziyarat: visitation to a saint's tomb"
+        ]
+      },
+      {
+        "heading": "Kabir, Mirabai and Guru Nanak",
+        "paragraphs": [
+          "Kabir, a fifteenth-century weaver-poet of Banaras, attacked empty ritual, caste pride and religious violence in a mixed spoken idiom. His verses on the formless God were carried by disciples and later collected in the Adi Granth and other traditions.",
+          "Mirabai, a sixteenth-century Rajput princess, sang devotion to Krishna in Rajasthani and Braj idioms, defying marital and courtly expectations. Guru Nanak, contemporary in Punjab, founded a community emphasising honest work, sharing and remembrance of the divine name."
+        ],
+        "bullets": [
+          "Kabir: julaha weaver, critique of Hindu and Muslim ritualism",
+          "Mirabai: Krishna bhakti and defiance of household norms",
+          "Guru Nanak: Kartarpur community, langar and kirtan",
+          "Adi Granth compiled under Guru Arjan in 1604"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: Devotion from Tamilakam to Punjab",
+        "problem": "Order Tamil Alvars, Lingayat vachanas, Delhi Chishtis and Guru Nanak, noting one continuity.",
+        "solutionSteps": [
+          "Alvars and Nayanars sing in Tamil between the seventh and tenth centuries",
+          "Chishtis settle in Delhi and Ajmer from the thirteenth century",
+          "Basavanna's vachana movement flourishes in twelfth-century Karnataka",
+          "Nanak teaches in Punjab around 1500; vernacular song and teacher-centred community persist"
+        ],
+        "finalAnswer": "By region and century, devotion repeatedly uses local language, music and pilgrimage while creating new institutions."
+      },
+      {
+        "title": "Source: A vachana against caste",
+        "problem": "A Kannada vachana says worship is not Brahmin birth but honest work offered to Shiva. Identify tradition and limits.",
+        "solutionSteps": [
+          "Kannada free verse points to Lingayat-ViraShaiva teachers such as Basavanna's circle",
+          "Occupational metaphors attack ritual monopoly and caste pride",
+          "Later Lingayat institutions accepted land and hierarchy, so critique did not abolish social rank permanently"
+        ],
+        "finalAnswer": "The verse voices a radical devotional critique, but movement history shows negotiation with caste and patronage over time."
+      }
+    ],
+    "rapidRevision": [
+      "7th-10th centuries: Alvar and Nayanar hymns in Tamil temple towns",
+      "Andal: woman Alvar saint linked to Tiruppavai",
+      "12th century: Basavanna and Kannada vachana poets at Kalyana",
+      "Muinuddin Chishti at Ajmer; Nizamuddin Auliya at Delhi",
+      "Suhrawardi order prominent at Multan with ruler links",
+      "Kabir: 15th-century Banaras weaver-poet, formless God devotion",
+      "Mirabai: Rajput princess devoted to Krishna",
+      "Guru Nanak: Punjab teacher; Adi Granth compiled 1604 under Guru Arjan"
+    ],
+    "mnemonics": [
+      "South to north devotion: Tamil song, Kannada vachana, Delhi sama, Punjab kirtan",
+      "Khanqah kitchen test: Chishti langar feeds all before doctrine debates"
+    ],
+    "ncertHighlights": [
+      "Trap: Bhakti did not uniformly abolish caste; many groups later formed institutions and ranks",
+      "Trap: Sufism is not Islam opposed to devotion; it is a devotional-mystical current within Islamic traditions",
+      "Women saints are central: Andal, Karaikkal Ammaiyar, Akka Mahadevi, Mirabai",
+      "Map points: Srirangam, Chidambaram, Kalyana, Ajmer, Delhi, Multan, Kartarpur"
+    ],
+    "faqs": [
+      {
+        "question": "What changed when hymns entered temples?",
+        "answer": "Songs became liturgy and pilgrimage anchors; saints' lives were canonised, festivals organised and royal patronage tied devotion to land and temple institutions."
+      },
+      {
+        "question": "How did Chishti khanqahs function?",
+        "answer": "They offered lodging, food, music and spiritual guidance around a shaykh; tombs later attracted ziyarat and became urban pilgrimage centres."
+      },
+      {
+        "question": "Were Kabir and Nanak the same?",
+        "answer": "Both criticised ritualism in vernacular idiom, but Kabir remained a poet-saint remembered by followers, while Nanak founded a continuing community and lineage of Gurus."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-7-an-imperial-vision",
+    "slug": "an-imperial-vision",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 7,
+    "title": "An Imperial Vision",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lehs2)",
+        "readerHref": "/reader?book=lehs2&ch=3&title=Class%2012%20History%20%E2%80%94%20An%20Imperial%20Vision",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs203.pdf"
+      }
+    ],
+    "excerpt": "Vijayanagara and Hampi: fortified capital, bazaars, royal rituals, temples and travellers' accounts in the sixteenth century.",
+    "readTime": "9 min",
+    "keyTakeaway": "Vijayanagara presents a south Indian imperial city built around forts, waterworks, temples and markets rather than one palace plan. Travellers such as Domingo Paes reveal wealth and ceremony, while Krishnadevaraya's own Telugu poem shows kingship performed through devotion, war and literary patronage.",
+    "sections": [
+      {
+        "heading": "Building an Imperial Capital",
+        "paragraphs": [
+          "Founded in the fourteenth century on the Tungabhadra, Vijayanagara grew into a capital protected by multiple fortified enclosures adapting to hills and granite boulders. Walls linked agricultural zones, reservoirs, market streets and sacred precincts, sustaining a large urban population.",
+          "The city was not a single planned grid. Royal centre, temple streets, residential quarters and bazaars formed distinct zones, while irrigation tanks and channels supported fields inside and outside the fortifications."
+        ],
+        "bullets": [
+          "Hampi is the modern name for the Vijayanagara ruins",
+          "Fortification rings used hills and massive stone walls",
+          "Mahanavami Dibba: royal ritual platform",
+          "Virupaksha temple anchored sacred geography"
+        ],
+        "callout": "Exam trap: Vijayanagara capital should not be reduced to palaces alone; water, bazaars and temples were imperial infrastructure."
+      },
+      {
+        "heading": "Krishnadevaraya and Royal Ceremony",
+        "paragraphs": [
+          "Krishnadevaraya, who ruled from 1509 to 1529, campaigned against the Gajapatis and Deccan Sultanates while styling himself a protector of dharma and a patron of Telugu literature. His Amuktamalyada combines advice on kingship with devotion to Vishnu.",
+          "Mahanavami festivals displayed horses, elephants, wrestlers, dancers and tributary gifts before the king on a high platform. Such ritual made hierarchy visible and turned military success into sacred legitimacy."
+        ],
+        "bullets": [
+          "Amuktamalyada: Telugu poem by Krishnadevaraya",
+          "Tuluva dynasty ruled in the early sixteenth century",
+          "Raichur doab was contested with Bijapur and Golconda",
+          "Battle of Talikota in 1565 weakened the empire"
+        ],
+        "table": {
+          "caption": "Zones and monuments of Vijayanagara",
+          "headers": [
+            "Space",
+            "Function",
+            "Evidence"
+          ],
+          "rows": [
+            [
+              "Royal centre",
+              "Ceremony and administration",
+              "Mahanavami Dibba and platforms"
+            ],
+            [
+              "Sacred centre",
+              "Temple worship and processions",
+              "Virupaksha and Vitthala temples"
+            ],
+            [
+              "Bazaar streets",
+              "Trade and craft sale",
+              "Long straight streets by temples"
+            ],
+            [
+              "Waterworks",
+              "Drinking water and irrigation",
+              "Tanks, channels and aqueducts"
+            ],
+            [
+              "Fortifications",
+              "Defence and control",
+              "Concentric walls around hills"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Temples, Bazaars and Travellers",
+        "paragraphs": [
+          "Temple gopuras, pillared halls and stone chariot at Vitthala combine royal wealth, merchant donations and sculptors' skill. Bazaar streets ran from temple gateways, housing traders in gems, cloth and horses crucial to armies.",
+          "Portuguese traveller Domingo Paes, writing about the 1520s, marvelled at houses, gardens, jewellery and the king's camp. Fernão Nuniz later described castes, festivals and marriages, but both outsiders exoticised abundance and misread local terms."
+        ],
+        "bullets": [
+          "Vitthala temple: musical pillars and stone chariot",
+          "Horses imported by sea sustained cavalry power",
+          "Paes praised Vijayanagara's size and provisioning",
+          "Nuniz wrote a chronicle decades after Krishnadevaraya"
+        ]
+      },
+      {
+        "heading": "Empire After the Capital",
+        "paragraphs": [
+          "Military pressure from Deccan Sultanates, succession disputes and regional nayaka autonomy weakened central control after 1565. Talikota did not erase Vijayanagara rule immediately; successor kings and nayakas continued in Penukonda and southern regions.",
+          "The ruins at Hampi preserve streets, temples and water systems as archaeological evidence independent of traveller praise. Modern conservation treats the site as a cultural landscape, not merely a lost palace."
+        ],
+        "bullets": [
+          "1565: Battle of Talikota against a Deccan coalition",
+          "Aravidu dynasty continued after the capital's sack",
+          "Nayakas became regional powers in Tamil country",
+          "Hampi is a UNESCO World Heritage landscape"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Paes on a wealthy city",
+        "problem": "Paes describes abundant food, rich jewellers and well-stocked streets. Which two inferences are safe?",
+        "solutionSteps": [
+          "Vijayanagara had provisioning systems, markets and specialised crafts",
+          "A foreign observer at court emphasised visible wealth and ceremony",
+          "Unsafe: every resident lived equally well, since labour, caste and military burdens are hidden"
+        ],
+        "finalAnswer": "Paes proves urban scale and market vitality, not universal prosperity or exact population."
+      },
+      {
+        "title": "Timeline: Vijayanagara arc",
+        "problem": "Arrange foundation, Krishnadevaraya, Talikota and Aravidu survival.",
+        "solutionSteps": [
+          "Fourteenth-century foundation on the Tungabhadra",
+          "Krishnadevaraya rules 1509-1529 and campaigns in the peninsula",
+          "Talikota in 1565 defeats Aliya Rama Raya's forces",
+          "Aravidu kings and nayakas continue regional rule after the sack of the capital"
+        ],
+        "finalAnswer": "The imperial capital falls in 1565, but the polity transforms rather than instantly disappearing."
+      }
+    ],
+    "rapidRevision": [
+      "14th century: Vijayanagara founded on the Tungabhadra",
+      "1509-1529: Krishnadevaraya of the Tuluva dynasty",
+      "Amuktamalyada: Krishnadevaraya's Telugu court poem",
+      "Mahanavami Dibba: royal festival platform",
+      "Vitthala temple: stone chariot and musical pillars",
+      "Domingo Paes and Fernao Nuniz describe the sixteenth-century capital",
+      "1565: Battle of Talikota; capital sacked",
+      "Aravidu successors and nayakas continue authority in the south"
+    ],
+    "mnemonics": [
+      "City systems: Forts, Water, Temples, Bazaars - FWTF holds Vijayanagara together",
+      "1565 Talikota: Tall capital falls, Tales of travellers remain"
+    ],
+    "ncertHighlights": [
+      "Trap: Talikota destroyed the capital's primacy, not every Vijayanagara successor state",
+      "Trap: Paes and Nuniz are precious but court-centred and often exaggerated",
+      "Krishnadevaraya was both conqueror and devotional poet-king",
+      "Map points: Hampi, Tungabhadra, Raichur doab, Penukonda"
+    ],
+    "faqs": [
+      {
+        "question": "Why were fortifications so elaborate?",
+        "answer": "Multiple walls used hills, protected reservoirs and bazaars, and expressed royal power; defence and city planning were inseparable."
+      },
+      {
+        "question": "What did Mahanavami show?",
+        "answer": "It displayed tribute, weapons, animals and performers before the king, converting victory and hierarchy into public sacred theatre."
+      },
+      {
+        "question": "Who were the nayakas?",
+        "answer": "Military chiefs and governors who initially served Vijayanagara but increasingly ruled Tamil and southern regions with their own courts and temples."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-8-peasants-zamindars-and-the-state",
+    "slug": "peasants-zamindars-and-the-state",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 8,
+    "title": "Peasants, Zamindars and the State",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lehs2)",
+        "readerHref": "/reader?book=lehs2&ch=4&title=Class%2012%20History%20%E2%80%94%20Peasants%2C%20Zamindars%20and%20the%20State",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs204.pdf"
+      }
+    ],
+    "excerpt": "Mughal zabt assessment, Ain-i-Akbari data, village panchayats, zamindari rights and the agrarian crisis of the seventeenth century.",
+    "readTime": "10 min",
+    "keyTakeaway": "Mughal revenue depended on measuring land and classifying crops, but collection rested on village headmen, panchayats and armed zamindars. High demand, cash crops and local resistance reveal a negotiated agrarian order, not a state simply extracting at will.",
+    "sections": [
+      {
+        "heading": "Zabt, Measurement and Records",
+        "paragraphs": [
+          "Under Akbar, revenue minister Todar Mal systematised zabt assessment in core provinces. Land was measured with a standard jarib, classified by cultivation regularity, and rates were averaged over ten years by soil and crop productivity, with adjustments for drought and flood.",
+          "The Ain-i-Akbari, completed by Abul Fazl in the 1590s, listed provinces, measured area, assessed revenue in dams, crops, weights and prices. It is a gazetteer and imperial inventory, but figures reflect claims and categories as much as harvest reality."
+        ],
+        "bullets": [
+          "Zabt: measured assessment in core Mughal provinces",
+          "Jarib: measuring chain or rod standardised by Todar Mal",
+          "Jama: assessed revenue demand",
+          "Hasil: revenue actually collected"
+        ],
+        "callout": "Exam trap: jama is demand on paper, hasil is collection; the gap between them is central to agrarian history."
+      },
+      {
+        "heading": "Ryots, Panchayats and Village Power",
+        "paragraphs": [
+          "Peasant householders called ryots were divided in texts into khudkashta, resident cultivators with village rights, and pahi-kashta, outsiders who cultivated on terms. Village panchayats led by elders and the muqaddam headman settled disputes, arranged irrigation and apportioned revenue burdens.",
+          "The patwari kept village accounts, while qanungo officials held wider revenue records. Cash crops such as cotton, sugarcane, indigo and opium, grouped as jins-i-kamil or superior crops, linked villages to markets but exposed peasants to price and credit risks."
+        ],
+        "bullets": [
+          "Muqaddam: village headman",
+          "Patwari: hereditary village accountant",
+          "Panchayat fines could fund communal works",
+          "Women's agricultural and household labour underlies revenue records"
+        ],
+        "table": {
+          "caption": "Mughal agrarian actors and their leverage",
+          "headers": [
+            "Actor",
+            "Role",
+            "Leverage or vulnerability"
+          ],
+          "rows": [
+            [
+              "Ryot",
+              "Cultivates and pays revenue",
+              "Flight, petition, resistance"
+            ],
+            [
+              "Muqaddam",
+              "Village headman",
+              "Collects and negotiates demand"
+            ],
+            [
+              "Panchayat",
+              "Local council",
+              "Settles disputes and shares burden"
+            ],
+            [
+              "Zamindar",
+              "Intermediary with milkiyat rights",
+              "Forts, retainers, revenue farming"
+            ],
+            [
+              "Jagirdar",
+              "Assigned revenue rights",
+              "Short tenure encourages extraction"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Zamindars and Layered Rights",
+        "paragraphs": [
+          "Zamindars claimed rights over land called milkiyat, collected revenue from peasants, maintained forts and armed retainers, and sometimes resisted imperial officials. Their power descended from local chiefs, clan heads and tribute-payers integrated into Mughal rule.",
+          "The state rarely abolished zamindars because they supplied cavalry, local knowledge and collection machinery. Sanads and imperial orders recognised rights in return for service and payment, producing layered sovereignty rather than direct administration everywhere."
+        ],
+        "bullets": [
+          "Milkiyat: zamindar's proprietary or superior rights",
+          "Zamindars could be rajas, chiefs or clan leaders",
+          "Qila fortifications symbolised local autonomy",
+          "Jagirs were temporary assignments, not permanent ownership"
+        ]
+      },
+      {
+        "heading": "Strain in the Seventeenth Century",
+        "paragraphs": [
+          "Rising prices, expanded territory, military campaigns and revenue demand strained peasant subsistence in many regions. Flight from villages, sale of cattle and ploughs, and refusal to pay were survival strategies recorded by officials as disorder.",
+          "Jat, Satnami, Sikh and Maratha movements had diverse religious, local and political causes, but agrarian grievances and zamindar-state conflict recur. Aurangzeb's long Deccan wars intensified extraction while imperial authority faced regional powers."
+        ],
+        "bullets": [
+          "Peasant flight was a form of negotiation and protest",
+          "Satnami revolt 1672 began near Narnaul",
+          "Maratha claims of chauth and sardeshmukhi challenged Mughal revenue",
+          "Agrarian crisis alone does not explain Mughal decline"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Jama versus hasil",
+        "problem": "Ain-i-Akbari lists high assessed jama for a district, but collectors report low hasil after drought. Explain the gap.",
+        "solutionSteps": [
+          "Jama is the paper demand based on measured area and average rates",
+          "Drought, flight and resistance reduce actual collection",
+          "Officials negotiated remissions because forcing full demand could destroy cultivation"
+        ],
+        "finalAnswer": "The gap shows Mughal revenue as assessment plus negotiation, not automatic extraction."
+      },
+      {
+        "title": "Case: Why keep zamindars?",
+        "problem": "If Akbar wanted direct rule, why did the empire retain armed zamindars?",
+        "solutionSteps": [
+          "Zamindars knew local soils, clans and routes and supplied troops",
+          "Their forts and retainers enforced collection in difficult terrain",
+          "Recognition through sanads exchanged obedience and revenue for inherited rights"
+        ],
+        "finalAnswer": "The empire governed through intermediaries because direct control everywhere exceeded its administrative reach."
+      }
+    ],
+    "rapidRevision": [
+      "Akbar era: Todar Mal's zabt measures land and averages rates",
+      "Ain-i-Akbari by Abul Fazl: imperial statistics and gazetteer, late 1590s",
+      "Jama = assessed demand; hasil = actual collection",
+      "Khudkashta resident ryots contrasted with pahi-kashta outsiders",
+      "Muqaddam and panchayat mediate village revenue and disputes",
+      "Jins-i-kamil: cash crops such as cotton, indigo and sugarcane",
+      "Zamindar milkiyat covers layered rights, forts and retainers",
+      "Late 17th century: flight, revolts and Deccan wars strain agrarian order"
+    ],
+    "mnemonics": [
+      "Revenue chain: Measure, Assess, Collect, Negotiate - MACK",
+      "Jama is Jam on paper, Hasil is Harvest in hand - demand versus collection"
+    ],
+    "ncertHighlights": [
+      "Trap: Ain-i-Akbari figures are imperial claims, not modern census or harvest surveys",
+      "Trap: Jagir was a temporary revenue assignment, unlike zamindar milkiyat",
+      "Panchayats both protected peasants and enforced dominant-caste power",
+      "Map points for agrarian zones: Agra, Delhi, Gujarat, Bengal, Deccan"
+    ],
+    "faqs": [
+      {
+        "question": "What was zabt assessment?",
+        "answer": "Officials measured cultivated land, classified soil and averaged crop prices and yields over years to set a cash revenue demand in the empire's core provinces."
+      },
+      {
+        "question": "Why did peasants grow cash crops?",
+        "answer": "Revenue was often demanded in cash, so ryots grew cotton, sugarcane, indigo or opium for markets, gaining income but risking debt and food insecurity."
+      },
+      {
+        "question": "Did zamindars own all village land?",
+        "answer": "No. Zamindars held superior rights to collect revenue and exercise local authority, while ryots and village bodies held customary cultivation and residence rights."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-9-kings-and-chronicles",
+    "slug": "kings-and-chronicles",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 9,
+    "title": "Kings and Chronicles",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs2",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (lehs2)",
+        "readerHref": "/reader?book=lehs2&ch=5&title=Class%2012%20History%20%E2%80%94%20Kings%20and%20Chronicles",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs205.pdf"
+      }
+    ],
+    "excerpt": "Mughal court chronicles, Abul Fazl and Badayuni, imperial paintings, etiquette and succession in the sixteenth and seventeenth centuries.",
+    "readTime": "9 min",
+    "keyTakeaway": "Persian chronicles were court productions that legitimised or criticised kings. Abul Fazl's Akbarnama presents Akbar as divinely illumined ruler, Badayuni attacks his religious experiments, and manuscript painting turned court ideology into images for elites who understood the code.",
+    "sections": [
+      {
+        "heading": "Chronicles as Court Literature",
+        "paragraphs": [
+          "Mughal emperors commissioned Persian histories and illustrated manuscripts copied in court ateliers. Writers such as Abul Fazl combined official reports, oral memory and diplomatic letters, but wrote for patrons who expected praise and dynastic legitimacy.",
+          "Abul Fazl's Akbarnama, completed around 1602, narrates Akbar's reign from his birth and devotes its third volume, the Ain-i-Akbari, to administration and society. Its elevated style presents events as orderly unfolding of imperial will."
+        ],
+        "bullets": [
+          "Akbarnama: Abul Fazl's history of Akbar",
+          "Ain-i-Akbari: third book on empire and society",
+          "Persian was court language of chronicles and orders",
+          "Manuscript illustrations accompanied major histories"
+        ],
+        "callout": "Exam trap: a chronicle is not a neutral newspaper; identify patron, audience and genre before quoting."
+      },
+      {
+        "heading": "Praise, Criticism and Akbar's Religious Policy",
+        "paragraphs": [
+          "Abul Fazl promoted the idea of sulh-i kul, peace with all communities, and described Akbar as recipient of farr-i izidi, divine glory. He defended measures such as abolition of jizya in 1564 and the mahzar of 1579.",
+          "Badayuni's Muntakhab-ut-Tawarikh privately criticised Akbar's religious innovations, courtiers and campaigns. Reading the panegyrist beside the dissenter reveals faction, theology and court debate rather than a single royal intention."
+        ],
+        "bullets": [
+          "Sulh-i kul: universal peace policy attributed to Akbar's court",
+          "Jizya abolished by Akbar in 1564",
+          "Badayuni secretly criticised court religious experiments",
+          "Mahzar of 1579 enhanced Akbar's arbitrating authority"
+        ],
+        "table": {
+          "caption": "How to read rival Mughal chronicles",
+          "headers": [
+            "Question",
+            "Abul Fazl",
+            "Badayuni"
+          ],
+          "rows": [
+            [
+              "Akbar's image",
+              "Illumined, tolerant sovereign",
+              "Misinformed and innovating ruler"
+            ],
+            [
+              "Religion",
+              "Sulh-i kul as ideal",
+              "Alarm at court heterodoxy"
+            ],
+            [
+              "Purpose",
+              "Legitimise dynasty",
+              "Moral and factional critique"
+            ],
+            [
+              "Use for historian",
+              "Official ideology and data",
+              "Dissent and court rumour"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Painting Workshops and Imperial Image",
+        "paragraphs": [
+          "Ateliers at Fatehpur Sikri, Agra and Lahore assembled painters, designers, colour grinders and calligraphers. The Hamzanama, commissioned under Akbar in the 1560s-1570s, used large illustrated folios to narrate romance and heroic adventure.",
+          "Under Jahangir painting turned toward natural history, portraiture and allegory, with artists such as Mansur famed for birds and plants. Shah Jahan's court produced more formal and jewel-like images of enthronement and balance."
+        ],
+        "bullets": [
+          "Hamzanama: Akbar-period illustrated manuscript",
+          "Mansur: Jahangir court painter of natural subjects",
+          "Kitabkhana: imperial library-workshop",
+          "Miniatures were bound in albums called muraqqa"
+        ]
+      },
+      {
+        "heading": "Court Etiquette and Succession",
+        "paragraphs": [
+          "Durbar ritual regulated access through ranks, positions and gifts. Akbar systematised mansab ranks, jharoka darshan public appearance and court prostration debates, turning proximity to the emperor into a measurable currency of honour.",
+          "Mughal succession had no fixed primogeniture, so princes competed with nobles and armies when an emperor died. Wars after Shah Jahan's illness in 1657, won by Aurangzeb, were chronicled as both necessity and fratricide."
+        ],
+        "bullets": [
+          "Mansab: rank determining pay and mounted contingent",
+          "Jharoka darshan: daily imperial appearance at a window",
+          "1657-59 succession war ended with Aurangzeb enthroned",
+          "Peshkash gifts signalled loyalty and status"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Abul Fazl versus Badayuni",
+        "problem": "Abul Fazl praises Akbar's religious tolerance; Badayuni condemns court innovations. How should a historian use both?",
+        "solutionSteps": [
+          "Identify genre and patron: official panegyric versus private critical history",
+          "Extract factual claims and test against orders, coins and other writers",
+          "Use disagreement itself as evidence of faction and ideological contest at court"
+        ],
+        "finalAnswer": "Neither is simply true or false; together they show how legitimacy was manufactured and contested."
+      },
+      {
+        "title": "Timeline: Court image from Akbar to Aurangzeb",
+        "problem": "Order Hamzanama, Ain-i-Akbari, Jahangir painting and 1657 succession war.",
+        "solutionSteps": [
+          "Hamzanama produced under Akbar in the 1560s-1570s",
+          "Ain-i-Akbari completed in the 1590s as part of Akbarnama",
+          "Jahangir's naturalism flourishes after 1605",
+          "Succession war of 1657-59 brings Aurangzeb to power after Shah Jahan's illness"
+        ],
+        "finalAnswer": "Court visual and textual ideology becomes more personal under Jahangir, then succession violence exposes its fragility."
+      }
+    ],
+    "rapidRevision": [
+      "Akbarnama by Abul Fazl, completed c.1602; Ain-i-Akbari is its third book",
+      "Badayuni's Muntakhab-ut-Tawarikh criticises Akbar's religious policy",
+      "Sulh-i kul and farr-i izidi frame Abul Fazl's imperial ideology",
+      "Akbar abolished jizya in 1564",
+      "Hamzanama: large illustrated Akbar-period manuscript",
+      "Jahangir court: Mansur noted for natural-history painting",
+      "Mansab ranks and jharoka regulate court hierarchy",
+      "1657-59 succession war: Aurangzeb defeats rivals"
+    ],
+    "mnemonics": [
+      "Two chroniclers: Abul applauds, Badayuni blames - A-plus versus B-minus",
+      "Court rank ladder: Mansab, Peshkash, Jharoka - access measured daily"
+    ],
+    "ncertHighlights": [
+      "Trap: Abul Fazl's data and praise must be separated; Badayuni's hostility is also evidence",
+      "Trap: Mughal succession was by contest among princes, not automatic primogeniture",
+      "Paintings are historical sources for dress, diplomacy and ideology",
+      "Archives preserve firmans, but chronicles tell how events were made meaningful"
+    ],
+    "faqs": [
+      {
+        "question": "Why commission illustrated chronicles?",
+        "answer": "Manuscripts displayed lineage, victories and divine favour to courtiers and visiting elites; images fixed the approved memory of reigns."
+      },
+      {
+        "question": "What was sulh-i kul?",
+        "answer": "Often translated as peace with all, it was Abul Fazl's ideal of impartial imperial rule toward subjects of different religions."
+      },
+      {
+        "question": "How did Jahangir's painting differ from Akbar's?",
+        "answer": "Akbar's ateliers produced large narrative manuscripts, while Jahangir patronised refined portraits, allegories and natural-history studies."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-10-colonialism-and-the-countryside",
+    "slug": "colonialism-and-the-countryside",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 10,
+    "title": "Colonialism and the Countryside",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs3",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lehs3)",
+        "readerHref": "/reader?book=lehs3&ch=1&title=Class%2012%20History%20%E2%80%94%20Colonialism%20and%20the%20Countryside",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs301.pdf"
+      }
+    ],
+    "excerpt": "Permanent Settlement, ryotwari and mahalwari systems, the Fifth Report, indigo coercion and the Deccan Riots Commission of 1875.",
+    "readTime": "10 min",
+    "keyTakeaway": "Company rule turned land revenue into records, surveys and fixed demands that reordered village power. Comparing settlement systems and reading official inquiries against petitions shows how archives both enabled colonial extraction and preserved traces of peasant protest.",
+    "sections": [
+      {
+        "heading": "Permanent Settlement in Bengal",
+        "paragraphs": [
+          "Lord Cornwallis introduced the Permanent Settlement in Bengal, Bihar and Odisha in 1793, fixing the state's demand and recognising zamindars as proprietors. Zamindars had to pay by sunset date or lose rights, encouraging subinfeudation, rack-renting and a layer of tenure holders above ryots.",
+          "Fixing demand initially benefited the Company by guaranteeing income, but zamindars often shifted pressure to cultivators. The system weakened some old zamindari houses while creating absentee landlords and enhancing the legal saleability of land."
+        ],
+        "bullets": [
+          "1793: Permanent Settlement under Cornwallis",
+          "Sunset law: default by deadline led to auction",
+          "Ryots faced enhanced rents and illegal cesses",
+          "Land became alienable property in colonial law"
+        ],
+        "callout": "Exam trap: Permanent Settlement fixed state demand, not the rent peasants paid; zamindars could raise rents above the fixed assessment."
+      },
+      {
+        "heading": "Ryotwari, Mahalwari and Official Reports",
+        "paragraphs": [
+          "In Madras and Bombay, Thomas Munro's ryotwari settlement assessed individual ryots directly with government, initially at high rates revised by surveys. In the North-Western Provinces, Holt Mackenzie's mahalwari system settled with village mahals and recorded joint responsibility.",
+          "The Fifth Report to Parliament in 1813, based on collectors' reports, exposed abuses by zamindars and officials while still serving imperial debate. Official archives are therefore double-edged: candid on dysfunction, silent or distorted on peasant motives."
+        ],
+        "bullets": [
+          "Munro: ryotwari in Madras and Bombay presidencies",
+          "Mackenzie: mahalwari settlement with village estates",
+          "Fifth Report presented to British Parliament in 1813",
+          "Surveys maps and field books remade village boundaries"
+        ],
+        "table": {
+          "caption": "Colonial land revenue systems compared",
+          "headers": [
+            "System",
+            "With whom settled",
+            "Key risk or effect"
+          ],
+          "rows": [
+            [
+              "Permanent",
+              "Zamindars as proprietors",
+              "Sub-renting and auctions"
+            ],
+            [
+              "Ryotwari",
+              "Individual ryots",
+              "High initial demand, direct pressure"
+            ],
+            [
+              "Mahalwari",
+              "Village mahal jointly",
+              "Headmen gain leverage"
+            ],
+            [
+              "All systems",
+              "Surveyed and recorded land",
+              "Customary rights rewritten"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Indigo, Debt and the Deccan Riots",
+        "paragraphs": [
+          "Planters forced ryots in Bengal to sow indigo on a portion of land under contracts backed by advances and coercion. Indigo Commission of 1860 heard that the system was unprofitable and oppressive, and cultivation declined in Bengal while expanding in Bihar.",
+          "In the Deccan, ryotwari demands, commercial crops, falling prices after the American Civil War and moneylending by Marwari and Gujarati sahukars fed unrest. In 1875 peasants in Poona and Ahmednagar attacked moneylenders' bonds and grain stores, prompting a government commission."
+        ],
+        "bullets": [
+          "1875: Deccan Riots in Poona and Ahmednagar districts",
+          "Debt bonds became targets of peasant anger",
+          "1879 Agriculturists' Relief Act followed inquiry debates",
+          "Cotton price fall after 1865 hurt Deccan producers"
+        ]
+      },
+      {
+        "heading": "Reading Colonial Archives",
+        "paragraphs": [
+          "Settlement reports classified soils, castes, tenures and productivity to make villages legible for tax collection. Petitions, court cases and vernacular newspapers sometimes entered official files, allowing subaltern voices to appear indirectly.",
+          "Historians read along and against the archival grain: along for dates and demands, against for euphemisms such as disturbance, ingratitude or combination. Private letters of planters and officials reveal fear that public reports hid."
+        ],
+        "bullets": [
+          "Petitions could challenge enhancement and begar",
+          "Courts translated custom into legal precedent",
+          "Commission evidence preserves peasant testimony in translated form",
+          "Absence in files often means repression, not consent"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Fifth Report criticism",
+        "problem": "Collectors report zamindari exactions and ryot flight, yet Parliament debates revenue security. What two uses historian makes?",
+        "solutionSteps": [
+          "Use administrative detail on rents, cesses and desertion as evidence of extraction",
+          "Notice the report's imperial purpose: reform to secure stable revenue",
+          "Corroborate with petitions and later settlement literature"
+        ],
+        "finalAnswer": "The Fifth Report is both exposure and management; it documents abuse while serving governance."
+      },
+      {
+        "title": "Timeline: Settlement to riot",
+        "problem": "Order Permanent Settlement, Fifth Report, indigo inquiry and Deccan Riots.",
+        "solutionSteps": [
+          "1793 Permanent Settlement fixes Bengal demand",
+          "1813 Fifth Report compiles collectors' evidence for Parliament",
+          "1860 Indigo Commission questions coerced cultivation in Bengal",
+          "1875 Deccan Riots target sahukar bonds after price and debt pressure"
+        ],
+        "finalAnswer": "Revenue experiments over a century repeatedly generate documented grievance and periodic revolt."
+      }
+    ],
+    "rapidRevision": [
+      "1793: Permanent Settlement in Bengal under Cornwallis",
+      "Sunset law auctions defaulting zamindari estates",
+      "1813: Fifth Report to Parliament on Company administration",
+      "Munro's ryotwari settles directly with ryots in Madras/Bombay",
+      "Mackenzie's mahalwari settles with village estates in the northwest",
+      "1860: Indigo Commission condemns coerced Bengal system",
+      "1875: Deccan Riots attack moneylenders' bonds",
+      "1879: Agriculturists' Relief Act follows Deccan inquiry"
+    ],
+    "mnemonics": [
+      "Settlement trio: Permanent zamindar, Ryotwari ryot, Mahalwari village - PRM-M",
+      "Deccan debt trigger: Bonds burned when cotton prices crashed"
+    ],
+    "ncertHighlights": [
+      "Trap: Ryotwari did not remove intermediaries entirely; village officials and moneylenders gained power",
+      "Trap: Fifth Report is an official source, not a peasant manifesto",
+      "Fixed state demand did not mean fixed peasant rent under Permanent Settlement",
+      "Map points: Bengal indigo districts, Poona, Ahmednagar, Madras ryotwari tracts"
+    ],
+    "faqs": [
+      {
+        "question": "Why was land revenue central to colonial rule?",
+        "answer": "Land tax was the Company's main income for armies, administration and dividends, so surveys and settlements tried to maximise and stabilise collection."
+      },
+      {
+        "question": "How did ryots respond to enhancement?",
+        "answer": "They petitioned, fled, defaulted, rioted and attacked bonds or planter factories, forcing commissions and occasional legislative relief."
+      },
+      {
+        "question": "What does reading against the grain mean?",
+        "answer": "It means using officials words for unintended evidence about resistance, fear and motives while questioning their labels and silences."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-11-rebels-and-the-raj",
+    "slug": "rebels-and-the-raj",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 11,
+    "title": "Rebels and the Raj",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs3",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lehs3)",
+        "readerHref": "/reader?book=lehs3&ch=2&title=Class%2012%20History%20%E2%80%94%20Rebels%20and%20the%20Raj",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs302.pdf"
+      }
+    ],
+    "excerpt": "Causes and centres of the revolt of 1857, its suppression, Crown rule after 1858 and competing memories in novels, film and memoirs.",
+    "readTime": "10 min",
+    "keyTakeaway": "The revolt of 1857 joined sepoy grievances to dispossessed rulers, peasants, artisans and religious fears. Its military defeat reshaped British policy, while later nationalist and colonial representations fought over whether it was mutiny, rebellion or first war of independence.",
+    "sections": [
+      {
+        "heading": "Causes: Annexation, Land and Sepoys",
+        "paragraphs": [
+          "Dalhousie's Doctrine of Lapse annexed Satara, Jhansi, Nagpur and others when rulers died without recognised heirs, while Awadh was annexed in 1856 on grounds of misgovernance. Land settlements, revenue demand and loss of court patronage hurt taluqdars, peasants, artisans and sepoy families.",
+          "Sepoys feared overseas service, caste pollution and pressure on religion; the new Enfield rifle cartridge rumoured to use cow and pig fat became an explosive symbol in 1857. Mangal Pandey attacked officers at Barrackpore in March, prefiguring the Meerut outbreak."
+        ],
+        "bullets": [
+          "Doctrine of Lapse: Dalhousie-era annexations",
+          "Awadh annexed 1856; Jhansi annexed 1853",
+          "Sepoy grievances included pay, batta and service terms",
+          "29 March 1857: Mangal Pandey at Barrackpore"
+        ],
+        "callout": "Exam trap: cartridges were a trigger symbol, not the sole cause; annexation and agrarian grievance underlay wider participation."
+      },
+      {
+        "heading": "Outbreak and Centres of Revolt",
+        "paragraphs": [
+          "On 10 May 1857 sepoys at Meerut rose, released prisoners and marched to Delhi, where they proclaimed Bahadur Shah Zafar emperor. Nana Saheb led at Kanpur, Begum Hazrat Mahal at Lucknow, Rani Lakshmibai at Jhansi and Kalpi, Kunwar Singh in Bihar, and Khan Bahadur Khan at Bareilly.",
+          "Rebel aims differed: restoring kings, defending religion, resisting revenue or seeking local power. Coordination was limited, British control of communications and alliances with loyal princes mattered, and Delhi was recaptured in September 1857 after a long siege."
+        ],
+        "bullets": [
+          "10 May 1857: Meerut outbreak",
+          "Delhi: Bahadur Shah Zafar proclaimed",
+          "Lucknow Residency siege became emblematic",
+          "Rani Lakshmibai died fighting at Gwalior in 1858"
+        ],
+        "table": {
+          "caption": "Major centres and leaders, 1857-58",
+          "headers": [
+            "Centre",
+            "Leader",
+            "Character"
+          ],
+          "rows": [
+            [
+              "Delhi",
+              "Bahadur Shah Zafar",
+              "Symbolic emperor, rebel seat"
+            ],
+            [
+              "Kanpur",
+              "Nana Saheb and Tantia Tope",
+              "Maratha and sepoy leadership"
+            ],
+            [
+              "Lucknow",
+              "Begum Hazrat Mahal",
+              "Awadh taluqdar and peasant support"
+            ],
+            [
+              "Jhansi-Kalpi",
+              "Rani Lakshmibai",
+              "Dispossessed ruler resistance"
+            ],
+            [
+              "Arrah, Bihar",
+              "Kunwar Singh",
+              "Zamindar-led local revolt"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Suppression and the Turn to Crown Rule",
+        "paragraphs": [
+          "British forces used Punjab recruits, Gurkhas, artillery and loyal rulers to retake centres through 1858, with severe reprisals, executions and confiscations. Bahadur Shah was exiled to Rangoon, where he died in 1862.",
+          "The Government of India Act 1858 transferred rule from Company to Crown. Queen Victoria's Proclamation promised non-interference in religion, respect for princes' rights and equal legal protection, a policy shift toward alliances and away from annexation."
+        ],
+        "bullets": [
+          "1858: Crown takes over from East India Company",
+          "Queen Victoria's Proclamation issued at Allahabad, November 1858",
+          "Canning and later viceroys rebuilt administration",
+          "Army reorganised with changed recruitment and balances"
+        ]
+      },
+      {
+        "heading": "Representations: Mutiny or War of Independence",
+        "paragraphs": [
+          "Colonial officials labelled events a sepoy mutiny to emphasise military discipline and conspiracy. Nationalist writers, notably V. D. Savarkar in 1909, called it the first war of independence, emphasising Hindu-Muslim unity and popular participation.",
+          "Novels, plays, films and school textbooks still retell Rani Lakshmibai, Nana Saheb and the Delhi siege. Historians examine these representations to see present-day politics, while testing heroic claims against contemporary letters and records."
+        ],
+        "bullets": [
+          "Savarkar's 1909 history popularised first war of independence label",
+          "British memoirs stress loyalty, siege and rescue",
+          "Subhadra Kumari Chauhan's poem Jhansi ki Rani shaped memory",
+          "1857 remains central to textbook and film narratives"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: From Barrackpore to Crown rule",
+        "problem": "Order Mangal Pandey, Meerut, Delhi recapture and Government of India Act, with one cause at each stage.",
+        "solutionSteps": [
+          "March 1857: Pandey's attack signals sepoy alienation",
+          "10 May Meerut rising spreads to Delhi and Zafar's proclamation",
+          "September 1857 Delhi recaptured after siege",
+          "1858 Act transfers Company rule to Crown after suppression"
+        ],
+        "finalAnswer": "A military grievance becomes regional revolt, then imperial restructuring."
+      },
+      {
+        "title": "Source: Queen's Proclamation promises",
+        "problem": "A proclamation promises no interference in religion and respect for princes. Why did this matter after 1857?",
+        "solutionSteps": [
+          "Annexation and fears of religious change had fuelled revolt",
+          "Crown sought loyal princes and social stability",
+          "Promises were policy signals, though racial and economic hierarchy continued"
+        ],
+        "finalAnswer": "The proclamation marked a conservative turn: preserve princely India and avoid annexationist provocation."
+      }
+    ],
+    "rapidRevision": [
+      "1853-56: Jhansi lapsed, Awadh annexed under Dalhousie policies",
+      "29 March 1857: Mangal Pandey attacks officers at Barrackpore",
+      "10 May 1857: Meerut sepoys rise and march to Delhi",
+      "Bahadur Shah Zafar proclaimed emperor at Delhi",
+      "Leaders: Nana Saheb Kanpur, Hazrat Mahal Lucknow, Lakshmibai Jhansi",
+      "Sept 1857: British recapture Delhi",
+      "1858: Government of India Act; Crown rule begins",
+      "1909: Savarkar calls 1857 first war of independence"
+    ],
+    "mnemonics": [
+      "Revolt centres: Delhi-Kanpur-Lucknow-Jhansi-Arrah - DK-LJA",
+      "1857 to 1858: Mutiny crushed, Crown cushioned - proclamation replaces annexation"
+    ],
+    "ncertHighlights": [
+      "Trap: 1857 was neither only a mutiny nor a unified national war with one command",
+      "Trap: Cartridge rumour ignited grievances rooted in annexation, land and service conditions",
+      "Bahadur Shah was symbolic emperor; effective military leadership varied locally",
+      "Map points: Meerut, Delhi, Kanpur, Lucknow, Jhansi, Barrackpore, Arrah"
+    ],
+    "faqs": [
+      {
+        "question": "Why did princes support the British in 1857?",
+        "answer": "Many feared rebel disorder, hoped to preserve thrones, or had treaties and rivalries; loyal assistance with troops, money and communications proved decisive."
+      },
+      {
+        "question": "What changed in 1858?",
+        "answer": "The Crown replaced Company rule, a Secretary of State and Viceroy governed India, annexation of princely states largely stopped, and the army was reorganised."
+      },
+      {
+        "question": "Why are labels contested?",
+        "answer": "Mutiny minimises popular causes, while war of independence stresses national unity; historians note varied aims, local leadership and incomplete coordination."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-12-colonial-cities",
+    "slug": "colonial-cities",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 12,
+    "title": "Colonial Cities",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs3",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lehs3)",
+        "readerHref": "/reader?book=lehs3&ch=3&title=Class%2012%20History%20%E2%80%94%20Colonial%20Cities",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs303.pdf"
+      }
+    ],
+    "excerpt": "Presidency ports, White and Black Towns, railways, mills, municipal sanitation and the remaking of Delhi after 1857.",
+    "readTime": "9 min",
+    "keyTakeaway": "Colonial cities grew around ports, forts, courts and factories designed for trade and control. Their segregated spaces, new industries and municipal interventions created modern urban inequality that Indian merchants, workers and reformers reshaped in their own neighbourhoods.",
+    "sections": [
+      {
+        "heading": "Old Ports Decline, New Presidencies Rise",
+        "paragraphs": [
+          "Eighteenth-century wars and Company monopoly weakened older textile ports such as Surat and Dhaka, while Madras, Bombay and Calcutta grew as fortified presidency ports. Fort St George, Bombay Castle and Fort William housed customs, warehouses, courts and troops.",
+          "These cities linked Indian hinterlands to imperial shipping, drawing merchants, sailors, artisans and labourers. Census towns and municipal records from the nineteenth century show rapid, uneven growth shaped by famine, plague and mill employment."
+        ],
+        "bullets": [
+          "Madras: Fort St George from the 1640s",
+          "Bombay: acquired by English Crown, leased to Company in 1668",
+          "Calcutta: Fort William and trading settlement after 1690s",
+          "Surat declined as trade shifted to Bombay"
+        ],
+        "callout": "Exam trap: colonial urbanisation was not simply modernisation; ports served extraction and military control as much as civic growth."
+      },
+      {
+        "heading": "White Town, Black Town and Segregation",
+        "paragraphs": [
+          "European quarters called White Town clustered near forts with broad streets, churches and clubs, while Indian quarters labelled Black Town were denser and underserved. Madras and Calcutta planning reinforced racial distance through building, policing and sanitation rules.",
+          "Indian merchants built their own mohallas, temples, mosques and markets along caste and kin networks. Segregation was never complete because servants, workers and traders crossed zones daily, but authority over space was unequal."
+        ],
+        "bullets": [
+          "Fort St George separated European Madras from George Town",
+          "Calcutta's Chowringhee contrasted with north Indian bustees",
+          "Municipal taxation funded services unevenly",
+          "Clubs and hotels enforced European exclusivity"
+        ],
+        "table": {
+          "caption": "Colonial city spaces and functions",
+          "headers": [
+            "Space",
+            "Function",
+            "Social effect"
+          ],
+          "rows": [
+            [
+              "Fort",
+              "Customs, troops, warehouses",
+              "Military-commercial authority"
+            ],
+            [
+              "White Town",
+              "European residence and institutions",
+              "Privilege and segregation"
+            ],
+            [
+              "Black Town",
+              "Indian trade and housing",
+              "Density and neglect"
+            ],
+            [
+              "Mill districts",
+              "Factories and worker chawls",
+              "Industrial labour concentration"
+            ],
+            [
+              "Railway zone",
+              "Freight and passenger movement",
+              "New suburbs and junctions"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Railways, Mills and Municipal Power",
+        "paragraphs": [
+          "First railway ran from Bombay to Thane in 1853; by the early twentieth century networks linked ports, cotton tracts and coalfields. Bombay's cotton mills and Calcutta's nearby Howrah jute mills created wage labour, chawls and unions, while railway workshops formed industrial suburbs.",
+          "Municipalities from the 1860s-1880s organised water, drainage, vaccination and plague measures. Bombay's plague of 1896 brought segregation camps and house searches that many residents saw as coercive, sparking protest and shaping public health politics."
+        ],
+        "bullets": [
+          "1853: Bombay-Thane railway opens",
+          "Howrah: jute mills across the Hugli from Calcutta",
+          "1896: bubonic plague reaches Bombay",
+          "Delhi Municipal Committee and civic taxation expanded later"
+        ]
+      },
+      {
+        "heading": "Delhi After 1857 and New Imperial Capitals",
+        "paragraphs": [
+          "After 1857 British demolished areas around the Red Fort, drove railways through the old city and relocated many residents, turning Shahjahanabad into a policed colonial space. Delhi remained a symbol of Mughal loss and imperial triumph.",
+          "Transfer of capital to Delhi in 1911 and construction of New Delhi by Edwin Lutyens and Herbert Baker created a monumental imperial district south of the old city. Kingsway, Secretariat blocks and Council House embodied bureaucracy, while old Delhi's mohallas retained dense commercial life."
+        ],
+        "bullets": [
+          "1911: capital shifted from Calcutta to Delhi",
+          "New Delhi inaugurated as capital in 1927",
+          "Raisina Hill housed Secretariat and Viceroy House",
+          "Railway through Red Fort altered Shahjahanabad"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: From fort port to divided metropolis",
+        "problem": "Order Fort William, Bombay-Thane railway, 1857 Delhi clearance and New Delhi inauguration.",
+        "solutionSteps": [
+          "Fort William anchors Calcutta presidency port in the late seventeenth-eighteenth centuries",
+          "1853 railway links Bombay port to interior cotton regions",
+          "After 1857 Delhi is cleared and securitised around Red Fort",
+          "New Delhi inaugurated in 1927 after capital transfer in 1911"
+        ],
+        "finalAnswer": "Each stage layers trade, transport and imperial ceremony onto older Indian cities."
+      },
+      {
+        "title": "Source: White Town and Black Town labels",
+        "problem": "A map labels European streets spacious and Indian quarters congested. What can be inferred and what cannot?",
+        "solutionSteps": [
+          "Planning invested differentially by race and status",
+          "Labels themselves express colonial hierarchy",
+          "Cannot assume no mixing: servants, traders and workers moved across boundaries daily"
+        ],
+        "finalAnswer": "Maps prove intended segregation and unequal services, not complete social separation."
+      }
+    ],
+    "rapidRevision": [
+      "Madras, Bombay and Calcutta grow as presidency ports",
+      "White Town versus Black Town marks racial urban planning",
+      "1853: first Bombay-Thane railway",
+      "Bombay cotton mills and Howrah jute mills industrialise labour",
+      "1896: plague in Bombay triggers intrusive municipal measures",
+      "After 1857: Delhi cleared around Red Fort, railway inserted",
+      "1911: capital moves to Delhi; New Delhi inaugurated 1927",
+      "Municipal water, drainage and vaccination reshape urban governance"
+    ],
+    "mnemonics": [
+      "Port trio: Madras Fort, Bombay Castle, Calcutta William - MFC",
+      "City layers: Fort first, Railway next, Municipality manages - FRM"
+    ],
+    "ncertHighlights": [
+      "Trap: Black Town was a colonial label, not a single ethnicity or slum",
+      "Trap: New Delhi's grandeur coexisted with congested old Delhi services",
+      "Industrial cities created Indian capitalists and unions alongside European managing agencies",
+      "Map points: Fort St George, Bombay Fort, Fort William, Howrah, Shahjahanabad, New Delhi"
+    ],
+    "faqs": [
+      {
+        "question": "Why did Surat decline?",
+        "answer": "European maritime competition, Maratha pressure and the rise of Bombay as Company port shifted shipping, credit and textile exports away from Surat."
+      },
+      {
+        "question": "How did railways change cities?",
+        "answer": "They created junctions, workshops, suburbs and warehouses, moved food and raw materials cheaply, and made port-hinterland economies more integrated."
+      },
+      {
+        "question": "Why was plague control resented?",
+        "answer": "House searches, segregation camps and forced removals violated caste, gender and home privacy, so sanitation appeared as racial policing."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-13-mahatma-gandhi-and-the-nationalist-movement",
+    "slug": "mahatma-gandhi-and-the-nationalist-movement",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 13,
+    "title": "Mahatma Gandhi and the Nationalist Movement",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lehs3",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lehs3)",
+        "readerHref": "/reader?book=lehs3&ch=4&title=Class%2012%20History%20%E2%80%94%20Mahatma%20Gandhi%20and%20the%20Nationalist%20Movement",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lehs304.pdf"
+      }
+    ],
+    "excerpt": "From Champaran and the Salt March to Quit India: Gandhi's satyagraha movements and the many Indians who joined, debated and diverged.",
+    "readTime": "10 min",
+    "keyTakeaway": "Gandhi turned local grievances into nationwide satyagraha campaigns between 1917 and 1942. His methods mobilised peasants, workers, women and merchants, but withdrawals, constitutional talks and rival leaders show a mass movement negotiated step by step.",
+    "sections": [
+      {
+        "heading": "Early Satyagrahas in India",
+        "paragraphs": [
+          "After returning from South Africa in 1915, Gandhi tested satyagraha at Champaran in Bihar in 1917 against the tinkathia system forcing indigo cultivation. In 1918 Kheda peasants withheld revenue after crop failure, and Ahmedabad textile workers struck for wages under his mediation.",
+          "These local campaigns built credibility and linked swaraj to concrete rights over land, tax and wages. They also trained volunteers and created networks later used in nationwide movements."
+        ],
+        "bullets": [
+          "1917 Champaran: indigo tinkathia protest, Bihar",
+          "1918 Kheda: revenue suspension after crop failure",
+          "1918 Ahmedabad mill strike and fast",
+          "Satyagraha: truth-force through non-violence and self-suffering"
+        ],
+        "callout": "Exam trap: Champaran was not the first national movement; it was an early Indian satyagraha before Non-Cooperation."
+      },
+      {
+        "heading": "Non-Cooperation and Its Withdrawal",
+        "paragraphs": [
+          "Rowlatt Act protests, Jallianwala Bagh massacre on 13 April 1919 and Khilafat grievances converged in 1920. Congress at Nagpur adopted Non-Cooperation: boycott of foreign cloth, titles, schools and courts, promotion of khadi and Hindu-Muslim unity.",
+          "The movement became the first nationwide mass mobilisation, but on 5 February 1922 a crowd at Chauri Chaura killed 22 policemen. Gandhi withdrew it despite criticism, insisting discipline and non-violence were prerequisites for swaraj."
+        ],
+        "bullets": [
+          "1920 Nagpur Congress adopts Non-Cooperation programme",
+          "Khadi spinning symbolised self-reliance",
+          "5 Feb 1922 Chauri Chaura incident leads to withdrawal",
+          "Swaraj Party formed 1923 by C. R. Das and Motilal Nehru"
+        ],
+        "table": {
+          "caption": "Gandhian campaigns and turning points",
+          "headers": [
+            "Year",
+            "Campaign",
+            "Issue"
+          ],
+          "rows": [
+            [
+              "1917",
+              "Champaran satyagraha",
+              "Indigo tinkathia in Bihar"
+            ],
+            [
+              "1920-22",
+              "Non-Cooperation",
+              "Khilafat, Punjab wrongs, swaraj"
+            ],
+            [
+              "1930",
+              "Civil Disobedience",
+              "Salt law broken at Dandi"
+            ],
+            [
+              "1932",
+              "Poona Pact",
+              "Reserved seats in joint electorates"
+            ],
+            [
+              "1942",
+              "Quit India",
+              "Immediate end to British rule"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Salt March and Civil Disobedience",
+        "paragraphs": [
+          "After the Lahore Congress demanded Purna Swaraj in December 1929, Gandhi chose salt to expose an unjust monopoly tax. He marched about 385 kilometres from Sabarmati Ashram to Dandi between 12 March and 6 April 1930 and broke the salt law by making salt.",
+          "Civil disobedience spread through illegal salt making, picketing liquor and foreign cloth shops, forest law breaking and the Dharasana raid led by Sarojini Naidu after Gandhi's arrest. The Gandhi-Irwin Pact of 1931 allowed Congress participation in the Second Round Table Conference, which failed."
+        ],
+        "bullets": [
+          "26 Jan 1930: Independence Pledge Day after Lahore declaration",
+          "6 April 1930: salt law broken at Dandi",
+          "March 1931 Gandhi-Irwin Pact",
+          "1932 Poona Pact between Gandhi and Ambedkar"
+        ]
+      },
+      {
+        "heading": "Quit India and Many Paths to Freedom",
+        "paragraphs": [
+          "Congress ministries won provincial elections in 1937 but resigned in 1939 over war policy. Failure of the Cripps Mission in 1942 and Japanese advances led Gandhi to launch Quit India in August 1942 with a call to do or die.",
+          "Leaders were arrested overnight, yet strikes, underground broadcasts and sabotage continued. Subhas Chandra Bose's Indian National Army and the 1946 naval ratings' revolt represented military paths, while Gandhi's fasts and peace work shaped the final transfer debates."
+        ],
+        "bullets": [
+          "1937: Congress ministries in provinces",
+          "1942 Cripps Mission fails; Quit India launched 8-9 August",
+          "1943: Bose leads INA from Southeast Asia",
+          "1946: Royal Indian Navy ratings revolt in Bombay"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: Gandhi's mass movements",
+        "problem": "Order Champaran, Non-Cooperation, Salt March, Poona Pact and Quit India with triggers.",
+        "solutionSteps": [
+          "1917 Champaran responds to indigo coercion",
+          "1920 Non-Cooperation follows Rowlatt, Jallianwala Bagh and Khilafat issues",
+          "1930 Salt March challenges monopoly after Purna Swaraj declaration",
+          "1932 Poona Pact settles electorate dispute; 1942 Quit India demands immediate freedom"
+        ],
+        "finalAnswer": "Each campaign escalates scale while turning a local grievance into a national symbol."
+      },
+      {
+        "title": "Source: Why withdraw after Chauri Chaura?",
+        "problem": "A letter defends withdrawal in February 1922 although movement was strong. Identify reasoning.",
+        "solutionSteps": [
+          "Chauri Chaura killings violated non-violence central to satyagraha",
+          "Gandhi feared uncontrolled mobilisation would invite repression and communal disorder",
+          "Withdrawal preserved moral leadership but frustrated activists seeking momentum"
+        ],
+        "finalAnswer": "The decision prioritised discipline and method over immediate mass energy."
+      }
+    ],
+    "rapidRevision": [
+      "1915: Gandhi returns to India from South Africa",
+      "1917 Champaran indigo; 1918 Kheda and Ahmedabad campaigns",
+      "1919 Rowlatt Act and Jallianwala Bagh massacre",
+      "1920-22 Non-Cooperation; withdrawn after Chauri Chaura",
+      "Dec 1929 Lahore: Purna Swaraj demand",
+      "Mar-Apr 1930 Salt March to Dandi; Civil Disobedience follows",
+      "1931 Gandhi-Irwin Pact; 1932 Poona Pact",
+      "1942 Quit India; independence follows in 1947"
+    ],
+    "mnemonics": [
+      "Campaign ladder: Champaran Local, NonCoop National, Salt Symbolic, Quit Final - LNSQ",
+      "Dandi discipline: 240 miles, salt in hand, law broken without violence"
+    ],
+    "ncertHighlights": [
+      "Trap: Non-Cooperation was withdrawn after Chauri Chaura, not because Gandhi was arrested first",
+      "Trap: Poona Pact gave reserved seats within joint electorates, not separate electorates",
+      "Trap: Salt was chosen because tax touched every household, not because it was economically central alone",
+      "Map points: Champaran, Kheda, Ahmedabad, Chauri Chaura, Dandi, Sabarmati"
+    ],
+    "faqs": [
+      {
+        "question": "What is satyagraha?",
+        "answer": "Gandhi's method of truth-force combining non-violence, self-discipline, negotiation and willingness to suffer rather than inflict harm to convert opponents and mobilise conscience."
+      },
+      {
+        "question": "Why did women join Civil Disobedience widely?",
+        "answer": "Salt making, picketing and spinning gave accessible public roles, though conservative norms still limited many forms of participation."
+      },
+      {
+        "question": "How did Quit India differ from earlier movements?",
+        "answer": "It demanded an immediate end to British rule during wartime, was organised decentrally after arrests, and coincided with INA and global anti-colonial pressure."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-history",
+    "id": "c12-history-14-independence-and-partition",
+    "slug": "independence-and-partition",
+    "classGrade": 12,
+    "subjectSlug": "history",
+    "subject": "History",
+    "chapterNumber": 14,
+    "title": "Independence and Partition",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Class 12 History Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook.php?lehs3=1-5"
+      }
+    ],
+    "excerpt": "Cabinet Mission, elections, Direct Action Day, Mountbatten Plan and the violence and migrations of Partition in 1947.",
+    "readTime": "10 min",
+    "keyTakeaway": "Independence in August 1947 followed elections, negotiations and escalating communal violence that made a united constitutional settlement untenable. Partition created India and Pakistan amid mass migration and killing, leaving oral histories and local memories essential to understanding state decisions.",
+    "sections": [
+      {
+        "heading": "End of War and Constitutional Deadlock",
+        "paragraphs": [
+          "After the Second World War, Britain faced financial exhaustion, Labour government pressure and Indian unrest including INA trials and the Royal Indian Navy revolt of February 1946. Elections in 1945-46 gave Congress majorities in most provinces and the Muslim League a strong mandate in Muslim-majority seats.",
+          "The Cabinet Mission proposed a federated Union with grouped provinces and a Constituent Assembly, but Congress and League disagreed over grouping and parity. Nehru's July 1946 statements on the Assembly's freedom sharpened League distrust and plans for the Pakistan demand."
+        ],
+        "bullets": [
+          "1946 Cabinet Mission Plan proposes union and provincial groups",
+          "Constituent Assembly elections held in 1946",
+          "INA trials at Red Fort in 1945-46 spark protests",
+          "Jawaharlal Nehru becomes interim government leader in 1946"
+        ],
+        "callout": "Exam trap: Partition was not decided by one vote in 1940; the Lahore Resolution, provincial politics, elections and 1946-47 negotiations all narrowed options."
+      },
+      {
+        "heading": "Communal Violence and the Mountbatten Plan",
+        "paragraphs": [
+          "The Muslim League called Direct Action Day on 16 August 1946; Calcutta erupted in killing that spread later to Noakhali, Bihar and Punjab. Violence hardened fears that minorities would be unsafe in either proposed state.",
+          "Lord Mountbatten arrived in March 1947 and advanced transfer to August. The 3 June Plan offered dominion status with partition of Punjab and Bengal if provincial assemblies so decided; the Indian Independence Act received royal assent in July 1947."
+        ],
+        "bullets": [
+          "16 Aug 1946: Direct Action Day, Calcutta violence",
+          "3 June 1947: Mountbatten Plan announced",
+          "18 July 1947: Indian Independence Act passed",
+          "Radcliffe commissions draw Punjab and Bengal boundaries"
+        ],
+        "table": {
+          "caption": "Road to August 1947",
+          "headers": [
+            "Date",
+            "Development",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "1945-46",
+              "Elections and INA trials",
+              "Congress and League mandates clarified"
+            ],
+            [
+              "1946",
+              "Cabinet Mission Plan",
+              "Federation attempt fails"
+            ],
+            [
+              "16 Aug 1946",
+              "Direct Action Day",
+              "Communal violence escalates"
+            ],
+            [
+              "3 June 1947",
+              "Mountbatten Plan",
+              "Partition principle accepted"
+            ],
+            [
+              "14-15 Aug 1947",
+              "Pakistan and India independent",
+              "Two dominions created"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Partition: Migration, Violence and Borders",
+        "paragraphs": [
+          "Cyril Radcliffe's awards, published close to independence, divided Punjab and Bengal, splitting canals, villages and markets. An estimated ten to fifteen million people migrated across new borders in the largest forced displacements of the twentieth century; death estimates vary widely, often by hundreds of thousands to around one million.",
+          "Trains were attacked, refugee camps formed, women were abducted and property was abandoned on both sides. Punjab saw the most intense reciprocal violence, while Bengal experienced migration waves over many years."
+        ],
+        "bullets": [
+          "14 Aug 1947: Pakistan comes into being",
+          "15 Aug 1947: Indian independence at midnight",
+          "Radcliffe awards published 16-17 August 1947",
+          "Delhi and Punjab receive huge refugee inflows"
+        ]
+      },
+      {
+        "heading": "A New Nation and Its Memories",
+        "paragraphs": [
+          "Nehru's Tryst with Destiny speech welcomed freedom while warning of unfinished tasks. Integration of princely states under Sardar Patel and V. P. Menon, rehabilitation colonies in Delhi and Sindhi and Punjabi refugee rebuilding reshaped cities and the economy.",
+          "Gandhi opposed partition on moral grounds, toured Noakhali and Calcutta for peace, fasted in Delhi in January 1948 and was assassinated on 30 January 1948 by Nathuram Godse. Oral histories collected decades later preserve women's and refugee memories underrepresented in official files."
+        ],
+        "bullets": [
+          "15 Aug 1947 midnight: Nehru addresses Constituent Assembly",
+          "Jan 1948: Gandhi's Delhi fast for communal peace",
+          "30 Jan 1948: Gandhi assassinated",
+          "Refugee colonies such as Lajpat Nagar rebuilt Delhi's economy"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Timeline: From Cabinet Mission to dominions",
+        "problem": "Order Cabinet Mission, elections, Direct Action Day, Mountbatten Plan and independence, giving one cause each.",
+        "solutionSteps": [
+          "1946 Cabinet Mission tries federation after wartime pressure",
+          "1945-46 elections strengthen Congress and League bargaining claims",
+          "August 1946 Calcutta violence undermines trust in a united centre",
+          "June-July 1947 plan and Act create legal path to two dominions in August"
+        ],
+        "finalAnswer": "Deadlocked federation, electoral mandates and violence made partition the negotiated, catastrophic exit."
+      },
+      {
+        "title": "Source: A refugee train account",
+        "problem": "A survivor recalls a train arriving in Amritsar with few survivors and families searching camps. What does oral history add?",
+        "solutionSteps": [
+          "Official records count trains and camps but miss fear, kin searching and gendered violence",
+          "Memory recorded later is shaped by trauma and present politics, requiring corroboration",
+          "Personal detail explains why border awards were lived as sudden severance, not lines on a map"
+        ],
+        "finalAnswer": "Oral testimony restores human experience to Partition while still needing cross-checking with documents."
+      }
+    ],
+    "rapidRevision": [
+      "1945-46: elections, INA trials and RIN revolt signal imperial crisis",
+      "1946 Cabinet Mission proposes federated union; talks fail over grouping",
+      "16 Aug 1946 Direct Action Day: Calcutta violence begins wider spiral",
+      "3 June 1947 Mountbatten Plan accepts partition of Punjab and Bengal",
+      "July 1947 Indian Independence Act creates legal framework",
+      "14 Aug 1947 Pakistan; 15 Aug midnight India independent",
+      "Radcliffe awards divide Punjab and Bengal at independence",
+      "30 Jan 1948 Gandhi assassinated after peace fasts"
+    ],
+    "mnemonics": [
+      "1947 sequence: Mission fails, Direct Action burns, Mountbatten cuts, Midnight freedom",
+      "Two borders: Radcliffe ruled lines, refugees lived them - maps versus memory"
+    ],
+    "ncertHighlights": [
+      "Trap: Nehru's Tryst with Destiny speech was at midnight 14-15 August, not a daytime celebration alone",
+      "Trap: Death and displacement figures are estimates; avoid false precision",
+      "Trap: Lahore Resolution 1940 did not use the word Pakistan in its text",
+      "Map points: Calcutta, Noakhali, Delhi, Amritsar, Lahore, Radcliffe lines in Punjab and Bengal"
+    ],
+    "faqs": [
+      {
+        "question": "Why did the Cabinet Mission fail?",
+        "answer": "Congress rejected compulsory grouping and League parity fears, while the League distrusted Congress assurances; both sides prioritised safeguards incompatible with a stable federation."
+      },
+      {
+        "question": "What did Radcliffe awards do?",
+        "answer": "They partitioned Punjab and Bengal between India and Pakistan, often splitting irrigation systems and communities, and were published only around independence."
+      },
+      {
+        "question": "Why rely on oral histories for Partition?",
+        "answer": "State files record policy and counts, while survivors preserve experiences of migration, abduction, loss and rehabilitation that official categories flatten or omit."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]
