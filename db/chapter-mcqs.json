@@ -455,6 +455,348 @@
       "tag": "Board"
     }
   ],
+  "c10-english-20-a-triumph-of-surgery": [
+    {
+      "question": "What actually cures Tricki?",
+      "options": [
+        "A delicate operation performed by the narrator at night",
+        "Rich food served in smaller portions at home",
+        "Controlled meals, exercise and play under the narrator's firm routine",
+        "A special medicine imported by Mrs Pumphrey"
+      ],
+      "correctIndex": 2,
+      "explanation": "Recovery follows diet, walks, play and observation; the supposed surgery is Mrs Pumphrey's misunderstanding and the source of title irony.",
+      "tag": "Board"
+    },
+    {
+      "question": "How should Mrs Pumphrey be judged as an owner?",
+      "options": [
+        "Affectionate but misguided, because indulgence rather than cruelty harms Tricki",
+        "Deliberately cruel, because she enjoys making the dog ill",
+        "Negligent because she provides no food or attention at all",
+        "Competent, because Tricki recovers when she increases his meals"
+      ],
+      "correctIndex": 0,
+      "explanation": "Her sincerity does not make overfeeding harmless; responsible love requires limits she initially refuses to impose.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which symptoms show Tricki's condition before treatment?",
+      "options": [
+        "He becomes slim, restless and eager for long walks",
+        "He develops a cough caused by a serious throat infection",
+        "He refuses all food and hides from visitors",
+        "He is fat, breathless, dull and uninterested in play"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rich food and inactivity have produced obesity and lethargy, which the hospital routine reverses.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-21-the-thiefs-story": [
+    {
+      "question": "Why does Hari Singh return the stolen money?",
+      "options": [
+        "He is caught by police at the station and forced to confess",
+        "He values Anil's trust and education more than quickly spent cash",
+        "He learns that the money is counterfeit and useless",
+        "Anil threatens to hand him over unless he returns it"
+      ],
+      "correctIndex": 1,
+      "explanation": "Conscience works through attachment and literacy: Hari chooses a possible future over immediate theft.",
+      "tag": "Board"
+    },
+    {
+      "question": "How does Anil respond after realising the money has been restored?",
+      "options": [
+        "He angrily confronts Hari and orders him to leave",
+        "He reports the theft to the local police station",
+        "He quietly forgives Hari and continues teaching him",
+        "He pretends not to notice and lowers his wages"
+      ],
+      "correctIndex": 2,
+      "explanation": "Anil's understood forgiveness avoids humiliation and confirms that trust, not punishment, supports Hari's reform.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which detail best shows Hari's rootless past before Anil?",
+      "options": [
+        "He owns a house that he is preparing to sell",
+        "He has trained for years as a professional wrestler",
+        "He works permanently in a government office in Dehra",
+        "He survives by changing places and using assumed identities"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hari's shifting identities reflect poverty and abandonment; Anil gives him stability that theft never could.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-22-the-midnight-visitor": [
+    {
+      "question": "What is the truth about the balcony outside the hotel window?",
+      "options": [
+        "It is narrow, but Max reaches it safely before police arrive",
+        "There is no balcony; Max falls when he tries to escape through the invented route",
+        "Fowler has been standing on it to observe the room secretly",
+        "Hotel staff move it away after Ausable mentions it"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ausable invents the balcony, and panic makes Max treat a verbal fiction as a real escape path.",
+      "tag": "Board"
+    },
+    {
+      "question": "Who knocks at the door during the confrontation?",
+      "options": [
+        "Police officers summoned to arrest Ausable",
+        "Seed agents arriving to rescue Fowler from Max",
+        "Hotel staff bringing a drink Ausable had arranged earlier",
+        "Max's accomplice signalling that the road is clear"
+      ],
+      "correctIndex": 2,
+      "explanation": "Identifying the staff member exposes the bluff's mechanics: Ausable converts an ordinary delivery into supposed evidence of police danger.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does Fowler's disappointment in Ausable matter thematically?",
+      "options": [
+        "It proves correct when Ausable panics before Max",
+        "It shows that physical glamour is necessary for secret work",
+        "It forces Fowler to fight Max without help",
+        "It exposes the error of judging competence by dramatic appearance rather than calm intelligence"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ausable's unimpressive body helps conceal his real weapon: observation, language and timing under pressure.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-23-a-question-of-trust": [
+    {
+      "question": "Why does Horace open the safe for the woman in red?",
+      "options": [
+        "His vanity and desire to impress her overcome his caution after she confidently claims a household connection",
+        "She holds a weapon and threatens to shoot him immediately",
+        "He discovers she is the legal owner of the house keys",
+        "The safe will explode unless he opens it within a minute"
+      ],
+      "correctIndex": 0,
+      "explanation": "Her poised performance appeals to Horace's pride in locksmith skill, causing a normally careful thief to ignore verification.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Horace normally steal in order to finance?",
+      "options": [
+        "Expensive medicines for a sick relative",
+        "Travel to rare-book auctions abroad",
+        "Rare books for his private collection",
+        "Jewellery to resell at Shotover Grange"
+      ],
+      "correctIndex": 2,
+      "explanation": "His annual thefts support book buying, a motive that also makes recognition of his skill especially flattering.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which conclusion about the woman is safest in an exam answer?",
+      "options": [
+        "She must be the owner's daughter because she wears red",
+        "She works directly for the police from the beginning",
+        "She sells Horace the jewellery after opening the safe",
+        "Her precise identity remains uncertain; her confident manipulation is what matters"
+      ],
+      "correctIndex": 3,
+      "explanation": "The story establishes her method, not a verified relationship, so inventing a definite identity loses accuracy.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-24-footprints-without-feet": [
+    {
+      "question": "Why do footprints appear although Griffin is invisible?",
+      "options": [
+        "His shoes remain visible even when his body disappears",
+        "Pressure from his invisible feet marks mud or snow",
+        "Villagers paint footprints to frighten the stranger at the inn",
+        "Mrs Hall sees his feet through a special piece of glass"
+      ],
+      "correctIndex": 1,
+      "explanation": "Invisibility removes the walker from sight, not the physical impression he leaves; footprints become evidence and symbol.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which behaviour best exposes Griffin's misuse of discovery?",
+      "options": [
+        "He quietly leaves Iping when villagers become curious",
+        "He asks Constable Jaffers for permission to live at the inn",
+        "He steals food, clothing and money, and threatens people who obstruct him",
+        "He uses invisibility only to conduct further laboratory research"
+      ],
+      "correctIndex": 2,
+      "explanation": "His genius is inseparable in the plot from theft, violence and alienation; Wells judges the use of knowledge, not merely its brilliance.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the central moral concerning scientific discovery?",
+      "options": [
+        "Great discoveries should be hidden from ordinary villagers",
+        "Scientists lose responsibility once an experiment succeeds",
+        "Physical courage matters more than ethical judgement",
+        "Knowledge needs ethics and responsibility, or it becomes destructive"
+      ],
+      "correctIndex": 3,
+      "explanation": "Griffin's invisibility grants freedom from observation but destroys accountability and trust, turning wonder into social danger.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-25-the-making-of-a-scientist": [
+    {
+      "question": "What marks Ebright's transition from collecting to research?",
+      "options": [
+        "He begins testing questions through experiments, records results and studies growth and cells",
+        "He wins a school prize for the largest butterfly collection",
+        "His mother forbids collecting and buys laboratory equipment",
+        "A teacher asks him to memorise scientific definitions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Collections become science when disciplined inquiry replaces mere display, especially through sustained monarch butterfly experiments.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is Ebright's main motive for research?",
+      "options": [
+        "To defeat rivals at every school science fair",
+        "To collect rare specimens for private sale",
+        "To understand how and why organisms grow and develop",
+        "To prove that scientists are born with sudden genius"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prizes are outcomes, not his central purpose; persistent questioning and systematic work drive his development.",
+      "tag": "Board"
+    },
+    {
+      "question": "How does his mother contribute to his scientific making?",
+      "options": [
+        "She completes his experiments when he loses interest",
+        "She insists that he stop asking questions at home",
+        "She publishes his childhood findings under her own name",
+        "She recognises his curiosity and nurtures it with books, materials and encouragement"
+      ],
+      "correctIndex": 3,
+      "explanation": "Peterson presents talent as cultivated by environment: maternal support converts childhood wonder into disciplined inquiry.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-26-the-necklace": [
+    {
+      "question": "What is the final irony after ten years of repayment?",
+      "options": [
+        "Madame Forestier demands the replacement back as well",
+        "The original necklace proves to be imitation and worth very little",
+        "Mathilde discovers that her husband hid the real necklace at home",
+        "The Loisels receive a prize for repaying the borrowed jewel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Their ruinous sacrifice replaces something essentially worthless, intensifying the lesson about vanity and proportion.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which decision most directly turns the loss into a decade of hardship?",
+      "options": [
+        "Mathilde borrows a necklace for one evening at the ball",
+        "Her husband sacrifices savings for her dress",
+        "The Loisels conceal the loss and buy an expensive replacement",
+        "Madame Forestier lends the jewel without asking for security"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pride prevents honest confession; fear of shame converts an accident into ten years of debt and labour.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which judgement of Mathilde is most balanced?",
+      "options": [
+        "She is wholly innocent because her friend tricked her",
+        "She is a flat villain who never works after the loss",
+        "Madame Forestier is chiefly responsible for lending imitation diamonds",
+        "Her vanity and secrecy cause the crisis, while her later endurance earns sympathy"
+      ],
+      "correctIndex": 3,
+      "explanation": "De Maupassant combines criticism of appearance-driven pride with pity for the immense cost of ten years' labour.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-27-bholi": [
+    {
+      "question": "What immediate event causes Bholi to refuse the marriage?",
+      "options": [
+        "The groom demands additional money at the wedding ceremony",
+        "Her parents suddenly withdraw permission for her to attend school",
+        "The teacher advises her to reject every arranged match",
+        "She discovers that the groom cannot read or write"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dowry greed humiliates her publicly and triggers a refusal grounded in the dignity education has helped her claim.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is the teacher a catalyst in Bholi's life?",
+      "options": [
+        "She pays the family's debts and arranges Bholi's marriage",
+        "She removes Bholi from village life permanently",
+        "Her kind encouragement builds confidence and literacy where family neglect produced silence",
+        "She teaches Bholi to imitate respectable village manners"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trust comes before learning: the teacher sees potential and gives Bholi language for self-respect.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly describes Bholi's refusal?",
+      "options": [
+        "She rejects her family and refuses ever to care for them",
+        "She acts from arrogance after becoming educated",
+        "She rejects the groom's greed while promising care for her parents and service to society",
+        "She accepts the marriage but demands a larger dowry herself"
+      ],
+      "correctIndex": 3,
+      "explanation": "Her refusal targets humiliation and greed, not family responsibility; independence and service define her chosen future.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-28-the-book-that-saved-the-earth": [
+    {
+      "question": "What book do the Martians discover on Earth?",
+      "options": [
+        "A nursery-rhyme book they misread as coded military information",
+        "A secret manual describing Earth's defensive weapons",
+        "A history of Martian exploration written by earlier invaders",
+        "A scientific textbook explaining invisible energy weapons"
+      ],
+      "correctIndex": 0,
+      "explanation": "The comedy depends on innocent children's material being interpreted through military suspicion and cultural ignorance.",
+      "tag": "Board"
+    },
+    {
+      "question": "Who narrates the play from a later historical perspective?",
+      "options": [
+        "Thomas, a member of Think-Tank's crew",
+        "Think-Tank himself, after abandoning the invasion",
+        "Noodle, who looks back from the twenty-fifth century",
+        "The Earth librarian responsible for the nursery book"
+      ],
+      "correctIndex": 2,
+      "explanation": "Noodle's retrospective narration exposes folly, whereas Think-Tank leads the mission and embodies arrogant error.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does the title say the book saved Earth?",
+      "options": [
+        "Earth deliberately uses it as a coded trap for invaders",
+        "Its spells disable the Martian spacecraft's engines",
+        "Think-Tank steals it and falls asleep while reading",
+        "Misreading it panics the invaders into retreat, so harmless culture accidentally prevents conquest"
+      ],
+      "correctIndex": 3,
+      "explanation": "The book is not a weapon; arrogant interpretation transforms nursery rhymes into supposed evidence of terrifying power.",
+      "tag": "Board"
+    }
+  ],
   "c10-english-3-two-stories-about-flying": [
     {
       "question": "Which detail makes the pilot's rescue genuinely mysterious rather than merely lucky?",
@@ -5851,6 +6193,82 @@
       "tag": "Board"
     }
   ],
+  "c9-english-18-the-lost-child": [
+    {
+      "question": "Why does the boy refuse the stranger's offers at the end?",
+      "options": [
+        "He dislikes balloons, sweets and rides in general",
+        "Fear of losing his parents has replaced his earlier delight in the fair",
+        "He is angry that the stranger followed him from the stalls",
+        "He expects his parents to buy him more expensive presents later"
+      ],
+      "correctIndex": 1,
+      "explanation": "Once parental security is lost, the attractions that delighted him become meaningless, so his refusal expresses panic rather than greed or ingratitude.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly explains why the boy often does not ask for things at the stalls?",
+      "options": [
+        "He believes everything at the fair is too expensive for anyone",
+        "His parents have forbidden him to look at any stall",
+        "He expects his parents would refuse, so he restrains his desire",
+        "He has already brought enough money to buy them himself"
+      ],
+      "correctIndex": 2,
+      "explanation": "His silence reflects habit and awareness of parental limits; he wants the objects but has learned not to demand them.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the trap in describing the parents' role near the end?",
+      "options": [
+        "They deliberately abandon him because the fair is too crowded",
+        "They leave him with the stranger as a planned guardian",
+        "They sell his belongings to pay for the rides",
+        "He loses sight of them in the crowd and cannot find them again"
+      ],
+      "correctIndex": 3,
+      "explanation": "The child is lost in the crowd after the merry-go-round; the story does not say his parents purposely deserted him.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-19-the-adventures-of-toto": [
+    {
+      "question": "Why does Grandfather return Toto to the former owner?",
+      "options": [
+        "Cumulative chaos makes home life impossible, so he accepts a smaller sum to restore order",
+        "Grandmother secretly sells Toto while Grandfather is travelling by train",
+        "Toto attacks Nana the elephant and seriously injures him",
+        "The tonga driver forcibly reclaims Toto because payment was never made"
+      ],
+      "correctIndex": 0,
+      "explanation": "Repeated escapes, damage and domestic disruption finally outweigh Grandfather's affection; no single incident explains the return.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Toto carefully imitate Grandfather doing in the bath episode?",
+      "options": [
+        "Shaving with a razor and dressing for dinner",
+        "Reading a newspaper beside the bathtub",
+        "Testing the water and getting in, as though copying the bath routine",
+        "Feeding the tortoise before climbing into the tub"
+      ],
+      "correctIndex": 2,
+      "explanation": "His imitation and cautious testing of water show intelligence mixed with mischief, not malice.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which description best captures Toto's behaviour?",
+      "options": [
+        "Deliberately cruel and determined to harm the household",
+        "A trained performer who obeys every command",
+        "A quiet animal frightened by human company",
+        "Curious, imitative and energetic, but unsuited to domestic discipline"
+      ],
+      "correctIndex": 3,
+      "explanation": "Toto's acts follow natural monkey curiosity; the point is that affection cannot make a wild animal fit household routines.",
+      "tag": "Board"
+    }
+  ],
   "c9-english-2-the-sound-of-music": [
     {
       "question": "A trainee musician loses hearing gradually in childhood. Drawing on Evelyn Glennie's experience, which approach would the chapter support?",
@@ -5886,6 +6304,272 @@
       ],
       "correctIndex": 3,
       "explanation": "The chapter juxtaposes, but does not merge, two journeys: a Scottish percussionist relying on vibration and an Indian hereditary master of the shehnai.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-20-iswaran-the-storyteller": [
+    {
+      "question": "Why does Mahendra hand in his papers to leave?",
+      "options": [
+        "His company orders him to move to another construction site immediately",
+        "Iswaran's horror tale has unsettled his imagination so deeply that fear drives him away",
+        "He learns that the elephant in Iswaran's tale was real and dangerous",
+        "He discovers that Iswaran has stolen his food and household money"
+      ],
+      "correctIndex": 1,
+      "explanation": "Scepticism collapses under loneliness, moonlight and suggestion; Mahendra resigns because imagined danger now governs his experience.",
+      "tag": "Board"
+    },
+    {
+      "question": "In the elephant tale, what claim tests Mahendra's belief?",
+      "options": [
+        "Iswaran hypnotised an elephant by singing to it",
+        "Iswaran outran a charging elephant for several miles",
+        "Iswaran felled a mad elephant by striking its third toenail with a cane",
+        "Iswaran frightened an elephant away by lighting a fire near the river"
+      ],
+      "correctIndex": 2,
+      "explanation": "The exaggerated cane-and-toenail claim, linked to a vaguely remembered martial art, establishes Iswaran's theatrical method and Mahendra's half-belief.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is established about the female ghost Mahendra fears?",
+      "options": [
+        "She is proved real when she speaks to Mahendra at dawn",
+        "She follows Mahendra until he resigns from his job",
+        "Iswaran identifies her by name the next morning",
+        "She is only suggested through story, dream and imagined shape, never objectively proved"
+      ],
+      "correctIndex": 3,
+      "explanation": "Laxman preserves ambiguity: what Mahendra seems to experience is shaped by Iswaran's narration, not verified supernatural evidence.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-21-in-the-kingdom-of-fools": [
+    {
+      "question": "Why is the disciple chosen as the substitute for execution?",
+      "options": [
+        "He fits the new stake because cheap food has made him fat, although he is innocent",
+        "He confesses to causing the wall to collapse on the thief",
+        "The guru names him as the person the court should punish",
+        "He volunteers because he wants to become king again"
+      ],
+      "correctIndex": 0,
+      "explanation": "Selection depends on physical fit, not guilt; the disciple's indulgence in cheap food ironically makes him seem suitable.",
+      "tag": "Board"
+    },
+    {
+      "question": "How does the guru's rebirth claim trap the king and minister?",
+      "options": [
+        "It proves the prisoners are innocent under ancient law",
+        "It threatens them with a curse unless they free both men",
+        "It promises rebirth as rulers to the first two who die on the stake, arousing their greed",
+        "It persuades the court that the stake has magical healing powers"
+      ],
+      "correctIndex": 2,
+      "explanation": "The guru exploits vanity and greed: the rulers replace the prisoners hoping to return as king and minister.",
+      "tag": "Board"
+    },
+    {
+      "question": "On what condition does the guru accept kingship?",
+      "options": [
+        "The night market will be closed permanently to travellers",
+        "The disciple will receive the largest share of kingdom food",
+        "All former officials will be exiled beyond the river",
+        "Normal routine is restored, with work by day and sleep by night"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reform matters as much as rescue: predictable daily order replaces the rulers' reversal of natural life.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-22-the-happy-prince": [
+    {
+      "question": "Why does the statue weep although he was called happy in life?",
+      "options": [
+        "His sapphire eyes can no longer reflect sunlight properly",
+        "In privileged life he was sheltered from suffering; after death he can see the town's hidden misery",
+        "The swallow refuses to carry his jewels to Egypt",
+        "Town officials are about to melt his gold covering immediately"
+      ],
+      "correctIndex": 1,
+      "explanation": "Happy described ignorant comfort, not present feeling; elevated moral vision replaces sheltered privilege after death.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing of gift and recipient is correct?",
+      "options": [
+        "Ruby to the match-seller and sapphires to the seamstress",
+        "Gold leaf first to the writer and ruby to the mayor",
+        "Ruby to the poor seamstress with a sick child; sapphires to a writer and a match-seller",
+        "Sapphire eyes to the swallow and ruby sword to the councillors"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each jewel meets a named need, showing deliberate compassion rather than random distribution of ornaments.",
+      "tag": "Board"
+    },
+    {
+      "question": "What final judgement reverses the officials' treatment of the statue?",
+      "options": [
+        "The melted gold is returned to its original shine",
+        "The mayor orders a taller statue in the swallow's honour",
+        "The lead heart is sold to rebuild the town hall",
+        "The dead swallow and cracked lead heart are treasured above civic splendour"
+      ],
+      "correctIndex": 3,
+      "explanation": "Officials value appearance, but the final judgement recognises sacrifice and love as the city's most precious possessions.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-23-the-last-leaf": [
+    {
+      "question": "Why does Johnsy decide to live after the storm?",
+      "options": [
+        "She believes a leaf has endured the storm, which breaks her belief that she must die with it",
+        "The doctor tells her the ivy has been given medicine",
+        "Sue proves that pneumonia disappears when leaves fall",
+        "Behrman appears at her window and persuades her directly"
+      ],
+      "correctIndex": 0,
+      "explanation": "The apparently surviving leaf changes her attitude and will to live; it does not itself medically cure pneumonia.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is Behrman's masterpiece?",
+      "options": [
+        "A large portrait of Johnsy that he completes during winter",
+        "A painting of Greenwich Village shown at an art exhibition",
+        "The single painted ivy leaf created in the storm to restore Johnsy's hope",
+        "A mural on the studio wall depicting all the falling leaves"
+      ],
+      "correctIndex": 2,
+      "explanation": "Technically modest, the leaf is morally great because it saves a life, though exposure during its making kills Behrman.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which point about the final leaf is a common trap?",
+      "options": [
+        "It is the only leaf that naturally resists a violent storm",
+        "It falls at dawn and Johnsy recovers from disappointment",
+        "Sue paints it secretly while Johnsy is asleep",
+        "It is painted by Behrman, not a miraculous natural survivor"
+      ],
+      "correctIndex": 3,
+      "explanation": "The twist depends on recognising the leaf as Behrman's sacrificial artwork rather than an extraordinary natural event.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-24-a-house-is-not-a-home": [
+    {
+      "question": "Why is Zan embarrassed on returning to school after the fire?",
+      "options": [
+        "He appears in borrowed clothes without shoes, books or ordinary supplies",
+        "His classmates accuse him of causing the fire",
+        "His mother insists he wear clothes rescued from the house",
+        "Teachers forbid him to enter because his belongings are missing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Visible loss intensifies adolescent fear of standing out, especially because he already feels isolated as a new student.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Zan's mother repeatedly risk herself to save?",
+      "options": [
+        "Money kept for rebuilding the dining room",
+        "Documents and photographs connected with her dead husband's memory",
+        "Her jewellery and the family's spare clothing",
+        "The cat's basket and Zan's school textbooks"
+      ],
+      "correctIndex": 1,
+      "explanation": "She protects records of family continuity, showing that memory can matter as deeply as shelter or possessions.",
+      "tag": "Board"
+    },
+    {
+      "question": "What happens to Zan's cat, making him a trap for careless summaries?",
+      "options": [
+        "It dies in the fire and is buried under the ruins later",
+        "It runs away permanently and Zan buys a replacement at school",
+        "Firefighters return it the following morning without explanation",
+        "It survives, flees over a mile away, and is returned through its collar about a month later"
+      ],
+      "correctIndex": 3,
+      "explanation": "The cat is lost in chaos but found alive; its return symbolises restored attachment rather than a side incident.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-25-the-beggar": [
+    {
+      "question": "Who secretly chops the wood that Lushkoff is paid for?",
+      "options": [
+        "Olga, Sergei's servant, performs the work quietly while Lushkoff pretends",
+        "Sergei himself chops it before dawn to test the beggar",
+        "Lushkoff's former choir director completes it out of pity",
+        "Neighbours hired by Sergei finish the task without his knowledge"
+      ],
+      "correctIndex": 0,
+      "explanation": "Olga's unseen labour and encouragement, not Sergei's stern words, become the decisive help in Lushkoff's recovery.",
+      "tag": "Board"
+    },
+    {
+      "question": "How is Lushkoff presented two years after the first encounter?",
+      "options": [
+        "Still begging outside Sergei's gate in torn clothing",
+        "Working as a servant in Sergei's kitchen",
+        "Respectably dressed and employed as a notary",
+        "Running the choir from which he had been dismissed"
+      ],
+      "correctIndex": 2,
+      "explanation": "His respectable position shows that dignity has been restored through work and Olga's transformative example.",
+      "tag": "Board"
+    },
+    {
+      "question": "What change does Sergei undergo at the final meeting?",
+      "options": [
+        "He accuses Lushkoff of fraud and demands repayment",
+        "He claims all credit and offers Lushkoff another post",
+        "He dismisses Olga's role and repeats his original contempt",
+        "He humbly accepts that Olga's deeds, not his words, saved Lushkoff"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sergei's pride gives way to gratitude when he learns that practical compassion was stronger than lectures.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-26-the-eyes-are-not-here": [
+    {
+      "question": "How does the narrator first detect the girl's presence in the compartment?",
+      "options": [
+        "Through hearing her movements and the sounds around her, not by sight",
+        "By seeing her reflection in the compartment window",
+        "From a photograph her aunt shows him",
+        "By reading her name on the luggage label"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sound, movement and conversation are his evidence; the story emphasises perception developed beyond ordinary sight.",
+      "tag": "Board"
+    },
+    {
+      "question": "What reveals that the girl is also blind?",
+      "options": [
+        "She admits it while describing the hills",
+        "Her aunt guides her away at the station, and a later passenger confirms the implication",
+        "She asks the narrator to describe Dehradun because she cannot read",
+        "The narrator feels her dark glasses during the journey"
+      ],
+      "correctIndex": 1,
+      "explanation": "The revelation comes at departure through the aunt's guidance, not during their conversation, which is a frequent trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does the narrator laugh at the end?",
+      "options": [
+        "He thinks the girl tricked him for amusement",
+        "He is relieved that the journey to Dehradun is nearly over",
+        "The aunt's luggage falls and breaks in the corridor",
+        "He mocks his own assumption that sight gave his companion an advantage"
+      ],
+      "correctIndex": 3,
+      "explanation": "His laughter is self-directed and gentle: he had concealed blindness while wrongly assuming the girl could see.",
       "tag": "Board"
     }
   ],

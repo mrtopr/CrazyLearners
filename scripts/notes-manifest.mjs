@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (233 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (251 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -194,6 +194,34 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-9-english', 9, 'english', 15, 'No Men Are Foreign (Poem)', 'iebe1', 6, 'High', ['CBSE', 'Foundation']),
       chEntry('class-9-english', 9, 'english', 16, 'On Killing a Tree (Poem)', 'iebe1', 7, 'High', ['CBSE', 'Foundation']),
       chEntry('class-9-english', 9, 'english', 17, 'A Slumber Did My Spirit Seal (Poem)', 'iebe1', 8, 'Medium', ['CBSE', 'Foundation']),
+      // Moments supplementary reader (no verified per-chapter NCERT PDF code; link to official book page)
+      chEntry('class-9-english', 9, 'english', 18, 'The Lost Child', null, null, 'High', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 19, 'The Adventures of Toto', null, null, 'Medium', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 20, 'Iswaran the Storyteller', null, null, 'High', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 21, 'In the Kingdom of Fools', null, null, 'High', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 22, 'The Happy Prince', null, null, 'Medium', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 23, 'The Last Leaf', null, null, 'High', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 24, 'A House Is Not a Home', null, null, 'Medium', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 25, 'The Beggar', null, null, 'Medium', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
+      chEntry('class-9-english', 9, 'english', 26, 'The Eyes Are Not Here', null, null, 'High', ['CBSE', 'Foundation'], [
+        { label: 'Official NCERT Class 9 English Books', readerHref: '/ncert', externalUrl: 'https://ncert.nic.in/textbook.php?iebe1=1-8' },
+      ]),
     ],
   },
 
@@ -296,6 +324,16 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-10-english', 10, 'english', 17, 'Fog (Poem)', 'jeff1', 6, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-english', 10, 'english', 18, 'The Tale of Custard the Dragon (Poem)', 'jeff1', 7, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-english', 10, 'english', 19, 'For Anne Gregory (Poem)', 'jeff1', 8, 'Medium', ['CBSE', 'Foundation']),
+      // Footprints Without Feet supplementary reader (jefp1 PDFs verified live)
+      chEntry('class-10-english', 10, 'english', 20, 'A Triumph of Surgery', 'jefp1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 21, "The Thief's Story", 'jefp1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 22, 'The Midnight Visitor', 'jefp1', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 23, 'A Question of Trust', 'jefp1', 4, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 24, 'Footprints Without Feet', 'jefp1', 5, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 25, 'The Making of a Scientist', 'jefp1', 6, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 26, 'The Necklace', 'jefp1', 7, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 27, 'Bholi', 'jefp1', 8, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 28, 'The Book that Saved the Earth', 'jefp1', 9, 'Medium', ['CBSE', 'Foundation']),
     ],
   },
 
