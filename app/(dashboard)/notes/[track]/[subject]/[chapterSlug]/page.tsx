@@ -325,6 +325,13 @@ export default async function ChapterNotesPage({
                     </a>
                   </li>
                 )}
+                {(note.mcqs?.length ?? 0) > 0 && (
+                  <li>
+                    <a href="#mcq-practice" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+                      → MCQ Practice ({note.mcqs?.length})
+                    </a>
+                  </li>
+                )}
                 <li>
                   <a href="#rapid-revision" className="block font-semibold hover:underline" style={{ color: 'var(--sage)' }}>
                     → 5-Minute Rapid Revision

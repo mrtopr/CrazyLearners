@@ -4,6 +4,7 @@ import { TRACK_CONFIG, SUBJECT_BUNDLES, SUBJECT_LABELS, getAllManifestChapters }
 // Statically imported so it is bundled into server output on every
 // platform (fs-read JSON would need explicit tracing on Vercel).
 import importantQuestionsJson from '../db/important-questions.json';
+import chapterMcqsJson from '../db/chapter-mcqs.json';
 
 export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet';
 export type SubjectSlug = 'science' | 'mathematics' | 'physics' | 'chemistry' | 'biology';
@@ -50,6 +51,16 @@ export interface ImportantQuestion {
 
 const IMPORTANT_QUESTIONS_MAP = importantQuestionsJson as Record<string, ImportantQuestion[]>;
 
+export interface ChapterMcq {
+  question: string;
+  options: string[];
+  correctIndex: number;
+  explanation: string;
+  tag: string;
+}
+
+const CHAPTER_MCQS_MAP = chapterMcqsJson as Record<string, ChapterMcq[]>;
+
 export interface AdditionalPdfLink {
   label: string;
   readerHref: string;
@@ -86,6 +97,8 @@ export interface ChapterNoteEntry extends ManifestChapterMeta {
   updatedAt: string;
   /** Exam-pattern questions with worked answers (from db/important-questions.json). */
   importantQuestions?: ImportantQuestion[];
+  /** JEE/NEET-pattern MCQs with options + explanations (from db/chapter-mcqs.json). */
+  mcqs?: ChapterMcq[];
 }
 
 export interface TrackConfigItem {
@@ -168,6 +181,7 @@ export function getReadyNotesMapForTrackSubject(track: string, subject: string):
         map.set(note.slug, {
           ...note,
           importantQuestions: IMPORTANT_QUESTIONS_MAP[note.id] ?? [],
+          mcqs: CHAPTER_MCQS_MAP[note.id] ?? [],
         });
       }
     }

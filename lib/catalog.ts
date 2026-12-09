@@ -702,7 +702,7 @@ export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
   { slug: 'jm25-7aprs2', title: 'JEE Main 2025 — 7 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
   { slug: 'jm25-7aprs1', title: 'JEE Main 2025 — 7 Apr Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm25-8aprs2', title: 'JEE Main 2025 — 8 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
-  { slug: 'jee-advance-2023', title: 'JEE Advanced 2023 — Full Mock Set', exam: 'JEE Advanced', shiftLabel: 'IIT Paper', durationMin: 180 },
+  { slug: 'jee-advance-2023', title: 'JEE Advanced 2023 — Practice Set (35 Qs)', exam: 'JEE Advanced', shiftLabel: 'IIT Paper', durationMin: 180 },
   { slug: 'neet-2023', title: 'NEET UG Official Question Set', exam: 'NEET UG', shiftLabel: 'Medical Entrance', durationMin: 200 },
   { slug: 'bitsat-2022', title: 'BITSAT 2022 Full Paper', exam: 'BITSAT', shiftLabel: 'BITS Pilani', durationMin: 180 },
   { slug: 'comedk-2023', title: 'COMEDK UGET 2023 Paper', exam: 'COMEDK', shiftLabel: 'Engineering', durationMin: 180 },

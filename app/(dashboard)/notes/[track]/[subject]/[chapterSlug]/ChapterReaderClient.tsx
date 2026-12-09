@@ -22,7 +22,7 @@ import { MathText } from '@/app/components/MathText';
 import { ChapterDiagram, FormulaCutoutCard, StickyNote } from '@/app/components/ChapterVisuals';
 import { FlashcardDeck } from '@/app/components/FlashcardDeck';
 import { deriveFlashcards } from '@/lib/flashcards';
-import { Printer, Route, Layers, ChevronDown, ListChecks } from 'lucide-react';
+import { Printer, Route, Layers, ChevronDown, ListChecks, Target } from 'lucide-react';
 
 type FocusView = 'all' | 'notes' | 'formulas' | 'revision' | 'flashcards';
 
@@ -35,6 +35,14 @@ export default function ChapterReaderClient({
 }) {
   const [focusView, setFocusView] = useState<FocusView>('all');
   const [openQuestions, setOpenQuestions] = useState<Set<number>>(new Set());
+  const [mcqPicks, setMcqPicks] = useState<Record<number, number>>({});
+  const pickMcq = (qIdx: number, optIdx: number) =>
+    setMcqPicks((prev) => (prev[qIdx] !== undefined ? prev : { ...prev, [qIdx]: optIdx }));
+  const mcqScore = (note.mcqs ?? []).reduce(
+    (score, q, i) => score + (mcqPicks[i] === q.correctIndex ? 1 : 0),
+    0,
+  );
+  const mcqAnswered = Object.keys(mcqPicks).length;
   const toggleQuestion = (idx: number) =>
     setOpenQuestions((prev) => {
       const next = new Set(prev);
@@ -136,6 +144,9 @@ export default function ChapterReaderClient({
               <span className="badge badge-neutral">{note.solvedExamples?.length ?? 0} worked examples</span>
               {(note.importantQuestions?.length ?? 0) > 0 && (
                 <span className="badge badge-neutral">{note.importantQuestions?.length} important questions</span>
+              )}
+              {(note.mcqs?.length ?? 0) > 0 && (
+                <span className="badge badge-neutral">{note.mcqs?.length} exam MCQs</span>
               )}
               <span className="badge badge-neutral">{note.readTime} read</span>
             </div>
@@ -308,6 +319,99 @@ export default function ChapterReaderClient({
                         <ChevronDown className={`w-3.5 h-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
                         {open ? 'Hide answer' : 'Reveal answer'}
                       </button>
+                    </article>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* MCQ practice (JEE/NEET pattern) */}
+          {note.mcqs && note.mcqs.length > 0 && (
+            <div className="space-y-4 pt-4 border-t" style={{ borderColor: 'var(--border-1)' }}>
+              <div className="flex flex-wrap items-end justify-between gap-3">
+                <div>
+                  <h2 className="text-xl font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+                    <Target className="w-5 h-5" style={{ color: 'var(--brand)' }} />
+                    MCQ Practice — Exam Pattern
+                  </h2>
+                  <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+                    {note.mcqs.length} JEE/NEET-pattern questions from {note.title}. Pick an option to check instantly.
+                  </p>
+                </div>
+                {mcqAnswered > 0 && (
+                  <span
+                    className="badge badge-sage font-mono-tabular"
+                    aria-live="polite"
+                  >
+                    Score {mcqScore}/{note.mcqs.length}
+                    {mcqAnswered === note.mcqs.length
+                      ? mcqScore === note.mcqs.length
+                        ? ' · Perfect'
+                        : mcqScore >= Math.ceil(note.mcqs.length / 2)
+                          ? ' · Good'
+                          : ' · Revise traps below'
+                      : ''}
+                  </span>
+                )}
+              </div>
+
+              <div id="mcq-practice" className="space-y-3">
+                {note.mcqs.map((q, qIdx) => {
+                  const picked = mcqPicks[qIdx];
+                  const answered = picked !== undefined;
+                  return (
+                    <article key={qIdx} className="surface-card p-5 space-y-3">
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="badge badge-neutral font-mono-tabular">Q{qIdx + 1}</span>
+                        <span className="badge badge-cobalt">{q.tag}</span>
+                        <span className="badge badge-sage">+4 / −1 pattern</span>
+                      </div>
+                      <p className="text-sm sm:text-base font-semibold leading-relaxed" style={{ color: 'var(--text-1)' }}>
+                        <MathText text={q.question} />
+                      </p>
+                      <div className="grid gap-2 sm:grid-cols-2">
+                        {q.options.map((opt, oIdx) => {
+                          const isPicked = picked === oIdx;
+                          const isCorrectOpt = oIdx === q.correctIndex;
+                          let style = 'border-zinc-200 bg-white hover:border-zinc-400 dark:border-zinc-700 dark:bg-zinc-800/40';
+                          if (answered && isCorrectOpt) style = 'border-emerald-500 bg-emerald-50 dark:border-emerald-400 dark:bg-emerald-500/10';
+                          else if (answered && isPicked) style = 'border-rose-500 bg-rose-50 dark:border-rose-400 dark:bg-rose-500/10';
+                          else if (!answered) style = 'border-zinc-200 bg-white hover:border-zinc-400 cursor-pointer dark:border-zinc-700 dark:bg-zinc-800/40';
+                          return (
+                            <button
+                              key={oIdx}
+                              type="button"
+                              disabled={answered}
+                              onClick={() => pickMcq(qIdx, oIdx)}
+                              aria-pressed={isPicked}
+                              className={`flex items-start gap-2.5 rounded-xl border px-3.5 py-3 text-left text-sm transition ${style} ${answered ? 'cursor-default' : ''}`}
+                            >
+                              <span
+                                className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold ring-1"
+                                style={{
+                                  backgroundColor: answered && isCorrectOpt ? 'var(--sage)' : isPicked && answered ? 'var(--danger)' : 'var(--brand)',
+                                  color: answered ? '#fff' : 'var(--brand-contrast)',
+                                  borderColor: 'transparent',
+                                }}
+                              >
+                                {answered && isCorrectOpt ? '✓' : answered && isPicked ? '✗' : String.fromCharCode(65 + oIdx)}
+                              </span>
+                              <span className="min-w-0 flex-1 leading-relaxed" style={{ color: 'var(--text-1)' }}>
+                                <MathText text={opt} />
+                              </span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                      {answered && (
+                        <div className="surface-inset rounded-lg p-4 text-sm leading-relaxed space-y-1.5" style={{ color: 'var(--text-2)' }}>
+                          <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: picked === q.correctIndex ? 'var(--sage)' : 'var(--danger)' }}>
+                            {picked === q.correctIndex ? 'Correct · +4' : `Incorrect · −1 · Answer: ${String.fromCharCode(65 + q.correctIndex)}`}
+                          </p>
+                          <MathText text={q.explanation} />
+                        </div>
+                      )}
                     </article>
                   );
                 })}
