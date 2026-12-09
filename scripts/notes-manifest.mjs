@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (206 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (216 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -258,6 +258,17 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-10-english', 10, 'english', 7, 'Madam Rides the Bus', 'jeff1', 7, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-english', 10, 'english', 8, 'The Sermon at Benares', 'jeff1', 8, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-english', 10, 'english', 9, 'The Proposal', 'jeff1', 9, 'Medium', ['CBSE', 'Foundation']),
+      // First Flight poems (CBSE 2025-26 prescribed list, paired to prose-unit PDFs)
+      chEntry('class-10-english', 10, 'english', 10, 'Dust of Snow (Poem)', 'jeff1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 11, 'Fire and Ice (Poem)', 'jeff1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 12, 'A Tiger in the Zoo (Poem)', 'jeff1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 13, 'How to Tell Wild Animals (Poem)', 'jeff1', 3, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 14, 'The Ball Poem (Poem)', 'jeff1', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 15, 'Amanda (Poem)', 'jeff1', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 16, 'The Trees (Poem)', 'jeff1', 5, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 17, 'Fog (Poem)', 'jeff1', 6, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 18, 'The Tale of Custard the Dragon (Poem)', 'jeff1', 7, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 19, 'For Anne Gregory (Poem)', 'jeff1', 8, 'Medium', ['CBSE', 'Foundation']),
     ],
   },
 

@@ -37,6 +37,386 @@
       "tag": "Board"
     }
   ],
+  "c10-english-10-dust-of-snow-poem": [
+    {
+      "question": "Why had the speaker's day already been spoiled before the crow appeared on the hemlock?",
+      "options": [
+        "Because storm weather ruined his walk outdoors",
+        "Because regret and sadness coloured how he spent the day",
+        "Because the crow deliberately brought him bad luck",
+        "Because the hemlock blocked his path and frightened him"
+      ],
+      "correctIndex": 1,
+      "explanation": "The speaker's sorrow is an inner state about how he chose to spend the day, not a result of weather, the crow or the tree. The crow incident later repairs that mood.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the main reversal involving the crow and the hemlock?",
+      "options": [
+        "They cause the sadness that ruins the day",
+        "They frighten the speaker away from the tree",
+        "Gloomy symbols become the source of cheerfulness",
+        "They promise wealth and success to the speaker"
+      ],
+      "correctIndex": 2,
+      "explanation": "Both are conventional signs of ill omen, yet here together they produce the shower of fine snow that lifts the speaker's mood and saves his day.",
+      "tag": "Board"
+    },
+    {
+      "question": "What actually changes for the speaker as a result of the snow shower?",
+      "options": [
+        "Only his outlook changes from regret to gladness",
+        "He becomes rich and successful that day",
+        "The weather clears because the crow controls it",
+        "He decides to avoid hemlock trees forever"
+      ],
+      "correctIndex": 0,
+      "explanation": "No grand external event occurs. The small incident transforms the speaker psychologically, making a seemingly ruined day feel rescued through a shift of perspective.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-11-fire-and-ice-poem": [
+    {
+      "question": "In the NCERT understanding of the symbols, what does fire stand for?",
+      "options": [
+        "Literal burning of the planet only",
+        "Greed, lust and angry desire that consume",
+        "Hatred and cold intolerance",
+        "Peaceful warmth among people"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fire symbolises desire in destructive forms, especially greed, lust and anger, because flames spread and consume as such passions do.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does ice symbolise, and why does the speaker mention it after favouring fire?",
+      "options": [
+        "Cold weather that will literally freeze the earth",
+        "A harmless winter season with no moral meaning",
+        "Hatred and intolerance that would also suffice to destroy",
+        "Indifference of the speaker toward both endings"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ice stands for hatred and cold intolerance. The speaker agrees icy destruction would be enough, showing opposite passions can be equally ruinous.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pair correctly names the poem's core devices?",
+      "options": [
+        "Sustained metaphor and antithesis",
+        "Personification and hyperbole only",
+        "Simile for fog and irony about pets",
+        "Dialogue and reported speech"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fire and ice are sustained metaphors for human passions, while antithesis pairs opposites that reach the same end. The other pairs belong to different poems.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-12-a-tiger-in-the-zoo-poem": [
+    {
+      "question": "How should the zoo tiger's quietness behind bars be understood?",
+      "options": [
+        "As laziness and contentment in captivity",
+        "As tameness produced by kind visitors",
+        "As suppressed rage and helpless frustration",
+        "As peaceful sleep after hunting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Its stillness is not peace. Its rage is held down by the concrete cell, and night gunfire adds terror to its anger.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which contrast between the zoo and jungle sections is correct?",
+      "options": [
+        "Confined and terrified versus free, hunting and fearsome",
+        "Gentle and tame versus lazy and sleeping",
+        "Happy in captivity versus sad in freedom",
+        "Visitors rescuing it versus villagers feeding it"
+      ],
+      "correctIndex": 0,
+      "explanation": "In the zoo the tiger is powerless and enraged; in the jungle it terrorises villages, hunts deer and drinks at a lake, proving what captivity has taken.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is Leslie Norris's attitude toward keeping a wild tiger in a zoo?",
+      "options": [
+        "He approves because zoos satisfy human curiosity",
+        "He is neutral and treats it only as entertainment",
+        "He praises visitors for rescuing wild animals",
+        "He condemns captivity that stifles a wild creature"
+      ],
+      "correctIndex": 3,
+      "explanation": "The poem protests caging wild animals for display. The cage symbolises human control over nature, while the jungle represents the tiger's rightful freedom.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-13-how-to-tell-wild-animals-poem": [
+    {
+      "question": "What is the real advice hidden inside Wells's mock-serious identification guide?",
+      "options": [
+        "Approach each animal closely to memorise its features",
+        "Stay at a safe distance and leave wild animals alone",
+        "Use a bear's embrace as a friendly greeting",
+        "Trust a crocodile when it appears to weep"
+      ],
+      "correctIndex": 1,
+      "explanation": "Every supposed identification tip leads to a fatal encounter, so the joke carries a serious safety warning against approaching wildlife.",
+      "tag": "Board"
+    },
+    {
+      "question": "What do the crocodile's tears signify in the poem?",
+      "options": [
+        "Genuine grief for its prey",
+        "Fear of human beings nearby",
+        "A deceptive lure disguising appetite as sorrow",
+        "Joy at meeting the observer"
+      ],
+      "correctIndex": 2,
+      "explanation": "The tears are a trick. They warn that appearances in the wild can deceive and that pity must not override caution.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which devices chiefly create the humour of this poem?",
+      "options": [
+        "Irony and hyperbole in rhyming stanzas",
+        "Imagism and free verse with no rhyme",
+        "Dialogue between a princess and an adult",
+        "Symbolism of a ball lost in water"
+      ],
+      "correctIndex": 0,
+      "explanation": "Expert advice ironically guarantees disaster, and exaggerated dangers make each tip comic. Neat rhyme keeps the dangerous catalogue playful.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-14-the-ball-poem-poem": [
+    {
+      "question": "What does the lost ball chiefly symbolise beyond a child's toy?",
+      "options": [
+        "Sporting fame and competitive success",
+        "Innocence, possessions and childhood certainty",
+        "A game that can always be replayed",
+        "Wealth that money can easily replace"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ball stands for innocence and valued possessions in general. Its loss becomes the boy's first lesson in irreversible loss.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why can money not solve the boy's problem?",
+      "options": [
+        "Because the ball is too expensive for anyone",
+        "Because a new ball would restore lost innocence",
+        "Because shops are closed near the harbour",
+        "Because what is lost is inward and cannot be bought back"
+      ],
+      "correctIndex": 3,
+      "explanation": "Buying a replacement cannot undo the experience or restore innocence. The loss must be borne with self-reliant responsibility.",
+      "tag": "Board"
+    },
+    {
+      "question": "How does the poem end in terms of the boy's development?",
+      "options": [
+        "With despair because friends rescue him with money",
+        "With the ball recovered from the water intact",
+        "With acceptance and learning to stand on his own",
+        "With a promise that nothing valuable is ever lost"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ending is stoic acceptance, not rescue. The boy gains maturity precisely because the loss cannot be undone by money or anyone else.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-15-amanda-poem": [
+    {
+      "question": "What does Amanda's final silence most likely indicate?",
+      "options": [
+        "Cheerful obedience to every instruction",
+        "Deliberate rudeness toward the adult",
+        "Withdrawal because her need for freedom is unmet",
+        "That the daydreams were actual escapes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Her silence is a retreat into herself after each fantasy is interrupted. The need for freedom and quiet has not been answered.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which set correctly lists Amanda's three imagined identities?",
+      "options": [
+        "Mermaid, orphan and princess in a tower",
+        "Seagull, otter and dragon",
+        "Tiger, bear and crocodile",
+        "Pilot, pirate and postmaster"
+      ],
+      "correctIndex": 0,
+      "explanation": "The sea, street and tower fantasies represent wishes for movement, independence and silence free from constant correction.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is it ironic that Amanda imagines being an orphan or shut in a tower?",
+      "options": [
+        "Both places are presented as frightening punishments",
+        "Peace seems available only through imagined loss or confinement",
+        "The adult secretly shares the same fantasies",
+        "Amanda actually lives alone and imprisoned"
+      ],
+      "correctIndex": 1,
+      "explanation": "Orphanhood and a tower would normally suggest hardship, yet Amanda imagines them as preferable to suffocating nagging, exposing how heavy correction feels.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-16-the-trees-poem": [
+    {
+      "question": "What do the house and the forest represent through the poem's central metaphor?",
+      "options": [
+        "A garden and a greenhouse for planting",
+        "Confinement under human control versus natural freedom",
+        "A hospital ward versus a village school",
+        "Winter indoors versus summer in a park"
+      ],
+      "correctIndex": 1,
+      "explanation": "The house figures as a prison of floors and glass, while the forest is the trees' rightful wild home under moon and wind.",
+      "tag": "Board"
+    },
+    {
+      "question": "How are the trees presented during their confinement indoors?",
+      "options": [
+        "Injured, dying and unable to move",
+        "Talking literally to the poet in conversation",
+        "Restless but unhurt, straining toward freedom",
+        "Content to remain potted inside the house"
+      ],
+      "correctIndex": 2,
+      "explanation": "Their roots strain, leaves press the glass and branches twist, yet Rich stresses a calm homecoming rather than damage or defeat.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which device turns the trees' escape into a deliberate protest?",
+      "options": [
+        "Personification, as trees listen, strain and travel with intent",
+        "Hyperbole about a crushing bear embrace",
+        "Dialogue between two arguing lovers",
+        "Simile comparing fog to a cat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Personification gives the trees patience and determination. The other options belong to different poems and do not describe this nocturnal escape.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-17-fog-poem": [
+    {
+      "question": "Why is the fog-as-cat presentation classified as metaphor rather than simile?",
+      "options": [
+        "Because the poem contains rhyme and regular metre",
+        "Because fog is directly presented as the animal without a separating likening word",
+        "Because Sandburg explains that fog damages the city",
+        "Because six lines are too few for a simile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Direct identification of one thing as another is metaphor. The absence of a comparative marker is the key board distinction.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which sequence correctly describes the movement of the fog?",
+      "options": [
+        "Storm arrives, damage spreads, warning sounds",
+        "Fog clears suddenly and the sun appears",
+        "Silent arrival, sitting over harbour and city, quiet departure",
+        "Fog traps ships and destroys the harbour"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sandburg's imagist picture is a complete silent visit: arrival on soft feet, a pause watching harbour and city, then moving on without noise.",
+      "tag": "Board"
+    },
+    {
+      "question": "How do form and subject reinforce each other in this poem?",
+      "options": [
+        "Rhyming couplets imitate a storm at sea",
+        "Long stanzas explain weather science in detail",
+        "Dialogue between voices creates dramatic conflict",
+        "Six unrhymed lines enact fog's shapeless, quiet presence"
+      ],
+      "correctIndex": 3,
+      "explanation": "Free verse with no hard edges mimics mist itself. Imagist brevity shows one picture instead of explaining the phenomenon at length.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-18-the-tale-of-custard-the-dragon-poem": [
+    {
+      "question": "Who shows real courage when the pirate attacks Belinda's household?",
+      "options": [
+        "The kitten, mouse and dog who seem bold",
+        "Belinda herself, who drives the pirate away",
+        "Custard alone, while the bold pets flee or hide",
+        "The pirate, who spares the household"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reputations reverse in the crisis. The supposed coward charges and destroys the pirate, while the boastful pets disappear.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the poem's central message about bravery?",
+      "options": [
+        "Courage is proved by boasting after danger passes",
+        "Real courage is shown in action, not reputation",
+        "A nervous manner always proves cowardice",
+        "Talking loudly frightens away every pirate"
+      ],
+      "correctIndex": 1,
+      "explanation": "Custard's tearful manner does not prevent brave action, and the others' confident talk evaporates at the first real test.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does Custard's pleading for a cage after the fight not cancel his heroism?",
+      "options": [
+        "Because the ending irony shows manner differs from proved courage",
+        "Because the cage is needed to hide the pirate",
+        "Because Belinda orders him to plead for safety",
+        "Because the pirate returns and wins again"
+      ],
+      "correctIndex": 0,
+      "explanation": "The resumed meekness preserves comic irony. The crisis has already proved who acted courageously, regardless of later manner or others' boasting.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-19-for-anne-gregory-poem": [
+    {
+      "question": "Why does Anne want to change the colour of her hair?",
+      "options": [
+        "She fears it makes her seem vain and wants love for herself alone",
+        "She is preparing a marriage proposal to the young man",
+        "She believes dyed hair guarantees true love",
+        "She wants to hide from people who love her inner self"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anne hopes changing an outward feature will remove suspicion that she is loved merely for appearance rather than for herself.",
+      "tag": "Board"
+    },
+    {
+      "question": "Who is credited within the dialogue with loving a person for herself alone, and how is that claim delivered?",
+      "options": [
+        "The young man, as his own direct doctrine",
+        "Anne, as proof that appearance does not matter",
+        "God, in a claim reported by the young man from an old religious figure",
+        "Men in love, according to Anne's opening protest"
+      ],
+      "correctIndex": 2,
+      "explanation": "The divine-love claim is reported speech inside the dialogue and arrives as teasing irony, not as the young man's preached doctrine.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Anne's hair symbolise in the poem?",
+      "options": [
+        "Death and danger from changing appearance",
+        "A simple compliment to her beauty",
+        "The young man's sincere marriage proposal",
+        "Outward, accidental and perishable beauty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Hair stands for fashionable surface attraction that cannot guarantee love of the inner self. Changing its colour would still leave lovers attached to appearance.",
+      "tag": "Board"
+    }
+  ],
   "c10-english-2-nelson-mandela-long-walk-to-freedom": [
     {
       "question": "A learner claims Mandela's freedom meant only ending his own imprisonment. Which correction is most accurate?",
