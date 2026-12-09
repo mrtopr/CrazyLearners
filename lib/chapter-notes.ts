@@ -7,7 +7,7 @@ import importantQuestionsJson from '../db/important-questions.json';
 import chapterMcqsJson from '../db/chapter-mcqs.json';
 
 export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet';
-export type SubjectSlug = 'science' | 'mathematics' | 'physics' | 'chemistry' | 'biology' | 'socialscience';
+export type SubjectSlug = 'science' | 'mathematics' | 'physics' | 'chemistry' | 'biology' | 'socialscience' | 'english';
 
 export interface ChapterTable {
   caption?: string;

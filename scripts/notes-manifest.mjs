@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (197 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (206 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -15,8 +15,8 @@ export const TRACK_CONFIG = [
     slug: 'class-10',
     title: 'Class 10 Boards & Foundation',
     shortTitle: 'Class 10',
-    description: 'Board-aligned NCERT Class 10 Science, Mathematics and Social Science complete readable notes, equations, diagrams-in-text, and rapid revision summaries.',
-    subjects: ['science', 'mathematics', 'socialscience'],
+    description: 'Board-aligned NCERT Class 10 Science, Mathematics, Social Science and English (First Flight prose) complete readable notes, equations, diagrams-in-text, and rapid revision summaries.',
+    subjects: ['science', 'mathematics', 'socialscience', 'english'],
   },
   {
     slug: 'class-11',
@@ -55,6 +55,7 @@ export const SUBJECT_LABELS = {
   chemistry: 'Chemistry',
   biology: 'Biology',
   socialscience: 'Social Science',
+  english: 'English',
 };
 
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -240,6 +241,23 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-10-socialscience', 10, 'socialscience', 18, 'Money and Credit', 'kess4', 2, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 19, 'Globalisation and the Indian Economy', 'kess4', 3, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 20, 'Sustainability of Development', 'kess4', 4, 'Medium', ['CBSE', 'Foundation']),
+    ],
+  },
+  {
+    bundleKey: 'class-10-english',
+    classGrade: 10,
+    subjectSlug: 'english',
+    chapters: [
+      // First Flight (prose units) — jeff1 chapter PDFs align 1:1 with prose order (verified: jeff106 = Mijbil the Otter)
+      chEntry('class-10-english', 10, 'english', 1, 'A Letter to God', 'jeff1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 2, 'Nelson Mandela Long Walk to Freedom', 'jeff1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 3, 'Two Stories About Flying', 'jeff1', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 4, 'From the Diary of Anne Frank', 'jeff1', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 5, 'Glimpses of India', 'jeff1', 5, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 6, 'Mijbil the Otter', 'jeff1', 6, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 7, 'Madam Rides the Bus', 'jeff1', 7, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 8, 'The Sermon at Benares', 'jeff1', 8, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-10-english', 10, 'english', 9, 'The Proposal', 'jeff1', 9, 'Medium', ['CBSE', 'Foundation']),
     ],
   },
 

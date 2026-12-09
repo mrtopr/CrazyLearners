@@ -17,6 +17,7 @@ export const NCERT_BOOKS: NCERTBook[] = [
   { id: 'ncert-9-eng', bookCode: 'iebe1', classGrade: 9, subject: 'English', title: 'Beehive English (Class 9)', parts: 1, chapters: 8, link: 'https://ncert.nic.in/textbook/pdf/iebe101.pdf', officialLink: 'https://ncert.nic.in/textbook.php?iebe1=1-8', tag: 'Foundation' },
   { id: 'ncert-10-sci', bookCode: 'jesc1', classGrade: 10, subject: 'Science', title: 'Science (Class 10)', parts: 1, chapters: 13, link: 'https://ncert.nic.in/textbook/pdf/jesc101.pdf', officialLink: 'https://ncert.nic.in/textbook.php?jesc1=1-13', tag: 'Foundation' },
   { id: 'ncert-10-math', bookCode: 'jemh1', classGrade: 10, subject: 'Maths', title: 'Mathematics (Class 10)', parts: 1, chapters: 14, link: 'https://ncert.nic.in/textbook/pdf/jemh101.pdf', officialLink: 'https://ncert.nic.in/textbook.php?jemh1=1-14', tag: 'Foundation' },
+  { id: 'ncert-10-eng', bookCode: 'jeff1', classGrade: 10, subject: 'English', title: 'First Flight English (Class 10)', parts: 1, chapters: 9, link: 'https://ncert.nic.in/textbook/pdf/jeff101.pdf', officialLink: 'https://ncert.nic.in/textbook.php?jeff1=1-9', tag: 'Foundation' },
   { id: 'ncert-11-phy-1', bookCode: 'keph1', classGrade: 11, subject: 'Physics', title: 'Physics Part I (Class 11)', parts: 1, chapters: 7, link: 'https://ncert.nic.in/textbook/pdf/keph101.pdf', officialLink: 'https://ncert.nic.in/textbook.php?keph1=1-7', tag: 'JEE & NEET' },
   { id: 'ncert-11-phy-2', bookCode: 'keph2', classGrade: 11, subject: 'Physics', title: 'Physics Part II (Class 11)', parts: 2, chapters: 7, link: 'https://ncert.nic.in/textbook/pdf/keph201.pdf', officialLink: 'https://ncert.nic.in/textbook.php?keph2=1-7', tag: 'JEE & NEET' },
   { id: 'ncert-11-chem-1', bookCode: 'kech1', classGrade: 11, subject: 'Chemistry', title: 'Chemistry Part I (Class 11)', parts: 1, chapters: 6, link: 'https://ncert.nic.in/textbook/pdf/kech101.pdf', officialLink: 'https://ncert.nic.in/textbook.php?kech1=1-6', tag: 'JEE & NEET' },
@@ -378,7 +379,7 @@ export const TELEGRAM_CHANNELS: TelegramChannel[] = [
 
 export interface SyllabusChapter {
   id: string;
-  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology' | 'Science' | 'Social Science';
+  subject: 'Physics' | 'Chemistry' | 'Maths' | 'Biology' | 'Science' | 'Social Science' | 'English';
   classGrade: 9 | 10 | 11 | 12;
   title: string;
   weightage: 'High' | 'Medium' | 'Foundation';
@@ -400,6 +401,7 @@ const SYLLABUS_SUBJECT_LABEL: Record<string, SyllabusChapter['subject']> = {
   Biology: 'Biology',
   Science: 'Science',
   'Social Science': 'Social Science',
+  English: 'English',
 };
 
 const SYLLABUS_EST_HOURS: Record<SyllabusChapter['weightage'], number> = {

@@ -55,7 +55,7 @@ const SYLLABUS_NOTES_HREF: Record<string, string> = {
   'bio-ecology': '/notes/class-12/biology/organisms-and-populations',
 };
 
-const SUBJECT_TABS = ['All', 'Physics', 'Chemistry', 'Maths', 'Biology', 'Science', 'Social Science'] as const;
+const SUBJECT_TABS = ['All', 'Physics', 'Chemistry', 'Maths', 'Biology', 'Science', 'Social Science', 'English'] as const;
 
 export default function PlannerPage() {
   const [subject, setSubject] = useState<string>('All');

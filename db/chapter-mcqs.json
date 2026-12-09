@@ -1,4 +1,346 @@
 {
+  "c10-english-1-a-letter-to-god": [
+    {
+      "question": "A student says Lencho received the full amount he requested and was therefore fully satisfied. Which option corrects this best?",
+      "options": [
+        "He received 70 pesos, thought 30 were missing, and blamed the post office staff",
+        "He received 100 pesos directly from God by post",
+        "He received nothing because the postmaster refused to help",
+        "He received 70 pesos from his neighbours in the valley"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lencho sought 100 pesos but the staff secretly collected and sent 70 pesos. Believing God would not short-change him, he wrongly suspected the helpers of taking the balance.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which inference best explains why Lencho wrote a second letter asking God to avoid the mail?",
+      "options": [
+        "He wanted to thank the postmaster for collecting donations",
+        "He feared the letter would reach the valley too late",
+        "He no longer needed money to re-sow his field",
+        "He believed the missing money had been stolen by post office employees"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Lencho's literal faith, God was trustworthy but human intermediaries were suspect. The second letter therefore asks God to bypass the mail, creating irony because the accused staff were the actual donors.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly distinguishes fact from Lencho's belief?",
+      "options": [
+        "The postmaster stole money to test Lencho's faith",
+        "Lencho wanted luxury items after losing his crop",
+        "The staff donated quietly, while Lencho mistakenly thought they had taken the missing pesos",
+        "God sent the entire amount through a mysterious messenger"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fact: postmaster and staff contributed secretly after being moved. Belief: Lencho attributed the shortfall to theft. His request was only for survival and re-sowing, not luxury.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-2-nelson-mandela-long-walk-to-freedom": [
+    {
+      "question": "A learner claims Mandela's freedom meant only ending his own imprisonment. Which correction is most accurate?",
+      "options": [
+        "Freedom was achieved suddenly by one race defeating another",
+        "Freedom required dignity and equality for both oppressed and oppressor",
+        "Freedom meant revenge against those who enforced apartheid laws",
+        "Freedom concerned only South Africa and not oppressed people elsewhere"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mandela treats freedom as shared liberation from fear, injustice and racial hatred. The oppressor must also be freed from fear and prejudice, while the oppressed gain dignity and rights.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which sequence correctly orders Mandela's long walk?",
+      "options": [
+        "Presidency, Robben Island, awareness of unjust laws",
+        "Imprisonment, childhood, apartheid laws ending immediately",
+        "Awareness, presidency, then first resistance in prison",
+        "Childhood schooling, resistance, imprisonment, democratic inauguration"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mandela moves from early awareness that Black citizens lacked freedoms, to active resistance, twenty-seven years including Robben Island, and finally the 1994 inauguration as democratic change culminated.",
+      "tag": "Board"
+    },
+    {
+      "question": "What lesson from Robben Island best explains Mandela's later commitment to reconciliation?",
+      "options": [
+        "Hardship taught patience, discipline and insight into the fear sustaining domination",
+        "Prison proved that personal success matters more than collective struggle",
+        "Isolation convinced him that forgiveness is a sign of weakness",
+        "Long suffering made him seek revenge against former rulers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Imprisonment hardened conditions but built self-control and understanding of fear on both sides. Mandela therefore chose reconciliation and justice after release rather than revenge.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-3-two-stories-about-flying": [
+    {
+      "question": "Which detail makes the pilot's rescue genuinely mysterious rather than merely lucky?",
+      "options": [
+        "He landed successfully despite low fuel near his airfield",
+        "His companion landed beside him and introduced himself",
+        "The guiding aircraft vanished and staff said no other plane was flying",
+        "Runway lights became visible through the storm clouds"
+      ],
+      "correctIndex": 2,
+      "explanation": "The pilot follows another aircraft to safety, but it disappears after landing and ground staff deny any other flight that night. The helper's identity remains unexplained and must not be stated as fact.",
+      "tag": "Board"
+    },
+    {
+      "question": "A student merges both parts and says the seagull was guided by a black aeroplane. What is the correct distinction?",
+      "options": [
+        "The pilot story involves hunger, while the seagull story involves failed instruments",
+        "The pilot trusts a mysterious guide in a storm; the seagull trusts instinct when hunger drives his dive",
+        "Both protagonists die because they cannot overcome fear",
+        "Parents of the pilot encourage him, while the seagull flies alone at night"
+      ],
+      "correctIndex": 1,
+      "explanation": "Part I is about a pilot facing storm, failed compass and radio, and trusting an unseen guide. Part II is about a young seagull whose hunger triggers a dive, leading to instinctive flight and confidence.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which competency inference best connects the two stories thematically?",
+      "options": [
+        "Knowledge alone is enough when danger appears",
+        "Parents and guides should always remove every risk",
+        "Natural instinct matters only for animals, not humans",
+        "Courage grows when a fearful person commits to action despite uncertainty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both protagonists must act under pressure: obeying a guide he cannot explain, or diving for food without testing his wings. Commitment to movement converts fear into trust and achievement in each case.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-4-from-the-diary-of-anne-frank": [
+    {
+      "question": "Which option best explains why Anne calls the diary Kitty a friend?",
+      "options": [
+        "Kitty was a helper who supplied food to the Secret Annexe",
+        "Anne felt misunderstood and could confide private thoughts to the diary without judgement",
+        "Kitty was her older sister who listened patiently in hiding",
+        "The diary replaced schoolwork during the Nazi occupation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitty is the name Anne gives her diary, received at thirteen in 1942. She writes to it as a trusted confidante because people around her, especially adults, do not fully understand her feelings.",
+      "tag": "Board"
+    },
+    {
+      "question": "A reader describes Anne as merely cheerful and untroubled. Which evidence corrects that view?",
+      "options": [
+        "She enjoys reading and dreams of becoming a writer",
+        "She feels closest to her father Otto",
+        "Her diary records loneliness, anger, family tension and fear of discovery alongside hope",
+        "She contrasts her expressiveness with Margot's quieter reserve"
+      ],
+      "correctIndex": 2,
+      "explanation": "Anne's voice is observant and hopeful but also angry and lonely. Adolescent tensions are intensified by silence, confinement and dependence in the Secret Annexe in Amsterdam.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly places Anne's hiding historically?",
+      "options": [
+        "German-born Anne hid with her family in Amsterdam under Nazi occupation of the Netherlands",
+        "Anne hid alone in Germany and wrote a fictional novel",
+        "Otto Frank hid the diary in London during the war",
+        "Helpers in the Annexe were punished because they refused to assist"
+      ],
+      "correctIndex": 0,
+      "explanation": "Anne's family fled Nazi persecution to Amsterdam, then hid in the Secret Annexe relying on trusted helpers. After the war her father Otto published the real diary.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-5-glimpses-of-india": [
+    {
+      "question": "Which matching of section, author and focus is correct?",
+      "options": [
+        "Coorg by Arup Kumar Datta; tea gardens in the Brahmaputra valley",
+        "A Baker from Goa by Lucio Rodrigues; traditional bakers and festive loaves",
+        "Tea from Assam by Lokesh Abrol; Kodava martial traditions",
+        "Coorg by Lucio Rodrigues; Portuguese baking influence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rodrigues writes on Goan bakers, Abrol on Coorg/Kodagu, and Datta on Assam tea. Keeping authors attached to correct sections is a key exam requirement.",
+      "tag": "Board"
+    },
+    {
+      "question": "A student calls Coorg a separate state famous for tea gardens. Which correction applies?",
+      "options": [
+        "Coorg is Kodagu district of Karnataka, known for hills, forests, wildlife and Kodava traditions",
+        "Coorg is in Goa and famous for clay ovens and bakers",
+        "Coorg is an Assam valley where pluckers harvest tea",
+        "Coorg is Karnataka's largest district devoted to bakeries"
+      ],
+      "correctIndex": 0,
+      "explanation": "Coorg or Kodagu is Karnataka's smallest district. Its portrait stresses rolling hills, Western Ghats landscape, festivals and the martial Kodavas, not tea plantations or Goan baking.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which synthesis best captures the chapter's overall purpose?",
+      "options": [
+        "All three sections describe identical village festivals in one region",
+        "Tea, coffee and bread are presented as national foods without regional identity",
+        "Portuguese influence explains both Assam tea gardens and Kodava festivals",
+        "Different occupations and landscapes reveal India's unity through regional diversity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Goa shows a traditional occupation, Coorg a hilly community and landscape, and Assam a plantation economy. Together they present many connected worlds of work, custom and livelihood.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-6-mijbil-the-otter": [
+    {
+      "question": "Which option correctly identifies Mijbil and Maxwell's reason for keeping him?",
+      "options": [
+        "A dog Maxwell received accidentally during a journey to London",
+        "A monkey brought from Iraq that disliked water",
+        "An otter Maxwell deliberately wanted after hearing from a friend in Iraq about friendly otters",
+        "A wild cat Maxwell rescued from his London flat"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gavin Maxwell, a naturalist, wanted an otter after his friend described otters in Iraq. After his dog died, he deliberately arranged for Mijbil to be brought to him by air.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Mijbil's behaviour in the London flat mainly show?",
+      "options": [
+        "Fearfulness and a desire to remain hidden from his owner",
+        "Curiosity, intelligence and playfulness that turn the flat into a playground",
+        "Obedience learned instantly without any disruption at home",
+        "Hostility toward water, taps and household objects"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mijbil explores corners, plays with taps and water, manipulates objects and invents games. He also learns routines and bonds with Maxwell, showing affectionate intelligence rather than mere destructiveness.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which inference about the air journey is best supported?",
+      "options": [
+        "Confining a lively otter in a box led to escape and comic confusion needing help to resolve",
+        "Mijbil travelled calmly because otters enjoy confinement in boxes",
+        "Fellow passengers controlled the airport because the otter guided the plane",
+        "The journey proved Maxwell had made an accidental purchase"
+      ],
+      "correctIndex": 0,
+      "explanation": "Box confinement frustrated Mijbil's energy and he got loose during transit, causing chaos. This sets the humorous clash between a wild animal and orderly human systems that continues in London.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-7-madam-rides-the-bus": [
+    {
+      "question": "Which sequence traces Valli's planning accurately?",
+      "options": [
+        "She boards impulsively, spends her mother's money, then saves afterwards",
+        "She asks her mother for permission, buys toys, and travels next month",
+        "She refuses the fare, hides on the bus, and returns punished",
+        "She watches passengers, learns fare and timing, saves secretly, then rides alone"
+      ],
+      "correctIndex": 3,
+      "explanation": "Eight-year-old Valli gathers information from neighbours, secretly saves coins over months resisting temptations, chooses a quiet moment, and travels to town and back the same day.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does Valli decline a cold drink offered by a fellow passenger?",
+      "options": [
+        "She dislikes all cold drinks and prefers hot tea on buses",
+        "She has already spent all her money on shopping in town",
+        "She is cautious about accepting things from strangers and mindful of hygiene",
+        "She is rude and refuses every offer from adults"
+      ],
+      "correctIndex": 2,
+      "explanation": "Her refusal shows alertness, self-respect and independence, not rudeness. Travelling alone, she keeps her own judgement and does not accept food or drink from a stranger.",
+      "tag": "Board"
+    },
+    {
+      "question": "A student says Valli's trip ends only in excitement and that her mother punishes her. What actually happens?",
+      "options": [
+        "She sees a dead cow on the return journey, grows thoughtful, and gets home before her mother notices",
+        "She stays in town for several days enjoying shopping and shows",
+        "She misses the return bus and is scolded by passengers",
+        "She brings home a cow and her mother discovers the secret savings"
+      ],
+      "correctIndex": 0,
+      "explanation": "The dead cow saddens Valli and deepens her understanding of fragility. She returns the same day undetected, so there is no punishment scene; the lesson is sensitivity and maturity.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-8-the-sermon-at-benares": [
+    {
+      "question": "Which distinction between Bodh Gaya and Benares is correct?",
+      "options": [
+        "Enlightenment occurred at Benares and the first sermon at Bodh Gaya",
+        "Siddhartha was born at Bodh Gaya and taught at Benares",
+        "Enlightenment came at Bodh Gaya; the first sermon was delivered at Benares",
+        "Both enlightenment and sermon happened inside the palace"
+      ],
+      "correctIndex": 2,
+      "explanation": "After seeing ageing, sickness and death, Prince Siddhartha left palace life and attained enlightenment at Bodh Gaya. He then travelled to Benares to share his teaching.",
+      "tag": "Board"
+    },
+    {
+      "question": "What was the purpose of the Buddha's mustard-seed condition for Kisa Gotami?",
+      "options": [
+        "To obtain a rare medicine that could revive her son",
+        "To make her discover through experience that every home has known death",
+        "To delay treatment until she found a death-free house",
+        "To prove that one family can escape mortality with enough wealth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seeds from a house untouched by death proved impossible to find. That search taught Kisa that mortality is universal, moving her from denial to acceptance.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which ending correctly describes Kisa's transformation?",
+      "options": [
+        "The Buddha revives her son and she returns home happily",
+        "She becomes angry and rejects all teaching about suffering",
+        "She instantly forgets grief because sorrow disappears completely",
+        "She accepts impermanence, lays her child to rest, and seeks the Buddha's teaching"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kisa is not granted a revival. Recognising shared suffering softens denial; acceptance brings peace and compassion grows, though grief is transformed rather than instantly erased.",
+      "tag": "Board"
+    }
+  ],
+  "c10-english-9-the-proposal": [
+    {
+      "question": "Which pairing correctly separates the play's two quarrels?",
+      "options": [
+        "Oxen Meadows dispute concerns hunting dogs; dog dispute concerns land ownership",
+        "Oxen Meadows concerns land ownership; dog dispute concerns which hunting dog is superior",
+        "Both quarrels concern Lomov's palpitations and imagined illnesses",
+        "Chubukov disputes the proposal while Lomov and Natalya discuss marriage calmly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Keeping the interruptions distinct earns marks: first, ownership of Oxen Meadows; second, merits and names of the hunting dogs. Land and animal pride repeatedly derail the proposal.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which option best describes Lomov's comic role in the farce?",
+      "options": [
+        "A silent suitor who proposes smoothly without anxiety",
+        "An excitable father who forces the match through scolding",
+        "A nervous landowner with imagined ailments whose hesitation fuels repeated interruptions",
+        "A sharp-tongued daughter who argues about inherited land"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lomov arrives formally to propose to Natalya but suffers palpitations and other complaints. His hypochondria and argumentativeness, combined with Natalya's temper and Chubukov's excitability, create farcical escalation.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Chekhov primarily satirise through the exaggerated disputes?",
+      "options": [
+        "A world where pride, property and status can overwhelm genuine affection and common sense",
+        "The danger of hunting dogs being kept by neighbouring landowners",
+        "Young lovers who communicate too openly about their feelings",
+        "Parents who calmly arrange marriages without any disagreement"
+      ],
+      "correctIndex": 0,
+      "explanation": "The one-act farce mocks greed, stubbornness and pretence. Land and dogs become more urgent than romance until Chubukov pushes the pair into agreement amid chaos.",
+      "tag": "Board"
+    }
+  ],
   "c10-socialscience-1-nationalism-in-india": [
     {
       "question": "Source: A 1919 law allows detention without trial and trial without a jury, and protests in Punjab end with firing on an unarmed Baisakhi gathering at Amritsar on 13 April 1919. Which sequence is correct?",
