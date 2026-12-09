@@ -5509,6 +5509,652 @@
       "tag": "Mixed"
     }
   ],
+  "c9-english-1-the-fun-they-had": [
+    {
+      "question": "A student argues that Margie mainly wants an easier mechanical teacher. Which inference from the ending best corrects this view?",
+      "options": [
+        "She wants harder geography exercises from the machine",
+        "She still wishes other children could share her lessons",
+        "She wants Tommy to repair her teacher at home",
+        "She wants an older level set by the inspector"
+      ],
+      "correctIndex": 1,
+      "explanation": "After the inspector adjusts the level, Margie still longs for classmates. Her problem is loneliness and absence of shared joy, not difficulty alone.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pair correctly matches a character with the role described in the notes?",
+      "options": [
+        "Tommy studies with a human teacher in a neighbourhood school",
+        "The inspector punishes Margie for errors in arithmetic",
+        "Tommy finds an old printed book about schools",
+        "Margie's parents reject mechanical teaching completely"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tommy discovers the printed account of earlier schools. He himself is also taught mechanically, while the inspector adjusts the machine rather than punishing her.",
+      "tag": "Board"
+    },
+    {
+      "question": "In a competency discussion, learners compare efficient instruction with meaningful education. Which statement captures the story's message?",
+      "options": [
+        "Accurate drilling can fully replace companionship and sympathy",
+        "Margie's machine fails because it teaches the wrong subjects",
+        "The inspector turns the teacher into a human mentor",
+        "Technology that ignores loneliness leaves learning emotionally empty"
+      ],
+      "correctIndex": 3,
+      "explanation": "The mechanical teacher improves in calibration but remains solitary and punitive in feeling. The story values companionship and human understanding alongside information.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-10-the-road-not-taken-poem": [
+    {
+      "question": "A student claims the chosen road was clearly grassy and untouched. Which response corrects that reading?",
+      "options": [
+        "Both roads were worn almost equally, despite his first preference",
+        "He returns at sunset to test the other road",
+        "The first road disappears completely from the wood",
+        "He proves the second road was superior for everyone"
+      ],
+      "correctIndex": 0,
+      "explanation": "The middle stanzas qualify his claim: passing feet had worn both almost equally and leaves covered both, exposing self-justification and irony.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does the closing sigh most safely suggest to a careful reader?",
+      "options": [
+        "Certain triumph with no doubt remaining",
+        "A fixed emotion that applies to every reader",
+        "Either contentment, regret, or a mixture of both",
+        "Literal exhaustion after walking all day"
+      ],
+      "correctIndex": 2,
+      "explanation": "The ending is deliberately ambiguous. The sigh may signal pride, regret or bittersweet reflection on an irreversible choice.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which device best explains how a forest walk becomes a reflection on life decisions?",
+      "options": [
+        "Hyperbole about reindeer travel in winter",
+        "Auditory imagery of rain on roof tiles",
+        "Personification of darkness as weeping weather",
+        "Metaphor and symbolism of roads for alternative courses in life"
+      ],
+      "correctIndex": 3,
+      "explanation": "The literal fork symbolises choices that one person cannot both live. This universalises a simple journey into reflection on consequence and memory.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-11-wind-poem": [
+    {
+      "question": "A student says the poet finally praises wind because it destroys weak books and homes. What is the better explanation?",
+      "options": [
+        "Wind becomes a friend to people who strengthen houses, doors, body and mind",
+        "Wind promises never to blow near human homes again",
+        "Weakness itself is praised as the highest virtue",
+        "The household damage proves that preparation is unnecessary"
+      ],
+      "correctIndex": 0,
+      "explanation": "The turn is from complaint to preparation. Strong people can treat the same force as a friend and source of energy.",
+      "tag": "Board"
+    },
+    {
+      "question": "In the fire image, what contrast does the poet intend learners to identify?",
+      "options": [
+        "Weak fires die in wind, while strong fires flourish in it",
+        "All fires behave identically under every condition",
+        "Domestic fires symbolise seasons in the northern forest",
+        "Strong houses require weaker fires for safety"
+      ],
+      "correctIndex": 1,
+      "explanation": "The same wind extinguishes a feeble fire but energises a strong one, paralleling fragile and resilient people under hardship.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which attribution is correct for the English version studied in Class 9?",
+      "options": [
+        "Poet Coates Kinney, translated by William Wordsworth",
+        "Poet Phoebe Cary, translated by James Kirkup",
+        "Poet Gieve Patel, translated by Robert Frost",
+        "Poet Subramania Bharati, translated by A. K. Ramanujan"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bharati wrote the Tamil poem; A. K. Ramanujan translated it into English for the textbook.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-12-rain-on-the-roof-poem": [
+    {
+      "question": "A student treats the poem as a complaint about bad weather. Which chain best represents its structure?",
+      "options": [
+        "Roof sound echoes in the heart, awakens memories, and ends with maternal watching",
+        "Dark clouds frighten the speaker into leaving the cottage",
+        "Rain destroys the roof and interrupts childhood sleep",
+        "The speaker counts drops until the storm finally stops"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sheltered listening turns sound inward. Dreamy recollections gather until the mother's loving gaze becomes the emotional centre.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which device matches the poem's picture of memories joining into a pattern?",
+      "options": [
+        "Hyperbole about a thousand storms",
+        "Metaphor of memories as threads woven by rain music",
+        "Symbolism of a woodpecker boring dry timber",
+        "Irony of a claimed favourite road"
+      ],
+      "correctIndex": 1,
+      "explanation": "Memory is figured as weaving, showing scattered fancies forming a coherent past under the influence of the rain's rhythm.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does the speaker feel bliss despite darkness and humid clouds outside?",
+      "options": [
+        "He dislikes his cottage and welcomes being disturbed",
+        "He believes rain always signals danger to travellers",
+        "He is waiting anxiously for childhood to return literally",
+        "Sheltered in bed, he finds the soft overhead tapping comforting and memory-rich"
+      ],
+      "correctIndex": 3,
+      "explanation": "The poem presents listening as soothing rather than gloomy. Auditory imagery creates safety, intimacy and a bridge to remembered tenderness.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-13-the-lake-isle-of-innisfree-poem": [
+    {
+      "question": "A presentation says the speaker reaches Innisfree and settles there by the final stanza. Which correction is required?",
+      "options": [
+        "He stands on the city roadway while hearing the lake inwardly",
+        "He finds the island crowded with city traffic at noon",
+        "He abandons the cabin plan for a larger house",
+        "He hears bees only after completing the journey"
+      ],
+      "correctIndex": 0,
+      "explanation": "The resolve and island life are imagined. His body remains on the roadway, while his soul hears the lake as inner refuge.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which detail correctly matches the speaker's plan for simple living?",
+      "options": [
+        "A grand villa, orchard and many servants",
+        "A clay cabin, nine bean rows and one beehive",
+        "A city apartment, motorcar and busy shop",
+        "A boat, fishing nets and a crowd of companions"
+      ],
+      "correctIndex": 1,
+      "explanation": "The modest cabin, beans and hive symbolise self-sufficient solitude near still water, chosen against urban restlessness.",
+      "tag": "Board"
+    },
+    {
+      "question": "How is peace presented across the imagined day at Innisfree?",
+      "options": [
+        "It appears only for a single quiet minute",
+        "It is replaced by noise at every hour",
+        "It belongs exclusively to midnight darkness",
+        "It descends gently through morning, noon, evening and midnight imagery"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sensory details cover the whole day, making peace continuous. It is personified as slowly descending like falling water.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-14-a-legend-of-the-northland-poem": [
+    {
+      "question": "Why is the woman cursed in the legend?",
+      "options": [
+        "She repeatedly shrinks cakes and refuses even a scrap to a fasting saint",
+        "She has no cakes left in her cottage store",
+        "She bakes bread for travellers on sledges",
+        "She asks Saint Peter for money after helping him"
+      ],
+      "correctIndex": 0,
+      "explanation": "Despite having plenty, she withholds successively smaller pieces. Poverty is not her excuse; deliberate greed draws the curse.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which punishment most fittingly reverses the woman's hoarding of ready food?",
+      "options": [
+        "She gains a warm house and endless cakes",
+        "She becomes a woodpecker boring dry wood for scanty food",
+        "She is rewarded with a bakery in the Northland",
+        "She travels comfortably by reindeer sledge forever"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ready food and warmth give way to forest labour for meagre nourishment, a symbolic reversal explaining the woodpecker's life.",
+      "tag": "Board"
+    },
+    {
+      "question": "A student says Saint Peter demanded a feast. Which small request and outcome are accurate?",
+      "options": [
+        "He demanded gold, and she gave him a banquet",
+        "He sought shelter for a month, and she refused him",
+        "He asked for a sledge, and she lent one willingly",
+        "He asked for one cake, received none, and pronounced the curse"
+      ],
+      "correctIndex": 3,
+      "explanation": "The modest request highlights her greed. The chain is hunger, request, shrinking cakes, refusal, curse and transformation.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-15-no-men-are-foreign-poem": [
+    {
+      "question": "A student argues that different uniforms make people essentially alien. Which image answers this claim?",
+      "options": [
+        "Beneath every uniform beats the same kind of human heart",
+        "Foreign languages prove that senses differ by nation",
+        "Seasonal weather changes the structure of every body",
+        "National costume creates a separate species of person"
+      ],
+      "correctIndex": 0,
+      "explanation": "Uniform is a surface metaphor. Body, senses, experiences and vulnerability remain human beneath dress, custom or military role.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which list best supports the speaker's proof of common humanity?",
+      "options": [
+        "Flags, borders, armies and national anthems only",
+        "Same earth and air; work, love, eating, sleeping and dreaming",
+        "Different costumes understood as different human natures",
+        "Unfamiliar speech treated as evidence of alienness"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parallel experiences show likeness. Culture differs superficially, while bodily life and emotional experience are broadly shared.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does the argument against foreignness end in condemnation of war?",
+      "options": [
+        "War is exciting because distant peoples look different",
+        "Armies merely protect uniforms from seasonal weather",
+        "Language barriers make peace impossible in principle",
+        "The supposed enemy is a fellow human, so killing defiles shared earth"
+      ],
+      "correctIndex": 3,
+      "explanation": "If the victim shares our heart, senses and suffering, war becomes violence against oneself and against the common earth.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-16-on-killing-a-tree-poem": [
+    {
+      "question": "A student concludes that chopping the trunk has killed the tree because it is visibly wounded. Which correction follows the poem?",
+      "options": [
+        "Wounding is not death because roots survive and growth rises again",
+        "Sun and air always nourish a fallen trunk back to life",
+        "The cavity in soil proves that roots never gripped earth",
+        "Regrowth means the tree was never alive before chopping"
+      ],
+      "correctIndex": 0,
+      "explanation": "Visible injury leaves hidden strength intact. Roots drawing nourishment allow new growth from the cut place.",
+      "tag": "Board"
+    },
+    {
+      "question": "What condition does the speaker give for finally killing the tree?",
+      "options": [
+        "Cutting more branches during winter",
+        "Uprooting the root completely and exposing it to sun and air",
+        "Removing leaves so the trunk receives more light",
+        "Leaving the stump undisturbed in wet soil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only separation from earth's nourishment and anchorage, through uprooting and exposure, completes the killing.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which poetic effect is created by showing the tree resisting, gripping and rising after attack?",
+      "options": [
+        "It reduces the tree to passive timber for furniture",
+        "It turns the poem into a list of seasons",
+        "It proves that surface damage measures total strength",
+        "Personification presents the tree as resilient life with hidden power"
+      ],
+      "correctIndex": 3,
+      "explanation": "Active verbs make the tree an opponent. The root-trunk contrast symbolises resilience concealed beneath visible wounds.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-17-a-slumber-did-my-spirit-seal-poem": [
+    {
+      "question": "A student reads the opening sleep as the beloved resting peacefully. Which interpretation is supported by the poem?",
+      "options": [
+        "Sleep metaphorises the speaker's false security that she was beyond death",
+        "She is consciously enjoying nature after death",
+        "The speaker literally falls asleep beside her",
+        "The beloved's name reveals she is safely alive"
+      ],
+      "correctIndex": 0,
+      "explanation": "The sealed spirit belongs to the speaker. He wrongly believed the beloved exempt from years and ordinary vulnerability.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which closing description best captures the paradox of her state after death?",
+      "options": [
+        "She moves consciously with human purposes through the city",
+        "She has no human motion or sensation yet is poetically carried with rocks and trees",
+        "She hears and sees exactly as before, but more clearly",
+        "She returns to childhood sleep untouched by time"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bodily perception is gone, but imagery places her among enduring natural things. This is poetic belonging, not conscious resurrection.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which contextual detail about the poem is correct?",
+      "options": [
+        "It is a long narrative naming Lucy in every stanza",
+        "It celebrates a wedding rather than mourning a death",
+        "It is written by Robert Frost in four five-line stanzas",
+        "It is Wordsworth's eight-line lyric in two stanzas, and Lucy is not named within it"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Lucy association comes from Wordsworth's wider sequence, but the beloved remains unnamed in these eight lines.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-2-the-sound-of-music": [
+    {
+      "question": "A trainee musician loses hearing gradually in childhood. Drawing on Evelyn Glennie's experience, which approach would the chapter support?",
+      "options": [
+        "Sense rhythm through vibration and train intensely for percussion",
+        "Assume that a musical career must end immediately",
+        "Shift from percussion to mastery of the shehnai",
+        "Wait for hearing to be medically cured before practising"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evelyn is not cured; she perceives vibration through body, floor and instruments and develops percussion through concentration and training.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which detail belongs specifically to Bismillah Khan's formation rather than to Evelyn's career?",
+      "options": [
+        "Feeling vibrations through the floor while performing",
+        "Training in Varanasi under his uncle Ali Bakhsh",
+        "Progressive hearing loss completed by about sixteen",
+        "Choosing percussion because rhythm can be physically felt"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ali Bakhsh guides the young Khan in Varanasi. Evelyn's distinctive route involves childhood hearing loss and vibration-based percussion.",
+      "tag": "Board"
+    },
+    {
+      "question": "A quiz mixes the two biographies in one summary. Which correction would restore accuracy?",
+      "options": [
+        "Both musicians are Scottish masters of the shehnai",
+        "Bismillah Khan overcomes deafness to play tubular bells",
+        "Evelyn plays shehnai while Khan becomes a percussionist",
+        "The chapter keeps Glennie's percussion separate from Khan's shehnai art"
+      ],
+      "correctIndex": 3,
+      "explanation": "The chapter juxtaposes, but does not merge, two journeys: a Scottish percussionist relying on vibration and an Indian hereditary master of the shehnai.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-3-the-little-girl": [
+    {
+      "question": "A reader calls Kezia's father wholly cruel because he punishes her. Which later event requires this judgement to be revised?",
+      "options": [
+        "He enters without knocking after the nightmare",
+        "He prevents her from visiting the Macdonalds",
+        "He speaks to her in a loud, booming voice",
+        "He protects his study papers from damage"
+      ],
+      "correctIndex": 0,
+      "explanation": "After the nightmare he comforts her and takes her close, revealing tenderness beneath stern discipline. His punishment is real, but it is not his whole character.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does Kezia cut pages from her father's speech in the first place?",
+      "options": [
+        "To make a kite for the neighbouring children",
+        "To obtain a pin for her broken doll's face",
+        "To hide a note from her grandmother",
+        "To create paper boats in the study"
+      ],
+      "correctIndex": 1,
+      "explanation": "She wants a pin to support the sagging face of a treasured cracked doll and does not grasp the speech's importance.",
+      "tag": "Board"
+    },
+    {
+      "question": "In an empathy exercise, students explain Kezia's fear from her child-sized perspective. Which observation is most accurate?",
+      "options": [
+        "She understands adult responsibility and never misreads anger",
+        "Her father is a member of the neighbouring Macdonald family",
+        "His size, voice, large hands and study seem gigantic and forbidding to her",
+        "She fears him only because he refuses to buy dolls"
+      ],
+      "correctIndex": 2,
+      "explanation": "The story is filtered through a small child's viewpoint, so adult presence appears enormous. The neighbouring Macdonalds are a different family.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-4-a-truly-beautiful-mind": [
+    {
+      "question": "A school poster calls Einstein a failed student who built the atomic bomb. Which pair of corrections follows the chapter?",
+      "options": [
+        "He excelled in rote obedience and built the bomb alone",
+        "He disliked rote methods but excelled in mathematics and physics; he did not personally build the bomb",
+        "He failed mathematics and worked only in a university laboratory",
+        "He rejected physics until he became famous in America"
+      ],
+      "correctIndex": 1,
+      "explanation": "Einstein resisted rigid schooling while showing strength in mathematics and physics. His equation later became associated with nuclear energy, but he did not personally construct the bomb.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is Einstein's period in the Bern patent office important to understanding his breakthroughs?",
+      "options": [
+        "Its prestige immediately made him a university professor",
+        "He stopped research while working there as a clerk",
+        "His landmark papers came after he developed ideas alongside that ordinary job",
+        "He used office machines to build laboratory apparatus"
+      ],
+      "correctIndex": 2,
+      "explanation": "While earning a living as a patent clerk, Einstein pursued theoretical physics independently, leading to the exceptional papers of 1905.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which set of facts about Einstein is correctly matched?",
+      "options": [
+        "Born in Princeton in 1956; equation about sound waves",
+        "Born in Bern in 1879; famous for mountaineering",
+        "Died before writing the papers of 1905",
+        "Born in Ulm in 1879, died in 1956, and associated with E=mc2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Einstein was born in Ulm, Germany, in 1879, published landmark work in 1905, settled later at Princeton, and died in 1956.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-5-the-snake-and-the-mirror": [
+    {
+      "question": "A student says the doctor heroically kills the snake to escape. Which account matches the story's resolution?",
+      "options": [
+        "The snake becomes absorbed in its reflection, loosens its hold, and he flees",
+        "He strikes the snake with the mirror during the struggle",
+        "His friend enters and fights the snake for him",
+        "The snake bites his arm and then releases him"
+      ],
+      "correctIndex": 0,
+      "explanation": "The doctor waits motionless and does not fight or kill the snake. Its attraction to the reflection creates the chance to escape, and it never bites him.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which contrast best explains the humour created by the mirror incident?",
+      "options": [
+        "A wealthy doctor calmly defeats a harmless pet",
+        "A vain dreamer of riches freezes in terror before danger",
+        "A cautious doctor uses the mirror as a trained weapon",
+        "A snake rewards self-admiration by granting good luck"
+      ],
+      "correctIndex": 1,
+      "explanation": "His mirror daydreams of wealth and marriage collapse into helpless panic when the snake coils around his arm, producing comic self-exposure.",
+      "tag": "Board"
+    },
+    {
+      "question": "In a theme discussion, which statement about the mirror is most complete?",
+      "options": [
+        "It only serves as ordinary furniture in the rented room",
+        "It proves the doctor is a skilled snake-charmer",
+        "It causes the snake to bite him immediately",
+        "It first feeds vanity and later distracts the snake, aiding his escape"
+      ],
+      "correctIndex": 3,
+      "explanation": "The mirror has a double function: it encourages the doctor's pride, then draws the snake's attention and accidentally enables his flight.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-6-my-childhood": [
+    {
+      "question": "A learner attributes Kalam's seashore lesson on flight to his father. Which correction is accurate?",
+      "options": [
+        "His science teacher Sivasubramania Iyer used gliding birds to explain flight",
+        "Ahmed Jalaluddin taught him aeronautics at the station",
+        "Jainulabdeen explained flight while selling newspapers",
+        "Kalam learned the lesson alone from a railway timetable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Iyer takes the boys to the seashore and links bird flight with scientific explanation, awakening Kalam's curiosity.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which combination correctly identifies Kalam's family and place?",
+      "options": [
+        "Mother Sivaprakashan, father Iyer, home in Varanasi",
+        "Father Jainulabdeen, mother Ashiamma, ancestral home on Mosque Street",
+        "Father Ahmed Jalaluddin, mother a priest's wife, home in Madurai",
+        "Parents are unnamed teachers at Rameswaram station"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kalam grows up in Rameswaram with father Jainulabdeen and mother Ashiamma in the ancestral house on Mosque Street.",
+      "tag": "Board"
+    },
+    {
+      "question": "During the Second World War, Kalam helps sell newspapers at the station. How does the extract frame this work?",
+      "options": [
+        "As disgraceful labour unrelated to family duty",
+        "As proof that formal schooling had ended",
+        "As the cause of discrimination against his family",
+        "As early responsibility and support for his brother and family"
+      ],
+      "correctIndex": 3,
+      "explanation": "Newspaper-selling reflects wartime need and a child's responsibility. It is presented with dignity, alongside interfaith friendship and mentorship.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-7-reach-for-the-top": [
+    {
+      "question": "A comparison chart accidentally swaps the two sportspersons. Which pairing is correct?",
+      "options": [
+        "Maria Sharapova climbs Everest twice from Haryana",
+        "Santosh Yadav wins Wimbledon after moving from Siberia",
+        "Santosh Yadav is the mountaineer; Sharapova is the tennis player",
+        "Both women reach the top through Himalayan training"
+      ],
+      "correctIndex": 2,
+      "explanation": "Santosh belongs to Everest and Haryana, while Sharapova belongs to Siberia, Florida and Wimbledon tennis. Mixing these details is a common trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which detail about Sharapova's early move is accurate?",
+      "options": [
+        "She moves to Florida at seven with her father while her mother is separated for a period",
+        "She moves alone to Haryana at twenty for mountaineering",
+        "She wins Wimbledon before leaving Siberia as a child",
+        "Her mother accompanies her, but her father remains in Russia"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sharapova trains in Florida from age seven with her father; visa difficulties separate her mother from them temporarily.",
+      "tag": "Board"
+    },
+    {
+      "question": "What shared lesson do examiners expect from the two profiles?",
+      "options": [
+        "Victory depends mainly on natural luck and early fame",
+        "Injury and danger end sporting ambition permanently",
+        "Family support is irrelevant to elite performance",
+        "Discipline, sacrifice and resilience carry talent upward"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both women endure preparation and setbacks: Santosh through mountain training and danger, Sharapova through separation, competition and injury rehabilitation.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-8-kathmandu": [
+    {
+      "question": "A travel presentation reverses the two sacred sites. Which correction should be made?",
+      "options": [
+        "Baudhnath is the crowded Shiva temple; Pashupatinath is the Buddhist stupa",
+        "Pashupatinath is Hindu and noisy; Baudhnath is Buddhist and quiet",
+        "Both sites are Hindu temples dedicated to Shiva",
+        "Both sites are Buddhist stupas with prayer wheels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pashupatinath is the Hindu Shiva temple with intense ritual activity. Baudhnath is the Buddhist stupa marked by quiet movement and prayer wheels.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which feature is associated with Seth's evening visit to Pashupatinath?",
+      "options": [
+        "A calm circle around a vast mound at dawn",
+        "Complete silence with no offerings or visitors",
+        "Ritual crowds, bells and offerings near the Bagmati river",
+        "Street vendors alone, with no religious activity visible"
+      ],
+      "correctIndex": 2,
+      "explanation": "The evening temple scene includes devotees, priests, bells, chants and offerings, while the Bagmati receives flowers from worshippers.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is the travelogue more than a monument guide?",
+      "options": [
+        "It lists only opening hours for temples and markets",
+        "It treats Seth's journey as a formal adventure plot",
+        "It ignores residents and describes an empty capital",
+        "It places shrines amid traffic, vendors, poverty and daily labour"
+      ],
+      "correctIndex": 3,
+      "explanation": "Seth presents Kathmandu as a lived city where worship, tourism, commerce, poverty and residence share the same streets.",
+      "tag": "Board"
+    }
+  ],
+  "c9-english-9-if-i-were-you": [
+    {
+      "question": "A student says Gerrard overpowers the intruder in a physical struggle. Which resolution is correct?",
+      "options": [
+        "Gerrard locks the distracted intruder in the prop cupboard and calls police",
+        "Gerrard wrestles away the gun and ties up the man",
+        "The intruder voluntarily leaves after taking money",
+        "Police arrive during the first exchange and rescue Gerrard"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gerrard wins through invention and disguise, not force. He traps the intruder in the cupboard before telephoning the police.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does the intruder want from Gerrard at the start of the play?",
+      "options": [
+        "A signed copy of a new play",
+        "Gerrard's identity, house and safe future to escape police",
+        "Only cash kept in the cottage study",
+        "Directions to the nearest railway station"
+      ],
+      "correctIndex": 1,
+      "explanation": "The criminal seeks a new identity and comfortable refuge. Money alone is not his central motive.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which competency is central to Gerrard's success under threat?",
+      "options": [
+        "Superior physical strength over an armed man",
+        "Knowledge of police procedure during a chase",
+        "Memorising the intruder's criminal record",
+        "Calm improvisation, character-reading and theatrical invention"
+      ],
+      "correctIndex": 3,
+      "explanation": "As a playwright, Gerrard invents a false life, reads greed and vanity, and uses props to reverse the power balance.",
+      "tag": "Board"
+    }
+  ],
   "c9-socialscience-1-the-french-revolution": [
     {
       "question": "Case: A Parisian artisan in 1789 pays the taille and church tithe, spends most wages on bread after a poor harvest, but cannot vote in the Estates-General when each Estate votes separately. What best explains his resentment?",

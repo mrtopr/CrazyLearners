@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (216 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (233 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -8,8 +8,8 @@ export const TRACK_CONFIG = [
     slug: 'class-9',
     title: 'Class 9 Foundation',
     shortTitle: 'Class 9',
-    description: 'Complete NCERT Class 9 Science, Mathematics and Social Science detailed readable notes, key formulas, solved examples, and 5-minute rapid revision sheets.',
-    subjects: ['science', 'mathematics', 'socialscience'],
+    description: 'Complete NCERT Class 9 Science, Mathematics, Social Science and English (Beehive prose + poetry) detailed readable notes, key formulas, solved examples, and 5-minute rapid revision sheets.',
+    subjects: ['science', 'mathematics', 'socialscience', 'english'],
   },
   {
     slug: 'class-10',
@@ -167,6 +167,33 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-9-socialscience', 9, 'socialscience', 18, 'People as Resource', 'jess4', 2, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-9-socialscience', 9, 'socialscience', 19, 'Poverty as a Challenge', 'jess4', 3, 'High', ['CBSE', 'Foundation']),
       chEntry('class-9-socialscience', 9, 'socialscience', 20, 'Food Security in India', 'jess4', 4, 'High', ['CBSE', 'Foundation']),
+    ],
+  },
+
+  {
+    bundleKey: 'class-9-english',
+    classGrade: 9,
+    subjectSlug: 'english',
+    chapters: [
+      // Beehive prose units (iebe1 PDFs align unit-wise; CBSE Item Bank links iebe102 to The Sound of Music)
+      chEntry('class-9-english', 9, 'english', 1, 'The Fun They Had', 'iebe1', 1, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 2, 'The Sound of Music', 'iebe1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 3, 'The Little Girl', 'iebe1', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 4, 'A Truly Beautiful Mind', 'iebe1', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 5, 'The Snake and the Mirror', 'iebe1', 5, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 6, 'My Childhood', 'iebe1', 6, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 7, 'Reach for the Top', 'iebe1', 7, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 8, 'Kathmandu', 'iebe1', 8, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 9, 'If I Were You', 'iebe1', 9, 'Medium', ['CBSE', 'Foundation']),
+      // Beehive poems (rationalised list), paired to prose-unit PDFs
+      chEntry('class-9-english', 9, 'english', 10, 'The Road Not Taken (Poem)', 'iebe1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 11, 'Wind (Poem)', 'iebe1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 12, 'Rain on the Roof (Poem)', 'iebe1', 3, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 13, 'The Lake Isle of Innisfree (Poem)', 'iebe1', 4, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 14, 'A Legend of the Northland (Poem)', 'iebe1', 5, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 15, 'No Men Are Foreign (Poem)', 'iebe1', 6, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 16, 'On Killing a Tree (Poem)', 'iebe1', 7, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-english', 9, 'english', 17, 'A Slumber Did My Spirit Seal (Poem)', 'iebe1', 8, 'Medium', ['CBSE', 'Foundation']),
     ],
   },
 
