@@ -399,6 +399,7 @@ const SYLLABUS_SUBJECT_LABEL: Record<string, SyllabusChapter['subject']> = {
   Maths: 'Maths',
   Biology: 'Biology',
   Science: 'Science',
+  'Social Science': 'Social Science',
 };
 
 const SYLLABUS_EST_HOURS: Record<SyllabusChapter['weightage'], number> = {

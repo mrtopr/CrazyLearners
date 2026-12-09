@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (177 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (197 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -8,8 +8,8 @@ export const TRACK_CONFIG = [
     slug: 'class-9',
     title: 'Class 9 Foundation',
     shortTitle: 'Class 9',
-    description: 'Complete NCERT Class 9 Science and Mathematics detailed readable notes, key formulas, solved examples, and 5-minute rapid revision sheets.',
-    subjects: ['science', 'mathematics'],
+    description: 'Complete NCERT Class 9 Science, Mathematics and Social Science detailed readable notes, key formulas, solved examples, and 5-minute rapid revision sheets.',
+    subjects: ['science', 'mathematics', 'socialscience'],
   },
   {
     slug: 'class-10',
@@ -135,6 +135,37 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-9-mathematics', 9, 'mathematics', 10, 'Herons Formula', null, null, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-9-mathematics', 9, 'mathematics', 11, 'Surface Areas and Volumes', null, null, 'High', ['CBSE', 'Foundation']),
       chEntry('class-9-mathematics', 9, 'mathematics', 12, 'Statistics', null, null, 'Medium', ['CBSE', 'Foundation']),
+    ],
+  },
+  {
+    bundleKey: 'class-9-socialscience',
+    classGrade: 9,
+    subjectSlug: 'socialscience',
+    chapters: [
+      // History — India and the Contemporary World I (jess1)
+      chEntry('class-9-socialscience', 9, 'socialscience', 1, 'The French Revolution', 'jess1', 1, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 2, 'Socialism in Europe and the Russian Revolution', 'jess1', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 3, 'Nazism and the Rise of Hitler', 'jess1', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 4, 'Forest Society and Colonialism', 'jess1', 4, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 5, 'Pastoralists in the Modern World', 'jess1', 5, 'Foundation', ['CBSE', 'Foundation']),
+      // Geography — Contemporary India I (jess2)
+      chEntry('class-9-socialscience', 9, 'socialscience', 6, 'India Size and Location', 'jess2', 1, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 7, 'Physical Features of India', 'jess2', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 8, 'Drainage', 'jess2', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 9, 'Climate', 'jess2', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 10, 'Natural Vegetation and Wildlife', 'jess2', 5, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 11, 'Population', 'jess2', 6, 'Medium', ['CBSE', 'Foundation']),
+      // Civics — Democratic Politics I (jess3)
+      chEntry('class-9-socialscience', 9, 'socialscience', 12, 'What is Democracy Why Democracy', 'jess3', 1, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 13, 'Constitutional Design', 'jess3', 2, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 14, 'Electoral Politics', 'jess3', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 15, 'Working of Institutions', 'jess3', 4, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 16, 'Democratic Rights', 'jess3', 5, 'Medium', ['CBSE', 'Foundation']),
+      // Economics — Economics I (jess4)
+      chEntry('class-9-socialscience', 9, 'socialscience', 17, 'The Story of Village Palampur', 'jess4', 1, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 18, 'People as Resource', 'jess4', 2, 'Medium', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 19, 'Poverty as a Challenge', 'jess4', 3, 'High', ['CBSE', 'Foundation']),
+      chEntry('class-9-socialscience', 9, 'socialscience', 20, 'Food Security in India', 'jess4', 4, 'High', ['CBSE', 'Foundation']),
     ],
   },
 

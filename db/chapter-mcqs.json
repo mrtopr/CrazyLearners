@@ -4786,5 +4786,765 @@
       "explanation": "TIR requires travel from optically denser ($n_1$) to rarer ($n_2$), with $\\sin\\theta_c=\\frac{n_2}{n_1}$. The incident angle must exceed $\\theta_c$ for TIR to occur.",
       "tag": "Mixed"
     }
+  ],
+  "c9-socialscience-1-the-french-revolution": [
+    {
+      "question": "Case: A Parisian artisan in 1789 pays the taille and church tithe, spends most wages on bread after a poor harvest, but cannot vote in the Estates-General when each Estate votes separately. What best explains his resentment?",
+      "options": [
+        "The clergy alone paid direct taxes and held all offices",
+        "Privileged orders were largely exempt from direct taxes while the Third Estate paid taxes and had little political power",
+        "The National Assembly had already given women the vote",
+        "Factories owned by the bourgeoisie had abolished feudal dues"
+      ],
+      "correctIndex": 1,
+      "explanation": "First Estate clergy and Second Estate nobility were privileged and largely exempt from direct taxes. The Third Estate, including artisans, paid taille, tithes and feudal dues despite being the vast majority with little political power, and bread prices rose sharply in 1789.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: A pamphlet argues rulers who violate natural rights to life, liberty and property without consent may be resisted, while another stresses separating legislative, executive and judicial powers. Which thinkers are being described?",
+      "options": [
+        "Locke and Montesquieu",
+        "Olympe de Gouges and Marie Antoinette",
+        "Robespierre and Napoleon",
+        "Louis XVI and the clergy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Locke argued for natural rights and government by consent. Montesquieu stressed separation of powers to protect liberty. Rousseau argued sovereignty comes from the general will, while Voltaire defended freedom of expression.",
+      "tag": "Board"
+    },
+    {
+      "question": "Sequence question: Which order of events is correct?",
+      "options": [
+        "14 July 1789 Bastille; 20 June 1789 Tennis Court Oath; 17 June 1789 National Assembly",
+        "1791 Constitution; 1789 Estates-General; 1799 Napoleon seizes power",
+        "Louis XVI executed January 1793; monarchy abolished September 1792; Estates-General May 1789",
+        "Estates-General May 1789; National Assembly 17 June 1789; Tennis Court Oath 20 June 1789; Bastille 14 July 1789"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Estates-General met in May 1789 at Versailles. The Third Estate declared itself the National Assembly on 17 June, swore the Tennis Court Oath on 20 June, and the Bastille was stormed on 14 July 1789.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-10-natural-vegetation-and-wildlife": [
+    {
+      "question": "Identify from clues: Rainfall 250 cm, trees over 50 metres with ebony, mahogany and rosewood in Western Ghats, leaves shed at different times so forest looks green all year.",
+      "options": [
+        "Thorn forest below 75 cm with acacia and cactus",
+        "Dry deciduous forest 50-100 cm in Rajasthan",
+        "Mangrove forest of Sundarbans saline deltas",
+        "Tropical evergreen forest above 200 cm rainfall"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rainfall above 200 cm, Western Ghats or northeast or Andaman location, tall multi-species canopy and species like ebony, mahogany and rosewood indicate tropical evergreen forest. Different species shed leaves at different times, not never.",
+      "tag": "Board"
+    },
+    {
+      "question": "Match vegetation type correctly:",
+      "options": [
+        "Thorn forest - Sundari tree of Sundarbans",
+        "Evergreen - below 75 cm acacia cactus khair",
+        "Montane above 3,600 metres - oak and chestnut only",
+        "Moist deciduous 100-200 cm - teak and sal widespread in India"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moist deciduous forests with 100 to 200 cm rain include teak, sal, shisham and sandalwood and are Indias most widespread. Thorn forests below about 75 cm have acacia and khair, Sundari is mangrove, and above 3,600 metres montane vegetation is alpine grasses and tundra-like shrubs.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which habitat-species pairing is correct from the notes?",
+      "options": [
+        "One-horned rhinoceros in Kaziranga floodplain grasslands of Assam; Asiatic lion only naturally in Gir forests of Gujarat",
+        "Asiatic lion naturally only in African savanna, rhino in Gir",
+        "Snow leopard in Little Rann salt marsh with wild ass",
+        "Bengal tiger only in Thar desert dunes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kaziranga in Assam is famous for one-horned rhinoceros, Gir in Gujarat is the only natural home of Asiatic lions, wild ass inhabits Little Rann of Kutch, and snow leopard patrols high Himalayan cold desert. Project Tiger began in 1973.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-11-population": [
+    {
+      "question": "Graph reading: Growth stagnant 1901-21, steady to 1951, rapid to 1981, then percentage growth declines after 1981 while numbers still rise. Best explanation?",
+      "options": [
+        "High births and deaths cancelled to 1921; mortality fell first widening gap, then fertility fell after 1981 on a large base",
+        "Migration alone caused all phases",
+        "Birth rates fell in 1901 and rose after 1981",
+        "Census 2011 density fell to 17 in Bihar"
+      ],
+      "correctIndex": 0,
+      "explanation": "1901-21 high birth and death rates nearly cancelled, with 1921 the year of great divide. After 1921 mortality fell with sanitation and medicine while births stayed high, rapid growth 1951-81 followed, then fertility decline after 1981 lowered percentage growth though absolute numbers rose.",
+      "tag": "Board"
+    },
+    {
+      "question": "Trap: Which statement about Census 2011 is correct?",
+      "options": [
+        "Bihar has the largest total population and Uttar Pradesh highest density",
+        "Uttar Pradesh is first in total population; Bihar is first in density among major states at about 1,106 per square kilometre, Arunachal lowest about 17",
+        "Sex ratio 943 means males per 1,000 females",
+        "Kerala sex ratio is lowest below 900"
+      ],
+      "correctIndex": 1,
+      "explanation": "Uttar Pradesh has largest population followed by Maharashtra and Bihar. Bihar has highest state density about 1,106 in 2011 and Arunachal lowest about 17. Sex ratio is females per 1,000 males, 943 overall and 919 for ages 0-6, with Kerala highest above 1,000.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A worker leaves drought-prone smallholding with debt for city construction work and sends money home. Classify factors and stream.",
+      "options": [
+        "Pull factors only; urban to rural permanent migration",
+        "Push factors of unemployment, drought and debt attracting him as pull; rural to urban migration with remittances",
+        "Natural increase due to mortality decline",
+        "Emigration because literacy is 74 percent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Push factors include unemployment, small landholdings, drought, debt and lack of infrastructure. Pull factors include jobs and higher wages. Rural to urban migration with remittances supports origin households while destination gains workers but faces service pressure.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-12-what-is-democracy-why-democracy": [
+    {
+      "question": "Election without choice: A country holds votes but only candidates approved by the ruling army chief may stand. Is this democracy?",
+      "options": [
+        "Yes, because voting takes place regularly",
+        "No, because citizens cannot freely choose between real alternatives, so elections do not make rulers accountable",
+        "Yes, if one person one vote is printed on ballots",
+        "No, because dictatorship always grows fastest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Democracy requires free and fair elections, equal value of votes, fundamental rights and accountability. Approved-only candidates deny meaningful choice, as in Pakistan under Musharraf after 1999 or one-party China, where voting alone does not make a system democratic.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which are essential formal features of democracy?",
+      "options": [
+        "Elected rulers making major decisions, one person one vote of equal value, rights and accountability through regular elections",
+        "Guaranteed fastest economic growth and no corruption ever",
+        "Hereditary rulers, nomination by a small group and no rights to question government",
+        "Every citizen personally taking every decision daily in large countries"
+      ],
+      "correctIndex": 0,
+      "explanation": "In large modern countries citizens elect representatives who make major decisions and can be rejected at regular elections. One person one vote of equal value, fundamental rights, free and fair elections and accountability are essential; democracy does not guarantee rapid growth or perfection.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is democracy preferred even though decisions may be slow?",
+      "options": [
+        "Because non-democratic rulers never make mistakes",
+        "Because democracy always produces low inequality automatically",
+        "Because speed is the only criterion for judging government",
+        "Because debate exposes mistakes, leaders can be questioned and corrected peacefully, and democracy rests on dignity and equal citizenship"
+      ],
+      "correctIndex": 3,
+      "explanation": "Discussion may take time but improves decisions and builds consent. Democracy allows errors to be identified and leaders changed without rebellion, enhances dignity especially of women and disadvantaged groups, and handles differences through negotiation rather than violence.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-13-constitutional-design": [
+    {
+      "question": "Case: After an election, the winning party wants to imprison opposition leaders without trial. Which constitutional idea prevents this?",
+      "options": [
+        "Constitutional supremacy and justiciable fundamental rights limiting government power, enforceable by courts",
+        "Majority rule can override all laws",
+        "Unwritten conventions of Britain alone",
+        "Objective Resolution was only a speech with no legal effect"
+      ],
+      "correctIndex": 0,
+      "explanation": "A constitution is supreme law limiting rulers and protecting rights. Fundamental rights protect liberty and expression, and courts can declare actions violating the constitution invalid, preventing arbitrary imprisonment by a majority government.",
+      "tag": "Board"
+    },
+    {
+      "question": "South Africa case: Why did the post-apartheid settlement protect minority rights instead of punishing the white minority collectively?",
+      "options": [
+        "To continue apartheid segregation by law",
+        "Because Mandela was defeated in 1994 elections",
+        "Negotiated safeguards, interim constitution and all-adult elections in 1994 avoided civil war and built a non-racial democracy with equality for all",
+        "Because constitution was copied blindly from India without change"
+      ],
+      "correctIndex": 2,
+      "explanation": "Apartheid legally segregated the black majority. ANC and white minority leaders negotiated compromise, fearing civil war and revenge. First democratic elections in 1994 let all adults vote, Mandela became president, and the final constitution prohibited discrimination while safeguarding minorities.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which dates and persons about Indian constitution-making are correct?",
+      "options": [
+        "Adopted 26 January 1950; in force 26 November 1949; Ambedkar presided over Assembly",
+        "Constituent Assembly first met December 1946 under Rajendra Prasad; Ambedkar chaired Drafting Committee; adopted 26 November 1949, in force 26 January 1950",
+        "Members were directly elected by universal franchise in 1946 for drafting",
+        "Objective Resolution moved by Ambedkar in December 1949"
+      ],
+      "correctIndex": 1,
+      "explanation": "Members were elected indirectly by provincial assemblies in 1946. The Assembly first met in December 1946 under Rajendra Prasad, Nehru moved the Objective Resolution on 13 December 1946, and Ambedkar chaired the Drafting Committee. The Constitution was adopted 26 November 1949 and enforced 26 January 1950.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-14-electoral-politics": [
+    {
+      "question": "Numerical case: Votes in a constituency are A 40, B 35, C 25 under first past the post. Who wins and why?",
+      "options": [
+        "No one wins because A lacks 50 percent majority",
+        "B wins because proportional representation applies to Lok Sabha",
+        "A wins the seat with the most votes, even though 60 voters chose others, because FPTP needs only plurality not fifty percent",
+        "Election Commission appoints the winner by delimitation"
+      ],
+      "correctIndex": 2,
+      "explanation": "First past the post awards the Lok Sabha or assembly seat to the candidate with most votes in the constituency. A has 40, more than B and C, so A wins without majority support, a known limitation of the simple system.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why are some seats reserved for Scheduled Castes if every citizen already has one vote?",
+      "options": [
+        "Formal voting equality does not remove social disadvantage, and reserved seats in proportion to population ensure substantive representation within universal franchise",
+        "Reservation creates a separate electorate for SC voters only",
+        "Delimitation abolishes constituency boundaries",
+        "Voting age differs for reserved seats"
+      ],
+      "correctIndex": 0,
+      "explanation": "India follows universal adult franchise at age 18 and one person one vote one value. SC and ST reserved constituencies redrawn by delimitation ensure historically disadvantaged groups can represent their communities; this is representation within universal franchise, not a separate electorate.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which body and powers correctly describe conducting fair elections in India?",
+      "options": [
+        "Ruling party itself schedules polls to remain referee in its own election",
+        "Election Commission prepares voter rolls, schedules polls, enforces model code of conduct and counts votes as an independent constitutional body",
+        "Money power ensures equal competition automatically",
+        "Dynastic succession guarantees internal party democracy"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Election Commission of India is independent so government in power cannot control the process while seeking re-election. Challenges include money and muscle power, criminal candidates, lack of internal party democracy and low womens representation in legislatures.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-15-working-of-institutions": [
+    {
+      "question": "Case: An ordinary bill passes Lok Sabha but is rejected by Rajya Sabha. Has it become law?",
+      "options": [
+        "No, ordinary bills normally need approval of both houses, then Presidential assent, through the prescribed parliamentary process",
+        "Yes, Lok Sabha alone makes all laws including money bills",
+        "Yes, civil servants can assent to bills",
+        "No, only the Supreme Court can introduce bills"
+      ],
+      "correctIndex": 0,
+      "explanation": "A bill is introduced, debated, examined by committee, voted upon and sent to the other house. If both pass it, it goes to the President for assent and becomes an act. Money bills are special and originate only in Lok Sabha.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which correctly distinguishes Lok Sabha and Rajya Sabha?",
+      "options": [
+        "Lok Sabha permanent indirect; Rajya Sabha directly elected five years can be dissolved",
+        "Lok Sabha directly elected five years and controls money and confidence; Rajya Sabha indirectly elected, permanent with one-third retiring every two years",
+        "Rajya Sabha introduces money bills only with President recommendation",
+        "Both houses are part of the judiciary"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parliament consists of President, Lok Sabha and Rajya Sabha. Lok Sabha members are directly elected and its no-confidence can remove the Council of Ministers. Rajya Sabha is permanent, elected mainly by state assemblies, and revises legislation representing states.",
+      "tag": "Board"
+    },
+    {
+      "question": "Court strikes down a law banning peaceful protest. On what basis and power?",
+      "options": [
+        "Permanent executive implements protest policy",
+        "Parliament approves budget so courts cannot act",
+        "Judiciary through judicial review declares laws violating fundamental rights or constitutional limits invalid, while PIL widens access",
+        "President as formal executive signs court judgments"
+      ],
+      "correctIndex": 2,
+      "explanation": "Courts interpret the Constitution. Judicial review keeps Parliament and executive within limits, and judges have security of tenure. Public interest litigation allows poor and disadvantaged people to approach courts informally to protect collective rights.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-16-democratic-rights": [
+    {
+      "question": "Case: A child below 14 is made to work long hours in a factory. Which right is violated?",
+      "options": [
+        "Right to constitutional remedies only",
+        "Cultural and educational rights under Articles 29-30",
+        "Right against exploitation under Articles 23-24, banning forced labour and child work in factories and hazardous work",
+        "Freedom of religion under Articles 25-28"
+      ],
+      "correctIndex": 2,
+      "explanation": "Article 24 prohibits employment of children below 14 in factories and hazardous work, and Article 23 prohibits trafficking and forced labour. Authorities and courts can be approached to stop the practice under the right against exploitation.",
+      "tag": "Board"
+    },
+    {
+      "question": "Trap: How many Fundamental Rights are there today and what happened to property?",
+      "options": [
+        "Six today; property was removed by the 44th Amendment in 1978 and made only a legal right",
+        "Seven, including property as a Fundamental Right unchanged",
+        "Five, because constitutional remedies were removed",
+        "Six, but Article 32 is not enforceable"
+      ],
+      "correctIndex": 0,
+      "explanation": "Part III Articles 12 to 35 now guarantees six rights: equality, freedom, against exploitation, religion, cultural and educational, and constitutional remedies. Property was removed in 1978, so the old seven-right list is a trap. Article 32 is called heart and soul.",
+      "tag": "Board"
+    },
+    {
+      "question": "Speech case: A speaker urges a mob to attack a religious group. Can the state restrict this speech?",
+      "options": [
+        "No, freedom of speech under Article 19 is absolute with no limits",
+        "Yes, if restriction is reasonable on grounds such as public order, because rights are subject to reasonable restrictions and incitement to violence is not protected",
+        "Only Parliament can restrict speech by amending basic structure",
+        "Yes, because property right was removed in 1978"
+      ],
+      "correctIndex": 1,
+      "explanation": "Article 19 freedoms are subject to reasonable restrictions for sovereignty, public order and defamation. Kesavananda Bharati in 1973 held Parliament can amend but not alter basic structure. Restrictions must still be reasonable and proportionate.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-17-the-story-of-village-palampur": [
+    {
+      "question": "Case: Palampur farmers grow wheat, then paddy, then a third crop on the same small plot using electric tube wells. What principle is shown?",
+      "options": [
+        "Expansion of land area by acquiring new fields",
+        "Multiple cropping intensively using fixed land with assured irrigation to raise output",
+        "Disguised unemployment caused by HYV seeds alone",
+        "Non-farm dairy requiring no capital"
+      ],
+      "correctIndex": 1,
+      "explanation": "Village land is fixed and already fully cultivated, so farmers raise output by multiple cropping. Tube wells powered by electricity support wheat and paddy rotation and additional crops, while sugarcane provides cash income.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pair of production factors is correctly matched?",
+      "options": [
+        "Human capital is skills and health; physical capital includes tools, machines and working capital like seeds and fertilizer",
+        "Working capital is land fixed in supply",
+        "Physical capital is education and health embodied in people",
+        "Labour is money borrowed at high interest from moneylenders"
+      ],
+      "correctIndex": 0,
+      "explanation": "Production needs land, labour, physical capital and human capital. Physical capital is tangible tools and funds used in production, human capital is education, skills and health in people, and land supply is fixed in Palampur.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why can a small farmer remain in debt after a reasonable crop using HYV inputs?",
+      "options": [
+        "Surplus farmers always borrow because they have no savings",
+        "Tube wells work without electricity or working capital",
+        "Non-farm transport needs animals but no capital",
+        "Modern inputs need cash before harvest and high-interest moneylender credit raises cost above sale proceeds, carrying debt into next season"
+      ],
+      "correctIndex": 3,
+      "explanation": "HYV seeds, fertilizers and pesticides require cash upfront and assured water. Small farmers without savings borrow at very high interest, so even higher yields may leave them trapped, unlike surplus farmers using savings or easier bank credit.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-18-people-as-resource": [
+    {
+      "question": "Case: Six family members work a plot where four could produce the same harvest. What type of unemployment is this?",
+      "options": [
+        "Seasonal unemployment in lean months",
+        "Educated unemployment without matching jobs",
+        "Disguised unemployment, where extra workers add little or no output if removed",
+        "Open unemployment in urban casual work only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Disguised unemployment hides surplus labour on small family farms: more people appear employed than the plot productively needs, so removing excess workers would not reduce output. Seasonal unemployment is no work in lean agricultural months.",
+      "tag": "Board"
+    },
+    {
+      "question": "Two workers operate the same machine but the trained repair worker earns more and is hired first. What explains the difference?",
+      "options": [
+        "Human capital from education and skill raises productivity and earnings",
+        "Physical capital becomes intangible when sold",
+        "Population size alone guarantees income",
+        "Unpaid domestic work is counted fully in machines"
+      ],
+      "correctIndex": 0,
+      "explanation": "Investment in education and health creates human capital embodied in persons, unlike tangible machines. Skilled healthy workers operate technology better, reduce mistakes and access better jobs, showing quality of population matters more than size.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which correctly describes population composition and dependency?",
+      "options": [
+        "Age structure shows only total population size in Census 2011",
+        "Female literacy lag has no relation to human capital",
+        "All unpaid household work is fully counted as paid primary work",
+        "Dependents are mainly children and elderly; working-age people supply labour, and sex ratio, literacy and health indicate quality and equity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Composition includes age, sex ratio, literacy and health. Dependents are children and elderly, working-age supplies labour. Governments invest via elementary education, Sarva Shiksha Abhiyan and mid-day meals, but quality learning matters, not enrolment alone.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-19-poverty-as-a-challenge": [
+    {
+      "question": "Data interpretation: Poverty share falls from over one-half in early 1970s to about one-fifth in 2011-12 by Tendulkar method, yet numbers remain large. Why?",
+      "options": [
+        "Percentage and numbers are always identical",
+        "Population grew, so a smaller percentage of a much larger population is still a large absolute number, and method must be stated",
+        "Poverty line was abolished after independence",
+        "Rural poverty disappeared completely by 2011-12"
+      ],
+      "correctIndex": 1,
+      "explanation": "The poverty line values a minimum basket for food, clothing and shelter, with methods revised from calorie norms. Share declined sharply but total population increased, so absolute numbers fell much less; always distinguish percentage from number.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which household is structurally most vulnerable to poverty?",
+      "options": [
+        "Surplus farmer with bank credit and large holding",
+        "Industrial state with regular service jobs",
+        "Landless labour household with five children earning only in harvest months, facing seasonal low income and high dependency with no assets",
+        "Urban household with permanent salaried employment"
+      ],
+      "correctIndex": 2,
+      "explanation": "Landless agricultural labourers, small farmers, casual urban workers and SC and ST households face disproportionate poverty due to seasonal work, tiny plots, discrimination, limited education and credit, and many dependents raising consumption needs.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does MGNREGA guarantee and why is it distinctive?",
+      "options": [
+        "Unlimited urban jobs for all graduates",
+        "Free housing for every poor household without work",
+        "Discretionary charity that government may withdraw any year",
+        "100 days of wage employment per rural household per year for adults doing manual work under a law enacted in 2005 and implemented from 2006, providing lean-season income and rural assets"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Mahatma Gandhi National Rural Employment Guarantee Act is a legal employment guarantee, not discretionary. It supports income in lean seasons and creates assets, though targeting errors, corruption, delays and payment quality remain challenges.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-2-socialism-in-europe-and-the-russian-revolution": [
+    {
+      "question": "Assertion-Reason: Assertion: Marx and Engels saw capitalism as creating class struggle. Reason: The bourgeoisie owned the means of production while the proletariat sold labour.",
+      "options": [
+        "Assertion is false but Reason is true",
+        "Both Assertion and Reason are true but Reason does not explain Assertion",
+        "Assertion is true but Reason is false",
+        "Both Assertion and Reason are true and Reason correctly explains Assertion"
+      ],
+      "correctIndex": 3,
+      "explanation": "In The Communist Manifesto of 1848 Marx and Engels argued capitalism created struggle between bourgeoisie owning means of production and proletariat selling labour, leading them to demand collective ownership.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source: Workers march peacefully behind Father Gapon to petition the Tsar at the Winter Palace on 9 January 1905 and are fired upon. What was the immediate political outcome?",
+      "options": [
+        "The Tsar abdicated and soviets took all power",
+        "Bolsheviks seized power in October",
+        "Nicholas II was forced to allow an elected Duma and civil liberties in the October Manifesto, later curtailed",
+        "Serfdom was abolished with redemption payments"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bloody Sunday on 9 January 1905 led to strikes and unrest that forced Nicholas II to allow an elected Duma and civil liberties in the October Manifesto, though he later curtailed them. Serfdom had been abolished in 1861, and the Tsar abdicated only in February 1917.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: In spring 1917 a party demands no support for the Provisional Government, peace without annexations, land to the peasants and all power to soviets. Which leader and slogan does this represent?",
+      "options": [
+        "Stolypin demanding loyal peasant proprietors",
+        "Nicholas II defending autocracy",
+        "Father Gapon petitioning for rights",
+        "Lenin with Peace, Land, Bread"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lenin returned in April 1917 with the April Theses demanding peace, land and all power to soviets. The slogan Peace, Land, Bread translated policy into demands understood by soldiers and peasants because the Provisional Government continued war and delayed land reform.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-20-food-security-in-india": [
+    {
+      "question": "Case: A landless labourer earns well at harvest but cannot buy food in the next two lean months though national grain stocks exist. What type of hunger and response fit?",
+      "options": [
+        "Seasonal hunger due to lack of work and income; ration grain, employment guarantee and buffer release can bridge the gap",
+        "Famine requiring only buffer accumulation",
+        "Chronic hunger caused by excess stocks alone",
+        "Food security achieved because national availability is sufficient"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seasonal hunger follows lean agricultural months and joblessness among landless workers, while chronic hunger is persistent poverty and low intake. Availability nationally does not guarantee accessibility and affordability for households without income.",
+      "tag": "Board"
+    },
+    {
+      "question": "Drought reduces rice crop and market prices spike. What should the food security system do first?",
+      "options": [
+        "Stop procurement at support price from surplus states",
+        "Abolish fair price shops selling subsidised grain",
+        "Release stored wheat and rice from buffer stocks through ration shops at stable prices to protect poor households",
+        "Wait for famine before releasing any stock"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Food Corporation of India procures wheat and rice at minimum support price from surplus regions and stores buffer stock. Release during shortage stabilises supply and prices, preventing famine, though excess stocks above norms impose storage costs.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which correctly describes the National Food Security Act 2013 from the notes?",
+      "options": [
+        "It entitles only urban households and removes ration cards",
+        "It legally entitles about three-quarters of rural and half of urban population to subsidised foodgrains, with poorest Antyodaya households getting higher entitlement, alongside ICDS and mid-day meals",
+        "It replaced buffer stocks with no distribution system",
+        "It guarantees 100 days of manual work per household"
+      ],
+      "correctIndex": 1,
+      "explanation": "NFSA 2013 created a legal entitlement to foodgrains through fair price ration shops. ICDS anganwadis for young children and mothers and school mid-day meals address child nutrition, though irregularity, quality complaints and leakages require reform.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-3-nazism-and-the-rise-of-hitler": [
+    {
+      "question": "Trap-based: Which statement about Hitler becoming Chancellor is correct?",
+      "options": [
+        "Hitler was appointed Chancellor on 30 January 1933 after Nazis became the largest party in 1932, but not a majority",
+        "Nazis won an outright majority in a free Reichstag election and Hitler seized power by coup",
+        "Weimar was created by Hitler after the Munich Putsch",
+        "The Enabling Act was passed in 1919 at Versailles"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Nazis became the largest party in the Reichstag in 1932, though not an outright majority. President Hindenburg appointed Hitler Chancellor on 30 January 1933 believing conservatives could control him, and the Enabling Act of March 1933 then legalised dictatorship.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: German savings vanish in 1923 after the government prints money to finance passive resistance to the French occupation of the Ruhr. What is this phenomenon and the stabilising response of 1924?",
+      "options": [
+        "Great Depression; Nuremberg Laws",
+        "Hyperinflation; Dawes Plan with American loans",
+        "Kristallnacht; Enabling Act",
+        "Munich Putsch; Mein Kampf publication"
+      ],
+      "correctIndex": 1,
+      "explanation": "Printing money to finance passive resistance after the Ruhr occupation in 1923 caused hyperinflation, destroying savings. The Dawes Plan of 1924 brought American loans and stabilised currency temporarily, masking dependence on foreign credit.",
+      "tag": "Board"
+    },
+    {
+      "question": "Source analysis: A law in 1935 strips Jews of German citizenship and forbids marriage with Germans. A pogrom in November 1938 attacks synagogues and Jewish businesses. What do these show?",
+      "options": [
+        "Democratic protection of minority rights",
+        "Weimar proportional representation",
+        "Escalating Nazi racial persecution before mass murder during war",
+        "The Dawes Plan stabilising the economy"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Nuremberg Laws of 1935 deprived Jews of citizenship and civil rights. Boycotts, expropriation and Kristallnacht in November 1938 escalated persecution. During the Second World War this culminated in the Holocaust, murdering about six million Jews.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-4-forest-society-and-colonialism": [
+    {
+      "question": "Case: Officials ban jhum in a reserved forest, saying burning destroys young valuable trees, while villagers say fallow grazing is essential for food. What was the colonial priority behind the ban?",
+      "options": [
+        "Securing commercial timber for ships, railways and revenue while restricting subsistence use",
+        "Protecting subsistence rights of forest villagers",
+        "Creating national parks for wildlife only",
+        "Promoting single-species planting to increase biodiversity"
+      ],
+      "correctIndex": 0,
+      "explanation": "Colonial forest policy prioritised durable timber for shipbuilding and railway sleepers and bridges, and revenue. Scientific forestry under the Imperial Forest Department favoured valuable species and regular harvesting over mixed forest and customary jhum cycles.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which correctly matches measure, date and person or impact?",
+      "options": [
+        "Forest Act 1878; remained only advisory",
+        "Criminal Tribes Act 1871; freed nomadic communities to move freely",
+        "Bastar Rebellion 1910; led by Gunda Dhur against reservation and begar",
+        "Imperial Forest Department 1864; first Inspector-General Dietrich Brandis was replaced by villagers"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Bastar Rebellion of 1910 in Chhattisgarh led by Gunda Dhur protested reservation, restrictions and forced labour. The Forest Department was established in 1864 with Dietrich Brandis as first Inspector-General, the 1878 Act strengthened control, and the 1871 Act stigmatised communities as hereditary criminals.",
+      "tag": "Board"
+    },
+    {
+      "question": "Jhum is best described as:",
+      "options": [
+        "Permanent ploughing of reserved forest for teak plantations",
+        "Clearing in protected forest only for railway sleepers",
+        "A cycle of clearing, burning, cropping for a few years, then fallow while soil recovers",
+        "Criminal notification of forest communities under the 1871 Act"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shifting cultivation or jhum cleared patches, burned vegetation, sowed mixed crops for a few years, then left plots fallow. Fallows were part of the cycle for fragile soils, not permanent destruction, though officials misread them as wasteful because they valued timber and revenue.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-5-pastoralists-in-the-modern-world": [
+    {
+      "question": "Source: A family leaves Jammu plains in spring for snow-free Kashmir pastures and returns in autumn. Which community and logic fits?",
+      "options": [
+        "Raikas of Rajasthan moving camels in the Thar",
+        "Maasai confined by Serengeti National Park made in 1959",
+        "Gujjar Bakarwals matching herds to seasonal grass, using plains in winter and high pastures in summer",
+        "Dhangars making blankets in Maharashtra without moving"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gujjar Bakarwals of Jammu and Kashmir move between winter grazing in Jammu plains and summer pastures in Kashmir highlands. Movement times herds to seasonal grass and water by altitude, avoiding snow and overgrazing, and is a planned livelihood.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is loss of dry-season pasture especially damaging to the Maasai?",
+      "options": [
+        "Maasai cattle needed only one fertile tract all year",
+        "National parks increased grazing access for herds",
+        "Settler farms supplied all fodder automatically",
+        "Pastoralism needs a network of seasonal pastures, so enclosing key dry-season grazing and water points breaks the whole migration system"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Kenya and Tanzania, reserves, settler farms and Serengeti National Park created in 1959 confined Maasai herds and excluded them from traditional grazing and water. Loss of dry-season pasture causes overgrazing around remaining boreholes and weakens animals.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which set of colonial measures shrank Indian grazing commons?",
+      "options": [
+        "Waste Land Rules 1863 only affected Africa",
+        "Forest reservation, canal colonies, Waste Land Rules 1863 and Criminal Tribes Act 1871 restrictions",
+        "Joint Forest Management later involved villages without conflict",
+        "Railways protected all grazing routes and commons"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Waste Land Rules of 1863 treated uncultivated commons as reclaimable waste, forest Acts reserved woodlands, canal colonies enclosed Punjab pasture, and the Criminal Tribes Act of 1871 restricted notified pastoral groups. Herders faced taxes, permits and reduced pasture.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-6-india-size-and-location": [
+    {
+      "question": "Map skill: A student marks Kanyakumari as Indias southernmost point overall and Mirzapur incorrectly in Delhi. Correct the traps:",
+      "options": [
+        "Indira Point is in Lakshadweep and IST passes through Delhi",
+        "Tropic of Cancer passes through the equator",
+        "Kanyakumari is southernmost mainland point; Indira Point in Andaman and Nicobar is southernmost overall; IST meridian 82 degrees 30 minutes east passes near Mirzapur in Uttar Pradesh",
+        "Gujarat is easternmost and Arunachal Pradesh westernmost"
+      ],
+      "correctIndex": 2,
+      "explanation": "The southernmost mainland point is Kanyakumari, but southernmost overall is Indira Point in Andaman and Nicobar. IST is based on 82 degrees 30 minutes east near Mirzapur, UP, and is GMT plus 5 hours 30 minutes. Gujarat is westernmost-mainland and Arunachal easternmost.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: Local solar noon differs by about two hours between Gujarat and Arunachal Pradesh, yet trains run on one time. Why?",
+      "options": [
+        "Latitude 8 to 37 degrees makes all local times identical",
+        "The Tropic of Cancer at 23 degrees 30 minutes north controls clocks",
+        "India is entirely in the southern hemisphere",
+        "India spans about 30 degrees longitude, so a central standard meridian avoids confusion in administration, transport and markets"
+      ],
+      "correctIndex": 3,
+      "explanation": "India extends 68 degrees 7 minutes east to 97 degrees 25 minutes east, nearly 30 degrees, causing about two hours solar difference. IST based on 82 degrees 30 minutes east provides national coordination sacrificing exact local solar noon.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which correctly states Indias extent, area and coastline from the notes?",
+      "options": [
+        "Area is second largest and coastline only on Bay of Bengal",
+        "Latitudes 8 degrees 4 minutes north to 37 degrees 6 minutes north lie in southern hemisphere",
+        "Area 3.28 million square kilometres, seventh largest, about 2.4 percent of world land; north-south 3,214 km, east-west 2,933 km; coastline about 7,517 km including islands",
+        "Land frontier is 7,517 km and coastline is 15,200 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "India covers about 3.28 million square kilometres, seventh largest, with land frontier about 15,200 km and coastline about 7,517 km including islands. It tapers to Kanyakumari between Arabian Sea west and Bay of Bengal east, with Indian Ocean to south.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-7-physical-features-of-india": [
+    {
+      "question": "Travelling south from Shiwalik foothills, a stream disappears in coarse pebbles then reappears in marsh. Name the zones in order and reasons.",
+      "options": [
+        "Bhabar then Terai, because porous coarse deposits absorb water then finer deposits make streams re-emerge",
+        "Khadar then Bhangar, renewed by floods",
+        "Thar dunes then Rann of Kutch",
+        "Doons then Himadri snow peaks"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bhabar is a porous pebble belt at foothills where streams disappear. Terai lies south where streams re-emerge, making marshy land. Further south are Bhangar older alluvium terraces and Khadar newer floodplain alluvium.",
+      "tag": "Board"
+    },
+    {
+      "question": "Trap: Which is a longitudinal division and which a regional division of the Himalayas?",
+      "options": [
+        "Punjab and Assam are longitudinal; Himadri is regional",
+        "Doons are highest peaks above 6,000 metres",
+        "Kanchenjunga is in the Shiwaliks at 900 metres",
+        "Himadri, Himachal and Shiwaliks are longitudinal; Punjab, Uttarakhand, Nepal and Assam are regional"
+      ],
+      "correctIndex": 3,
+      "explanation": "Longitudinal divisions west to east in height are Himadri highest, Himachal middle and Shiwaliks outer foothills. Regional divisions along the range are named by rivers from Indus to Brahmaputra bend. Doons like Dehradun are longitudinal valleys in Shiwaliks.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: Why are Lakshadweep and Andaman-Nicobar islands different in origin?",
+      "options": [
+        "Both are coral atolls in the Arabian Sea",
+        "Both are elevated submarine ridges with Barren Island volcano",
+        "Lakshadweep in Arabian Sea are coral atolls; Andaman-Nicobar in Bay of Bengal are elevated submarine mountain ridges including active Barren Island",
+        "Lakshadweep has barchan dunes and Thar rainfall under 150 mm"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lakshadweep islands are mainly low coral atolls in the Arabian Sea. Andaman and Nicobar are emergent parts of a submarine mountain ridge in the Bay of Bengal and include Barren Island, an active volcano.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-8-drainage": [
+    {
+      "question": "River identification: A river rises as Yarlung Tsangpo in Tibet, cuts a gorge at Namcha Barwa, enters Arunachal near Sadiya, flows past Majuli in Assam and becomes Jamuna in Bangladesh. Identify it.",
+      "options": [
+        "Brahmaputra, perennial from snowmelt and monsoon rain with braided channels in Assam",
+        "Ganga formed at Devprayag",
+        "Indus through Ladakh and Panjnad",
+        "Narmada flowing west through a rift to Gulf of Khambhat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yarlung Tsangpo, Namcha Barwa gorge, Sadiya and Majuli, the large river island in Assam, are diagnostic markers of the Brahmaputra. It joins Padma-Meghna in Bangladesh before the Bay of Bengal.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why do Narmada and Tapi form estuaries and not deltas?",
+      "options": [
+        "They flow east gently over the Deccan plateau",
+        "They are Himalayan snow-fed rivers entering Pakistan plains",
+        "Their rift-valley westward course between Vindhya and Satpura, steep channels and tidal Gulf of Khambhat limit delta deposition",
+        "They are distributaries of the Ganga delta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Faulting created rift valleys sloping west. Narmada and Tapi occupy troughs, descend rapidly through hard rock, and tidal action in the Gulf of Khambhat maintains estuaries instead of broad deltas formed by east-flowing rivers.",
+      "tag": "Board"
+    },
+    {
+      "question": "Concept check: Basin, watershed, tributary and distributary are correctly matched in which option?",
+      "options": [
+        "Basin is a divide; watershed is a tributary joining a river",
+        "Distributary joins Ganga in mountains; tributary splits in delta only",
+        "Western Ghats send all rivers west and none east",
+        "Basin is area drained by a river system; watershed is elevated divide between basins; tributary joins a main river; distributary branches away in a delta"
+      ],
+      "correctIndex": 3,
+      "explanation": "A catchment or basin is drained by a river and tributaries, separated by a watershed divide. The Western Ghats are the major peninsular water divide, sending long rivers east to Bay of Bengal and short streams west to Arabian Sea.",
+      "tag": "Board"
+    }
+  ],
+  "c9-socialscience-9-climate": [
+    {
+      "question": "Mechanism: In summer, low pressure develops over northwest India and Tibetan Plateau, ITCZ shifts north over Gangetic plain and westerly jet moves north of Himalayas. What seasonal wind results?",
+      "options": [
+        "Southwest monsoon carrying oceanic moisture by early June to Kerala",
+        "Retreating northeast trades giving rain only to Tamil Nadu coast in October-November",
+        "Western disturbances from Mediterranean bringing winter snow to northwest",
+        "Loo hot dry winds over northern plains in April-June"
+      ],
+      "correctIndex": 0,
+      "explanation": "Differential heating creates low pressure over land, high pressure over southern Indian Ocean drives southeast trades across equator, deflected into moisture-bearing southwest monsoon winds. ITCZ shift north and jet migration strengthen the circulation.",
+      "tag": "Board"
+    },
+    {
+      "question": "Case: Mumbai gets heavy rain while Pune, just east of the Western Ghats, stays drier in the same monsoon. Explain using relief.",
+      "options": [
+        "Pune is in Meghalaya hills funnelled by Bay winds",
+        "Western disturbances block Pune rain in summer",
+        "ITCZ is permanently south of equator so Maharashtra gets no rain",
+        "Arabian Sea winds rise on windward Western Ghats causing heavy orographic rain, then descend warm and dry creating rain shadow over Deccan"
+      ],
+      "correctIndex": 3,
+      "explanation": "Southwest winds forced ascent over Western Ghats condenses heavy rainfall on Konkan windward side. Descending air east of Ghats warms and dries, leaving Pune-Deccan in rain shadow, a relief effect like Meghalaya funnel giving Mawsynram very heavy rain.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does Tamil Nadu coast receive much rain in October-November after southwest monsoon withdraws from north India?",
+      "options": [
+        "Loo winds blow from land to sea in summer",
+        "Western disturbances from Mediterranean intensify in October",
+        "El Nino weakens Walker circulation only in Tamil Nadu",
+        "Retreating northeast trades cross Bay of Bengal, pick moisture and release it on Tamil Nadu coast, sometimes intensified by cyclonic depressions"
+      ],
+      "correctIndex": 3,
+      "explanation": "In October-November pressure rises over land and winds reverse to northeast trades. Though originating over land, they cross the Bay of Bengal, gain moisture and deposit rainfall on the Tamil Nadu coast during the retreating monsoon season.",
+      "tag": "Board"
+    }
   ]
 }
