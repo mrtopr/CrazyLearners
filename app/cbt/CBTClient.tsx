@@ -39,6 +39,7 @@ import {
   type CBTAttemptRecord,
 } from '@/lib/cbt-analysis';
 import { ThemeToggle } from '../components/ThemeToggle';
+import { SiteHeader } from '../components/SiteHeader';
 import { MathText } from '../components/MathText';
 import { CBTSimulatorSkeleton } from '../components/Loaders';
 
@@ -612,7 +613,9 @@ function CBTInner() {
       ? Math.round(history.reduce((s, h) => s + h.accuracy, 0) / history.length)
       : null;
     return (
-      <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
+      <>
+        <SiteHeader showBulletin={false} />
+        <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
         <div className="page-container space-y-6">
           <div className="pb-5 border-b" style={{ borderColor: 'var(--border-1)' }}>
             <h1 className="font-display text-3xl sm:text-4xl" style={{ color: 'var(--text-1)' }}>
@@ -1027,7 +1030,8 @@ function CBTInner() {
             )}
           </section>
         </div>
-      </div>
+        </div>
+      </>
     );
   }
 
@@ -1056,7 +1060,9 @@ function CBTInner() {
       },
     ];
     return (
-      <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
+      <>
+        <SiteHeader showBulletin={false} />
+        <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
         <div className="page-container max-w-3xl space-y-5">
           <div>
             <h1 className="flex items-center gap-2.5 font-display text-2xl sm:text-3xl" style={{ color: 'var(--text-1)' }}>
@@ -1166,7 +1172,8 @@ function CBTInner() {
             </button>
           </div>
         </div>
-      </div>
+        </div>
+      </>
     );
   }
 
@@ -1184,7 +1191,9 @@ function CBTInner() {
     const avgPace = a.avgPaceSec;
 
     return (
-      <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
+      <>
+        <SiteHeader showBulletin={false} />
+        <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
         <div className="page-container space-y-8">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
             <div>
@@ -1441,7 +1450,8 @@ function CBTInner() {
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      </>
     );
   }
 

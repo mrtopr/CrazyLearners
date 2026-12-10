@@ -20,8 +20,11 @@ import {
   X,
   Settings,
   GraduationCap,
+  Crown,
+  ChevronRight,
 } from 'lucide-react';
 import { Logo } from './Logo';
+import { BackButton } from './BackButton';
 import { ThemeToggle } from './ThemeToggle';
 import { SearchCommand } from './SearchCommand';
 import { LiveAnnouncementStrip } from './LiveAnnouncementStrip';
@@ -36,6 +39,7 @@ const PRIMARY_NAV = [
   { label: 'Planner', href: '/planner', icon: CalendarCheck },
   { label: 'Exams', href: '/exams', icon: GraduationCap },
   { label: 'Blog', href: '/blog', icon: BookMarked },
+  { label: 'Premium', href: '/premium', icon: Crown },
 ];
 
 const SECONDARY_NAV = [
@@ -63,13 +67,36 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
       <header className="surface-nav sticky top-0 z-50">
         <div className="page-container">
           <div className="flex items-center justify-between h-16 gap-3">
-            <Link href="/" className="shrink-0" aria-label="CrazyLearners Home">
-              <Logo size="md" subtitle="JEE · NEET · Class 9–12" />
-            </Link>
+            <div className="flex items-center gap-2.5 shrink-0">
+              <BackButton />
+              <Link href="/" className="shrink-0" aria-label="CrazyLearners Home">
+                <Logo size="md" subtitle="JEE · NEET · Class 9–12" />
+              </Link>
+            </div>
 
             <nav className="hidden xl:flex items-center gap-0.5" aria-label="Primary navigation">
-              {PRIMARY_NAV.map(({ label, href }) => {
+              {PRIMARY_NAV.map(({ label, href, icon: Icon }) => {
                 const active = isActive(href);
+                if (href === '/premium') {
+                  return (
+                    <Link
+                      key={href}
+                      href={href}
+                      className="premium-sheen ml-1 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13px] font-bold whitespace-nowrap transition-transform hover:-translate-y-px"
+                      style={{
+                        background: 'linear-gradient(92deg, #92400E, #D97706 55%, #F59E0B)',
+                        color: '#FFF7E0',
+                        boxShadow: active ? undefined : '0 4px 14px -6px rgba(217, 119, 6, 0.55)',
+                      }}
+                    >
+                      <Icon className="h-3.5 w-3.5" />
+                      <span>Premium</span>
+                      <span className="rounded-full bg-white/20 px-1.5 py-px text-[9px] font-bold tracking-wide uppercase">
+                        Soon
+                      </span>
+                    </Link>
+                  );
+                }
                 return (
                   <Link
                     key={href}
@@ -101,7 +128,7 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
               <button
                 type="button"
                 onClick={() => setMobileOpen((o) => !o)}
-                className="xl:hidden w-9 h-9 rounded-lg border flex items-center justify-center cursor-pointer active:scale-95 transition-transform"
+                className="xl:hidden h-9 px-2.5 rounded-lg border flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-transform"
                 style={{
                   borderColor: 'var(--border-2)',
                   backgroundColor: 'var(--surface-card)',
@@ -111,6 +138,7 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
                 aria-expanded={mobileOpen}
               >
                 {mobileOpen ? <X className="w-4 h-4" /> : <Menu className="w-4 h-4" />}
+                <span className="hidden sm:inline text-xs font-bold">{mobileOpen ? 'Close' : 'Menu'}</span>
               </button>
             </div>
           </div>
@@ -125,12 +153,35 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
             }}
           >
             <div className="page-container py-4 space-y-4">
+              <Link
+                href="/premium"
+                className="premium-sheen flex items-center gap-3 rounded-2xl border px-4 py-3.5"
+                style={{
+                  background: 'linear-gradient(92deg, #18181B 0%, #33270A 60%, #4A3608 100%)',
+                  borderColor: 'rgba(245, 158, 11, 0.45)',
+                }}
+              >
+                <span
+                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full"
+                  style={{ background: 'linear-gradient(135deg, #F59E0B, #B45309)', color: '#FFF7E0' }}
+                >
+                  <Crown className="h-4.5 w-4.5" />
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm font-bold" style={{ color: '#FFFBEB' }}>CrazyLearners Premium</span>
+                  <span className="block text-[11px]" style={{ color: 'rgba(253, 230, 138, 0.75)' }}>
+                    Launching soon · founding waitlist open
+                  </span>
+                </span>
+                <ChevronRight className="h-4 w-4 shrink-0" style={{ color: '#FCD34D' }} />
+              </Link>
+
               <div>
                 <p className="text-[11px] font-bold uppercase tracking-wider mb-2" style={{ color: 'var(--text-4)' }}>
                   Study Workspace
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
-                  {PRIMARY_NAV.map(({ label, href, icon: Icon }) => {
+                  {PRIMARY_NAV.filter((n) => n.href !== '/premium').map(({ label, href, icon: Icon }) => {
                     const active = isActive(href);
                     return (
                       <Link

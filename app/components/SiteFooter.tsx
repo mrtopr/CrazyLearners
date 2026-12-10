@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Send, PlaySquare, ExternalLink, ShieldCheck } from 'lucide-react';
+import { Send, PlaySquare, ExternalLink, ShieldCheck, Crown } from 'lucide-react';
 import { Logo } from './Logo';
 
 export function SiteFooter() {
@@ -59,6 +59,11 @@ export function SiteFooter() {
               <li><Link href="/pyqs" className="hover:underline">PYQ Bank</Link></li>
               <li><Link href="/planner" className="hover:underline">Syllabus Planner</Link></li>
               <li><Link href="/doubts" className="hover:underline">Doubt Solver</Link></li>
+              <li>
+                <Link href="/premium" className="inline-flex items-center gap-1.5 font-semibold hover:underline" style={{ color: 'var(--amber)' }}>
+                  <Crown className="h-3.5 w-3.5" /> Premium — Launching Soon
+                </Link>
+              </li>
             </ul>
           </div>
 
