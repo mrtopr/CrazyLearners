@@ -10,6 +10,7 @@
     "generate-blog": "node scripts/generate-daily-blog.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "@supabase/ssr": "^0.10.3",
     "@supabase/supabase-js": "^2.105.4",
     "@types/katex": "^0.16.8",
