@@ -1,14 +1,49 @@
 import { NextResponse } from 'next/server';
 import * as cheerio from 'cheerio';
 
-export async function GET() {
+export const dynamic = 'force-dynamic';
+
+const PORTAL_FALLBACK = [
+  { id: 'portal-jeemain', title: 'JEE Main — Official Portal (latest notices)', date: 'Official site', tag: 'JEE Main', link: 'https://jeemain.nta.ac.in' },
+  { id: 'portal-neet', title: 'NEET UG — Official Portal (latest notices)', date: 'Official site', tag: 'NEET', link: 'https://neet.nta.nic.in' },
+  { id: 'portal-nta', title: 'NTA Notice Board Archive — all circulars', date: 'Official site', tag: 'NTA', link: 'https://nta.ac.in/NoticeBoardArchive' },
+];
+
+function tagForTitle(title: string): string {
+  const t = title.toLowerCase();
+  if (t.includes('advanced') || t.includes('iit ')) return 'JEE Advanced';
+  if (t.includes('cuet')) return 'CUET';
+  if (t.includes('neet')) return 'NEET';
+  if (t.includes('jee')) return 'JEE Main';
+  if (t.includes('ugc')) return 'UGC NET';
+  return 'NTA';
+}
+
+/**
+ * Live NTA notice feed.
+ * - Normal requests use a 60s server data cache (shared across visitors,
+ *   so NTA is hit at most ~once a minute) with CDN stale-while-revalidate.
+ * - `?fresh=1` (the Refresh button) bypasses every cache and pulls the
+ *   NTA archive right now.
+ * Clients poll this endpoint while the notices page is open, so a newly
+ * published circular appears within a minute without a manual reload.
+ */
+export async function GET(request: Request) {
+  const fresh = new URL(request.url).searchParams.get('fresh') === '1';
+  const cacheHeaders = {
+    'Cache-Control': fresh
+      ? 'no-store'
+      : 'public, s-maxage=60, stale-while-revalidate=300',
+  };
+
   try {
-    // Fetch from NTA Archive
     const response = await fetch('https://nta.ac.in/NoticeBoardArchive', {
       headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
       },
-      next: { revalidate: 3600 } // Cache for 1 hour
+      ...(fresh
+        ? { cache: 'no-store' as const }
+        : { next: { revalidate: 60 } }),
     });
 
     if (!response.ok) {
@@ -18,74 +53,86 @@ export async function GET() {
     const html = await response.text();
     const $ = cheerio.load(html);
 
-    const notices: any[] = [];
+    const notices: Array<{
+      id: string;
+      title: string;
+      date: string;
+      dateISO: string;
+      tag: string;
+      isNew: boolean;
+      link: string;
+    }> = [];
 
-    // NTA uses tables with 'table-bordered' or '.ArchiveNotice' class often.
-    // We grab the first 15 rows in the main content area.
-    $('table tbody tr').slice(0, 15).each((index, element) => {
-       const cols = $(element).find('td');
-       if (cols.length >= 3) {
-           // Title is usually inside a <content> tag in the second column
-           const titleElement = $(cols[1]).find('content').length > 0 ? $(cols[1]).find('content') : $(cols[1]);
-           const title = titleElement.text().trim().replace(/&nbsp;/g, '').replace(/NEW/i, '').trim();
-           
-           // Link is in the third column
-           let link = $(cols[2]).find('a').attr('href');
-           
-           // Try to extract date from the link (e.g., Notice_20260511161837.pdf -> 2026-05-11)
-           let date = new Date().toLocaleDateString();
-           if (link) {
-             const dateMatch = link.match(/Notice_(\d{4})(\d{2})(\d{2})/);
-             if (dateMatch) {
-               date = `${dateMatch[3]}/${dateMatch[2]}/${dateMatch[1]}`; // DD/MM/YYYY
-             }
-             if (!link.startsWith('http')) {
-               link = 'https://nta.ac.in' + (link.startsWith('/') ? link : '/' + link);
-             }
-           }
+    // NTA archive rows: [serial | title | download]. Grab the newest 20.
+    $('table tbody tr').slice(0, 20).each((index, element) => {
+      const cols = $(element).find('td');
+      if (cols.length < 3) return;
 
-           if (title && link) {
-               // Determine tags based on keywords in title
-               let tag = 'NTA';
-               const titleLower = title.toLowerCase();
-               if (titleLower.includes('jee')) tag = 'JEE Main';
-               else if (titleLower.includes('neet')) tag = 'NEET';
-               else if (titleLower.includes('cuet')) tag = 'CUET';
-               else if (titleLower.includes('ugc')) tag = 'UGC NET';
+      const titleElement = $(cols[1]).find('content').length > 0 ? $(cols[1]).find('content') : $(cols[1]);
+      const title = titleElement
+        .text()
+        .replace(/&nbsp;/g, ' ')
+        .replace(/\s+/g, ' ')
+        .replace(/NEW/gi, '')
+        .trim();
+      if (!title) return;
 
-               notices.push({
-                   id: index,
-                   title: title,
-                   date: date,
-                   tag: tag,
-                   link: link
-               });
-           }
-       }
+      let link = $(cols[2]).find('a').attr('href') || '';
+      if (!link) return;
+      if (!link.startsWith('http')) {
+        link = 'https://nta.ac.in' + (link.startsWith('/') ? link : '/' + link);
+      }
+
+      // Date lives in the PDF filename: Notice_20261210140310.pdf
+      let dateISO = '';
+      const dateMatch = link.match(/Notice_(\d{4})(\d{2})(\d{2})/);
+      if (dateMatch) {
+        dateISO = `${dateMatch[1]}-${dateMatch[2]}-${dateMatch[3]}`;
+      }
+      const parsed = dateISO ? new Date(`${dateISO}T00:00:00+05:30`) : null;
+      const isNew = parsed
+        ? Date.now() - parsed.getTime() <= 7 * 24 * 60 * 60 * 1000
+        : false;
+      const date = dateMatch ? `${dateMatch[3]}/${dateMatch[2]}/${dateMatch[1]}` : 'Check notice';
+
+      notices.push({
+        id: link, // stable across syncs — lets clients detect genuinely new arrivals
+        title,
+        date,
+        dateISO,
+        tag: tagForTitle(title),
+        isNew,
+        link,
+      });
     });
 
-    // If scraping fails or changes, provide a fallback real-world structure
     if (notices.length === 0) {
-       notices.push(
-         { id: 1, title: 'JEE Main 2026 Session 1 Registration Schedule Released', date: 'LIVE UPDATE', tag: 'JEE Main', link: 'https://jeemain.nta.ac.in' },
-         { id: 2, title: 'NEET UG 2026 Information Bulletin Uploaded', date: 'LIVE UPDATE', tag: 'NEET UG', link: 'https://neet.nta.nic.in' },
-         { id: 3, title: 'Public Notice: Syllabus Rationalization for Academic Year', date: 'LIVE UPDATE', tag: 'NCERT', link: 'https://ncert.nic.in' }
-       );
+      return NextResponse.json(
+        { success: false, data: PORTAL_FALLBACK, fetchedAt: new Date().toISOString() },
+        { headers: cacheHeaders },
+      );
     }
 
-    return NextResponse.json({
-      success: true,
-      data: notices
-    });
-  } catch (error: any) {
+    return NextResponse.json(
+      {
+        success: true,
+        data: notices,
+        fetchedAt: new Date().toISOString(),
+        source: fresh ? 'live' : 'cache',
+        count: notices.length,
+      },
+      { headers: cacheHeaders },
+    );
+  } catch (error: unknown) {
     console.error('Error fetching NTA notices:', error);
-    return NextResponse.json({ 
-      success: false, 
-      error: error.message,
-      data: [
-        { id: 1, title: 'JEE Main Official Portal', date: 'Check Site', tag: 'JEE Main', link: 'https://jeemain.nta.ac.in' },
-        { id: 2, title: 'NEET UG Official Portal', date: 'Check Site', tag: 'NEET UG', link: 'https://neet.nta.nic.in' }
-      ]
-    });
+    return NextResponse.json(
+      {
+        success: false,
+        error: error instanceof Error ? error.message : 'Notice feed unavailable',
+        data: PORTAL_FALLBACK,
+        fetchedAt: new Date().toISOString(),
+      },
+      { headers: cacheHeaders },
+    );
   }
 }

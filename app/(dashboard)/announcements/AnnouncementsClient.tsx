@@ -17,11 +17,34 @@ interface NoticeItem {
   title: string;
   authority?: string;
   date: string;
+  dateISO?: string;
   type?: string;
   tag?: string;
   tags?: string[];
   isNew?: boolean;
   link: string;
+}
+
+const SEEN_NOTICES_KEY = 'cl-notices-seen-v1';
+const POLL_MS = 60_000;
+
+function loadSeenIds(): string[] | null {
+  try {
+    const raw = window.localStorage.getItem(SEEN_NOTICES_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed.map(String) : null;
+  } catch {
+    return null;
+  }
+}
+
+function saveSeenIds(ids: string[]) {
+  try {
+    window.localStorage.setItem(SEEN_NOTICES_KEY, JSON.stringify(ids.slice(-200)));
+  } catch {
+    // storage unavailable — new-arrival badges simply won't persist
+  }
 }
 
 const FALLBACK_NOTICES: NoticeItem[] = [
@@ -80,27 +103,60 @@ export default function AnnouncementsClient() {
   const [hasLoadedOnce, setHasLoadedOnce] = useState(false);
   const [lastSynced, setLastSynced] = useState<string>('');
   const [liveOk, setLiveOk] = useState<boolean>(false);
+  const [freshIds, setFreshIds] = useState<string[]>([]);
+  const [showNewOnly, setShowNewOnly] = useState(false);
 
-  const loadNotices = useCallback(async () => {
-    setIsFetching(true);
+  const loadNotices = useCallback(async (opts?: { fresh?: boolean; silent?: boolean }) => {
+    if (!opts?.silent) setIsFetching(true);
     try {
-      const res = await fetch('/api/notices');
+      const url = opts?.fresh ? '/api/notices?fresh=1' : '/api/notices';
+      const res = await fetch(url, { cache: opts?.fresh ? 'no-store' : 'default' });
       const json = await res.json();
       if (Array.isArray(json.data) && json.data.length > 0) {
-        setNotices(json.data);
+        const incoming = json.data as NoticeItem[];
+        // Genuinely-new detection: ids not in the seen set from previous
+        // visits/polls. First-ever visit just seeds the set (no badges).
+        const seen = loadSeenIds();
+        const incomingIds = incoming.map((n) => String(n.id));
+        if (seen !== null) {
+          const unseen = incomingIds.filter((id) => !seen.includes(id));
+          setFreshIds((prev) => Array.from(new Set([...prev, ...unseen])));
+        }
+        saveSeenIds(Array.from(new Set([...(seen || []), ...incomingIds])));
+        setNotices(incoming);
         setLiveOk(Boolean(json.success));
+        const stamp = json.fetchedAt
+          ? new Date(json.fetchedAt).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' })
+          : new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+        setLastSynced(stamp);
       }
     } catch {
       setLiveOk(false);
     } finally {
-      setIsFetching(false);
+      if (!opts?.silent) setIsFetching(false);
       setHasLoadedOnce(true);
-      setLastSynced(new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' }));
     }
   }, []);
 
+  // Initial load + realtime polling while the page stays open: a new
+  // NTA circular appears within ~a minute, no reload or manual refresh.
   useEffect(() => {
     loadNotices();
+    const id = window.setInterval(() => {
+      if (document.visibilityState === 'visible') {
+        void loadNotices({ silent: true });
+      }
+    }, POLL_MS);
+    const onVisible = () => {
+      if (document.visibilityState === 'visible') {
+        void loadNotices({ silent: true });
+      }
+    };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {
+      window.clearInterval(id);
+      document.removeEventListener('visibilitychange', onVisible);
+    };
   }, [loadNotices]);
 
   const filtered = notices.filter((n) => {
@@ -108,7 +164,8 @@ export default function AnnouncementsClient() {
     const matchFilter = activeFilter === 'All' || tagStr.includes(activeFilter.toLowerCase());
     const q = search.trim().toLowerCase();
     const matchSearch = !q || n.title.toLowerCase().includes(q);
-    return matchFilter && matchSearch;
+    const matchNew = !showNewOnly || n.isNew || freshIds.includes(String(n.id));
+    return matchFilter && matchSearch && matchNew;
   });
 
   return (
@@ -129,14 +186,19 @@ export default function AnnouncementsClient() {
             <Spinner size="xs" label="Syncing NTA feed…" />
           ) : (
             lastSynced && (
-              <span className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
-                {liveOk ? 'Synced' : 'Cached'} · {lastSynced}
+              <span className="text-right">
+                <span className="block text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
+                  {liveOk ? 'Live · synced' : 'Fallback portals'} · {lastSynced}
+                </span>
+                <span className="block text-[10px]" style={{ color: 'var(--text-4)' }}>
+                  Auto-syncs every 60s
+                </span>
               </span>
             )
           )}
           <button
             type="button"
-            onClick={loadNotices}
+            onClick={() => void loadNotices({ fresh: true })}
             disabled={isFetching}
             className="btn btn-secondary text-xs py-2 px-3.5"
           >
@@ -145,6 +207,27 @@ export default function AnnouncementsClient() {
           </button>
         </div>
       </div>
+
+      {/* New arrivals since last visit */}
+      {freshIds.length > 0 && (
+        <div
+          className="flex flex-wrap items-center justify-between gap-3 rounded-xl border px-4 py-3 text-sm"
+          style={{ borderColor: 'var(--amber)', backgroundColor: 'var(--amber-soft)', color: 'var(--text-1)' }}
+        >
+          <span className="inline-flex items-center gap-2 font-semibold">
+            <BellRing className="h-4 w-4" style={{ color: 'var(--amber)' }} />
+            {freshIds.length} new notice{freshIds.length === 1 ? '' : 's'} arrived since your last visit
+          </span>
+          <button
+            type="button"
+            onClick={() => setShowNewOnly((v) => !v)}
+            className="text-xs font-bold hover:underline"
+            style={{ color: 'var(--amber)' }}
+          >
+            {showNewOnly ? 'Show all notices' : 'Show only new'}
+          </button>
+        </div>
+      )}
 
       {/* Quick Portals */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
@@ -223,7 +306,9 @@ export default function AnnouncementsClient() {
                 <div className="space-y-1.5 min-w-0">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="badge badge-terracotta">{label}</span>
-                    {notice.isNew && <span className="badge badge-sage">Recent</span>}
+                    {(notice.isNew || freshIds.includes(String(notice.id))) && (
+                      <span className="badge badge-sage">NEW</span>
+                    )}
                     <span className="inline-flex items-center gap-1 text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
                       <Calendar className="w-3.5 h-3.5" />
                       {notice.date}
