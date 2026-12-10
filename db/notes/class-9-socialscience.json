@@ -13,13 +13,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess1",
-    "ncertChNum": 1,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 1 PDF (jess1)",
-        "readerHref": "/reader?book=jess1&ch=1&title=Class%209%20Social%20Science%20%E2%80%94%20The%20French%20Revolution",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess101.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "How inequality, debt and new ideas of rights destroyed the old French order and inspired modern democratic values.",
@@ -195,13 +195,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess1",
-    "ncertChNum": 2,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 2 PDF (jess1)",
-        "readerHref": "/reader?book=jess1&ch=2&title=Class%209%20Social%20Science%20%E2%80%94%20Socialism%20in%20Europe%20and%20the%20Russian%20Revolution",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess102.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "From Marx and European labour movements to 1917: how workers, soldiers and peasants overturned Tsarist Russia.",
@@ -367,13 +367,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess1",
-    "ncertChNum": 3,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 3 PDF (jess1)",
-        "readerHref": "/reader?book=jess1&ch=3&title=Class%209%20Social%20Science%20%E2%80%94%20Nazism%20and%20the%20Rise%20of%20Hitler",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess103.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Defeat, hyperinflation and depression created Germany's crisis; Hitler exploited nationalism and racial hatred to destroy democracy.",
@@ -549,13 +549,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess1",
-    "ncertChNum": 4,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 4 PDF (jess1)",
-        "readerHref": "/reader?book=jess1&ch=4&title=Class%209%20Social%20Science%20%E2%80%94%20Forest%20Society%20and%20Colonialism",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess104.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Colonial railways, shipbuilding and forest laws turned Indian commons into timber reserves and criminalised shifting cultivation.",
@@ -726,13 +726,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess1",
-    "ncertChNum": 5,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 5 PDF (jess1)",
-        "readerHref": "/reader?book=jess1&ch=5&title=Class%209%20Social%20Science%20%E2%80%94%20Pastoralists%20in%20the%20Modern%20World",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess105.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Mobile herders adapted to seasonal pastures, but colonial enclosures, forests and parks narrowed their routes worldwide.",
@@ -898,13 +898,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess2",
-    "ncertChNum": 1,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 6 PDF (jess2)",
-        "readerHref": "/reader?book=jess2&ch=1&title=Class%209%20Social%20Science%20%E2%80%94%20India%20Size%20and%20Location",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess201.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "India's latitudinal span, long coastline and central Indian Ocean position shape climate, time and trade connections.",
@@ -1075,13 +1075,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess2",
-    "ncertChNum": 2,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 7 PDF (jess2)",
-        "readerHref": "/reader?book=jess2&ch=2&title=Class%209%20Social%20Science%20%E2%80%94%20Physical%20Features%20of%20India",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess202.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Himalayas, plains, plateau, desert, coasts and islands: six landforms created by tectonics, rivers, wind and sea.",
@@ -1257,13 +1257,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess2",
-    "ncertChNum": 3,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 8 PDF (jess2)",
-        "readerHref": "/reader?book=jess2&ch=3&title=Class%209%20Social%20Science%20%E2%80%94%20Drainage",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess203.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Perennial Himalayan rivers and seasonal peninsular streams create basins, deltas, lakes and distinct drainage patterns.",
@@ -1434,13 +1434,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess2",
-    "ncertChNum": 4,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 9 PDF (jess2)",
-        "readerHref": "/reader?book=jess2&ch=4&title=Class%209%20Social%20Science%20%E2%80%94%20Climate",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess204.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Differential heating, jet streams and monsoon reversal create India's seasons, rainfall extremes, floods and droughts.",
@@ -1607,13 +1607,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess2",
-    "ncertChNum": 5,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 10 PDF (jess2)",
-        "readerHref": "/reader?book=jess2&ch=5&title=Class%209%20Social%20Science%20%E2%80%94%20Natural%20Vegetation%20and%20Wildlife",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess205.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Rainfall and altitude decide evergreen, deciduous, thorn, montane and mangrove forests and their characteristic wildlife.",
@@ -1784,13 +1784,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess2",
-    "ncertChNum": 6,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 11 PDF (jess2)",
-        "readerHref": "/reader?book=jess2&ch=6&title=Class%209%20Social%20Science%20%E2%80%94%20Population",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess206.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Density, growth phases, sex ratio, literacy, age structure and migration explain India's uneven population pattern.",
@@ -1961,13 +1961,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess3",
-    "ncertChNum": 1,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 1 PDF (jess3)",
-        "readerHref": "/reader?book=jess3&ch=1&title=Class%209%20Social%20Science%20%E2%80%94%20What%20is%20Democracy%20Why%20Democracy",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess301.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "What counts as democracy, why elected rulers can still disappoint, and why dignity makes democracy the better choice for citizens.",
@@ -2161,13 +2161,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess3",
-    "ncertChNum": 2,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 2 PDF (jess3)",
-        "readerHref": "/reader?book=jess3&ch=2&title=Class%209%20Social%20Science%20%E2%80%94%20Constitutional%20Design",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess302.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Why democratic countries need a written constitution: South Africa's settlement and India's Constituent Assembly story and values.",
@@ -2361,13 +2361,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess3",
-    "ncertChNum": 3,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 3 PDF (jess3)",
-        "readerHref": "/reader?book=jess3&ch=3&title=Class%209%20Social%20Science%20%E2%80%94%20Electoral%20Politics",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess303.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "How elections choose governments, how India's constituency system works, and why money and muscle still challenge electoral fairness in India.",
@@ -2561,13 +2561,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess3",
-    "ncertChNum": 4,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 4 PDF (jess3)",
-        "readerHref": "/reader?book=jess3&ch=4&title=Class%209%20Social%20Science%20%E2%80%94%20Working%20of%20Institutions",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess304.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Parliament makes laws, the executive governs, and courts guard the Constitution - how India's institutions check each other daily.",
@@ -2731,13 +2731,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess3",
-    "ncertChNum": 5,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 5 PDF (jess3)",
-        "readerHref": "/reader?book=jess3&ch=5&title=Class%209%20Social%20Science%20%E2%80%94%20Democratic%20Rights",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess305.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Fundamental Rights protect citizens against state power - six rights, reasonable limits, and courts that enforce them for citizens.",
@@ -2911,13 +2911,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess4",
-    "ncertChNum": 1,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 1 PDF (jess4)",
-        "readerHref": "/reader?book=jess4&ch=1&title=Class%209%20Social%20Science%20%E2%80%94%20The%20Story%20of%20Village%20Palampur",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess401.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Palampur shows how land, labour and capital combine in farming - and why small farmers struggle while non-farm work grows in the village economy.",
@@ -3081,13 +3081,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess4",
-    "ncertChNum": 2,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 2 PDF (jess4)",
-        "readerHref": "/reader?book=jess4&ch=2&title=Class%209%20Social%20Science%20%E2%80%94%20People%20as%20Resource",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess402.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Population becomes an asset only with education and health: human capital, population composition, and the problem of unemployment.",
@@ -3251,13 +3251,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess4",
-    "ncertChNum": 3,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 3 PDF (jess4)",
-        "readerHref": "/reader?book=jess4&ch=3&title=Class%209%20Social%20Science%20%E2%80%94%20Poverty%20as%20a%20Challenge",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess403.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Who is counted poor, why poverty persists, and how employment and food security programmes try to reduce it in India since independence.",
@@ -3446,13 +3446,13 @@
       "CBSE",
       "Foundation"
     ],
-    "ncertBookCode": "jess4",
-    "ncertChNum": 4,
+    "ncertBookCode": null,
+    "ncertChNum": null,
     "additionalPdfs": [
       {
-        "label": "Official NCERT Chapter 4 PDF (jess4)",
-        "readerHref": "/reader?book=jess4&ch=4&title=Class%209%20Social%20Science%20%E2%80%94%20Food%20Security%20in%20India",
-        "externalUrl": "https://ncert.nic.in/textbook/pdf/jess404.pdf"
+        "label": "Official NCERT Class 9 Social Science Books",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/"
       }
     ],
     "excerpt": "Availability, access and affordability of food: buffer stocks, ration shops and the debate over India's food security system today.",

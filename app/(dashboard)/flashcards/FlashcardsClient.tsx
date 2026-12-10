@@ -1,10 +1,19 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Check, Layers, Trophy, X } from 'lucide-react';
 import { MathText } from '@/app/components/MathText';
 import type { Flashcard } from '@/app/components/FlashcardDeck';
+import { useAuth } from '@/lib/auth-context';
+import {
+  compareSrsEntries,
+  getClientId,
+  loadRemoteProgress,
+  mergeProgress,
+  pushProgress,
+  type SrsProgressEntry,
+} from '@/lib/srs-sync';
 
 export interface SrsCard extends Flashcard {
   key: string;
@@ -13,9 +22,12 @@ export interface SrsCard extends Flashcard {
 interface SrsState {
   box: number; // 1..4 learning, 5 = mastered
   due: string; // yyyy-mm-dd
+  updatedAt?: string; // client-clock ISO stamp, written on signed-in marks
+  clientId?: string; // per-install id for sync LWW tie-breaks
 }
 
 const STORAGE_KEY = 'cl-srs-v1';
+const SYNCED_FOR_KEY = 'cl-srs-v1:synced-for';
 const INTERVAL_DAYS: Record<number, number> = { 1: 0, 2: 1, 3: 3, 4: 7, 5: 30 };
 
 function todayStr(offsetDays = 0) {
@@ -68,10 +80,156 @@ export function FlashcardsClient({
   const [sessionDone, setSessionDone] = useState(0);
   const [sessionKnown, setSessionKnown] = useState(0);
 
+  // Cross-device sync (signed-in only; guests stay pure localStorage).
+  // lib/srs-sync fails soft everywhere, so nothing here can break the deck.
+  const { user } = useAuth();
+  const userId = user?.id;
+  const userIdRef = useRef<string | undefined>(undefined);
+  const pushTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const pendingPushRef = useRef(new Map<string, { userId: string; entry: SrsProgressEntry }>());
+
+  const flushPendingPush = useCallback(() => {
+    if (pushTimerRef.current) {
+      clearTimeout(pushTimerRef.current);
+      pushTimerRef.current = null;
+    }
+    if (pendingPushRef.current.size === 0) return;
+    const currentUserId = userIdRef.current;
+    const entries: Record<string, SrsProgressEntry> = {};
+    for (const [key, pending] of pendingPushRef.current) {
+      if (currentUserId && pending.userId === currentUserId) entries[key] = pending.entry;
+    }
+    pendingPushRef.current.clear();
+    if (Object.keys(entries).length === 0) return;
+    try {
+      void Promise.resolve(pushProgress(entries, currentUserId)).catch(() => {});
+    } catch {
+      // best-effort: the card stays dirty and re-pushes on the next mount
+    }
+  }, []);
+
+  const schedulePush = useCallback(
+    (cardKey: string, entry: SrsProgressEntry, forUserId: string) => {
+      pendingPushRef.current.set(cardKey, { userId: forUserId, entry });
+      if (pushTimerRef.current) clearTimeout(pushTimerRef.current);
+      pushTimerRef.current = setTimeout(() => {
+        pushTimerRef.current = null;
+        flushPendingPush();
+      }, 1000);
+    },
+    [flushPendingPush],
+  );
+
+  useEffect(() => {
+    userIdRef.current = userId;
+    // Sign-out (or account switch) stops pushing immediately.
+    if (!userId) pendingPushRef.current.clear();
+  }, [userId]);
+
   useEffect(() => {
     const t = window.setTimeout(() => setStore(loadStore()), 0);
     return () => window.clearTimeout(t);
   }, [cards]);
+
+  // Pull remote progress on mount / sign-in, merge per-card (LWW,
+  // fill-gaps), persist the merged store locally, and push any local
+  // rows that won or were absent remotely. A different user signing in
+  // on this browser gets wholesale-replace from their own remote rows
+  // so the previous user's leftovers are never pushed to their account.
+  useEffect(() => {
+    if (!userId) return;
+    let cancelled = false;
+
+    (async () => {
+      const remote = await loadRemoteProgress(userId);
+      if (cancelled || !remote) return;
+
+      try {
+        let syncedFor: string | null = null;
+        try {
+          syncedFor = window.localStorage.getItem(SYNCED_FOR_KEY);
+        } catch {
+          // storage unavailable — treat as first-ever sign-in
+        }
+
+        const localNow = loadStore();
+        let merged: Record<string, SrsState>;
+        const entriesToPush: Record<string, SrsProgressEntry> = {};
+
+        if (syncedFor !== null && syncedFor !== userId) {
+          merged = { ...remote };
+        } else {
+          merged = { ...mergeProgress(localNow, remote) };
+          const nowIso = new Date().toISOString();
+
+          // Legacy survivors (no timestamp) are re-stamped only after
+          // surviving the merge, then pushed (design section 4.1).
+          for (const [key, entry] of Object.entries(merged)) {
+            if (!entry.updatedAt) {
+              merged[key] = {
+                ...entry,
+                updatedAt: nowIso,
+                clientId: entry.clientId ?? getClientId(),
+              };
+            }
+          }
+
+          for (const [key, entry] of Object.entries(merged)) {
+            const remoteEntry = remote[key];
+            const localEntry = localNow[key];
+            const isLocalWinner =
+              !remoteEntry || (localEntry && compareSrsEntries(localEntry, remoteEntry) > 0);
+            if (isLocalWinner) {
+              entriesToPush[key] = {
+                box: entry.box,
+                due: entry.due,
+                updatedAt: entry.updatedAt ?? nowIso,
+                clientId: entry.clientId ?? getClientId(),
+              };
+            }
+          }
+        }
+
+        setStore(merged);
+        saveStore(merged);
+        try {
+          window.localStorage.setItem(SYNCED_FOR_KEY, userId);
+        } catch {
+          // storage unavailable — sync still worked from memory
+        }
+
+        if (Object.keys(entriesToPush).length > 0) {
+          try {
+            void Promise.resolve(pushProgress(entriesToPush, userId)).catch(() => {});
+          } catch {
+            // best-effort: local winners re-push on the next mount
+          }
+        }
+      } catch {
+        // sync is best-effort; the local store above stays untouched
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [userId]);
+
+  // Best-effort flush of debounced pushes when the tab is hidden/closed
+  // or the deck unmounts; missed pushes self-heal via the pull above.
+  useEffect(() => {
+    const flush = () => flushPendingPush();
+    const onVisibilityChange = () => {
+      if (document.visibilityState === 'hidden') flush();
+    };
+    document.addEventListener('visibilitychange', onVisibilityChange);
+    window.addEventListener('pagehide', flush);
+    return () => {
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+      window.removeEventListener('pagehide', flush);
+      flush();
+    };
+  }, [flushPendingPush]);
 
   const today = todayStr();
   const queue = useMemo(() => {
@@ -99,12 +257,32 @@ export function FlashcardsClient({
     const prevBox = store[current.key]?.box ?? 1;
     const nextBox = known ? Math.min(5, prevBox + 1) : 1;
     const nextDue = todayStr(known ? INTERVAL_DAYS[nextBox] : 1);
-    const nextStore = { ...store, [current.key]: { box: nextBox, due: nextDue } };
+    // Guests keep the exact pre-sync local shape; signed-in marks are
+    // stamped so per-card last-write-wins can order them across devices.
+    const updatedAt = userId ? new Date().toISOString() : undefined;
+    const clientId = userId ? getClientId() : undefined;
+    const nextEntry: SrsState =
+      updatedAt && clientId
+        ? { box: nextBox, due: nextDue, updatedAt, clientId }
+        : { box: nextBox, due: nextDue };
+    const nextStore = { ...store, [current.key]: nextEntry };
     setStore(nextStore);
     saveStore(nextStore);
     setFlipped(false);
     setSessionDone((n) => n + 1);
     if (known) setSessionKnown((n) => n + 1);
+    if (userId && updatedAt && clientId) {
+      try {
+        window.localStorage.setItem(SYNCED_FOR_KEY, userId);
+      } catch {
+        // storage unavailable — the debounced push still attempts
+      }
+      schedulePush(
+        current.key,
+        { box: nextBox, due: nextDue, updatedAt, clientId },
+        userId,
+      );
+    }
   };
 
   if (cards.length === 0) {

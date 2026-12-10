@@ -697,7 +697,7 @@ export const GITHUB_NCERT_CHAPTER_SETS: GitHubChapterSet[] = [
 export interface FullShiftPaper {
   slug: string;
   title: string;
-  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Main 2023' | 'JEE Main 2022' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET';
+  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Main 2023' | 'JEE Main 2022' | 'JEE Main 2021' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET' | 'CBSE Boards';
   shiftLabel: string;
   durationMin: number;
 }
@@ -727,6 +727,32 @@ export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
   { slug: 'jm22-29juns2', title: 'JEE Main 2022 — 29 Jun Evening (MCQ Section)', exam: 'JEE Main 2022', shiftLabel: 'Evening Shift', durationMin: 120 },
   { slug: 'jm22-29juns1', title: 'JEE Main 2022 — 29 Jun Morning (MCQ Section)', exam: 'JEE Main 2022', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm22-30juns1', title: 'JEE Main 2022 — 30 Jun Morning (MCQ Section)', exam: 'JEE Main 2022', shiftLabel: 'Morning Shift', durationMin: 120 },
+{ slug: 'jm21-16mars2', title: 'JEE Main 2021 — 16 Mar Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-16mars1', title: 'JEE Main 2021 — 16 Mar Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-17mars2', title: 'JEE Main 2021 — 17 Mar Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-17mars1', title: 'JEE Main 2021 — 17 Mar Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-18mars2', title: 'JEE Main 2021 — 18 Mar Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-18mars1', title: 'JEE Main 2021 — 18 Mar Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-1seps2', title: 'JEE Main 2021 — 1 Sep Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-20juls2', title: 'JEE Main 2021 — 20 Jul Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-20juls1', title: 'JEE Main 2021 — 20 Jul Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-22juls2', title: 'JEE Main 2021 — 22 Jul Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-24febs2', title: 'JEE Main 2021 — 24 Feb Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-24febs1', title: 'JEE Main 2021 — 24 Feb Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-25febs2', title: 'JEE Main 2021 — 25 Feb Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-25febs1', title: 'JEE Main 2021 — 25 Feb Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-25juls2', title: 'JEE Main 2021 — 25 Jul Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-25juls1', title: 'JEE Main 2021 — 25 Jul Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-26augs2', title: 'JEE Main 2021 — 26 Aug Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-26augs1', title: 'JEE Main 2021 — 26 Aug Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-26febs2', title: 'JEE Main 2021 — 26 Feb Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-26febs1', title: 'JEE Main 2021 — 26 Feb Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-27augs2', title: 'JEE Main 2021 — 27 Aug Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-27augs1', title: 'JEE Main 2021 — 27 Aug Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-27juls2', title: 'JEE Main 2021 — 27 Jul Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-27juls1', title: 'JEE Main 2021 — 27 Jul Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm21-31augs2', title: 'JEE Main 2021 — 31 Aug Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm21-31augs1', title: 'JEE Main 2021 — 31 Aug Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm23-10aprs1', title: 'JEE Main 2023 — 10 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm23-11aprs2', title: 'JEE Main 2023 — 11 Apr Evening (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Evening Shift', durationMin: 120 },
   { slug: 'jm23-11aprs1', title: 'JEE Main 2023 — 11 Apr Morning (MCQ Section)', exam: 'JEE Main 2023', shiftLabel: 'Morning Shift', durationMin: 120 },
@@ -779,11 +805,15 @@ export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
   { slug: 'jm25-7aprs2', title: 'JEE Main 2025 — 7 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
   { slug: 'jm25-7aprs1', title: 'JEE Main 2025 — 7 Apr Morning (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm25-8aprs2', title: 'JEE Main 2025 — 8 Apr Evening (MCQ Section)', exam: 'JEE Main 2025', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'adv2025p1', title: 'JEE Advanced 2025 Paper 1 (39 Qs: MCQ+Numerical; multi-correct excluded)', exam: 'JEE Advanced', shiftLabel: 'IIT Paper 1', durationMin: 180 },
+  { slug: 'adv2025p2', title: 'JEE Advanced 2025 Paper 2 (35 Qs: MCQ+Numerical; multi-correct + 1 bonus excluded)', exam: 'JEE Advanced', shiftLabel: 'IIT Paper 2', durationMin: 180 },
   { slug: 'jee-advance-2023', title: 'JEE Advanced 2023 — Practice Set (35 Qs)', exam: 'JEE Advanced', shiftLabel: 'IIT Paper', durationMin: 180 },
   { slug: 'neet-2023', title: 'NEET UG Official Question Set', exam: 'NEET UG', shiftLabel: 'Medical Entrance', durationMin: 200 },
   { slug: 'bitsat-2022', title: 'BITSAT 2022 Full Paper', exam: 'BITSAT', shiftLabel: 'BITS Pilani', durationMin: 180 },
   { slug: 'comedk-2023', title: 'COMEDK UGET 2023 Paper', exam: 'COMEDK', shiftLabel: 'Engineering', durationMin: 180 },
   { slug: 'mht-cet-2023', title: 'MHT-CET 2023 Full Paper', exam: 'MHT-CET', shiftLabel: 'State CET', durationMin: 180 },
+  { slug: 'cbse10-sci-sqp2025', title: 'CBSE Class X Science — SQP 2025-26 MCQs (16 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
+  { slug: 'cbse10-math-sqp2025', title: 'CBSE Class X Maths Std — SQP 2025-26 MCQs (11 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
 ];
 
 export interface TenthNoteEntry {
