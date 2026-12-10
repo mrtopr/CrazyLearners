@@ -90,7 +90,7 @@ export const SUBJECT_LABELS = {
   economics: 'Economics',
   psychology: 'Psychology',
   sociology: 'Sociology',
-  hindi: 'Hindi',
+  hindi: 'हिन्दी',
   sanskrit: 'Sanskrit',
   accountancy: 'Accountancy',
   businessstudies: 'Business Studies',
@@ -98,14 +98,18 @@ export const SUBJECT_LABELS = {
 
 const pad2 = (n) => String(n).padStart(2, '0');
 
-function chEntry(bundleKey, classGrade, subjectSlug, chapterNumber, title, ncertBookCode, ncertChNum, weightage, examTags, extraPdfs = []) {
-  const slug = title
-    .toLowerCase()
-    .replace(/&/g, 'and')
-    .replace(/[^a-z0-9\s-]/g, '')
-    .trim()
-    .replace(/\s+/g, '-')
-    .replace(/-+/g, '-');
+function chEntry(bundleKey, classGrade, subjectSlug, chapterNumber, title, ncertBookCode, ncertChNum, weightage, examTags, extraPdfs = [], slugOverride = null) {
+  // slugOverride keeps URLs/ids stable when the display title is
+  // non-Latin (e.g. Devanagari Hindi chapter titles).
+  const slug =
+    slugOverride ||
+    title
+      .toLowerCase()
+      .replace(/&/g, 'and')
+      .replace(/[^a-z0-9\s-]/g, '')
+      .trim()
+      .replace(/\s+/g, '-')
+      .replace(/-+/g, '-');
 
   const additionalPdfs = [];
   if (ncertBookCode && ncertChNum) {
@@ -268,21 +272,21 @@ export const SUBJECT_BUNDLES = [
     classGrade: 9,
     subjectSlug: 'hindi',
     chapters: [
-      chEntry('class-9-hindi', 9, 'hindi', 1, "Dhool (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 2, "Do Bachchon Ka Gehra Prem (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 3, "Reed Ki Haddi (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 4, "Tum Kab Aaoge Atithi (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 5, "Naye Ilake Mein (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 6, "Saakhi (Poem)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 7, "Pad (Poem)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 8, "Meri Maa (Poem)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 9, "Ek Phool Ki Chah (Poem)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 10, "Geet (Poem)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 11, "Agnipath (Poem)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 12, "Gillu (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 13, "Smriti (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 14, "Kallu Kumhar Ki Unakoti (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
-      chEntry('class-9-hindi', 9, 'hindi', 15, "Mera Chhota Sa Niji Pustakalaya (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 1, "धूल (गद्य)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'dhool-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 2, "दो बच्चों का गहरा प्रेम (गद्य)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'do-bachchon-ka-gehra-prem-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 3, "रीढ़ की हड्डी (गद्य)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'reed-ki-haddi-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 4, "तुम कब आओगे अतिथि (गद्य)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'tum-kab-aaoge-atithi-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 5, "नए इलाके में (गद्य)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'naye-ilake-mein-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 6, "साखी (कविता)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'saakhi-poem'),
+      chEntry('class-9-hindi', 9, 'hindi', 7, "पद (कविता)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'pad-poem'),
+      chEntry('class-9-hindi', 9, 'hindi', 8, "मेरी माँ (कविता)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'meri-maa-poem'),
+      chEntry('class-9-hindi', 9, 'hindi', 9, "एक फूल की चाह (कविता)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'ek-phool-ki-chah-poem'),
+      chEntry('class-9-hindi', 9, 'hindi', 10, "गीत (कविता)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'geet-poem'),
+      chEntry('class-9-hindi', 9, 'hindi', 11, "अग्निपथ (कविता)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}], 'agnipath-poem'),
+      chEntry('class-9-hindi', 9, 'hindi', 12, "गिल्लू (गद्य)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}], 'gillu-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 13, "स्मृति (गद्य)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}], 'smriti-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 14, "कल्लू कुम्हार की उनकोटी (गद्य)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}], 'kallu-kumhar-ki-unakoti-prose'),
+      chEntry('class-9-hindi', 9, 'hindi', 15, "मेरा छोटा-सा निजी पुस्तकालय (गद्य)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}], 'mera-chhota-sa-niji-pustakalaya-prose'),
     ],
   },
   {
@@ -420,23 +424,23 @@ export const SUBJECT_BUNDLES = [
     classGrade: 10,
     subjectSlug: 'hindi',
     chapters: [
-      chEntry('class-10-hindi', 10, 'hindi', 1, "Surdas Ke Pad (Poetry)", 'jhks1', 1, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 2, "Ram-Lakshman-Parshuram Samvad (Poetry)", 'jhks1', 2, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 3, "Atmakathya (Poetry)", 'jhks1', 3, 'Medium', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 4, "Utsah aur At Nahi Rahi (Poetry)", 'jhks1', 4, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 5, "Yah Danturit Muskan aur Fasal (Poetry)", 'jhks1', 5, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 6, "Sangatkar (Poetry)", 'jhks1', 6, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 7, "Netaji ka Chashma (Prose)", 'jhks1', 7, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 8, "Balgobin Bhagat (Prose)", 'jhks1', 8, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 9, "Lakhnavi Andaz (Prose)", 'jhks1', 9, 'Medium', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 10, "Ek Kahani Yah Bhi (Prose)", 'jhks1', 10, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 11, "Naubatkhane mein Ibadat (Prose)", 'jhks1', 11, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 12, "Sanskriti (Prose)", 'jhks1', 12, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 13, "Mata ka Aanchal (Supplementary)", 'jhkr1', 1, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 14, "George Pancham ki Naak (Supplementary)", 'jhkr1', 2, 'High', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 15, "Sana-Sana Haath Jodi (Supplementary)", 'jhkr1', 3, 'Medium', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 16, "Ehi Thaiyan Jhulani Herani Ho Rama (Supplementary)", 'jhkr1', 4, 'Medium', ['CBSE', 'CUET UG']),
-      chEntry('class-10-hindi', 10, 'hindi', 17, "Main Kyon Likhta Hoon (Supplementary)", 'jhkr1', 5, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 1, "सूरदास के पद (कविता)", 'jhks1', 1, 'High', ['CBSE', 'CUET UG'], [], 'surdas-ke-pad-poetry'),
+      chEntry('class-10-hindi', 10, 'hindi', 2, "राम-लक्ष्मण-परशुराम संवाद (कविता)", 'jhks1', 2, 'High', ['CBSE', 'CUET UG'], [], 'ram-lakshman-parshuram-samvad-poetry'),
+      chEntry('class-10-hindi', 10, 'hindi', 3, "आत्मकथ्य (कविता)", 'jhks1', 3, 'Medium', ['CBSE', 'CUET UG'], [], 'atmakathya-poetry'),
+      chEntry('class-10-hindi', 10, 'hindi', 4, "उत्साह और अति नहीं रही (कविता)", 'jhks1', 4, 'High', ['CBSE', 'CUET UG'], [], 'utsah-aur-at-nahi-rahi-poetry'),
+      chEntry('class-10-hindi', 10, 'hindi', 5, "यह दंतुरित मुस्कान और फसल (कविता)", 'jhks1', 5, 'High', ['CBSE', 'CUET UG'], [], 'yah-danturit-muskan-aur-fasal-poetry'),
+      chEntry('class-10-hindi', 10, 'hindi', 6, "संगतकार (कविता)", 'jhks1', 6, 'High', ['CBSE', 'CUET UG'], [], 'sangatkar-poetry'),
+      chEntry('class-10-hindi', 10, 'hindi', 7, "नेताजी का चश्मा (गद्य)", 'jhks1', 7, 'High', ['CBSE', 'CUET UG'], [], 'netaji-ka-chashma-prose'),
+      chEntry('class-10-hindi', 10, 'hindi', 8, "बालगोबिन भगत (गद्य)", 'jhks1', 8, 'High', ['CBSE', 'CUET UG'], [], 'balgobin-bhagat-prose'),
+      chEntry('class-10-hindi', 10, 'hindi', 9, "लखनवी अंदाज़ (गद्य)", 'jhks1', 9, 'Medium', ['CBSE', 'CUET UG'], [], 'lakhnavi-andaz-prose'),
+      chEntry('class-10-hindi', 10, 'hindi', 10, "एक कहानी यह भी (गद्य)", 'jhks1', 10, 'High', ['CBSE', 'CUET UG'], [], 'ek-kahani-yah-bhi-prose'),
+      chEntry('class-10-hindi', 10, 'hindi', 11, "नौबतखाने में इबादत (गद्य)", 'jhks1', 11, 'High', ['CBSE', 'CUET UG'], [], 'naubatkhane-mein-ibadat-prose'),
+      chEntry('class-10-hindi', 10, 'hindi', 12, "संस्कृति (गद्य)", 'jhks1', 12, 'High', ['CBSE', 'CUET UG'], [], 'sanskriti-prose'),
+      chEntry('class-10-hindi', 10, 'hindi', 13, "माता का आँचल (पूरक पाठ)", 'jhkr1', 1, 'High', ['CBSE', 'CUET UG'], [], 'mata-ka-aanchal-supplementary'),
+      chEntry('class-10-hindi', 10, 'hindi', 14, "जॉर्ज पंचम की नाक (पूरक पाठ)", 'jhkr1', 2, 'High', ['CBSE', 'CUET UG'], [], 'george-pancham-ki-naak-supplementary'),
+      chEntry('class-10-hindi', 10, 'hindi', 15, "साना-साना हाथ जोड़ि (पूरक पाठ)", 'jhkr1', 3, 'Medium', ['CBSE', 'CUET UG'], [], 'sana-sana-haath-jodi-supplementary'),
+      chEntry('class-10-hindi', 10, 'hindi', 16, "एही ठैयाँ झूलनी हेरानी हो रामा (पूरक पाठ)", 'jhkr1', 4, 'Medium', ['CBSE', 'CUET UG'], [], 'ehi-thaiyan-jhulani-herani-ho-rama-supplementary'),
+      chEntry('class-10-hindi', 10, 'hindi', 17, "मैं क्यों लिखता हूँ (पूरक पाठ)", 'jhkr1', 5, 'Medium', ['CBSE', 'CUET UG'], [], 'main-kyon-likhta-hoon-supplementary'),
     ],
   },
   {
@@ -550,20 +554,20 @@ export const SUBJECT_BUNDLES = [
     classGrade: 10,
     subjectSlug: 'hindi',
     chapters: [
-      chEntry('class-10-up-hindi', 10, 'hindi', 1, "Hindi Gadya Sahitya Ka Itihas", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 2, "Mitrata Ram Chandra Shukla", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 3, "Mamta Jaishankar Prasad", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 4, "Bharatiya Sanskriti Aur Ajanta", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 5, "Kya Likhun Aur Irshya Tu Na Gayi Mere Man Se", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 6, "Paani Mein Chanda Aur Chand Par Aadmi", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 7, "Hindi Kavita Ka Itihas Ritikal Aur Aadhunik Kaal", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 8, "Surdas Tulsidas Raskhan Aur Bihari", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 9, "Rashtriya Kavita Swadesh Prem Aur Haldighati", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 10, "Mahadevi Verma Pant Aur Kedar Nath Singh", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 11, "Khand Kavya", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 12, "Kavya Saundarya Ras Alankar Aur Chhand", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 13, "Sanskrit Khand", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
-      chEntry('class-10-up-hindi', 10, 'hindi', 14, "Vyakaran Patra Lekhan Aur Nibandh", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
+      chEntry('class-10-up-hindi', 10, 'hindi', 1, "हिन्दी गद्य साहित्य का इतिहास", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'hindi-gadya-sahitya-ka-itihas'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 2, "मित्रता — रामचन्द्र शुक्ल", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'mitrata-ram-chandra-shukla'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 3, "ममता — जयशंकर प्रसाद", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'mamta-jaishankar-prasad'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 4, "भारतीय संस्कृति और अजंता", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'bharatiya-sanskriti-aur-ajanta'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 5, "क्या लिखूँ और ईर्ष्या तू न गई मेरे मन से", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'kya-likhun-aur-irshya-tu-na-gayi-mere-man-se'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 6, "पानी में चंदा और चाँद पर आदमी", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'paani-mein-chanda-aur-chand-par-aadmi'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 7, "हिन्दी कविता का इतिहास: रीतिकाल और आधुनिक काल", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'hindi-kavita-ka-itihas-ritikal-aur-aadhunik-kaal'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 8, "सूरदास, तुलसीदास, रसखान और बिहारी", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'surdas-tulsidas-raskhan-aur-bihari'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 9, "राष्ट्रीय कविता: स्वदेश प्रेम और हल्दीघाटी", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'rashtriya-kavita-swadesh-prem-aur-haldighati'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 10, "महादेवी वर्मा, पंत और केदारनाथ सिंह", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'mahadevi-verma-pant-aur-kedar-nath-singh'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 11, "खंडकाव्य", null, null, 'Medium', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'khand-kavya'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 12, "काव्य-सौंदर्य: रस, अलंकार और छंद", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'kavya-saundarya-ras-alankar-aur-chhand'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 13, "संस्कृत खंड", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'sanskrit-khand'),
+      chEntry('class-10-up-hindi', 10, 'hindi', 14, "व्याकरण, पत्र-लेखन और निबंध", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}], 'vyakaran-patra-lekhan-aur-nibandh'),
     ],
   },
   {

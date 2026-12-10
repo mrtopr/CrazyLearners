@@ -134,7 +134,8 @@ export default function RootLayout({
                 "description": "Free JEE, NEET, and Class 9-12 preparation platform including PYQs, NCERT books, CBT simulator, and curated study resources.",
                 "logo": "https://crazylearners.in/logo.png",
                 "sameAs": [
-                  "https://t.me/CrazyLearners",
+                  "https://t.me/xCrazyLearners",
+                "https://t.me/RoyalBenchers",
                   "https://youtube.com/@CrazyLearnersofficial",
                 ],
               }),

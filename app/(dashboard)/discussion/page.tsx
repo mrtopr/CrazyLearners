@@ -118,7 +118,7 @@ export default function DiscussionPage() {
             <BrainCircuit className="w-4 h-4" style={{ color: 'var(--brand)' }} />
             AI Doubt Solver
           </Link>
-          <a href="https://t.me/CrazyLearners" target="_blank" rel="noopener noreferrer" className="btn btn-primary text-xs">
+          <a href="https://t.me/xCrazyLearners" target="_blank" rel="noopener noreferrer" className="btn btn-primary text-xs">
             <Send className="w-3.5 h-3.5" />
             Telegram Community
           </a>

@@ -22,5 +22,5 @@ CrazyLearners is a free, mobile-first JEE, NEET, and Class 9–12 Foundation stu
 
 ## Constraints & Commitments
 - **Zero login gate:** All tools (CBT simulator, PYQs, NCERT reader, planner, bookmarks, doubts) work immediately for guests via local persistence.
-- **Copyright & attribution:** Never rehost copyrighted coaching PDFs; link to official portals (`ncert.nic.in`, `nta.ac.in`, `jeearchive.in`, `neetarchive.in`, Amazon affiliate/reference links). Preserve CrazyLearners attribution (`© 2026 CrazyLearners by Sachin Kumar`) and Telegram/YouTube links (`https://t.me/CrazyLearners`, `https://youtube.com/@CrazyLearnersofficial`).
+- **Copyright & attribution:** Never rehost copyrighted coaching PDFs; link to official portals (`ncert.nic.in`, `nta.ac.in`, `jeearchive.in`, `neetarchive.in`, Amazon affiliate/reference links). Preserve CrazyLearners attribution (`© 2026 CrazyLearners by Sachin Kumar`) and Telegram/YouTube links (`https://t.me/xCrazyLearners` main, `https://t.me/RoyalBenchers` backup, `https://youtube.com/@CrazyLearnersofficial`).
 - **Dark mode essential:** Full light and dark mode support for late-night study sessions, meeting WCAG AA contrast (`>= 4.5:1` body, `>= 3:1` large text).

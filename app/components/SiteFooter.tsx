@@ -20,13 +20,23 @@ export function SiteFooter() {
             </p>
             <div className="flex items-center gap-2.5 pt-1">
               <a
-                href="https://t.me/CrazyLearners"
+                href="https://t.me/xCrazyLearners"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-secondary text-xs py-2 px-3"
               >
                 <Send className="w-3.5 h-3.5" />
-                Telegram
+                Telegram @xCrazyLearners
+              </a>
+              <a
+                href="https://t.me/RoyalBenchers"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-ghost text-xs py-2 px-3"
+                title="Backup channel"
+              >
+                <Send className="w-3.5 h-3.5" />
+                Backup @RoyalBenchers
               </a>
               <a
                 href="https://youtube.com/@CrazyLearnersofficial"

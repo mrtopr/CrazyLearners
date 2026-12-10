@@ -3,7 +3,7 @@ import * as cheerio from 'cheerio';
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
-  const channel = searchParams.get('channel') || 'CrazyLearners';
+  const channel = searchParams.get('channel') || 'xCrazyLearners';
 
   try {
     // We scrape the public preview page of the Telegram channel

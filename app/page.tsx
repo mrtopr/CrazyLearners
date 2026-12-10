@@ -546,7 +546,7 @@ export default function HomePage() {
                     <ArrowRight className="w-4 h-4" />
                   </Link>
                   <a
-                    href="https://t.me/CrazyLearners"
+                    href="https://t.me/xCrazyLearners"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn px-6 py-3 text-sm border border-[#334155] text-[#F8FAFC] hover:border-[#60A5FA]"

@@ -101,7 +101,7 @@ export function PremiumWaitlist() {
         </div>
         <div className="flex flex-wrap items-center justify-center gap-2.5">
           <a
-            href="https://t.me/CrazyLearners"
+            href="https://t.me/xCrazyLearners"
             target="_blank"
             rel="noopener noreferrer"
             className="btn inline-flex items-center gap-1.5 px-5 py-2.5 text-sm font-bold text-[#FFF7E0]"
@@ -113,6 +113,18 @@ export function PremiumWaitlist() {
             Continue studying free
           </Link>
         </div>
+        <p className="text-[11px]" style={{ color: 'var(--text-4)' }}>
+          Backup channel if the main one is ever down:{' '}
+          <a
+            href="https://t.me/RoyalBenchers"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold hover:underline"
+            style={{ color: 'var(--amber)' }}
+          >
+            @RoyalBenchers
+          </a>
+        </p>
         <button
           type="button"
           onClick={reset}

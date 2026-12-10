@@ -104,7 +104,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: 'How will I know when my invite opens?',
-    a: 'Watch the Telegram channel (t.me/CrazyLearners) and revisit this page — your waitlist confirmation is saved on this device, and Batch 01 invites open there first.',
+    a: 'Watch the main Telegram channel (@xCrazyLearners — backup: @RoyalBenchers) and revisit this page — your waitlist confirmation is saved on this device, and Batch 01 invites open there first.',
   },
 ];
 
