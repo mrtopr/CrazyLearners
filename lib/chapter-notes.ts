@@ -262,6 +262,14 @@ export function getChapterNote(
 }
 
 export function getCanonicalChapterPath(meta: ManifestChapterMeta): string {
+  // ICSE/ISC/UP/MH bundles live on their own tracks — their chapters are
+  // not reachable under the plain class-{grade} route (the grade track
+  // resolves to the first matching CBSE bundle), so canonicalise them to
+  // their track URLs to keep sitemap/metadata free of dead duplicates.
+  if (meta.bundleKey.startsWith('class-10-icse-')) return `/notes/icse/${meta.subjectSlug}/${meta.slug}`;
+  if (meta.bundleKey.startsWith('class-12-isc-')) return `/notes/isc/${meta.subjectSlug}/${meta.slug}`;
+  if (meta.bundleKey.startsWith('class-10-up-')) return `/notes/upboard/${meta.subjectSlug}/${meta.slug}`;
+  if (meta.bundleKey.startsWith('class-10-mh-')) return `/notes/mhboard/${meta.subjectSlug}/${meta.slug}`;
   return `/notes/class-${meta.classGrade}/${meta.subjectSlug}/${meta.slug}`;
 }
 
