@@ -89,6 +89,10 @@
         {
           "label": "Syllabus base",
           "value": "NCERT Class 11 + 12, deeper application level"
+        },
+        {
+          "label": "Official previous papers (with keys)",
+          "value": "IIT-published Paper 1 + Paper 2 PDFs for 2023, 2024 and 2025 are linked below (past_qps archive on jeeadv.ac.in) — practise from the official papers; CrazyLearners links them rather than rehosting, as the papers are All-Rights-Reserved"
         }
       ],
       "searchTopics": [
@@ -98,7 +102,27 @@
       ],
       "internalLinks": [
         {
-          "label": "JEE Advanced 2023 paper in CBT",
+          "label": "Official Advanced 2025 Paper 1 (PDF with keys)",
+          "href": "https://jeeadv.ac.in/past_qps/2025_1_English.pdf"
+        },
+        {
+          "label": "Official Advanced 2025 Paper 2 (PDF with keys)",
+          "href": "https://jeeadv.ac.in/past_qps/2025_2_English.pdf"
+        },
+        {
+          "label": "Official Advanced 2024 Paper 1 (PDF with keys)",
+          "href": "https://jeeadv.ac.in/past_qps/2024_1_English.pdf"
+        },
+        {
+          "label": "Official Advanced 2024 Paper 2 (PDF with keys)",
+          "href": "https://jeeadv.ac.in/past_qps/2024_2_English.pdf"
+        },
+        {
+          "label": "Official Advanced 2023 papers archive",
+          "href": "https://jeeadv.ac.in/archive.html"
+        },
+        {
+          "label": "JEE Advanced 2023 practice set in CBT (35 Qs)",
           "href": "/cbt?sqp=jee-advance-2023"
         },
         {

@@ -22,7 +22,9 @@ export type SubjectSlug =
   | 'psychology'
   | 'sociology'
   | 'accountancy'
-  | 'businessstudies';
+  | 'businessstudies'
+  | 'hindi'
+  | 'sanskrit';
 
 export interface ChapterTable {
   caption?: string;

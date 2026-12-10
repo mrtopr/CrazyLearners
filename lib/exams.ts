@@ -1,5 +1,6 @@
 import examCornersJson from '../db/exam-corners.json';
 import cbsePapersJson from '../db/cbse-sample-papers.json';
+import boardPaperLinksJson from '../db/board-paper-links.json';
 
 export interface ExamPatternRow {
   label: string;
@@ -58,6 +59,23 @@ export interface CbsePaperClassWithUrls {
   classLabel: string;
   folder: string;
   subjects: CbsePaperSubjectWithUrls[];
+}
+
+export interface BoardPaperLink {
+  label: string;
+  url: string;
+  board?: string;
+}
+
+export interface BoardPaperLinks {
+  note: string;
+  cbsePrevious: BoardPaperLink[];
+  icse: BoardPaperLink[];
+  stateBoards: BoardPaperLink[];
+}
+
+export function getBoardPaperLinks(): BoardPaperLinks {
+  return boardPaperLinksJson as BoardPaperLinks;
 }
 
 export function getCbseSamplePapers(): {

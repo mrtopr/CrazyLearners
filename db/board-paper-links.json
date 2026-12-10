@@ -1,0 +1,148 @@
+{
+  "note": "Official board paper/model-paper links verified 2026-12-10 via execute fetch with a Mozilla UA (HEAD probe, GET fallback): only HTTP 200 URLs are listed (30 entries: CBSE 8, ICSE/ISC 3, UP Board (UPMSP) 5, Maharashtra Board (MSBSHSE) 6, Karnataka Board (KSEAB) 4, Haryana Board (BSEH) 4). CISCE cisce.org HTML specimen-paper pages returned 403 on both HEAD and GET (exists, bot-blocked) and are excluded; the 3 listed CISCE PDFs under /wp-content/uploads/ returned 200 application/pdf. Karnataka II-PUC index returns 200 on GET (that server returns 404 to HEAD). CBSE direct links are subject ZIP archives of all sets — prefer the archive index on mobile. Papers stay on the board's server; re-check sources before each exam cycle.",
+  "cbsePrevious": [
+    {
+      "label": "CBSE Previous Years' Question Papers — official archive index (Class X & XII, 2023–2026)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper.html"
+    },
+    {
+      "label": "Class XII Physics 2025 question papers (ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/PHYSICS.zip"
+    },
+    {
+      "label": "Class XII Chemistry 2024 question papers (ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/CHEMISTRY.zip"
+    },
+    {
+      "label": "Class XII Biology 2024 question papers (ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/XII/BIOLOGY.zip"
+    },
+    {
+      "label": "Class XII Mathematics 2025 question papers (ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/XII/MATHEMATICS.zip"
+    },
+    {
+      "label": "Class XII Physics 2023 question papers (ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2023/XII/PHYSICS.zip"
+    },
+    {
+      "label": "Class X Science 2025 question papers (086, ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2025/X/086_Science.zip"
+    },
+    {
+      "label": "Class X Mathematics (Standard) 2024 question papers (ZIP, all sets)",
+      "url": "https://www.cbse.gov.in/cbsenew/question-paper/2024/X/MATHEMATICS_STANDARD.zip"
+    }
+  ],
+  "icse": [
+    {
+      "label": "ICSE 2026 Specimen — Physics, Science Paper 1 (521)",
+      "url": "https://cisce.org/wp-content/uploads/2025/11/ICSE-2026-SPECIMEN-521-SCI1.pdf"
+    },
+    {
+      "label": "ICSE 2027 Specimen — Physics, Science Paper 1 (521) QP + Marking Scheme",
+      "url": "https://cisce.org/wp-content/uploads/2026/07/ICSE-2027-SPECIMEN-521-PHYSICS-QP-MS-1.pdf"
+    },
+    {
+      "label": "ISC (Class XII) 2026 Specimen — Physics Paper 1 (861A) + Answer Key",
+      "url": "https://cisce.org/wp-content/uploads/2025/08/861A-PHYSICS-PAPER-1-SQP-AK.pdf"
+    }
+  ],
+  "stateBoards": [
+    {
+      "board": "UP Board (UPMSP)",
+      "label": "UP Board Model Papers — official index (Class 9–12)",
+      "url": "https://upmsp.edu.in/Board_ModelPaper.aspx"
+    },
+    {
+      "board": "UP Board (UPMSP)",
+      "label": "Class X Science model paper (931)",
+      "url": "https://upmsp.edu.in/Downloads/ModelPaper/class10/931-Science.pdf"
+    },
+    {
+      "board": "UP Board (UPMSP)",
+      "label": "Class X Mathematics model paper (928)",
+      "url": "https://upmsp.edu.in/Downloads/ModelPaper/class10/928-Math.pdf"
+    },
+    {
+      "board": "UP Board (UPMSP)",
+      "label": "Class XII Physics model paper (151)",
+      "url": "https://upmsp.edu.in/Downloads/ModelPaper/class12/151-Physics.pdf"
+    },
+    {
+      "board": "UP Board (UPMSP)",
+      "label": "Class XII Chemistry model paper (152)",
+      "url": "https://upmsp.edu.in/Downloads/ModelPaper/class12/152-Chemistry.pdf"
+    },
+    {
+      "board": "Maharashtra Board (MSBSHSE)",
+      "label": "Maharashtra Question Papers portal — HSC/SSC previous papers index (March/July sessions)",
+      "url": "https://www.mahahsscboard.in/en/questionPaper"
+    },
+    {
+      "board": "Maharashtra Board (MSBSHSE)",
+      "label": "HSC Class XII Physics — March 2025 paper, English PDF (54)",
+      "url": "https://state-board-strapi-upload.blr1.digitaloceanspaces.com/J_287_3a6bdb5161.pdf"
+    },
+    {
+      "board": "Maharashtra Board (MSBSHSE)",
+      "label": "HSC Class XII Chemistry — March 2025 paper, English PDF (55)",
+      "url": "https://state-board-strapi-upload.blr1.digitaloceanspaces.com/J_302_2de44977f4.pdf"
+    },
+    {
+      "board": "Maharashtra Board (MSBSHSE)",
+      "label": "HSC Class XII Biology — March 2025 paper, English PDF (56)",
+      "url": "https://state-board-strapi-upload.blr1.digitaloceanspaces.com/J_355_1ce0cc6b8b.pdf"
+    },
+    {
+      "board": "Maharashtra Board (MSBSHSE)",
+      "label": "SSC Class X Science & Technology-I — March 2025 paper, English PDF (72)",
+      "url": "https://state-board-strapi-upload.blr1.digitaloceanspaces.com/N_840_2f3061701c.pdf"
+    },
+    {
+      "board": "Maharashtra Board (MSBSHSE)",
+      "label": "SSC Class X Mathematics-I (Algebra) — March 2025 paper, English PDF (71)",
+      "url": "https://state-board-strapi-upload.blr1.digitaloceanspaces.com/N_819_146b96b0bf.pdf"
+    },
+    {
+      "board": "Karnataka Board (KSEAB)",
+      "label": "Karnataka SSLC Model Question Papers 2026-27 — official index",
+      "url": "https://kseeb.karnataka.gov.in/QP2026/"
+    },
+    {
+      "board": "Karnataka Board (KSEAB)",
+      "label": "Karnataka SSLC 2026 Exam-1 Question Papers — official index",
+      "url": "https://kseeb.karnataka.gov.in/QP2026E1E2/SSLC2026Exam1_QP"
+    },
+    {
+      "board": "Karnataka Board (KSEAB)",
+      "label": "Karnataka SSLC 2026 Exam-2 Question Papers — official index",
+      "url": "https://kseeb.karnataka.gov.in/QP2026E1E2/SSLC2026Exam2_QP"
+    },
+    {
+      "board": "Karnataka Board (KSEAB)",
+      "label": "Karnataka II PUC (Class XII) Question Papers & Model Answers — official index page",
+      "url": "https://kseab.karnataka.gov.in/552/question-paper---ii-puc/en"
+    },
+    {
+      "board": "Haryana Board (BSEH)",
+      "label": "Haryana Model Papers & Stepwise Marking Schemes 2025-26 — official index (Class 9–12)",
+      "url": "https://bseh.org.in/model-paper-stepwise-marking-scheme-classwise-202526"
+    },
+    {
+      "board": "Haryana Board (BSEH)",
+      "label": "Class X Science model paper 2025-26 (BSEH PDF)",
+      "url": "https://bseh.org.in/uploads/files/10eea3f5dbca45e1b96fc71c6ed84826.pdf"
+    },
+    {
+      "board": "Haryana Board (BSEH)",
+      "label": "Class XII Physics model paper 2025-26 (BSEH PDF)",
+      "url": "https://bseh.org.in/uploads/files/5d7a7e7245e0e1d697e6e3dcc0846801.pdf"
+    },
+    {
+      "board": "Haryana Board (BSEH)",
+      "label": "Haryana Sr. Secondary (Class XII) Old Question Papers March 2025 — official page (subject sets linked from this page)",
+      "url": "https://bseh.org.in/srsec-old-question-paper-march-2025"
+    }
+  ]
+}

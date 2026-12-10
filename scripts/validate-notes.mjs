@@ -70,7 +70,7 @@ function main() {
       if ((actual.sections || []).length < 4) errors.push(`${actual.id}: <4 sections`);
       // Humanities/English chapters legitimately carry few/no formulas
       // (key terms live in sections/rapid-revision instead).
-      const FORMULA_EXEMPT = ['socialscience', 'english', 'history', 'politicalscience', 'geography', 'economics', 'psychology', 'sociology', 'accountancy', 'businessstudies'];
+      const FORMULA_EXEMPT = ['socialscience', 'english', 'history', 'politicalscience', 'geography', 'economics', 'psychology', 'sociology', 'accountancy', 'businessstudies', 'hindi', 'sanskrit'];
       if (!FORMULA_EXEMPT.includes(actual.subjectSlug) && (actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
       if ((actual.rapidRevision || []).length < 5) errors.push(`${actual.id}: <5 rapidRevision items`);
       if ((actual.faqs || []).length < 3) errors.push(`${actual.id}: <3 FAQs`);

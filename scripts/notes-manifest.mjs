@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (402 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (477 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -9,21 +9,21 @@ export const TRACK_CONFIG = [
     title: 'Class 9 Foundation',
     shortTitle: 'Class 9',
     description: 'Complete NCERT Class 9 Science, Mathematics, Social Science and English (Beehive prose + poetry) detailed readable notes, key formulas, solved examples, and 5-minute rapid revision sheets.',
-    subjects: ['science', 'mathematics', 'socialscience', 'english'],
+    subjects: ['science', 'mathematics', 'socialscience', 'english', 'hindi', 'sanskrit'],
   },
   {
     slug: 'class-10',
     title: 'Class 10 Boards & Foundation',
     shortTitle: 'Class 10',
     description: 'Board-aligned NCERT Class 10 Science, Mathematics, Social Science and English (First Flight prose) complete readable notes, equations, diagrams-in-text, and rapid revision summaries.',
-    subjects: ['science', 'mathematics', 'socialscience', 'english'],
+    subjects: ['science', 'mathematics', 'socialscience', 'english', 'hindi', 'sanskrit'],
   },
   {
     slug: 'class-11',
     title: 'Class 11 (Boards + JEE / NEET Core)',
     shortTitle: 'Class 11',
     description: 'Full NCERT Class 11 Physics, Chemistry, Mathematics, and Biology readable chapter notes with derivations, KaTeX formula sheets, and exam traps.',
-    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'geography', 'politicalscience', 'history', 'psychology', 'sociology', 'accountancy', 'businessstudies'],
+    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'geography', 'politicalscience', 'history', 'psychology', 'sociology', 'accountancy', 'businessstudies', 'economics'],
   },
   {
     slug: 'class-12',
@@ -62,6 +62,8 @@ export const SUBJECT_LABELS = {
   economics: 'Economics',
   psychology: 'Psychology',
   sociology: 'Sociology',
+  hindi: 'Hindi',
+  sanskrit: 'Sanskrit',
   accountancy: 'Accountancy',
   businessstudies: 'Business Studies',
 };
@@ -233,6 +235,46 @@ export const SUBJECT_BUNDLES = [
     ],
   },
 
+  {
+    bundleKey: 'class-9-hindi',
+    classGrade: 9,
+    subjectSlug: 'hindi',
+    chapters: [
+      chEntry('class-9-hindi', 9, 'hindi', 1, "Dhool (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 2, "Do Bachchon Ka Gehra Prem (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 3, "Reed Ki Haddi (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 4, "Tum Kab Aaoge Atithi (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 5, "Naye Ilake Mein (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 6, "Saakhi (Poem)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 7, "Pad (Poem)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 8, "Meri Maa (Poem)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 9, "Ek Phool Ki Chah (Poem)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 10, "Geet (Poem)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 11, "Agnipath (Poem)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sparsh Book Page (ihsp1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsp1=0-10"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 12, "Gillu (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 13, "Smriti (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 14, "Kallu Kumhar Ki Unakoti (Prose)", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
+      chEntry('class-9-hindi', 9, 'hindi', 15, "Mera Chhota Sa Niji Pustakalaya (Prose)", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Hindi Sanchayan Book Page (ihsa1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsa1=0-4"}]),
+    ],
+  },
+  {
+    bundleKey: 'class-9-sanskrit',
+    classGrade: 9,
+    subjectSlug: 'sanskrit',
+    chapters: [
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 1, "Bharati Vasantagiti", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 2, "Svarnakakah", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 3, "Godohanam", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 4, "Kartavyaparayanah Munih", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 5, "Nasti Tyagasamam Sukham", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 6, "Kakabhasha", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 7, "Dharmabuddhih", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 8, "Kutajah", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 9, "Bhramanam Vivadashcha", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 10, "Sampattau Cha Vipattau Cha", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+      chEntry('class-9-sanskrit', 9, 'sanskrit', 11, "Vidya Dadati Viniyam", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 9 Sanskrit Textbook Page (ihsh1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?ihsh1=0-16"}]),
+    ],
+  },
   // ── CLASS 10 ──
   {
     bundleKey: 'class-10-science',
@@ -345,6 +387,47 @@ export const SUBJECT_BUNDLES = [
     ],
   },
 
+  {
+    bundleKey: 'class-10-hindi',
+    classGrade: 10,
+    subjectSlug: 'hindi',
+    chapters: [
+      chEntry('class-10-hindi', 10, 'hindi', 1, "Surdas Ke Pad (Poetry)", 'jhks1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 2, "Ram-Lakshman-Parshuram Samvad (Poetry)", 'jhks1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 3, "Atmakathya (Poetry)", 'jhks1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 4, "Utsah aur At Nahi Rahi (Poetry)", 'jhks1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 5, "Yah Danturit Muskan aur Fasal (Poetry)", 'jhks1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 6, "Sangatkar (Poetry)", 'jhks1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 7, "Netaji ka Chashma (Prose)", 'jhks1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 8, "Balgobin Bhagat (Prose)", 'jhks1', 8, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 9, "Lakhnavi Andaz (Prose)", 'jhks1', 9, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 10, "Ek Kahani Yah Bhi (Prose)", 'jhks1', 10, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 11, "Naubatkhane mein Ibadat (Prose)", 'jhks1', 11, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 12, "Sanskriti (Prose)", 'jhks1', 12, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 13, "Mata ka Aanchal (Supplementary)", 'jhkr1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 14, "George Pancham ki Naak (Supplementary)", 'jhkr1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 15, "Sana-Sana Haath Jodi (Supplementary)", 'jhkr1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 16, "Ehi Thaiyan Jhulani Herani Ho Rama (Supplementary)", 'jhkr1', 4, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-hindi', 10, 'hindi', 17, "Main Kyon Likhta Hoon (Supplementary)", 'jhkr1', 5, 'Medium', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-10-sanskrit',
+    classGrade: 10,
+    subjectSlug: 'sanskrit',
+    chapters: [
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 1, "Shuchih Paryavaranam", 'jhsk1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 2, "Buddhih Balavati Sada", 'jhsk1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 3, "Vyayamah Sarvada Pathyah", 'jhsk1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 4, "Shishulalanam", 'jhsk1', 4, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 5, "Janani Janmabhumishcha", 'jhsk1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 6, "Subhashitani", 'jhsk1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 7, "Sauhardam Prakriteh Shobha", 'jhsk1', 7, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 8, "Vichitrah Sakshi", 'jhsk1', 8, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 9, "Suktayah", 'jhsk1', 9, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-10-sanskrit', 10, 'sanskrit', 10, "Bhukampavibhishika", 'jhsk1', 10, 'Medium', ['CBSE', 'CUET UG']),
+    ],
+  },
   // ── CLASS 11 ──
   {
     bundleKey: 'class-11-physics',
@@ -461,6 +544,16 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-11-politicalscience', 11, 'politicalscience', 8, "Local Governments", 'keps2', 8, 'Medium', ['CBSE', 'CUET UG']),
       chEntry('class-11-politicalscience', 11, 'politicalscience', 9, "Constitution as a Living Document", 'keps2', 9, 'Medium', ['CBSE', 'CUET UG']),
       chEntry('class-11-politicalscience', 11, 'politicalscience', 10, "The Philosophy of the Constitution", 'keps2', 10, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 11, "Political Theory: An Introduction", 'keps1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 12, "Freedom", 'keps1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 13, "Equality", 'keps1', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 14, "Social Justice", 'keps1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 15, "Rights", 'keps1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 16, "Citizenship", 'keps1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 17, "Nationalism", 'keps1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 18, "Secularism", 'keps1', 8, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 19, "Peace", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 11 Political Theory Book (keps1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?keps1=0-8"}]),
+      chEntry('class-11-politicalscience', 11, 'politicalscience', 20, "Development", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 11 Political Theory Book (keps1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?keps1=0-8"}]),
     ],
   },
   {
@@ -537,6 +630,25 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-11-businessstudies', 11, 'businessstudies', 9, "Small Business", 'kebs1', 9, 'Medium', ['CBSE', 'CUET UG']),
       chEntry('class-11-businessstudies', 11, 'businessstudies', 10, "Internal Trade", 'kebs1', 10, 'Medium', ['CBSE', 'CUET UG']),
       chEntry('class-11-businessstudies', 11, 'businessstudies', 11, "International Business", 'kebs1', 11, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-11-economics',
+    classGrade: 11,
+    subjectSlug: 'economics',
+    chapters: [
+      chEntry('class-11-economics', 11, 'economics', 1, "Introduction", 'kest1', 1, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 2, "Collection of Data", 'kest1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 3, "Organisation of Data", 'kest1', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 4, "Presentation of Data", 'kest1', 4, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 5, "Graphical Representation", 'kest1', 5, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 6, "Measures of Central Tendency", 'kest1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 7, "Correlation", 'kest1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 8, "Index Numbers", 'kest1', 8, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 9, "Introduction to Economics", 'leec2', 1, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 10, "Consumer Equilibrium and Demand", 'leec2', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 11, "Producer Behaviour and Supply", 'leec2', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-economics', 11, 'economics', 12, "Forms of Market and Price Determination under Perfect Competition", 'leec2', 4, 'High', ['CBSE', 'CUET UG']),
     ],
   },
   // ── CLASS 12 ──

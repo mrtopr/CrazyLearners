@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight, ExternalLink, FileText, Search } from 'lucide-react';
-import { getAllExamCorners, getCbseSamplePapers, getExamCorner } from '@/lib/exams';
+import { getAllExamCorners, getBoardPaperLinks, getCbseSamplePapers, getExamCorner } from '@/lib/exams';
 
 export function generateStaticParams() {
   return getAllExamCorners().map((e) => ({ exam: e.slug }));
@@ -55,6 +55,20 @@ export default async function ExamCornerPage({
 
   const papers = getCbseSamplePapers();
   const showPapers = corner.slug === 'cbse-boards';
+  const boardLinks = getBoardPaperLinks();
+  const boardLinkGroups: { heading: string; links: { label: string; url: string }[] }[] =
+    corner.slug === 'cbse-boards'
+      ? [{ heading: 'CBSE previous years — official papers', links: boardLinks.cbsePrevious }]
+      : corner.slug === 'icse-isc'
+        ? [{ heading: 'ICSE / ISC official papers & specimens', links: boardLinks.icse }]
+        : corner.slug === 'state-boards'
+          ? Array.from(new Map(boardLinks.stateBoards.map((l) => [l.board || 'State Board', l])).entries()).map(
+              ([board]) => ({
+                heading: board,
+                links: boardLinks.stateBoards.filter((l) => (l.board || 'State Board') === board),
+              }),
+            )
+          : [];
 
   const faqJsonLd = {
     '@context': 'https://schema.org',
@@ -191,6 +205,41 @@ export default async function ExamCornerPage({
                           </a>
                         </span>
                       </div>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </section>
+          )}
+
+          {/* Official board previous/model papers (verified links) */}
+          {boardLinkGroups.length > 0 && (
+            <section className="surface-card p-5 sm:p-6 space-y-4">
+              <div>
+                <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+                  <FileText className="w-4 h-4" style={{ color: 'var(--brand)' }} />
+                  Official board papers &amp; model papers
+                </h2>
+                <p className="text-xs mt-1" style={{ color: 'var(--text-3)' }}>
+                  {boardLinks.note}
+                </p>
+              </div>
+              {boardLinkGroups.map((group) => (
+                <div key={group.heading} className="space-y-2">
+                  <h3 className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
+                    {group.heading}
+                  </h3>
+                  <div className="flex flex-wrap gap-2">
+                    {group.links.map((link) => (
+                      <a
+                        key={link.url + link.label}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-secondary text-[11px] py-1.5 px-3 inline-flex items-center gap-1.5"
+                      >
+                        {link.label} <ExternalLink className="w-3 h-3" />
+                      </a>
                     ))}
                   </div>
                 </div>

@@ -1748,5 +1748,1670 @@
       }
     ],
     "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-11-political-theory-an-introduction",
+    "slug": "political-theory-an-introduction",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 11,
+    "title": "Political Theory: An Introduction",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=1&title=Class%2011%20Political%20Science%20%E2%80%94%20Political%20Theory%3A%20An%20Introduction",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps101.pdf"
+      }
+    ],
+    "excerpt": "What political theory studies, why concepts such as freedom and justice need argument, and how thinkers help citizens judge institutions.",
+    "readTime": "9 min",
+    "keyTakeaway": "Political theory examines the ideas, values and institutions through which people live and decide together. It distinguishes factual claims from claims about what ought to be, clarifies contested concepts, and equips citizens to evaluate proposals rather than merely repeat slogans.",
+    "sections": [
+      {
+        "heading": "Politics Is Everywhere, and Concepts Are Contested",
+        "paragraphs": [
+          "Decisions about schools, roads, policing, taxation and public health are political even when no election is near. Such decisions distribute benefits and burdens, so citizens need language to ask who benefits, who decides and whether the arrangement is fair or free. Political theory supplies that reflective vocabulary.",
+          "Its central terms do not have one settled meaning. Two people may both favour equality yet disagree over equal votes, equal schooling or equal incomes. Theory helps reveal the underlying conception, the reasons offered for it and the institutions that would follow, instead of treating a word as self-explanatory."
+        ],
+        "bullets": [
+          "Political theory studies concepts, institutions and justifications for collective life",
+          "It asks both what happens in politics and what ought to happen",
+          "Contested concepts need definition, argument and comparison",
+          "Values shape which facts are noticed and which policies seem acceptable"
+        ],
+        "callout": "Exam trap: political theory is not the same as party ideology. Ideologies mobilise support for a programme; theory also examines assumptions, alternatives and objections."
+      },
+      {
+        "heading": "Normative, Empirical and Analytic Questions",
+        "paragraphs": [
+          "Normative inquiry concerns ought: rights, justice and legitimate authority. Empirical inquiry concerns is: how voters behave, whether a policy raised attendance, or how institutions actually function. Good political argument keeps the two linked but distinct, because a desirable end may be impractical and an existing practice may be unjust.",
+          "Analytic work clarifies terms and inferences. For example, distinguishing formal equality before law from equality of opportunity prevents a debate in which each side uses the same word for different arrangements. Historical study adds context by showing how concepts changed under slavery, colonialism, industrialisation or democratisation."
+        ],
+        "bullets": [
+          "Normative: what principles should guide common life?",
+          "Empirical: what effects do institutions and policies actually produce?",
+          "Analytic: what do key terms mean, and do conclusions follow?",
+          "Historical: how did ideas and institutions develop over time?"
+        ]
+      },
+      {
+        "heading": "Thinkers and Traditions in Brief",
+        "paragraphs": [
+          "Aristotle treated the polis as a community meant to support a good life, not mere survival, and linked citizenship to ruling and being ruled in turn. Later liberal thinkers emphasised individual rights and limited government, socialists criticised concentrated economic power, and feminists exposed domination inside families and workplaces that formal politics had ignored.",
+          "Twentieth-century debate was reshaped by John Rawls, whose 1971 account of justice as fairness inspired egalitarian liberalism, and by critics such as Robert Nozick who defended stronger entitlements to holdings. The point for examinations is not memorising names alone but matching each thinker to a conception and its criticism."
+        ],
+        "bullets": [
+          "Aristotle: politics aims at flourishing in a community",
+          "Liberalism: rights, consent and limited authority are central",
+          "Marxism: class and ownership shape freedom and equality",
+          "Feminism: private power and gender hierarchy are also political"
+        ],
+        "table": {
+          "caption": "Four ways of studying politics",
+          "headers": [
+            "Approach",
+            "Typical question",
+            "Example output"
+          ],
+          "rows": [
+            [
+              "Normative",
+              "What arrangement is just?",
+              "Defend a minimum income on grounds of fairness"
+            ],
+            [
+              "Empirical",
+              "What happened after a reform?",
+              "Measure whether girls' school attendance rose"
+            ],
+            [
+              "Analytic",
+              "What is meant by freedom?",
+              "Separate absence of restraint from personal capacity"
+            ],
+            [
+              "Historical",
+              "How did a concept change?",
+              "Trace citizenship from Greek city to universal franchise"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Theory Matters for Democratic Citizens",
+        "paragraphs": [
+          "Democracy asks citizens to choose among rival values, not only among personalities. Theory gives them tools to test consistency: a policy cannot preserve both unlimited discretion for officials and equal protection unless the tension is explained. It also supports tolerance by showing that a reasonable opponent may define a shared value differently.",
+          "Theory is therefore practical. It informs constitutional design, court reasoning, party programmes and everyday discussion of fairness. Students should practise moving from slogan to conception, from conception to institution, and from institution to likely consequences for different groups."
+        ],
+        "bullets": [
+          "Ask which conception is being used before judging a claim",
+          "Identify who gains power, resources or recognition",
+          "Check both moral justification and practical consequences",
+          "Treat objections as part of theory, not as failure to understand it"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Equality in a housing society rule",
+        "problem": "A society says all owners are equal, but tenants may not use the clubhouse or attend meetings. Analyse the claim theoretically.",
+        "solutionSteps": [
+          "Separate formal equality of owners from political equality of residents",
+          "Ask which conception of citizenship and membership the rule assumes",
+          "Examine consequences for tenants who pay maintenance and live under rules"
+        ],
+        "finalAnswer": "The rule offers formal equality within a privileged class, while raising normative questions about participation and domination for affected residents."
+      },
+      {
+        "title": "Case: A slogan during an election",
+        "problem": "A candidate promises freedom but also unlimited power to ban any protest. What distinction helps?",
+        "solutionSteps": [
+          "Identify the conception of freedom being promised, such as absence of restraint",
+          "Notice the contradiction if officials can restrict expression without standards",
+          "Ask what institutions and limits would make the promise coherent"
+        ],
+        "finalAnswer": "The candidate uses freedom rhetorically while proposing discretion that undermines it; theory exposes the missing conception and safeguards."
+      }
+    ],
+    "rapidRevision": [
+      "Political theory: reflective study of concepts, values and institutions",
+      "Normative = ought; empirical = is; analytic = meaning and inference",
+      "Aristotle linked the polis to human flourishing",
+      "Rawls (1971) developed justice as fairness; Nozick criticised patterned redistribution",
+      "Feminism made household and workplace power visible as political",
+      "Theory links concepts to institutions and consequences",
+      "Democratic citizens need concepts, not only preferences",
+      "Contested does not mean meaningless: rival conceptions can be compared"
+    ],
+    "mnemonics": [
+      "NEAH questions: Normative ought, Empirical is, Analytic clarify, Historical trace change",
+      "Theory chain: Concept -> Principle -> Institution -> Consequence"
+    ],
+    "ncertHighlights": [
+      "Trap: equality and freedom have rival conceptions, not one fixed meaning",
+      "Trap: a factual success does not by itself prove a policy is just",
+      "Trap: thinkers matter through their arguments, not as isolated names",
+      "Trap: private life can contain political power, especially gender and caste domination"
+    ],
+    "faqs": [
+      {
+        "question": "How is political theory different from political science?",
+        "answer": "Political theory focuses especially on concepts, values and justification, while political science more broadly studies political behaviour and institutions empirically. The fields overlap, and strong work often combines both."
+      },
+      {
+        "question": "Why study old thinkers today?",
+        "answer": "Their arguments still shape modern vocabularies of rights, citizenship and justice. Reading them historically also prevents mistaking present arrangements for inevitable ones."
+      },
+      {
+        "question": "Can theory settle every political disagreement?",
+        "answer": "No. It clarifies options, exposes hidden assumptions and tests consistency, but democratic choice still involves evidence, interests and compromise."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-12-freedom",
+    "slug": "freedom",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 12,
+    "title": "Freedom",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=2&title=Class%2011%20Political%20Science%20%E2%80%94%20Freedom",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps102.pdf"
+      }
+    ],
+    "excerpt": "Negative and positive liberty, the harm limit on action, social conditions of freedom, and constitutional freedoms with reasonable restrictions.",
+    "readTime": "10 min",
+    "keyTakeaway": "Freedom involves both protection from unjust interference and real conditions for acting meaningfully. Isaiah Berlin distinguished negative liberty from positive liberty; John Stuart Mill argued that power over a competent adult is most defensible only to prevent harm to others, while Indian constitutional freedoms are qualified by reasonable restrictions.",
+    "sections": [
+      {
+        "heading": "Two Dimensions: Negative and Positive Liberty",
+        "paragraphs": [
+          "Negative liberty emphasises the area within which a person is not obstructed by others, especially the state. Laws against arbitrary arrest, censorship and forced association protect this area. Its strength is suspicion of concentrated power; its limit is that formal non-interference may leave a person too poor, ill or subordinated to use the opportunity.",
+          "Positive liberty emphasises effective capacity and self-direction. Education, health, security and participation can enlarge what people are actually able to do. Thinkers connect this dimension to autonomy and sometimes to democratic self-government, though critics warn that rulers may claim to know a person's true interests better than the person does."
+        ],
+        "bullets": [
+          "Negative liberty: freedom from interference by others",
+          "Positive liberty: freedom and capacity to act effectively",
+          "Berlin popularised the contrast in 1958",
+          "Positive freedom needs safeguards against paternalistic rule"
+        ],
+        "callout": "Exam trap: negative does not mean bad and positive does not mean good. The distinction is analytical; each conception can protect or threaten freedom depending on institutions."
+      },
+      {
+        "heading": "Mill, Harm and the Limits of Restriction",
+        "paragraphs": [
+          "In On Liberty (1859), John Stuart Mill defended wide room for thought, discussion and self-regarding conduct. Coercion becomes much easier to justify when action creates a risk of harm to others, such as dangerous driving or incitement to immediate violence. Mere offence, unconventional lifestyle or majority disapproval is weaker grounds.",
+          "Modern cases are harder because speech can spread misinformation, online abuse can silence targets, and one person's protest affects traffic or safety. The Millian question remains useful: what specific harm is alleged, how likely and serious is it, and is a narrower restriction available?"
+        ],
+        "bullets": [
+          "Self-regarding conduct receives strong protection in Mill",
+          "Harm to others can justify limits, if demonstrated specifically",
+          "Offence or unpopularity alone is a weak justification",
+          "Use the least restrictive effective measure where possible"
+        ]
+      },
+      {
+        "heading": "Freedom Needs Social and Economic Conditions",
+        "paragraphs": [
+          "A worker legally free to resign may still be unfree if debt, caste exclusion or lack of alternative jobs makes refusal ruinous. Similarly, freedom of movement means little without safety from violence for women or marginalised groups. Feminist and socialist writers therefore widen freedom beyond state action to social domination.",
+          "Constitutions reflect this tension. India's Article 19 protects speech, assembly, association, movement, residence and occupation, subject to reasonable restrictions in clauses (2) to (6). Article 21's protection of life and personal liberty has been read to include essential conditions of dignity, while Directive Principles point toward welfare conditions, though they are not directly enforceable like Fundamental Rights."
+        ],
+        "bullets": [
+          "Legal permission is not always effective freedom",
+          "Poverty, discrimination and violence can restrict choice without a formal ban",
+          "Article 19 freedoms are qualified, not absolute",
+          "Article 21 has supported a wider understanding of dignified life"
+        ],
+        "table": {
+          "caption": "Negative and positive liberty compared",
+          "headers": [
+            "Feature",
+            "Negative liberty",
+            "Positive liberty"
+          ],
+          "rows": [
+            [
+              "Core idea",
+              "Absence of obstruction",
+              "Effective capacity to act"
+            ],
+            [
+              "Typical threat",
+              "State censorship or arbitrary arrest",
+              "Poverty, ill-health or exclusion"
+            ],
+            [
+              "Policy response",
+              "Limit official power",
+              "Provide education, health and security"
+            ],
+            [
+              "Main risk",
+              "May ignore unequal starting points",
+              "May be invoked paternalistically"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Judging Restrictions on Freedom",
+        "paragraphs": [
+          "A restriction should identify a legitimate aim, a rational connection to that aim and proportionality between burden and benefit. Time-and-place rules for a march may pass where a total ban on peaceful criticism would not. Courts and citizens also ask whether officials have discretion so vague that people cannot know what is prohibited.",
+          "Freedom of one person can conflict with freedom of another: a loudspeaker outside a hospital, a business boycott or online harassment all raise competing claims. Political theory does not remove such conflicts, but it provides a disciplined way to describe them and avoid treating power alone as justification."
+        ],
+        "bullets": [
+          "Name the freedom, the restriction and the competing freedom",
+          "Demand evidence of harm rather than speculation",
+          "Prefer narrow, clear and reviewable rules",
+          "Check whether burdens fall disproportionately on dissenters or minorities"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Bank employee and a threatening loan",
+        "problem": "An employee is legally free to quit, but a company-linked lender threatens family members if she resigns before repaying an inflated loan. Is she free?",
+        "solutionSteps": [
+          "Look beyond the absence of a formal employment ban",
+          "Identify coercion and economic dependence as obstacles",
+          "Consider positive liberty: safe alternatives, legal aid and enforceable labour rights"
+        ],
+        "finalAnswer": "She has negative legal permission but lacks effective freedom because threats and dependence sharply narrow real choice."
+      },
+      {
+        "title": "Case: Protest near a hospital",
+        "problem": "Authorities propose banning all protest in a city after one noisy march delayed ambulances. Evaluate alternatives.",
+        "solutionSteps": [
+          "The legitimate aim is protecting emergency access and others' rights",
+          "A citywide ban on peaceful protest may be broader than necessary",
+          "A narrow route, timing and hospital-access rule is more proportionate"
+        ],
+        "finalAnswer": "Regulate the harmful incident narrowly rather than suppressing the freedom altogether; total bans require much stronger justification."
+      }
+    ],
+    "rapidRevision": [
+      "Berlin: negative liberty = non-interference; positive liberty = capacity and self-direction",
+      "Mill (1859): prevent harm to others, not mere offence, as main ground for coercion",
+      "Article 19: speech, assembly, association, movement, residence, occupation with reasonable restrictions",
+      "Article 21: life and personal liberty interpreted to support dignity",
+      "Social domination and poverty can restrict effective freedom",
+      "Restrictions need legitimate aim, evidence and proportionality",
+      "Clear rules limit arbitrary official discretion",
+      "Competing freedoms often need balancing, not slogans"
+    ],
+    "mnemonics": [
+      "NH-PC for a freedom test: Name harm, Check proportionality - from a restriction request",
+      "Negative = No block; Positive = Power to act"
+    ],
+    "ncertHighlights": [
+      "Trap: freedom in India is not absolute; Article 19 lists reasonable restrictions",
+      "Trap: positive liberty is about capacity, not simply government doing more",
+      "Trap: Mill permits concern for harm to others, not enforcement of conventional morality",
+      "Trap: absence of a ban does not prove a person is effectively free"
+    ],
+    "faqs": [
+      {
+        "question": "Can positive liberty justify compulsory schooling?",
+        "answer": "Often yes, because education expands future capacity and autonomy. The justification is stronger when schooling is genuinely accessible and does not impose an oppressive single doctrine."
+      },
+      {
+        "question": "Is freedom the same as doing whatever one wants?",
+        "answer": "No. Equal freedom must leave room for others, so conduct that injures others or destroys the conditions of common life may be limited."
+      },
+      {
+        "question": "Why is vague restriction specially dangerous?",
+        "answer": "People cannot plan lawful conduct, and officials gain discretion to punish unpopular views. Clarity and review are therefore safeguards of freedom."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-13-equality",
+    "slug": "equality",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 13,
+    "title": "Equality",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=3&title=Class%2011%20Political%20Science%20%E2%80%94%20Equality",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps103.pdf"
+      }
+    ],
+    "excerpt": "Formal, substantive and fairness-based equality across political, social and economic life, and why different treatment can sometimes serve equality.",
+    "readTime": "10 min",
+    "keyTakeaway": "Equality is not simple sameness. Formal equality requires like treatment under law, substantive equality asks whether people have genuinely comparable opportunities and standings, and fairness permits differential treatment where relevant differences or historic disadvantage justify it.",
+    "sections": [
+      {
+        "heading": "Formal Equality and Its Limits",
+        "paragraphs": [
+          "Formal equality insists that law should not privilege birth, religion or status, and that similar cases should be treated similarly. This was a powerful challenge to feudal rank and colonial privilege. In India, equality before law and equal protection point in this direction, while Articles 15 and 16 restrict discrimination and unequal access to public employment.",
+          "Yet identical treatment can preserve unequal results when starting points differ sharply. Giving the same library grant to a wealthy and a deprived school treats them alike formally but does not equalise opportunity. Critics therefore ask whether rules are neutral in effect, not only in wording."
+        ],
+        "bullets": [
+          "Formal equality: same rules for similarly placed persons",
+          "Guards against legal privilege and arbitrary classification",
+          "Identical treatment may entrench unequal starting points",
+          "Indian equality provisions allow special provision for disadvantaged groups"
+        ],
+        "callout": "Exam trap: equality does not logically require identical treatment in every case. The question is whether a difference is relevant, justified and non-discriminatory."
+      },
+      {
+        "heading": "Political, Social and Economic Equality",
+        "paragraphs": [
+          "Political equality mainly concerns voice and citizenship, exemplified by universal franchise and equal eligibility for office. Social equality concerns status, recognition and freedom from humiliating hierarchy, including caste and gender subordination. Economic equality concerns resources, work and security, because wealth can translate into unequal influence and life chances.",
+          "These dimensions interact. A vote has limited value if misinformation, intimidation or dependency prevents independent choice. Conversely, material reform without social recognition may leave stigma intact. A serious equality claim therefore specifies its dimension and the mechanism through which change is expected."
+        ],
+        "bullets": [
+          "Political: equal vote, voice and eligibility",
+          "Social: equal standing and freedom from stigma",
+          "Economic: fair access to resources, work and security",
+          "Weakness in one dimension can undermine the others"
+        ]
+      },
+      {
+        "heading": "Fairness, Merit and Affirmative Action",
+        "paragraphs": [
+          "Fairness-based equality treats equals equally and unequals differently in proportion to relevant differences. Extra support for a student with a disability or remedial provision for a first-generation learner may therefore equalise opportunity rather than violate it. Merit remains important, but measured merit may reflect coaching, language access and inherited networks as much as ability.",
+          "Affirmative action in India, including reservations in education and public employment for Scheduled Castes, Scheduled Tribes and Other Backward Classes, responds to structural exclusion. Debates concern criteria, duration, creamy-layer exclusion and representation, but the theoretical point is that neutral competition on an unequal field may reproduce hierarchy."
+        ],
+        "bullets": [
+          "Different treatment can be fair when differences are relevant",
+          "Test scores alone may encode prior advantage",
+          "Reservations aim at representation and correction of structural exclusion",
+          "Design questions include criteria, coverage and review"
+        ],
+        "table": {
+          "caption": "Three conceptions of equality",
+          "headers": [
+            "Conception",
+            "Main test",
+            "Typical example"
+          ],
+          "rows": [
+            [
+              "Formal",
+              "Are rules stated and applied alike?",
+              "Same eligibility rule for all applicants"
+            ],
+            [
+              "Substantive",
+              "Do people have comparable real opportunities?",
+              "Funding weighted toward deprived schools"
+            ],
+            [
+              "Fairness-based",
+              "Is differential treatment proportionate to relevant need?",
+              "Extra time or support for disabled students"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Equality, Liberty and Difference",
+        "paragraphs": [
+          "Equality can conflict with liberty when redistribution limits property choices, and liberty can conflict with equality when accumulated advantage buys political influence. Feminist thinkers add that equal treatment may still leave women carrying unpaid care work, so workplace rules must account for social reproduction. Disability advocates similarly show that a staircase open to all is not equally usable by all.",
+          "The mature position is not to pick one value mechanically. It is to examine effects on standing and capability, require public justification for inequalities and prefer arrangements that reduce domination while preserving meaningful choice."
+        ],
+        "bullets": [
+          "Wealth inequality can become political inequality",
+          "Unpaid care and inaccessible design hide unequal burdens",
+          "Justify inequalities by their effect on the least advantaged",
+          "Recognition matters alongside income and votes"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Same grant, unequal schools",
+        "problem": "Two government schools receive identical grants. One has a library and employed teachers; the other lacks classrooms. Formally equal?",
+        "solutionSteps": [
+          "The allocation rule is formally identical",
+          "Starting conditions and student needs are radically unequal",
+          "Substantive equality would weight funds toward basic deficits"
+        ],
+        "finalAnswer": "The policy satisfies formal sameness but fails substantive equality because identical inputs do not create comparable opportunities."
+      },
+      {
+        "title": "Case: Entrance examination and coaching access",
+        "problem": "A college says a single test is fair because everyone writes it, though one group has years of coaching and others lack reliable electricity. Assess.",
+        "solutionSteps": [
+          "Formal equality concerns the common test",
+          "Fairness asks whether test performance measures ability or prior advantage",
+          "Remedies may include outreach, preparatory support or contextual assessment"
+        ],
+        "finalAnswer": "A common test is only a starting point; fairness requires considering whether background conditions make competition genuinely comparable."
+      }
+    ],
+    "rapidRevision": [
+      "Formal equality: like cases alike under law",
+      "Substantive equality: comparable real opportunities and standings",
+      "Fairness: relevant differences may justify different treatment",
+      "Dimensions: political, social and economic",
+      "Articles 14-16 ground Indian equality claims",
+      "Affirmative action addresses structural exclusion, not individual favouritism",
+      "Merit measures can reflect inherited advantage",
+      "Equality also includes recognition and freedom from stigma"
+    ],
+    "mnemonics": [
+      "F-S-F equality: Formal same rule, Substantive same chance, Fairness relevant difference",
+      "Three PSE arenas: Political voice, Social standing, Economic resources"
+    ],
+    "ncertHighlights": [
+      "Trap: equality is not identical treatment in all circumstances",
+      "Trap: reservation is not opposed to equality by definition; its justification is debated on design and grounds",
+      "Trap: political equality can be hollow without social and economic conditions",
+      "Trap: merit is not automatically independent of background advantage"
+    ],
+    "faqs": [
+      {
+        "question": "Does equality require equal income?",
+        "answer": "Not necessarily. Some conceptions require equal rights and opportunities, others support limits on inequality. All must explain how much difference is compatible with equal citizenship."
+      },
+      {
+        "question": "Why can differential treatment promote equality?",
+        "answer": "Because people begin from different positions and have different needs. Proportionate support can reduce arbitrary disadvantage rather than create privilege."
+      },
+      {
+        "question": "Is equality only about money?",
+        "answer": "No. Status, recognition, political voice and freedom from discrimination are also dimensions of equal standing."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-14-social-justice",
+    "slug": "social-justice",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 14,
+    "title": "Social Justice",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=4&title=Class%2011%20Political%20Science%20%E2%80%94%20Social%20Justice",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps104.pdf"
+      }
+    ],
+    "excerpt": "Justice as fairness, distributive and procedural concerns, and rival liberal, libertarian and socialist accounts of a just distribution.",
+    "readTime": "10 min",
+    "keyTakeaway": "Social justice asks how benefits, burdens, opportunities and recognition should be distributed in society. Rawls's justice as fairness combines equal basic liberties with fair opportunity and permission for inequalities only when they benefit the least advantaged, while libertarian and socialist theories give sharply different answers.",
+    "sections": [
+      {
+        "heading": "From Individual Fairness to Social Justice",
+        "paragraphs": [
+          "Justice in a narrow sense may mean giving each person a hearing or a proportionate punishment. Social justice widens the focus to structures: who owns productive resources, who performs unpaid care, whose neighbourhood receives clean water and whose claims officials recognise. A process can look polite while repeatedly producing exclusion.",
+          "Distributive justice concerns allocation of goods such as income, education and healthcare. Procedural justice concerns whether decisions are made by fair, unbiased methods. Both matter, because a fair lottery may distribute a scarce kidney ticket but cannot by itself justify a society in which only the rich can obtain treatment."
+        ],
+        "bullets": [
+          "Social justice examines structure, not only individual transactions",
+          "Distributive: how goods and burdens are allocated",
+          "Procedural: whether decision methods are fair and unbiased",
+          "Recognition justice asks whose identity and contribution are valued"
+        ],
+        "callout": "Exam trap: Rawls's difference principle does not require equal outcomes. It permits inequality only under fair opportunity and when the least advantaged are made better off than under a more equal feasible arrangement."
+      },
+      {
+        "heading": "Rawls: Justice as Fairness",
+        "paragraphs": [
+          "John Rawls imagines people choosing principles in an original position behind a veil of ignorance, not knowing their class, talents or conception of the good. This device models impartiality: rules chosen without knowledge of one's likely advantage are less likely to be rigged. The resulting principles protect equal basic liberties and fair equality of opportunity.",
+          "Socioeconomic inequalities must satisfy the difference principle: they should be attached to positions open to all under fair opportunity and benefit the least advantaged. Rawls therefore supports a social minimum and policies such as progressive taxation and public education, while preserving incentives that genuinely help the worst-off."
+        ],
+        "bullets": [
+          "Original position and veil of ignorance model impartial choice",
+          "First principle: equal basic liberties for all",
+          "Fair opportunity must precede the difference principle",
+          "Inequality is allowed only if it benefits the least advantaged"
+        ]
+      },
+      {
+        "heading": "Libertarian and Socialist Alternatives",
+        "paragraphs": [
+          "Libertarians such as Robert Nozick argue that holdings arising through just acquisition and voluntary transfer should not be rearranged to match a pattern. Taxation for redistribution is criticised as coercive, except for a minimal state protecting rights and contracts. The crucial dispute is whether initial ownership is itself just when inheritance and historical dispossession shape it.",
+          "Socialist and Marxist theories focus on ownership of productive assets and class power. They contend that formal rights remain unequal when one class controls workplaces and investment. Their remedy ranges from democratic social ownership and strong welfare states to more radical collective control, depending on the thinker."
+        ],
+        "bullets": [
+          "Rawls: fair institutions, least-advantaged test",
+          "Nozick: entitlement through just acquisition and transfer",
+          "Socialist: ownership and class power shape distribution",
+          "Key dispute: how much patterned redistribution is legitimate?"
+        ],
+        "table": {
+          "caption": "Three accounts of social justice",
+          "headers": [
+            "Theory",
+            "Core principle",
+            "Policy tendency"
+          ],
+          "rows": [
+            [
+              "Rawlsian liberalism",
+              "Liberties, fair opportunity, benefit to least advantaged",
+              "Welfare floor, progressive taxation, public services"
+            ],
+            [
+              "Libertarianism",
+              "Respect voluntary acquisition and transfer",
+              "Minimal state, contracts and property protection"
+            ],
+            [
+              "Socialism",
+              "Reduce class domination and unequal ownership",
+              "Collective or democratic control of key assets"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Justice in Indian Public Policy",
+        "paragraphs": [
+          "Indian constitutional commitments combine equal citizenship, abolition of untouchability, protection against discrimination and Directive Principles favouring welfare and reduced concentration of wealth. Reservations, land reform, public distribution, rural employment guarantees and universal schooling express different attempts to correct structural disadvantage, each requiring evaluation of reach and unintended effects.",
+          "A Rawlsian question is useful but not sufficient: does a policy improve the position of the least advantaged compared with feasible alternatives? Feminist and anti-caste perspectives add whether it changes status relations and unpaid burdens, not merely transfers a benefit temporarily."
+        ],
+        "bullets": [
+          "Constitution blends rights with welfare-oriented principles",
+          "Ask who is least advantaged and whether they gain",
+          "Check status and care burdens, not income alone",
+          "Evaluate implementation: capture, exclusion and stigma matter"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Two scholarship schemes",
+        "problem": "Scheme A gives a small award to all students. Scheme B gives larger need-based support plus mentoring to students from deprived households with scarce funds either way. Use Rawls.",
+        "solutionSteps": [
+          "Check fair opportunity: which scheme lowers background barriers?",
+          "Apply difference principle: which arrangement benefits the least advantaged more?",
+          "Note that A's universality may still be politically valuable, but B targets disadvantage"
+        ],
+        "finalAnswer": "With scarce funds, B better satisfies Rawlsian fair opportunity and the least-advantaged test, provided selection is transparent and non-stigmatising."
+      },
+      {
+        "title": "Case: Inheritance taxation proposal",
+        "problem": "A city proposes taxing large inheritances to fund clinics. Give libertarian and Rawlsian readings.",
+        "solutionSteps": [
+          "Libertarian: prior lawful acquisition and transfer create entitlement claims",
+          "Rawlsian: inheritance shapes fair opportunity and class advantage across generations",
+          "Assess design: thresholds, family businesses and effect on least advantaged"
+        ],
+        "finalAnswer": "Libertarians resist patterned redistribution; Rawlsians can support a threshold tax if revenues improve opportunity for the least advantaged."
+      }
+    ],
+    "rapidRevision": [
+      "Social justice: fair distribution of benefits, burdens, opportunity and recognition",
+      "Rawls: equal liberties, fair opportunity, difference principle",
+      "Veil of ignorance removes knowledge of one's social position",
+      "Nozick: entitlement theory, just acquisition and transfer",
+      "Socialist critique: ownership and class power distort formal rights",
+      "Procedural fairness does not guarantee just outcomes",
+      "Indian policy tests: least advantaged, status, implementation",
+      "Recognition and unpaid care are part of justice debates"
+    ],
+    "mnemonics": [
+      "Rawls R-L-O-D: Rights equal, Opportunity fair, Difference helps least advantaged",
+      "Justice check: Distribute, Decide fairly, Recognise dignity - D-D-R"
+    ],
+    "ncertHighlights": [
+      "Trap: Rawls permits some inequality under strict conditions; he is not demanding identical outcomes",
+      "Trap: libertarian justice concerns process of acquisition, not final pattern alone",
+      "Trap: fair procedure can coexist with unjust distribution",
+      "Trap: social justice includes caste, gender and status, not income alone"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference principle?",
+        "answer": "In Rawls's theory, social and economic inequalities must be arranged so that they are reasonably expected to benefit the least advantaged, alongside fair equality of opportunity and equal basic liberties."
+      },
+      {
+        "question": "Does social justice mean charity?",
+        "answer": "No. Charity is voluntary giving by individuals. Social justice concerns binding institutions and duties that structure access to resources and standing."
+      },
+      {
+        "question": "Why is recognition called a part of justice?",
+        "answer": "People can receive income yet still be treated as inferior. Nancy Fraser and others argue that status subordination is an injustice requiring cultural and institutional change."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-15-rights",
+    "slug": "rights",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 15,
+    "title": "Rights",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=5&title=Class%2011%20Political%20Science%20%E2%80%94%20Rights",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps105.pdf"
+      }
+    ],
+    "excerpt": "Rights as justified, recognised claims; moral and legal foundations; civil, political, economic-social and collective rights.",
+    "readTime": "10 min",
+    "keyTakeaway": "A right is a justified claim that others, especially public authorities, should respect or support, and that institutions recognise through law or social practice. Rights may be moral or legal, negative or positive, individual or collective, and they can conflict and require specification.",
+    "sections": [
+      {
+        "heading": "What Makes a Claim a Right?",
+        "paragraphs": [
+          "Wanting something does not by itself create a right. A claim gains force when it protects an important interest, such as bodily security, expression or education, and when the duty-bearer and remedy can be identified. Rights therefore link moral justification to institutional recognition.",
+          "Legal rights are enforceable in courts or administrative systems. Moral rights claim that a law ought to exist or that an existing law is unjust. Human rights extend the idea across borders by appealing to dignity shared by all persons, though enforcement varies greatly."
+        ],
+        "bullets": [
+          "Right = justified claim plus identifiable duty and remedy",
+          "Legal rights are institutionally enforceable",
+          "Moral rights can criticise existing law",
+          "Human rights appeal to universal dignity"
+        ],
+        "callout": "Exam trap: a legal right can be unjust in moral terms, and a moral right may not yet be legally enforceable. Keep validity and justice distinct."
+      },
+      {
+        "heading": "Foundations: Nature, Interest and Law",
+        "paragraphs": [
+          "Natural-rights thinkers such as John Locke treated life, liberty and property as pre-political claims against rulers. Interest theories, associated in modern form with Joseph Raz, ground rights in interests important enough to hold others under duties. Legal positivists emphasise that rights are created by recognised rules.",
+          "Ronald Dworkin described rights as trumps over appeals to general welfare, warning that majority benefit alone should not override an individual's basic claim. Critics reply that trumps still need limits when rights collide, and that welfare conditions may be necessary for rights to be usable."
+        ],
+        "bullets": [
+          "Locke: natural rights to life, liberty and property",
+          "Interest theory: sufficiently important interests ground duties",
+          "Dworkin: rights constrain utilitarian calculation",
+          "Positive law makes rights specific and enforceable"
+        ]
+      },
+      {
+        "heading": "Types of Rights",
+        "paragraphs": [
+          "Civil rights protect person, property, conscience and legal process. Political rights concern participation, voting and office. Economic, social and cultural rights concern work, health, education and an adequate standard of living. T. H. Marshall famously described civil, political and social citizenship developing in sequence in Britain, though the sequence differed elsewhere.",
+          "Collective or solidarity rights, such as development, peace or a healthy environment, are held by peoples or communities and may require cooperation. Their bearer and duty-bearer are more complex, which fuels debate about enforceability without making the underlying interests trivial."
+        ],
+        "bullets": [
+          "Civil: security, conscience, due process, property",
+          "Political: vote, organise, contest office",
+          "Social-economic: health, education, work and welfare",
+          "Collective: environment, development and peace"
+        ],
+        "table": {
+          "caption": "Major categories of rights",
+          "headers": [
+            "Category",
+            "Protects",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Civil",
+              "Person and conscience",
+              "Protection from arbitrary arrest"
+            ],
+            [
+              "Political",
+              "Participation in government",
+              "Right to vote and stand for election"
+            ],
+            [
+              "Economic-social",
+              "Conditions of dignified life",
+              "Education and emergency healthcare"
+            ],
+            [
+              "Collective",
+              "Shared conditions of life",
+              "Clean environment for a community"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Conflicts, Limits and Realisation",
+        "paragraphs": [
+          "Speech may conflict with reputation, privacy with security, and property with land needed for a school. Rights language does not eliminate trade-offs; it forces decision-makers to state which right is limited, why, and whether a less restrictive means exists. Marginalised groups often need positive state action, not only abstention, for formal rights to become real.",
+          "India's Fundamental Rights are enforceable against the state in specified ways, while Directive Principles guide policy without direct court enforcement. New claims, such as privacy recognised as a Fundamental Right in the Puttaswamy judgment (2017), show that rights evolve as social conditions and judicial interpretation change."
+        ],
+        "bullets": [
+          "Rights can conflict; specify and justify limits",
+          "Negative rights require restraint, positive rights require provision",
+          "Formal rights need resources and access to become effective",
+          "Rights evolve, as privacy jurisprudence illustrates"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Gig workers claim accident cover",
+        "problem": "Platform workers seek mandatory accident insurance. Is this merely a policy preference or a rights claim?",
+        "solutionSteps": [
+          "Identify the interest: bodily security and livelihood after injury",
+          "Name duty-bearers: platforms and the state can be assigned contributions",
+          "Distinguish moral claim from whether a statute currently recognises it"
+        ],
+        "finalAnswer": "It can be framed as a positive social right claim grounded in dignity and risk-sharing, even if legal recognition remains incomplete."
+      },
+      {
+        "title": "Case: Student newspaper and privacy",
+        "problem": "A college bans a student article that criticises ragging but names no victim. Another article publishes a student's medical record. Compare.",
+        "solutionSteps": [
+          "First article engages speech and public accountability",
+          "Second engages privacy and possible harm to an identifiable person",
+          "Different rights and harms justify different responses"
+        ],
+        "finalAnswer": "Criticism of an institution is strongly protected; publishing private medical information may be limited to protect privacy."
+      }
+    ],
+    "rapidRevision": [
+      "Right: justified claim with duty-bearer and remedy",
+      "Legal vs moral vs human rights",
+      "Locke: natural rights; Raz: interest theory; Dworkin: rights as trumps",
+      "Marshall: civil -> political -> social citizenship",
+      "Negative rights need non-interference; positive rights need provision",
+      "Collective rights include environment and development",
+      "Indian Fundamental Rights are enforceable; privacy recognised in Puttaswamy (2017)",
+      "Conflicting rights require proportionate limits"
+    ],
+    "mnemonics": [
+      "C-P-E-C rights ladder: Civil person, Political participation, Economic-social welfare, Collective environment",
+      "Rights test: Claim, Duty, Remedy - C-D-R"
+    ],
+    "ncertHighlights": [
+      "Trap: desire alone does not create a right; justification and duties matter",
+      "Trap: civil, political and social rights are categories, not a hierarchy of importance in every case",
+      "Trap: a collective right is not simply an individual right multiplied",
+      "Trap: restrictions must be justified, especially where speech or privacy is central"
+    ],
+    "faqs": [
+      {
+        "question": "Are rights absolute?",
+        "answer": "Very few are absolute in practice. Most can be limited for the rights of others or compelling public interests, but limits should be lawful, necessary and proportionate."
+      },
+      {
+        "question": "What is the difference between a right and a privilege?",
+        "answer": "A privilege is a benefit that may be withdrawn at discretion. A right is a claim that others must respect and that cannot be removed arbitrarily."
+      },
+      {
+        "question": "Who bears duties for economic and social rights?",
+        "answer": "Primarily the state, but employers, platforms and service providers may also bear duties under law. The state's duty includes legislative, budgetary and regulatory action."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-16-citizenship",
+    "slug": "citizenship",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 16,
+    "title": "Citizenship",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=6&title=Class%2011%20Political%20Science%20%E2%80%94%20Citizenship",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps106.pdf"
+      }
+    ],
+    "excerpt": "Citizenship as membership with rights and duties, liberal, republican and communitarian models, and the Indian constitutional position.",
+    "readTime": "9 min",
+    "keyTakeaway": "Citizenship is recognised membership in a political community carrying rights, duties and a claim to participate. Liberal models stress individual rights, republican models stress active public virtue, and communitarian models stress shared practices and responsibilities.",
+    "sections": [
+      {
+        "heading": "Membership, Rights and Duties",
+        "paragraphs": [
+          "Citizenship answers three questions: who belongs, what standing members enjoy and what participation is expected. Legal status usually comes through birth, descent or naturalisation under a state's law. Full citizenship also implies equal civil standing and a voice in collective decisions.",
+          "T. H. Marshall connected citizenship to civil rights in the eighteenth century, political rights in the nineteenth and social rights in the twentieth in Britain. The sequence is illuminating but not universal: India adopted universal adult franchise at the founding even while social rights remained developmental goals."
+        ],
+        "bullets": [
+          "Citizenship = membership + equal standing + participation",
+          "Acquisition may occur by birth, descent or naturalisation",
+          "Marshall linked civil, political and social rights",
+          "India adopted universal franchise before full social equality"
+        ],
+        "callout": "Exam trap: citizenship is not identical to nationality in the ethnic sense. Many citizens belong to one state while holding several cultural identities, and stateless persons may lack recognised membership."
+      },
+      {
+        "heading": "Liberal, Republican and Communitarian Models",
+        "paragraphs": [
+          "Liberal citizenship protects an autonomous individual who may choose a conception of the good life. The state should be neutral among permissible ways of life and guarantee rights against interference. Its weakness, critics say, is thin attachment: people may consume rights without sustaining common institutions.",
+          "Republican citizenship, with roots in Aristotle and Rousseau, values public participation and vigilance against domination. Communitarian thinkers emphasise that identity is formed within communities and languages, so citizens owe responsibilities that liberal neutrality overlooks. Modern democracies often blend these models."
+        ],
+        "bullets": [
+          "Liberal: rights, autonomy and state neutrality",
+          "Republican: participation, civic virtue and non-domination",
+          "Communitarian: identity and duty formed in communities",
+          "Real constitutions usually combine elements"
+        ]
+      },
+      {
+        "heading": "Citizenship in India",
+        "paragraphs": [
+          "Part II of the Indian Constitution, Articles 5 to 11, dealt with citizenship at commencement and empowered Parliament to legislate. Citizenship today is governed principally by the Citizenship Act, 1955 as amended. The Constitution separately grants universal adult franchise for elections and Fundamental Rights, most held by citizens though some extend to persons.",
+          "Article 51A lists eleven Fundamental Duties, including respect for the Constitution, promotion of harmony and development of scientific temper. They are non-justiciable guides rather than court-enforced duties in the same way as Fundamental Rights, but they express the republican expectation that rights be accompanied by civic responsibility."
+        ],
+        "bullets": [
+          "Articles 5-11: founding citizenship provisions",
+          "Citizenship Act, 1955 governs present acquisition and termination",
+          "Some Fundamental Rights belong to citizens; others protect all persons",
+          "Article 51A lists eleven non-justiciable Fundamental Duties"
+        ],
+        "table": {
+          "caption": "Three models of citizenship",
+          "headers": [
+            "Model",
+            "Ideal citizen",
+            "Main risk"
+          ],
+          "rows": [
+            [
+              "Liberal",
+              "Autonomous rights-holder",
+              "Passivity toward common goods"
+            ],
+            [
+              "Republican",
+              "Active participant guarding liberty",
+              "Majority pressure to conform"
+            ],
+            [
+              "Communitarian",
+              "Member formed by shared practices",
+              "Exclusion of minorities and dissenters"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Plural Identities and Global Challenges",
+        "paragraphs": [
+          "A person may be at once a citizen of a state, a speaker of a language, a member of a faith and a worker in a transnational economy. Democratic citizenship should accommodate plural identities rather than demand a single cultural loyalty in private life. At the same time, public institutions need shared commitments to equal rights and procedures.",
+          "Migration, refugees and statelessness test territorial membership. Cosmopolitan thinkers argue that basic human rights should not depend wholly on birthplace, while governments point to welfare sustainability and self-determination. The practical task is to protect resident dignity without pretending that all political rights travel automatically across borders."
+        ],
+        "bullets": [
+          "Citizens can hold multiple cultural identities",
+          "Shared civic commitments can coexist with private diversity",
+          "Refugees and stateless persons expose limits of membership",
+          "Human rights may claim more than legal citizenship grants"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Long-term resident migrant worker",
+        "problem": "A worker lives and pays taxes in a city for fifteen years but cannot vote in municipal elections. Analyse citizenship gaps.",
+        "solutionSteps": [
+          "Legal citizenship determines formal political rights",
+          "Residence, contribution and subjection to local laws support participatory claims",
+          "Distinguish guaranteed human rights from locally granted voting rights"
+        ],
+        "finalAnswer": "The worker has civil and human protections but incomplete political membership; theories differ on whether long residence should lead to local franchise or naturalisation."
+      },
+      {
+        "title": "Case: School civic programme",
+        "problem": "A school teaches voting procedures but discourages debate. Which citizenship model does it follow?",
+        "solutionSteps": [
+          "Procedural knowledge is necessary for liberal participation",
+          "Discouraging debate weakens republican habits of judgement and contestation",
+          "Community service could add communitarian responsibility"
+        ],
+        "finalAnswer": "The programme is mainly liberal-procedural; fuller citizenship education would add reasoned participation and shared responsibility."
+      }
+    ],
+    "rapidRevision": [
+      "Citizenship: membership, equal standing, rights and duties",
+      "Marshall: civil, political, social rights sequence in Britain",
+      "Liberal = autonomy and neutrality; republican = participation; communitarian = shared practices",
+      "India: Articles 5-11; Citizenship Act, 1955",
+      "Article 51A: eleven Fundamental Duties, non-justiciable",
+      "Universal adult franchise adopted at founding",
+      "Plural identities can coexist with common civic commitments",
+      "Statelessness and migration challenge territorial membership"
+    ],
+    "mnemonics": [
+      "Citizen trio: Member, Rights-holder, Participant - M-R-P",
+      "Models L-R-C: Liberal rights, Republican participation, Communitarian belonging"
+    ],
+    "ncertHighlights": [
+      "Trap: citizenship in law is distinct from ethnic nationality, culture or religion",
+      "Trap: not every constitutional right is limited to citizens",
+      "Trap: Fundamental Duties are not directly enforceable like Fundamental Rights",
+      "Trap: Marshall's sequence is historical for Britain, not a universal timetable"
+    ],
+    "faqs": [
+      {
+        "question": "Can a person be a citizen of more than one country?",
+        "answer": "Some states permit dual nationality, others restrict it. India generally does not permit dual citizenship, though Overseas Citizen of India status is a distinct facility and not full Indian citizenship."
+      },
+      {
+        "question": "Does citizenship require cultural uniformity?",
+        "answer": "No. Equal civic standing can accommodate linguistic, religious and regional diversity, provided public institutions uphold shared constitutional commitments."
+      },
+      {
+        "question": "What is the difference between a citizen and a subject?",
+        "answer": "Historically, a subject owed obedience to a monarch. A modern citizen is a rights-bearing member of a democratic political community."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-17-nationalism",
+    "slug": "nationalism",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 17,
+    "title": "Nationalism",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=7&title=Class%2011%20Political%20Science%20%E2%80%94%20Nationalism",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps107.pdf"
+      }
+    ],
+    "excerpt": "Nations as imagined and lived communities, liberal and cultural nationalism, India as a state-nation, and dangers of chauvinism.",
+    "readTime": "10 min",
+    "keyTakeaway": "Nationalism is the belief that a people sharing history, culture or political aspiration should enjoy self-government. Benedict Anderson called nations imagined communities because members will never meet most compatriots, yet act as if bound by common bonds; nationalism can liberate from domination or harden into exclusion.",
+    "sections": [
+      {
+        "heading": "What Makes a Nation?",
+        "paragraphs": [
+          "A nation is not simply a race, language group or territory, because none of these perfectly coincides with national boundaries. Shared memories, symbols, institutions and a desire for a common political future help people imagine themselves as one people. Ernest Renan captured the subjective element by treating national existence as a continuing act of shared will.",
+          "Benedict Anderson's idea of an imagined community explains how print, maps, censuses and education let strangers feel connected. Imagined does not mean false: money, universities and states are also socially constructed yet have profound real effects."
+        ],
+        "bullets": [
+          "Nation: people imagining a shared political community",
+          "Anderson (1983): imagined, limited and sovereign community",
+          "Renan: shared will and memory in the present",
+          "Shared culture may support a nation but does not define it mechanically"
+        ],
+        "callout": "Exam trap: a nation and a state are not synonyms. A state is an institutional and territorial organisation; a nation is a community of identity and aspiration. One state may contain several nations, and a nation may be divided between states."
+      },
+      {
+        "heading": "Liberal, Cultural and Anti-Colonial Nationalism",
+        "paragraphs": [
+          "Liberal nationalism links self-determination to rights and democratic government: a people should not be ruled without consent. Cultural nationalism, influenced by Herder's celebration of distinct languages and folk traditions, treats cultural flourishing as a political good. Both may defend minorities or, if majoritarian, suppress them.",
+          "Anti-colonial nationalism mobilised Indians against British rule by exposing economic drain and racial hierarchy. Leaders differed sharply: Gandhi tied freedom to ethical self-rule, Nehru joined nationalism to science and social reform, and Tagore warned that worship of the nation could narrow human sympathy."
+        ],
+        "bullets": [
+          "Liberal nationalism: self-determination plus rights",
+          "Cultural nationalism: language and traditions as sources of identity",
+          "Anti-colonial nationalism resisted foreign domination",
+          "Tagore warned against making the nation an object of blind worship"
+        ]
+      },
+      {
+        "heading": "State-Nation: The Indian Case",
+        "paragraphs": [
+          "India is often described as a state-nation because a single democratic state holds together many linguistic, religious and regional communities. Its unity does not depend on one language or faith; the Constitution recognises states, protects minority culture and education, and permits political bargaining within a common framework.",
+          "National integration therefore cannot mean forced uniformity. Federal accommodation, linguistic states and special protections can strengthen loyalty by making citizens feel the Union is theirs. The danger arises when majority culture is equated with the nation and minorities are treated as conditional members."
+        ],
+        "bullets": [
+          "State-nation: one state, many communities",
+          "Unity through constitutional rights and federal accommodation",
+          "Linguistic reorganisation channelled diversity politically",
+          "Majoritarian nationalism weakens equal citizenship"
+        ],
+        "table": {
+          "caption": "Nationalism and its possible turns",
+          "headers": [
+            "Form",
+            "Appeal",
+            "Danger"
+          ],
+          "rows": [
+            [
+              "Liberal self-determination",
+              "Government by consent",
+              "Boundaries and minorities disputed"
+            ],
+            [
+              "Cultural nationalism",
+              "Preserve language and heritage",
+              "Majority culture imposed on all"
+            ],
+            [
+              "Chauvinism",
+              "Pride in one's group",
+              "Contempt or aggression toward outsiders"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Nationalism, Democracy and Secession",
+        "paragraphs": [
+          "Nationalism can motivate sacrifice for public goods and resistance to tyranny. It can also demand conformity, glorify violence and make criticism appear treasonous. Democratic nationalism therefore needs protected dissent, minority safeguards and distinction between criticising a government and rejecting the political community.",
+          "When a group claims secession, theory asks whether it is a people, whether it faces grave injustice, whether internal remedies were exhausted and what would happen to minorities inside the proposed unit. No single slogan settles such cases, which is why nationalism remains a central and risky political force."
+        ],
+        "bullets": [
+          "Healthy pride differs from chauvinism and xenophobia",
+          "Criticism of rulers is not anti-national by definition",
+          "Self-determination claims need tests of justice and remedy",
+          "Minorities within minorities require protection"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: National language policy",
+        "problem": "A government promotes one majority language for all federal business and examinations, calling other languages divisive. Evaluate nationalism.",
+        "solutionSteps": [
+          "A common link language can support administration and mobility",
+          "Exclusivity can make citizens unequal and weaken belonging",
+          "Accommodation through translation and regional recognition may integrate better"
+        ],
+        "finalAnswer": "Promoting a link language is defensible, but equating it with sole national loyalty risks majoritarian exclusion in a state-nation."
+      },
+      {
+        "title": "Case: Sporting victory and minorities",
+        "problem": "After a national victory, a minister says only one religious community truly loves the country. What theoretical error occurs?",
+        "solutionSteps": [
+          "National belonging is being reduced to one identity marker",
+          "Citizenship and loyalty are being treated unequally",
+          "The claim converts pride into chauvinism"
+        ],
+        "finalAnswer": "The statement confuses cultural majority with the nation and violates the equal membership presupposed by democratic nationalism."
+      }
+    ],
+    "rapidRevision": [
+      "Nationalism: self-determination for a people imagined as a community",
+      "Anderson (1983): imagined communities",
+      "Renan: nation as shared will and memory",
+      "Liberal nationalism links nationhood to rights and consent",
+      "Cultural nationalism values language and heritage",
+      "India: state-nation accommodating diversity within one Union",
+      "Chauvinism turns pride into contempt for others",
+      "Tagore warned against idolatry of the nation"
+    ],
+    "mnemonics": [
+      "Nations N-I-S: Narrate shared past, Imagine strangers as compatriots, Seek self-rule",
+      "State vs Nation: State organises territory; Nation imagines peoplehood"
+    ],
+    "ncertHighlights": [
+      "Trap: imagined does not mean imaginary or unreal",
+      "Trap: nation and state can mismatch in several directions",
+      "Trap: Indian unity is not based on one language or religion",
+      "Trap: patriotism, nationalism and chauvinism are not identical"
+    ],
+    "faqs": [
+      {
+        "question": "Does nationalism always oppose other nations?",
+        "answer": "No. It can be defensive and democratic, seeking self-government without domination. It becomes chauvinistic when it asserts superiority and denies equal worth to others."
+      },
+      {
+        "question": "Why is India called a state-nation?",
+        "answer": "Because its political unity was built by a constitutional state encompassing many nations or communities defined by language, religion and region, rather than by one pre-existing homogeneous nationality."
+      },
+      {
+        "question": "Can nationalism support democracy?",
+        "answer": "Yes, when it means collective self-rule under equal rights. It undermines democracy when leaders claim to embody the nation and suppress dissent."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-18-secularism",
+    "slug": "secularism",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 18,
+    "title": "Secularism",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keps1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (keps1)",
+        "readerHref": "/reader?book=keps1&ch=8&title=Class%2011%20Political%20Science%20%E2%80%94%20Secularism",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keps108.pdf"
+      }
+    ],
+    "excerpt": "Freedom of conscience, equal citizenship across religions, strict separation compared with India's principled-distance model, and its limits.",
+    "readTime": "10 min",
+    "keyTakeaway": "Secularism protects freedom of conscience and prevents the state from privileging or oppressing citizens because of religion. Western models often stress strict separation, while the Indian model permits principled engagement and reform so long as equal citizenship and religious freedom are preserved.",
+    "sections": [
+      {
+        "heading": "Why Secularism Matters",
+        "paragraphs": [
+          "Religion can guide conscience, charity and identity, but when fused with state power it may mark some citizens as insiders and others as tolerated outsiders. Secularism separates religious authority from political authority so that rights do not depend on faith. It protects believers from state control as well as non-believers and minorities from domination.",
+          "Secularism is not hostility to religion. A secular state may allow worship, religious dress and faith-based schools within equal law. Its concern is that government must not establish a church, compel belief, discriminate in public services or allow religious authorities to override constitutional rights."
+        ],
+        "bullets": [
+          "Secularism protects conscience, belief and non-belief",
+          "It prevents religious privilege in citizenship",
+          "It limits state control over religion as well as religious control over state",
+          "Secular does not mean anti-religious"
+        ],
+        "callout": "Exam trap: Indian secularism is not a wall of absolute non-engagement. The state may intervene against religious practices that violate equality or rights, and may support institutions under neutral and constitutional terms."
+      },
+      {
+        "heading": "Indian Constitutional Secularism",
+        "paragraphs": [
+          "The Preamble describes India as secular, a word inserted by the Forty-second Amendment in 1976, though secular commitments were present from the founding. Articles 25 and 26 protect freedom of conscience, practice and propagation of religion and denominational autonomy, subject to public order, morality, health and other Fundamental Rights.",
+          "Articles 14 to 16 forbid religious discrimination, Article 27 bars taxes specifically appropriated for promotion of a particular religion, and Articles 29 and 30 protect minority culture and educational institutions. Article 25(2) expressly allows the state to regulate secular activity associated with religious practice and to provide for social welfare and reform, including temple entry measures."
+        ],
+        "bullets": [
+          "Preamble: secular added by 42nd Amendment, 1976",
+          "Articles 25-26: conscience, practice, propagation and denominations",
+          "Articles 27-30: no religious tax privilege; minority protections",
+          "Reform power coexists with religious freedom"
+        ]
+      },
+      {
+        "heading": "Strict Separation and Principled Distance",
+        "paragraphs": [
+          "France's laïcité is a strict-separation model in which public institutions display strong neutrality and restrictions on conspicuous religious symbols in state schools have been upheld. The United States combines non-establishment with free exercise and often litigates aid, prayer and symbols under those competing clauses.",
+          "India follows principled distance: the state may engage with or disengage from religion depending on whether engagement promotes equality and freedom. This explains both support for minority institutions and intervention in discriminatory practices, though critics debate whether particular interventions are even-handed."
+        ],
+        "bullets": [
+          "Strict separation minimises state-religion institutional links",
+          "Principled distance allows context-sensitive engagement",
+          "Neutrality can mean non-preference, not identically treating every case",
+          "Test: does action protect equal citizenship without coercing belief?"
+        ],
+        "table": {
+          "caption": "Two secular models compared",
+          "headers": [
+            "Issue",
+            "Strict separation",
+            "Indian principled distance"
+          ],
+          "rows": [
+            [
+              "State aid",
+              "Generally barred to religious bodies",
+              "Possible under neutral schemes and minority rights"
+            ],
+            [
+              "Religious reform",
+              "Limited by institutional separation",
+              "Permitted to secure equality and rights"
+            ],
+            [
+              "Public symbols",
+              "Strong neutrality restrictions",
+              "Contextual, rights-based assessment"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Challenges: Communalism and Equal Citizenship",
+        "paragraphs": [
+          "Communalism treats religious identity as the overriding political loyalty and portrays other communities as threats. Secularism answers by insisting that citizenship, law and public office cannot be allocated by faith. Yet formal neutrality may fail if policing, media or electoral appeals repeatedly target one group.",
+          "Difficult cases involve religious dress, personal laws, conversion, animal slaughter, loudspeakers and places of worship. There is no formula that avoids judgement. The secular questions remain constant: whose freedom is burdened, is the burden viewpoint-neutral, and does the rule protect equal dignity in fact?"
+        ],
+        "bullets": [
+          "Communalism politicises religion against equal citizenship",
+          "Neutral wording can hide unequal enforcement",
+          "Personal autonomy and group autonomy may conflict",
+          "Apply rights, equality and proportionality case by case"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: State scholarship at a minority school",
+        "problem": "A state gives the same per-student grant to all recognised schools, including a minority-run school that also teaches its faith tradition. Secular?",
+        "solutionSteps": [
+          "Check whether funding is tied to the religious teaching or to the educational service",
+          "Verify non-discrimination in admissions for state-aided places under applicable rules",
+          "Indian principled distance may permit support without establishing the faith"
+        ],
+        "finalAnswer": "Yes, potentially: neutral support for education can coexist with secularism, provided the state does not privilege doctrine or deny equal citizenship."
+      },
+      {
+        "title": "Case: Exclusion from a public temple",
+        "problem": "A historically public temple bars a caste group. The state orders entry for all. Which constitutional values collide?",
+        "solutionSteps": [
+          "Denominational autonomy and religious practice are protected",
+          "Equality, dignity and freedom from untouchability limit exclusion",
+          "Article 25(2) permits reform measures opening public religious institutions"
+        ],
+        "finalAnswer": "The order defends secular equality: religious autonomy does not include a right to impose caste exclusion in a public institution."
+      }
+    ],
+    "rapidRevision": [
+      "Secularism: freedom of conscience plus no religious privilege in citizenship",
+      "India: principled distance, not strict separation",
+      "Preamble secular inserted by 42nd Amendment (1976)",
+      "Articles 25-28: religion, denominations, religious taxes, religious instruction",
+      "Articles 29-30: minority culture and institutions",
+      "France illustrates strict laïcité; US combines establishment and free-exercise clauses",
+      "State may reform practices violating equality",
+      "Communalism is the antithesis of secular citizenship"
+    ],
+    "mnemonics": [
+      "Secular S-E-Q: Separation from privilege, Equal citizenship, Qualified even-handed engagement",
+      "Articles 25-30 chain: Conscience, Community, Tax, Teaching, Minorities"
+    ],
+    "ncertHighlights": [
+      "Trap: secularism protects religion from state domination as well as citizens from religious domination",
+      "Trap: Indian secularism permits principled intervention for reform",
+      "Trap: equal treatment does not always require identical treatment of religions",
+      "Trap: the word secular entered the Preamble in 1976, but the commitment predates that insertion"
+    ],
+    "faqs": [
+      {
+        "question": "Can a secular state fund religious schools?",
+        "answer": "It depends on the model and conditions. India may support education through neutral schemes and recognise minority institutions, while prohibiting religious discrimination and improper state endorsement."
+      },
+      {
+        "question": "Does secularism require citizens to hide their religion in public?",
+        "answer": "No. Secularism primarily regulates state power and equal citizenship. Individuals may manifest religion subject to the rights of others and valid laws."
+      },
+      {
+        "question": "What is principled distance?",
+        "answer": "It is flexible engagement or non-engagement with religions according to whether doing so protects freedom and equality, rather than a fixed wall of separation."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-19-peace",
+    "slug": "peace",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 19,
+    "title": "Peace",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Class 11 Political Theory Book (keps1)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook.php?keps1=0-8"
+      }
+    ],
+    "excerpt": "Negative peace as absence of war, positive peace as just conditions, collective security, non-violence and peaceful coexistence.",
+    "readTime": "9 min",
+    "keyTakeaway": "Peace is more than a temporary silence of weapons. Negative peace means absence of direct violence, while Johan Galtung's positive peace requires removal of structural violence such as poverty, discrimination and domination. Durable peace therefore joins security arrangements with justice and development.",
+    "sections": [
+      {
+        "heading": "Negative and Positive Peace",
+        "paragraphs": [
+          "Negative peace is achieved when war stops and people are not being killed or directly attacked. Ceasefires, peacekeeping and deterrence can save lives even before underlying grievances are solved. Yet a society may be formally at peace while hunger, caste violence or political exclusion continues below the threshold of war.",
+          "Peace researcher Johan Galtung distinguished structural violence: harm built into institutions when people are denied food, healthcare, education or equal standing that could feasibly be provided. Positive peace targets those conditions, so peacebuilding includes justice and human development rather than only disarmament."
+        ],
+        "bullets": [
+          "Negative peace: absence of direct violence and war",
+          "Positive peace: just conditions that make violence unnecessary",
+          "Galtung coined the structural-violence critique in the late 1960s",
+          "A ceasefire is necessary but may not be sufficient"
+        ],
+        "callout": "Placement note: chapters 9-10 of keps1 returned HTML rather than PDF in verification, and the official book page lists keps1=0-8; this entry therefore uses null code with the book page."
+      },
+      {
+        "heading": "Power, Deterrence and Collective Security",
+        "paragraphs": [
+          "Classical deterrence seeks to prevent attack by threatening unacceptable retaliation. The balance of power seeks stability through countervailing strength. Both can limit war, but arms races and miscalculation can also make catastrophe more likely, especially with nuclear weapons.",
+          "Collective security proposes that aggression against one is a concern for all and should meet a common response. The League of Nations failed amid great-power defection and economic crisis. The United Nations Charter institutionalised collective security through the Security Council, peacekeeping and peaceful settlement, though veto politics limits enforcement."
+        ],
+        "bullets": [
+          "Deterrence threatens retaliation to prevent attack",
+          "Balance of power counters one state's strength with another's",
+          "Collective security treats aggression as a common concern",
+          "UN Charter, 1945, institutionalised collective security with limits"
+        ]
+      },
+      {
+        "heading": "Non-Violence and Peaceful Coexistence",
+        "paragraphs": [
+          "Gandhi's ahimsa and satyagraha turned non-violence into a political method: resist injustice firmly while avoiding hatred and physical retaliation. Non-violence is not passivity; boycotts, civil disobedience and constructive work impose moral and political costs on oppression and can preserve the possibility of reconciliation.",
+          "India's early foreign policy combined non-alignment with the Five Principles of Peaceful Coexistence, Panchsheel, articulated in the 1954 agreement with China: mutual respect for sovereignty and territory, non-aggression, non-interference, equality and mutual benefit, and peaceful coexistence. The principles express a preference for negotiation even amid rivalry."
+        ],
+        "bullets": [
+          "Ahimsa: principled non-violence, not inaction",
+          "Satyagraha: truth-force through disciplined resistance",
+          "Panchsheel (1954): five principles of peaceful coexistence",
+          "Non-alignment sought autonomy without joining rival military blocs"
+        ],
+        "table": {
+          "caption": "Negative and positive peace compared",
+          "headers": [
+            "Feature",
+            "Negative peace",
+            "Positive peace"
+          ],
+          "rows": [
+            [
+              "Main indicator",
+              "No war or direct attacks",
+              "No structural deprivation or domination"
+            ],
+            [
+              "Typical tools",
+              "Ceasefire, deterrence, peacekeeping",
+              "Justice, development, inclusive institutions"
+            ],
+            [
+              "Limitation",
+              "May freeze an unjust order",
+              "Requires long-term social transformation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Building Durable Peace",
+        "paragraphs": [
+          "Durable settlements usually combine security guarantees, power-sharing, truth and justice mechanisms, reconstruction and protection of minorities. If victors use peace to monopolise land and offices, grievances may return. If accountability is ignored entirely, victims may see the settlement as renewed injustice.",
+          "Environmental stress, migration and unequal development can intensify conflict, while fair resource-sharing can reduce it. Peace theory therefore joins international law to domestic justice: societies rarely sustain external peace when their own institutions systematically humiliate sections of their people."
+        ],
+        "bullets": [
+          "Combine security with justice and reconstruction",
+          "Power-sharing can reassure former combatants",
+          "Fair access to land and water reduces conflict risks",
+          "Domestic justice supports international peace"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Ceasefire without reform",
+        "problem": "A ceasefire ends attacks, but one region remains excluded from jobs, schools and policing fairness. Has peace been achieved?",
+        "solutionSteps": [
+          "Negative peace exists because direct fighting stopped",
+          "Positive peace is absent if structural exclusion persists",
+          "Durable peace requires political inclusion and fair services"
+        ],
+        "finalAnswer": "Only negative peace has been achieved; positive peace requires removing the grievances that made violence likely."
+      },
+      {
+        "title": "Case: River dispute between neighbouring states",
+        "problem": "Two states threaten retaliation over river water during a drought. Design a peace-oriented response using Panchsheel ideas.",
+        "solutionSteps": [
+          "Respect sovereignty while acknowledging mutual dependence",
+          "Use joint data, negotiation and drought-sharing formulas",
+          "Protect drinking water and livelihoods of the least advantaged on both sides"
+        ],
+        "finalAnswer": "Negotiated, equitable sharing embodies peaceful coexistence and builds positive peace by reducing a structural source of conflict."
+      }
+    ],
+    "rapidRevision": [
+      "Negative peace: no direct violence; positive peace: no structural violence",
+      "Galtung: structural violence built into unjust institutions",
+      "Deterrence and balance of power can stabilise or endanger",
+      "Collective security: aggression is a common concern",
+      "UN Charter (1945) institutionalised collective security",
+      "Gandhi: ahimsa and satyagraha as active resistance",
+      "Panchsheel (1954): five principles of peaceful coexistence",
+      "Durable peace needs security, justice and inclusion"
+    ],
+    "mnemonics": [
+      "Peace P-J-I: Prevent violence, Justice in structures, Institutions for settlement",
+      "Negative stops shooting; Positive removes reasons to shoot"
+    ],
+    "ncertHighlights": [
+      "Trap: absence of war is not the whole of peace",
+      "Trap: non-violence is an active method, not submission",
+      "Trap: deterrence may prevent war while increasing catastrophic risk",
+      "Trap: collective security under the UN is limited by Security Council veto politics"
+    ],
+    "faqs": [
+      {
+        "question": "Is positive peace achievable fully?",
+        "answer": "It works as a regulative ideal and measurable direction: reduce preventable deprivation, discrimination and domination. Societies can approach it without eliminating every conflict."
+      },
+      {
+        "question": "How does peace relate to development?",
+        "answer": "Fair development removes grievances over land, jobs and services, while violence destroys schools, health systems and trust. Each reinforces the other."
+      },
+      {
+        "question": "Was non-alignment neutral indifference?",
+        "answer": "No. It sought independent judgement and refused subordination to rival Cold War blocs, while engaging diplomatically on issues India considered important."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-politicalscience",
+    "id": "c11-politicalscience-20-development",
+    "slug": "development",
+    "classGrade": 11,
+    "subjectSlug": "politicalscience",
+    "subject": "Political Science",
+    "chapterNumber": 20,
+    "title": "Development",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Class 11 Political Theory Book (keps1)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook.php?keps1=0-8"
+      }
+    ],
+    "excerpt": "From GDP growth to capabilities and human development, unequal and unsustainable development, and the role of the state and markets.",
+    "readTime": "9 min",
+    "keyTakeaway": "Development is wider than economic growth. Amartya Sen's capability approach and the UNDP Human Development Index judge progress by health, education and real freedoms, distribution among people, and whether present gains preserve ecological conditions for future generations.",
+    "sections": [
+      {
+        "heading": "Growth Is Not the Same as Development",
+        "paragraphs": [
+          "Gross domestic product measures the market value of final goods and services produced in a period. A rise can reflect genuine improvements in housing and healthcare, but also disaster reconstruction, pollution clean-up or luxury consumption by a few. GDP per capita likewise hides distribution between rich and poor, regions, castes and genders.",
+          "Development asks whether people's lives actually expand: can they live longer, learn, participate, secure livelihoods and appear in public without shame? This shift from national income to human lives is central to modern political theory and development policy."
+        ],
+        "bullets": [
+          "GDP counts production, not its distribution or necessity",
+          "Per capita income can rise while most people stagnate",
+          "Development concerns capabilities and dignified life",
+          "Quality and distribution matter alongside quantity"
+        ],
+        "callout": "Placement note: chapters 9-10 of keps1 returned HTML rather than PDF in verification, and the official book page lists keps1=0-8; this entry therefore uses null code with the book page."
+      },
+      {
+        "heading": "Capabilities and Human Development",
+        "paragraphs": [
+          "Amartya Sen defines development as expansion of substantive freedoms people have reason to value. Income is a means, but conversion of income into a good life depends on health, education, social norms, disability and public services. A person with the same income may have very different real opportunities.",
+          "The UNDP's Human Development Index, launched in 1990 under Mahbub ul Haq's leadership with Sen's influence, summarises longevity, education and income. It is a corrective to GDP-only thinking, though a single index can still hide inequality, unpaid care and environmental damage."
+        ],
+        "bullets": [
+          "Sen: development as expansion of capabilities and freedoms",
+          "HDI (1990): health, education and income dimensions",
+          "Conversion factors affect what income enables",
+          "Indexes are tools, not complete measures of a good life"
+        ]
+      },
+      {
+        "heading": "Who Develops, Who Pays, What Lasts?",
+        "paragraphs": [
+          "Colonial rule often developed ports, mines and plantations for metropolitan gain while suppressing local industry. Postcolonial governments used planning, public investment and later market liberalisation in different proportions. Each strategy must be judged by employment, regional balance, food security and ecological cost, not output alone.",
+          "Sustainable development, popularised by the Brundtland Report in 1987, insists that present needs be met without compromising future generations' ability to meet theirs. Climate change, groundwater depletion and biodiversity loss show why a generation can consume the conditions of its successors' development."
+        ],
+        "bullets": [
+          "Colonial development could enrich metropoles while impoverishing colonies",
+          "Planning and markets are instruments, not ends in themselves",
+          "Brundtland (1987): intergenerational sustainability",
+          "Ecological limits constrain endless material growth"
+        ],
+        "table": {
+          "caption": "Growth and development compared",
+          "headers": [
+            "Question",
+            "Growth measure",
+            "Development measure"
+          ],
+          "rows": [
+            [
+              "What is counted?",
+              "Output and income",
+              "Health, learning, security and freedom"
+            ],
+            [
+              "Who benefits?",
+              "May be untracked",
+              "Tracked by group, gender and region"
+            ],
+            [
+              "Time horizon",
+              "Annual production",
+              "Present lives plus future generations"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "State, Market and Democratic Development",
+        "paragraphs": [
+          "Markets coordinate production and innovation but distribute purchasing power according to existing wealth. States can provide public health, education, infrastructure and social protection, yet may also be captured by elites or impose ecologically destructive projects. Democratic accountability is therefore part of development, as Sen argues that famines are harder to sustain where a free press and elections force response.",
+          "The Sustainable Development Goals adopted by the UN in 2015 set seventeen goals for 2030, linking poverty, inequality, climate and institutions. Their breadth reflects the political-theoretic point: development is a public argument about the kind of society worth sustaining, not a technocratic race for one number."
+        ],
+        "bullets": [
+          "Markets need regulation and public goods",
+          "States need accountability and ecological restraint",
+          "Free press and elections support famine prevention in Sen's argument",
+          "SDGs (2015): 17 goals linking welfare, equality and sustainability"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Dam raises GDP but displaces villages",
+        "problem": "A dam raises electricity output and state income, yet submerges farms and homes without adequate rehabilitation. Developed?",
+        "solutionSteps": [
+          "GDP and electricity gains measure production",
+          "Apply capability test: housing, livelihood, schooling and cultural loss for displaced people",
+          "Apply sustainability and consent: costs, alternatives and compensation over time"
+        ],
+        "finalAnswer": "Growth occurred, but development is doubtful unless displaced people gain secure capabilities and costs are justly shared."
+      },
+      {
+        "title": "Case: Two districts with equal income",
+        "problem": "District A and B have similar per capita income. A has high girls' secondary schooling and low infant deaths; B does not. Which is more developed?",
+        "solutionSteps": [
+          "Income alone predicts a tie",
+          "Health and education indicators favour A",
+          "Capabilities explain why equal income yields unequal freedoms"
+        ],
+        "finalAnswer": "District A is more developed in human terms, illustrating Sen's distinction between income and substantive freedom."
+      }
+    ],
+    "rapidRevision": [
+      "Growth = output/income; development = expanded human capabilities",
+      "GDP ignores distribution, unpaid care and ecological damage",
+      "Sen: development as freedom; conversion factors matter",
+      "HDI (1990): longevity, education, income",
+      "Brundtland Report (1987): sustainable development across generations",
+      "Colonial and unequal development patterns shape present choices",
+      "SDGs adopted 2015: 17 goals to 2030",
+      "Democracy and free press aid accountable development"
+    ],
+    "mnemonics": [
+      "Development D-H-S: Distribution, Human capabilities, Sustainability",
+      "GDP asks how much; Development asks for whom and at what cost"
+    ],
+    "ncertHighlights": [
+      "Trap: high GDP growth does not prove broad human development",
+      "Trap: HDI is broader than GDP but still hides inequality within averages",
+      "Trap: development can be unequal between regions, groups and generations",
+      "Trap: environmental damage is a development cost, not an external footnote"
+    ],
+    "faqs": [
+      {
+        "question": "Is economic growth unnecessary?",
+        "answer": "No. Growth can finance services and jobs. The claim is that it is insufficient: distribution, public services and ecological limits determine whether growth becomes development."
+      },
+      {
+        "question": "Why does identical income produce different capabilities?",
+        "answer": "Health, disability, gender norms, public services and social standing affect how income converts into education, mobility and participation."
+      },
+      {
+        "question": "What role should the market play in development?",
+        "answer": "Markets can allocate many goods efficiently, but public provision and regulation are needed for basic capabilities, externalities and disadvantaged groups."
+      }
+    ],
+    "updatedAt": "2026-12-10"
   }
 ]

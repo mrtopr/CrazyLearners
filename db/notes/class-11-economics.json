@@ -1,0 +1,2221 @@
+[
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-1-introduction",
+    "slug": "introduction",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 1,
+    "title": "Introduction",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=1&title=Class%2011%20Economics%20%E2%80%94%20Introduction",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest101.pdf"
+      }
+    ],
+    "excerpt": "Statistics in economics: when does the word mean data, when methods, what it can simplify and where its limits begin.",
+    "readTime": "7 min",
+    "keyTakeaway": "In the plural sense statistics means numerical facts collected systematically, such as production or population figures. In the singular sense it means the techniques for collecting, classifying, analysing and interpreting such data. It simplifies mass data and aids comparison and policy, but it deals only with quantitative aggregates and its results are true on average, so it can be misused.",
+    "sections": [
+      {
+        "heading": "Two Senses of the Word Statistics",
+        "paragraphs": [
+          "In the plural sense, statistics refers to data themselves. Population counts, crop output in tonnes, prices, incomes and numbers of students are statistical data because they are numerical facts arranged systematically for a definite purpose. A single figure such as the enrolment of one school is a datum, while a set of comparable figures is statistics in the plural sense.",
+          "In the singular sense, statistics is a subject or set of methods: collection, organisation, presentation, analysis and interpretation of data. Economists use means, medians, correlation and index numbers to draw conclusions from data. Saying that statistics helps in planning uses the word in this wider methodological sense."
+        ],
+        "bullets": [
+          "Plural sense = numerical data, for example production, price and population figures",
+          "Singular sense = methods of collection, classification, analysis and interpretation",
+          "Data must be comparable and collected for a purpose to be useful statistics",
+          "One isolated number alone does not reveal a trend or relationship"
+        ],
+        "callout": "Exam trap: statistics is called a science of averages because it studies aggregates and tendencies of masses, not the position of every single individual."
+      },
+      {
+        "heading": "Functions of Statistics in Economics",
+        "paragraphs": [
+          "Statistics simplifies complex mass data. Raw marks of thousands of students, or daily prices of many commodities, mean little until they are classified, averaged or expressed as percentages and indices. It also presents facts in a precise and definite form, so a statement such as output rose by 6 percent is clearer than saying output rose a lot.",
+          "It facilitates comparison between places, groups and periods, studies trends and seasonal movements, brings out relationships between variables such as income and consumption, and helps in formulating and implementing economic policies. Forecasts of demand, population and output depend on these functions."
+        ],
+        "bullets": [
+          "Simplifies mass data through averages, percentages, diagrams and indices",
+          "Facilitates comparison across regions, groups and years",
+          "Studies trends and helps predict future values from past patterns",
+          "Helps government and firms in planning, budgeting and policy decisions"
+        ],
+        "table": {
+          "caption": "Plural sense versus singular sense",
+          "headers": [
+            "Feature",
+            "Statistics as data (plural)",
+            "Statistics as methods (singular)"
+          ],
+          "rows": [
+            [
+              "Examples",
+              "Literacy rate, foodgrain output, wholesale price index",
+              "Mean, median, correlation, sampling methods"
+            ],
+            [
+              "Question answered",
+              "What are the facts?",
+              "How are facts collected and interpreted?"
+            ],
+            [
+              "Role in economics",
+              "Raw material for analysis",
+              "Tools for analysis and inference"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Importance for Economic Decisions",
+        "paragraphs": [
+          "A consumer deciding between costly items, a firm estimating demand, and a government fixing foodgrain stocks all need reliable numbers and a sensible reading of them. Statistics converts scattered observations into estimates of demand, elasticity, national income and price change that can guide production, pricing and welfare policy.",
+          "Data literacy also matters for citizens. Unemployment rates, inflation figures and poverty ratios shape public debate, but their meaning depends on definitions, base years and the population covered. Reading the source and method behind a number is part of using statistics correctly."
+        ],
+        "bullets": [
+          "Business decisions: demand estimation, quality control and cost comparison",
+          "Government decisions: budgets, subsidies, employment and welfare programmes",
+          "Banking and insurance use averages of claims, deposits and defaults",
+          "Research uses statistics to test whether relationships are real or accidental"
+        ]
+      },
+      {
+        "heading": "Limitations and Proper Use",
+        "paragraphs": [
+          "Statistics deals only with quantitative facts. Qualities such as honesty, health or goodwill matter in economics but enter analysis only when measured on a scale. It studies aggregates of items that are fairly homogeneous; averaging the incomes of a farmer and a factory owner may hide more than it reveals if the groups are unlike.",
+          "Results are true on average or in the long run and in the aggregate, not in every individual case. Statistical methods are only means to an end and can be misused by selecting data, changing definitions or drawing causal conclusions from mere association, so interpretation must be careful."
+        ],
+        "bullets": [
+          "Only quantitative aspects can be measured and averaged directly",
+          "Comparisons need homogeneous units and consistent definitions",
+          "Averages can conceal wide differences among individuals",
+          "Statistics can prove nothing by itself; it must be interpreted with subject knowledge"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Relative Frequency",
+        "formula": "$\\text{Relative frequency} = \\frac{\\text{frequency of a class}}{\\text{total frequency}}$",
+        "variablesAndUnits": "Dimensionless ratio between 0 and 1; multiplied by 100 it gives a percentage share",
+        "trapOrCondition": "Relative frequencies of all classes add up to 1, not to each class frequency."
+      },
+      {
+        "name": "Percentage Change",
+        "formula": "$\\text{Percentage change} = \\frac{X_t - X_{t-1}}{X_{t-1}} \\times 100$",
+        "variablesAndUnits": "$X_t$ and $X_{t-1}$ are values in two successive periods, in the same units",
+        "trapOrCondition": "Always divide by the earlier value; dividing by the later value understates a rise."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Case: Which sense of statistics?",
+        "problem": "A report says (i) the literacy rate rose to 78 percent, and (ii) correlation was used to study income and savings. Identify the sense in each statement and the function involved.",
+        "solutionSteps": [
+          "Statement (i) gives a numerical fact, so statistics is used in the plural sense of data",
+          "Statement (ii) names a method of analysis, so statistics is used in the singular sense",
+          "The method in (ii) brings out the relationship between income and savings"
+        ],
+        "finalAnswer": "(i) Plural sense, a fact presented precisely; (ii) Singular sense, showing relationship between variables."
+      },
+      {
+        "title": "Numerical: Percentage growth in enrolment",
+        "problem": "Enrolment in a school rises from 800 students in 2022 to 880 students in 2023. Find the percentage change and state what statistics has added.",
+        "solutionSteps": [
+          "Change in enrolment = $880 - 800 = 80$ students",
+          "Percentage change = $\\frac{80}{800} \\times 100 = 10$ percent",
+          "The figure converts two raw counts into a comparable rate of growth"
+        ],
+        "finalAnswer": "Enrolment grew by 10 percent; statistics has simplified the data and made comparison precise."
+      }
+    ],
+    "rapidRevision": [
+      "Plural sense: statistics as numerical data; singular sense: statistics as methods",
+      "Functions: simplifies mass data, presents facts precisely, facilitates comparison",
+      "Also studies trends, forecasts and brings out relationships between variables",
+      "Helps in formulation and implementation of economic policies",
+      "Limitations: quantitative facts only, aggregates, true on average, needs homogeneity",
+      "Statistical methods are means to an end and can be misused",
+      "Called a science of averages because it studies mass phenomena"
+    ],
+    "mnemonics": [
+      "SPF-CFT: Statistics Presents Facts, Compares, Forecasts and studies Trends",
+      "Data first, Drama later: percentages and averages simplify before interpretation"
+    ],
+    "ncertHighlights": [
+      "Trap: a single isolated figure is not statistics in the useful plural sense; data must be systematic",
+      "Trap: health, honesty and efficiency seem qualitative, yet statistics needs a measurable scale for them",
+      "Statistics cannot establish cause and effect by itself; careful interpretation is required",
+      "Homogeneity of data is essential before averaging or comparing unlike groups"
+    ],
+    "faqs": [
+      {
+        "question": "Why is statistics called the science of averages?",
+        "answer": "It deals with aggregates and average tendencies of mass data, such as average income or average price, rather than with every individual case."
+      },
+      {
+        "question": "Can statistics prove that one thing causes another?",
+        "answer": "No. Statistics can show that two variables move together, but causation needs economic reasoning and evidence beyond the numbers."
+      },
+      {
+        "question": "What is wrong with saying statistics lies?",
+        "answer": "Numbers do not lie, but people can misuse statistics by selecting favourable data, using wrong averages or ignoring definitions and base periods."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-2-collection-of-data",
+    "slug": "collection-of-data",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 2,
+    "title": "Collection of Data",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=2&title=Class%2011%20Economics%20%E2%80%94%20Collection%20of%20Data",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest102.pdf"
+      }
+    ],
+    "excerpt": "Primary or secondary, census or sample: how data are gathered, what each method costs, and why the source must be checked.",
+    "readTime": "8 min",
+    "keyTakeaway": "Primary data are collected first-hand for a specific purpose, while secondary data already exist in published or unpublished sources. A census covers every unit of the population, whereas a sample studies selected units. The method chosen, and the care taken with schedules, questionnaires and secondary sources, decides accuracy, cost and timeliness.",
+    "sections": [
+      {
+        "heading": "Primary and Secondary Data",
+        "paragraphs": [
+          "Primary data are original data collected personally or through agents for a definite purpose, such as a survey of household spending conducted for this study. Because the investigator controls the questions and definitions, primary data suit the exact need, but collection is time-consuming and expensive.",
+          "Secondary data have already been collected by someone else and can be obtained from published sources such as government reports and statistical journals, or unpublished sources such as office records. They are quicker and cheaper, but may be outdated, defined differently, or unsuitable for the present purpose."
+        ],
+        "bullets": [
+          "Primary = first-hand, original, collected for a specific purpose",
+          "Secondary = already available in published or unpublished form",
+          "Official agencies publish secondary data: ministries, departments and statistical offices",
+          "Secondary data must be checked for nature, units, coverage and reliability"
+        ],
+        "callout": "Exam trap: a questionnaire is filled in by the respondent, while a schedule is filled in by the investigator who asks the questions."
+      },
+      {
+        "heading": "Methods of Collecting Primary Data",
+        "paragraphs": [
+          "The interview method lets the investigator ask questions personally and clarify doubts, giving richer information but costing more time and effort. The mailing of questionnaires is economical and can cover a wide area quickly, yet response is often poor and only literate respondents can answer accurately.",
+          "Personal observation is useful when the investigator watches actual behaviour, such as queuing at a fair price shop, while telephone surveys are fast for urban respondents with phones. Schedules prepared in advance standardise questions and reduce bias from varying wording."
+        ],
+        "bullets": [
+          "Interview: flexible and clarifying, but costly and time-consuming",
+          "Questionnaire by post: cheap and wide, but low response and literacy needed",
+          "Personal observation: records actual conduct, not reported conduct",
+          "Telephone survey: quick, but excludes people without telephones"
+        ],
+        "table": {
+          "caption": "Choosing a collection method",
+          "headers": [
+            "Method",
+            "Best suited for",
+            "Main weakness"
+          ],
+          "rows": [
+            [
+              "Interview with schedule",
+              "Detailed personal information",
+              "High cost and time"
+            ],
+            [
+              "Mailed questionnaire",
+              "Literate respondents spread widely",
+              "Low and delayed response"
+            ],
+            [
+              "Personal observation",
+              "Behaviour that can be seen directly",
+              "Observer bias, limited events"
+            ],
+            [
+              "Telephone survey",
+              "Quick urban opinions",
+              "Coverage excludes non-users"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Census and Sampling",
+        "paragraphs": [
+          "The population or universe is the totality of items under study. In a census every unit is counted, as in the population census, which gives complete information but needs much money, staff and time, and may still suffer non-response. In sampling only selected units, the sample, are studied to draw conclusions about the population.",
+          "Constants describing the whole population, such as population mean income, are parameters. Values computed from a sample, such as sample mean income, are statistics and vary from sample to sample. Random sampling gives every unit a chance of selection and reduces bias, while systematic, stratified and quota sampling follow other selection rules."
+        ],
+        "bullets": [
+          "Census: every unit covered; complete but costly and slow",
+          "Sample: selected units used to infer about the population",
+          "Parameter describes population; statistic describes a sample",
+          "A sample must be representative and adequate to be reliable"
+        ]
+      },
+      {
+        "heading": "Precautions with Secondary Data",
+        "paragraphs": [
+          "Before using secondary data, check the nature and scope of the original enquiry, the definitions and units used, the time period and area covered, and the methods of collection. Data gathered for taxation may not suit a study of household consumption without adjustment.",
+          "Reliability depends on the source and the purpose for which figures were compiled. Published official statistics are generally more trustworthy than rumours or incomplete records, and any editing, correction or conversion of units should be stated clearly in the study."
+        ],
+        "bullets": [
+          "Check purpose, definitions and units of the original collection",
+          "Check coverage: whom, which area and which period it covered",
+          "Prefer recognised official sources to casual or outdated records",
+          "State any corrections or unit conversions made before use"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Sampling Fraction",
+        "formula": "$\\text{Sampling fraction} = \\frac{n}{N}$",
+        "variablesAndUnits": "$n$: sample size; $N$: population size; dimensionless ratio",
+        "trapOrCondition": "A sampling fraction is not accuracy by itself; a small random sample can beat a large biased one."
+      },
+      {
+        "name": "Response Rate",
+        "formula": "$\\text{Response rate} = \\frac{\\text{responses received}}{\\text{sample size}} \\times 100$",
+        "variablesAndUnits": "Percentage; measures completeness of a survey effort",
+        "trapOrCondition": "A low response rate can bias results if non-respondents differ systematically from respondents."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Case: Census or sample for a school survey?",
+        "problem": "For a study of travel time of the 1,200 students of one school, decide between census and sample and justify in two points.",
+        "solutionSteps": [
+          "The population is only 1,200 students in one school, so a census is feasible",
+          "A census would give exact data for every class and route",
+          "If time were short, a random sample of, say, 120 students (sampling fraction $120/1200 = 0.1$) could represent the school"
+        ],
+        "finalAnswer": "Use a census here because the population is small and accessible; a 10 percent random sample is the fallback if resources are tight."
+      },
+      {
+        "title": "Numerical: Response rate of a questionnaire survey",
+        "problem": "Questionnaires were mailed to 300 traders and 243 usable replies were received. Find the response rate and comment on it.",
+        "solutionSteps": [
+          "Response rate = $\\frac{243}{300} \\times 100 = 81$ percent",
+          "About four-fifths of the sample responded, which is reasonably high",
+          "The remaining 57 non-respondents should still be kept in mind as a possible source of bias"
+        ],
+        "finalAnswer": "Response rate is 81 percent; conclusions rest on most of the sample but non-response bias remains possible."
+      }
+    ],
+    "rapidRevision": [
+      "Primary data: original, first-hand, collected for a specific purpose",
+      "Secondary data: published or unpublished, cheaper but must be verified",
+      "Questionnaire filled by respondent; schedule filled by investigator",
+      "Census covers all units; sampling covers selected representative units",
+      "Population constants are parameters; sample values are statistics",
+      "Random sampling gives every unit a chance and reduces bias",
+      "Check nature, units, coverage and reliability of secondary sources"
+    ],
+    "mnemonics": [
+      "PC-SC: Primary Collected, Secondary Checked before use",
+      "Q for respondent, S for surveyor: Questionnaire-respondent, Schedule-investigator"
+    ],
+    "ncertHighlights": [
+      "Trap: sampling error can be reduced by a larger random sample, but non-sampling errors can occur in census too",
+      "Trap: secondary data are not automatically reliable; original purpose and definitions matter",
+      "A questionnaire by mail needs literate respondents and gives a low response rate",
+      "Parameter relates to population, statistic relates to the sample"
+    ],
+    "faqs": [
+      {
+        "question": "When is a census preferred over a sample?",
+        "answer": "When the population is small, accuracy for every subgroup is needed, or resources permit complete coverage, as in a population census."
+      },
+      {
+        "question": "Why can a sample be preferred even when a census is possible?",
+        "answer": "A sample is faster and cheaper, allows deeper study of each unit, and can be more accurate than a hurried census with many untrained enumerators."
+      },
+      {
+        "question": "What is the main risk in using secondary data?",
+        "answer": "Suitability: definitions, units, period or coverage of the original collection may not match the present enquiry."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-3-organisation-of-data",
+    "slug": "organisation-of-data",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 3,
+    "title": "Organisation of Data",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=3&title=Class%2011%20Economics%20%E2%80%94%20Organisation%20of%20Data",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest103.pdf"
+      }
+    ],
+    "excerpt": "From a messy list of raw marks to classes, tallies and cumulative frequencies that actually reveal a pattern.",
+    "readTime": "8 min",
+    "keyTakeaway": "Organisation means classifying raw data into homogeneous groups and summarising them in a frequency distribution. Discrete variables take separate values, continuous variables take any value in an interval, and inclusive classes must be understood before making them exclusive. Cumulative frequencies then show how many observations lie below or above a chosen value.",
+    "sections": [
+      {
+        "heading": "Raw Data and Classification",
+        "paragraphs": [
+          "Raw data are collected but unprocessed: a mixed list of marks, incomes or ages in the order received. They hide patterns and cannot be compared at a glance. Organisation classifies them into groups with common characteristics, which simplifies, permits comparison and supports further analysis.",
+          "A variable is a characteristic that varies from unit to unit, such as marks or income. A discrete variable takes only isolated values like number of children, while a continuous variable can take any value between limits, like height or income measured exactly. Attributes, such as literacy or marital status, are qualities that cannot be measured numerically."
+        ],
+        "bullets": [
+          "Raw data: unclassified and difficult to interpret directly",
+          "Classification groups similar items and simplifies mass data",
+          "Discrete variable: separate values; continuous variable: any value in a range",
+          "Attributes are qualitative characteristics, variables are quantitative"
+        ],
+        "callout": "Exam trap: inclusive classes such as 10-19 and 20-29 cover gaps between classes; make them exclusive by adjusting limits by half the gap before graphical work."
+      },
+      {
+        "heading": "Frequency Distribution and Classes",
+        "paragraphs": [
+          "A frequency distribution arranges values or class intervals with the number of observations belonging to each, called its frequency. Class limits are the smallest and largest values in a class, class width is their difference in exclusive classes, and the class mark is the midpoint used when a single representative value is needed.",
+          "Too few classes hide detail and too many classes make the table unwieldy. Classes should be clear-cut, non-overlapping, exhaustive and, as far as possible, of equal width. In exclusive classes the upper limit of one class is the lower limit of the next, so no value falls between classes."
+        ],
+        "bullets": [
+          "Frequency = number of observations in a value or class",
+          "Class mark = midpoint of a class interval",
+          "Exclusive classes have no gap; inclusive classes do",
+          "Tally marks are a quick method of counting frequencies"
+        ],
+        "table": {
+          "caption": "Discrete, continuous and class types at a glance",
+          "headers": [
+            "Type",
+            "Example",
+            "How counted"
+          ],
+          "rows": [
+            [
+              "Discrete variable",
+              "Number of vehicles owned: 0, 1, 2",
+              "Exact values with frequencies"
+            ],
+            [
+              "Continuous variable",
+              "Family income in Rs",
+              "Class intervals such as 0-10, 10-20"
+            ],
+            [
+              "Inclusive classes",
+              "Marks 10-19, 20-29",
+              "Upper limit of one is not lower limit of next"
+            ],
+            [
+              "Exclusive classes",
+              "Marks 9.5-19.5, 19.5-29.5",
+              "Adjusted, continuous and gapless"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Cumulative and Relative Frequencies",
+        "paragraphs": [
+          "Cumulative frequency adds frequencies step by step. Ascending cumulative frequency, or less-than type, shows how many observations are below an upper limit; descending cumulative frequency, or more-than type, shows how many are above a lower limit. These help locate medians and percentiles.",
+          "Relative frequency expresses a class frequency as a proportion or percentage of the total. It is useful when comparing distributions of different sizes, such as the income patterns of two towns with different populations. Relative cumulative frequency similarly cumulates these shares."
+        ],
+        "bullets": [
+          "Less-than cumulative: total observations up to each class",
+          "More-than cumulative: total observations from each class onwards",
+          "Relative frequency = class frequency divided by total frequency",
+          "Percentages aid comparison of unequal-sized groups"
+        ]
+      },
+      {
+        "heading": "Steps and Precautions in Organisation",
+        "paragraphs": [
+          "The investigator first edits the raw data for errors and uniformity of units, decides the variable and its form, chooses the number and width of classes, and then counts frequencies class by class, often with tally marks. Cumulative and relative frequencies are added where needed.",
+          "Classes should suit the purpose: narrow for precise measurement of a variable ranging widely, wider when observations are few. Definitions must stay consistent, unusual values should not be silently dropped, and the grouping should reveal, not manufacture, the pattern in the data."
+        ],
+        "bullets": [
+          "Edit raw data and standardise units before grouping",
+          "Choose class number and width according to range and size",
+          "Use tally marks to avoid counting errors",
+          "Keep definitions uniform across all classes and groups"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Class Mark",
+        "formula": "$\\text{Class mark} = \\frac{\\text{lower limit} + \\text{upper limit}}{2}$",
+        "variablesAndUnits": "Limits in the units of the variable; result is the class midpoint",
+        "trapOrCondition": "For inclusive classes, adjust limits first if exclusive classes are required for analysis."
+      },
+      {
+        "name": "Cumulative Frequency",
+        "formula": "$CF_k = f_1 + f_2 + \\cdots + f_k$",
+        "variablesAndUnits": "$f_i$: frequency of class $i$; $CF_k$: number of observations up to class $k$",
+        "trapOrCondition": "The last less-than cumulative frequency must equal the total number of observations."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Frequency distribution of marks",
+        "problem": "Marks of 10 students are 12, 18, 15, 22, 18, 9, 27, 15, 21, 18. Group them into classes 0-10, 10-20 and 20-30 and give frequencies.",
+        "solutionSteps": [
+          "Sort mentally and tally each mark into its class",
+          "Class 0-10 contains 9 only: frequency 1",
+          "Class 10-20 contains 12, 18, 15, 18, 15, 18: frequency 6",
+          "Class 20-30 contains 22, 27, 21: frequency 3; check $1 + 6 + 3 = 10$"
+        ],
+        "finalAnswer": "Frequencies are 1, 6 and 3 for classes 0-10, 10-20 and 20-30 respectively, totalling 10 students."
+      },
+      {
+        "title": "Numerical: Class mark and cumulative frequency",
+        "problem": "For classes 0-10, 10-20, 20-30 with frequencies 1, 6, 3, find the class mark of 10-20 and less-than cumulative frequencies.",
+        "solutionSteps": [
+          "Class mark of 10-20 = $\\frac{10 + 20}{2} = 15$",
+          "Less-than cumulative frequencies: up to 10 is 1; up to 20 is $1 + 6 = 7$; up to 30 is $7 + 3 = 10$",
+          "Class width here is 10 throughout, so classes are uniform"
+        ],
+        "finalAnswer": "Class mark is 15 and cumulative frequencies are 1, 7 and 10."
+      }
+    ],
+    "rapidRevision": [
+      "Raw data must be classified and summarised before interpretation",
+      "Discrete variables take separate values; continuous variables take any value in a range",
+      "Frequency is the count of observations in a class or value",
+      "Exclusive classes are continuous and gapless; inclusive classes need adjustment",
+      "Class mark is the midpoint of lower and upper limits",
+      "Less-than and more-than cumulative frequencies run in opposite directions",
+      "Relative frequency compares groups of different sizes"
+    ],
+    "mnemonics": [
+      "C-C-C: Classes, Counts, Cumulative — organise in that order",
+      "Half-gap rule: push inclusive limits apart by half the gap to make them exclusive"
+    ],
+    "ncertHighlights": [
+      "Trap: inclusive classes 10-19, 20-29 leave a gap of 1; exclusive form is 9.5-19.5, 19.5-29.5",
+      "Trap: class width in exclusive classes is upper minus lower limit, not the count of integers",
+      "Too many or too few classes both distort the picture",
+      "Relative frequency, not raw frequency, compares distributions of unequal size"
+    ],
+    "faqs": [
+      {
+        "question": "Why organise raw data at all?",
+        "answer": "Classification simplifies mass data, reveals patterns, permits comparison and makes analysis such as averages and graphs possible."
+      },
+      {
+        "question": "What is the difference between discrete and continuous variables?",
+        "answer": "A discrete variable takes isolated values such as number of children, while a continuous variable can take any value within limits, such as income or height."
+      },
+      {
+        "question": "Why convert inclusive classes into exclusive classes?",
+        "answer": "Exclusive classes are continuous and gapless, which is needed for histograms and correct class marks and widths."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-4-presentation-of-data",
+    "slug": "presentation-of-data",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 4,
+    "title": "Presentation of Data",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=4&title=Class%2011%20Economics%20%E2%80%94%20Presentation%20of%20Data",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest104.pdf"
+      }
+    ],
+    "excerpt": "A well-made table saves space, invites comparison and still shows its units; a careless one hides all three.",
+    "readTime": "7 min",
+    "keyTakeaway": "Presentation through tabulation arranges classified data in rows and columns with a title, headings, units and source notes. Simple tables show one characteristic, while complex tables show several. Good tabulation makes comparison easy and saves space, but it cannot by itself show visual trends the way diagrams and graphs can.",
+    "sections": [
+      {
+        "heading": "Meaning and Objectives of Tabulation",
+        "paragraphs": [
+          "Organisation groups data into classes; presentation through tabulation arranges those groups systematically in rows and columns so that facts can be grasped quickly. A good table saves space, reduces confusion, facilitates comparison and provides a basis for further analysis and reference.",
+          "Every table needs a clear title stating what, where and when, a head note or units near the title, stub headings for rows, column headings, the body of figures, and footnotes and source notes for exceptions and origin. Without units, figures such as 45 and 60 are meaningless."
+        ],
+        "bullets": [
+          "Title: what is shown, for whom and for which period",
+          "Head note gives units of all figures in the table",
+          "Stub = row headings; column headings name each column",
+          "Source note states where the data came from"
+        ],
+        "callout": "Exam trap: the head note is not the title; it states units such as Rs crore or percent, while the title states the subject of the table."
+      },
+      {
+        "heading": "Simple and Complex Tables",
+        "paragraphs": [
+          "A simple table presents one characteristic, for example production of wheat over ten years. A complex or manifold table presents several related characteristics together, such as production, yield and area for the same years, permitting ready comparison of interrelated facts in one place.",
+          "Tables can also be classified by purpose into general-purpose reference tables, which store information for many uses, and special-purpose tables made for a particular problem. By arrangement they may be time series, geographical or spatial, and frequency distribution tables."
+        ],
+        "bullets": [
+          "Simple table: one characteristic only",
+          "Complex table: several characteristics shown together",
+          "Time series table: same item over successive periods",
+          "Frequency table: values or classes with their counts"
+        ],
+        "table": {
+          "caption": "Parts of a statistical table",
+          "headers": [
+            "Part",
+            "What it tells",
+            "Example wording"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Subject, place and period",
+              "Wheat production, India, 2019-23"
+            ],
+            [
+              "Head note",
+              "Units of measurement",
+              "Figures in lakh tonnes"
+            ],
+            [
+              "Stub and headings",
+              "Row and column items",
+              "Year; area, production, yield"
+            ],
+            [
+              "Source note",
+              "Origin of data",
+              "Source: official agricultural statistics"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Advantages and Limitations of Tables",
+        "paragraphs": [
+          "Tables economise space and effort: thousands of individual observations become a compact set of rows and columns. They make similarities and differences visible at a glance, allow totals and percentages to be checked, and remain useful for reference long after the enquiry ends.",
+          "Their limitation is that a table of figures rarely shows trends, proportions or shapes as vividly as a diagram or graph. Rows and columns can be misread if headings are vague, and a table can be manipulated by selective grouping, so the reader must attend to units, definitions and sources."
+        ],
+        "bullets": [
+          "Advantages: compact, comparable and easy to refer to",
+          "Totals can be verified from the body of the table",
+          "Limitation: trends and shapes are not visually obvious",
+          "Poor headings or missing units make a table misleading"
+        ]
+      },
+      {
+        "heading": "Presentation, Organisation and Analysis",
+        "paragraphs": [
+          "Organisation classifies raw data into frequencies; presentation arranges the classified data in tables, diagrams or graphs; analysis computes averages, correlation and indices from them. Confusing these steps leads to presenting unclassified data or analysing a badly made table.",
+          "Choosing the form depends on purpose and audience. A reference table suits administrators, a bar diagram suits the public, and a graph on suitable scales suits studying trends. The form should fit the data type, not force it."
+        ],
+        "bullets": [
+          "Organisation: grouping and counting frequencies",
+          "Presentation: tables, diagrams and graphs",
+          "Analysis: averages, dispersion, correlation and indices",
+          "Match the form to purpose, data type and audience"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Percentage Frequency",
+        "formula": "$\\text{Percentage} = \\frac{\\text{class frequency}}{\\text{total frequency}} \\times 100$",
+        "variablesAndUnits": "Percentage share of each class; all class percentages sum to 100",
+        "trapOrCondition": "Percentages from different totals should not be averaged directly without weights."
+      },
+      {
+        "name": "Cumulative Percentage",
+        "formula": "$\\text{Cumulative percentage up to class } k = \\frac{CF_k}{N} \\times 100$",
+        "variablesAndUnits": "$CF_k$: cumulative frequency up to class $k$; $N$: total observations",
+        "trapOrCondition": "The final cumulative percentage must be exactly 100 percent."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Percentages and cumulative percentages",
+        "problem": "Weekly pocket money frequencies for 50 students are: Rs 0-50: 10, Rs 50-100: 20, Rs 100-150: 15, Rs 150-200: 5. Convert to percentages and cumulative percentages.",
+        "solutionSteps": [
+          "Percentages: $10/50=20$, $20/50=40$, $15/50=30$, $5/50=10$ percent",
+          "Cumulative frequencies: 10, 30, 45, 50",
+          "Cumulative percentages: 20, 60, 90, 100 percent",
+          "Check: percentages add to 100 and cumulative ends at 100"
+        ],
+        "finalAnswer": "Class percentages are 20, 40, 30, 10 and cumulative percentages are 20, 60, 90, 100."
+      },
+      {
+        "title": "Case: Defects in a table",
+        "problem": "A table titled Production shows rows 2021: 45 and 2022: 60 with no units, no column heading and no source. Name three defects and fix them.",
+        "solutionSteps": [
+          "Add a head note such as figures in thousand tonnes so 45 and 60 are meaningful",
+          "Add stub and column headings, for example Year and Output",
+          "Add a source note and footnotes for any estimate or revision"
+        ],
+        "finalAnswer": "Missing units, headings and source make the table unusable; stating all three makes it interpretable and verifiable."
+      }
+    ],
+    "rapidRevision": [
+      "Tabulation arranges classified data in rows and columns for quick grasp",
+      "Essential parts: title, head note, stub, headings, body, footnotes, source",
+      "Simple table: one characteristic; complex table: several characteristics",
+      "Tables may be time series, spatial or frequency distribution tables",
+      "Advantages: compact, comparable, saves space and effort",
+      "Limitation: does not show visual trends like diagrams and graphs",
+      "Head note states units; title states subject, place and period"
+    ],
+    "mnemonics": [
+      "T-H-S-B-S: Title, Head note, Stub, Body, Source — check every table",
+      "Tables tell totals, graphs show growth: pick the form for the job"
+    ],
+    "ncertHighlights": [
+      "Trap: title and head note are different parts of a table",
+      "Trap: a table without units or source cannot be interpreted safely",
+      "Simple versus complex refers to number of characteristics, not table size",
+      "Tabulation is presentation, not yet analysis such as averages"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a simple and a complex table?",
+        "answer": "A simple table shows one characteristic, while a complex table shows two or more related characteristics together for comparison."
+      },
+      {
+        "question": "Why do tables need a source note?",
+        "answer": "It enables verification and tells the reader who collected the data, with what definitions and coverage."
+      },
+      {
+        "question": "When is a table better than a diagram?",
+        "answer": "When exact figures, many items or reference use matter; diagrams are better for quick visual impressions and trends."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-5-graphical-representation",
+    "slug": "graphical-representation",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 5,
+    "title": "Graphical Representation",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=5&title=Class%2011%20Economics%20%E2%80%94%20Graphical%20Representation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest105.pdf"
+      }
+    ],
+    "excerpt": "Bars that stand apart, histograms that touch, pie slices that must sum to a full circle — choosing the honest picture.",
+    "readTime": "8 min",
+    "keyTakeaway": "Diagrams such as bar diagrams and pie charts present data pictorially, while graphs on axes show functional relationships and trends precisely. Histograms have adjacent bars for continuous classes, frequency polygons join class-mark points, and ogives plot cumulative frequencies. Correct scale and frequency-density adjustment prevent misleading pictures.",
+    "sections": [
+      {
+        "heading": "Diagrams and Their Appeal",
+        "paragraphs": [
+          "Diagrams present data through lines, bars or areas so that even a non-technical reader grasps magnitudes and proportions quickly. They economise words, make comparison easy and leave a lasting impression, which is why reports for the public favour them over long tables.",
+          "Their accuracy depends on scale and construction. A bar diagram uses equal widths with gaps between bars for discrete categories, while a pie chart divides a circle in proportion to shares. Exaggerated scales or truncated axes can make small differences look dramatic."
+        ],
+        "bullets": [
+          "Diagrams appeal to the eye and simplify complex data",
+          "Bar diagrams suit discrete categories and comparisons",
+          "Pie charts suit composition of a total",
+          "Always keep scales uniform and state the units"
+        ],
+        "callout": "Exam trap: histogram bars touch each other because classes are continuous; bar diagram bars are separated because categories are discrete."
+      },
+      {
+        "heading": "Bar Diagrams and Pie Charts",
+        "paragraphs": [
+          "Simple bar diagrams show one variable across categories or years. Multiple bar diagrams place bars for related variables side by side, such as exports and imports, while component or stacked bar diagrams divide a bar into parts to show composition of a total, and percentage component bars normalise totals to 100 percent.",
+          "A pie chart represents the whole as a circle of 360 degrees and each component by an angle proportional to its share. It is suitable only for parts of a single total; comparing totals of two years in one pie is misleading unless totals are equal or additionally shown."
+        ],
+        "bullets": [
+          "Simple bar: one series across categories or years",
+          "Multiple bar: related series compared side by side",
+          "Component bar: total divided into its parts",
+          "Pie angle = share multiplied by 360 degrees"
+        ],
+        "table": {
+          "caption": "Which picture for which data",
+          "headers": [
+            "Diagram or graph",
+            "Suited data",
+            "Key rule"
+          ],
+          "rows": [
+            [
+              "Bar diagram",
+              "Discrete categories, years",
+              "Equal widths, gaps between bars"
+            ],
+            [
+              "Pie chart",
+              "Shares of one total",
+              "Angles sum to 360 degrees"
+            ],
+            [
+              "Histogram",
+              "Continuous frequency distribution",
+              "Bars touch, area matters"
+            ],
+            [
+              "Frequency polygon",
+              "Comparing distributions",
+              "Points at class marks joined"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Histogram, Polygon and Ogive",
+        "paragraphs": [
+          "A histogram draws rectangles over class intervals with widths equal to class widths and heights equal to frequencies, so adjacent rectangles touch. With unequal class widths, height must be frequency density, otherwise wide classes look more frequent merely because they are wide.",
+          "A frequency polygon joins the midpoints of histogram tops by straight lines at the class marks. An ogive instead plots cumulative frequencies, less-than ogive rising to the total and more-than ogive falling, and their intersection locates the median."
+        ],
+        "bullets": [
+          "Histogram: rectangles over continuous classes, no gaps",
+          "Frequency density adjusts height for unequal widths",
+          "Polygon joins class-mark frequency points",
+          "Ogive plots cumulative frequency against class limits"
+        ]
+      },
+      {
+        "heading": "Graphs, Scales and Misuse",
+        "paragraphs": [
+          "Graphs plot one variable against another on axes, such as price against quantity demanded, and reveal slopes, trends and relationships more precisely than pictorial diagrams. Time series graphs show growth, decline and turning points over years.",
+          "A graph becomes misleading when the axis does not start at zero without warning, scales differ on the two sides of a dual-axis chart, or class widths are ignored. Check the title, units, scale and source before accepting the impression a picture creates."
+        ],
+        "bullets": [
+          "Line graphs suit time series and functional relationships",
+          "Label axes, units and scale on every graph",
+          "Beware truncated axes and unequal class widths",
+          "A steep slope may be an artefact of scale choice"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Pie Chart Angle",
+        "formula": "$\\text{Angle} = 360^\\circ \\times \\frac{\\text{component value}}{\\text{total value}}$",
+        "variablesAndUnits": "Angle in degrees; component and total in the same units",
+        "trapOrCondition": "All angles must add up to $360^\\circ$; a pie shows shares of one total only."
+      },
+      {
+        "name": "Frequency Density",
+        "formula": "$\\text{Frequency density} = \\frac{\\text{frequency}}{\\text{class width}}$",
+        "variablesAndUnits": "Observations per unit of the variable; used as histogram height for unequal widths",
+        "trapOrCondition": "With equal widths, frequency itself is the height; with unequal widths, density must be used."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Pie chart angles for family expenditure",
+        "problem": "Monthly spending shares are food 40 percent, housing 30 percent, transport 20 percent and other 10 percent. Find pie angles.",
+        "solutionSteps": [
+          "Food angle = $360 \\times 0.40 = 144^\\circ$",
+          "Housing = $360 \\times 0.30 = 108^\\circ$; transport = $360 \\times 0.20 = 72^\\circ$",
+          "Other = $360 \\times 0.10 = 36^\\circ$",
+          "Check: $144 + 108 + 72 + 36 = 360^\\circ$"
+        ],
+        "finalAnswer": "Angles are 144, 108, 72 and 36 degrees, summing to a full circle."
+      },
+      {
+        "title": "Numerical: Frequency density for unequal classes",
+        "problem": "Class 0-10 has frequency 20 and class 10-30 has frequency 30. Find frequency densities and state the histogram heights.",
+        "solutionSteps": [
+          "Width of first class = 10, density = $20/10 = 2$ per unit",
+          "Width of second class = 20, density = $30/20 = 1.5$ per unit",
+          "Histogram heights should be 2 and 1.5, not 20 and 30"
+        ],
+        "finalAnswer": "Densities are 2 and 1.5; using raw frequencies would wrongly make the wider class look busier."
+      }
+    ],
+    "rapidRevision": [
+      "Bar diagrams: equal width, gaps, for discrete categories",
+      "Histogram bars touch because continuous classes have no gaps",
+      "Pie chart angles are proportional to shares and sum to 360 degrees",
+      "Multiple bars compare series; component bars show composition",
+      "Frequency polygon joins class-mark points",
+      "Ogive plots cumulative frequencies; less-than rises, more-than falls",
+      "Unequal widths need frequency density, not raw frequency, as height"
+    ],
+    "mnemonics": [
+      "Bars apart, rectangles attached: discrete gaps, continuous touch",
+      "Pie = 360-share: multiply every share by 360"
+    ],
+    "ncertHighlights": [
+      "Trap: a bar diagram is not a histogram; separation versus touching distinguishes them",
+      "Trap: with unequal class widths, area, not height alone, represents frequency",
+      "A pie chart cannot honestly compare two different totals without stating them",
+      "Truncated or unequal scales can exaggerate trends in graphs"
+    ],
+    "faqs": [
+      {
+        "question": "Why should histogram bars touch each other?",
+        "answer": "Classes in a continuous distribution have no gaps, so adjacent rectangles meet; gaps are used only for discrete bar diagrams."
+      },
+      {
+        "question": "When is a pie chart inappropriate?",
+        "answer": "When there are too many components, shares are tiny, or two different totals must be compared."
+      },
+      {
+        "question": "What does a frequency polygon add over a histogram?",
+        "answer": "It joins class-mark points with a line, making comparison of two distributions and shape reading easier."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-6-measures-of-central-tendency",
+    "slug": "measures-of-central-tendency",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 6,
+    "title": "Measures of Central Tendency",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=6&title=Class%2011%20Economics%20%E2%80%94%20Measures%20of%20Central%20Tendency",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest106.pdf"
+      }
+    ],
+    "excerpt": "Mean uses every value, median uses position, mode uses frequency — and extreme incomes separate them.",
+    "readTime": "10 min",
+    "keyTakeaway": "The arithmetic mean is the sum of values divided by their number and uses every observation, so outliers pull it. The median is the middle value after ordering and is robust to extremes. The mode is the most frequent value. For grouped data each measure uses class marks or interpolation within its class.",
+    "sections": [
+      {
+        "heading": "Arithmetic Mean: Individual and Weighted",
+        "paragraphs": [
+          "The arithmetic mean, or average, is total of values divided by number of values. For individual data it is simple, and for grouped data each class is represented by its class mark multiplied by its frequency. The weighted mean applies when items carry different importance, such as marks weighted by credits.",
+          "The mean has clear algebraic properties and is easy to compute, but a few very large or very small values drag it away from typical values. Average income in a locality with one very rich household can exceed the income of almost every resident."
+        ],
+        "bullets": [
+          "Mean of individual data: sum of values divided by count",
+          "Grouped mean uses class marks times frequencies",
+          "Weighted mean allows unequal importance of items",
+          "Mean is affected by every value, including extremes"
+        ],
+        "callout": "Exam trap: the mean can be a value that no observation actually takes and need not be an integer even for integer data."
+      },
+      {
+        "heading": "Median: The Middle Value",
+        "paragraphs": [
+          "The median is the value that divides ordered data into two equal halves. For an odd count it is the middle term; for an even count it is the mean of the two middle terms. Ordering is essential, and in grouped data the median class is found from cumulative frequencies and interpolated within that class.",
+          "Because it depends on position, the median is unaffected by how extreme the largest or smallest values are. It is preferred for skewed distributions such as incomes and for data with open-ended classes, where the mean cannot be computed exactly."
+        ],
+        "bullets": [
+          "Order the data before finding the median",
+          "Even count: average of the two middle values",
+          "Grouped median lies in the median class",
+          "Median resists extreme values and open-ended classes"
+        ],
+        "table": {
+          "caption": "Mean, median and mode compared",
+          "headers": [
+            "Measure",
+            "Based on",
+            "Best used when"
+          ],
+          "rows": [
+            [
+              "Mean",
+              "Every value",
+              "No extreme outliers; further algebra needed"
+            ],
+            [
+              "Median",
+              "Middle position",
+              "Skewed data, incomes, open-ended classes"
+            ],
+            [
+              "Mode",
+              "Highest frequency",
+              "Most typical size, qualities like shoe size"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Mode and the Empirical Relation",
+        "paragraphs": [
+          "The mode is the value occurring most frequently. It is the only measure applicable directly to qualitative data converted into frequencies, and no calculation is needed beyond counting. A distribution may have one mode, several modes, or no mode if all values occur equally often.",
+          "For moderately skewed distributions an empirical relation links the three measures: mode equals three times median minus two times mean. In a symmetric distribution all three coincide. For grouped data the modal class needs interpolation between neighbouring frequencies."
+        ],
+        "bullets": [
+          "Mode: most frequent value or modal class",
+          "Bimodal data have two modes; uniform data may have none",
+          "Empirical relation: mode $= 3 \\times$ median $- 2 \\times$ mean",
+          "Symmetric distribution: mean = median = mode"
+        ]
+      },
+      {
+        "heading": "Choosing the Right Average",
+        "paragraphs": [
+          "The choice depends on purpose and data shape. For per-capita income comparisons the mean is standard despite outliers, while median income better describes a typical household when rich extremes stretch the average. For the most popular shoe size or wage rate, the mode is informative.",
+          "Report the measure with its definition and context. Stating only that average income rose, without saying mean or median, hides whether the gain reached typical households or only a few top earners."
+        ],
+        "bullets": [
+          "Typical household income: prefer median in skewed data",
+          "Most common size or rate: use mode",
+          "Overall totals divided among people: use mean",
+          "Always name the average and its base population"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Arithmetic Mean (Grouped Data)",
+        "formula": "$\\bar{X} = \\frac{\\sum f_i X_i}{\\sum f_i}$",
+        "variablesAndUnits": "$f_i$: class frequency; $X_i$: class mark; units are those of the variable",
+        "trapOrCondition": "Use class marks for grouped data; for individual data every frequency is 1."
+      },
+      {
+        "name": "Median (Grouped Data)",
+        "formula": "$\\text{Median} = L + \\left( \\frac{\\frac{N}{2} - CF}{f} \\right) \\times h$",
+        "variablesAndUnits": "$L$: lower limit of median class; $CF$: cumulative frequency before it; $f$: its frequency; $h$: class width; $N$: total frequency",
+        "trapOrCondition": "Find the median class by cumulative frequency first; do not interpolate in the modal class."
+      },
+      {
+        "name": "Empirical Relation between Mean, Median and Mode",
+        "formula": "$\\text{Mode} = 3 \\times \\text{Median} - 2 \\times \\bar{X}$",
+        "variablesAndUnits": "All three measures in the units of the variable",
+        "trapOrCondition": "The relation is approximate and meant for moderately skewed distributions only."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Mean, median and mode of individual data",
+        "problem": "Values are 4, 6, 6, 8, 10, 12, 6. Find mean, median and mode.",
+        "solutionSteps": [
+          "Ordered data: 4, 6, 6, 6, 8, 10, 12; sum = 52, count = 7",
+          "Mean = $52/7 \\approx 7.43$",
+          "Median is the 4th value = 6; mode is the most frequent value 6",
+          "Mean exceeds median and mode because larger values pull it up"
+        ],
+        "finalAnswer": "Mean is about 7.43, median is 6 and mode is 6."
+      },
+      {
+        "title": "Numerical: Grouped mean using class marks",
+        "problem": "Classes 0-10, 10-20, 20-30, 30-40, 40-50 have frequencies 2, 4, 5, 3, 1. Find the arithmetic mean.",
+        "solutionSteps": [
+          "Class marks are 5, 15, 25, 35, 45",
+          "$\\sum f_i X_i = 2(5) + 4(15) + 5(25) + 3(35) + 1(45) = 10 + 60 + 125 + 105 + 45 = 345$",
+          "Total frequency $N = 15$",
+          "Mean = $345/15 = 23$"
+        ],
+        "finalAnswer": "Grouped mean is 23 in the units of the variable."
+      }
+    ],
+    "rapidRevision": [
+      "Mean uses all values: sum divided by number of values",
+      "Grouped mean uses class marks multiplied by frequencies",
+      "Median is the middle value after ordering the data",
+      "Even count median averages the two middle values",
+      "Mode is the most frequent value or modal class",
+      "Empirical relation: mode = 3 median minus 2 mean, approximately",
+      "Median suits skewed income data; mode suits most common sizes"
+    ],
+    "mnemonics": [
+      "Mean = More sensitive, Median = Middle, Mode = Most frequent",
+      "3-Median-2-Mean gives Mode: remember 3-2 for Mode"
+    ],
+    "ncertHighlights": [
+      "Trap: median class and modal class are usually different classes",
+      "Trap: mean is pulled by outliers; median is not",
+      "Grouped calculations assume values spread evenly within a class",
+      "A distribution can have no mode or more than one mode"
+    ],
+    "faqs": [
+      {
+        "question": "Which average describes a typical income best?",
+        "answer": "Usually the median, because a few very high incomes pull the mean far above what a typical household earns."
+      },
+      {
+        "question": "Can mean, median and mode be equal?",
+        "answer": "Yes, in a symmetric distribution all three coincide at the centre."
+      },
+      {
+        "question": "Why is the mode useful for shoe sizes?",
+        "answer": "A shop stocks most heavily the size demanded by the largest number of customers, which is the modal size."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-7-correlation",
+    "slug": "correlation",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 7,
+    "title": "Correlation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=7&title=Class%2011%20Economics%20%E2%80%94%20Correlation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest107.pdf"
+      }
+    ],
+    "excerpt": "When two variables move together, how strongly, and why moving together still does not prove causation.",
+    "readTime": "9 min",
+    "keyTakeaway": "Correlation measures the direction and degree of linear relationship between two variables. Karl Pearson coefficient lies between minus one and plus one and needs interval data, while Spearman rank coefficient handles ordinal or monotonic relationships. Correlation does not by itself prove causation.",
+    "sections": [
+      {
+        "heading": "Meaning and Scatter Diagram",
+        "paragraphs": [
+          "Correlation studies whether and how strongly two variables move together. Income and consumption usually rise together, giving positive correlation; price and quantity demanded usually move oppositely, giving negative correlation. If values show no pattern, correlation is zero.",
+          "A scatter diagram plots pairs of values as points. Points rising steadily to the right indicate positive association, points falling indicate negative association, and widely scattered points indicate weak association. The diagram must be read before any coefficient is trusted."
+        ],
+        "bullets": [
+          "Positive: both variables move in the same direction",
+          "Negative: variables move in opposite directions",
+          "Zero: no linear pattern between the variables",
+          "Scatter diagram shows direction and closeness visually"
+        ],
+        "callout": "Exam trap: ice-cream sales and sunstroke cases rise together in summer, but heat causes both; correlation here does not mean ice cream causes sunstroke."
+      },
+      {
+        "heading": "Karl Pearson Coefficient",
+        "paragraphs": [
+          "Karl Pearson coefficient of correlation, written $r$, measures the strength of linear relationship between two variables measured on interval scales. It is found from deviations of each value from its mean, and its value always lies between minus one and plus one.",
+          "The closer $r$ is to plus one, the stronger the positive linear relation; closer to minus one, the stronger the negative relation; near zero, the weaker the linear relation. The coefficient is unit-free, so changing rupees to thousands of rupees does not change it."
+        ],
+        "bullets": [
+          "$r = +1$: perfect positive linear relationship",
+          "$r = -1$: perfect negative linear relationship",
+          "$r = 0$: no linear relationship",
+          "Sign shows direction; magnitude shows strength"
+        ],
+        "table": {
+          "caption": "Reading a correlation coefficient",
+          "headers": [
+            "Value of r",
+            "Meaning",
+            "Economic example"
+          ],
+          "rows": [
+            [
+              "Closer to +1",
+              "Strong positive",
+              "Income and consumption spending"
+            ],
+            [
+              "Closer to -1",
+              "Strong negative",
+              "Own price and quantity demanded"
+            ],
+            [
+              "Near 0",
+              "Weak or no linear link",
+              "Rainfall and shoe size across towns"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Spearman Rank Correlation",
+        "paragraphs": [
+          "Spearman rank correlation is used when data are in ranks or the relationship is monotonic but not necessarily linear, such as ranks in mathematics and economics examinations. Each observation is ranked on each variable and rank differences are squared and summed.",
+          "It is easier to compute for small sets and for qualitative comparisons like beauty, honesty or preference orderings converted to ranks. Ties in ranks need a correction in careful work; the simple formula taught here assumes no tied ranks."
+        ],
+        "bullets": [
+          "Use ranks when exact measurement or linearity is lacking",
+          "Small negative sum of squared rank differences means close agreement",
+          "Result also lies between minus one and plus one",
+          "Tied ranks require correction beyond the simple formula"
+        ]
+      },
+      {
+        "heading": "Interpretation and Limits",
+        "paragraphs": [
+          "The square of $r$, called coefficient of determination, gives the proportion of variation in one variable linearly associated with the other. An $r$ of 0.9 gives $r^2 = 0.81$, so about 81 percent of variation is linearly associated, not that 90 percent is caused.",
+          "Correlation can be spurious when both variables are driven by a third factor, and a strong linear coefficient can hide a strong curved relationship. Correlation also does not tell the slope in original units; regression, studied beyond this chapter, handles prediction in units."
+        ],
+        "bullets": [
+          "$r^2$ is share of variation linearly associated, not causation",
+          "Watch for a common third cause behind both variables",
+          "Zero linear correlation can coexist with a curved pattern",
+          "Always inspect the scatter diagram beside the number"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Karl Pearson Coefficient of Correlation",
+        "formula": "$r = \\frac{\\sum (X - \\bar{X})(Y - \\bar{Y})}{\\sqrt{\\sum (X - \\bar{X})^2 \\sum (Y - \\bar{Y})^2}}$",
+        "variablesAndUnits": "$X, Y$: paired values; $\\bar{X}, \\bar{Y}$: their means; $r$ is unit-free between -1 and +1",
+        "trapOrCondition": "Pearson $r$ measures linear relationship; a curved relationship can give a low $r$ despite a strong pattern."
+      },
+      {
+        "name": "Spearman Rank Correlation",
+        "formula": "$\\rho = 1 - \\frac{6 \\sum D^2}{n(n^2 - 1)}$",
+        "variablesAndUnits": "$D$: difference between paired ranks; $n$: number of pairs; $\\rho$ lies between -1 and +1",
+        "trapOrCondition": "The simple formula assumes no tied ranks; ties need a correction."
+      },
+      {
+        "name": "Coefficient of Determination",
+        "formula": "$r^2 = (\\text{Karl Pearson coefficient})^2$",
+        "variablesAndUnits": "Proportion between 0 and 1, read as a share of linearly associated variation",
+        "trapOrCondition": "$r^2$ does not measure causal share; it is association explained linearly."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Karl Pearson coefficient",
+        "problem": "For $X$: 1, 2, 3, 4, 5 and $Y$: 2, 3, 5, 4, 6, compute $r$ and interpret it.",
+        "solutionSteps": [
+          "Means: $\\bar{X} = 3$ and $\\bar{Y} = 4$",
+          "Deviations give $\\sum (X-\\bar{X})(Y-\\bar{Y}) = 4 + 1 + 0 + 0 + 4 = 9$",
+          "$\\sum (X-\\bar{X})^2 = 10$ and $\\sum (Y-\\bar{Y})^2 = 10$",
+          "$r = 9 / \\sqrt{10 \\times 10} = 9/10 = 0.9$"
+        ],
+        "finalAnswer": "$r = 0.9$ indicates a strong positive linear relationship between $X$ and $Y$."
+      },
+      {
+        "title": "Numerical: Spearman rank correlation",
+        "problem": "Five students have $X$ ranks 1, 2, 3, 4, 5 and $Y$ ranks 1, 3, 2, 5, 4. Find Spearman coefficient.",
+        "solutionSteps": [
+          "Rank differences $D$: 0, -1, 1, -1, 1",
+          "$\\sum D^2 = 0 + 1 + 1 + 1 + 1 = 4$",
+          "$\\rho = 1 - \\frac{6 \\times 4}{5(25 - 1)} = 1 - \\frac{24}{120} = 1 - 0.2 = 0.8$"
+        ],
+        "finalAnswer": "$\\rho = 0.8$ shows a strong positive rank agreement between the two subjects."
+      }
+    ],
+    "rapidRevision": [
+      "Correlation measures direction and degree of joint movement",
+      "Positive, negative and zero correlation describe direction and linear strength",
+      "Karl Pearson r lies between -1 and +1 and is unit-free",
+      "Spearman rho uses ranks for ordinal or monotonic data",
+      "Scatter diagram should be inspected before trusting a coefficient",
+      "Coefficient of determination $r^2$ is associated variation share",
+      "Correlation does not by itself prove causation"
+    ],
+    "mnemonics": [
+      "Sign shows Slope direction, Size shows Strength: read r in two parts",
+      "Ranks for Spearman: Difference, Square, Sum — then apply 6 over n(n2-1)"
+    ],
+    "ncertHighlights": [
+      "Trap: correlation is not causation; a third factor may drive both variables",
+      "Trap: $r = 0$ means no linear correlation, not necessarily no relationship at all",
+      "Pearson needs interval-scale paired data; Spearman works on ranks",
+      "Changing units does not change r, but changing data range can"
+    ],
+    "faqs": [
+      {
+        "question": "What does $r = -0.8$ mean?",
+        "answer": "There is a strong negative linear relationship: as one variable rises, the other tends to fall, and most points lie close to a downward line."
+      },
+      {
+        "question": "When is Spearman preferred to Pearson?",
+        "answer": "When data are ranks, qualitative orderings, or the relationship is monotonic but not linear."
+      },
+      {
+        "question": "Does a high correlation prove one variable causes the other?",
+        "answer": "No. Both may be caused by a third factor, or the association may be coincidental in a small sample."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-8-index-numbers",
+    "slug": "index-numbers",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 8,
+    "title": "Index Numbers",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kest1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (kest1)",
+        "readerHref": "/reader?book=kest1&ch=8&title=Class%2011%20Economics%20%E2%80%94%20Index%20Numbers",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kest108.pdf"
+      }
+    ],
+    "excerpt": "One number summarising many price changes: Laspeyres holds base quantities, Paasche uses current ones, Fisher compromises.",
+    "readTime": "10 min",
+    "keyTakeaway": "An index number measures relative change in a variable such as prices or quantities compared with a base period taken as 100. Laspeyres price index uses base-period quantities as weights, Paasche uses current-period quantities, and Fisher index is the geometric mean of the two. Consumer and wholesale price indices guide dearness allowance, monetary policy and deflation of income.",
+    "sections": [
+      {
+        "heading": "Meaning, Base Period and Uses",
+        "paragraphs": [
+          "An index number is a relative measure expressing change in a group of related variables, most commonly prices, over time. The base period is taken as 100, so an index of 110 means a 10 percent rise over the base. A single commodity needs no index; indices matter when many prices must be averaged sensibly.",
+          "Uses include measuring inflation through consumer and wholesale price indices, adjusting wages and dearness allowance, deflating nominal income to real income, and comparing production across years. Because weights change as tastes and incomes change, base periods are revised from time to time."
+        ],
+        "bullets": [
+          "Base period index = 100 by definition",
+          "Index 115 means 15 percent above the base level",
+          "CPI guides cost-of-living adjustment; WPI tracks wholesale prices",
+          "Nominal values divided by a price index give real values"
+        ],
+        "callout": "Exam trap: an index number has no units of rupees or kilograms; it is a pure relative number compared with the base = 100."
+      },
+      {
+        "heading": "Laspeyres and Paasche Price Indices",
+        "paragraphs": [
+          "The Laspeyres price index values current and base prices at base-period quantities, thereby holding the basket fixed at base weights. It is easy to update because quantities need not be collected every period, but it ignores substitution away from goods whose prices rose most.",
+          "The Paasche price index uses current-period quantities as weights, reflecting the present basket. It needs fresh quantity data each period and tends to understate price rise when consumers substitute towards relatively cheaper goods, whereas Laspeyres tends to overstate it."
+        ],
+        "bullets": [
+          "Laspeyres weights: base-period quantities $q_0$",
+          "Paasche weights: current-period quantities $q_1$",
+          "Laspeyres can be computed with a fixed basket",
+          "Paasche reflects current consumption but needs new weights"
+        ],
+        "table": {
+          "caption": "Three price index formulas compared",
+          "headers": [
+            "Index",
+            "Weights",
+            "Tendency"
+          ],
+          "rows": [
+            [
+              "Laspeyres",
+              "Base quantities $q_0$",
+              "Tends to overstate price rise"
+            ],
+            [
+              "Paasche",
+              "Current quantities $q_1$",
+              "Tends to understate price rise"
+            ],
+            [
+              "Fisher",
+              "Geometric mean of the two",
+              "Balances both baskets; called ideal"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Fisher Ideal Index and Quantity Index",
+        "paragraphs": [
+          "Fisher price index is the geometric mean of Laspeyres and Paasche price indices. Taking a geometric mean balances the upward bias of Laspeyres and the downward bias of Paasche, and the index satisfies time-reversal and factor-reversal tests, so it is called the ideal index.",
+          "Quantity indices follow the same patterns with prices and quantities interchanged: Laspeyres quantity index uses base prices, Paasche uses current prices, and Fisher is their geometric mean. The product of Fisher price and Fisher quantity indices equals the value index divided by 100 in index form."
+        ],
+        "bullets": [
+          "Fisher = geometric mean of Laspeyres and Paasche",
+          "Called ideal because it passes time and factor reversal tests",
+          "Quantity index swaps roles of price and quantity",
+          "Value change = price change combined with quantity change"
+        ]
+      },
+      {
+        "heading": "Consumer Price Index and Limitations",
+        "paragraphs": [
+          "The consumer price index, or cost of living index, uses the family budget method: expenditure weights come from a household survey and price relatives are weighted accordingly. Separate indices are compiled for industrial workers, agricultural labourers and urban non-manual employees because baskets differ.",
+          "Limitations include outdated base years and weights, neglect of quality improvement and new goods, and differences between groups. An index is a broad average: it can hide very different price movements for food, fuel and services that matter unequally to households."
+        ],
+        "bullets": [
+          "Family budget method: expenditure shares are weights",
+          "Different CPI series serve different population groups",
+          "Base revision updates basket, weights and outlets",
+          "Quality change and new products are hard to capture"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Laspeyres Price Index",
+        "formula": "$P_L = \\frac{\\sum p_1 q_0}{\\sum p_0 q_0} \\times 100$",
+        "variablesAndUnits": "$p_0, p_1$: base and current prices; $q_0$: base quantities; index with base = 100",
+        "trapOrCondition": "Weights are base quantities $q_0$ in both numerator and denominator."
+      },
+      {
+        "name": "Paasche Price Index",
+        "formula": "$P_P = \\frac{\\sum p_1 q_1}{\\sum p_0 q_1} \\times 100$",
+        "variablesAndUnits": "$p_0, p_1$: base and current prices; $q_1$: current quantities; index with base = 100",
+        "trapOrCondition": "Weights are current quantities $q_1$ in both numerator and denominator; do not mix baskets."
+      },
+      {
+        "name": "Fisher Ideal Price Index",
+        "formula": "$P_F = \\sqrt{P_L \\times P_P}$",
+        "variablesAndUnits": "$P_L$ and $P_P$ are Laspeyres and Paasche indices; result is an index with base = 100",
+        "trapOrCondition": "Fisher is the geometric mean, not the simple average, of Laspeyres and Paasche."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Laspeyres, Paasche and Fisher indices",
+        "problem": "Two goods: A has $p_0=10, q_0=20, p_1=12, q_1=25$; B has $p_0=20, q_0=10, p_1=22, q_1=12$. Compute Laspeyres, Paasche and Fisher price indices.",
+        "solutionSteps": [
+          "$\\sum p_0 q_0 = 200 + 200 = 400$ and $\\sum p_1 q_0 = 240 + 200 = 440$",
+          "Laspeyres = $440/400 \\times 100 = 110$",
+          "$\\sum p_1 q_1 = 300 + 264 = 564$ and $\\sum p_0 q_1 = 250 + 240 = 490$; Paasche = $564/490 \\times 100 \\approx 115.1$",
+          "Fisher = $\\sqrt{110 \\times 115.1} \\approx 112.5$"
+        ],
+        "finalAnswer": "Laspeyres is 110, Paasche about 115.1 and Fisher about 112.5, so prices rose roughly 12.5 percent on the Fisher measure."
+      },
+      {
+        "title": "Numerical: Simple aggregate price index and its weakness",
+        "problem": "Base prices of three goods are 10, 20, 30 and current prices are 12, 24, 33. Compute the simple aggregate price index and state one weakness.",
+        "solutionSteps": [
+          "Sum of current prices = $12 + 24 + 33 = 63$",
+          "Sum of base prices = $10 + 20 + 30 = 60$",
+          "Simple aggregate index = $63/60 \\times 100 = 105$",
+          "Weakness: it adds prices of unlike units and ignores quantities consumed"
+        ],
+        "finalAnswer": "Index is 105, a 5 percent rise on this crude measure; weighted indices are preferred."
+      }
+    ],
+    "rapidRevision": [
+      "Index number measures relative change with base period = 100",
+      "Laspeyres price index uses base quantities as weights",
+      "Paasche price index uses current quantities as weights",
+      "Fisher index is geometric mean of Laspeyres and Paasche, called ideal",
+      "CPI by family budget method uses expenditure weights",
+      "Index numbers have no physical units",
+      "Outdated weights and quality change are key limitations"
+    ],
+    "mnemonics": [
+      "Laspeyres Looks back to base basket; Paasche Pictures present basket",
+      "Fisher is Fair: geometric mean balances the two extremes"
+    ],
+    "ncertHighlights": [
+      "Trap: Laspeyres uses $q_0$ weights, Paasche uses $q_1$ weights — swapping them reverses answers",
+      "Trap: Fisher is a geometric mean, not $\\sqrt{P_L \\times P_P}$ averaged arithmetically",
+      "Laspeyres tends to overstate and Paasche to understate price rise under substitution",
+      "CPI weights differ across worker groups because consumption baskets differ"
+    ],
+    "faqs": [
+      {
+        "question": "Why is Fisher index called ideal?",
+        "answer": "It is the geometric mean of Laspeyres and Paasche, balances both baskets, and satisfies time-reversal and factor-reversal tests."
+      },
+      {
+        "question": "What does an index of 125 mean?",
+        "answer": "The measured variable is 25 percent higher than in the base period, where the index is defined as 100."
+      },
+      {
+        "question": "How is real income obtained from nominal income?",
+        "answer": "Nominal income is deflated by a suitable price index, expressing current money income at base-period prices."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-9-introduction-to-economics",
+    "slug": "introduction-to-economics",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 9,
+    "title": "Introduction to Economics",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (leec2)",
+        "readerHref": "/reader?book=leec2&ch=1&title=Class%2011%20Economics%20%E2%80%94%20Introduction%20to%20Economics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec201.pdf"
+      }
+    ],
+    "excerpt": "Unlimited wants meet limited means: scarcity, choice, the three central problems and the production possibility curve.",
+    "readTime": "8 min",
+    "keyTakeaway": "Economics studies how scarce resources with alternative uses are allocated to satisfy unlimited wants. Every economy must decide what and how much to produce, how to produce it, and for whom. Microeconomics studies individual units, while the production possibility curve shows opportunity cost, efficiency and unattainable points.",
+    "sections": [
+      {
+        "heading": "Scarcity, Choice and Central Problems",
+        "paragraphs": [
+          "Human wants are unlimited and recur, but resources of land, labour, capital and time are scarce relative to wants and have alternative uses. Scarcity creates choice: using an hour for study means not using it for rest or earning. Economics is the study of how choices are made under scarcity.",
+          "All economies face three central problems systematised by Samuelson: what and how much to produce, how to produce it, and for whom to produce it. A labour-intensive technique answers the how problem differently from a capital-intensive one, even for the same output."
+        ],
+        "bullets": [
+          "Scarcity = limited means relative to unlimited wants",
+          "Choice arises because resources have alternative uses",
+          "Central problems: what to produce, how, and for whom",
+          "Opportunity cost is the best alternative forgone"
+        ],
+        "callout": "Exam trap: scarcity is not the same as shortage of a particular good at a price; it is a permanent economy-wide relation between wants and resources."
+      },
+      {
+        "heading": "Factors of Production",
+        "paragraphs": [
+          "Land includes natural resources and is rewarded by rent. Labour is human effort, physical or mental, rewarded by wages or salary. Capital consists of man-made aids to further production such as machines, buildings and tools, rewarded by interest.",
+          "The entrepreneur organises production, bears risk and uncertainty, and earns profit. Profit here is the residual after paying other factors, and can be negative; it is not a guaranteed payment like rent or interest fixed by contract."
+        ],
+        "bullets": [
+          "Land: natural factors, reward is rent",
+          "Labour: human effort, reward is wages",
+          "Capital: produced means of production, reward is interest",
+          "Entrepreneur: organiser and risk-bearer, reward is profit"
+        ],
+        "table": {
+          "caption": "Factors of production and their rewards",
+          "headers": [
+            "Factor",
+            "Contribution",
+            "Reward"
+          ],
+          "rows": [
+            [
+              "Land",
+              "Natural resources and site",
+              "Rent"
+            ],
+            [
+              "Labour",
+              "Physical and mental effort",
+              "Wages or salary"
+            ],
+            [
+              "Capital",
+              "Machines, tools, buildings",
+              "Interest"
+            ],
+            [
+              "Entrepreneur",
+              "Organisation and risk-bearing",
+              "Profit"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Production Possibility Curve",
+        "paragraphs": [
+          "A production possibility curve, or PPC, shows combinations of two goods an economy can produce with given resources and technique by using them fully and efficiently. Points on the curve are efficient, points inside waste resources, and points outside are unattainable with present resources.",
+          "The slope of the PPC measures opportunity cost: moving along it to produce more of one good requires giving up some of the other. A concave PPC, bowed away from the origin, shows increasing opportunity cost as resources less suited to a good are shifted into it."
+        ],
+        "bullets": [
+          "On the PPC: full and efficient resource use",
+          "Inside the PPC: unemployed or inefficient resources",
+          "Outside the PPC: unattainable at present",
+          "PPC shift outward means growth of resources or technology"
+        ]
+      },
+      {
+        "heading": "Micro, Macro, Positive and Normative",
+        "paragraphs": [
+          "Microeconomics studies individual economic units such as a household, a firm or a market price, while macroeconomics studies aggregates like national income, general price level and total employment. The two are complementary: aggregate behaviour is built from individual decisions but can behave differently.",
+          "Positive statements describe what is and can be tested, such as a price rise reducing quantity demanded. Normative statements prescribe what ought to be, such as taxes on the rich should rise, and depend on values. Good economic analysis keeps the two distinct."
+        ],
+        "bullets": [
+          "Micro: individual units, prices and firms",
+          "Macro: economy-wide aggregates and totals",
+          "Positive: factual and testable statements",
+          "Normative: value-based ought statements"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Opportunity Cost in Units Forgone",
+        "formula": "$\\text{Opportunity cost of 1 unit of X} = \\frac{\\text{units of Y forgone}}{\\text{units of X gained}}$",
+        "variablesAndUnits": "Units of the two goods on the PPC; ratio is units of Y per unit of X",
+        "trapOrCondition": "Opportunity cost is the best alternative forgone, not merely money spent."
+      },
+      {
+        "name": "Marginal Rate of Transformation",
+        "formula": "$MRT = -\\frac{\\Delta Y}{\\Delta X}$",
+        "variablesAndUnits": "$\\Delta X$: gain in good X; $\\Delta Y$: loss in good Y along the PPC; MRT is positive",
+        "trapOrCondition": "The negative sign records the trade-off direction; MRT is reported as a positive opportunity cost."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Reading a linear PPC",
+        "problem": "An economy can produce at most 100 toys or at most 50 bags, with a straight-line PPC. If it produces 40 bags efficiently, how many toys can it produce, and what is the cost of one bag?",
+        "solutionSteps": [
+          "Full specialisation in bags: 50 bags, 0 toys; in toys: 100 toys, 0 bags",
+          "Cost of 50 bags is 100 toys, so cost per bag = $100/50 = 2$ toys",
+          "For 40 bags, toys forgone = $40 \\times 2 = 80$",
+          "Toys produced = $100 - 80 = 20$"
+        ],
+        "finalAnswer": "40 bags with 20 toys is an efficient combination; each bag costs 2 toys in opportunity cost."
+      },
+      {
+        "title": "Case: Central problems of a village bakery",
+        "problem": "A bakery group with limited oven time must choose between bread and cakes, decide hand-made versus machine production, and decide whether output sells in the village or goes to a town supermarket. Map the choices to the central problems.",
+        "solutionSteps": [
+          "Bread versus cakes, and how much of each, is the what and how much problem",
+          "Hand-made versus machine methods is the how problem",
+          "Village buyers versus supermarket buyers is the for whom problem",
+          "Oven time used for one product is unavailable for the other, illustrating scarcity"
+        ],
+        "finalAnswer": "The three decisions are exactly what to produce, how to produce it, and for whom to produce it."
+      }
+    ],
+    "rapidRevision": [
+      "Economics studies allocation of scarce resources with alternative uses",
+      "Central problems: what to produce, how, and for whom",
+      "Factors: land-rent, labour-wages, capital-interest, entrepreneur-profit",
+      "PPC shows efficient, inefficient and unattainable combinations",
+      "Slope of PPC is opportunity cost or MRT",
+      "Micro studies units; macro studies aggregates",
+      "Positive statements are testable; normative statements involve values"
+    ],
+    "mnemonics": [
+      "What, How, Whom: the three central questions in order",
+      "On curve efficient, Inside idle, Outside impossible"
+    ],
+    "ncertHighlights": [
+      "Trap: a point inside the PPC is attainable but inefficient; only outside points are unattainable",
+      "Trap: profit is residual and can be negative, unlike contractual rent or wages",
+      "Scarcity remains even in rich economies because wants expand with income",
+      "An outward PPC shift shows growth, not merely fuller employment of resources"
+    ],
+    "faqs": [
+      {
+        "question": "Why does scarcity cause an economic problem?",
+        "answer": "Because resources are limited relative to unlimited wants and have alternative uses, so choosing one use means forgoing another."
+      },
+      {
+        "question": "What does a point inside the PPC indicate?",
+        "answer": "Resources are unemployed or inefficiently used; output of both goods could rise without reducing either."
+      },
+      {
+        "question": "Give one positive and one normative statement.",
+        "answer": "Positive: a 10 percent rise in price reduces quantity demanded. Normative: the government ought to subsidise school meals."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-10-consumer-equilibrium-and-demand",
+    "slug": "consumer-equilibrium-and-demand",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 10,
+    "title": "Consumer Equilibrium and Demand",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (leec2)",
+        "readerHref": "/reader?book=leec2&ch=2&title=Class%2011%20Economics%20%E2%80%94%20Consumer%20Equilibrium%20and%20Demand",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec202.pdf"
+      }
+    ],
+    "excerpt": "The consumer balances marginal utility per rupee across goods, the budget line binds the choice, and demand slopes down.",
+    "readTime": "10 min",
+    "keyTakeaway": "Utility is satisfaction from consumption; total utility rises while marginal utility diminishes. In cardinal analysis a consumer with money income is in equilibrium when marginal utility per rupee is equal across goods and diminishing at that point, subject to the budget constraint. The law of demand follows from diminishing marginal utility, substitution and income effects.",
+    "sections": [
+      {
+        "heading": "Utility and Diminishing Marginal Utility",
+        "paragraphs": [
+          "Utility is the want-satisfying power of a commodity, subjectively experienced, so it cannot be compared directly between persons. Total utility from consuming units of a good first rises, reaches a maximum and may then fall. Marginal utility is the addition to total utility from one more unit.",
+          "As consumption increases, marginal utility generally diminishes because earlier units meet more pressing wants. When marginal utility becomes zero total utility is maximum; negative marginal utility means an extra unit reduces total satisfaction, as with excessive food."
+        ],
+        "bullets": [
+          "Total utility: satisfaction from all units consumed",
+          "Marginal utility: addition from consuming one extra unit",
+          "Law of diminishing marginal utility: MU falls as units rise",
+          "MU = 0 when TU is maximum"
+        ],
+        "callout": "Exam trap: total utility can still be rising while marginal utility is falling; only when MU turns negative does TU fall."
+      },
+      {
+        "heading": "Consumer Equilibrium with Utility Analysis",
+        "paragraphs": [
+          "A consumer with given money income and prices maximises satisfaction by spending so that the last rupee gives equal marginal utility on every good. In utility terms, $MU_x/P_x = MU_y/P_y$, equal to the marginal utility of a rupee within the budget. If one good gives more utility per rupee, funds shift towards it.",
+          "Equilibrium also requires diminishing marginal utility at the chosen bundle; otherwise shifting spending would keep improving satisfaction. With one good, equilibrium in this approach occurs where marginal utility in money terms equals price, reflecting what the consumer is willing to pay."
+        ],
+        "bullets": [
+          "Condition 1: $MU_x/P_x = MU_y/P_y$",
+          "Condition 2: MU diminishes at equilibrium",
+          "Shift rupees from low MU/P goods to high MU/P goods",
+          "Ordinal indifference-curve analysis reaches the same choice without cardinal numbers"
+        ],
+        "table": {
+          "caption": "Budget line determined by income and prices",
+          "headers": [
+            "Item",
+            "Formula",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Budget constraint",
+              "$M = P_x X + P_y Y$",
+              "Spending on both goods equals income"
+            ],
+            [
+              "Maximum X",
+              "$M/P_x$",
+              "All income spent on X"
+            ],
+            [
+              "Maximum Y",
+              "$M/P_y$",
+              "All income spent on Y"
+            ],
+            [
+              "Slope of budget line",
+              "$-P_x/P_y$",
+              "Trade-off per extra unit of X"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Budget Line and Indifference Idea",
+        "paragraphs": [
+          "The budget line shows all bundles costing exactly money income at given prices. Its intercepts are $M/P_x$ and $M/P_y$, and a rise in income shifts it outward parallel, while a fall in one price pivots it outward on that good axis. Bundles above the line are unaffordable.",
+          "Indifference curve analysis represents preferences ordinally: curves joining bundles giving equal satisfaction, convex to the origin because consumers substitute one good for another at a diminishing rate. Tangency of the highest attainable indifference curve with the budget line gives equilibrium, equivalent in purpose to the utility condition."
+        ],
+        "bullets": [
+          "Income rise: budget line shifts out parallel",
+          "Price fall of X: budget line pivots out on X-axis",
+          "Indifference curve: bundles of equal satisfaction",
+          "Convexity reflects diminishing marginal rate of substitution"
+        ]
+      },
+      {
+        "heading": "Law of Demand and Shifts",
+        "paragraphs": [
+          "The law of demand states that, other things equal, a fall in own price raises quantity demanded and a rise reduces it, giving a downward-sloping demand curve. Diminishing marginal utility, substitution towards a relatively cheaper good, income effect and new buyers entering the market explain this slope.",
+          "A change in own price causes movement along the same demand curve. Changes in income for normal goods, prices of substitutes and complements, tastes, expectations and population shift the whole curve: higher income shifts normal-good demand right, while dearer complements shift it left."
+        ],
+        "bullets": [
+          "Own price change: movement along the demand curve",
+          "Income, tastes, related prices: shift of demand curve",
+          "Substitutes: price rise of one raises demand for the other",
+          "Complements: price rise of one lowers demand for the other"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Consumer Equilibrium Condition",
+        "formula": "$\\frac{MU_x}{P_x} = \\frac{MU_y}{P_y}$",
+        "variablesAndUnits": "$MU_x, MU_y$: marginal utilities in utils; $P_x, P_y$: prices in rupees per unit",
+        "trapOrCondition": "Equilibrium also needs diminishing MU at that bundle; equal ratios at rising MU are not stable equilibrium."
+      },
+      {
+        "name": "Budget Constraint",
+        "formula": "$M = P_x X + P_y Y \\leq \\text{money income}$",
+        "variablesAndUnits": "$M$: money income (Rs); $P_x, P_y$: prices (Rs per unit); $X, Y$: quantities",
+        "trapOrCondition": "The budget line is the equality; bundles inside it are affordable but leave income unspent."
+      },
+      {
+        "name": "Price Elasticity of Demand (Point Formula)",
+        "formula": "$e_d = -\\frac{\\Delta Q}{\\Delta P} \\times \\frac{P}{Q}$",
+        "variablesAndUnits": "$\\Delta Q, \\Delta P$: changes in quantity and price; $P, Q$: initial price and quantity; $e_d$ is unit-free",
+        "trapOrCondition": "The minus sign makes elasticity positive since price and quantity move oppositely; report the absolute value."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Equilibrium by marginal utility per rupee",
+        "problem": "Prices are $P_x = $ Rs 20 and $P_y = $ Rs 10. MU of X units is 100, 80, 60, 40 and MU of Y units is 50, 40, 30, 20. Budget is Rs 90. Find equilibrium bundle.",
+        "solutionSteps": [
+          "MU per rupee for X: 5, 4, 3, 2; for Y: 5, 4, 3, 2",
+          "Buy in descending MU per rupee order: first units of both (5), then second units (4), then third units (3)",
+          "Cost of 3 units of each = $3(20) + 3(10) = 90$ rupees, exactly the budget",
+          "At 3 each, $MU_x/P_x = 60/20 = 3$ and $MU_y/P_y = 30/10 = 3$"
+        ],
+        "finalAnswer": "Equilibrium bundle is 3 units of X and 3 units of Y, satisfying $MU_x/P_x = MU_y/P_y = 3$."
+      },
+      {
+        "title": "Numerical: Price elasticity of demand",
+        "problem": "When price falls from Rs 20 to Rs 16, quantity demanded rises from 40 to 48 units. Compute price elasticity of demand.",
+        "solutionSteps": [
+          "$\\Delta Q = 48 - 40 = 8$ and $\\Delta P = 16 - 20 = -4$",
+          "$e_d = -(8/(-4)) \\times (20/40) = 2 \\times 0.5 = 1$",
+          "A 20 percent price fall caused a 20 percent quantity rise ($(8/40) \\times 100 = 20$)"
+        ],
+        "finalAnswer": "Elasticity is 1, so demand is unit elastic over this range."
+      }
+    ],
+    "rapidRevision": [
+      "MU is addition to TU from one extra unit; TU max when MU = 0",
+      "Diminishing MU: each extra unit adds less than the previous",
+      "Equilibrium: $MU_x/P_x = MU_y/P_y$ with diminishing MU",
+      "Budget line slope is $-P_x/P_y$; intercepts are $M/P_x$ and $M/P_y$",
+      "Law of demand: price and quantity demanded move oppositely, ceteris paribus",
+      "Own price change moves along curve; other factors shift the curve",
+      "Substitutes and complements affect demand in opposite directions"
+    ],
+    "mnemonics": [
+      "Last rupee equal utility: follow MU per rupee until it balances",
+      "Price pivot, income parallel: price change pivots budget line, income shifts it"
+    ],
+    "ncertHighlights": [
+      "Trap: TU rising does not mean MU is rising; MU usually falls while TU rises",
+      "Trap: movement along demand curve versus shift of demand curve",
+      "Giffen and prestige goods can appear to violate the law of demand in special cases",
+      "Utility is subjective and inter-personal comparison is not assumed in cardinal analysis"
+    ],
+    "faqs": [
+      {
+        "question": "What happens if $MU_x/P_x$ exceeds $MU_y/P_y$?",
+        "answer": "The last rupee gives more satisfaction from X, so the consumer shifts spending towards X until diminishing MU restores equality."
+      },
+      {
+        "question": "Why does demand slope downwards?",
+        "answer": "Diminishing marginal utility lowers willingness to pay for extra units, substitution favours the relatively cheaper good, and a price fall raises real income."
+      },
+      {
+        "question": "How does a rise in income affect demand for an inferior good?",
+        "answer": "Demand for an inferior good falls as income rises, shifting its demand curve leftwards."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-11-producer-behaviour-and-supply",
+    "slug": "producer-behaviour-and-supply",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 11,
+    "title": "Producer Behaviour and Supply",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (leec2)",
+        "readerHref": "/reader?book=leec2&ch=3&title=Class%2011%20Economics%20%E2%80%94%20Producer%20Behaviour%20and%20Supply",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec203.pdf"
+      }
+    ],
+    "excerpt": "Variable factor, fixed overhead, diminishing returns: how a firm produces, what output costs, and why supply rises with price.",
+    "readTime": "10 min",
+    "keyTakeaway": "In the short run at least one factor is fixed, so output from a variable factor follows the law of variable proportions through total, average and marginal product. Costs split into fixed and variable parts, with marginal cost cutting average costs at their minima. A profit-maximising firm supplies more when price rises, other things equal.",
+    "sections": [
+      {
+        "heading": "Production Function and Short Run",
+        "paragraphs": [
+          "A production function expresses maximum output obtainable from given inputs with a given technique. In the short run some factors like plant size are fixed, while labour or raw materials can be varied. In the long run all factors are variable and scale can change.",
+          "With a fixed factor, adding variable units first raises total product at an increasing rate, then at a decreasing rate, and finally total product may fall. This pattern is the law of variable proportions, central to producer behaviour in the short run."
+        ],
+        "bullets": [
+          "Short run: at least one factor fixed",
+          "Long run: all factors variable",
+          "Production function: maximum output from given inputs",
+          "TP, AP and MP describe output from varying one factor"
+        ],
+        "callout": "Exam trap: marginal product is zero when total product is maximum, and marginal product becomes negative when total product starts falling."
+      },
+      {
+        "heading": "Stages of Variable Proportions",
+        "paragraphs": [
+          "In stage I, marginal product rises and then remains above average product, so both increase; fixed factor is under-used. In stage II, marginal product falls and crosses average product; average product falls but total product still rises, which is the relevant stage for a rational producer.",
+          "In stage III, marginal product is negative and total product falls because too many variable units crowd the fixed factor. No sensible producer operates in stage III, just as stage I ends because stopping earlier wastes the fixed factor."
+        ],
+        "bullets": [
+          "Stage I: AP and MP rise; MP above AP",
+          "Stage II: MP and AP fall; MP below AP, TP still rises",
+          "Stage III: MP negative and TP falls",
+          "MP = 0 at maximum TP, end of stage II"
+        ],
+        "table": {
+          "caption": "TP, MP and AP pattern by stage",
+          "headers": [
+            "Stage",
+            "Marginal product",
+            "Average product",
+            "Total product"
+          ],
+          "rows": [
+            [
+              "I",
+              "Rises, then above AP",
+              "Rises to maximum",
+              "Rises at increasing rate"
+            ],
+            [
+              "II",
+              "Falls, below AP",
+              "Falls",
+              "Rises at decreasing rate"
+            ],
+            [
+              "III",
+              "Negative",
+              "Falls",
+              "Falls"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Short-Run Costs: Fixed, Variable and Marginal",
+        "paragraphs": [
+          "Total cost equals total fixed cost plus total variable cost. Fixed cost is incurred even at zero output in the short run, while variable cost varies with output. Average fixed cost falls continuously as output spreads fixed cost, average variable cost typically falls then rises, and average total cost is their sum.",
+          "Marginal cost is the addition to total cost from one more unit. MC cuts AVC and ATC at their minimum points. Producer equilibrium in the short run requires $MR = MC$ with MC rising, and profit equals total revenue minus total cost at that output."
+        ],
+        "bullets": [
+          "$TC = TFC + TVC$; $ATC = AFC + AVC$",
+          "AFC falls as output rises",
+          "MC cuts AVC and ATC at their minima",
+          "Profit = TR minus TC at chosen output"
+        ]
+      },
+      {
+        "heading": "Law of Supply and Its Shifts",
+        "paragraphs": [
+          "The law of supply states that, other things equal, a higher own price induces greater quantity supplied, giving an upward-sloping supply curve. Profit motive, rising marginal cost as output expands, and new firms entering at higher prices explain the slope.",
+          "A change in own price causes movement along a supply curve. Changes in input prices, technology, taxes or subsidies, number of firms and price expectations shift the whole curve: cheaper inputs or better technology shift supply right, while a tax on production shifts it left."
+        ],
+        "bullets": [
+          "Own price change: movement along supply curve",
+          "Input prices, technology, taxes: shift supply curve",
+          "Better technology shifts supply right at every price",
+          "Supply is a schedule of quantities at prices, not one quantity"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Marginal Product",
+        "formula": "$MP = \\frac{\\Delta TP}{\\Delta \\text{variable input}}$",
+        "variablesAndUnits": "$\\Delta TP$: change in total product (output units); input change usually one unit",
+        "trapOrCondition": "MP relates to the previous unit added; AP divides TP by total variable units used."
+      },
+      {
+        "name": "Average Total Cost Decomposition",
+        "formula": "$ATC = AFC + AVC = \\frac{TC}{Q} = \\frac{TFC}{Q} + \\frac{TVC}{Q}$",
+        "variablesAndUnits": "All costs in rupees; $Q$ is output in units",
+        "trapOrCondition": "AFC falls with output even though TFC is fixed; never divide TFC by price."
+      },
+      {
+        "name": "Marginal Cost",
+        "formula": "$MC = \\frac{\\Delta TC}{\\Delta Q}$",
+        "variablesAndUnits": "$\\Delta TC$: change in total cost (Rs); $\\Delta Q$: change in output (units)",
+        "trapOrCondition": "MC is based on total cost change, but in the short run fixed cost does not change, so $\\Delta TC = \\Delta TVC$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: TP, MP and AP schedule",
+        "problem": "With a fixed factor, labour units 0 to 4 give total product 0, 10, 24, 36, 44. Compute MP and AP and identify the pattern.",
+        "solutionSteps": [
+          "MP per labour unit: $10-0=10$, $24-10=14$, $36-24=12$, $44-36=8$",
+          "AP = TP divided by labour: -, 10, 12, 12, 11",
+          "MP rises to 14 then falls; MP crosses AP between labour 2 and 3 at the AP maximum of 12",
+          "TP still rises in stage II while MP and later AP fall"
+        ],
+        "finalAnswer": "MP is 10, 14, 12, 8 and AP is 10, 12, 12, 11; MP is above AP while AP rises and below it once AP falls."
+      },
+      {
+        "title": "Numerical: Cost and profit at an output",
+        "problem": "At output 10 units, total fixed cost is Rs 200 and total variable cost is Rs 300. Price is Rs 60 per unit. Find TC, ATC and profit.",
+        "solutionSteps": [
+          "$TC = TFC + TVC = 200 + 300 = 500$ rupees",
+          "$ATC = TC/Q = 500/10 = 50$ rupees per unit",
+          "$TR = P \\times Q = 60 \\times 10 = 600$ rupees",
+          "Profit = $TR - TC = 600 - 500 = 100$ rupees"
+        ],
+        "finalAnswer": "TC is Rs 500, ATC is Rs 50 per unit and profit is Rs 100, equivalently $(P - ATC) \\times Q = 10 \\times 10$."
+      }
+    ],
+    "rapidRevision": [
+      "Short run has a fixed factor; long run all factors variable",
+      "MP = change in TP from one extra variable unit",
+      "Stage II is the rational stage: MP positive but falling",
+      "MP = 0 at maximum TP; negative MP means TP falling",
+      "$TC = TFC + TVC$ and $ATC = AFC + AVC$",
+      "MC cuts AVC and ATC at their minimum points",
+      "Own price moves along supply; inputs and technology shift supply"
+    ],
+    "mnemonics": [
+      "MP crosses AP at AP peak: marginal pulls average up when above, down when below",
+      "Fixed is frozen, Variable varies: TFC constant, TVC moves with output"
+    ],
+    "ncertHighlights": [
+      "Trap: AP can fall while TP is still rising, in stage II",
+      "Trap: fixed cost is zero only in the long run; in short run it is paid at zero output",
+      "Movement along supply versus shift of supply mirrors demand analysis",
+      "Returns to scale refer to long-run output when all inputs change proportionately"
+    ],
+    "faqs": [
+      {
+        "question": "Why does marginal product eventually fall?",
+        "answer": "With a fixed factor, extra variable units get less of the fixed factor per unit and crowd each other, so each adds less output."
+      },
+      {
+        "question": "What is the difference between returns to a factor and returns to scale?",
+        "answer": "Returns to a factor vary one input with others fixed in the short run; returns to scale vary all inputs proportionately in the long run."
+      },
+      {
+        "question": "Why does supply slope upwards?",
+        "answer": "Higher price covers rising marginal cost for extra units and induces existing and new firms to supply more."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-economics",
+    "id": "c11-economics-12-forms-of-market-and-price-determination-under-perfect-competition",
+    "slug": "forms-of-market-and-price-determination-under-perfect-competition",
+    "classGrade": 11,
+    "subjectSlug": "economics",
+    "subject": "Economics",
+    "chapterNumber": 12,
+    "title": "Forms of Market and Price Determination under Perfect Competition",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leec2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (leec2)",
+        "readerHref": "/reader?book=leec2&ch=4&title=Class%2011%20Economics%20%E2%80%94%20Forms%20of%20Market%20and%20Price%20Determination%20under%20Perfect%20Competition",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec204.pdf"
+      },
+      {
+        "label": "Official NCERT Chapter 5 PDF (leec2)",
+        "readerHref": "/reader?book=leec2&ch=5&title=Class%2011%20Economics%20%E2%80%94%20Price%20Determination%20under%20Perfect%20Competition",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leec205.pdf"
+      }
+    ],
+    "excerpt": "Four market forms distinguished by sellers and entry, then one price taker facing a horizontal demand curve in perfect competition.",
+    "readTime": "10 min",
+    "keyTakeaway": "Markets differ by number of sellers, product differentiation, control over price and entry barriers: perfect competition, monopoly, monopolistic competition and oligopoly. Under perfect competition a firm is a price taker with $P = AR = MR$, produces where $P = MC$ with MC rising in the short run, and earns only normal profit in the long run when price equals minimum average cost.",
+    "sections": [
+      {
+        "heading": "Forms of Market",
+        "paragraphs": [
+          "A market is an arrangement where buyers and sellers interact to exchange goods and services, not necessarily a physical place. The form of market depends mainly on the number of sellers, whether products are homogeneous or differentiated, the degree of price control, and barriers to entry and exit.",
+          "Perfect competition has many sellers of a homogeneous product with free entry. Monopoly has one seller of a product with no close substitutes and entry blocked. Classifying a market begins with these structural features, not with the size of a shop or the word market in its name."
+        ],
+        "bullets": [
+          "Key criteria: seller numbers, product type, price control, entry barriers",
+          "Homogeneous product: buyers indifferent between sellers",
+          "Differentiated product: brands create some price control",
+          "Free entry tends to compete away abnormal profit in the long run"
+        ],
+        "callout": "Exam trap: a single seller is monopoly, but many sellers of differentiated brands are monopolistic competition, not perfect competition."
+      },
+      {
+        "heading": "Perfect Competition Features",
+        "paragraphs": [
+          "Perfect competition requires a large number of buyers and sellers so no single agent can influence price; a homogeneous product; free entry and exit of firms; perfect mobility of factors; and perfect knowledge of prices and conditions. Transport costs are assumed absent so one price rules the market.",
+          "Each firm is therefore a price taker: it can sell any quantity at the ruling price but nothing above it. Its demand curve is horizontal at market price, and because price does not change with its own sales, average revenue and marginal revenue both equal price."
+        ],
+        "bullets": [
+          "Many buyers and sellers, none can set price",
+          "Homogeneous product and free entry-exit",
+          "Perfect knowledge and factor mobility assumed",
+          "Firm demand curve is horizontal at $P = AR = MR$"
+        ],
+        "table": {
+          "caption": "Four forms of market distinguished",
+          "headers": [
+            "Form",
+            "Sellers and product",
+            "Price control and entry"
+          ],
+          "rows": [
+            [
+              "Perfect competition",
+              "Many sellers, homogeneous",
+              "No control; free entry"
+            ],
+            [
+              "Monopoly",
+              "One seller, no close substitute",
+              "Full control; entry blocked"
+            ],
+            [
+              "Monopolistic competition",
+              "Many sellers, differentiated",
+              "Some control; free entry"
+            ],
+            [
+              "Oligopoly",
+              "Few sellers, often interdependent",
+              "Shared control; entry restricted"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Firm Equilibrium and Profit in Perfect Competition",
+        "paragraphs": [
+          "For a price-taking firm, equilibrium output in the short run is where marginal revenue equals marginal cost and MC is rising. Since $MR = P$, the firm expands output while $MC < P$ and stops where $MC = P$. If price covers average variable cost at that output, the firm produces even at a short-run loss.",
+          "Profit is $(P - ATC) \\times Q$ at equilibrium output: positive when $P > ATC$, zero normal profit when $P = ATC$, and loss when $P$ is below ATC but at or above AVC. If $P < \\min AVC$, the firm shuts down in the short run because production adds to losses beyond fixed cost."
+        ],
+        "bullets": [
+          "Short-run equilibrium: $P = MC$ (that is, $MR = MC$) with MC rising",
+          "Profit $= (P - ATC)Q$ at equilibrium output",
+          "Produce in short run only if $P \\geq \\min AVC$",
+          "Abnormal profit or loss is possible only in the short run"
+        ]
+      },
+      {
+        "heading": "Price Determination and Long-Run Check",
+        "paragraphs": [
+          "Industry price is determined where market demand and market supply intersect; individual firms then accept that price. A demand increase raises price and abnormal profit, attracting entry in the long run, which shifts supply right and pulls price back down.",
+          "In long-run equilibrium firms earn only normal profit, price equals minimum long-run average cost, and $P = MC = \\min LAC$. Exit occurs after losses, entry after abnormal profits, so the long-run check removes both. This chapter covers NCERT chapters 4 and 5 together: market forms plus price determination under perfect competition."
+        ],
+        "bullets": [
+          "Market price: demand equals supply for the industry",
+          "Entry after abnormal profit shifts supply right",
+          "Exit after losses shifts supply left",
+          "Long run: $P = \\min LAC$, only normal profit remains"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Price, Average and Marginal Revenue under Perfect Competition",
+        "formula": "$P = AR = MR$",
+        "variablesAndUnits": "$P$: market price (Rs per unit); $AR = TR/Q$ and $MR = \\Delta TR/\\Delta Q$ in Rs per unit",
+        "trapOrCondition": "This equality holds for a price-taking firm; under monopoly $MR < P$."
+      },
+      {
+        "name": "Firm Equilibrium Condition",
+        "formula": "$MR = MC$ with MC rising",
+        "variablesAndUnits": "$MR, MC$ in Rs per unit at the chosen output",
+        "trapOrCondition": "Equality where MC is falling is not stable equilibrium; the firm expands output beyond that point."
+      },
+      {
+        "name": "Profit of a Competitive Firm",
+        "formula": "$\\pi = TR - TC = (P - ATC) \\times Q$",
+        "variablesAndUnits": "$\\pi$: profit (Rs); $P$: price (Rs per unit); $ATC$: average total cost (Rs per unit); $Q$: output",
+        "trapOrCondition": "If $P < AVC$, the formula still gives a loss, but shutting down limits the short-run loss to fixed cost."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Case: Classify the markets",
+        "problem": "Identify the market form: (i) many farmers sell identical tomatoes at one mandi price; (ii) one railway network sells the only rail service on a route; (iii) many brands of soap with heavy advertising; (iv) three mobile networks watching each other prices.",
+        "solutionSteps": [
+          "(i) Many sellers, homogeneous product, free entry: perfect competition",
+          "(ii) One seller, no close substitute, entry blocked: monopoly",
+          "(iii) Many sellers, differentiated brands, free entry: monopolistic competition",
+          "(iv) Few sellers with interdependence and restricted entry: oligopoly"
+        ],
+        "finalAnswer": "Perfect competition, monopoly, monopolistic competition and oligopoly respectively."
+      },
+      {
+        "title": "Numerical: Competitive firm equilibrium and profit",
+        "problem": "A competitive firm faces price Rs 50. Marginal cost at outputs 1, 2, 3, 4 is Rs 20, 35, 50, 65. At output 3, ATC is Rs 40. Find equilibrium output and profit.",
+        "solutionSteps": [
+          "$MR = P = 50$ at every unit sold for a price taker",
+          "$MR = MC$ at output 3, where MC = 50 and rising thereafter",
+          "Profit = $(P - ATC) \\times Q = (50 - 40) \\times 3 = 30$ rupees",
+          "Producing the 4th unit would add MC 65 against MR 50, reducing profit"
+        ],
+        "finalAnswer": "Equilibrium output is 3 units with profit of Rs 30 in the short run."
+      }
+    ],
+    "rapidRevision": [
+      "Market form depends on sellers, product, price control and entry",
+      "Perfect competition: many sellers, homogeneous product, free entry",
+      "Monopoly: one seller, no close substitutes, blocked entry",
+      "Monopolistic competition: many sellers, differentiated products",
+      "Oligopoly: few sellers, interdependent decisions",
+      "Competitive firm: $P = AR = MR$, firm is a price taker",
+      "Short run $MR = MC$; long run $P = \\min LAC$, normal profit only"
+    ],
+    "mnemonics": [
+      "Many-Homogeneous-Free: perfect competition in three words",
+      "Price equals MC rising: expand while MC below price, stop at equality"
+    ],
+    "ncertHighlights": [
+      "Trap: industry demand slopes down, but a competitive firm demand is horizontal",
+      "Trap: abnormal profit invites entry, so it is a short-run outcome under perfect competition",
+      "Shutdown rule uses AVC in the short run, not ATC",
+      "Entry and exit adjust supply, not the demand curve, in long-run price determination"
+    ],
+    "faqs": [
+      {
+        "question": "Why is a competitive firm called a price taker?",
+        "answer": "Its output is too small to affect market price, so it must accept the price determined by industry demand and supply."
+      },
+      {
+        "question": "When does a competitive firm shut down in the short run?",
+        "answer": "When price is below minimum average variable cost; producing would lose more than the fixed cost it must bear anyway."
+      },
+      {
+        "question": "What is normal profit in long-run equilibrium?",
+        "answer": "The minimum return to the entrepreneur considered part of cost, so economic profit is zero when $P = \\min LAC$."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]
