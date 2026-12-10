@@ -110,7 +110,7 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${jakarta.variable} ${instrument.variable} ${lora.variable} ${jetbrains.variable} h-full`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
