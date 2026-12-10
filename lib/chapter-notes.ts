@@ -6,7 +6,7 @@ import { TRACK_CONFIG, SUBJECT_BUNDLES, SUBJECT_LABELS, getAllManifestChapters }
 import importantQuestionsJson from '../db/important-questions.json';
 import chapterMcqsJson from '../db/chapter-mcqs.json';
 
-export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet' | 'icse' | 'isc' | 'upboard';
+export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet' | 'icse' | 'isc' | 'upboard' | 'mhboard';
 export type SubjectSlug =
   | 'science'
   | 'mathematics'
@@ -199,6 +199,13 @@ export function getManifestChaptersForTrackSubject(track: string, subject: strin
         .sort((x, y) => x.chapterNumber - y.chapterNumber);
     }
     return [];
+  }
+
+  if (track === 'mhboard') {
+    return bundles
+      .filter((b) => b.bundleKey.startsWith('class-10-mh-') && b.subjectSlug === subject)
+      .flatMap((b) => b.chapters)
+      .sort((x, y) => x.chapterNumber - y.chapterNumber);
   }
 
   if (track === 'icse') {

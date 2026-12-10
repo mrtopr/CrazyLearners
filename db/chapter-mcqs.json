@@ -5129,6 +5129,44 @@
       "tag": "Mixed"
     }
   ],
+  "c10-science-1-gravitation": [
+    {
+      "question": "According to Kepler's second law, how does a planet's speed vary during its elliptical orbit around the Sun?",
+      "options": [
+        "It moves slower when nearer the Sun than when farther away",
+        "It maintains exactly the same speed at every point of the orbit",
+        "It moves faster nearer the Sun because equal areas are swept in equal times",
+        "Its speed depends only on its own mass and not on distance from the Sun"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kepler's second law states that the Sun-planet line sweeps equal areas in equal intervals. Near the Sun the same area is covered with a shorter radius segment, so the planet must move faster there.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "An object has mass $5\\ \\mathrm{kg}$ and weighs $49\\ \\mathrm{N}$ on Earth. What are its mass and weight on the Moon if lunar $g$ is one-sixth of Earth's $g$?",
+      "options": [
+        "Mass $5\\ \\mathrm{kg}$ and weight $8.17\\ \\mathrm{N}$ on the Moon",
+        "Mass $0.83\\ \\mathrm{kg}$ and weight $49\\ \\mathrm{N}$ on the Moon",
+        "Mass $5\\ \\mathrm{kg}$ and weight $49\\ \\mathrm{N}$ on the Moon",
+        "Mass $30\\ \\mathrm{kg}$ and weight $294\\ \\mathrm{N}$ on the Moon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mass is the amount of matter and stays $5\\ \\mathrm{kg}$ everywhere. Weight $W = mg$ falls to one-sixth when $g$ falls to one-sixth, giving $49/6 = 8.17\\ \\mathrm{N}$.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "What is Earth's escape velocity given in the chapter, and from which energy condition is it obtained?",
+      "options": [
+        "$2.37\\ \\mathrm{km/s}$, obtained when kinetic energy is zero at the surface",
+        "$11.2\\ \\mathrm{km/s}$, obtained when total energy is zero at escape",
+        "$11.2\\ \\mathrm{km/s}$, obtained because gravity becomes zero in space",
+        "$9.8\\ \\mathrm{m/s^2}$, obtained directly from $g$ at Earth's surface"
+      ],
+      "correctIndex": 1,
+      "explanation": "Escape velocity uses conservation of energy with total energy zero at escape, giving $v_{esc} = \\sqrt{2gR} = 11.2\\ \\mathrm{km/s}$ for Earth. The $2.37\\ \\mathrm{km/s}$ value is the Moon example.",
+      "tag": "Maharashtra Board"
+    }
+  ],
   "c10-science-10-the-human-eye-and-colourful-world": [
     {
       "question": "Case-based: A myopic person is prescribed a concave lens of focal length $25 \\text{ cm}$. What power lens is this, and which defect does it correct?",
@@ -5433,6 +5471,82 @@
       "tag": "Mixed"
     }
   ],
+  "c10-science-2-periodic-classification-of-elements": [
+    {
+      "question": "What physical quantity did Moseley show in 1913 that atomic number $Z$ actually represents for an element?",
+      "options": [
+        "The atomic mass of the element in unified units",
+        "The number of shells present in a neutral atom",
+        "The serial number allotted by Mendeleev in his table",
+        "The number of protons, i.e. positive charge on the nucleus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Moseley's X-ray work showed $Z$ equals the number of protons and the positive charge on the nucleus. That made properties a periodic function of atomic number in the modern law.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "How do atomic radius and metallic character generally change across a period from left to right in the modern periodic table?",
+      "options": [
+        "Both atomic radius and metallic character increase across the period",
+        "Atomic radius decreases and metallic character decreases across the period",
+        "Atomic radius increases while metallic character decreases across the period",
+        "Atomic radius decreases while metallic character increases across the period"
+      ],
+      "correctIndex": 1,
+      "explanation": "Across a period electrons enter the same outermost shell while nuclear charge rises, pulling them closer, so radius decreases. Metallic character also decreases left to right as nonmetallic character increases.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Why do isotopes such as Cl-$35$ and Cl-$37$ occupy the same place in the modern periodic table?",
+      "options": [
+        "Because they have the same atomic number $Z$, though different atomic masses",
+        "Because their atomic masses are exactly equal to each other",
+        "Because the modern table arranges elements only by atomic mass",
+        "Because isotopes are placed in a separate zero group of the table"
+      ],
+      "correctIndex": 0,
+      "explanation": "Isotopes have identical chemical properties and the same number of protons, hence the same $Z$. The modern table is based on $Z$, not mass, so isotopes share one place.",
+      "tag": "Maharashtra Board"
+    }
+  ],
+  "c10-science-3-chemical-reactions-and-equations": [
+    {
+      "question": "Electrolysis of water by electrical energy, summarised as $2H_2O \\rightarrow 2H_2 + O_2$, is classified as which type of reaction and why?",
+      "options": [
+        "Combination, because two reactants form a single product",
+        "Double displacement, because ions exchange partners in solution",
+        "Displacement, because hydrogen replaces oxygen in the compound",
+        "Decomposition, because one reactant splits into two or more products"
+      ],
+      "correctIndex": 3,
+      "explanation": "Decomposition is one reactant giving two or more products. Electrical energy drives water to split into hydrogen and oxygen, so electrolysis is decomposition, not combination.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "While balancing $NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + H_2O$, which action is permitted and which must be avoided?",
+      "options": [
+        "Adjust coefficients only; never change formulae or subscripts to balance",
+        "Change subscripts freely; coefficients must never be used at all",
+        "Change either formulae or coefficients until total atoms look equal",
+        "Ignore per-element counts and match only the grand total of atoms"
+      ],
+      "correctIndex": 0,
+      "explanation": "Balancing applies conservation of mass per element using coefficients only, giving $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$. Changing a subscript rewrites the substance itself.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Zinc dust in blue copper sulphate solution producing colourless zinc sulphate and copper is an example of which reaction type?",
+      "options": [
+        "Double displacement forming a white precipitate of silver chloride",
+        "Oxidation only, with no displacement of any element involved",
+        "Displacement, where more reactive zinc replaces copper in its compound",
+        "Decomposition of a single reactant on strong heating of limestone"
+      ],
+      "correctIndex": 2,
+      "explanation": "A more reactive element replacing a less reactive element's ion is displacement. Here zinc takes copper's place in copper sulphate, whereas white $AgCl$ formation is double displacement.",
+      "tag": "Maharashtra Board"
+    }
+  ],
   "c10-science-3-metals-and-non-metals": [
     {
       "question": "Case-based: A copper strip is placed in zinc sulfate solution $\\text{ZnSO}_4(aq)$ and left for some time. What will be observed, based on the reactivity series?",
@@ -5507,6 +5621,44 @@
       "correctIndex": 0,
       "explanation": "Soaps react with $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ in hard water to form insoluble scum, reducing cleaning. Detergents are generally less affected by these ions, so their hydrophilic heads stay in water and hydrophobic tails surround grease, forming micelles that carry dirt away.",
       "tag": "Mixed"
+    }
+  ],
+  "c10-science-4-effects-of-electric-current": [
+    {
+      "question": "What is the pattern of magnetic field lines around a long straight current-carrying conductor, and in which plane do they lie?",
+      "options": [
+        "Concentric circles centred on the wire in a plane perpendicular to it",
+        "Straight lines parallel to the wire along its whole length",
+        "Lines running from one end of the wire to the other end inside it",
+        "Random curves whose direction does not change with current direction"
+      ],
+      "correctIndex": 0,
+      "explanation": "The chapter's field picture for a straight conductor is concentric circles in a plane perpendicular to the wire, centred on the wire. Field strength increases with current.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "A heater is rated at $1\\ \\mathrm{kW}$ and used for $2$ hours. How much electrical energy does it consume in commercial units?",
+      "options": [
+        "$0.5\\ \\mathrm{kWh}$, dividing power by the hours of use",
+        "$3\\ \\mathrm{kWh}$, obtained because $1\\ \\mathrm{kWh}$ equals $1\\ \\mathrm{kW}$ alone",
+        "$2\\ \\mathrm{kWh}$, because energy is power multiplied by time in hours",
+        "$2000\\ \\mathrm{kWh}$, by converting hours directly into watts"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1\\ \\mathrm{kWh}$ is energy used at $1\\ \\mathrm{kW}$ for $1$ hour, with $1\\ \\mathrm{kWh} = 3.6 \\times 10^6\\ \\mathrm{J}$. Multiplying $1\\ \\mathrm{kW}$ by $2$ hours gives $2\\ \\mathrm{kWh}$.",
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "In Fleming's left-hand rule for a motor, what do the index finger, middle finger and thumb respectively represent?",
+      "options": [
+        "Index: current, middle: magnetic field, thumb: induced current",
+        "Index: magnetic field, middle: current, thumb: force on the conductor",
+        "Index: force, middle: magnetic field, thumb: current direction",
+        "Index: induced current, middle: force, thumb: magnetic field"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fleming's left hand is used for force on a current-carrying conductor in a magnetic field, the motor principle: index for field, middle finger for current, thumb for the resulting force.",
+      "tag": "Maharashtra Board"
     }
   ],
   "c10-science-5-life-processes": [

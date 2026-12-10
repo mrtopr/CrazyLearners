@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (573 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (577 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -66,6 +66,13 @@ export const TRACK_CONFIG = [
     shortTitle: 'UP Board',
     description: 'UP Board Class 10 Science and Mathematics (NCERT-aligned chapters plus UP-specific deltas) and fresh UP Hindi notes, aligned to UPMSP syllabus and model papers.',
     subjects: ['science', 'mathematics', 'hindi'],
+  },
+  {
+    slug: 'mhboard',
+    title: 'Maharashtra Board Class 10 (SSC)',
+    shortTitle: 'MH Board',
+    description: 'Maharashtra Board Class 10 Science notes authored from the official eBalbharati textbook (pilot chapters), with more subjects to follow.',
+    subjects: ['science'],
   },
 ];
 
@@ -557,6 +564,17 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-10-up-hindi', 10, 'hindi', 12, "Kavya Saundarya Ras Alankar Aur Chhand", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
       chEntry('class-10-up-hindi', 10, 'hindi', 13, "Sanskrit Khand", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
       chEntry('class-10-up-hindi', 10, 'hindi', 14, "Vyakaran Patra Lekhan Aur Nibandh", null, null, 'High', ["UP Board"], [{"label":"Official UPMSP Class 10 Hindi syllabus/model papers","readerHref":"/exams/state-boards","externalUrl":"https://upmsp.edu.in"}]),
+    ],
+  },
+  {
+    bundleKey: 'class-10-mh-science',
+    classGrade: 10,
+    subjectSlug: 'science',
+    chapters: [
+      chEntry('class-10-mh-science', 10, 'science', 1, "Gravitation", null, null, 'Medium', ["Maharashtra Board"], [{"label":"Official Maharashtra Board Class 10 Science textbook","readerHref":"/exams/state-boards","externalUrl":"https://books.ebalbharati.in/pdfs/1003000265.pdf"}]),
+      chEntry('class-10-mh-science', 10, 'science', 2, "Periodic Classification of Elements", null, null, 'Medium', ["Maharashtra Board"], [{"label":"Official Maharashtra Board Class 10 Science textbook","readerHref":"/exams/state-boards","externalUrl":"https://books.ebalbharati.in/pdfs/1003000265.pdf"}]),
+      chEntry('class-10-mh-science', 10, 'science', 3, "Chemical Reactions and Equations", null, null, 'Medium', ["Maharashtra Board"], [{"label":"Official Maharashtra Board Class 10 Science textbook","readerHref":"/exams/state-boards","externalUrl":"https://books.ebalbharati.in/pdfs/1003000265.pdf"}]),
+      chEntry('class-10-mh-science', 10, 'science', 4, "Effects of Electric Current", null, null, 'Medium', ["Maharashtra Board"], [{"label":"Official Maharashtra Board Class 10 Science textbook","readerHref":"/exams/state-boards","externalUrl":"https://books.ebalbharati.in/pdfs/1003000265.pdf"}]),
     ],
   },
   // ── CLASS 11 ──

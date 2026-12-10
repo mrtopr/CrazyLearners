@@ -455,7 +455,7 @@ export const SYLLABUS_CHAPTERS: SyllabusChapter[] = (
 )
   // ICSE/ISC bundles are separate tracks; keep the planner on the main
   // CBSE/JEE/NEET syllabus so its denominator stays meaningful.
-  .filter((bundle) => !bundle.bundleKey.includes('icse') && !bundle.bundleKey.startsWith('class-12-isc-') && !bundle.bundleKey.startsWith('class-10-up-'))
+  .filter((bundle) => !bundle.bundleKey.includes('icse') && !bundle.bundleKey.startsWith('class-12-isc-') && !bundle.bundleKey.startsWith('class-10-up-') && !bundle.bundleKey.startsWith('class-10-mh-'))
   .flatMap((bundle) =>
     bundle.chapters.map((ch) => ({
       id: ch.id,
@@ -701,7 +701,7 @@ export const GITHUB_NCERT_CHAPTER_SETS: GitHubChapterSet[] = [
 export interface FullShiftPaper {
   slug: string;
   title: string;
-  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Main 2023' | 'JEE Main 2022' | 'JEE Main 2021' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET' | 'CBSE Boards';
+  exam: 'JEE Main 2024' | 'JEE Main 2025' | 'JEE Main 2023' | 'JEE Main 2022' | 'JEE Main 2021' | 'JEE Main 2020' | 'JEE Advanced' | 'NEET UG' | 'BITSAT' | 'COMEDK' | 'MHT-CET' | 'CBSE Boards';
   shiftLabel: string;
   durationMin: number;
 }
@@ -732,6 +732,22 @@ export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
   { slug: 'jm22-29juns1', title: 'JEE Main 2022 — 29 Jun Morning (MCQ Section)', exam: 'JEE Main 2022', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm22-30juns1', title: 'JEE Main 2022 — 30 Jun Morning (MCQ Section)', exam: 'JEE Main 2022', shiftLabel: 'Morning Shift', durationMin: 120 },
 { slug: 'jm21-16mars2', title: 'JEE Main 2021 — 16 Mar Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
+{ slug: 'jm20-2seps2', title: 'JEE Main 2020 — 2 Sep Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-2seps1', title: 'JEE Main 2020 — 2 Sep Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-3seps2', title: 'JEE Main 2020 — 3 Sep Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-3seps1', title: 'JEE Main 2020 — 3 Sep Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-4seps2', title: 'JEE Main 2020 — 4 Sep Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-4seps1', title: 'JEE Main 2020 — 4 Sep Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-5seps2', title: 'JEE Main 2020 — 5 Sep Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-5seps1', title: 'JEE Main 2020 — 5 Sep Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-6seps2', title: 'JEE Main 2020 — 6 Sep Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-6seps1', title: 'JEE Main 2020 — 6 Sep Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-7jans2', title: 'JEE Main 2020 — 7 Jan Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-7jans1', title: 'JEE Main 2020 — 7 Jan Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-8jans2', title: 'JEE Main 2020 — 8 Jan Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-8jans1', title: 'JEE Main 2020 — 8 Jan Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
+  { slug: 'jm20-9jans2', title: 'JEE Main 2020 — 9 Jan Evening (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Evening Shift', durationMin: 120 },
+  { slug: 'jm20-9jans1', title: 'JEE Main 2020 — 9 Jan Morning (MCQ Section)', exam: 'JEE Main 2020', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm21-16mars1', title: 'JEE Main 2021 — 16 Mar Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
   { slug: 'jm21-17mars2', title: 'JEE Main 2021 — 17 Mar Evening (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Evening Shift', durationMin: 120 },
   { slug: 'jm21-17mars1', title: 'JEE Main 2021 — 17 Mar Morning (MCQ Section)', exam: 'JEE Main 2021', shiftLabel: 'Morning Shift', durationMin: 120 },
@@ -818,6 +834,13 @@ export const JEEHUB_SHIFT_PAPERS: FullShiftPaper[] = [
   { slug: 'mht-cet-2023', title: 'MHT-CET 2023 Full Paper', exam: 'MHT-CET', shiftLabel: 'State CET', durationMin: 180 },
   { slug: 'cbse10-sci-sqp2025', title: 'CBSE Class X Science — SQP 2025-26 MCQs (16 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
   { slug: 'cbse10-math-sqp2025', title: 'CBSE Class X Maths Std — SQP 2025-26 MCQs (11 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
+  { slug: 'cbse10-sci-prev2025', title: 'CBSE Class X Science — Board Paper 2025 Set 31/1/1 MCQs (17 extracted, MS-verified)', exam: 'CBSE Boards', shiftLabel: 'Official Previous Paper', durationMin: 30 },
+  { slug: 'cbse10-math-prev2024', title: 'CBSE Class X Maths Std — Board Paper 2024 Set 30/2/1 MCQs (7 extracted, MS-verified)', exam: 'CBSE Boards', shiftLabel: 'Official Previous Paper', durationMin: 20 },
+// CBSE Class XII SQP 2025-26 candidate catalog entries (generated by scripts/extract-board-sqp12.py; paste into lib/catalog.ts SQP array)
+  { slug: 'cbse12-phy-sqp2025', title: 'CBSE Class XII Physics — SQP 2025-26 MCQs (10 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
+  { slug: 'cbse12-chem-sqp2025', title: 'CBSE Class XII Chemistry — SQP 2025-26 MCQs (12 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
+  { slug: 'cbse12-bio-sqp2025', title: 'CBSE Class XII Biology — SQP 2025-26 MCQs (15 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
+  { slug: 'cbse12-math-sqp2025', title: 'CBSE Class XII Mathematics — SQP 2025-26 MCQs (6 extracted)', exam: 'CBSE Boards', shiftLabel: 'Official Sample Paper', durationMin: 45 },
 ];
 
 export interface TenthNoteEntry {

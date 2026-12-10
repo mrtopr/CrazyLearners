@@ -1,0 +1,814 @@
+[
+  {
+    "bundleKey": "class-10-mh-science",
+    "id": "c10-science-1-gravitation",
+    "slug": "gravitation",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 1,
+    "title": "Gravitation",
+    "weightage": "Medium",
+    "examTags": [
+      "Maharashtra Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official Maharashtra Board Class 10 Science textbook",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://books.ebalbharati.in/pdfs/1003000265.pdf"
+      }
+    ],
+    "excerpt": "From falling apples to planetary orbits: Newton's universal law, Kepler's laws, gravity on Earth and escape velocity.",
+    "readTime": "8 min",
+    "keyTakeaway": "The same gravitational attraction that pulls an apple towards Earth's centre also keeps the Moon in orbit. Quantifying it with Newton's inverse-square law gives the acceleration due to gravity, the distinction between mass and weight, conditions for free fall and weightlessness, and the energy condition for escape velocity.",
+    "sections": [
+      {
+        "heading": "From a Falling Apple to a Universal Force",
+        "paragraphs": [
+          "The textbook opens with Newton's observation that apples fall vertically downwards rather than sideways. The explanation offered is that Earth attracts the apple towards its own centre, and that direction is the local vertical at the tree. The same idea is then extended beyond Earth: could the force acting on apples at different heights also act on the Moon, other planets and the Sun?",
+          "A force is needed to change the speed or the direction of motion of an object. A stone tied to a string and moved in a circle shows this directly: the hand continuously applies a force towards the centre, without which the stone would not follow the circular path."
+        ],
+        "bullets": [
+          "Gravitation is presented as a universal attractive force between objects, not only between objects resting on Earth",
+          "Direction of the force on an object near Earth is towards Earth's centre",
+          "Circular motion needs a continuously acting centripetal force towards the centre",
+          "Chapter pathway in the textbook: gravitation, circular motion and centripetal force, Kepler's laws, Newton's universal law, acceleration due to gravity, free fall, escape velocity"
+        ],
+        "callout": "Exam trap: do not treat the apple story as proof by itself. The chapter uses it as the starting question and then builds the quantitative law from planetary motion."
+      },
+      {
+        "heading": "Kepler's Laws and Newton's Universal Law of Gravitation",
+        "paragraphs": [
+          "Kepler described planetary motion from regular observations without explaining why the planets obey those laws. In the textbook's account: the orbit of a planet is an ellipse with the Sun at one focus; the line joining a planet and the Sun sweeps out equal areas in equal intervals of time; and the square of the period of revolution is directly proportional to the cube of the mean distance from the Sun.",
+          "Newton's theory supplied the underlying reason and mathematically accounts for Kepler's results. The attractive force between two masses falls off with the square of the distance between them and increases with each mass. The textbook notes that the gravitational constant G can be read as the force between two unit masses kept one metre apart, measured first experimentally by Henry Cavendish."
+        ],
+        "bullets": [
+          "Kepler 1st law: elliptical orbit, Sun at one focus (AF1 + AF2 is constant for points on the ellipse)",
+          "Kepler 2nd law: the Sun-planet line sweeps equal areas in equal times, so the planet moves faster nearer the Sun",
+          "Kepler 3rd law: T squared is proportional to r cubed, written T2/r3 = constant K",
+          "If a planet's distance doubles to 2R, its period becomes 8 times (textbook exercise, from the cube law)",
+          "G = 6.67 x 10^-11 N m2/kg2 in the chapter examples; its SI unit is N m2 kg-2"
+        ],
+        "table": {
+          "caption": "Kepler laws: the three statements the exercise asks for",
+          "headers": [
+            "Law",
+            "Statement in the textbook",
+            "Symbol form"
+          ],
+          "rows": [
+            [
+              "Kepler first",
+              "Orbit is an ellipse with the Sun at one focus",
+              "AF1 + AF2 = constant on the ellipse"
+            ],
+            [
+              "Kepler second",
+              "Line joining planet and Sun sweeps equal areas in equal intervals of time",
+              "Equal areas in equal times"
+            ],
+            [
+              "Kepler third",
+              "Square of period is directly proportional to cube of mean distance from the Sun",
+              "T2 proportional to r3"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Acceleration Due to Gravity, Mass, Weight and Free Fall",
+        "paragraphs": [
+          "Applying the universal law to an object of mass m on Earth's surface gives its weight as mg, with g depending on Earth's mass and radius. Because g is fixed by the attracting body and the separation, it is not a property of the falling object itself; the textbook uses this to explain why objects at different heights have different weights, and why the value of g is zero at Earth's centre.",
+          "Free fall is motion under gravity alone. For a vertically thrown object the chapter's exercise asks students to show that the upward and downward times are equal, and includes problems on an object falling from a height, an object thrown up to a stated height, and the mass-weight comparison between Earth and the Moon. Mass is the amount of matter and is the same in the entire universe; weight depends on where the object is."
+        ],
+        "bullets": [
+          "Mass: unit kg, measure of inertia, same everywhere in the universe",
+          "Weight: unit N, equal to m x g, depends on height and on the body attracting the object",
+          "Acceleration due to gravity: unit m/s2, same for all objects at a given place",
+          "g at Earth's centre is zero; g decreases with height above the surface (textbook table of change of g with height)",
+          "Exercise anchors: 5 kg object weighing 49 N on Earth weighs 8.17 N on the Moon if lunar g is one-sixth of Earth's, while its mass stays 5 kg"
+        ]
+      },
+      {
+        "heading": "Escape Velocity and Weightlessness in Space",
+        "paragraphs": [
+          "Escape velocity is treated through conservation of energy: the kinetic energy needed at the surface must at least equal the gravitational potential energy to be overcome, leaving total energy zero at escape. That condition gives a velocity depending only on the attracting body's mass and radius, which is why spacecraft in the textbook's account must leave Earth faster than Earth's escape velocity of 11.2 km/s to travel to the Moon or other planets.",
+          "Weightlessness is not caused by a lack of gravity at spacecraft height. The textbook states that g in the space station is only about 11% less than its surface value; travellers and craft appear weightless because both are in free fall together, sharing the same free-fall velocity, so a released object stays beside the traveller instead of falling away from her."
+        ],
+        "bullets": [
+          "Earth escape velocity from v = square root of 2gR is 11.2 km/s in the chapter",
+          "Moon example in the textbook: 2.37 km/s for the stated lunar mass and radius",
+          "Weightlessness = state of free fall of craft and contents together",
+          "High tides are shown as a gravitational effect between Earth and Moon in the chapter figures"
+        ],
+        "callout": "Exam trap: 'no gravity in space' is wrong in this chapter. The craft does not fall to Earth because of its velocity along its orbit, while gravity remains the only force acting on it."
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Kepler Third Law",
+        "formula": "$T^2 \\propto r^3$, i.e. $\\frac{T^2}{r^3} = K$ (constant)",
+        "variablesAndUnits": "$T$ is period of revolution (s); $r$ is mean distance from the Sun (m)",
+        "trapOrCondition": "Uses the cube of distance; doubling r multiplies T by 8."
+      },
+      {
+        "name": "Newton Universal Law of Gravitation",
+        "formula": "$F = G\\frac{Mm}{r^2}$",
+        "variablesAndUnits": "$F$ in N; $M, m$ in kg; $r$ in m; $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$",
+        "trapOrCondition": "Inverse-square in separation r; G is the force between two 1 kg masses 1 m apart."
+      },
+      {
+        "name": "Centripetal Force",
+        "formula": "$F = \\frac{mv^2}{r}$",
+        "variablesAndUnits": "$m$ in kg; $v$ in m/s; $r$ in m; $F$ in N",
+        "trapOrCondition": "Force is towards the centre of the circular path."
+      },
+      {
+        "name": "Acceleration Due to Gravity on the Surface",
+        "formula": "$g = \\frac{GM}{R^2}$ and $W = mg$",
+        "variablesAndUnits": "$g$ in m/s2; $W$ in N; $m$ in kg; $R$ is Earth's radius in m",
+        "trapOrCondition": "On the surface r = R; g falls with height above the surface and is zero at the centre."
+      },
+      {
+        "name": "Escape Velocity",
+        "formula": "$v_{esc} = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$",
+        "variablesAndUnits": "$v_{esc}$ in m/s; $M$ in kg; $R$ in m; $g$ in m/s2",
+        "trapOrCondition": "From total energy = 0 at escape; Earth value worked in the chapter is 11.2 km/s."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Textbook example: Escape velocity on the Moon",
+        "problem": "Using the textbook's given values G = 6.67 x 10^-11 N m2/kg2, lunar mass M = 7.34 x 10^22 kg and lunar radius R = 1.74 x 10^6 m, calculate the escape velocity on the Moon.",
+        "solutionSteps": [
+          "Use v_esc = square root of (2GM/R)",
+          "Substitute: 2 x 6.67 x 10^-11 x 7.34 x 10^22 divided by 1.74 x 10^6",
+          "The chapter gives the result as 2.37 km/s"
+        ],
+        "finalAnswer": "2.37 km/s, far below Earth's 11.2 km/s because of the Moon's smaller mass and radius."
+      },
+      {
+        "title": "Exercise type: Mass and weight on the Moon",
+        "problem": "An object has mass 5 kg and weight 49 N on Earth. Lunar g is one-sixth of Earth's. What are its mass and weight on the Moon?",
+        "solutionSteps": [
+          "Mass does not depend on place, so it remains 5 kg",
+          "Weight is proportional to g at that place",
+          "Weight on Moon = 49/6 = 8.17 N, the answer printed in the textbook exercise"
+        ],
+        "finalAnswer": "Mass 5 kg (unchanged); weight 8.17 N on the Moon."
+      }
+    ],
+    "rapidRevision": [
+      "Newton: apple falls towards Earth's centre; the same force is then tested for the Moon and planets",
+      "Circular motion needs centripetal force mv^2/r towards the centre",
+      "Kepler 1: ellipse, Sun at a focus; Kepler 2: equal areas in equal times; Kepler 3: T^2 proportional to r^3",
+      "Newton law: F = GMm/r^2, G = 6.67 x 10^-11 N m2/kg2, unit N m2 kg-2",
+      "g = GM/R^2 on the surface; W = mg; g is zero at Earth's centre and decreases with height",
+      "Mass in kg, same in the entire universe; weight in N depends on place",
+      "Free fall: fall under gravity alone; up-time equals down-time for a vertical throw",
+      "Escape velocity: sqrt(2GM/R) = sqrt(2gR); Earth 11.2 km/s, Moon example 2.37 km/s",
+      "Weightlessness in orbit is free fall of craft and traveller together, not absence of gravity"
+    ],
+    "mnemonics": [
+      "K-E-A-C order for revision: Kepler Ellipse, Areas equal, Cube law (T squared with r cubed)",
+      "Escape = Energy zero: set total energy to zero, then solve for v"
+    ],
+    "ncertHighlights": [
+      "Trap: mass vs weight matching table in the exercise: mass-kg-inertia-universe; weight-N-depends on height; g-m/s2-zero at centre; G-N m2/kg2",
+      "Trap: Kepler laws came from observations; Newton supplied the reason, not the other way round",
+      "Trap: g changes with height and is zero at the centre, even though G itself is constant",
+      "Trap: spacecraft weightlessness is free fall at nearly full gravity (only about 11% less g at the station), not zero gravity"
+    ],
+    "faqs": [
+      {
+        "question": "Why does an apple fall vertically downwards?",
+        "answer": "Earth attracts it towards Earth's centre, and that line is the vertical at the apple's position, as explained in the chapter opening."
+      },
+      {
+        "question": "What is the difference between mass and weight of an object on Earth and on Mars?",
+        "answer": "Mass stays the same everywhere, but weight equals m x g and changes because g on Mars differs from g on Earth; the textbook exercise asks exactly this comparison."
+      },
+      {
+        "question": "Why is the value of g zero at Earth's centre?",
+        "answer": "The chapter exercise asks students to explain this; at the centre the attraction from the surrounding Earth cancels, unlike at the surface where r = R in g = GM/R^2."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-mh-science",
+    "id": "c10-science-2-periodic-classification-of-elements",
+    "slug": "periodic-classification-of-elements",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 2,
+    "title": "Periodic Classification of Elements",
+    "weightage": "Medium",
+    "examTags": [
+      "Maharashtra Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official Maharashtra Board Class 10 Science textbook",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://books.ebalbharati.in/pdfs/1003000265.pdf"
+      }
+    ],
+    "excerpt": "Triads, octaves, Mendeleev's table and the modern law: how atomic number and electron arrangement organise all 118 elements.",
+    "readTime": "9 min",
+    "keyTakeaway": "Classification moved from atomic-mass patterns (Dobereiner triads and Newlands octaves) to Mendeleev's periodic table arranged by properties and atomic mass, and finally to the modern table arranged by atomic number. The modern position of an element - period, group and block - fixes its electronic configuration, and the textbook then uses that position to explain trends in valency, atomic size and metallic character.",
+    "sections": [
+      {
+        "heading": "Why Classify, and Dobereiner's Triads",
+        "paragraphs": [
+          "The chapter begins from growth in knowledge: about 30 elements were known around 1800, and 118 are known today. Early sorting into metals, nonmetals and later metalloids was not enough, so scientists looked for patterns in the accumulating properties. One early scheme grouped the elements into metals and nonmetals, with metalloids recognised later.",
+          "In 1817 Dobereiner proposed grouping three elements with similar chemical properties into a triad, ordered by atomic mass. The middle element's atomic mass was approximately the mean of the other two. The textbook's own activity table tests familiar triads and also warns that not all known elements could be fitted into triads."
+        ],
+        "bullets": [
+          "Dobereiner (1817): triads of 3 elements with similar properties, increasing atomic mass",
+          "Textbook triads: Li-Na-K (6.9, 23.0, 39.1), Ca-Sr-Ba (40.1, 87.6, 137.3), Cl-Br-I (35.5, 79.9, 126.9)",
+          "Middle-element check: for Li-Na-K, (6.9 + 39.1)/2 = 23.0, matching Na",
+          "Limit stated in the chapter: all known elements could not be classified into triads",
+          "Chapter pathway: classification, Dobereiner triads, Newlands law of octaves, Mendeleev periodic table, modern periodic table"
+        ]
+      },
+      {
+        "heading": "Newlands' Octaves and Mendeleev's Periodic Table",
+        "paragraphs": [
+          "After triads the textbook takes up Newlands' law of octaves, in which the eighth element repeats the properties of the first when elements are arranged by atomic mass. The exercise match-the-column item encodes the same idea: properties of the eighth element similar to the first.",
+          "Mendeleev arranged the known elements by their properties and atomic masses and left gaps that successfully predicted properties of then-undiscovered elements, illustrated in the chapter by the actual-versus-predicted properties of gallium. When the noble gases were discovered late in the nineteenth century, Mendeleev created a zero group for them without disturbing the table. The chapter then lists demerits: cobalt and nickel have the same whole-number atomic mass, creating a sequence ambiguity, and isotopes - same chemical properties, different atomic masses, such as Cl-35 and Cl-37 - pose a placement problem in a purely mass-based table."
+        ],
+        "bullets": [
+          "Newlands octave idea: eighth element resembles the first in the mass-ordered sequence",
+          "Mendeleev table supported predictions: gallium properties predicted before discovery (textbook table 2.4)",
+          "Zero group added for noble gases helium, neon and argon",
+          "Demerit 1: Co (59) and Ni (59) sequence ambiguity by mass",
+          "Demerit 2: isotopes such as Cl-35 and Cl-37 have identical chemical properties but different atomic masses"
+        ],
+        "callout": "Exam trap: isotopes are not a problem for the modern table, because elements there are placed by atomic number, not by atomic mass."
+      },
+      {
+        "heading": "Modern Periodic Law and Structure of the Modern Table",
+        "paragraphs": [
+          "The interior of the atom was unknown when Mendeleev proposed his table, in which atomic number was only a serial number. In 1913 Henry Moseley showed with X-ray experiments that atomic number Z corresponds to the positive charge on the nucleus, that is, the number of protons. The textbook therefore states the modern periodic law as: properties of elements are a periodic function of their atomic numbers.",
+          "In the completed modern table all 118 elements are placed. Groups 1 and 2 form the s-block, groups 13 to 18 the p-block, groups 3 to 12 the d-block (the transition elements), and the lanthanide and actinide series at the bottom form the f-block. A zig-zag line in the p-block separates metals on the left from nonmetals on the right, with metalloids lying along its border. Position gives period number from the outermost shell and valency information linked to valence electrons."
+        ],
+        "bullets": [
+          "Moseley (1913): Z = number of protons = positive charge on nucleus",
+          "Modern periodic law: properties are a periodic function of atomic numbers",
+          "Blocks: s = groups 1-2; p = groups 13-18; d = groups 3-12 (transition elements); f = lanthanides and actinides",
+          "Nonmetals are found in the p-block (textbook exercise MCQ)",
+          "Alkali metals (group 1) have 1 valence electron; alkaline earth metals (group 2) have valency 2 (textbook exercise items)",
+          "Metals lie left of the zig-zag line, nonmetals right of it, metalloids on the border"
+        ],
+        "table": {
+          "caption": "From Mendeleev to the modern table in the textbook",
+          "headers": [
+            "Feature",
+            "Mendeleev basis",
+            "Modern basis"
+          ],
+          "rows": [
+            [
+              "Ordering property",
+              "Atomic mass and chemical properties",
+              "Atomic number Z (protons), Moseley 1913"
+            ],
+            [
+              "Isotopes",
+              "Placement challenge (Cl-35, Cl-37)",
+              "Same Z, so same place in the table"
+            ],
+            [
+              "Noble gases",
+              "Zero group added late",
+              "Group 18 in the p-block"
+            ],
+            [
+              "Blocks",
+              "Not part of the scheme",
+              "s, p, d (transition) and f blocks"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Periodic Trends: Valency, Atomic Size and Metallic Character",
+        "paragraphs": [
+          "The textbook restricts the trend study to three properties: valency, atomic size, and metallic-nonmetallic character. Valency is determined by the number of electrons in the outermost shell, so elements in the same group share the same valency - a point the exercise asks students to justify scientifically. The exercise also asks why the third period has only eight elements although the third shell can hold 18 electrons, treating shell filling through the periods as the reason to examine.",
+          "Across a period, atomic number rises by one each step, adding an electron to the same outermost shell while nuclear charge increases, pulling electrons closer; the textbook therefore states that atomic radius decreases left to right in a period, metallic character decreases, and electronegativity and nonmetallic character increase. Down a group a new shell is added, so atomic radius increases despite greater nuclear charge, electronegativity and nonmetallic character decrease, and electropositivity and metallic character increase. The chapter illustrates the group trend with alkaline-earth reactivity with water: beryllium does not react, magnesium reacts with steam, and calcium, strontium and barium react with water at room temperature at increasing rates."
+        ],
+        "bullets": [
+          "Across a period: radius decreases, metallic character decreases, electronegativity and nonmetallic character increase",
+          "Down a group: radius increases, metallic character (electropositivity) increases, electronegativity decreases",
+          "Atomic radius is expressed in picometres in the chapter (1 pm = 10^-12 m as printed)",
+          "Same group means same valency because the outermost-shell electron count pattern repeats",
+          "Group 2 trend example: Be no reaction with water, Mg with steam, Ca/Sr/Ba with cold water increasingly fast",
+          "Exercise descriptions to locate: smallest atom, most electronegative atom, most reactive nonmetal, noble gas with smallest radius"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Dobereiner Triad Mean",
+        "formula": "$Atomic\\ mass\\ of\\ middle\\ element \\approx \\frac{atomic\\ mass\\ of\\ first + atomic\\ mass\\ of\\ third}{2}$",
+        "variablesAndUnits": "Atomic masses in unified atomic mass units as tabulated in the textbook",
+        "trapOrCondition": "Approximate relation only; not all elements could be arranged in triads."
+      },
+      {
+        "name": "Atomic Number (Modern Law Basis)",
+        "formula": "$Z = number\\ of\\ protons = positive\\ charge\\ on\\ the\\ nucleus$",
+        "variablesAndUnits": "$Z$ is unitless; charge counted in proton units",
+        "trapOrCondition": "Modern periodic law replaces atomic mass with Z; this also places isotopes together."
+      },
+      {
+        "name": "Valency from Outermost Shell",
+        "formula": "$Valency\\ determined\\ by\\ valence\\ electrons\\ in\\ the\\ outermost\\ shell$",
+        "variablesAndUnits": "Valency is a whole number; same for elements in the same group",
+        "trapOrCondition": "Group 1 metals have 1 valence electron; group 2 alkaline earths have valency 2 in the textbook exercises."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Triad check: Lithium, sodium, potassium",
+        "problem": "The textbook tabulates Li 6.9, Na 23.0 and K 39.1. Verify whether Li-Na-K fits Dobereiner's mean rule.",
+        "solutionSteps": [
+          "Mean of first and third: (6.9 + 39.1)/2 = 23.0",
+          "23.0 matches the tabulated atomic mass of sodium, the middle element",
+          "So Li-Na-K satisfies the triad relation, as in textbook Table 2.1"
+        ],
+        "finalAnswer": "Yes: (6.9 + 39.1)/2 = 23.0 = atomic mass of Na."
+      },
+      {
+        "title": "Exercise type: Element with configuration 2,8,2",
+        "problem": "An element has electronic configuration 2,8,2. Find its atomic number, group and period, and choose which of N (7), Be (4), Ar (18), Cl (17) it resembles.",
+        "solutionSteps": [
+          "Atomic number = total electrons = 2 + 8 + 2 = 12",
+          "Outermost shell is the third shell, so period = 3; 2 valence electrons place it in group 2",
+          "Group 2 elements resemble each other, and Be (4) is the group 2 option listed"
+        ],
+        "finalAnswer": "Z = 12, period 3, group 2; it resembles Be among the given choices."
+      }
+    ],
+    "rapidRevision": [
+      "118 elements known today; about 30 known around 1800 - classification became necessary",
+      "Dobereiner 1817: triads, middle mass approx. mean of other two; Li-Na-K, Ca-Sr-Ba, Cl-Br-I",
+      "Newlands: law of octaves, eighth element resembles the first",
+      "Mendeleev: mass + properties, predicted gallium, added zero group for noble gases",
+      "Mendeleev demerits: Co/Ni mass ambiguity (both 59); isotopes Cl-35 and Cl-37 placement",
+      "Moseley 1913: Z = protons = nuclear positive charge; modern law uses atomic numbers",
+      "Blocks: s groups 1-2, p groups 13-18, d groups 3-12 transition, f lanthanides-actinides",
+      "Periods left to right: radius down, metallic down, electronegativity up",
+      "Groups top to bottom: radius up, metallic character up, electronegativity down",
+      "Group 2 with water: Be none, Mg steam, Ca Sr Ba cold water increasingly"
+    ],
+    "mnemonics": [
+      "DNDM sequence for the history: Dobereiner Triads, Newlands Octaves, Mendeleev Table, Modern (Moseley) Law",
+      "Across: smaller and less metallic; down: bigger and more metallic"
+    ],
+    "ncertHighlights": [
+      "Trap: Dobereiner relation is approximate - the middle mass is about the mean, not exact for every case",
+      "Trap: atomic number in Mendeleev's table was a serial number; Moseley gave it physical meaning as proton count",
+      "Trap: Co and Ni both have mass number 59 in the textbook demerit list - order by mass fails there",
+      "Trap: third period has 8 elements even though the third shell capacity cited in the exercise is 18"
+    ],
+    "faqs": [
+      {
+        "question": "What is Dobereiner's triad rule?",
+        "answer": "Three elements with similar chemical properties arranged by increasing atomic mass, where the middle element's atomic mass is approximately the mean of the other two, proposed in 1817."
+      },
+      {
+        "question": "How did Moseley change the periodic law?",
+        "answer": "He showed atomic number equals the number of protons (positive charge on the nucleus), so the modern law states properties are a periodic function of atomic numbers rather than atomic masses."
+      },
+      {
+        "question": "Why do atoms get smaller across a period but bigger down a group?",
+        "answer": "Across a period electrons enter the same outermost shell while nuclear charge rises, pulling them closer. Down a group a new shell is added each time, so size increases despite the higher nuclear charge."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-mh-science",
+    "id": "c10-science-3-chemical-reactions-and-equations",
+    "slug": "chemical-reactions-and-equations",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 3,
+    "title": "Chemical Reactions and Equations",
+    "weightage": "Medium",
+    "examTags": [
+      "Maharashtra Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official Maharashtra Board Class 10 Science textbook",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://books.ebalbharati.in/pdfs/1003000265.pdf"
+      }
+    ],
+    "excerpt": "Reactants to products: balancing equations by conservation of mass, the four reaction types, redox, and rusting and rancidity.",
+    "readTime": "8 min",
+    "keyTakeaway": "A chemical reaction permanently changes the composition of matter as bonds break and new bonds form, unlike a temporary physical change of state. Writing the reaction as an equation and balancing it step by step applies the law of conservation of mass atom by atom; the reactions are then classified by their pattern - combination, decomposition, displacement and double displacement - and by oxidation-reduction and heat changes.",
+    "sections": [
+      {
+        "heading": "Chemical Change Versus Physical Change",
+        "paragraphs": [
+          "The chapter recalls that compounds form when atoms attain a complete octet by giving, taking or sharing electrons. From eighteenth- and nineteenth-century experiments it draws the textbook contrast: in a chemical reaction the composition of matter changes permanently, whereas in a physical change only the state changes and the change is often temporary.",
+          "Students are asked to classify familiar phenomena - ice melting, cooking food, ripening fruit, milk turning to curd, evaporation, digestion, naphtha balls shrinking in air, lemon juice staining a tile, and breaking glass. Reactants are the starting substances converted into new substances called products, with some bonds in reactants breaking and new bonds forming during the transformation, as the exercise definitions require."
+        ],
+        "bullets": [
+          "Chemical change: new substances, composition changes permanently",
+          "Physical change: state change only, often temporary",
+          "Bond picture in the chapter: octet completed by giving, taking or sharing electrons",
+          "Reactant: substance that takes part and is converted; product: new substance formed",
+          "Textbook activity chemicals include copper sulphate, zinc dust, sodium carbonate and potassium chromate for observation of change"
+        ]
+      },
+      {
+        "heading": "Writing and Balancing a Chemical Equation",
+        "paragraphs": [
+          "An equation must first be written correctly from the word equation, using molecular formulae and, where relevant, physical states such as (s), (l), (g) and (aq). Balancing then follows the law of conservation of mass as stated in the chapter: in any reaction the total mass of each element in the reactants equals its total mass in the products, so the atom count of every element must match on both sides.",
+          "The textbook writes the method as numbered steps using trial and error, starting conveniently from the compound with the most atoms and from an element whose count is unequal, then checking each element in a table. Its worked pattern is sodium hydroxide plus sulphuric acid giving sodium sulphate plus water, balanced as 2NaOH + H2SO4 to Na2SO4 + 2H2O, with Na, O, H and S counts tabulated before and after."
+        ],
+        "bullets": [
+          "Step I in the textbook: write the equation from the word equation with correct formulae",
+          "Start balancing from the most complex compound and an element with unequal counts",
+          "Adjust coefficients only; never change formulae or subscripts while balancing",
+          "Finish with an atom-count check for every element on both sides",
+          "States are written with reactants and products in the chapter exercises, e.g. SO2(g) + 2H2S(aq) type items"
+        ],
+        "callout": "Exam trap: a balanced equation is not just equal total atoms. The chapter's conservation statement is per element - each element's mass is separately conserved."
+      },
+      {
+        "heading": "Four Types by Reactant and Product Pattern",
+        "paragraphs": [
+          "Chemical reactions in the chapter are classified into four types by the nature and number of reactants and products. In a combination reaction two or more reactants form a single product, illustrated by gases reacting to form ammonium chloride. In a decomposition reaction a single reactant gives two or more products, as when sugar divides into carbon and water on heating, when calcium carbonate decomposes on strong heating with lime water turning milky from the released gas, and when water decomposes by electrical energy in electrolysis.",
+          "In a displacement reaction a more reactive element takes the place of the ion of a less reactive element in its compound: zinc dust in blue copper sulphate solution forms colourless zinc sulphate and liberates copper, and iron and lead similarly displace copper from its compound in the textbook completion items. In a double displacement reaction the ions of the reactants are exchanged, typically forming a precipitate, as in the white silver chloride formed when sodium chloride reacts with silver nitrate, an activity the chapter asks students to record and balance."
+        ],
+        "bullets": [
+          "Combination: many reactants to one product (HCl + NH3 type salt formation in the activity)",
+          "Decomposition: one reactant to many products; heat decomposition of CaCO3, electrolysis of water by electrical energy",
+          "Displacement: Zn displaces Cu from CuSO4; Fe and Pb also displace Cu",
+          "Double displacement: ion exchange with precipitate, e.g. sodium chloride + silver nitrate to white AgCl",
+          "Match-column drill in the exercise pairs BaCl2 + ZnSO4, 2AgCl decomposition, FeSO4 + Cu displacement, CuSO4 + Fe, and related items with their types"
+        ],
+        "table": {
+          "caption": "The four pattern types with textbook anchors",
+          "headers": [
+            "Type",
+            "Pattern",
+            "Textbook anchor"
+          ],
+          "rows": [
+            [
+              "Combination",
+              "Two or more reactants form a single product",
+              "Ammonium chloride formation activity; 2Mg + O2 to 2MgO"
+            ],
+            [
+              "Decomposition",
+              "One reactant gives two or more products",
+              "CaCO3 on heating; electrolysis 2H2O to 2H2 + O2"
+            ],
+            [
+              "Displacement",
+              "More reactive element takes an ion's place",
+              "Zn in CuSO4; Fe and Pb displacing Cu"
+            ],
+            [
+              "Double displacement",
+              "Ions exchanged between reactants",
+              "White AgCl precipitate from NaCl + silver nitrate"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Oxidation, Reduction, Heat Effects, Rusting and Rancidity",
+        "paragraphs": [
+          "The chapter defines oxidation as a reactant combining with oxygen or losing hydrogen to form the product, with reduction as the reverse change; when oxidation and reduction occur simultaneously the reaction is a redox reaction, the exercise's first recall item. Examples include magnesium burning in oxygen, carbon burning to carbon dioxide, and hydrogen being lost from magnesium hydride and from ethane forming ethene.",
+          "Reactions and processes are also split by heat: endothermic processes absorb heat from outside, such as melting of ice and dissolution of potassium nitrate, while exothermic processes release heat, such as formation of ice from water and dissolution of sodium hydroxide; the exercise classifies HCl + NaOH with heat released, KClO3 decomposition, CaO + H2O with heat, and CaCO3 decomposition accordingly. Reaction rate varies from near-instant precipitation to slow rusting, hydrogen peroxide decomposition speeded by a catalyst is an exercise item, and the chapter closes with practical oxidation control: rusting studied with air and moisture conditions, and rancidity - foul odour from air oxidation of old oil or ghee - prevented by antioxidants and airtight storage."
+        ],
+        "bullets": [
+          "Oxidation: gain of oxygen or loss of hydrogen; reduction: loss of oxygen or gain of hydrogen",
+          "Redox = reduction + oxidation occurring simultaneously (textbook line)",
+          "Endothermic examples: melting ice, KNO3 dissolving; exothermic: freezing water, NaOH dissolving",
+          "Exercise heat items: CaO + H2O to Ca(OH)2 + heat is exothermic; CaCO3 decomposition needs heat",
+          "Rusting needs air and moisture conditions tested in the three-bottle activity; zinc coating on iron prevents rusting (exercise fill-in)",
+          "Rancidity control: antioxidants and airtight containers slow air oxidation of oils and ghee"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Law of Conservation of Mass (Balancing Basis)",
+        "formula": "$Total\\ mass\\ of\\ each\\ element\\ in\\ reactants = Total\\ mass\\ of\\ same\\ element\\ in\\ products$",
+        "variablesAndUnits": "Mass in grams (g) per element; atom counts must match element-wise",
+        "trapOrCondition": "Conserved per element, not merely as a grand total; balance with coefficients only."
+      },
+      {
+        "name": "Combination Pattern",
+        "formula": "$A + B \\rightarrow AB$",
+        "variablesAndUnits": "Coefficients are stoichiometric numbers fixed when balancing",
+        "trapOrCondition": "Two or more reactants, one product; e.g. 2Mg + O2 to 2MgO in the chapter."
+      },
+      {
+        "name": "Decomposition Pattern",
+        "formula": "$AB \\rightarrow A + B$",
+        "variablesAndUnits": "Single reactant on the left; heat or electrical energy may drive it",
+        "trapOrCondition": "Electrolysis of water, 2H2O to 2H2 + O2, is decomposition by electrical energy."
+      },
+      {
+        "name": "Displacement Pattern",
+        "formula": "$A + BC \\rightarrow AC + B$",
+        "variablesAndUnits": "A is the more reactive element displacing B from its compound",
+        "trapOrCondition": "Zn displaces Cu from CuSO4; the reverse does not occur."
+      },
+      {
+        "name": "Double Displacement Pattern",
+        "formula": "$AB + CD \\rightarrow AD + CB$",
+        "variablesAndUnits": "Ions exchange partners; a precipitate often signals the reaction",
+        "trapOrCondition": "White AgCl precipitate is the activity anchor for NaCl + silver nitrate."
+      },
+      {
+        "name": "Redox Identity",
+        "formula": "$Redox\\ Reaction = Reduction + Oxidation$",
+        "variablesAndUnits": "Simultaneous loss and gain processes in one reaction",
+        "trapOrCondition": "Oxidation is gain of O or loss of H; reduction is the reverse, per the chapter definitions."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Textbook balancing pattern: NaOH + sulphuric acid",
+        "problem": "Balance sodium hydroxide + sulphuric acid to sodium sulphate + water, following the chapter's step method.",
+        "solutionSteps": [
+          "Word to symbols: NaOH + H2SO4 to Na2SO4 + H2O",
+          "Count atoms: Na 1-2, O 6-5, H 4-2, S 1-1 in the textbook table, so adjust coefficients starting with the compound having maximum atoms",
+          "Put 2 in front of NaOH and 2 in front of H2O: 2NaOH + H2SO4 to Na2SO4 + 2H2O",
+          "Recheck: Na 2-2, S 1-1, O 6-6, H 4-4; each element now matches"
+        ],
+        "finalAnswer": "2NaOH + H2SO4 to Na2SO4 + 2H2O"
+      },
+      {
+        "title": "Exercise type: Identify oxidation and reduction in NiO + H2",
+        "problem": "In NiO + H2 to Ni + H2O, identify which reactant is oxidised and which is reduced, using the chapter definitions.",
+        "solutionSteps": [
+          "H2 becomes H2O: hydrogen gains oxygen, so by the gain-of-oxygen definition hydrogen is oxidised",
+          "NiO becomes Ni: oxygen is lost from nickel oxide, so NiO is reduced",
+          "Reduction and oxidation occur together, making it a redox reaction"
+        ],
+        "finalAnswer": "H2 is oxidised and NiO is reduced in this redox reaction."
+      }
+    ],
+    "rapidRevision": [
+      "Chemical change: composition changes permanently; physical change: state only, often temporary",
+      "Reactants convert to products; bonds break and new bonds form",
+      "Balance per element by trial and error with coefficients; check every element's count",
+      "Worked balance: 2NaOH + H2SO4 to Na2SO4 + 2H2O",
+      "Combination: many to one; decomposition: one to many (CaCO3 heat, water electrolysis)",
+      "Displacement: Zn, Fe, Pb displace Cu from CuSO4",
+      "Double displacement: ion exchange, white AgCl precipitate anchor",
+      "Oxidation: gain O or lose H; reduction reverse; together = redox",
+      "Endothermic absorbs heat (melting ice); exothermic releases heat (CaO + H2O)",
+      "Rancidity prevented by antioxidants and airtight storage; rusting tested with air and water"
+    ],
+    "mnemonics": [
+      "C-D-D-D for the four types in chapter order: Combination, Decomposition, Displacement, Double displacement",
+      "Balance by B-C-C: Begin with the biggest compound, Count each element, Coefficients only"
+    ],
+    "ncertHighlights": [
+      "Trap: changing subscripts to balance an equation rewrites the substance - coefficients are the only balancing tool",
+      "Trap: lime water turning milky on passing the gas from heated limestone is the CaCO3 decomposition test in the chapter",
+      "Trap: electrolysis of water is decomposition driven by electrical energy, not a combination reaction",
+      "Trap: rancidity is air oxidation of oils; an airtight container slows it, it does not reverse it"
+    ],
+    "faqs": [
+      {
+        "question": "What is a balanced chemical equation?",
+        "answer": "An equation where the number of atoms of every element is the same on both sides, following the law of conservation of mass as the textbook states it per element."
+      },
+      {
+        "question": "How is displacement different from double displacement?",
+        "answer": "In displacement a more reactive element takes the place of a less reactive element's ion, as zinc takes copper's place in copper sulphate. In double displacement the ions of two reactants exchange partners, often forming a precipitate such as white silver chloride."
+      },
+      {
+        "question": "Why is storing oil in an airtight container recommended?",
+        "answer": "Oil left in air undergoes oxidation and becomes rancid with foul odour and changed taste; limiting air contact, like using antioxidants, slows that oxidation."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-mh-science",
+    "id": "c10-science-4-effects-of-electric-current",
+    "slug": "effects-of-electric-current",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 4,
+    "title": "Effects of Electric Current",
+    "weightage": "Medium",
+    "examTags": [
+      "Maharashtra Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official Maharashtra Board Class 10 Science textbook",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://books.ebalbharati.in/pdfs/1003000265.pdf"
+      }
+    ],
+    "excerpt": "Energy in a circuit, Joule heating and the kWh unit, fuse safety, magnetic effects, the electric motor and AC-DC generators.",
+    "readTime": "9 min",
+    "keyTakeaway": "Current through a resistor transfers electrical energy as heat quantified by Joule's law, with power V times I billed practically in kilowatt-hours. The same current produces a magnetic field around a conductor, and a current-carrying conductor in a magnetic field experiences a force - the principle of the electric motor - while relative motion between coil and magnet induces current, the principle of generators, alternating or direct depending on the ring arrangement.",
+    "sections": [
+      {
+        "heading": "Energy Transfer in a Circuit, Ohm's Law and Joule Heating",
+        "paragraphs": [
+          "The chapter starts from static electricity and transfer of negatively charged particles as the reason objects become positively or negatively charged, then studies current in a conducting wire and through a resistor. In the circuit activity, point A connected towards the positive electrode is at higher potential than point B, and the voltmeter measures VAB across the resistance while the ammeter measures current I.",
+          "Electrical power delivered to the resistor is VAB times I, so in time t the energy transferred - appearing as heat - is P times t. Substituting Ohm's law VAB = I times R gives the textbook forms H = VAB squared times t divided by R and H = I squared R t, the latter named Joule's law of heating. Power is measured in watts, with 1 volt times 1 ampere equalling 1 watt from the chapter's unit derivation."
+        ],
+        "bullets": [
+          "Higher potential at the positive-electrode end A; VAB is the potential difference across the resistor",
+          "Heat energy H = P x t = VAB x I x t",
+          "Ohm law form used in the chapter: VAB = I x R",
+          "Joule law: H = I2 x R x t; equivalently H = V2 x t / R",
+          "Electric bulb figure in the chapter uses a solenoid-type tungsten coil in vacuum or nitrogen gas",
+          "Heating appliances use nichrome alloy elements rather than pure metals (textbook scientific-reason item)"
+        ]
+      },
+      {
+        "heading": "Power, the kWh Unit, Short Circuit and Fuse Safety",
+        "paragraphs": [
+          "Because 1 W is a small unit, 1 kW (1000 W) is used in practice. Energy used at 1 kW for 1 hour is 1 kWh, which the textbook converts to 1000 W times 3600 s, that is 3.6 x 10^6 joules; the electricity bill's 'unit' is 1 kWh of electrical energy. Worked chapter examples include a 220 V bulb drawing 0.45 A giving 99 W, and comparing daily consumption cost at rupees 5 per unit.",
+          "Domestic supply has live, neutral and earth wires, the live-neutral difference being 220 V. A short circuit forms when faulty equipment or damaged coating lets live and neutral wires touch, drawing large current and producing heat that can ignite nearby inflammable material. A fuse wire is the precautionary device that melts and cuts supply, with miniature circuit breakers (MCB) now used in homes opening when current suddenly increases, although the usual fuse wire is retained for the whole house per the textbook note."
+        ],
+        "bullets": [
+          "1 kWh = 1000 W x 3600 s = 3.6 x 10^6 J; 1 unit on the bill = 1 kWh",
+          "Home connection: live, neutral, earth; live-neutral potential difference 220 V",
+          "Short circuit: live and neutral contact, large current, heat, fire risk",
+          "Fuse wire melts and shuts supply; MCB switches open on sudden current rise",
+          "Transmission uses copper or aluminium wire (textbook reason item); tungsten for bulb filaments, nichrome for heating elements"
+        ],
+        "callout": "Exam trap: kWh is an energy unit, not a power unit. Power is kW; multiplying by hours gives the billed kWh."
+      },
+      {
+        "heading": "Magnetic Effect of Current: Field, Thumb Rule and Solenoid",
+        "paragraphs": [
+          "Current through a conductor produces a magnetic field around it, shown in the chapter with iron filings and a magnetic needle near a thick copper wire. The exercise's correct description is that the magnetic lines of force form concentric circles centred on the wire in a plane perpendicular to the conductor, strengthening as current increases. The direction is found by the right-hand thumb rule: thumb along current, curled fingers give the direction of the magnetic lines of force.",
+          "Current through a circular loop strengthens the field, and a solenoid - a coil of the solenoid type used in the bulb figure - produces a field whose internal lines are parallel to each other, which the textbook asks students to compare with a bar magnet's field. The exercise also asks for the field near a long straight conductor and for identifying instruments such as voltmeter, ammeter and galvanometer against a thermometer."
+        ],
+        "bullets": [
+          "Straight conductor: field lines are concentric circles in a perpendicular plane, centre at the wire",
+          "Field intensity increases with current through the wire",
+          "Right-hand thumb rule: thumb = current direction, fingers = field direction",
+          "Loop and solenoid concentrate the magnetic field; solenoid interior lines are parallel",
+          "Galvanometer detects current in the chapter's induction and motor activities"
+        ],
+        "table": {
+          "caption": "Three direction rules and device principles in this chapter",
+          "headers": [
+            "Rule / law",
+            "Use in the chapter",
+            "Hand assignment"
+          ],
+          "rows": [
+            [
+              "Right-hand thumb rule",
+              "Direction of magnetic field around a conductor",
+              "Thumb along current, fingers curl with field lines"
+            ],
+            [
+              "Fleming left-hand rule",
+              "Force on a current-carrying conductor in a magnetic field (motor)",
+              "Index field, middle current, thumb force"
+            ],
+            [
+              "Fleming right-hand rule",
+              "Induced current direction in a moving conductor (generator)",
+              "Thumb motion, index field, middle induced current"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Force on a Conductor, Electric Motor, Induction and Generators",
+        "paragraphs": [
+          "A flexible copper wire in a strong horse-shoe magnet shows a force perpendicular to both current direction and magnetic field direction. Fleming's left-hand rule encodes this: index finger along the magnetic field, middle finger along current, thumb along the resulting force. The electric motor applies this force continuously through a coil on an axle with split rings (X and Y) and carbon brushes (E and F), converting electrical energy to rotation; the galvanometer is the detecting instrument contrasted with the motor in the exercises.",
+          "Faraday showed in 1831 that a current can be produced in a conductor with the help of a moving magnet: when the key is opened or closed around a coil near a magnet, the galvanometer pointer deflects one way then settles, and deflects the other way on starting or stopping - electromagnetic induction, defined in the exercise as generation of current in a coil due to relative motion between coil and magnet. Fleming's right-hand rule gives the induced current direction. In the AC generator the coil branches swap brushes every half rotation so external current reverses each half turn; fitting a split ring on the axle, as in the motor, keeps the upward branch always on one brush, giving one-direction current - the DC generator."
+        ],
+        "bullets": [
+          "Force on conductor is perpendicular to both current and field; Fleming left hand: thumb = force",
+          "Motor parts in figure: split rings X-Y, carbon brushes E-F, axle; loudspeaker-microphone-motor-magnet is an odd-one-out exercise set",
+          "Faraday 1831: moving magnet induces current; galvanometer deflection appears only while changing",
+          "Electromagnetic induction = current generated by relative coil-magnet motion (exercise MCQ correct option)",
+          "AC generator: brushes reverse contact each half rotation, external current alternates",
+          "DC generator: split ring keeps current one-way in the external circuit"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Electrical Power",
+        "formula": "$P = V_{AB} \\times I$",
+        "variablesAndUnits": "$P$ in watt (W); $V_{AB}$ in volt (V); $I$ in ampere (A); 1 V x 1 A = 1 W",
+        "trapOrCondition": "VAB is the potential difference across the resistor between A and B."
+      },
+      {
+        "name": "Heating Energy in Time t",
+        "formula": "$H = P \\times t = V_{AB} \\times I \\times t$",
+        "variablesAndUnits": "$H$ in joule (J); $t$ in second (s); $P$ in watt",
+        "trapOrCondition": "Assumes the energy delivered to the resistor appears as heat (Joule heating)."
+      },
+      {
+        "name": "Ohm Law as Used in the Chapter",
+        "formula": "$V_{AB} = I \\times R$",
+        "variablesAndUnits": "$R$ in ohm; $V$ in volt; $I$ in ampere",
+        "trapOrCondition": "Substituted into H = VIt to obtain both Joule forms."
+      },
+      {
+        "name": "Joule Law of Heating",
+        "formula": "$H = I^2 R t = \\frac{V_{AB}^2}{R} \\times t$",
+        "variablesAndUnits": "$H$ in J; $I$ in A; $R$ in ohm; $t$ in s; $V$ in V",
+        "trapOrCondition": "Heat rises with the square of current - doubling I quadruples H at fixed R and t."
+      },
+      {
+        "name": "Commercial Unit of Electrical Energy",
+        "formula": "$1\\ \\mathrm{kWh} = 1000\\ \\mathrm{W} \\times 3600\\ \\mathrm{s} = 3.6 \\times 10^6\\ \\mathrm{J}$",
+        "variablesAndUnits": "1 unit on the electricity bill = 1 kWh",
+        "trapOrCondition": "kWh measures energy; kW measures power. Multiply power by hours used."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Exercise: Resistance from a heating rate",
+        "problem": "Heat energy is produced in a resistance at the rate of 100 W with 3 A flowing. Find the resistance. (Textbook exercise answer: 11 ohm.)",
+        "solutionSteps": [
+          "Rate of heat production is power P = 100 W",
+          "P = I squared x R, so R = P / I^2 = 100 / 9",
+          "R = 11.1 ohm, matching the textbook printed answer of 11 ohm"
+        ],
+        "finalAnswer": "About 11 ohm."
+      },
+      {
+        "title": "Exercise: Two bulbs in parallel on 220 V",
+        "problem": "Two tungsten bulbs rated 100 W and 60 W work on 220 V and are connected in parallel. How much current flows in the main conductor? (Textbook answer: 0.72 A.)",
+        "solutionSteps": [
+          "Current through 100 W bulb: I1 = P/V = 100/220 = 0.45 A, as in the chapter's worked pattern",
+          "Current through 60 W bulb: I2 = 60/220 = 0.27 A",
+          "Parallel currents add in the main conductor: 0.45 + 0.27 = 0.72 A"
+        ],
+        "finalAnswer": "0.72 A in the main conductor."
+      }
+    ],
+    "rapidRevision": [
+      "Charging by transfer of negatively charged particles; A is at higher potential than B in the activity",
+      "P = VAB x I; H = Pt = VAB x I x t; VAB = I x R",
+      "Joule heating: H = I2Rt = V2t/R; heat grows as current squared",
+      "1 kWh = 3.6 x 10^6 J = 1 bill unit; 220 V bulb at 0.45 A gives 99 W in chapter pattern",
+      "Short circuit: live-neutral contact, large current, heat; fuse melts, MCB opens",
+      "Straight wire field: concentric circles in perpendicular plane; right-hand thumb rule for direction",
+      "Solenoid interior field lines parallel; compare with bar magnet closed lines",
+      "Fleming left hand (motor): index field, middle current, thumb force",
+      "Faraday 1831 induction; Fleming right hand for induced current direction",
+      "AC generator reverses each half-turn; split ring makes DC generator one-way"
+    ],
+    "mnemonics": [
+      "Left hand lifts the motor, right hand generates: Fleming Left for force/motor, Right for induced current/generator",
+      "Bill by the hour: kW x hours = kWh units"
+    ],
+    "ncertHighlights": [
+      "Trap: the exercise MCQ correct field picture is concentric circles in a plane perpendicular to the wire, not straight lines parallel to it",
+      "Trap: induction needs changing relative motion - the galvanometer deflects only while the magnet or current changes, then returns to zero",
+      "Trap: a split ring does not create AC; in this chapter it is exactly what converts the generator output to one-direction DC",
+      "Trap: fuse advantage is melting on excess current; do not confuse short-circuit heating with normal Joule heating in a heater element"
+    ],
+    "faqs": [
+      {
+        "question": "What is a solenoid and how does its field compare with a bar magnet?",
+        "answer": "A coil wound as a solenoid produces a magnetic field with parallel lines inside the solenoid, as the textbook states; the exercise asks students to draw and compare this with a bar magnet's field and name the components."
+      },
+      {
+        "question": "How does a short circuit form and what is its effect?",
+        "answer": "When insulation fails or equipment faults let the live and neutral wires touch, a large current flows producing heat that can ignite nearby inflammable material; the fuse wire melts and the supply shuts down as a precaution."
+      },
+      {
+        "question": "What is electromagnetic induction?",
+        "answer": "Generation of a current in a coil due to relative motion between the coil and the magnet - the correct exercise option, demonstrated by Faraday's 1831 moving-magnet experiment."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

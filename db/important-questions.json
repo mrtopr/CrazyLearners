@@ -3509,6 +3509,32 @@
       "tag": "Board"
     }
   ],
+  "c10-science-1-gravitation": [
+    {
+      "question": "State Kepler's three laws of planetary motion and Newton's universal law of gravitation. How do these lead to $g$ on Earth's surface, and why is weightlessness in orbit not due to absence of gravity?",
+      "answer": "Kepler's first law: a planet's orbit is an ellipse with the Sun at one focus. Second: the Sun-planet line sweeps equal areas in equal times, so the planet moves faster nearer the Sun. Third: $T^2 \\propto r^3$, i.e. $\\frac{T^2}{r^3}=K$ (constant). Newton's law $F = G\\frac{Mm}{r^2}$ supplied the reason Kepler's laws work; $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$ is the force between two $1\\ \\mathrm{kg}$ masses kept $1\\ \\mathrm{m}$ apart. Applied to Earth, $g = \\frac{GM}{R^2}$ and $W = mg$; $g$ decreases with height and is zero at Earth's centre. Weightlessness in orbit means craft and traveller fall freely together, not that gravity is absent there.",
+      "marks": 5,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Calculate the escape velocity on the Moon using $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$, lunar mass $M = 7.34 \\times 10^{22}\\ \\mathrm{kg}$ and lunar radius $R = 1.74 \\times 10^6\\ \\mathrm{m}$. Compare it with Earth's escape velocity.",
+      "answer": "Escape velocity follows from total energy zero at escape: $v_{esc} = \\sqrt{\\frac{2GM}{R}}$. Substituting the given values, $v_{esc} = \\sqrt{\\frac{2 \\times 6.67 \\times 10^{-11} \\times 7.34 \\times 10^{22}}{1.74 \\times 10^6}}$, which gives about $2.37\\ \\mathrm{km/s}$ for the Moon. Earth's value from $v_{esc} = \\sqrt{2gR}$ is $11.2\\ \\mathrm{km/s}$. The Moon's value is much smaller because its mass and radius are smaller, so less kinetic energy is needed at the surface to overcome lunar gravitational potential energy and escape.",
+      "marks": 3,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "An object of mass $5\\ \\mathrm{kg}$ weighs $49\\ \\mathrm{N}$ on Earth. If lunar $g$ is one-sixth of Earth's $g$, find its mass and weight on the Moon and justify the difference.",
+      "answer": "Mass is the amount of matter, measured in $\\mathrm{kg}$ as a measure of inertia, and it remains the same throughout the universe. Therefore the object's mass on the Moon stays $5\\ \\mathrm{kg}$. Weight is $W = mg$ and depends on the attracting body and place. Since lunar $g$ is one-sixth of Earth's, the weight becomes $49/6 = 8.17\\ \\mathrm{N}$ approximately. Thus mass does not change between Earth and Moon, whereas weight changes because $g$ at the two places is different, even though the object itself has not gained or lost matter.",
+      "marks": 2,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Why is the value of acceleration due to gravity zero at Earth's centre, although $G$ itself is constant everywhere?",
+      "answer": "The value of $g$ is fixed by the attracting body and the separation from it, not by the falling object. On the surface, $g = \\frac{GM}{R^2}$ with $r = R$, while $g$ decreases with height above the surface. At Earth's centre, attraction from the surrounding Earth cancels out, so the net acceleration due to gravity is zero there. This does not mean $G$ changes, because $G$ is a universal constant; only the effective attraction producing $g$ at that position cancels at the centre.",
+      "marks": 1,
+      "tag": "Maharashtra Board"
+    }
+  ],
   "c10-science-10-the-human-eye-and-colourful-world": [
     {
       "question": "A person has a near point of 50 cm. Find the power of lens needed to read at 25 cm, stating lens type, using the lens formula.",
@@ -3717,6 +3743,58 @@
       "tag": "Board"
     }
   ],
+  "c10-science-2-periodic-classification-of-elements": [
+    {
+      "question": "Trace the development from Dobereiner's triads and Newlands' octaves to Mendeleev's table and the modern periodic law. Mention the demerits that the modern basis removed.",
+      "answer": "Classification became necessary as known elements grew from about $30$ around $1800$ to $118$ today. Dobereiner in $1817$ grouped three similar elements as a triad, with the middle atomic mass approximately the mean of the other two. Newlands' law of octaves said the eighth element resembles the first in mass order. Mendeleev arranged elements by properties and atomic mass, predicted gallium, and added a zero group for noble gases, but Co and Ni, both $59$, created sequence ambiguity and isotopes such as Cl-$35$ and Cl-$37$ posed placement problems. Moseley showed $Z$ equals the number of protons, so the modern law uses atomic number and places isotopes together.",
+      "marks": 5,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Describe the trends in atomic radius, metallic character and electronegativity across a period and down a group, giving the reasons based on shells and nuclear charge.",
+      "answer": "Across a period, atomic number rises by one at each step and electrons enter the same outermost shell while nuclear charge increases, pulling electrons closer. Hence atomic radius decreases left to right, metallic character decreases, and electronegativity and nonmetallic character increase. Down a group, a new shell is added each time, so atomic radius increases despite greater nuclear charge. Metallic character and electropositivity increase down the group, while electronegativity and nonmetallic character decrease. The same outermost-shell pattern also explains why elements in a group share valency determined by valence electrons in that outermost shell.",
+      "marks": 3,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Verify using the textbook values Li $6.9$, Na $23.0$ and K $39.1$ whether Li-Na-K fits Dobereiner's triad rule. State one limitation of triads.",
+      "answer": "Dobereiner's triad rule requires three elements with similar chemical properties arranged by increasing atomic mass, where the middle element's atomic mass is approximately the mean of the first and third. For Li-Na-K, $(6.9 + 39.1)/2 = 46.0/2 = 23.0$, which matches the tabulated atomic mass of sodium, the middle element. Therefore Li-Na-K satisfies the triad relation in this case. However, the relation is only approximate, and the chapter states that not all known elements could be classified into such triads, so triads could not cover the full set of elements.",
+      "marks": 2,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "An element has electronic configuration $2,8,2$. Determine its atomic number, period and group, and identify which given element, Be $(4)$, it should resemble and why.",
+      "answer": "The atomic number equals the total number of electrons, so $Z = 2 + 8 + 2 = 12$. The outermost shell is the third shell, hence the element belongs to period $3$. It has $2$ valence electrons in the outermost shell, placing it in group $2$, whose elements have valency $2$. Beryllium, Be $(4)$, is also a group $2$ element among the given choices, while N $(7)$, Cl $(17)$ and Ar $(18)$ belong elsewhere. Elements in the same group resemble one another because their outermost-shell electron pattern repeats.",
+      "marks": 1,
+      "tag": "Maharashtra Board"
+    }
+  ],
+  "c10-science-3-chemical-reactions-and-equations": [
+    {
+      "question": "Explain the method of balancing a chemical equation using conservation of mass, and distinguish combination, decomposition, displacement and double displacement reactions with textbook examples.",
+      "answer": "First write correct formulae and states from the word equation, then balance by trial and error from the compound with the most atoms, adjusting coefficients only. Check every element, because conservation of mass applies per element; for example $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$. Combination: many reactants form one product, as in $2Mg + O_2 \\rightarrow 2MgO$. Decomposition: one reactant gives many products, as in heating $CaCO_3$. Displacement: a more reactive element replaces a less reactive one, as Zn displaces Cu from $CuSO_4$. Double displacement: ions exchange, often forming white $AgCl$ precipitate.",
+      "marks": 5,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "In the reaction $NiO + H_2 \\rightarrow Ni + H_2O$, identify which reactant is oxidised and which is reduced, using the chapter definitions of oxidation and reduction.",
+      "answer": "Oxidation is defined as gaining oxygen or losing hydrogen, while reduction is the reverse change, namely losing oxygen or gaining hydrogen. In $NiO + H_2 \\rightarrow Ni + H_2O$, hydrogen becomes water, so hydrogen gains oxygen and is therefore oxidised. Nickel oxide becomes nickel by losing oxygen, so $NiO$ is reduced. Because oxidation and reduction occur simultaneously in this single reaction, it is a redox reaction. This identification follows reactant-wise: gain of oxygen marks oxidation for the reactant that gains it.",
+      "marks": 3,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Distinguish displacement from double displacement reactions using zinc in copper sulphate solution and sodium chloride reacting with silver nitrate as examples.",
+      "answer": "In a displacement reaction, a more reactive element takes the place of the ion of a less reactive element in its compound. Thus zinc dust added to blue copper sulphate solution displaces copper, forming colourless zinc sulphate and liberating copper. In a double displacement reaction, no single element simply replaces another; instead, the ions of the two reactants exchange partners. When sodium chloride reacts with silver nitrate, this ion exchange forms white silver chloride as a precipitate. The presence of a precipitate is a typical signal, but the defining pattern is exchange of ions rather than displacement by one reactive element.",
+      "marks": 2,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Why does storing oil or ghee in airtight containers and using antioxidants help prevent rancidity? Mention also how zinc coating helps iron against rusting.",
+      "answer": "Rancidity is the foul odour and changed taste produced when oil or ghee left in air undergoes oxidation. An airtight container limits contact with air, and antioxidants slow this air oxidation, so rancidity is prevented from developing quickly, although any oxidation that has already occurred is not reversed by storage. Rusting of iron is studied under conditions of air and moisture. A zinc coating on iron prevents rusting, as stated in the textbook exercise, by protecting the iron surface under moist air conditions from the rusting process.",
+      "marks": 1,
+      "tag": "Maharashtra Board"
+    }
+  ],
   "c10-science-3-metals-and-non-metals": [
     {
       "question": "Zinc is added to silver nitrate solution. Write the balanced equation, predict observations, and explain using reactivity.",
@@ -3767,6 +3845,32 @@
       "answer": "Soaps are surfactants with a hydrophilic ionic head and hydrophobic hydrocarbon tail, forming micelles that remove grease. In hard water, soap reacts with $Ca^{2+}$ and $Mg^{2+}$ ions to form insoluble scum, reducing cleaning efficiency. Detergents have structurally different anionic head groups and are generally less affected by these ions. Final result: soap forms scum in hard water; detergent remains effective.",
       "marks": 1,
       "tag": "Board"
+    }
+  ],
+  "c10-science-4-effects-of-electric-current": [
+    {
+      "question": "Derive Joule's law of heating from $P = V_{AB} \\times I$ and $V_{AB} = I \\times R$. Explain the kilowatt-hour unit and state one safety consequence of a short circuit in domestic supply.",
+      "answer": "Point A toward the positive electrode is at higher potential than B; $V_{AB}$ is the potential difference across the resistor and $P = V_{AB} \\times I$. In time $t$, $H = P \\times t = V_{AB} \\times I \\times t$. Substituting $V_{AB} = I \\times R$ gives Joule's law $H = I^2Rt = \\frac{V_{AB}^2}{R} \\times t$, so heat rises with current squared. Also $1\\ \\mathrm{kWh} = 1000\\ \\mathrm{W} \\times 3600\\ \\mathrm{s} = 3.6 \\times 10^6\\ \\mathrm{J}$ is one bill unit: kWh is energy, kW is power. Domestic live-neutral supply is $220\\ \\mathrm{V}$; a short circuit draws large current and heat, while a fuse melts and cuts supply.",
+      "marks": 5,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Two tungsten bulbs rated $100\\ \\mathrm{W}$ and $60\\ \\mathrm{W}$ work on $220\\ \\mathrm{V}$ supply when connected in parallel. Calculate the current in the main conductor.",
+      "answer": "For a bulb on $220\\ \\mathrm{V}$, current follows from power $P = V \\times I$, so $I = P/V$. The $100\\ \\mathrm{W}$ bulb draws $I_1 = 100/220 = 0.45\\ \\mathrm{A}$, as in the chapter's worked pattern for a $220\\ \\mathrm{V}$ bulb. The $60\\ \\mathrm{W}$ bulb draws $I_2 = 60/220 = 0.27\\ \\mathrm{A}$. In parallel, currents in the branches add in the main conductor, so total current is $0.45 + 0.27 = 0.72\\ \\mathrm{A}$. Each bulb remains across the full $220\\ \\mathrm{V}$ because of the parallel connection, and the main conductor carries the sum of the two branch currents.",
+      "marks": 3,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "Heat energy is produced in a resistance at the rate of $100\\ \\mathrm{W}$ when $3\\ \\mathrm{A}$ current flows. Calculate the resistance using Joule's law of heating.",
+      "answer": "The rate of heat production is power, $P = 100\\ \\mathrm{W}$. By Joule's law applied per unit time, $P = I^2R$, where current $I = 3\\ \\mathrm{A}$ and resistance $R$ is in ohm. Rearranging gives $R = P/I^2 = 100/(3^2) = 100/9 \\approx 11.1\\ \\Omega$. This matches the textbook exercise answer of about $11\\ \\Omega$. The calculation assumes the electrical energy delivered to the resistance appears as heat at the stated rate, with resistance remaining the quantity to be found from the given current and heating rate.",
+      "marks": 2,
+      "tag": "Maharashtra Board"
+    },
+    {
+      "question": "How does fitting a split ring, as used in a motor, change a generator's output from alternating to direct current in the external circuit?",
+      "answer": "In an AC generator, the coil branches swap brushes every half rotation, so the external current reverses direction each half turn. When a split ring is fitted on the axle instead, the connection is arranged so that the upward-moving branch always remains in contact with the same brush. Consequently, current in the external circuit always flows in one direction, giving a DC generator. The split ring therefore does not create alternating current; in this chapter it is precisely the arrangement that converts the generator output to one-way direct current.",
+      "marks": 1,
+      "tag": "Maharashtra Board"
     }
   ],
   "c10-science-5-life-processes": [
