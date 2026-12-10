@@ -70,11 +70,11 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
             <div className="flex items-center gap-2.5 shrink-0">
               <BackButton />
               <Link href="/" className="shrink-0" aria-label="CrazyLearners Home">
-                <Logo size="md" subtitle="JEE · NEET · Class 9–12" />
+                <Logo size="md" subtitle="JEE · NEET · Class 9–12" hideTextOnSmall />
               </Link>
             </div>
 
-            <nav className="hidden xl:flex items-center gap-0.5" aria-label="Primary navigation">
+            <nav className="hidden 2xl:flex items-center gap-0.5" aria-label="Primary navigation">
               {PRIMARY_NAV.map(({ label, href, icon: Icon }) => {
                 const active = isActive(href);
                 if (href === '/premium') {
@@ -119,7 +119,7 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
 
               <Link
                 href="/doubts"
-                className="hidden sm:inline-flex btn btn-primary text-xs py-2 px-3.5"
+                className="hidden lg:inline-flex btn btn-primary text-xs py-2 px-3.5"
               >
                 <BrainCircuit className="w-3.5 h-3.5" />
                 Ask Doubt
@@ -128,7 +128,7 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
               <button
                 type="button"
                 onClick={() => setMobileOpen((o) => !o)}
-                className="xl:hidden h-9 px-2.5 rounded-lg border flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-transform"
+                className="2xl:hidden h-9 px-2.5 rounded-lg border flex items-center justify-center gap-1.5 cursor-pointer active:scale-95 transition-transform"
                 style={{
                   borderColor: 'var(--border-2)',
                   backgroundColor: 'var(--surface-card)',
@@ -146,7 +146,7 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
 
         {mobileOpen && (
           <div
-            className="xl:hidden border-t"
+            className="2xl:hidden border-t"
             style={{
               borderColor: 'var(--border-1)',
               backgroundColor: 'var(--surface-card)',

@@ -5,11 +5,14 @@ export function Logo({
   withText = true,
   size = 'sm',
   subtitle,
+  hideTextOnSmall = false,
 }: {
   className?: string;
   withText?: boolean;
   size?: 'sm' | 'md' | 'lg';
   subtitle?: string;
+  /** Mark-only below 420px (header use, where back+search+menu compete for width). */
+  hideTextOnSmall?: boolean;
 }) {
   const sizes = {
     sm: { container: 'w-8 h-8 rounded-lg', text: 'text-base' },
@@ -38,7 +41,7 @@ export function Logo({
         />
       </div>
       {withText && (
-        <div className="leading-none text-left">
+        <div className={`leading-none text-left ${hideTextOnSmall ? 'hidden min-[420px]:block' : ''}`}>
           <span
             className={`font-extrabold tracking-tight ${s.text} block`}
             style={{ color: 'var(--text-1)' }}

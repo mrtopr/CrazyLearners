@@ -162,8 +162,8 @@ export function SearchCommand() {
         aria-label="Search study resources"
       >
         <Search className="w-3.5 h-3.5" style={{ color: 'var(--text-3)' }} />
-        <span className="hidden sm:inline">Search books, PYQs, guides…</span>
-        <span className="sm:hidden">Search</span>
+        <span className="hidden lg:inline">Search books, PYQs, guides…</span>
+        <span className="lg:hidden">Search</span>
         <kbd
           className="hidden md:inline-block ml-1 px-1.5 py-0.5 rounded border text-[10px] font-mono-tabular"
           style={{

@@ -18,7 +18,7 @@ export function SiteFooter() {
             <p className="text-sm leading-relaxed max-w-sm" style={{ color: 'var(--text-3)' }}>
               Free, legally compliant NCERT textbooks, past year question papers, NTA-style CBT mock tests, and curated study roadmaps for Classes 9–12.
             </p>
-            <div className="flex items-center gap-2.5 pt-1">
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
               <a
                 href="https://t.me/xCrazyLearners"
                 target="_blank"
@@ -71,7 +71,7 @@ export function SiteFooter() {
               <li><Link href="/doubts" className="hover:underline">Doubt Solver</Link></li>
               <li>
                 <Link href="/premium" className="inline-flex items-center gap-1.5 font-semibold hover:underline" style={{ color: 'var(--amber)' }}>
-                  <Crown className="h-3.5 w-3.5" /> Premium — Launching Soon
+                  <Crown className="h-3.5 w-3.5 shrink-0" /> Premium — Soon
                 </Link>
               </li>
             </ul>
