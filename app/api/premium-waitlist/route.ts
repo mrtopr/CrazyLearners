@@ -18,7 +18,15 @@ export const dynamic = 'force-dynamic';
 type Sql = ReturnType<typeof neon>;
 
 function getSql(): Sql | null {
-  const url = process.env.DATABASE_URL?.trim();
+  // The Vercel↔Neon integration may expose the connection under any of
+  // these names depending on template/version — accept them all.
+  const url =
+    process.env.DATABASE_URL?.trim() ||
+    process.env.POSTGRES_URL?.trim() ||
+    process.env.POSTGRES_PRISMA_URL?.trim() ||
+    process.env.NEON_DATABASE_URL?.trim() ||
+    process.env.DATABASE_URL_UNPOOLED?.trim() ||
+    '';
   if (!url) return null;
   try {
     return neon(url);
