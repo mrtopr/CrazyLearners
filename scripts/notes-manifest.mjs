@@ -350,26 +350,26 @@ export const SUBJECT_BUNDLES = [
     classGrade: 10,
     subjectSlug: 'socialscience',
     chapters: [
-      // History — India and the Contemporary World II (kess1)
+      // History — India and the Contemporary World II (jess3)
       chEntry('class-10-socialscience', 10, 'socialscience', 1, 'Nationalism in India', 'jess3', 2, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 2, 'The Rise of Nationalism in Europe', 'jess3', 1, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 3, 'The Making of a Global World', 'jess3', 3, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 4, 'The Age of Industrialisation', 'jess3', 4, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 5, 'Work Life and Leisure', 'jess3', 5, 'Foundation', ['CBSE', 'Foundation']),
-      // Geography — Contemporary India II (kess2)
+      // Geography — Contemporary India II (jess1)
       chEntry('class-10-socialscience', 10, 'socialscience', 6, 'Resources and Development', 'jess1', 1, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 7, 'Forest and Wildlife Resources', 'jess1', 2, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 8, 'Water Resources', 'jess1', 3, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 9, 'Agriculture', 'jess1', 4, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 10, 'Industries', 'jess1', 5, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 11, 'Lifelines of National Economy', 'jess1', 6, 'Medium', ['CBSE', 'Foundation']),
-      // Civics — Democratic Politics II (kess3)
+      // Civics — Democratic Politics II (jess4)
       chEntry('class-10-socialscience', 10, 'socialscience', 12, 'Power Sharing', 'jess4', 1, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 13, 'Federalism', 'jess4', 2, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 14, 'Gender Religion and Caste', 'jess4', 3, 'Medium', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 15, 'Political Parties', 'jess4', 4, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 16, 'Outcomes of Democracy', 'jess4', 5, 'Medium', ['CBSE', 'Foundation']),
-      // Economics — Understanding Economic Development (kess4)
+      // Economics — Understanding Economic Development (jess2)
       chEntry('class-10-socialscience', 10, 'socialscience', 17, 'Sectors of the Indian Economy', 'jess2', 2, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 18, 'Money and Credit', 'jess2', 3, 'High', ['CBSE', 'Foundation']),
       chEntry('class-10-socialscience', 10, 'socialscience', 19, 'Globalisation and the Indian Economy', 'jess2', 4, 'High', ['CBSE', 'Foundation']),
