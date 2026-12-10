@@ -601,6 +601,69 @@
   }
 }
 
+/* ---- Physical flashcards: stacked deck + 3D flip ---- */
+.flashcard-scene {
+  perspective: 1600px;
+}
+.flashcard-inner {
+  transform-style: preserve-3d;
+  transition: transform 0.68s cubic-bezier(0.34, 1.18, 0.64, 1);
+  will-change: transform;
+}
+.flashcard-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.flashcard-paper {
+  background-color: var(--surface-card);
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--text-4) 20%, transparent) 1px, transparent 1.3px),
+    linear-gradient(160deg, color-mix(in srgb, var(--text-1) 4%, transparent), transparent 45%);
+  background-size: 22px 22px, 100% 100%;
+  border: 1px solid var(--border-2);
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.05),
+    0 4px 12px -4px rgba(24, 24, 27, 0.08),
+    0 24px 40px -18px rgba(24, 24, 27, 0.22);
+}
+.dark .flashcard-paper {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 4px 12px -4px rgba(0, 0, 0, 0.45),
+    0 24px 40px -18px rgba(0, 0, 0, 0.65);
+}
+.flashcard-back {
+  background-color: var(--brand);
+  background-image:
+    radial-gradient(color-mix(in srgb, var(--brand-contrast) 13%, transparent) 1px, transparent 1.3px);
+  background-size: 22px 22px;
+  color: var(--brand-contrast);
+  border: 1px solid var(--border-2);
+  box-shadow:
+    0 1px 2px rgba(24, 24, 27, 0.05),
+    0 4px 12px -4px rgba(24, 24, 27, 0.08),
+    0 24px 40px -18px rgba(24, 24, 27, 0.22);
+}
+.dark .flashcard-back {
+  box-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.4),
+    0 4px 12px -4px rgba(0, 0, 0, 0.45),
+    0 24px 40px -18px rgba(0, 0, 0, 0.65);
+}
+.flashcard-frame {
+  border: 1px solid color-mix(in srgb, currentColor 13%, transparent);
+  pointer-events: none;
+}
+@keyframes flashcard-enter {
+  from { opacity: 0; transform: translateY(16px) scale(0.975) rotate(-1deg); }
+  to { opacity: 1; transform: translateY(0) scale(1) rotate(0deg); }
+}
+.flashcard-enter {
+  animation: flashcard-enter 0.45s var(--ease-out) backwards;
+}
+
 /* ---- Print: formula handout sheet ---- */
 @media print {
   header,

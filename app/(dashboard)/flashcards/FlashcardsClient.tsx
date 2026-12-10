@@ -2,9 +2,12 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { Check, Layers, Trophy, X } from 'lucide-react';
-import { MathText } from '@/app/components/MathText';
-import type { Flashcard } from '@/app/components/FlashcardDeck';
+import { Check, Trophy, X } from 'lucide-react';
+import {
+  PhysicalFlashcard,
+  type Flashcard,
+  type FlashcardExitDir,
+} from '@/app/components/FlashcardDeck';
 import { useAuth } from '@/lib/auth-context';
 import {
   compareSrsEntries,
@@ -53,14 +56,6 @@ function saveStore(store: Record<string, SrsState>) {
   }
 }
 
-const TAG_STYLES: Record<string, string> = {
-  Formula: 'badge-cobalt',
-  'Rapid recall': 'badge-sage',
-  'NCERT trap': 'badge-amber',
-  'Memory hook': 'badge-neutral',
-  'Exam favourite': 'badge-terracotta',
-};
-
 /**
  * Spaced-repetition deck for one chapter (Leitner boxes):
  * new → due today; "I knew it" promotes (1d → 3d → 7d → mastered),
@@ -77,6 +72,7 @@ export function FlashcardsClient({
 }) {
   const [store, setStore] = useState<Record<string, SrsState>>({});
   const [flipped, setFlipped] = useState(false);
+  const [exitDir, setExitDir] = useState<FlashcardExitDir>(null);
   const [sessionDone, setSessionDone] = useState(0);
   const [sessionKnown, setSessionKnown] = useState(0);
 
@@ -285,6 +281,39 @@ export function FlashcardsClient({
     }
   };
 
+  /** Slide the card out in the graded direction, then apply the SRS mark. */
+  const handleMark = (known: boolean) => {
+    if (exitDir || !current) return;
+    setExitDir(known ? 'know' : 'learn');
+    window.setTimeout(() => {
+      mark(known);
+      setExitDir(null);
+    }, 300);
+  };
+
+  // Keys: Space flip · ← still learning · → knew it (once revealed).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+      const t = e.target as HTMLElement | null;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+      if (e.key === ' ') {
+        // A focused button already flips on Space natively — avoid a double flip.
+        if (document.activeElement?.closest('button')) return;
+        e.preventDefault();
+        if (!exitDir && current) setFlipped((f) => !f);
+      } else if (e.key === 'ArrowRight' && flipped) {
+        handleMark(true);
+      } else if (e.key === 'ArrowLeft' && flipped) {
+        handleMark(false);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+    // handleMark closes over the current card — re-subscribe per card.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [flipped, exitDir, current?.key]);
+
   if (cards.length === 0) {
     return (
       <div className="surface-card p-8 text-center text-sm" style={{ color: 'var(--text-3)' }}>
@@ -296,12 +325,34 @@ export function FlashcardsClient({
   if (!current) {
     return (
       <div className="surface-card p-8 text-center space-y-4">
-        <span
-          className="mx-auto flex h-14 w-14 items-center justify-center rounded-full"
-          style={{ backgroundColor: 'var(--brand-soft)', color: 'var(--brand)' }}
-        >
-          <Trophy className="w-7 h-7" />
-        </span>
+        <div aria-hidden className="relative mx-auto h-16 w-32">
+          <div
+            className="absolute inset-x-2 top-2 h-12 rounded-xl border"
+            style={{
+              backgroundColor: 'var(--surface-inset)',
+              borderColor: 'var(--border-1)',
+              transform: 'translateY(6px) rotate(3deg)',
+            }}
+          />
+          <div
+            className="absolute inset-x-1 top-1 h-12 rounded-xl border"
+            style={{
+              backgroundColor: 'var(--surface-card)',
+              borderColor: 'var(--border-1)',
+              transform: 'translateY(3px) rotate(-3deg)',
+            }}
+          />
+          <span
+            className="absolute inset-x-0 top-0 flex h-12 items-center justify-center rounded-xl border"
+            style={{
+              backgroundColor: 'var(--brand-soft)',
+              color: 'var(--brand)',
+              borderColor: 'var(--border-1)',
+            }}
+          >
+            <Trophy className="h-6 w-6" />
+          </span>
+        </div>
         <div>
           <p className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>
             All caught up for today
@@ -333,67 +384,73 @@ export function FlashcardsClient({
         <span className="text-xs font-mono-tabular font-semibold shrink-0" style={{ color: 'var(--text-3)' }}>
           {queue.length} due today · {masteredCount}/{cards.length} mastered
         </span>
-        <div className="h-2 flex-1 min-w-24 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
-          <div className="h-full rounded-full transition-all" style={{ width: `${progressPct}%`, backgroundColor: 'var(--brand)' }} />
+        <div className="h-2.5 flex-1 min-w-24 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
+          <div className="h-full rounded-full transition-[width] duration-500 ease-out" style={{ width: `${progressPct}%`, backgroundColor: 'var(--brand)' }} />
         </div>
         <span className="badge badge-neutral shrink-0">Box {box} of 5</span>
       </div>
 
-      <button
-        type="button"
-        onClick={() => setFlipped((f) => !f)}
-        aria-label={flipped ? 'Show question' : 'Reveal answer'}
-        className="block w-full text-left cursor-pointer"
-        style={{ perspective: '1200px' }}
-      >
-        <div
-          className="relative min-h-56 transition-transform duration-500"
-          style={{ transformStyle: 'preserve-3d', transform: flipped ? 'rotateY(180deg)' : 'rotateY(0deg)' }}
-        >
-          <div
-            className="surface-card absolute inset-0 flex flex-col items-center justify-center gap-4 p-8 text-center"
-            style={{ backfaceVisibility: 'hidden' }}
-          >
-            <span className={`badge ${TAG_STYLES[current.tag] ?? 'badge-neutral'}`}>{current.tag}</span>
-            <p className="text-xl sm:text-2xl font-bold leading-snug" style={{ color: 'var(--text-1)' }}>
-              <MathText text={current.front} />
-            </p>
-            <span className="text-xs font-semibold inline-flex items-center gap-1.5" style={{ color: 'var(--text-4)' }}>
-              <Layers className="w-3.5 h-3.5" /> Think, then tap to flip — {chapterTitle}
-            </span>
-          </div>
-          <div
-            className="surface-card absolute inset-0 flex flex-col items-center justify-center gap-3 p-8 text-center"
-            style={{ backfaceVisibility: 'hidden', transform: 'rotateY(180deg)', backgroundColor: 'var(--surface-inset)' }}
-          >
-            <span className={`badge ${TAG_STYLES[current.tag] ?? 'badge-neutral'}`}>{current.tag} · answer</span>
-            <div className="text-base sm:text-lg leading-relaxed" style={{ color: 'var(--text-1)' }}>
-              <MathText text={current.back} />
-            </div>
-          </div>
-        </div>
-      </button>
+      {/* Physical card — remounts per card so the enter animation replays */}
+      <PhysicalFlashcard
+        key={current.key}
+        card={current}
+        flipped={flipped}
+        onFlip={() => {
+          if (!exitDir) setFlipped((f) => !f);
+        }}
+        counterLabel={`Box ${box} of 5`}
+        watermark={String(box)}
+        footerLabel={chapterTitle}
+        exitDir={exitDir}
+        stackCount={queue.length - 1}
+      />
 
-      <div className="flex gap-2.5">
-        <button
-          type="button"
-          onClick={() => mark(false)}
-          className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl border px-4 py-3 text-sm font-bold cursor-pointer transition-opacity hover:opacity-85"
-          style={{ borderColor: 'var(--danger)', color: 'var(--danger)', backgroundColor: 'var(--danger-soft)' }}
-        >
-          <X className="w-4 h-4" /> Still learning → tomorrow
-        </button>
-        <button
-          type="button"
-          onClick={() => mark(true)}
-          className="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl border px-4 py-3 text-sm font-bold cursor-pointer transition-opacity hover:opacity-85"
-          style={{ borderColor: 'var(--sage)', color: 'var(--sage)', backgroundColor: 'var(--sage-soft)' }}
-        >
-          <Check className="w-4 h-4" /> I knew it → next level
-        </button>
+      {/* Self-mark — unlocks once the answer has been revealed */}
+      <div
+        className="transition-all duration-300"
+        style={{
+          opacity: flipped ? 1 : 0.55,
+          transform: flipped ? 'translateY(0)' : 'translateY(4px)',
+        }}
+      >
+        <div className="mx-auto flex max-w-[680px] gap-2.5">
+          <button
+            type="button"
+            disabled={!flipped || exitDir !== null}
+            onClick={() => handleMark(false)}
+            title={flipped ? 'Still learning (←)' : 'Reveal the answer first'}
+            className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-4 py-3.5 text-sm font-bold shadow-sm transition enabled:hover:-translate-y-0.5 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
+            style={{ borderColor: 'var(--danger)', color: 'var(--danger)', backgroundColor: 'var(--danger-soft)' }}
+          >
+            <X className="h-4 w-4" /> Still learning
+            <span className="text-[11px] font-medium opacity-70">→ tomorrow</span>
+            <kbd className="ml-1 hidden rounded border px-1 text-[10px] font-semibold opacity-70 sm:inline-block" style={{ borderColor: 'currentColor' }}>
+              ←
+            </kbd>
+          </button>
+          <button
+            type="button"
+            disabled={!flipped || exitDir !== null}
+            onClick={() => handleMark(true)}
+            title={flipped ? 'I knew it (→)' : 'Reveal the answer first'}
+            className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-4 py-3.5 text-sm font-bold shadow-sm transition enabled:hover:-translate-y-0.5 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
+            style={{ borderColor: 'var(--sage)', color: 'var(--sage)', backgroundColor: 'var(--sage-soft)' }}
+          >
+            <Check className="h-4 w-4" /> I knew it
+            <span className="text-[11px] font-medium opacity-70">
+              → {box >= 5 ? 'mastered' : `+${INTERVAL_DAYS[Math.min(5, box + 1)]}d`}
+            </span>
+            <kbd className="ml-1 hidden rounded border px-1 text-[10px] font-semibold opacity-70 sm:inline-block" style={{ borderColor: 'currentColor' }}>
+              →
+            </kbd>
+          </button>
+        </div>
       </div>
       <p className="text-center text-[11px]" style={{ color: 'var(--text-4)' }}>
-        Leitner boxes: known cards return after 1 → 3 → 7 days, then count as mastered. Progress is saved on this device.
+        {flipped
+          ? 'Leitner boxes: known cards return after 1 → 3 → 7 days, then count as mastered.'
+          : 'Think of the answer, tap the card to reveal it, then grade yourself.'}
+        <span className="hidden sm:inline"> Space flips · ← / → grade</span>
       </p>
     </div>
   );

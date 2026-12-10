@@ -15,10 +15,29 @@ import {
   AlertTriangle,
   MonitorCheck,
   ListChecks,
+  Sparkles,
+  History,
+  Trash2,
+  Play,
+  FileText,
+  BarChart3,
+  ChevronDown,
 } from 'lucide-react';
 import pyqsRaw from '@/db/pyqs.json';
 import { PYQ_PAPERS, JEEHUB_SHIFT_PAPERS } from '@/lib/catalog';
 import { useStudyStore } from '@/lib/study-store';
+import {
+  buildCBTAnalysis,
+  clearCBTPrepHistory,
+  formatDuration,
+  loadCandidateName,
+  loadCBTPrepHistory,
+  patchCBTAttempt,
+  saveCandidateName,
+  saveCBTAttempt,
+  type CBTAnalysis,
+  type CBTAttemptRecord,
+} from '@/lib/cbt-analysis';
 import { ThemeToggle } from '../components/ThemeToggle';
 import { MathText } from '../components/MathText';
 import { CBTSimulatorSkeleton } from '../components/Loaders';
@@ -152,6 +171,35 @@ function CBTInner() {
   const [hesitationCount, setHesitationCount] = useState(0);
   const lastSwitchRef = useRef<number>(Date.now());
 
+  // ── NTA-style flow: setup (details + selection) → guidelines → testing → report ──
+  type CBTPhase = 'setup' | 'instructions' | 'testing' | 'submitted';
+  const [phase, setPhase] = useState<CBTPhase>('setup');
+  const [testKind, setTestKind] = useState<'full' | 'sprint'>(
+    sqpSlug && matchedShift ? 'full' : 'sprint',
+  );
+  const [candidateName, setCandidateName] = useState('');
+  const [sprintDurationMin, setSprintDurationMin] = useState(30);
+  const [declared, setDeclared] = useState(false);
+  const [showSubmitConfirm, setShowSubmitConfirm] = useState(false);
+  const [lastAnalysis, setLastAnalysis] = useState<CBTAnalysis | null>(null);
+  const [aiText, setAiText] = useState<string | null>(null);
+  const [aiModel, setAiModel] = useState<string | null>(null);
+  const [aiLoading, setAiLoading] = useState(false);
+  const [history, setHistory] = useState<CBTAttemptRecord[]>([]);
+  const [historyOpenId, setHistoryOpenId] = useState<string | null>(null);
+  const [paperExamFilter, setPaperExamFilter] = useState('All');
+  const [paperSearch, setPaperSearch] = useState('');
+  // Per-question dwell time + visits (feed the deep analysis).
+  const segmentStartRef = useRef<number>(Date.now());
+  const qSecondsRef = useRef<Record<number, number>>({});
+  const qVisitsRef = useRef<Record<number, number>>({ 0: 1 });
+  const submittedRef = useRef(false);
+
+  useEffect(() => {
+    setCandidateName(loadCandidateName());
+    setHistory(loadCBTPrepHistory());
+  }, []);
+
   const { recordCBTAttempt, togglePaperAttempted, attemptedPapers } = useStudyStore();
 
   useEffect(() => {
@@ -173,6 +221,14 @@ function CBTInner() {
         setIsSubmitted(false);
         setIsPaused(false);
         setHesitationCount(0);
+        qSecondsRef.current = {};
+        qVisitsRef.current = { 0: 1 };
+        segmentStartRef.current = Date.now();
+        submittedRef.current = false;
+        setLastAnalysis(null);
+        setAiText(null);
+        setAiModel(null);
+        setAiLoading(false);
       })
       .catch(() => {
         if (active) setSqpQuestions(null);
@@ -195,6 +251,11 @@ function CBTInner() {
 
   const activeQuestion = questions[currentIdx] || questions[0];
 
+  const totalDurationSec =
+    testKind === 'full' && matchedShift
+      ? matchedShift.durationMin * 60
+      : sprintDurationMin * 60;
+
   const handleModeSwitch = (nextMode: PresetMode) => {
     if (sqpSlug) {
       router.push('/cbt');
@@ -203,15 +264,23 @@ function CBTInner() {
     setMode(nextMode);
     setCurrentIdx(0);
     setQState({ 0: { visited: true, marked: false } });
-    setTimeLeft(1800);
+    setTimeLeft(sprintDurationMin * 60);
     setIsSubmitted(false);
     setIsPaused(false);
     setHesitationCount(0);
+    qSecondsRef.current = {};
+    qVisitsRef.current = { 0: 1 };
+    segmentStartRef.current = Date.now();
+    submittedRef.current = false;
+    setLastAnalysis(null);
+    setAiText(null);
+    setAiModel(null);
+    setAiLoading(false);
     lastSwitchRef.current = Date.now();
   };
 
   useEffect(() => {
-    if (isPaused || isSubmitted || loadingSqp) return;
+    if (phase !== 'testing' || isPaused || isSubmitted || loadingSqp) return;
     const id = setInterval(() => {
       setTimeLeft((prev) => {
         if (prev <= 1) {
@@ -222,17 +291,23 @@ function CBTInner() {
       });
     }, 1000);
     return () => clearInterval(id);
-  }, [isPaused, isSubmitted, loadingSqp]);
+  }, [phase, isPaused, isSubmitted, loadingSqp]);
 
   useEffect(() => {
-    if (timeLeft === 0 && !isSubmitted && !loadingSqp) {
+    if (timeLeft === 0 && phase === 'testing' && !isSubmitted && !loadingSqp) {
       submitExam();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [timeLeft]);
+  }, [timeLeft, phase]);
 
   const goToQuestion = (nextIdx: number) => {
     if (nextIdx < 0 || nextIdx >= questions.length) return;
+    // Accumulate dwell time on the question we are leaving.
+    const now = Date.now();
+    qSecondsRef.current[currentIdx] =
+      (qSecondsRef.current[currentIdx] || 0) + (now - segmentStartRef.current) / 1000;
+    segmentStartRef.current = now;
+    qVisitsRef.current[nextIdx] = (qVisitsRef.current[nextIdx] || 0) + 1;
     lastSwitchRef.current = Date.now();
     setCurrentIdx(nextIdx);
     setQState((prev) => ({
@@ -303,43 +378,137 @@ function CBTInner() {
   };
 
   const submitExam = () => {
-    if (isSubmitted) return;
-    setIsSubmitted(true);
+    if (submittedRef.current || isSubmitted) return;
+    submittedRef.current = true;
 
-    let correct = 0;
-    let wrong = 0;
-    let unanswered = 0;
-    questions.forEach((q, idx) => {
-      const sel = qState[idx]?.selectedValue;
-      if (!sel || !sel.trim()) unanswered++;
-      else if (checkCorrect(q, sel)) correct++;
-      else wrong++;
+    // Close the dwell segment for the question on screen.
+    const now = Date.now();
+    qSecondsRef.current[currentIdx] =
+      (qSecondsRef.current[currentIdx] || 0) + (now - segmentStartRef.current) / 1000;
+    segmentStartRef.current = now;
+
+    const built = buildCBTAnalysis({
+      questions,
+      selected: (i) => qState[i]?.selectedValue,
+      isCorrect: (i) => checkCorrect(questions[i], qState[i]?.selectedValue),
+      marked: (i) => !!qState[i]?.marked,
+      visited: (i) => !!qState[i]?.visited,
+      timeSecByQ: qSecondsRef.current,
+      visitsByQ: qVisitsRef.current,
+      hesitationCount,
+      durationSec: totalDurationSec,
+      usedSec: totalDurationSec - timeLeft,
     });
+    const a = built.analysis;
+    setLastAnalysis(a);
 
-    const totalSec = matchedShift ? matchedShift.durationMin * 60 : 1800;
-    const score = correct * 4 - wrong;
-    const maxScore = questions.length * 4;
-    const attempted = correct + wrong;
-    const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-    const elapsed = Math.max(1, totalSec - timeLeft);
-    const avgSecondsPerQ = Math.round(elapsed / Math.max(1, attempted || 1));
+    const paperTitle =
+      matchedShift?.title || matchedPaper?.title || `CrazyLearners ${mode} Practice Sprint`;
+    const examType = matchedShift?.exam || matchedPaper?.type || mode;
 
     recordCBTAttempt({
-      paperTitle: matchedShift?.title || matchedPaper?.title || `CrazyLearners ${mode} Practice Sprint`,
-      examType: matchedShift?.exam || matchedPaper?.type || mode,
-      score,
-      maxScore,
-      accuracy,
-      correct,
-      wrong,
-      unanswered,
-      avgSecondsPerQ,
+      paperTitle,
+      examType,
+      score: a.score,
+      maxScore: a.maxScore,
+      accuracy: a.accuracy,
+      correct: a.correct,
+      wrong: a.wrong,
+      unanswered: a.unanswered,
+      avgSecondsPerQ: a.avgPaceSec,
       hesitationCount,
     });
 
     if (matchedPaper && !attemptedPapers.includes(matchedPaper.id)) {
       togglePaperAttempted(matchedPaper.id);
     }
+
+    // Persist to local test history (this device only).
+    const recordId = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+    const record: CBTAttemptRecord = {
+      id: recordId,
+      dateISO: new Date().toISOString(),
+      candidateName: candidateName.trim(),
+      paperTitle,
+      examType,
+      kindLabel: testKind === 'full' ? 'Full Official Paper' : 'Quick Sprint',
+      sqpSlug: matchedShift?.slug || null,
+      sprintMode: testKind === 'sprint' ? mode : null,
+      score: a.score,
+      maxScore: a.maxScore,
+      scorePct: a.scorePct,
+      correct: a.correct,
+      wrong: a.wrong,
+      unanswered: a.unanswered,
+      accuracy: a.accuracy,
+      durationSec: a.durationSec,
+      usedSec: a.usedSec,
+      avgPaceSec: a.avgPaceSec,
+      hesitationCount: a.hesitationCount,
+      revisitCount: a.revisitCount,
+      markedUnanswered: a.markedUnanswered,
+      unvisitedCount: a.unvisitedCount,
+      band: a.band,
+      subjectStats: a.subjectStats,
+      outcomes: built.outcomes,
+      aiText: null,
+      aiSource: null,
+    };
+    setHistory(saveCBTAttempt(record));
+
+    setIsSubmitted(true);
+    setPhase('submitted');
+
+    // Optional AI narrative over the same numbers (fail-soft: the instant
+    // local analysis above is shown immediately and stays on failure).
+    setAiLoading(true);
+    const ctrl = new AbortController();
+    const abortTimer = setTimeout(() => ctrl.abort(), 35000);
+    fetch('/api/cbt-analysis', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        stats: {
+          paperTitle: record.paperTitle,
+          examType: record.examType,
+          score: a.score,
+          maxScore: a.maxScore,
+          scorePct: a.scorePct,
+          accuracy: a.accuracy,
+          correct: a.correct,
+          wrong: a.wrong,
+          unanswered: a.unanswered,
+          attempted: a.attempted,
+          avgPaceSec: a.avgPaceSec,
+          targetPaceSec: a.targetPaceSec,
+          usedSec: a.usedSec,
+          durationSec: a.durationSec,
+          hesitationCount: a.hesitationCount,
+          revisitCount: a.revisitCount,
+          markedUnanswered: a.markedUnanswered,
+          unvisitedCount: a.unvisitedCount,
+          subjectStats: a.subjectStats,
+          weakChapters: a.weakChapters,
+          slowest: a.slowest,
+        },
+      }),
+      signal: ctrl.signal,
+    })
+      .then((r) => r.json())
+      .then((data: { configured?: boolean; answer?: string | null; model?: string }) => {
+        if (data?.configured && data.answer) {
+          setAiText(data.answer);
+          setAiModel(data.model || null);
+          setHistory(patchCBTAttempt(recordId, { aiText: data.answer, aiSource: 'ai' }));
+        }
+      })
+      .catch(() => {
+        // Instant analysis remains — nothing breaks.
+      })
+      .finally(() => {
+        clearTimeout(abortTimer);
+        setAiLoading(false);
+      });
   };
 
   const formatTimer = (sec: number) => {
@@ -365,27 +534,654 @@ function CBTInner() {
     return { answered, marked, notAnswered, notVisited };
   }, [questions, qState]);
 
-  if (loadingSqp) {
+  // ── Flow helpers ──
+  const resetSession = (totalSec: number) => {
+    setCurrentIdx(0);
+    setQState({ 0: { visited: true, marked: false } });
+    setTimeLeft(totalSec);
+    setIsSubmitted(false);
+    submittedRef.current = false;
+    setIsPaused(false);
+    setHesitationCount(0);
+    setShowSubmitConfirm(false);
+    setLastAnalysis(null);
+    setAiText(null);
+    setAiModel(null);
+    setAiLoading(false);
+    qSecondsRef.current = {};
+    qVisitsRef.current = { 0: 1 };
+    segmentStartRef.current = Date.now();
+    lastSwitchRef.current = Date.now();
+  };
+
+  const startTest = () => {
+    saveCandidateName(candidateName);
+    resetSession(totalDurationSec);
+    setPhase('testing');
+  };
+
+  const exitToSetup = () => {
+    const attemptedCount = questions.filter((_, i) => qState[i]?.selectedValue).length;
+    if (
+      phase === 'testing' &&
+      attemptedCount > 0 &&
+      !window.confirm('Exit this test? Your progress in this attempt will be lost and no result will be recorded.')
+    ) {
+      return;
+    }
+    setShowSubmitConfirm(false);
+    setIsPaused(false);
+    setPhase('setup');
+  };
+
+  const countForMode = (m: PresetMode) =>
+    m === 'ALL'
+      ? CURATED_QUESTIONS.length
+      : m === 'JEE'
+        ? CURATED_QUESTIONS.filter((q) => q.subject !== 'Biology').length
+        : m === 'NEET'
+          ? CURATED_QUESTIONS.filter((q) => q.subject !== 'Maths').length
+          : CURATED_QUESTIONS.filter((q) => q.subject === m).length;
+
+  const paperExams = ['All', ...Array.from(new Set(JEEHUB_SHIFT_PAPERS.map((p) => p.exam)))];
+  const filteredPapers = JEEHUB_SHIFT_PAPERS.filter((p) => {
+    if (paperExamFilter !== 'All' && p.exam !== paperExamFilter) return false;
+    const q = paperSearch.trim().toLowerCase();
+    return !q || p.title.toLowerCase().includes(q);
+  });
+
+  const setupQuestionsCount =
+    testKind === 'full' ? (sqpQuestions?.length ?? null) : questions.length;
+  const canViewGuidelines =
+    testKind === 'sprint'
+      ? questions.length > 0
+      : !!matchedShift && !loadingSqp && (sqpQuestions?.length || 0) > 0;
+  const setupTestTitle =
+    testKind === 'full'
+      ? matchedShift?.title || 'Select a full official paper'
+      : matchedPaper?.title || `CrazyLearners ${mode} Practice Sprint`;
+
+  if (loadingSqp && phase !== 'setup') {
     return <CBTSimulatorSkeleton title={`Loading ${matchedShift?.title || 'exam paper'}…`} />;
   }
 
-  if (isSubmitted) {
-    let correct = 0;
-    let wrong = 0;
-    let unanswered = 0;
-    questions.forEach((q, idx) => {
-      const sel = qState[idx]?.selectedValue;
-      if (!sel || !sel.trim()) unanswered++;
-      else if (checkCorrect(q, sel)) correct++;
-      else wrong++;
-    });
-    const score = correct * 4 - wrong;
-    const maxScore = questions.length * 4;
-    const attempted = correct + wrong;
-    const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
-    const totalSec = matchedShift ? matchedShift.durationMin * 60 : 1800;
-    const elapsed = Math.max(1, totalSec - timeLeft);
-    const avgPace = Math.round(elapsed / Math.max(1, attempted || 1));
+  // ── Stage 1: candidate details + test selection ──
+  if (phase === 'setup') {
+    const bestScorePct = history.length ? Math.max(...history.map((h) => h.scorePct)) : null;
+    const avgAccuracy = history.length
+      ? Math.round(history.reduce((s, h) => s + h.accuracy, 0) / history.length)
+      : null;
+    return (
+      <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
+        <div className="page-container space-y-6">
+          <div className="pb-5 border-b" style={{ borderColor: 'var(--border-1)' }}>
+            <h1 className="font-display text-3xl sm:text-4xl" style={{ color: 'var(--text-1)' }}>
+              NTA CBT Mock Test Simulator
+            </h1>
+            <p className="mt-1.5 max-w-2xl text-sm leading-relaxed" style={{ color: 'var(--text-3)' }}>
+              Choose a test, read the guidelines like the real NTA window, then attempt it in the
+              CBT interface. On submit you get a deep analysis — and every attempt is saved in
+              your local test history below.
+            </p>
+          </div>
+
+          <div className="grid items-start gap-6 lg:grid-cols-5">
+            {/* Selection */}
+            <section className="surface-card space-y-5 p-5 sm:p-6 lg:col-span-3">
+              <h2 className="flex items-center gap-2 text-base font-bold" style={{ color: 'var(--text-1)' }}>
+                <MonitorCheck className="h-5 w-5" style={{ color: 'var(--brand)' }} /> Choose your test
+              </h2>
+
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2" role="radiogroup" aria-label="Test type">
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={testKind === 'full'}
+                  onClick={() => setTestKind('full')}
+                  className="cursor-pointer rounded-2xl border p-4 text-left transition"
+                  style={{
+                    borderColor: testKind === 'full' ? 'var(--brand)' : 'var(--border-1)',
+                    backgroundColor: testKind === 'full' ? 'var(--brand-soft)' : 'var(--surface-inset)',
+                  }}
+                >
+                  <span className="block text-sm font-bold" style={{ color: 'var(--text-1)' }}>Full Official Paper</span>
+                  <span className="mt-1 block text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                    {JEEHUB_SHIFT_PAPERS.length} official shift sets with real duration and marking.
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={testKind === 'sprint'}
+                  onClick={() => {
+                    setTestKind('sprint');
+                    if (sqpSlug) handleModeSwitch(mode);
+                  }}
+                  className="cursor-pointer rounded-2xl border p-4 text-left transition"
+                  style={{
+                    borderColor: testKind === 'sprint' ? 'var(--brand)' : 'var(--border-1)',
+                    backgroundColor: testKind === 'sprint' ? 'var(--brand-soft)' : 'var(--surface-inset)',
+                  }}
+                >
+                  <span className="block text-sm font-bold" style={{ color: 'var(--text-1)' }}>Quick Sprint by Subject</span>
+                  <span className="mt-1 block text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                    Curated practice bank ({CURATED_QUESTIONS.length} questions) filtered by subject.
+                  </span>
+                </button>
+              </div>
+
+              {testKind === 'full' ? (
+                <div className="space-y-3">
+                  <div className="hide-scrollbar flex items-center gap-1.5 overflow-x-auto">
+                    {paperExams.map((ex) => {
+                      const active = paperExamFilter === ex;
+                      return (
+                        <button
+                          key={ex}
+                          type="button"
+                          onClick={() => setPaperExamFilter(ex)}
+                          className="shrink-0 cursor-pointer rounded-md border px-3 py-1 text-xs font-semibold whitespace-nowrap transition-colors"
+                          style={{
+                            backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
+                            color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
+                            borderColor: active ? 'var(--brand)' : 'var(--border-1)',
+                          }}
+                        >
+                          {ex}
+                        </button>
+                      );
+                    })}
+                  </div>
+                  <input
+                    type="search"
+                    value={paperSearch}
+                    onChange={(e) => setPaperSearch(e.target.value)}
+                    placeholder="Search papers — e.g. 2024, February, Advanced…"
+                    className="input-base text-sm"
+                    aria-label="Search official papers"
+                  />
+                  <div className="max-h-80 space-y-2 overflow-y-auto pr-1">
+                    {filteredPapers.length === 0 && (
+                      <p className="py-6 text-center text-sm" style={{ color: 'var(--text-3)' }}>
+                        No papers match this filter.
+                      </p>
+                    )}
+                    {filteredPapers.map((p) => {
+                      const active = p.slug === sqpSlug;
+                      return (
+                        <button
+                          key={p.slug}
+                          type="button"
+                          onClick={() => {
+                            setTestKind('full');
+                            setDeclared(false);
+                            router.push(`/cbt?sqp=${p.slug}`);
+                          }}
+                          className="w-full cursor-pointer rounded-xl border px-4 py-3 text-left transition"
+                          style={{
+                            borderColor: active ? 'var(--brand)' : 'var(--border-1)',
+                            backgroundColor: active ? 'var(--brand-soft)' : 'var(--surface-inset)',
+                          }}
+                        >
+                          <span className="flex items-start justify-between gap-2">
+                            <span className="text-sm font-semibold" style={{ color: 'var(--text-1)' }}>{p.title}</span>
+                            {active && <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0" style={{ color: 'var(--sage)' }} />}
+                          </span>
+                          <span className="mt-0.5 block text-[11px]" style={{ color: 'var(--text-3)' }}>
+                            {p.exam} · {p.shiftLabel} · {p.durationMin} min
+                          </span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                  <p className="text-[11px] leading-relaxed" style={{ color: 'var(--text-4)' }}>
+                    Hosted sets contain only questions with official answer keys (MCQ + numerical);
+                    unscorable types are excluded and labelled on the paper.
+                  </p>
+                </div>
+              ) : (
+                <div className="space-y-3">
+                  <p className="text-xs font-bold tracking-wide uppercase" style={{ color: 'var(--text-3)' }}>
+                    Sprint subject
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    {(['ALL', 'JEE', 'NEET', 'Physics', 'Chemistry', 'Maths', 'Biology'] as PresetMode[]).map((m) => {
+                      const active = mode === m;
+                      return (
+                        <button
+                          key={m}
+                          type="button"
+                          onClick={() => {
+                            setTestKind('sprint');
+                            handleModeSwitch(m);
+                          }}
+                          className="cursor-pointer rounded-md border px-3 py-1.5 text-xs font-semibold whitespace-nowrap transition-colors"
+                          style={{
+                            backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
+                            color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
+                            borderColor: active ? 'var(--brand)' : 'var(--border-1)',
+                          }}
+                        >
+                          {m} · {countForMode(m)} Qs
+                        </button>
+                      );
+                    })}
+                  </div>
+                  <p className="text-[11px] leading-relaxed" style={{ color: 'var(--text-4)' }}>
+                    Sprint questions come from the curated practice bank. For year-wise official
+                    shift papers, switch to “Full Official Paper” above.
+                  </p>
+                </div>
+              )}
+            </section>
+
+            {/* Candidate + test details */}
+            <aside className="surface-card space-y-4 p-5 sm:p-6 lg:col-span-2 lg:sticky lg:top-6">
+              <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Candidate &amp; test details</h2>
+              <div>
+                <label htmlFor="cbt-candidate" className="mb-1.5 block text-xs font-bold" style={{ color: 'var(--text-2)' }}>
+                  Your name <span className="font-normal" style={{ color: 'var(--text-4)' }}>(shown on your report card)</span>
+                </label>
+                <input
+                  id="cbt-candidate"
+                  type="text"
+                  value={candidateName}
+                  onChange={(e) => setCandidateName(e.target.value)}
+                  placeholder="e.g. Aarav Sharma"
+                  className="input-base text-sm"
+                  autoComplete="name"
+                />
+              </div>
+              <dl className="space-y-2.5 text-sm">
+                <div className="flex items-baseline justify-between gap-3 border-b pb-2" style={{ borderColor: 'var(--border-1)' }}>
+                  <dt style={{ color: 'var(--text-3)' }}>Test</dt>
+                  <dd className="max-w-[62%] text-right font-semibold" style={{ color: 'var(--text-1)' }}>{setupTestTitle}</dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-3 border-b pb-2" style={{ borderColor: 'var(--border-1)' }}>
+                  <dt style={{ color: 'var(--text-3)' }}>Format</dt>
+                  <dd>
+                    <span className="badge badge-neutral">{testKind === 'full' ? 'Full Official Paper' : 'Quick Sprint'}</span>
+                  </dd>
+                </div>
+                <div className="flex items-center justify-between gap-3 border-b pb-2" style={{ borderColor: 'var(--border-1)' }}>
+                  <dt style={{ color: 'var(--text-3)' }}>Duration</dt>
+                  <dd className="font-semibold" style={{ color: 'var(--text-1)' }}>
+                    {testKind === 'full' ? (
+                      matchedShift ? `${matchedShift.durationMin} minutes` : 'Select a paper'
+                    ) : (
+                      <select
+                        aria-label="Sprint duration"
+                        value={sprintDurationMin}
+                        onChange={(e) => {
+                          const mins = Number(e.target.value);
+                          setSprintDurationMin(mins);
+                          setTimeLeft(mins * 60);
+                        }}
+                        className="input-base w-auto py-1 text-sm font-semibold"
+                      >
+                        {[15, 20, 30, 45, 60].map((mins) => (
+                          <option key={mins} value={mins}>{mins} minutes</option>
+                        ))}
+                      </select>
+                    )}
+                  </dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-3 border-b pb-2" style={{ borderColor: 'var(--border-1)' }}>
+                  <dt style={{ color: 'var(--text-3)' }}>Questions</dt>
+                  <dd className="font-mono-tabular font-semibold" style={{ color: 'var(--text-1)' }}>
+                    {loadingSqp ? 'Loading…' : setupQuestionsCount ?? '—'}
+                  </dd>
+                </div>
+                <div className="flex items-baseline justify-between gap-3">
+                  <dt style={{ color: 'var(--text-3)' }}>Marking</dt>
+                  <dd className="font-mono-tabular text-xs font-semibold" style={{ color: 'var(--text-1)' }}>
+                    +4 correct · −1 wrong · 0 skipped
+                  </dd>
+                </div>
+              </dl>
+              <button
+                type="button"
+                disabled={!canViewGuidelines}
+                onClick={() => {
+                  saveCandidateName(candidateName);
+                  setDeclared(false);
+                  setPhase('instructions');
+                }}
+                className="btn btn-primary w-full py-3 text-sm disabled:opacity-50"
+              >
+                <FileText className="h-4 w-4" /> View Guidelines &amp; Continue
+              </button>
+              {!canViewGuidelines && (
+                <p className="text-center text-[11px]" style={{ color: 'var(--text-4)' }}>
+                  {testKind === 'full' ? 'Pick a paper on the left to continue.' : 'Preparing questions…'}
+                </p>
+              )}
+              <ol className="space-y-1.5 text-[11px] leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                <li><strong style={{ color: 'var(--text-1)' }}>1.</strong> Choose the test &amp; enter your name</li>
+                <li><strong style={{ color: 'var(--text-1)' }}>2.</strong> Read the NTA-style guidelines and declare</li>
+                <li><strong style={{ color: 'var(--text-1)' }}>3.</strong> Attempt in the CBT window (palette + timer)</li>
+                <li><strong style={{ color: 'var(--text-1)' }}>4.</strong> Submit for deep analysis — saved to history</li>
+              </ol>
+              <p className="flex items-start gap-1.5 text-[11px] leading-relaxed" style={{ color: 'var(--text-4)' }}>
+                <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0" style={{ color: 'var(--sage)' }} />
+                No account needed — your test history is stored only in this browser (localStorage).
+              </p>
+            </aside>
+          </div>
+
+          {/* Local test history */}
+          <section className="surface-card space-y-4 p-5 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="flex items-center gap-2 text-base font-bold" style={{ color: 'var(--text-1)' }}>
+                <History className="h-5 w-5" style={{ color: 'var(--brand)' }} /> Past Tests
+                <span className="badge badge-neutral">{history.length}</span>
+              </h2>
+              {history.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (window.confirm('Delete your entire local test history? This cannot be undone.')) {
+                      setHistory(clearCBTPrepHistory());
+                      setHistoryOpenId(null);
+                    }
+                  }}
+                  className="btn btn-ghost inline-flex items-center gap-1.5 px-2 py-1 text-xs"
+                  style={{ color: 'var(--danger)' }}
+                >
+                  <Trash2 className="h-3.5 w-3.5" /> Clear all
+                </button>
+              )}
+            </div>
+
+            {history.length === 0 ? (
+              <p className="py-4 text-center text-sm" style={{ color: 'var(--text-3)' }}>
+                No tests yet. Complete a mock and it will appear here with its score, subject
+                breakdown and per-question outcomes — saved only on this device.
+              </p>
+            ) : (
+              <>
+                <div className="grid grid-cols-3 gap-3">
+                  <div className="surface-inset p-3 text-center">
+                    <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--text-1)' }}>{history.length}</p>
+                    <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>tests taken</p>
+                  </div>
+                  <div className="surface-inset p-3 text-center">
+                    <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--sage)' }}>{bestScorePct}%</p>
+                    <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>best score</p>
+                  </div>
+                  <div className="surface-inset p-3 text-center">
+                    <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--text-1)' }}>{avgAccuracy}%</p>
+                    <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>avg accuracy</p>
+                  </div>
+                </div>
+
+                <div className="space-y-2">
+                  {history.map((h) => {
+                    const open = historyOpenId === h.id;
+                    return (
+                      <div key={h.id} className="rounded-xl border" style={{ borderColor: 'var(--border-1)' }}>
+                        <button
+                          type="button"
+                          onClick={() => setHistoryOpenId(open ? null : h.id)}
+                          aria-expanded={open}
+                          className="flex w-full cursor-pointer flex-wrap items-center gap-3 px-4 py-3 text-left"
+                        >
+                          <span className="font-mono-tabular shrink-0 text-xs" style={{ color: 'var(--text-3)' }}>
+                            {new Date(h.dateISO).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })}
+                          </span>
+                          <span className="min-w-[160px] flex-1">
+                            <span className="block truncate text-sm font-semibold" style={{ color: 'var(--text-1)' }}>{h.paperTitle}</span>
+                            <span className="block text-[11px]" style={{ color: 'var(--text-3)' }}>
+                              {h.kindLabel}{h.candidateName ? ` · ${h.candidateName}` : ''} · {formatDuration(h.usedSec)} used · {h.band}
+                            </span>
+                          </span>
+                          <span className={`badge ${h.scorePct >= 60 ? 'badge-sage' : h.scorePct >= 40 ? 'badge-neutral' : 'badge-danger'}`}>
+                            {h.score}/{h.maxScore}
+                          </span>
+                          <span className="font-mono-tabular text-xs" style={{ color: 'var(--text-2)' }}>{h.accuracy}% acc</span>
+                          <ChevronDown className={`h-4 w-4 shrink-0 transition-transform ${open ? 'rotate-180' : ''}`} style={{ color: 'var(--text-4)' }} />
+                        </button>
+                        {open && (
+                          <div className="space-y-3 border-t px-4 py-3" style={{ borderColor: 'var(--border-1)' }}>
+                            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                              {h.correct} correct · {h.wrong} wrong · {h.unanswered} skipped · pace {h.avgPaceSec}s/Q
+                              {h.hesitationCount > 0 ? ` · ${h.hesitationCount} option switches` : ''}
+                              {h.markedUnanswered > 0 ? ` · ${h.markedUnanswered} marked but unanswered` : ''}
+                              {h.unvisitedCount > 0 ? ` · ${h.unvisitedCount} unvisited` : ''}
+                            </p>
+                            <div className="space-y-1.5">
+                              {h.subjectStats.map((s) => (
+                                <div key={s.subject} className="grid items-center gap-2 sm:grid-cols-[130px_1fr_auto]">
+                                  <span className="text-xs font-semibold" style={{ color: 'var(--text-1)' }}>{s.subject}</span>
+                                  <div>
+                                    <div className="h-2 overflow-hidden rounded-full" style={{ backgroundColor: 'var(--surface-inset)' }}>
+                                      <div
+                                        className="h-full rounded-full"
+                                        style={{
+                                          width: `${s.accuracy}%`,
+                                          backgroundColor: s.accuracy >= 60 ? 'var(--sage)' : s.accuracy >= 40 ? 'var(--brand)' : 'var(--danger)',
+                                        }}
+                                      />
+                                    </div>
+                                    <span className="text-[11px]" style={{ color: 'var(--text-3)' }}>
+                                      {s.correct}/{s.attempted} correct ({s.accuracy}%)
+                                    </span>
+                                  </div>
+                                  <span className="font-mono-tabular text-xs font-bold" style={{ color: 'var(--text-1)' }}>
+                                    {s.score >= 0 ? '+' : ''}{s.score}
+                                  </span>
+                                </div>
+                              ))}
+                            </div>
+                            {h.aiText ? (
+                              <div className="surface-inset rounded-lg p-3 text-xs leading-relaxed whitespace-pre-line" style={{ color: 'var(--text-2)' }}>
+                                {h.aiText}
+                              </div>
+                            ) : (
+                              <p className="text-[11px]" style={{ color: 'var(--text-4)' }}>
+                                Instant deep analysis was generated for this attempt.
+                              </p>
+                            )}
+                            <div>
+                              <p className="mb-1.5 text-[11px] font-bold tracking-wide uppercase" style={{ color: 'var(--text-3)' }}>
+                                Per-question outcomes
+                              </p>
+                              <div className="flex flex-wrap gap-1.5">
+                                {h.outcomes.map((o) => (
+                                  <span
+                                    key={o.n}
+                                    title={`Q${o.n} ${o.status} · ${o.timeSec}s · your answer: ${o.yourAnswer} · correct: ${o.correctAnswer}`}
+                                    className="font-mono-tabular rounded-md border px-1.5 py-0.5 text-[10px] font-bold"
+                                    style={
+                                      o.status === 'correct'
+                                        ? { borderColor: 'var(--sage)', backgroundColor: 'var(--sage-soft)', color: 'var(--sage)' }
+                                        : o.status === 'wrong'
+                                          ? { borderColor: 'var(--danger)', backgroundColor: 'var(--danger-soft)', color: 'var(--danger)' }
+                                          : { borderColor: 'var(--border-1)', backgroundColor: 'var(--surface-inset)', color: 'var(--text-3)' }
+                                    }
+                                  >
+                                    {o.n}
+                                  </span>
+                                ))}
+                              </div>
+                            </div>
+                            {h.sqpSlug && (
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setTestKind('full');
+                                  router.push(`/cbt?sqp=${h.sqpSlug}`);
+                                }}
+                                className="btn btn-secondary px-3 py-1.5 text-xs"
+                              >
+                                <RotateCcw className="h-3.5 w-3.5" /> Retake this paper
+                              </button>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </>
+            )}
+          </section>
+        </div>
+      </div>
+    );
+  }
+
+  // ── Stage 2: NTA-style guidelines ──
+  if (phase === 'instructions') {
+    const legend = [
+      {
+        label: 'Answered',
+        desc: 'Question answered — click Save & Next to record the response.',
+        style: { backgroundColor: 'var(--sage-soft)', borderColor: 'var(--sage)', color: 'var(--sage)' },
+      },
+      {
+        label: 'Marked for Review',
+        desc: 'Question flagged for a second look (with or without an answer).',
+        style: { backgroundColor: 'var(--accent-soft)', borderColor: 'var(--accent)', color: 'var(--accent)' },
+      },
+      {
+        label: 'Not Answered',
+        desc: 'Visited, but no answer has been recorded yet.',
+        style: { backgroundColor: 'var(--danger-soft)', borderColor: 'var(--danger)', color: 'var(--danger)' },
+      },
+      {
+        label: 'Not Visited',
+        desc: 'Question not opened yet in this attempt.',
+        style: { backgroundColor: 'var(--surface-inset)', borderColor: 'var(--border-1)', color: 'var(--text-3)' },
+      },
+    ];
+    return (
+      <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
+        <div className="page-container max-w-3xl space-y-5">
+          <div>
+            <h1 className="flex items-center gap-2.5 font-display text-2xl sm:text-3xl" style={{ color: 'var(--text-1)' }}>
+              <FileText className="h-7 w-7 shrink-0" style={{ color: 'var(--brand)' }} />
+              Instructions — please read carefully
+            </h1>
+            <p className="mt-1.5 text-sm" style={{ color: 'var(--text-3)' }}>
+              This window works like the real NTA CBT hall. Read everything before starting —
+              the clock starts the moment you click “Start Test”.
+            </p>
+          </div>
+
+          <section className="surface-card grid grid-cols-2 gap-3 p-5 text-center sm:grid-cols-4">
+            <div>
+              <p className="truncate text-sm font-bold" style={{ color: 'var(--text-1)' }}>{candidateName.trim() || 'Guest candidate'}</p>
+              <p className="mt-0.5 text-[11px] tracking-wide uppercase" style={{ color: 'var(--text-3)' }}>Candidate</p>
+            </div>
+            <div>
+              <p className="font-mono-tabular text-sm font-bold" style={{ color: 'var(--text-1)' }}>{setupQuestionsCount ?? '—'}</p>
+              <p className="mt-0.5 text-[11px] tracking-wide uppercase" style={{ color: 'var(--text-3)' }}>Questions</p>
+            </div>
+            <div>
+              <p className="font-mono-tabular text-sm font-bold" style={{ color: 'var(--text-1)' }}>{formatDuration(totalDurationSec)}</p>
+              <p className="mt-0.5 text-[11px] tracking-wide uppercase" style={{ color: 'var(--text-3)' }}>Duration</p>
+            </div>
+            <div>
+              <p className="font-mono-tabular text-sm font-bold" style={{ color: 'var(--text-1)' }}>+4 / −1 / 0</p>
+              <p className="mt-0.5 text-[11px] tracking-wide uppercase" style={{ color: 'var(--text-3)' }}>Correct / Wrong / Skip</p>
+            </div>
+            <p className="col-span-2 text-xs sm:col-span-4" style={{ color: 'var(--text-2)' }}>{setupTestTitle}</p>
+          </section>
+
+          <section className="surface-card space-y-3 p-5 sm:p-6">
+            <h2 className="flex items-center gap-2 text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+              <ListChecks className="h-4 w-4" style={{ color: 'var(--brand)' }} /> Question palette legend
+            </h2>
+            <div className="grid gap-2.5 sm:grid-cols-2">
+              {legend.map((item) => (
+                <div key={item.label} className="flex items-start gap-3">
+                  <span
+                    className="font-mono-tabular flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border text-xs font-bold"
+                    style={item.style}
+                  >
+                    1
+                  </span>
+                  <span>
+                    <span className="block text-sm font-semibold" style={{ color: 'var(--text-1)' }}>{item.label}</span>
+                    <span className="block text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>{item.desc}</span>
+                  </span>
+                </div>
+              ))}
+            </div>
+            <p className="flex items-start gap-3 text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+              <span
+                className="font-mono-tabular flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border text-xs font-bold"
+                style={{ backgroundColor: 'var(--surface-inset)', borderColor: 'var(--brand)', color: 'var(--text-1)', boxShadow: '0 0 0 2px var(--brand-soft)' }}
+              >
+                1
+              </span>
+              The thick outline shows the question currently on screen. Click any palette number to jump to that question.
+            </p>
+          </section>
+
+          <section className="surface-card p-5 sm:p-6">
+            <h2 className="mb-3 text-sm font-bold" style={{ color: 'var(--text-1)' }}>General instructions</h2>
+            <ol className="list-decimal space-y-2 pl-5 text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+              <li>Total duration is <strong>{formatDuration(totalDurationSec)}</strong> for {setupQuestionsCount ?? 'all'} questions. The on-screen countdown is the official timer — the test auto-submits at zero.</li>
+              <li>One question is shown at a time. Select an option, then click <strong>Save &amp; Next</strong> to record it and move forward. Answers are only counted once saved.</li>
+              <li>Click <strong>Mark &amp; Next</strong> to flag a question for review, <strong>Clear</strong> to erase the current selection, and use the palette to revisit any question.</li>
+              <li>Marking: <strong>+4</strong> for a correct answer, <strong>−1</strong> for a wrong answer, <strong>0</strong> for a skipped question. There is no penalty beyond −1, so avoid blind guessing.</li>
+              <li>Clicking <strong>Submit Test</strong> opens a confirmation summary. Once submitted, answers cannot be changed and the deep analysis report is generated.</li>
+              <li>Do not refresh or close this tab mid-test — an unsubmitted attempt is lost and will not appear in your history.</li>
+              <li>There is no on-screen calculator. Keep a rough sheet handy, exactly as you would in the real examination hall.</li>
+            </ol>
+          </section>
+
+          <label className="surface-inset flex cursor-pointer items-start gap-2.5 p-4">
+            <input
+              type="checkbox"
+              checked={declared}
+              onChange={(e) => setDeclared(e.target.checked)}
+              className="mt-0.5 h-4 w-4 shrink-0 cursor-pointer"
+              style={{ accentColor: 'var(--brand)' }}
+            />
+            <span className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+              I have read and understood all the instructions. I will attempt this test honestly
+              within the stated duration, and I understand that submitting generates my score
+              report and saves it to my local test history.
+            </span>
+          </label>
+
+          <div className="flex flex-col gap-2.5 sm:flex-row">
+            <button
+              type="button"
+              onClick={() => setPhase('setup')}
+              className="btn btn-secondary flex-1 py-3 text-sm"
+            >
+              <ArrowLeft className="h-4 w-4" /> Back to test selection
+            </button>
+            <button
+              type="button"
+              disabled={!declared || !canViewGuidelines}
+              onClick={startTest}
+              className="btn btn-primary flex-1 py-3 text-sm disabled:opacity-50"
+            >
+              <Play className="h-4 w-4" /> Start Test
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (phase === 'submitted' && lastAnalysis) {
+    const a = lastAnalysis;
+    const correct = a.correct;
+    const wrong = a.wrong;
+    const unanswered = a.unanswered;
+    const score = a.score;
+    const maxScore = a.maxScore;
+    const attempted = a.attempted;
+    const accuracy = a.accuracy;
+    const totalSec = a.durationSec;
+    const elapsed = a.usedSec;
+    const avgPace = a.avgPaceSec;
 
     return (
       <div className="min-h-dvh py-8" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
@@ -396,21 +1192,28 @@ function CBTInner() {
                 CBT Performance &amp; Decision-Fatigue Report
               </h1>
               <p className="text-sm mt-1" style={{ color: 'var(--text-3)' }}>
-                {matchedShift?.title || matchedPaper?.title || `CrazyLearners ${mode} Mock Sprint`} · Saved to Study Desk
+                {candidateName.trim() ? `${candidateName.trim()} · ` : ''}
+                {matchedShift?.title || matchedPaper?.title || `CrazyLearners ${mode} Mock Sprint`} · Saved to Study Desk &amp; local test history
               </p>
             </div>
-            <div className="flex items-center gap-2.5">
+            <div className="flex flex-wrap items-center gap-2.5">
               <button
                 type="button"
                 onClick={() => {
-                  setIsSubmitted(false);
-                  setCurrentIdx(0);
-                  setQState({ 0: { visited: true, marked: false } });
-                  setTimeLeft(totalSec);
+                  resetSession(totalSec);
+                  setDeclared(false);
+                  setPhase('instructions');
                 }}
                 className="btn btn-secondary text-xs"
               >
                 <RotateCcw className="w-3.5 h-3.5" /> Retake Test
+              </button>
+              <button
+                type="button"
+                onClick={() => setPhase('setup')}
+                className="btn btn-secondary text-xs"
+              >
+                New Test
               </button>
               <Link href="/dashboard" className="btn btn-primary text-xs">
                 View Study Desk
@@ -447,6 +1250,120 @@ function CBTInner() {
               </p>
             </div>
           </div>
+
+          {/* ── Deep analysis (AI narrative when configured, instant otherwise) ── */}
+          <section className="surface-card space-y-5 p-5 sm:p-6">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div className="flex items-start gap-3">
+                <span
+                  className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full"
+                  style={{ backgroundColor: 'var(--brand-soft)', color: 'var(--brand)' }}
+                >
+                  <Sparkles className="h-5 w-5" />
+                </span>
+                <div>
+                  <h2 className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>Deep Analysis</h2>
+                  <p className="text-xs" style={{ color: 'var(--text-3)' }}>
+                    {aiText
+                      ? `AI analysis · ${aiModel || 'NVIDIA NIM'} · grounded in your attempt data`
+                      : aiLoading
+                        ? 'Generating AI deep analysis from your attempt data…'
+                        : 'Instant analysis from your response data — pace, time sinks, subject gaps and next steps.'}
+                  </p>
+                </div>
+              </div>
+              <span
+                className={`badge ${a.bandTone === 'strong' || a.bandTone === 'good' ? 'badge-sage' : a.bandTone === 'developing' ? 'badge-amber' : 'badge-danger'}`}
+              >
+                {a.band} · {a.scorePct}%
+              </span>
+            </div>
+
+            {aiText ? (
+              <div className="surface-inset whitespace-pre-line rounded-xl p-4 text-sm leading-relaxed sm:p-5" style={{ color: 'var(--text-2)' }}>
+                {aiText}
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {a.narrative.map((para, i) => (
+                  <p key={i} className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>{para}</p>
+                ))}
+              </div>
+            )}
+
+            {a.findings.length > 0 && (
+              <div>
+                <h3 className="mb-2 text-sm font-bold" style={{ color: 'var(--text-1)' }}>Key findings</h3>
+                <ul className="space-y-1.5">
+                  {a.findings.map((f, i) => (
+                    <li key={i} className="flex items-start gap-2 text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                      <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" style={{ color: 'var(--amber)' }} />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            <div>
+              <h3 className="mb-2 flex items-center gap-1.5 text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+                <BarChart3 className="h-4 w-4" style={{ color: 'var(--brand)' }} /> Subject-wise performance
+              </h3>
+              <div className="space-y-3">
+                {a.subjectStats.map((s) => (
+                  <div key={s.subject} className="grid items-center gap-2 sm:grid-cols-[150px_1fr_auto]">
+                    <span className="text-xs font-bold" style={{ color: 'var(--text-1)' }}>{s.subject}</span>
+                    <div>
+                      <div className="h-2.5 overflow-hidden rounded-full" style={{ backgroundColor: 'var(--surface-inset)' }}>
+                        <div
+                          className="h-full rounded-full transition-[width] duration-500"
+                          style={{
+                            width: `${s.accuracy}%`,
+                            backgroundColor: s.accuracy >= 60 ? 'var(--sage)' : s.accuracy >= 40 ? 'var(--brand)' : 'var(--danger)',
+                          }}
+                        />
+                      </div>
+                      <span className="text-[11px]" style={{ color: 'var(--text-3)' }}>
+                        {s.correct} correct · {s.wrong} wrong · {s.skipped} skipped · {s.accuracy}% accuracy
+                        {s.attempted > 0 ? ` · ${s.avgTimeSec}s/attempted Q` : ''}
+                      </span>
+                    </div>
+                    <span className="font-mono-tabular text-xs font-bold" style={{ color: 'var(--text-1)' }}>
+                      {s.score >= 0 ? '+' : ''}{s.score}
+                    </span>
+                  </div>
+                ))}
+              </div>
+              {a.subjectStats.length === 1 && a.subjectStats[0].subject === 'Full Paper' && (
+                <p className="mt-2 text-[11px]" style={{ color: 'var(--text-4)' }}>
+                  This official paper’s questions aren’t tagged by subject in the source file, so the
+                  analysis focuses on accuracy, pace, time sinks and review behaviour above.
+                </p>
+              )}
+            </div>
+
+            <div>
+              <h3 className="mb-2 text-sm font-bold" style={{ color: 'var(--text-1)' }}>Do next</h3>
+              <ol className="space-y-2">
+                {a.recommendations.map((r, i) => (
+                  <li key={i} className="flex items-start gap-2.5 text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
+                    <span
+                      className="font-mono-tabular flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-bold"
+                      style={{ backgroundColor: 'var(--brand)', color: 'var(--brand-contrast)' }}
+                    >
+                      {i + 1}
+                    </span>
+                    <span>{r}</span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+
+            <p className="flex items-center gap-1.5 border-t pt-3 text-[11px]" style={{ borderColor: 'var(--border-1)', color: 'var(--text-4)' }}>
+              <History className="h-3.5 w-3.5" />
+              This attempt (with per-question times and outcomes) is saved in your Past Tests history on the test-selection screen.
+            </p>
+          </section>
 
           <div className="space-y-4">
             <h2 className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>
@@ -538,9 +1455,14 @@ function CBTInner() {
         style={{ backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)' }}
       >
         <div className="flex items-center gap-3 min-w-0">
-          <Link href="/pyqs" className="btn btn-ghost p-2 rounded-lg shrink-0" aria-label="Exit CBT simulator">
+          <button
+            type="button"
+            onClick={exitToSetup}
+            className="btn btn-ghost shrink-0 rounded-lg p-2"
+            aria-label="Exit test to selection screen"
+          >
             <ArrowLeft className="w-4 h-4" />
-          </Link>
+          </button>
           <div className="min-w-0">
             <p className="text-sm font-bold truncate" style={{ color: 'var(--text-1)' }}>
               {matchedShift?.title || matchedPaper?.title || 'NTA-Style CBT Practice Simulator'}
@@ -583,58 +1505,29 @@ function CBTInner() {
 
           <ThemeToggle />
 
-          <button type="button" onClick={submitExam} className="btn btn-primary text-xs py-1.5 px-3.5">
+          <button type="button" onClick={() => setShowSubmitConfirm(true)} className="btn btn-primary text-xs py-1.5 px-3.5">
             Submit Test
           </button>
         </div>
       </header>
 
-      {/* Mode & Full Shift Paper Selector Strip */}
+      {/* Test info bar — selection happens on the setup screen, not mid-test */}
       <div
         className="border-b px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-3"
         style={{ backgroundColor: 'var(--surface-inset)', borderColor: 'var(--border-1)' }}
       >
-        <div className="flex items-center gap-1.5 overflow-x-auto hide-scrollbar">
-          <span className="text-xs font-bold shrink-0 mr-1" style={{ color: 'var(--text-3)' }}>
-            Quick Sprint:
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="badge badge-neutral">
+            {testKind === 'full' ? 'Full Official Paper' : `Quick Sprint · ${mode}`}
           </span>
-          {(['ALL', 'JEE', 'NEET', 'Physics', 'Chemistry', 'Maths', 'Biology'] as PresetMode[]).map((m) => {
-            const active = !sqpSlug && mode === m;
-            return (
-              <button
-                key={m}
-                type="button"
-                onClick={() => handleModeSwitch(m)}
-                className="px-3 py-1 rounded-md text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer"
-                style={{
-                  backgroundColor: active ? 'var(--brand)' : 'var(--surface-card)',
-                  color: active ? 'var(--brand-contrast)' : 'var(--text-2)',
-                  border: `1px solid ${active ? 'var(--brand)' : 'var(--border-1)'}`,
-                }}
-              >
-                {m === 'ALL' ? `Practice Bank (${CURATED_QUESTIONS.length})` : m}
-              </button>
-            );
-          })}
+          {candidateName.trim() && <span className="badge badge-cobalt">{candidateName.trim()}</span>}
+          <span className="hidden sm:inline" style={{ color: 'var(--text-3)' }}>
+            {questions.length} questions · {formatTimer(totalDurationSec)} total · +4 / −1 / 0
+          </span>
         </div>
-
-        <select
-          value={sqpSlug || ''}
-          onChange={(e) => {
-            const val = e.target.value;
-            if (!val) router.push('/cbt');
-            else router.push(`/cbt?sqp=${val}`);
-          }}
-          className="input-base w-auto text-xs py-1.5 font-semibold"
-          aria-label="Load full official exam shift paper"
-        >
-          <option value="">Load Full Exam Paper ({JEEHUB_SHIFT_PAPERS.length} Sets)…</option>
-          {JEEHUB_SHIFT_PAPERS.map((sp) => (
-            <option key={sp.slug} value={sp.slug}>
-              {sp.title}
-            </option>
-          ))}
-        </select>
+        <button type="button" onClick={exitToSetup} className="btn btn-ghost px-2 py-1 text-xs">
+          Change test
+        </button>
       </div>
 
       {/* Main Split Workspace */}
@@ -847,6 +1740,74 @@ function CBTInner() {
           </div>
         </aside>
       </div>
+
+      {/* NTA-style submission confirmation */}
+      {showSubmitConfirm && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4"
+          style={{ backgroundColor: 'var(--surface-overlay)' }}
+          role="dialog"
+          aria-modal="true"
+          aria-label="Confirm test submission"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setShowSubmitConfirm(false);
+          }}
+        >
+          <div className="surface-card w-full max-w-md space-y-4 p-6">
+            <h2 className="flex items-center gap-2 text-base font-bold" style={{ color: 'var(--text-1)' }}>
+              <AlertTriangle className="h-5 w-5 shrink-0" style={{ color: 'var(--amber)' }} />
+              Submit this test?
+            </h2>
+            <div className="grid grid-cols-2 gap-2 text-center">
+              <div className="surface-inset p-3">
+                <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--sage)' }}>{counts.answered}</p>
+                <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>Answered</p>
+              </div>
+              <div className="surface-inset p-3">
+                <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--danger)' }}>{counts.notAnswered + counts.notVisited}</p>
+                <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>Not answered</p>
+              </div>
+              <div className="surface-inset p-3">
+                <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--accent)' }}>{counts.marked}</p>
+                <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>Marked for review</p>
+              </div>
+              <div className="surface-inset p-3">
+                <p className="font-mono-tabular text-lg font-bold" style={{ color: 'var(--text-1)' }}>{formatTimer(timeLeft)}</p>
+                <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>Time remaining</p>
+              </div>
+            </div>
+            {(counts.notAnswered > 0 || counts.notVisited > 0) && (
+              <p className="flex items-start gap-1.5 text-xs leading-relaxed" style={{ color: 'var(--amber)' }}>
+                <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                <span>
+                  {counts.notVisited > 0 ? `${counts.notVisited} question${counts.notVisited === 1 ? '' : 's'} unvisited. ` : ''}
+                  {counts.notAnswered > 0 ? `${counts.notAnswered} visited but unanswered. ` : ''}
+                  Unanswered questions score 0 — submitting now is final.
+                </span>
+              </p>
+            )}
+            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+              On submit, your score, deep analysis and per-question timings are saved to this
+              device’s test history.
+            </p>
+            <div className="flex gap-2.5">
+              <button type="button" onClick={() => setShowSubmitConfirm(false)} className="btn btn-secondary flex-1 py-2.5 text-xs">
+                Keep writing
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setShowSubmitConfirm(false);
+                  submitExam();
+                }}
+                className="btn btn-primary flex-1 py-2.5 text-xs"
+              >
+                Yes, Submit
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
