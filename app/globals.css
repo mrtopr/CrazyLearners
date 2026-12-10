@@ -241,7 +241,9 @@
   border-bottom: 1px solid var(--border-1);
 }
 
-/* ── Buttons (Snappy Response) ── */
+/* ── Buttons (Snappy Response) — layered so responsive utilities
+   (hidden, lg:hidden, padding…) can override .btn defaults. ── */
+@layer components {
 .btn {
   display: inline-flex;
   align-items: center;
@@ -292,6 +294,7 @@
 .btn-ghost:hover:not(:disabled) {
   background-color: var(--surface-hover);
   color: var(--brand);
+}
 }
 
 /* ── Inputs ── */
