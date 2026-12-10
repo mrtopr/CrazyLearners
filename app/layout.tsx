@@ -5,6 +5,7 @@ import { AuthProvider } from "@/lib/auth-context";
 import DPDPBanner from "@/app/components/DPDPBanner";
 import { NavigationLoader } from "@/app/components/NavigationLoader";
 import { FullScreenLoader } from "@/app/components/FullScreenLoader";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 
@@ -123,6 +124,7 @@ export default function RootLayout({
             {children}
             <DPDPBanner />
           </AuthProvider>
+          <SpeedInsights />
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{
