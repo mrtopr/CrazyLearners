@@ -6,7 +6,7 @@ import { TRACK_CONFIG, SUBJECT_BUNDLES, SUBJECT_LABELS, getAllManifestChapters }
 import importantQuestionsJson from '../db/important-questions.json';
 import chapterMcqsJson from '../db/chapter-mcqs.json';
 
-export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet';
+export type TrackSlug = 'class-9' | 'class-10' | 'class-11' | 'class-12' | 'jee' | 'neet' | 'icse' | 'isc' | 'upboard';
 export type SubjectSlug =
   | 'science'
   | 'mathematics'
@@ -179,6 +179,41 @@ export function getManifestChaptersForTrackSubject(track: string, subject: strin
       .filter((b) => (b.classGrade === 11 || b.classGrade === 12) && b.subjectSlug === subject)
       .flatMap((b) => b.chapters)
       .filter((ch) => ch.examTags.some((t) => t.includes('NEET')));
+  }
+
+  if (track === 'upboard') {
+    if (subject === 'science') {
+      const core = bundles.find((b) => b.bundleKey === 'class-10-science')?.chapters ?? [];
+      const delta = bundles
+        .filter((b) => b.bundleKey.startsWith('class-10-up-') && b.subjectSlug === subject)
+        .flatMap((b) => b.chapters);
+      return [...core, ...delta].sort((x, y) => x.chapterNumber - y.chapterNumber);
+    }
+    if (subject === 'mathematics') {
+      return bundles.find((b) => b.bundleKey === 'class-10-mathematics')?.chapters ?? [];
+    }
+    if (subject === 'hindi') {
+      return bundles
+        .filter((b) => b.bundleKey.startsWith('class-10-up-') && b.subjectSlug === subject)
+        .flatMap((b) => b.chapters)
+        .sort((x, y) => x.chapterNumber - y.chapterNumber);
+    }
+    return [];
+  }
+
+  if (track === 'icse') {
+    return bundles
+      .filter((b) => b.bundleKey.startsWith('class-10-icse-') && b.subjectSlug === subject)
+      .flatMap((b) => b.chapters)
+      .sort((x, y) => x.chapterNumber - y.chapterNumber);
+  }
+
+  if (track === 'isc') {
+    const core = bundles.find((b) => b.bundleKey === `class-12-${subject}`)?.chapters ?? [];
+    const delta = bundles
+      .filter((b) => b.bundleKey.startsWith('class-12-isc-') && b.subjectSlug === subject)
+      .flatMap((b) => b.chapters);
+    return [...core, ...delta].sort((x, y) => x.chapterNumber - y.chapterNumber);
   }
 
   const gradeNum = Number(track.replace('class-', ''));

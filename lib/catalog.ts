@@ -452,19 +452,23 @@ export const SYLLABUS_CHAPTERS: SyllabusChapter[] = (
       weightage: 'High' | 'Medium' | 'Foundation';
     }>;
   }>
-).flatMap((bundle) =>
-  bundle.chapters.map((ch) => ({
-    id: ch.id,
-    subject: SYLLABUS_SUBJECT_LABEL[ch.subject] ?? 'Science',
-    classGrade: ch.classGrade,
-    title: ch.title,
-    weightage: ch.weightage,
-    estHours: SYLLABUS_EST_HOURS[ch.weightage] ?? 6,
-    slug: ch.slug,
-    subjectSlug: ch.subjectSlug,
-    href: `/notes/class-${ch.classGrade}/${ch.subjectSlug}/${ch.slug}`,
-  })),
-);
+)
+  // ICSE/ISC bundles are separate tracks; keep the planner on the main
+  // CBSE/JEE/NEET syllabus so its denominator stays meaningful.
+  .filter((bundle) => !bundle.bundleKey.includes('icse') && !bundle.bundleKey.startsWith('class-12-isc-') && !bundle.bundleKey.startsWith('class-10-up-'))
+  .flatMap((bundle) =>
+    bundle.chapters.map((ch) => ({
+      id: ch.id,
+      subject: SYLLABUS_SUBJECT_LABEL[ch.subject] ?? 'Science',
+      classGrade: ch.classGrade,
+      title: ch.title,
+      weightage: ch.weightage,
+      estHours: SYLLABUS_EST_HOURS[ch.weightage] ?? 6,
+      slug: ch.slug,
+      subjectSlug: ch.subjectSlug,
+      href: `/notes/class-${ch.classGrade}/${ch.subjectSlug}/${ch.slug}`,
+    })),
+  );
 
 /** Old condensed planner ids (pre-expansion syllabus) → real chapter ids.
  *  Used to migrate progress already saved in students' browsers. */

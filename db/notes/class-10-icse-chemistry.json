@@ -1,0 +1,2310 @@
+[
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-1-periodic-properties-and-trends",
+    "slug": "periodic-properties-and-trends",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 1,
+    "title": "Periodic Properties and Trends",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Why atoms shrink across a period, grow down a group, and why fluorine, caesium and the noble gases sit at the extremes of reactivity trends.",
+    "readTime": "9 min",
+    "keyTakeaway": "In the modern periodic table, properties repeat because outer-shell electronic arrangements repeat. Across a period nuclear charge rises within the same shell, so atoms generally shrink and become more non-metallic. Down a group new shells are added, so atoms grow and metallic character increases.",
+    "sections": [
+      {
+        "heading": "Organisation of the Modern Periodic Table",
+        "paragraphs": [
+          "Elements are arranged mainly in increasing atomic number. A period is a horizontal row and a group is a vertical column whose elements have the same number of electrons in their outermost shell, which is why they show similar chemical behaviour. ICSE studies the modern table in detail up to Period 4, including the beginning of the transition series at potassium and calcium; elements beyond Period 4 are treated only for familiarity.",
+          "Periods 2 and 3 contain eight elements each, corresponding to filling the s and p parts of one shell. Period 4 contains eighteen elements because the d-block transition metals appear. Group 18 noble gases have complete outer shells and are on the whole unreactive, while Group 17 halogens need only one electron to complete their octet."
+        ],
+        "bullets": [
+          "Group number in the s/p blocks broadly reflects outer-shell electrons for main-group elements",
+          "Valency down a group is usually the same because outer-shell configuration is the same",
+          "Period 4 introduces transition elements such as iron, copper and zinc",
+          "Noble gases: very low reactivity because of stable outer-shell arrangements"
+        ]
+      },
+      {
+        "heading": "Atomic Size and Metallic Character",
+        "paragraphs": [
+          "Atomic size generally decreases across a period. The nuclear charge increases step by step while electrons enter the same shell, so the outer electrons are pulled more strongly inward. Sodium is therefore larger than magnesium, which is larger than aluminium in Period 3.",
+          "Atomic size increases down a group because each step adds a new outer shell. This effect dominates the increase in nuclear charge, partly screened by inner electrons. Metallic character follows the opposite pattern to size: it decreases across a period as non-metallic character rises, and increases down a group as atoms lose outer electrons more easily.",
+          "These two trends explain why caesium is highly reactive as a metal and fluorine is extremely reactive as a non-metal. School questions often ask students to justify a size order using shell and nuclear-charge language rather than memorised values."
+        ],
+        "bullets": [
+          "Across a period: size down, non-metallic character up",
+          "Down a group: size up, metallic character up",
+          "Shielding by inner shells reduces the pull felt by outer electrons down a group",
+          "Oxides tend to become more basic down a group and more acidic across a period"
+        ],
+        "table": {
+          "caption": "Main periodic trends ICSE expects students to state and justify",
+          "headers": [
+            "Property",
+            "Across a period",
+            "Down a group"
+          ],
+          "rows": [
+            [
+              "Atomic size",
+              "Decreases (same shell, nuclear charge rises)",
+              "Increases (new shell added)"
+            ],
+            [
+              "Metallic character",
+              "Decreases",
+              "Increases"
+            ],
+            [
+              "Ionisation enthalpy",
+              "Generally increases, with noble-gas peaks and small exceptions",
+              "Decreases"
+            ],
+            [
+              "Electron affinity",
+              "Generally becomes more favourable up to the halogens",
+              "Generally becomes less favourable, with chlorine a notable exception among halogens"
+            ],
+            [
+              "Electronegativity",
+              "Increases towards fluorine",
+              "Decreases; fluorine is the most electronegative element"
+            ]
+          ]
+        },
+        "callout": "Exam trap: do not say atomic size decreases across a period because nuclear charge decreases. It decreases because nuclear charge increases while the shell stays the same."
+      },
+      {
+        "heading": "Ionisation Enthalpy, Electron Affinity and Electronegativity",
+        "paragraphs": [
+          "Ionisation enthalpy is the energy needed to remove an electron from an isolated gaseous atom. It generally rises across a period because the nucleus holds outer electrons more tightly, and falls down a group because outer electrons are farther away and better shielded. Noble gases have high values because their shells are complete; small dips occur where a filled or half-filled subshell is especially stable.",
+          "Electron affinity is the energy change when an electron is added to a gaseous atom. Release of more energy means greater tendency to accept an electron, so the trend broadly rises across a period toward the halogens and falls down a group. Chlorine releases slightly more energy than fluorine because fluorine is so small that electron-electron repulsion partly offsets its strong nuclear pull.",
+          "Electronegativity measures how strongly an atom attracts a shared pair of electrons in a bond. It rises across a period and falls down a group. The period trend cannot explain bonding by itself, but it predicts bond polarity, such as hydrogen chloride being polar while hydrogen gas is non-polar."
+        ],
+        "bullets": [
+          "High ionisation enthalpy means the atom resists losing electrons",
+          "Noble gases show high ionisation enthalpy and negligible electron gain",
+          "Fluorine has the highest electronegativity; caesium is among the lowest",
+          "Exceptions in Period 2 and 3 ionisation trends are described qualitatively at ICSE level, without orbital-depth detail"
+        ]
+      },
+      {
+        "heading": "Using Trends to Predict Behaviour",
+        "paragraphs": [
+          "Similar outer-shell arrangements explain family resemblances: alkali metals of Group 1 all lose one electron readily, alkaline earth metals of Group 2 lose two, and halogens of Group 17 gain one. Reactivity of metals increases down Group 1 and Group 2 because ionisation becomes easier, whereas halogen reactivity decreases down Group 17 because gaining an electron becomes less favourable.",
+          "ICSE answers should link each prediction to shells and nuclear charge. For example, potassium is more reactive than sodium because its outer electron is in a farther shell and is removed more easily, even though potassium has a larger nuclear charge. The same reasoning must be applied consistently in every trend question."
+        ],
+        "bullets": [
+          "Group 1 reactivity with water increases down the group",
+          "Group 17 oxidising power decreases down the group: fluorine strongest, iodine weakest",
+          "Transition metals in Period 4 show properties such as variable oxidation states and coloured compounds qualitatively",
+          "Not in ICSE depth: orbital energies, hybridisation-based periodic explanations and elements beyond Period 4 in assessment"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Atomic size across Period 3",
+        "formula": "$r_{Na} > r_{Mg} > r_{Al} > r_{Si} > r_{P} > r_{S} > r_{Cl}$",
+        "variablesAndUnits": "r is atomic radius; same outer shell, increasing nuclear charge, thence shrinking size in the school trend",
+        "trapOrCondition": "Argon is a noble gas and is usually excluded from simple covalent-radius comparisons."
+      },
+      {
+        "name": "Atomic size down Group 1",
+        "formula": "$r_{Li} < r_{Na} < r_{K} < r_{Rb} < r_{Cs}$",
+        "variablesAndUnits": "r in pm in data tables; trend driven by addition of shells down the group",
+        "trapOrCondition": "Do not claim size falls down a group; new shells dominate increased nuclear charge."
+      },
+      {
+        "name": "Electronegativity extremes",
+        "formula": "$EN_{F} > EN_{Cl} > EN_{O} > EN_{N}$",
+        "variablesAndUnits": "EN is Pauling-scale electronegativity, unitless",
+        "trapOrCondition": "Chlorine has a more favourable electron affinity than fluorine, but fluorine remains the most electronegative element."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Comparing sodium and potassium",
+        "problem": "An invented question states that sodium and potassium are in Group 1. Predict which atom is larger and which loses its outer electron more easily.",
+        "solutionSteps": [
+          "Potassium has one more electron shell than sodium, so its atomic size is larger",
+          "The outer electron of potassium is farther from the nucleus and more shielded",
+          "Less energy is therefore needed to remove it, so potassium is more reactive as a metal"
+        ],
+        "finalAnswer": "Potassium is larger and loses its valence electron more easily than sodium."
+      },
+      {
+        "title": "Ordering Period 3 elements",
+        "problem": "Arrange magnesium, aluminium, silicon and chlorine in decreasing metallic character.",
+        "solutionSteps": [
+          "Metallic character falls across a period as non-metallic character rises",
+          "Magnesium is a metal, aluminium is a metal but less metallic, silicon is a metalloid and chlorine is a non-metal",
+          "Hence the order follows position from left to right"
+        ],
+        "finalAnswer": "Decreasing metallic character: Mg > Al > Si > Cl."
+      }
+    ],
+    "rapidRevision": [
+      "Modern table is ordered by atomic number; groups share outer-shell configuration",
+      "ICSE detail runs to Period 4; beyond that is familiarity only",
+      "Across a period atomic size decreases because nuclear charge rises in the same shell",
+      "Down a group atomic size increases because a new shell is added at each step",
+      "Metallic character decreases across a period and increases down a group",
+      "Ionisation enthalpy generally rises across a period and falls down a group",
+      "Electronegativity is highest for fluorine and falls down a group",
+      "Group 17 reactivity decreases down the group; Group 1 reactivity increases down the group"
+    ],
+    "mnemonics": [
+      "Size Shrinks Sideways, Swells downwards: across a period size falls, down a group size rises",
+      "F-Cl-Br-I for halogens: reactivity falls as shells fill downwards, Fluorine first and fiercest"
+    ],
+    "ncertHighlights": [
+      "Trap: atomic size across a period falls due to increasing nuclear charge, not decreasing nuclear charge",
+      "Trap: ionisation enthalpy has peaks at noble gases and small exceptions; do not present it as perfectly smooth",
+      "Electron affinity of chlorine is more favourable than fluorine, even though fluorine is more electronegative",
+      "ICSE delta: trends must be justified by shells and nuclear charge to Period 4, without orbital explanations"
+    ],
+    "faqs": [
+      {
+        "question": "Why do elements in a group show similar properties?",
+        "answer": "They have the same number of electrons in their outermost shell, so they lose, gain or share electrons in similar ways and usually show the same common valency."
+      },
+      {
+        "question": "Why is potassium more reactive than sodium although it has more protons?",
+        "answer": "Potassium has an extra inner shell and its outer electron is farther from the nucleus and better shielded, so it is removed more easily despite the larger nuclear charge."
+      },
+      {
+        "question": "Why are noble gases almost unreactive?",
+        "answer": "Their outer shells are complete, giving very high ionisation enthalpy and little tendency to gain electrons, so they rarely form compounds under ordinary conditions."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-2-chemical-bonding-and-structure",
+    "slug": "chemical-bonding-and-structure",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 2,
+    "title": "Chemical Bonding and Structure",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Electron transfer, electron sharing and electron donation: how ionic, covalent and coordinate bonds explain melting point, solubility and conduction.",
+    "readTime": "9 min",
+    "keyTakeaway": "Ionic compounds form by electron transfer between metal and non-metal, covalent molecules by sharing, and coordinate compounds when one atom donates both shared electrons. Bond type predicts properties: ionic solids are hard and conduct when molten or dissolved, whereas covalent substances are generally molecular, low-melting and non-conducting.",
+    "sections": [
+      {
+        "heading": "Electrovalent (Ionic) Bonding",
+        "paragraphs": [
+          "An electrovalent or ionic bond forms when a metal atom loses electrons and a non-metal atom gains them, producing oppositely charged ions held together by strong electrostatic attraction. Sodium transfers its outer electron to chlorine, forming Na⁺ and Cl⁻ in sodium chloride; each ion then tends toward a stable octet arrangement.",
+          "Ionic compounds exist as lattices of ions rather than as single molecules. Energy must be supplied to overcome attraction throughout the lattice, so melting and boiling points are usually high. The ions cannot move in the solid, but they move freely when molten or dissolved in water, allowing the compound to conduct electricity in those states."
+        ],
+        "bullets": [
+          "Metal loses electrons and forms a cation; non-metal gains electrons and forms an anion",
+          "Ionic compounds conduct electricity when molten or aqueous, not when solid",
+          "Most ionic compounds are soluble in water and insoluble in organic solvents",
+          "Electron-dot diagrams show transfer with full electron pairs remaining on each ion"
+        ]
+      },
+      {
+        "heading": "Covalent Bonding: Single, Double, Triple and Polarity",
+        "paragraphs": [
+          "In covalent bonding atoms share one or more pairs of electrons so that each atom achieves a stable outer shell. Hydrogen shares one pair in H₂, oxygen shares two pairs in O₂ and nitrogen shares three pairs in N₂. The shared pairs are drawn as single, double or triple bonds in structural formulae.",
+          "A covalent bond is polar when the shared pair is pulled toward the more electronegative atom, as in hydrogen chloride. It is non-polar when sharing is equal, as in H₂ or Cl₂. Polar bonds give molecules partial charges without turning them into free ions, which is why hydrogen chloride conducts only after ionising in water."
+        ],
+        "bullets": [
+          "Single bond: one shared pair; double bond: two; triple bond: three",
+          "Nitrogen triple bond is very strong, contributing to the low reactivity of N₂",
+          "Polar covalent: unequal sharing, partial positive and partial negative ends",
+          "Covalent molecular substances have weak forces between molecules and usually low melting points"
+        ],
+        "table": {
+          "caption": "Comparing ionic and covalent compounds by observable properties",
+          "headers": [
+            "Property",
+            "Ionic compounds",
+            "Covalent compounds"
+          ],
+          "rows": [
+            [
+              "Bonding particles",
+              "Ions held in a lattice",
+              "Molecules of atoms sharing electrons"
+            ],
+            [
+              "Melting and boiling points",
+              "Usually high",
+              "Usually low, except giant covalent structures"
+            ],
+            [
+              "Electrical conduction",
+              "Conduct when molten or in aqueous solution",
+              "Generally do not conduct, with special exceptions outside this comparison"
+            ],
+            [
+              "Solubility",
+              "Usually soluble in water",
+              "Often soluble in organic solvents; many are insoluble or sparingly soluble in water"
+            ],
+            [
+              "Examples",
+              "NaCl, MgO, CaCl₂",
+              "H₂O, CH₄, HCl gas, CO₂"
+            ]
+          ]
+        },
+        "callout": "Exam trap: solid sodium chloride does not conduct because its ions are locked in place. Molten or aqueous sodium chloride conducts because the ions become mobile."
+      },
+      {
+        "heading": "Coordinate (Dative Covalent) Bonding",
+        "paragraphs": [
+          "A coordinate bond forms when one atom supplies both electrons of a shared pair and the other atom supplies only the space to accept them. The classic ICSE example is the ammonium ion: ammonia donates its lone pair on nitrogen to a hydrogen ion, giving NH₄⁺. The hydronium ion H₃O⁺ forms similarly when water donates a lone pair to H⁺.",
+          "Once formed, the coordinate bond behaves like an ordinary covalent bond, but electron-dot diagrams must show the donated pair with an arrow or clear dot cross accounting. Students are expected to draw NH₄⁺ and H₃O⁺ correctly and to state which atom donates the lone pair."
+        ],
+        "bullets": [
+          "NH₃ + H⁺ → NH₄⁺: nitrogen donates the lone pair",
+          "H₂O + H⁺ → H₃O⁺: oxygen donates the lone pair",
+          "A coordinate bond is still a shared pair; it is not electron transfer",
+          "Dot diagrams must account for all outer electrons and the overall charge"
+        ]
+      },
+      {
+        "heading": "Bonding and Everyday Behaviour",
+        "paragraphs": [
+          "The properties table is the main ICSE application of bonding theory. Questions give a melting point, solubility or conduction observation and expect students to infer ionic or covalent character. For instance, a substance that melts at a very high temperature, dissolves in water and conducts only when molten is ionic, while a low-melting liquid that does not conduct is molecular covalent.",
+          "Bond multiplicity also affects reactivity. Molecules with double and triple bonds undergo addition reactions because the extra shared pairs can be broken more easily than a single bond. This idea returns directly in alkene and alkyne chemistry, where bromine water is decolourised by addition across the multiple bond."
+        ],
+        "bullets": [
+          "Give a property reason whenever asked to classify a compound as ionic or covalent",
+          "Molecular covalent compounds exist as discrete molecules held by weak intermolecular forces",
+          "Hydrogen chloride gas is covalent, but its aqueous solution contains mobile ions and conducts",
+          "Not in ICSE depth: orbital overlap, hybridisation and VSEPR explanations"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ionic bond formation in sodium chloride",
+        "formula": "$\\text{Na} + \\text{Cl} \\rightarrow \\text{Na}^{+} + \\text{Cl}^{-} \\rightarrow \\text{NaCl}$",
+        "variablesAndUnits": "Electron transfer of one electron from sodium to chlorine; charges in elementary units",
+        "trapOrCondition": "The product is a lattice of ions, not a discrete NaCl molecule in the solid state sense used in advanced work."
+      },
+      {
+        "name": "Coordinate bond formation",
+        "formula": "$\\text{NH}_{3} + \\text{H}^{+} \\rightarrow \\text{NH}_{4}^{+}$",
+        "variablesAndUnits": "Nitrogen lone pair donated to H+; overall charge +1",
+        "trapOrCondition": "Both electrons come from nitrogen; do not draw this as simple electron transfer."
+      },
+      {
+        "name": "Multiple covalent bonds",
+        "formula": "$\\text{H}-\\text{H},\\quad \\text{O}=\\text{O},\\quad \\text{N}\\equiv\\text{N}$",
+        "variablesAndUnits": "One, two and three shared electron pairs respectively",
+        "trapOrCondition": "Double and triple bonds contain a sigma framework plus extra pi bonding in higher study; at ICSE they are drawn as multiple shared pairs."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Classifying an unknown solid",
+        "problem": "An invented solid melts at 801°C, dissolves in water and its aqueous solution conducts electricity, while the solid does not. Classify it.",
+        "solutionSteps": [
+          "High melting point suggests strong ionic lattice forces",
+          "Insulating solid shows ions are locked in place",
+          "Conducting solution shows mobile ions after dissolving"
+        ],
+        "finalAnswer": "The substance is ionic, consistent with a salt such as sodium chloride."
+      },
+      {
+        "title": "Identifying polar covalent character",
+        "problem": "Hydrogen chloride gas dissolves in water to give a conducting acidic solution. Explain the bonding in gas and solution.",
+        "solutionSteps": [
+          "In HCl gas hydrogen and chlorine share a pair unequally because chlorine is more electronegative",
+          "The molecule is therefore polar covalent and exists as discrete molecules",
+          "In water the polar molecules ionise to H+ (as H3O+) and Cl- ions, which conduct"
+        ],
+        "finalAnswer": "HCl is polar covalent as a gas but ionises in water to mobile ions."
+      }
+    ],
+    "rapidRevision": [
+      "Ionic bond: electron transfer from metal to non-metal, producing cations and anions",
+      "Covalent bond: electron sharing between atoms, usually non-metals",
+      "Single, double and triple bonds share one, two and three pairs respectively",
+      "Polar covalent bonds share unequally; non-polar bonds share equally",
+      "Coordinate bond: both shared electrons donated by one atom",
+      "Ionic compounds conduct when molten or aqueous, not when solid",
+      "Covalent molecular compounds have low melting points and generally do not conduct",
+      "NH₄⁺ and H₃O⁺ are the standard coordinate-bond examples at ICSE"
+    ],
+    "mnemonics": [
+      "Ionic = Ions on the move only when melted or in solution",
+      "Coordinate = one atom Controls both electrons of the pair"
+    ],
+    "ncertHighlights": [
+      "Trap: covalent does not always mean non-polar; hydrogen chloride is the key polar example",
+      "Trap: aqueous hydrogen chloride conducts because it ionises, although HCl gas is covalent",
+      "Ionic compounds are lattices, so melting breaks attractions throughout the crystal",
+      "ICSE delta: coordinate bonding with dot structures is explicitly assessed and is often missed in rapid revision"
+    ],
+    "faqs": [
+      {
+        "question": "Why does solid sodium chloride not conduct electricity?",
+        "answer": "Its sodium and chloride ions are locked into a crystal lattice and cannot move to carry charge. On melting or dissolving, the ions become mobile and conduction occurs."
+      },
+      {
+        "question": "How is a coordinate bond different from an ordinary covalent bond?",
+        "answer": "In an ordinary covalent bond each atom contributes one electron to the shared pair. In a coordinate bond one atom contributes both electrons, as nitrogen does in forming NH₄⁺ from NH₃ and H⁺."
+      },
+      {
+        "question": "Why do covalent compounds usually have low melting points?",
+        "answer": "Melting only has to separate discrete molecules held by weak intermolecular forces. The strong bonds within each molecule remain intact, so little energy is needed."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-3-chemical-reactions-and-equations",
+    "slug": "chemical-reactions-and-equations",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 3,
+    "title": "Chemical Reactions and Equations",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Balanced equations, reaction types and oxidation-reduction language: the grammar every ICSE compound study, electrolysis case and salt preparation depends on.",
+    "readTime": "9 min",
+    "keyTakeaway": "A chemical equation must conserve atoms, so formulae are never changed while balancing; only coefficients are adjusted. Combination, decomposition, displacement, double displacement, neutralisation and precipitation patterns, together with oxidation as gain of oxygen or loss of hydrogen in school language, organise almost every reaction in the ICSE course.",
+    "sections": [
+      {
+        "heading": "Writing and Balancing Equations",
+        "paragraphs": [
+          "An equation lists reactants on the left and products on the right, with state symbols and conditions where relevant. Balancing follows the law of conservation of mass: atoms are neither created nor destroyed in a chemical reaction. Coefficients are therefore placed before formulae until the same number of each atom appears on both sides.",
+          "ICSE expects equations with observations and conditions, not merely symbols on paper. Heating, sunlight, catalyst, concentration and state symbols matter because the same reactants can give different products under different conditions. Copper oxide reduced by hydrogen on heating, for example, must show the heat condition to be chemically complete."
+        ],
+        "bullets": [
+          "Never change subscripts while balancing; change only coefficients",
+          "Check each element separately after balancing",
+          "Ionisation equations in aqueous solution use states such as (aq)",
+          "Preconditions such as heat, catalyst and concentrated acid must be written over the arrow"
+        ]
+      },
+      {
+        "heading": "Major Reaction Types",
+        "paragraphs": [
+          "Combination reactions join two or more reactants into one product, as when calcium oxide reacts with water to form slaked lime. Decomposition reactions break one reactant into two or more products by heat, electricity or light, as in heating calcium carbonate to calcium oxide and carbon dioxide. Both patterns must be distinguished from displacement, where a more reactive element replaces a less reactive one from its compound.",
+          "Double displacement reactions exchange ions between two compounds and often produce a precipitate, gas or water. Neutralisation between an acid and a base is the special case forming salt and water. Precipitation is recognised by an insoluble solid appearing when two aqueous solutions are mixed, and is a key test reaction in analytical chemistry."
+        ],
+        "bullets": [
+          "Combination: many reactants, one product",
+          "Decomposition: one reactant, many products",
+          "Displacement: more reactive element wins the partner",
+          "Double displacement: partners are exchanged; look for precipitate, gas or water"
+        ],
+        "table": {
+          "caption": "Reaction patterns with one balanced exemplar of each type",
+          "headers": [
+            "Type",
+            "General pattern",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Combination",
+              "A + B → AB",
+              "CaO + H₂O → Ca(OH)₂"
+            ],
+            [
+              "Decomposition",
+              "AB → A + B",
+              "CaCO₃ → CaO + CO₂ on heating"
+            ],
+            [
+              "Displacement",
+              "A + BC → AC + B",
+              "Zn + CuSO₄ → ZnSO₄ + Cu"
+            ],
+            [
+              "Double displacement / precipitation",
+              "AB + CD → AD + CB",
+              "NaCl + AgNO₃ → AgCl↓ + NaNO₃"
+            ],
+            [
+              "Neutralisation",
+              "Acid + base → salt + water",
+              "HCl + NaOH → NaCl + H₂O"
+            ]
+          ]
+        },
+        "callout": "Exam trap: never balance by altering a subscript. Changing H₂O to H₂O₂ changes the substance itself, not merely the quantity."
+      },
+      {
+        "heading": "Oxidation, Reduction and Exothermic Change",
+        "paragraphs": [
+          "At ICSE level oxidation is commonly introduced as gain of oxygen or loss of hydrogen, and reduction as the reverse. In the reaction of copper oxide with hydrogen, copper oxide is reduced to copper while hydrogen is oxidised to water. The electron formulation, oxidation is loss of electrons and reduction is gain of electrons, is consistent with this school description.",
+          "Reactions that release heat are exothermic, such as respiration and most combustion reactions. Reactions that absorb heat, such as decomposition of calcium carbonate, are endothermic. A catalyst speeds a reaction by providing an easier pathway without being consumed, a point used repeatedly in Haber, Ostwald and Contact processes."
+        ],
+        "bullets": [
+          "Oxidised substance gains oxygen or loses hydrogen",
+          "Reduced substance loses oxygen or gains hydrogen",
+          "Exothermic reactions release heat; endothermic reactions absorb heat",
+          "A catalyst is not consumed and does not change the products formed"
+        ]
+      },
+      {
+        "heading": "Observations Make the Equation Credible",
+        "paragraphs": [
+          "ICSE consistently rewards stating what is seen: colour change, precipitate, effervescence, gas evolved and temperature change. An equation without an observation loses the practical marking point. Zinc added to copper sulphate solution, for example, should be described as the blue colour fading while reddish-brown copper is deposited.",
+          "Gas tests belong to the same skill set. Hydrogen gives a pop with a burning splint, oxygen relights a glowing splint, carbon dioxide turns limewater milky, and ammonia turns damp red litmus blue. These observations connect reaction equations to the analytical and practical work examined throughout the course."
+        ],
+        "bullets": [
+          "State colour, precipitate, gas and smell observations explicitly",
+          "Effervescence usually signals a gas such as CO₂, H₂ or SO₂",
+          "A colour change must name both the starting and finishing colours",
+          "Conditions written over the arrow are part of the answer, not decoration"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Conservation of mass in balancing",
+        "formula": "$\\text{Total mass of reactants} = \\text{Total mass of products}$",
+        "variablesAndUnits": "Mass in grams or kilograms; equality holds only for a balanced equation",
+        "trapOrCondition": "If atom counts differ on the two sides, the equation is unbalanced however plausible it looks."
+      },
+      {
+        "name": "Displacement pattern",
+        "formula": "$\\text{A} + \\text{BC} \\rightarrow \\text{AC} + \\text{B}$",
+        "variablesAndUnits": "A must be more reactive than B in the reactivity series",
+        "trapOrCondition": "Copper cannot displace zinc from zinc sulphate because copper is less reactive."
+      },
+      {
+        "name": "Neutralisation pattern",
+        "formula": "$\\text{Acid} + \\text{Base} \\rightarrow \\text{Salt} + \\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "In ionic form H+ + OH- → H2O in aqueous solution",
+        "trapOrCondition": "A base need not be soluble; an alkali is a soluble base."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Balancing a decomposition",
+        "problem": "Balance the heating of calcium carbonate to calcium oxide and carbon dioxide and state the reaction type.",
+        "solutionSteps": [
+          "Write CaCO3 → CaO + CO2 with heat over the arrow",
+          "Count atoms: one Ca, one C and three O atoms appear on each side",
+          "No coefficients are needed because the equation already conserves atoms"
+        ],
+        "finalAnswer": "CaCO3 → CaO + CO2 on heating; an endothermic decomposition reaction."
+      },
+      {
+        "title": "Displacement observation",
+        "problem": "Zinc granules are added to blue copper sulphate solution. Predict the equation and observations.",
+        "solutionSteps": [
+          "Zinc is more reactive than copper, so it displaces copper from its salt",
+          "Zn + CuSO4 → ZnSO4 + Cu gives colourless zinc sulphate solution",
+          "The blue colour fades and reddish-brown copper deposits on the zinc"
+        ],
+        "finalAnswer": "Zn + CuSO4 → ZnSO4 + Cu; blue colour fades and brown copper is deposited."
+      }
+    ],
+    "rapidRevision": [
+      "Balance only with coefficients; never change subscripts",
+      "Combination joins reactants into one product; decomposition splits one reactant",
+      "Displacement requires a more reactive element replacing a less reactive one",
+      "Double displacement often yields a precipitate, gas or water",
+      "Neutralisation: acid + base → salt + water",
+      "Oxidation: gain of oxygen or loss of hydrogen at school level",
+      "Exothermic releases heat; endothermic absorbs heat",
+      "Always add conditions and visible observations to an ICSE equation"
+    ],
+    "mnemonics": [
+      "OIL RIG still helps: Oxidation Is Loss of electrons, Reduction Is Gain",
+      "Coefficients Count, subscripts Stay: change numbers in front, never inside formulae"
+    ],
+    "ncertHighlights": [
+      "Trap: altering subscripts to balance an equation changes the chemical substance",
+      "Trap: a precipitate arrow and its colour must both be stated where applicable",
+      "Displacement goes only down the reactivity series, never upwards",
+      "ICSE delta: every compound study expects balanced equations with conditions and observations"
+    ],
+    "faqs": [
+      {
+        "question": "Why must an equation be balanced?",
+        "answer": "Atoms are conserved in a chemical reaction. Equal atom numbers on both sides satisfy conservation of mass and show the correct reacting proportions."
+      },
+      {
+        "question": "What is the difference between decomposition and displacement?",
+        "answer": "Decomposition breaks one compound into simpler products. Displacement involves two reactants in which a more reactive element takes the place of a less reactive element in a compound."
+      },
+      {
+        "question": "Does a catalyst appear in the final equation over the reactants?",
+        "answer": "The catalyst is written as a condition over the arrow, such as iron in the Haber process, because it speeds the reaction without being consumed or appearing as a product."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-4-mole-concept-and-stoichiometry",
+    "slug": "mole-concept-and-stoichiometry",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 4,
+    "title": "Mole Concept and Stoichiometry",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Counting atoms by weighing them: moles, molar volume at STP, Gay-Lussac volumes, vapour density and empirical formula calculations.",
+    "readTime": "10 min",
+    "keyTakeaway": "One mole contains 6.02 × 10²³ particles and its mass in grams is numerically the molar mass. At STP one mole of an ideal gas occupies 22.4 litres, so mole, mass and gas-volume questions are three views of the same ratio. Empirical formulae come from converting percentage composition into the simplest atom ratio.",
+    "sections": [
+      {
+        "heading": "The Mole and Molar Mass",
+        "paragraphs": [
+          "Atoms and molecules are far too numerous to count individually, so chemists count them in moles. One mole of any particles contains Avogadro number of particles, about 6.02 × 10²³. The mass of one mole in grams is the molar mass, obtained from relative atomic or molecular masses using u values as gram quantities.",
+          "For a pure substance, moles equal mass divided by molar mass. Twelve grams of carbon contain one mole of atoms, eighteen grams of water contain one mole of molecules, and forty grams of sodium hydroxide contain one mole of formula units. The particle named must always be stated, because one mole of atoms, molecules and ions are different counts."
+        ],
+        "bullets": [
+          "n = m ÷ M links moles, mass and molar mass",
+          "Avogadro number is approximately 6.02 × 10²³ particles per mole",
+          "Molar mass of H₂SO₄ is 2 + 32 + 64 = 98 g/mol using school atomic masses",
+          "Always name the particle: atoms, molecules, ions or formula units"
+        ]
+      },
+      {
+        "heading": "Gay-Lussac, Avogadro and Molar Volume at STP",
+        "paragraphs": [
+          "Gay-Lussac law states that gases react in simple whole-number ratios by volume at the same temperature and pressure. Hydrogen and oxygen combine in a 2:1 volume ratio, matching the coefficients in 2H₂ + O₂ → 2H₂O. Avogadro law explains why: equal volumes of gases at the same temperature and pressure contain equal numbers of molecules.",
+          "At STP, meaning 273 K and 1 atmosphere in ICSE usage, one mole of an ideal gas occupies 22.4 litres. This molar volume converts gas volume to moles directly. ICSE stoichiometry questions use the equation ratio together with this volume to find reacting gas volumes without weighing anything."
+        ],
+        "bullets": [
+          "Gas volume ratios equal mole ratios at the same temperature and pressure",
+          "Molar volume at ICSE STP is 22.4 L per mole",
+          "Equal volumes contain equal molecule numbers, not equal masses",
+          "STP in this course means 273 K and 1 atm, giving 22.4 L/mol"
+        ],
+        "table": {
+          "caption": "Converting between mass, moles and gas volume at STP",
+          "headers": [
+            "Given",
+            "Find moles by",
+            "Then find"
+          ],
+          "rows": [
+            [
+              "Mass m of a substance",
+              "n = m ÷ M",
+              "Mass of another reactant or product from the equation ratio"
+            ],
+            [
+              "Gas volume V at STP",
+              "n = V ÷ 22.4",
+              "Volume of another gas from the mole ratio in the equation"
+            ],
+            [
+              "Amount n in moles",
+              "m = n × M and V = n × 22.4 for a gas",
+              "Either mass or STP gas volume as required"
+            ],
+            [
+              "Vapour density VD",
+              "Molecular mass M = 2 × VD",
+              "Molecular formula from empirical formula and molar mass"
+            ]
+          ]
+        },
+        "callout": "Exam trap: 22.4 L/mol belongs to STP at 1 atm. Do not mix it with room-temperature molar volume of about 24 L/mol unless the question states those conditions."
+      },
+      {
+        "heading": "Empirical and Molecular Formulae",
+        "paragraphs": [
+          "The empirical formula gives the simplest whole-number ratio of atoms in a compound, while the molecular formula gives the actual number in one molecule. Glucose has molecular formula C₆H₁₂O₆ but empirical formula CH₂O. Benzene, C₆H₆, has empirical formula CH, showing that the two formulae often differ by a whole-number multiple.",
+          "From percentage composition, assume 100 g of compound so percentages become grams. Divide each mass by its atomic mass to get moles of atoms, divide through by the smallest value, and round to integers. If the molar mass is known, divide it by the empirical formula mass to find the multiplier for the molecular formula."
+        ],
+        "bullets": [
+          "Assume 100 g so percentage equals mass in grams",
+          "Mass ÷ atomic mass gives relative moles of each element",
+          "Divide by the smallest mole value and round to whole numbers",
+          "Molecular formula = empirical formula × (molar mass ÷ empirical formula mass)"
+        ]
+      },
+      {
+        "heading": "Simple Stoichiometry from a Balanced Equation",
+        "paragraphs": [
+          "ICSE calculations are deliberately simple equation-based problems. The balanced equation supplies the mole ratio, which is converted to mass through molar masses or to gas volume through 22.4 L/mol. Coefficients are mole ratios only after the equation is balanced; atom subscripts inside formulae never change.",
+          "A reliable routine is: write and balance the equation, find moles of the given substance, apply the coefficient ratio, then convert the required substance to mass or volume. Percentage composition and limiting-reagent depth beyond simple cases are trimmed in CISCE scope, so accuracy in ratio handling matters more than advanced algebra."
+        ],
+        "bullets": [
+          "Balance the equation before any calculation",
+          "Use moles as the bridge between mass and gas volume",
+          "Coefficient ratio equals mole ratio equals gas volume ratio at fixed conditions",
+          "State units at every step: g/mol, mol and litres"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Moles from mass",
+        "formula": "$n = \\frac{m}{M}$",
+        "variablesAndUnits": "n in mol, m in g, M molar mass in g/mol",
+        "trapOrCondition": "Use the molar mass of the named particle; for CaCl2 the formula unit mass is 111 g/mol on school values."
+      },
+      {
+        "name": "Molar volume relation at STP",
+        "formula": "$V = 22.4 \\times n$",
+        "variablesAndUnits": "V in litres at 273 K and 1 atm, n in mol",
+        "trapOrCondition": "For liquid or solid volume this relation does not apply; it is for gases at STP."
+      },
+      {
+        "name": "Vapour density and molecular mass",
+        "formula": "$M = 2 \\times VD$",
+        "variablesAndUnits": "M in g/mol, VD unitless relative to hydrogen gas molecule mass 2",
+        "trapOrCondition": "VD is relative molecular mass divided by 2 because the reference molecule H2 has relative molecular mass 2."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Moles and volume of carbon dioxide",
+        "problem": "Find the moles and STP volume of 11 g of carbon dioxide. Molar mass of CO2 is 44 g/mol.",
+        "solutionSteps": [
+          "n = m ÷ M = 11 ÷ 44 = 0.25 mol",
+          "At STP, V = 22.4 × 0.25 = 5.6 L",
+          "The answer names 0.25 mol of CO2 molecules occupying 5.6 L at STP"
+        ],
+        "finalAnswer": "11 g CO2 is 0.25 mol, occupying 5.6 L at STP."
+      },
+      {
+        "title": "Empirical formula from percentages",
+        "problem": "A compound has percentage composition carbon 40%, hydrogen 6.7% and oxygen 53.3%. Find its empirical formula.",
+        "solutionSteps": [
+          "Assume 100 g: C 40 g, H 6.7 g, O 53.3 g",
+          "Moles: C 40÷12 = 3.33, H 6.7÷1 = 6.7, O 53.3÷16 = 3.33",
+          "Divide by 3.33 gives C:H:O = 1:2:1, so the empirical formula is CH2O"
+        ],
+        "finalAnswer": "Empirical formula is CH2O; the molecular formula needs the molar mass to fix the multiple."
+      }
+    ],
+    "rapidRevision": [
+      "One mole has 6.02 × 10²³ particles and mass numerically equal to molar mass in grams",
+      "n = m ÷ M is the central mass-mole relation",
+      "Gay-Lussac: reacting gas volumes are in simple whole-number ratios",
+      "Avogadro: equal gas volumes at same conditions hold equal molecule numbers",
+      "At ICSE STP one mole of gas occupies 22.4 L",
+      "Vapour density × 2 = molecular mass",
+      "Empirical formula is the simplest atom ratio from percentage composition",
+      "Molecular formula = empirical formula × molar mass ÷ empirical formula mass"
+    ],
+    "mnemonics": [
+      "Mass to Moles: Divide by Molar mass; Moles to Gas Volume: multiply by 22.4",
+      "Percent to Formula: Grams, then Moles, then Divide by Smallest"
+    ],
+    "ncertHighlights": [
+      "Trap: equal volumes of gases contain equal numbers of molecules, not equal masses",
+      "Trap: STP here is 273 K and 1 atm, so use 22.4 L/mol",
+      "Empirical formula steps are examinable items: assume 100 g, divide by atomic mass, divide by smallest, round",
+      "ICSE delta: Gay-Lussac and Avogadro volume reasoning is assessed directly, not only mole-mass arithmetic"
+    ],
+    "faqs": [
+      {
+        "question": "Why does one mole of oxygen weigh 32 g while one mole of hydrogen weighs 2 g?",
+        "answer": "Both contain Avogadro number of molecules, but an oxygen molecule has relative molecular mass 32 while a hydrogen molecule has relative molecular mass 2, so their molar masses differ."
+      },
+      {
+        "question": "How is vapour density used to find a molecular formula?",
+        "answer": "Molecular mass equals twice the vapour density. Dividing this by the empirical formula mass gives a whole-number multiplier applied to every subscript in the empirical formula."
+      },
+      {
+        "question": "Can molar volume be used for sodium chloride solution?",
+        "answer": "No. The 22.4 L/mol relation applies to gases at STP only. Solids and liquids need mass and density calculations instead."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-5-acids-bases-and-salts",
+    "slug": "acids-bases-and-salts",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 5,
+    "title": "Acids, Bases and Salts",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Definitions by ions, indicator colours, strength versus concentration, salt families and the six standard preparations ICSE asks by name.",
+    "readTime": "10 min",
+    "keyTakeaway": "An acid gives H⁺ in aqueous solution and a base gives OH⁻; a soluble base is an alkali. Neutralisation H⁺ + OH⁻ → H₂O is the ionic heart of salt formation. ICSE extends the NCERT chapter with acid/base classification, normal, acid, basic and complex salts, and six specified preparation routes.",
+    "sections": [
+      {
+        "heading": "Definitions by Ions and Indicators",
+        "paragraphs": [
+          "In aqueous solution an acid produces hydrogen ions, represented as H⁺ or H₃O⁺, while a base produces hydroxide ions OH⁻. Hydrochloric acid ionises essentially completely, whereas ethanoic acid ionises only slightly. An alkali is simply a soluble base such as sodium hydroxide or potassium hydroxide, so every alkali is a base but not every base is an alkali.",
+          "Indicators reveal the presence of these ions by colour changes. Blue litmus turns red in acid, methyl orange is red in acid and yellow in alkali, and phenolphthalein is colourless in acid and pink in alkali. pH paper gives a qualitative estimate from 0 to 14, with 7 neutral at room temperature."
+        ],
+        "bullets": [
+          "Acid in water gives H⁺/H₃O⁺ ions; base in water gives OH⁻ ions",
+          "Alkali means a soluble base, not any base",
+          "Litmus: acid turns blue litmus red; alkali turns red litmus blue",
+          "Phenolphthalein: colourless in acid, pink in alkali"
+        ]
+      },
+      {
+        "heading": "Classification: Strength, Concentration, Basicity and Acidity",
+        "paragraphs": [
+          "Strength describes the extent of ionisation, concentration describes how much solute is dissolved per unit volume. A concentrated weak acid can still contain more unionised molecules than a dilute strong acid. Hydrochloric, nitric and sulphuric acids are strong in dilute aqueous solution, while ethanoic acid is weak.",
+          "Basicity of an acid is the number of replaceable H⁺ ions per molecule: HCl is monobasic, H₂SO₄ dibasic and H₃PO₄ tribasic. Acidity of a base is its number of OH⁻ ions per formula unit: NaOH is monoacidic and Ca(OH)₂ is diacidic. These numbers predict how many moles of alkali neutralise one mole of acid."
+        ],
+        "bullets": [
+          "Strong versus weak is about ionisation; concentrated versus dilute is about amount per volume",
+          "Basicity counts H⁺ per acid molecule; acidity of a base counts OH⁻ per formula unit",
+          "H₂SO₄ supplies two H⁺ ions, so it neutralises two moles of NaOH per mole",
+          "Neutral solution has equal H⁺ and OH⁻ behaviour by indicator test, pH 7 at room temperature"
+        ],
+        "table": {
+          "caption": "Indicator colours and salt families frequently tested",
+          "headers": [
+            "Item",
+            "In acid",
+            "In alkali / neutral"
+          ],
+          "rows": [
+            [
+              "Litmus",
+              "Blue → red",
+              "Red → blue in alkali"
+            ],
+            [
+              "Methyl orange",
+              "Red",
+              "Yellow; orange near neutral"
+            ],
+            [
+              "Phenolphthalein",
+              "Colourless",
+              "Pink in alkali"
+            ],
+            [
+              "Normal salt example",
+              "NaCl from HCl + NaOH",
+              "Na₂SO₄ from H₂SO₄ + 2NaOH"
+            ],
+            [
+              "Acid salt example",
+              "NaHCO₃ retains one replaceable H",
+              "NaHSO₄ retains one replaceable H"
+            ],
+            [
+              "Basic salt example",
+              "Malachite Cu₂(OH)₂CO₃ as a school example",
+              "Contains OH⁻ and an acid residue together"
+            ]
+          ]
+        },
+        "callout": "Exam trap: concentrated and strong are not synonyms. Concentrated tells how much acid is present per volume; strong tells how completely it ionises."
+      },
+      {
+        "heading": "Types of Salts",
+        "paragraphs": [
+          "A normal salt forms when replaceable hydrogen of an acid is fully replaced by a metal or ammonium radical, as in NaCl, CaSO₄ and (NH₄)₂SO₄. An acid salt still retains replaceable hydrogen, exemplified by sodium hydrogencarbonate NaHCO₃ and sodium hydrogen sulphate NaHSO₄. A basic salt retains hydroxide alongside the acid residue, as in basic copper carbonate Cu₂(OH)₂CO₃.",
+          "A complex salt contains a complex ion that survives in solution, such as potassium ferrocyanide K₄[Fe(CN)₆] with complex anion [Fe(CN)₆]⁴⁻. Double salts such as potash alum K₂SO₄·Al₂(SO₄)₃·24H₂O instead dissociate into their simple ions in solution. ICSE expects the normal, acid, basic and complex categories with clear examples."
+        ],
+        "bullets": [
+          "Normal salt: no replaceable H⁺ and no OH⁻ remains from the neutralisation",
+          "Acid salt: at least one replaceable hydrogen remains",
+          "Basic salt: hydroxyl remains together with the acid anion",
+          "Complex salt: a complex ion persists in aqueous solution"
+        ]
+      },
+      {
+        "heading": "Preparations and Action of Dilute Acids on Salts",
+        "paragraphs": [
+          "ICSE specifies six preparation routes for normal salts: metal with dilute acid, metal carbonate or hydrogencarbonate with acid, base or alkali neutralisation, insoluble metal oxide or hydroxide with acid, and precipitation by double decomposition, with soluble-salt routes completed by evaporation or crystallisation where needed. Zinc with dilute sulphuric acid, calcium carbonate with dilute hydrochloric acid and barium chloride with sodium sulphate illustrate the gas-evolving and precipitation methods.",
+          "Dilute acids reveal anions in salts in predictable ways. Carbonates and hydrogencarbonates effervesce giving CO₂ that turns limewater milky; sulphites give SO₂ with a burning-sulphur smell that turns acidified dichromate green; sulphides give H₂S with rotten-egg smell that blackens lead acetate paper. These action tests form the anion side of analytical chemistry."
+        ],
+        "bullets": [
+          "Metal + dilute acid → salt + hydrogen is safest for reactive metals such as zinc",
+          "Carbonate + acid → salt + water + carbon dioxide",
+          "Precipitation suits insoluble salts made from two soluble reactants",
+          "Keep acid in slight excess where boiling off excess acid is easy, but use titration for soluble salt plus alkali routes"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ionic neutralisation",
+        "formula": "$\\text{H}^{+} + \\text{OH}^{-} \\rightarrow \\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Ions in aqueous solution; salt cation and anion remain in solution unless precipitated",
+        "trapOrCondition": "The full equation HCl + NaOH → NaCl + H2O and the ionic equation answer different marking points; include both where asked."
+      },
+      {
+        "name": "Dibasic acid neutralisation",
+        "formula": "$\\text{H}_{2}\\text{SO}_{4} + 2\\text{NaOH} \\rightarrow \\text{Na}_{2}\\text{SO}_{4} + 2\\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Two OH- ions neutralise the two H+ ions from one sulphuric acid molecule",
+        "trapOrCondition": "Sulphuric acid is dibasic, so equimolar acid and alkali gives the acid salt NaHSO4, not the normal salt."
+      },
+      {
+        "name": "Carbonate salt with dilute acid",
+        "formula": "$\\text{CaCO}_{3} + 2\\text{HCl} \\rightarrow \\text{CaCl}_{2} + \\text{H}_{2}\\text{O} + \\text{CO}_{2}$",
+        "variablesAndUnits": "Effervescence of CO2 turns limewater milky",
+        "trapOrCondition": "Barium carbonate is a simpler insoluble example; marble reacts slowly and coats with insoluble sulphate in sulphuric acid."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Preparing zinc sulphate",
+        "problem": "Give a preparation of zinc sulphate crystals from zinc, with equation and observation.",
+        "solutionSteps": [
+          "Add excess zinc granules to dilute sulphuric acid and warm gently",
+          "Zn + H2SO4 → ZnSO4 + H2 gives effervescence of hydrogen",
+          "Filter off excess zinc, concentrate the filtrate and crystallise ZnSO4·7H2O on cooling"
+        ],
+        "finalAnswer": "Zn + H2SO4 → ZnSO4 + H2, followed by filtration, evaporation and crystallisation."
+      },
+      {
+        "title": "Identifying a carbonate salt",
+        "problem": "A salt effervesces with dilute hydrochloric acid and the gas turns limewater milky. Identify the anion and justify.",
+        "solutionSteps": [
+          "Effervescence with dilute acid is characteristic of carbonate or hydrogencarbonate",
+          "CO2 from CO3 2- + 2H+ → CO2 + H2O turns Ca(OH)2 solution milky as CaCO3 forms",
+          "No sulphur smell or dichromate change is reported, ruling out sulphite"
+        ],
+        "finalAnswer": "The anion is carbonate (or hydrogencarbonate), because CO2 is evolved and confirmed by limewater."
+      }
+    ],
+    "rapidRevision": [
+      "Acid gives H⁺/H₃O⁺ in water; base gives OH⁻; alkali is a soluble base",
+      "Neutralisation ionic equation: H⁺ + OH⁻ → H₂O",
+      "Strong is ionisation extent; concentrated is amount per volume",
+      "HCl monobasic, H₂SO₄ dibasic, H₃PO₄ tribasic",
+      "Normal, acid, basic and complex salts must each be exemplified",
+      "Six salt preparations centre on metal, carbonate, oxide/base, neutralisation and precipitation routes",
+      "Carbonates give CO₂ with dilute acid; limewater turns milky",
+      "Indicator set: litmus, methyl orange and phenolphthalein colours in acid and alkali"
+    ],
+    "mnemonics": [
+      "Strong = Splits fully; Concentrated = Crowded with solute",
+      "Acid salts keep H, Basic salts keep OH, Normal salts keep Neither"
+    ],
+    "ncertHighlights": [
+      "Trap: a soluble base is an alkali; insoluble bases such as CuO act as bases without being alkalis",
+      "Trap: NaHCO₃ is an acid salt because one replaceable hydrogen remains",
+      "Dibasic H₂SO₄ needs two NaOH for a normal salt; one NaOH gives NaHSO₄",
+      "ICSE delta: salt taxonomy, acid/base classifications and named preparation methods carry direct marks"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a strong acid and a concentrated acid?",
+        "answer": "Strong means almost completely ionised in solution; concentrated means a large amount of acid is dissolved per unit volume. Dilute hydrochloric acid is strong but not concentrated, while concentrated ethanoic acid is weak but concentrated."
+      },
+      {
+        "question": "Why is sodium hydrogencarbonate called an acid salt?",
+        "answer": "It still contains one replaceable hydrogen ion that can be neutralised further, for example by sodium hydroxide to give sodium carbonate and water."
+      },
+      {
+        "question": "Which preparation route suits an insoluble salt such as barium sulphate?",
+        "answer": "Precipitation by double decomposition: BaCl₂(aq) + Na₂SO₄(aq) → BaSO₄↓ + 2NaCl(aq), followed by filtration, washing and drying of the white precipitate."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-6-analytical-chemistry-cation-and-anion-tests",
+    "slug": "analytical-chemistry-cation-and-anion-tests",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 6,
+    "title": "Analytical Chemistry: Cation and Anion Tests",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "The ICSE signature skill: dropwise versus excess sodium hydroxide and ammonium hydroxide precipitate colours that identify six cations, plus anion gas and precipitate tests.",
+    "readTime": "11 min",
+    "keyTakeaway": "Analytical chemistry in ICSE is a colour code. Sodium or potassium hydroxide precipitates metal hydroxides, and excess behaviour separates amphoteric cases such as zinc, aluminium and lead from iron, copper, magnesium and calcium. Ammonium hydroxide then discriminates copper and zinc, while ammonium salts are detected by ammonia evolved on warming with alkali.",
+    "sections": [
+      {
+        "heading": "Cation Tests with NaOH/KOH: Dropwise and in Excess",
+        "paragraphs": [
+          "A few drops of sodium hydroxide solution are added to the salt solution, the precipitate colour is noted, and more alkali is added to test solubility in excess. Ferric iron Fe³⁺ gives a brown precipitate of Fe(OH)₃ insoluble in excess, ferrous iron Fe²⁺ gives a green precipitate that darkens in air, and copper Cu²⁺ gives a pale blue precipitate of Cu(OH)₂ insoluble in excess.",
+          "Zinc Zn²⁺ and aluminium Al³⁺ give white gelatinous hydroxides that dissolve in excess NaOH because they are amphoteric. Lead Pb²⁺ gives a white precipitate that also dissolves in excess NaOH on warming to give a colourless plumbite solution. Magnesium Mg²⁺ and calcium Ca²⁺ give white precipitates insoluble in excess NaOH, so ammonium hydroxide is needed to separate Mg²⁺ from Ca²⁺."
+        ],
+        "bullets": [
+          "Brown Fe(OH)₃ precipitate: Fe³⁺ present, insoluble in excess alkali",
+          "Green Fe(OH)₂ precipitate: Fe²⁺ present, browns on exposure to air",
+          "Pale blue Cu(OH)₂ precipitate: Cu²⁺ present, insoluble in excess NaOH",
+          "White and soluble in excess NaOH: Zn²⁺, Al³⁺ or Pb²⁺ hydroxides"
+        ]
+      },
+      {
+        "heading": "Ammonium Hydroxide as the Discriminating Reagent",
+        "paragraphs": [
+          "Ammonium hydroxide, a weak alkali, gives similar first precipitates but different excess behaviour in the two famous cases. Copper hydroxide dissolves in excess NH₄OH to give a deep blue solution from the tetraamminecopper(II) ion, while zinc hydroxide dissolves in excess NH₄OH to give a colourless solution. White aluminium hydroxide remains insoluble in excess NH₄OH, unlike zinc hydroxide.",
+          "Magnesium gives a white precipitate with NH₄OH that is insoluble in excess, whereas calcium gives no precipitate with NH₄OH under school conditions because calcium hydroxide is sufficiently soluble not to precipitate from the weakly alkaline reagent. Lead hydroxide is white and insoluble in excess NH₄OH. Together the two alkalis therefore identify Fe, Cu, Zn, Ca, Mg, Pb and Al without ambiguity."
+        ],
+        "bullets": [
+          "Deep blue solution in excess NH₄OH is diagnostic of Cu²⁺",
+          "Colourless solution in excess NH₄OH distinguishes Zn²⁺ from Al³⁺",
+          "No precipitate with NH₄OH but white precipitate with NaOH indicates Ca²⁺",
+          "White precipitate insoluble in excess with both alkalis indicates Mg²⁺ or Pb²⁺, separated by excess NaOH behaviour"
+        ],
+        "table": {
+          "caption": "Cation identification chart: precipitate with alkali, dropwise and in excess",
+          "headers": [
+            "Cation",
+            "NaOH dropwise → excess",
+            "NH₄OH dropwise → excess"
+          ],
+          "rows": [
+            [
+              "Fe³⁺",
+              "Brown ppt → insoluble in excess",
+              "Brown ppt → insoluble in excess"
+            ],
+            [
+              "Fe²⁺",
+              "Green ppt → insoluble; browns in air",
+              "Green ppt → insoluble"
+            ],
+            [
+              "Cu²⁺",
+              "Pale blue ppt → insoluble in excess",
+              "Pale blue ppt → deep blue solution in excess"
+            ],
+            [
+              "Zn²⁺",
+              "White ppt → dissolves in excess to colourless solution",
+              "White ppt → dissolves in excess to colourless solution"
+            ],
+            [
+              "Al³⁺",
+              "White ppt → dissolves in excess to colourless solution",
+              "White ppt → insoluble in excess"
+            ],
+            [
+              "Pb²⁺",
+              "White ppt → dissolves in excess on warming",
+              "White ppt → insoluble in excess"
+            ],
+            [
+              "Mg²⁺",
+              "White ppt → insoluble in excess",
+              "White ppt → insoluble in excess"
+            ],
+            [
+              "Ca²⁺",
+              "White ppt → insoluble in excess",
+              "No precipitate under school conditions"
+            ]
+          ]
+        },
+        "callout": "Exam trap: zinc and aluminium hydroxides both dissolve in excess sodium hydroxide. Excess ammonium hydroxide separates them: zinc dissolves, aluminium does not."
+      },
+      {
+        "heading": "Ammonium Salts and Amphoteric Behaviour",
+        "paragraphs": [
+          "Ammonium salts NH₄⁺ are detected by warming the salt solution or mixture with sodium hydroxide. Ammonia gas is evolved with a pungent smell, turns damp red litmus blue and gives white fumes of ammonium chloride with concentrated hydrochloric acid: NH₄Cl + NaOH → NaCl + NH₃ + H₂O on heating. Ammonia is not evolved by simply adding cold dilute alkali in the same recognisable way, so warming must be stated.",
+          "Amphoteric substances react with both acids and alkalis. Zinc, aluminium and lead are the school metal examples: zinc and aluminium liberate hydrogen with hot concentrated NaOH, their oxides and hydroxides dissolve in excess alkali, and lead reacts with hot concentrated alkali in presence of air. These reactions explain the excess-alkali solubility used in the cation chart."
+        ],
+        "bullets": [
+          "NH₄⁺ test: warm with NaOH, NH₃ turns damp red litmus blue",
+          "Zn(OH)₂, Al(OH)₃ and Pb(OH)₂ are amphoteric hydroxides",
+          "Zinc with hot NaOH gives sodium zincate and hydrogen",
+          "Copper hydroxide is not amphoteric under school conditions, unlike zinc hydroxide"
+        ]
+      },
+      {
+        "heading": "Anion Tests: Gases and Precipitates",
+        "paragraphs": [
+          "Carbonate and sulphite are tested by adding dilute acid to the salt. Carbonate gives CO₂ that turns limewater milky without a sulphur smell, while sulphite gives SO₂ with a burning-sulphur smell that turns acidified potassium dichromate from orange to green. Sulphide salts give H₂S with dilute acid, identified by rotten-egg smell and blackening of lead acetate paper.",
+          "Halide and sulphate anions are tested by precipitation. Acidifying with dilute nitric acid and adding silver nitrate gives white AgCl for chloride, pale yellow AgBr for bromide and yellow AgI for iodide; adding barium chloride in dilute hydrochloric acid gives a white BaSO₄ precipitate insoluble in acid for sulphate. Nitrate is confirmed by the brown ring test with iron(II) sulphate and concentrated sulphuric acid."
+        ],
+        "bullets": [
+          "CO₃²⁻ + dilute acid → CO₂, limewater milky",
+          "SO₃²⁻ + dilute acid → SO₂, acidified dichromate orange to green",
+          "Cl⁻, Br⁻, I⁻ with AgNO₃/HNO₃: white, pale yellow and yellow precipitates",
+          "SO₄²⁻ with BaCl₂/HCl: white BaSO₄ insoluble in acid; NO₃⁻ gives brown ring test"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Copper hydroxide and excess ammonia",
+        "formula": "$\\text{Cu}^{2+} + 2\\text{OH}^{-} \\rightarrow \\text{Cu(OH)}_{2}\\downarrow$",
+        "variablesAndUnits": "Pale blue precipitate; excess NH4OH dissolves it to deep blue [Cu(NH3)4]2+ solution",
+        "trapOrCondition": "Copper hydroxide does not dissolve in excess NaOH; the deep blue excess test needs NH4OH."
+      },
+      {
+        "name": "Zinc hydroxide dissolving in excess alkali",
+        "formula": "$\\text{Zn(OH)}_{2} + 2\\text{NaOH} \\rightarrow \\text{Na}_{2}\\text{ZnO}_{2} + 2\\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Amphoteric dissolution to sodium zincate; school equation",
+        "trapOrCondition": "Aluminium hydroxide also dissolves in excess NaOH but not in excess NH4OH."
+      },
+      {
+        "name": "Ammonium salt test",
+        "formula": "$\\text{NH}_{4}\\text{Cl} + \\text{NaOH} \\xrightarrow{\\Delta} \\text{NaCl} + \\text{NH}_{3} + \\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "NH3 detected by damp red litmus turning blue and white fumes with HCl",
+        "trapOrCondition": "Warm the mixture; cold alkali alone is not the stated school test."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Identifying a white-precipitate cation",
+        "problem": "A salt solution gives a white precipitate with NaOH that dissolves in excess, and a white precipitate with NH4OH that also dissolves in excess. Identify the cation.",
+        "solutionSteps": [
+          "White hydroxide soluble in excess NaOH suggests Zn2+, Al3+ or Pb2+",
+          "Solubility in excess NH4OH occurs for zinc hydroxide but not aluminium or lead hydroxide",
+          "Hence the precipitate is Zn(OH)2 dissolving as a colourless ammine complex"
+        ],
+        "finalAnswer": "Zn²⁺ is present, because Zn(OH)₂ is white and dissolves in excess of both alkalis."
+      },
+      {
+        "title": "Anion test sequence",
+        "problem": "A salt gives no gas with dilute acid; with dilute HNO3 and AgNO3 it gives a yellow precipitate insoluble in dilute ammonia. Identify likely anion.",
+        "solutionSteps": [
+          "No effervescence rules out carbonate, sulphite and sulphide under the stated test",
+          "Silver nitrate in nitric acid precipitates halides as silver salts",
+          "Yellow AgI, insoluble in ammonia, is diagnostic of iodide"
+        ],
+        "finalAnswer": "The anion is iodide, I⁻, giving yellow AgI precipitate."
+      }
+    ],
+    "rapidRevision": [
+      "Cation tests use NaOH/KOH and NH4OH dropwise, then in excess",
+      "Fe³⁺ brown ppt, Fe²⁺ green ppt, Cu²⁺ pale blue ppt",
+      "Cu(OH)₂ dissolves in excess NH4OH to deep blue solution",
+      "Zn(OH)₂ dissolves in excess NaOH and excess NH4OH; Al(OH)₃ only in excess NaOH",
+      "Ca²⁺: white ppt with NaOH, none with NH4OH; Mg²⁺: white ppt with both, insoluble in excess",
+      "NH₄⁺ warmed with NaOH evolves NH₃ turning damp red litmus blue",
+      "Carbonate gives CO₂ with dilute acid; sulphite gives SO₂ turning dichromate green",
+      "Sulphate gives white BaSO₄ with BaCl₂/HCl; nitrate gives brown ring test"
+    ],
+    "mnemonics": [
+      "Copper turns Deep Blue in excess ammonia: Cu plus NH4OH excess equals blue complex",
+      "Zinc Dissolves in both, Aluminium only in NaOH excess"
+    ],
+    "ncertHighlights": [
+      "Trap: brown precipitate is Fe³⁺, green precipitate is Fe²⁺; do not write iron(III) for the green precipitate",
+      "Zn²⁺ and Al³⁺ both give white precipitates soluble in excess NaOH; NH4OH excess separates them",
+      "Ca²⁺ gives no precipitate with NH4OH but Mg²⁺ does, both giving white precipitates with NaOH",
+      "ICSE delta: this chapter is wholly fresh relative to NCERT and is assessed as observations plus equations"
+    ],
+    "faqs": [
+      {
+        "question": "How is Cu²⁺ distinguished from other blue-green cations?",
+        "answer": "Its pale blue hydroxide precipitate is insoluble in excess NaOH but dissolves in excess NH4OH to give an unmistakable deep blue solution."
+      },
+      {
+        "question": "Why is excess alkali tested after dropwise addition?",
+        "answer": "The first precipitate identifies a hydroxide colour, while excess behaviour reveals amphoterism or complex formation, which separates zinc, aluminium, lead, copper and magnesium cases."
+      },
+      {
+        "question": "How is an ammonium salt tested?",
+        "answer": "Warm the salt with sodium hydroxide solution. Ammonia is evolved, recognised by its pungent smell, damp red litmus turning blue, and white fumes in concentrated hydrochloric acid."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-7-electrolysis",
+    "slug": "electrolysis",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 7,
+    "title": "Electrolysis",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Ion migration and selective discharge in three named electrolyses, then electroplating with nickel and silver and copper electrorefining.",
+    "readTime": "10 min",
+    "keyTakeaway": "Electrolysis is decomposition by electric current in an electrolyte. Cations move to the cathode and are reduced, anions move to the anode and are oxidised, and the products depend on which ions are preferentially discharged. Molten lead bromide, acidified water and aqueous copper sulphate with platinum or copper electrodes are the compulsory ICSE cases.",
+    "sections": [
+      {
+        "heading": "Electrolytes, Non-Electrolytes and Ion Migration",
+        "paragraphs": [
+          "Electrolytes conduct electricity because they contain mobile ions, either molten ionic compounds or aqueous solutions of ionic compounds and some acids. Non-electrolytes such as glucose solution and pure covalent liquids do not conduct because they contain molecules rather than free ions. Molecular substances may ionise in water, as hydrogen chloride does, and then their solutions become electrolytes.",
+          "In electrolysis the positive terminal attracts anions and the negative terminal attracts cations. Cations are discharged at the cathode by gaining electrons, a reduction, while anions are discharged at the anode by losing electrons, an oxidation. The electrode materials matter because an active electrode such as copper can itself be oxidised, unlike inert platinum."
+        ],
+        "bullets": [
+          "Electrolyte: molten ionic compound or ionic/acid solution with mobile ions",
+          "Non-electrolyte: no mobile ions, so no conduction and no electrolysis",
+          "Cations → cathode (negative), reduction by electron gain",
+          "Anions → anode (positive), oxidation by electron loss"
+        ]
+      },
+      {
+        "heading": "Selective (Preferential) Discharge",
+        "paragraphs": [
+          "When several ions could be discharged, the product is decided by ion concentration, the nature of the electrode and the discharge tendency of the ions. In aqueous solutions water provides H⁺ and OH⁻ alongside the salt ions, so school questions must compare the salt ion with hydrogen or hydroxide at each electrode.",
+          "At the cathode copper ions are discharged in preference to hydrogen ions from aqueous copper sulphate, giving copper metal rather than hydrogen gas. At the anode hydroxide ions are discharged in preference to sulphate ions with inert electrodes, giving oxygen and leaving sulphuric acid behind. Changing to a copper anode reverses the anode outcome because copper itself oxidises more readily."
+        ],
+        "bullets": [
+          "Preferential discharge depends on concentration, ion type and electrode material",
+          "Sulphate and nitrate anions are normally not discharged in school aqueous electrolysis",
+          "Active copper anode dissolves instead of liberating oxygen",
+          "Always list both possible ions at each electrode before deciding the product"
+        ],
+        "table": {
+          "caption": "The three named ICSE electrolyses and their electrode products",
+          "headers": [
+            "Electrolyte and electrodes",
+            "Cathode product",
+            "Anode product and observation"
+          ],
+          "rows": [
+            [
+              "Molten lead bromide, inert electrodes",
+              "Lead metal deposited",
+              "Bromine formed; reddish-brown vapour at anode"
+            ],
+            [
+              "Acidified water, platinum electrodes",
+              "Hydrogen gas",
+              "Oxygen gas; H₂:O₂ volume ratio 2:1"
+            ],
+            [
+              "Aqueous CuSO₄, platinum electrodes",
+              "Copper deposited; blue colour fades",
+              "Oxygen evolved; solution becomes acidic"
+            ],
+            [
+              "Aqueous CuSO₄, copper electrodes",
+              "Copper deposited on cathode",
+              "Copper anode dissolves; CuSO₄ concentration stays nearly constant"
+            ]
+          ]
+        },
+        "callout": "Exam trap: with copper electrodes in copper sulphate solution the anode dissolves as copper. Oxygen is the anode product only with inert platinum electrodes."
+      },
+      {
+        "heading": "Named Cases in Detail",
+        "paragraphs": [
+          "Molten lead bromide contains Pb²⁺ and Br⁻ ions only. Lead ions gain electrons at the cathode to deposit lead, while bromide ions lose electrons at the anode to form bromine. Because the compound is molten there is no water competing for discharge, making this the cleanest illustration of ion migration.",
+          "In acidified water using platinum electrodes, hydrogen ions discharge at the cathode to form hydrogen gas collected in twice the volume of oxygen from the anode. Hydroxide ions from water discharge at the anode to form oxygen, while the small amount of sulphuric acid improves conduction and its sulphate ions remain in solution under school conditions."
+        ],
+        "bullets": [
+          "Molten PbBr₂: Pb deposited at cathode, Br₂ at anode",
+          "Acidified water: H₂ at cathode, O₂ at anode, ratio 2:1 by volume",
+          "Aqueous CuSO₄/Pt: Cu deposited, O₂ evolved, blue colour fades",
+          "State symbols and electrode material must appear in every electrolysis answer"
+        ]
+      },
+      {
+        "heading": "Electroplating and Electrorefining of Copper",
+        "paragraphs": [
+          "Electroplating coats an object with a thin layer of metal by making the object the cathode in a solution of that metal salt, usually with a pure metal anode. Nickel plating uses nickel sulphate solution and a nickel anode; silver plating uses silver nitrate solution and a silver anode. The coating is controlled by current and time, and the article must be cleaned so the deposit adheres.",
+          "Copper electrorefining uses impure copper as the anode and pure copper as the cathode in acidified copper sulphate solution. Copper dissolves from the anode and deposits at the cathode, while impurities either remain insoluble as anode mud or stay in solution. The copper sulphate concentration stays approximately constant because copper lost at the anode is gained at the cathode."
+        ],
+        "bullets": [
+          "Electroplating: object is cathode, coating metal is usually the anode",
+          "Ni plating: NiSO₄ solution, Ni anode; Ag plating: AgNO₃ solution, Ag anode",
+          "Copper refining: impure Cu anode, pure Cu cathode, acidified CuSO₄ electrolyte",
+          "Insoluble impurities collect as anode mud below the anode"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Lead bromide electrolysis half-equations",
+        "formula": "$\\text{Pb}^{2+} + 2e^{-} \\rightarrow \\text{Pb},\\quad 2\\text{Br}^{-} \\rightarrow \\text{Br}_{2} + 2e^{-}$",
+        "variablesAndUnits": "Electron gain at cathode, electron loss at anode; molten electrolyte",
+        "trapOrCondition": "Overall: PbBr2 → Pb + Br2; no water is present to compete for discharge."
+      },
+      {
+        "name": "Water electrolysis",
+        "formula": "$2\\text{H}_{2}\\text{O} \\rightarrow 2\\text{H}_{2} + \\text{O}_{2}$",
+        "variablesAndUnits": "Gas volumes at same conditions, H2:O2 = 2:1",
+        "trapOrCondition": "Acidified water with Pt electrodes is the school case; pure water conducts too poorly without electrolyte."
+      },
+      {
+        "name": "Copper sulphate with inert electrodes",
+        "formula": "$2\\text{CuSO}_{4} + 2\\text{H}_{2}\\text{O} \\rightarrow 2\\text{Cu} + \\text{O}_{2} + 2\\text{H}_{2}\\text{SO}_{4}$",
+        "variablesAndUnits": "Overall school equation for Pt electrodes; Cu deposited, O2 evolved",
+        "trapOrCondition": "With Cu electrodes the anode reaction is Cu → Cu2+ + 2e-, so this overall equation does not apply."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Aqueous copper sulphate with platinum electrodes",
+        "problem": "Predict products at each electrode when aqueous CuSO4 is electrolysed with Pt electrodes, and state the colour change.",
+        "solutionSteps": [
+          "Cathode ions available are Cu2+ and H+; Cu2+ is preferentially discharged, depositing copper",
+          "Anode ions available are OH- and SO4 2-; OH- is discharged, evolving oxygen",
+          "Loss of Cu2+ ions makes the blue solution fade and become acidic"
+        ],
+        "finalAnswer": "Cathode: copper deposited. Anode: oxygen evolved. Blue colour fades."
+      },
+      {
+        "title": "Why copper electrodes change the anode product",
+        "problem": "Explain why no oxygen is obtained at a copper anode in aqueous CuSO4 during electrorefining.",
+        "solutionSteps": [
+          "Copper metal oxidises more readily than hydroxide ions discharge on an inert surface",
+          "Anode reaction is Cu → Cu2+ + 2e-, so the anode dissolves",
+          "Cu2+ formed migrates to the cathode and deposits, keeping CuSO4 concentration nearly constant"
+        ],
+        "finalAnswer": "The copper anode itself is oxidised and dissolves, supplying Cu²⁺ that deposits at the cathode."
+      }
+    ],
+    "rapidRevision": [
+      "Electrolytes conduct by mobile ions; non-electrolytes have no mobile ions",
+      "Cations go to cathode and are reduced; anions go to anode and are oxidised",
+      "Preferential discharge depends on concentration, ion nature and electrode type",
+      "Molten PbBr2 gives Pb at cathode and Br2 at anode",
+      "Acidified water with Pt gives H2 and O2 in 2:1 volume ratio",
+      "CuSO4/Pt gives Cu deposit and O2; blue colour fades",
+      "CuSO4/Cu electrodes dissolve the anode and keep salt concentration constant",
+      "Electroplating: object cathode, metal anode; Cu refining leaves anode mud"
+    ],
+    "mnemonics": [
+      "Cations Catch electrons at Cathode; Anions Attack at Anode by losing electrons",
+      "Pt electrodes Produce Oxygen with CuSO4; Copper electrodes Consume themselves"
+    ],
+    "ncertHighlights": [
+      "Trap: oxygen at the anode occurs with inert electrodes; a copper anode dissolves instead",
+      "Trap: molten lead bromide has no H⁺ or OH⁻ competition, unlike aqueous solutions",
+      "Hydrogen:oxygen volume ratio in water electrolysis is 2:1, matching 2H₂O → 2H₂ + O₂",
+      "ICSE delta: selective discharge plus three named electrolyses and electrorefining are compulsory examinable cases"
+    ],
+    "faqs": [
+      {
+        "question": "Why does aqueous copper sulphate deposit copper rather than hydrogen at the cathode?",
+        "answer": "Copper ions are preferentially discharged over hydrogen ions under the school conditions with inert electrodes, so Cu²⁺ gains electrons and deposits as copper metal."
+      },
+      {
+        "question": "What is the difference between electroplating and electrorefining?",
+        "answer": "Electroplating coats an article with metal from a salt solution. Electrorefining purifies impure copper: the impure metal anode dissolves and pure copper deposits at the cathode, leaving impurities as anode mud or in solution."
+      },
+      {
+        "question": "Why is a small amount of acid added to water before electrolysis?",
+        "answer": "Pure water has too few ions to conduct appreciably. Dilute sulphuric acid supplies mobile ions to carry current, while hydrogen and hydroxide from water are the discharged species in the school description."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-8-metallurgy",
+    "slug": "metallurgy",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 8,
+    "title": "Metallurgy",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "From mineral and gangue to slag, roasting and calcination, oxide reduction routes, and the two-step Baeyer and Hall-Héroult extraction of aluminium.",
+    "readTime": "10 min",
+    "keyTakeaway": "Metallurgy converts ore plus gangue into metal by dressing, thermal treatment and reduction, removing gangue as fluid slag with a flux. Aluminium is the flagship ICSE extraction: bauxite is purified by the Bayer process with sodium hydroxide, then electrolysed in the Hall-Héroult cell using cryolite and carbon electrodes.",
+    "sections": [
+      {
+        "heading": "Minerals, Ores, Gangue, Flux and Slag",
+        "paragraphs": [
+          "A mineral is a naturally occurring element or compound from which a metal may be obtained. An ore is a mineral from which the metal can be extracted profitably, such as bauxite for aluminium, haematite for iron and zinc blende for zinc. The unwanted earthy material mixed with the ore is gangue.",
+          "During smelting a flux is added to react with gangue and form fusible slag, which floats on the molten metal and is run off. Limestone flux commonly reacts with silica gangue to form calcium silicate slag. The choice of flux depends on whether the gangue is acidic or basic, a point examiners test directly."
+        ],
+        "bullets": [
+          "Ore is a profitable mineral; gangue is its worthless rocky impurity",
+          "Flux reacts with gangue to form fluid slag",
+          "Limestone + silica gangue → calcium silicate slag",
+          "Slag separates from molten metal because it is lighter and immiscible"
+        ]
+      },
+      {
+        "heading": "Ore Dressing, Calcination and Roasting",
+        "paragraphs": [
+          "Ore dressing concentrates the ore by removing gangue before extraction, commonly by gravity separation or froth flotation for sulphide ores. The concentrated ore is then heated strongly. Calcination is heating carbonate or hydroxide ores in limited air to expel volatile matter, as limestone decomposes to quicklime and carbon dioxide.",
+          "Roasting is heating sulphide ores strongly in excess air so that sulphur is oxidised to sulphur dioxide and the metal compound is converted mainly to oxide. Zinc blende roasting, 2ZnS + 3O₂ → 2ZnO + 2SO₂, prepares zinc oxide for reduction. Students must not interchange calcination and roasting definitions."
+        ],
+        "bullets": [
+          "Dressing concentrates ore by removing gangue physically",
+          "Calcination: heat in limited/absent air; expels CO₂ or H₂O",
+          "Roasting: heat sulphide ore in excess air; SO₂ evolved",
+          "Froth flotation is associated with sulphide ores"
+        ],
+        "table": {
+          "caption": "Thermal and reduction routes matched to ore type",
+          "headers": [
+            "Ore situation",
+            "Treatment",
+            "Typical chemistry"
+          ],
+          "rows": [
+            [
+              "Carbonate ore",
+              "Calcination in limited air",
+              "CaCO₃ → CaO + CO₂"
+            ],
+            [
+              "Sulphide ore",
+              "Roasting in excess air",
+              "2ZnS + 3O₂ → 2ZnO + 2SO₂"
+            ],
+            [
+              "Metal oxide with coke/CO",
+              "Reduction by carbon or carbon monoxide",
+              "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+            ],
+            [
+              "Reactive metal oxide",
+              "Electrolytic reduction",
+              "Al₂O₃ dissolved in cryolite → Al at cathode, CO₂ at carbon anode"
+            ],
+            [
+              "Refining crude metal",
+              "Electrorefining",
+              "Impure Cu anode dissolves; pure Cu deposits at cathode"
+            ]
+          ]
+        },
+        "callout": "Exam trap: calcination is used for carbonate and hydroxide ores in limited air, while roasting is used for sulphide ores in excess air. Reversing the two loses the mark."
+      },
+      {
+        "heading": "Aluminium: Bayer Purification and Hall-Héroult Cell",
+        "paragraphs": [
+          "Bauxite, mainly hydrated aluminium oxide with iron oxide impurities, is powdered and digested with hot concentrated sodium hydroxide in the Bayer process. Aluminium oxide dissolves as sodium aluminate while iron oxide remains insoluble and is filtered off; carbon dioxide is then passed to precipitate pure aluminium hydroxide, which is calcined to pure alumina Al₂O₃.",
+          "Pure alumina melts above 2000°C, so it is dissolved in molten cryolite Na₃AlF₆, lowering the working temperature to about 950°C and improving conduction. In the Hall-Héroult cell the graphite-lined steel cathode collects molten aluminium, while carbon anodes are oxidised by oxygen to carbon dioxide and must be replaced periodically."
+        ],
+        "bullets": [
+          "Bayer: bauxite + hot conc. NaOH dissolves Al₂O₃ as aluminate, Fe₂O₃ filtered off",
+          "CO₂ precipitates Al(OH)₃, calcined to pure Al₂O₃",
+          "Cryolite lowers melting point and increases conductivity of the melt",
+          "Carbon anode burns away as CO₂; aluminium collects at the cathode"
+        ]
+      },
+      {
+        "heading": "Alloys and Amalgams",
+        "paragraphs": [
+          "An alloy is a homogeneous mixture of two or more metals, sometimes with a non-metal such as carbon, made to improve strength, corrosion resistance or workability. Brass is copper with zinc, bronze is copper with tin, and solder is lead with tin for low-melting joins. Stainless steel contains iron with chromium, nickel and carbon to resist rusting.",
+          "German silver contains copper, zinc and nickel despite its name containing no silver. Duralumin is an aluminium alloy with copper, magnesium and manganese used where light strength is needed. An amalgam is specifically an alloy containing mercury, commonly used in dental fillings and in sodium amalgam chemistry."
+        ],
+        "bullets": [
+          "Brass Cu+Zn; bronze Cu+Sn; solder Pb+Sn",
+          "Stainless steel: Fe with Cr, Ni and C; resists corrosion",
+          "German silver has no silver: Cu, Zn and Ni",
+          "Amalgam means an alloy containing mercury"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Calcination of limestone",
+        "formula": "$\\text{CaCO}_{3} \\xrightarrow{\\Delta} \\text{CaO} + \\text{CO}_{2}$",
+        "variablesAndUnits": "Strong heating in limited air; CaO is quicklime",
+        "trapOrCondition": "Calcination expels CO2; it is not roasting, which involves excess air and sulphide oxidation."
+      },
+      {
+        "name": "Roasting zinc blende",
+        "formula": "$2\\text{ZnS} + 3\\text{O}_{2} \\rightarrow 2\\text{ZnO} + 2\\text{SO}_{2}$",
+        "variablesAndUnits": "Excess air, strong heating; SO2 evolved",
+        "trapOrCondition": "The oxide formed is then reduced, commonly by coke, to zinc metal."
+      },
+      {
+        "name": "Hall-Héroult overall electrolysis",
+        "formula": "$2\\text{Al}_{2}\\text{O}_{3} \\rightarrow 4\\text{Al} + 3\\text{O}_{2}$",
+        "variablesAndUnits": "Molten cryolite electrolyte at about 950°C; oxygen reacts with carbon anode to CO2",
+        "trapOrCondition": "Pure alumina alone would need over 2000°C; cryolite is essential for a workable cell temperature."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Choosing calcination or roasting",
+        "problem": "State the correct thermal treatment for (a) calcium carbonate ore and (b) zinc blende, with equations.",
+        "solutionSteps": [
+          "Carbonate ores are calcined in limited air to drive off CO2",
+          "CaCO3 → CaO + CO2 on strong heating",
+          "Sulphide zinc blende is roasted in excess air: 2ZnS + 3O2 → 2ZnO + 2SO2"
+        ],
+        "finalAnswer": "(a) Calcination of CaCO3 to CaO + CO2. (b) Roasting of ZnS in air to ZnO + SO2."
+      },
+      {
+        "title": "Why cryolite is used for aluminium",
+        "problem": "Pure alumina melts at very high temperature. How does industry overcome this in the Hall-Héroult process?",
+        "solutionSteps": [
+          "Alumina is dissolved in molten cryolite, Na3AlF6, instead of melting it alone",
+          "The mixture works near 950°C, saving energy and protecting the cell",
+          "Aluminium deposits at the cathode while oxygen oxidises the carbon anode to CO2"
+        ],
+        "finalAnswer": "Cryolite acts as a solvent and electrolyte, lowering the temperature to a workable range near 950°C."
+      }
+    ],
+    "rapidRevision": [
+      "Ore is a profitable mineral; gangue is rocky impurity removed as slag",
+      "Flux reacts with gangue to form fusible, fluid slag",
+      "Dressing concentrates ore before extraction",
+      "Calcination: carbonate/hydroxide ore heated in limited air, CO₂ or H₂O expelled",
+      "Roasting: sulphide ore heated in excess air, SO₂ evolved",
+      "Bayer process purifies bauxite with hot NaOH, then CO₂ precipitates Al(OH)₃",
+      "Hall-Héroult uses cryolite near 950°C; carbon anodes burn to CO₂",
+      "Brass Cu-Zn, bronze Cu-Sn, solder Pb-Sn; amalgam contains mercury"
+    ],
+    "mnemonics": [
+      "Calcination = Carbonate loses CO₂; Roasting = sulphide Releases SO₂ in air",
+      "Cryolite Cuts the melting Cost of alumina from 2000°C toward 950°C"
+    ],
+    "ncertHighlights": [
+      "Trap: ore and mineral are not synonyms; an ore must be economically workable",
+      "Flux plus gangue gives slag, not the metal; slag is removed separately",
+      "German silver contains no silver; amalgam specifically contains mercury",
+      "ICSE delta: Bayer purification and Hall-Héroult conditions are compulsory, with cryolite and anode replacement"
+    ],
+    "faqs": [
+      {
+        "question": "What is slag and why is flux added?",
+        "answer": "Slag is the fusible waste formed when flux reacts with gangue. It melts to a fluid layer that floats above the metal, helping separation and protecting the metal from oxidation."
+      },
+      {
+        "question": "Why is aluminium not extracted by carbon reduction like iron?",
+        "answer": "Aluminium is very reactive and its oxide is extremely stable, so carbon reduction is not practical. Electrolysis of alumina dissolved in cryolite is used instead."
+      },
+      {
+        "question": "Why do carbon anodes need periodic replacement in the Hall-Héroult cell?",
+        "answer": "Oxygen liberated at the anode reacts with the hot carbon to form carbon dioxide, so the anode is gradually consumed and must be replaced."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-9-study-of-compounds-ammonia-and-hydrogen-chloride",
+    "slug": "study-of-compounds-ammonia-and-hydrogen-chloride",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 9,
+    "title": "Study of Compounds: Ammonia and Hydrogen Chloride",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Laboratory preparations, fountain experiments, Haber conditions and the defining reaction catalogues of two gases ICSE studies compound by compound.",
+    "readTime": "11 min",
+    "keyTakeaway": "Ammonia is prepared from ammonium chloride and slaked lime, collected by downward displacement of air because it is highly soluble, and made industrially by the Haber process. Hydrogen chloride is prepared from sodium chloride and concentrated sulphuric acid, is extremely soluble, and with concentrated nitric acid forms aqua regia that dissolves noble metals.",
+    "sections": [
+      {
+        "heading": "Ammonia: Laboratory Preparation and Collection",
+        "paragraphs": [
+          "Ammonia is prepared in the laboratory by heating ammonium chloride with slaked lime, calcium hydroxide. The mixture is heated gently in a hard-glass tube and ammonia is collected by downward displacement of air in an inverted gas jar, using an inverted funnel arrangement to prevent loss. Drying is done with quicklime CaO placed in the delivery path.",
+          "Ammonia cannot be collected over water because it is highly soluble, about 700 volumes in one volume of water at school conditions. It is lighter than air and alkaline in solution, so a damp red litmus held near the delivery tube turns blue. The same solubility is demonstrated dramatically by the fountain experiment with phenolphthalein indicator."
+        ],
+        "bullets": [
+          "NH4Cl + Ca(OH)2 on heating gives NH3, CaCl2 and water",
+          "Collect NH3 by downward displacement of air, never over water",
+          "Dry NH3 with quicklime; it turns damp red litmus blue",
+          "Fountain experiment shows very high solubility and alkaline nature"
+        ]
+      },
+      {
+        "heading": "Haber Process and Reactions of Ammonia",
+        "paragraphs": [
+          "In the Haber process nitrogen from air and hydrogen react reversibly over an iron catalyst at about 450°C and 200 atmospheres, with unreacted gases recycled after ammonia is liquefied by cooling and compression. The reaction is exothermic, so the chosen temperature balances speed against yield, and the catalyst speeds attainment of equilibrium without changing the yield itself.",
+          "Ammonia combines with acids to form ammonium salts, reduces hot copper oxide to copper while itself becoming nitrogen, burns in oxygen under suitable conditions, and is catalytically oxidised by platinum to nitric oxide in the first step of the Ostwald process. Its aqueous solution acts as a weak alkali: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻."
+        ],
+        "bullets": [
+          "Haber: N2 + 3H2 ⇌ 2NH3, Fe catalyst, about 450°C, about 200 atm",
+          "NH3 + HCl → white NH4Cl fumes is a spot test for both gases",
+          "3CuO + 2NH3 → 3Cu + N2 + 3H2O on heating shows reduction by ammonia",
+          "Catalytic oxidation: 4NH3 + 5O2 → 4NO + 6H2O over hot Pt gauze"
+        ],
+        "table": {
+          "caption": "Ammonia and hydrogen chloride compared as laboratory gases",
+          "headers": [
+            "Feature",
+            "Ammonia NH₃",
+            "Hydrogen chloride HCl"
+          ],
+          "rows": [
+            [
+              "Laboratory preparation",
+              "NH4Cl + Ca(OH)2, heat",
+              "NaCl + conc. H2SO4, gentle heat"
+            ],
+            [
+              "Collection",
+              "Downward displacement of air; cannot collect over water",
+              "Downward displacement of air or over concentrated H2SO4; very soluble in water"
+            ],
+            [
+              "Fountain experiment",
+              "Water with phenolphthalein turns pink; shows solubility and alkalinity",
+              "Water with blue litmus turns red; shows solubility and acidity"
+            ],
+            [
+              "Characteristic test",
+              "Damp red litmus blue; white fumes with HCl",
+              "White fumes with NH3; aqueous solution gives white AgCl with AgNO3/HNO3"
+            ]
+          ]
+        },
+        "callout": "Exam trap: ammonia is collected by downward displacement of air because it is highly soluble in water and lighter than air. Collecting it over water is a standard lost mark."
+      },
+      {
+        "heading": "Hydrogen Chloride: Preparation, Fountain and Aqua Regia",
+        "paragraphs": [
+          "Hydrogen chloride is prepared by heating sodium chloride with concentrated sulphuric acid. Gentle heating gives sodium hydrogen sulphate and HCl gas; strong heating must be avoided. The gas is dried with concentrated sulphuric acid and collected by downward displacement of air in a dry jar, since it is denser than air and extremely soluble in water.",
+          "The fountain experiment with water containing litmus shows hydrogen chloride dissolving rapidly to give hydrochloric acid, while a separate ammonia fountain shows the opposite alkaline behaviour. Concentrated hydrochloric acid mixed with concentrated nitric acid in 3:1 volume ratio forms aqua regia, which dissolves even gold and platinum by combined acid and oxidising action."
+        ],
+        "bullets": [
+          "NaCl + conc. H2SO4 → NaHSO4 + HCl on gentle heating",
+          "HCl gas is denser than air and very soluble; fountain turns blue litmus red",
+          "Aqua regia: 3 parts conc. HCl to 1 part conc. HNO3 by volume",
+          "Aqua regia dissolves gold and platinum, unlike either acid alone"
+        ]
+      },
+      {
+        "heading": "Tests and Acid Behaviour of Hydrogen Chloride",
+        "paragraphs": [
+          "Hydrogen chloride gas itself is covalent and does not turn dry litmus paper, but moist litmus is turned red because the gas ionises at the wet surface. Its aqueous solution, hydrochloric acid, is a strong acid that reacts with metals above hydrogen, carbonates with effervescence, and bases in neutralisation. The dry-versus-moist litmus distinction is a favourite ICSE trap.",
+          "Chloride ion is confirmed in solution by acidifying with dilute nitric acid and adding silver nitrate, giving a white precipitate of silver chloride insoluble in dilute ammonia. Ammonia gas gives dense white fumes of ammonium chloride when brought near hydrogen chloride, a test that works for both gases simultaneously."
+        ],
+        "bullets": [
+          "Dry HCl does not affect dry litmus; moist litmus turns red",
+          "Cl- test: AgNO3/HNO3 gives white AgCl↓",
+          "NH3 + HCl → NH4Cl white fumes confirms both gases",
+          "Hydrochloric acid is strong and fully ionised in dilute aqueous solution"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Laboratory preparation of ammonia",
+        "formula": "$2\\text{NH}_{4}\\text{Cl} + \\text{Ca(OH)}_{2} \\xrightarrow{\\Delta} \\text{CaCl}_{2} + 2\\text{NH}_{3} + 2\\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Gentle heating; NH3 collected dry by downward air displacement",
+        "trapOrCondition": "Use slaked lime Ca(OH)2, not quicklime, as the reactant mixture; CaO is used only to dry the gas."
+      },
+      {
+        "name": "Haber equilibrium",
+        "formula": "$\\text{N}_{2} + 3\\text{H}_{2} \\rightleftharpoons 2\\text{NH}_{3} \\quad \\Delta H < 0$",
+        "variablesAndUnits": "Fe catalyst, about 450°C and 200 atm; yield favoured by pressure and lower temperature",
+        "trapOrCondition": "Catalyst changes speed only; recycling unreacted gas is essential to the industrial yield."
+      },
+      {
+        "name": "Laboratory preparation of hydrogen chloride",
+        "formula": "$\\text{NaCl} + \\text{H}_{2}\\text{SO}_{4} \\xrightarrow{\\text{gentle heat}} \\text{NaHSO}_{4} + \\text{HCl}$",
+        "variablesAndUnits": "Concentrated sulphuric acid; product is sodium hydrogen sulphate",
+        "trapOrCondition": "Strong heating giving Na2SO4 is avoided in the school preparation because the gas evolution becomes uncontrollable and less clean."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Explaining the ammonia fountain",
+        "problem": "A flask of dry ammonia is connected to a trough of water containing phenolphthalein. On opening the jet, water rises as a fountain and turns pink. Explain.",
+        "solutionSteps": [
+          "Opening the jet lets a little water enter and dissolve ammonia rapidly",
+          "Dissolution removes gas pressure inside the flask, so atmospheric pressure drives water up as a fountain",
+          "Ammonia solution is alkaline, NH3 + H2O ⇌ NH4+ + OH-, so phenolphthalein turns pink"
+        ],
+        "finalAnswer": "High solubility creates a vacuum causing the fountain, and the resulting alkaline solution turns phenolphthalein pink."
+      },
+      {
+        "title": "Testing for chloride ions",
+        "problem": "An unknown solution gives a white precipitate with AgNO3 after acidifying with dilute HNO3. Identify the ion and state the confirmatory observation.",
+        "solutionSteps": [
+          "Acidifying prevents carbonate and hydroxide precipitation interfering with the test",
+          "Ag+ + Cl- → AgCl↓ forms a white precipitate",
+          "The precipitate is insoluble in dilute ammonia, consistent with silver chloride"
+        ],
+        "finalAnswer": "Chloride ions are present, precipitated as white AgCl insoluble in dilute ammonia."
+      }
+    ],
+    "rapidRevision": [
+      "NH3 lab prep: NH4Cl + Ca(OH)2 on heating; collect downward air displacement",
+      "NH3 fountain: phenolphthalein pink, shows solubility and alkalinity",
+      "Haber: Fe catalyst, about 450°C, about 200 atm, gas recycling",
+      "NH3 + HCl gives white NH4Cl fumes; damp red litmus turns blue in NH3",
+      "HCl lab prep: NaCl + conc. H2SO4, gentle heat to NaHSO4 + HCl",
+      "HCl fountain turns blue litmus red; dry HCl needs moist litmus to register",
+      "Aqua regia is 3:1 conc. HCl to conc. HNO3 and dissolves Au and Pt",
+      "Cl- test: AgNO3/HNO3 white AgCl precipitate"
+    ],
+    "mnemonics": [
+      "Ammonia Avoids Water collection: highly soluble, so downward air displacement it goes",
+      "Aqua Regia Ratio: Three HCl to one HNO3"
+    ],
+    "ncertHighlights": [
+      "Trap: ammonia cannot be collected over water despite being a gas prepared in aqueous-looking apparatus",
+      "Dry HCl does not turn dry blue litmus; moisture is needed for ionisation",
+      "Haber catalyst iron improves rate, not equilibrium yield; pressure and temperature set the yield",
+      "ICSE delta: fountain experiments, aqua regia and compound-by-compound reaction catalogues are core assessed content"
+    ],
+    "faqs": [
+      {
+        "question": "Why is ammonia dried with quicklime and not concentrated sulphuric acid?",
+        "answer": "Ammonia is basic and would react with sulphuric acid. Quicklime CaO absorbs water without reacting with the basic gas, so it is the correct drying agent."
+      },
+      {
+        "question": "Why does the Haber process recycle unreacted gases?",
+        "answer": "Equilibrium conversion per pass is incomplete. Condensing and removing ammonia shifts equilibrium forward on recycling, so fresh nitrogen and hydrogen are mixed with recovered unreacted gases."
+      },
+      {
+        "question": "How does aqua regia dissolve gold?",
+        "answer": "Concentrated nitric acid oxidises gold while concentrated hydrochloric acid complexes the ions as chloride, so the combined mixture attacks a metal that neither acid dissolves alone."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-10-study-of-compounds-nitric-and-sulphuric-acids",
+    "slug": "study-of-compounds-nitric-and-sulphuric-acids",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 10,
+    "title": "Study of Compounds: Nitric and Sulphuric Acids",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Ostwald nitric acid as an oxidiser and Contact sulphuric acid as a non-volatile, dehydrating and oxidising agent: preparations, processes and tests side by side.",
+    "readTime": "11 min",
+    "keyTakeaway": "Nitric acid is made in the laboratory by distilling a nitrate with concentrated sulphuric acid and industrially by the Ostwald process; concentrated nitric acid oxidises copper to nitrogen dioxide. Sulphuric acid is made by the Contact process and is non-volatile, so it displaces volatile acids, while its concentrated form dehydrates and oxidises unlike the dilute acid.",
+    "sections": [
+      {
+        "heading": "Nitric Acid: Laboratory Preparation",
+        "paragraphs": [
+          "Nitric acid is prepared in the laboratory by gently heating potassium nitrate or sodium nitrate with concentrated sulphuric acid and distilling the product in an all-glass apparatus. Concentrated sulphuric acid, being non-volatile, displaces the more volatile nitric acid from its salt. Rubber connections are avoided because nitric acid vapour attacks rubber and cork.",
+          "Pure nitric acid is a colourless liquid but commercial acid often appears yellow from dissolved nitrogen dioxide formed by decomposition in light. It fumes in moist air and must be stored in a dark, glass-stoppered bottle. Its strong oxidising power is shown most clearly in its reactions with metals."
+        ],
+        "bullets": [
+          "KNO3 + conc. H2SO4 → KHSO4 + HNO3, distilled gently",
+          "Non-volatile H2SO4 displaces volatile HNO3 from nitrate salts",
+          "Use all-glass apparatus; store in dark glass-stoppered bottle",
+          "Yellow colour comes from dissolved NO2 from decomposition"
+        ]
+      },
+      {
+        "heading": "Ostwald Process and Oxidising Action of Nitric Acid",
+        "paragraphs": [
+          "The Ostwald process oxidises ammonia catalytically over a platinum-rhodium gauze at high temperature to nitric oxide, which reacts with oxygen to nitrogen dioxide. Nitrogen dioxide is then absorbed in water, partly regenerating nitric oxide, to give nitric acid. The catalyst gauze must be maintained at very high temperature for the reaction to proceed usefully.",
+          "Concentrated nitric acid oxidises copper, giving brown nitrogen dioxide fumes, while dilute nitric acid gives colourless nitric oxide that browns in air. Nitric acid also oxidises non-metals such as sulphur and carbon and attacks most metals, with passivation of iron, aluminium and chromium by concentrated acid as the school exception to remember."
+        ],
+        "bullets": [
+          "Ostwald step 1: catalytic oxidation of NH3 to NO over Pt-Rh gauze",
+          "NO + O2 → NO2, then NO2 absorbed in water gives HNO3 and NO",
+          "Conc. HNO3 + Cu → brown NO2; dilute HNO3 + Cu → colourless NO",
+          "Conc. HNO3 passivates Fe, Al and Cr with a protective oxide layer"
+        ],
+        "table": {
+          "caption": "Concentrated versus dilute sulphuric acid roles ICSE separates explicitly",
+          "headers": [
+            "Form of acid",
+            "Dominant school role",
+            "Demonstration"
+          ],
+          "rows": [
+            [
+              "Dilute H2SO4",
+              "Strong dibasic acid behaviour",
+              "Zn + H2SO4 → ZnSO4 + H2; carbonates effervesce with CO2"
+            ],
+            [
+              "Concentrated H2SO4, dehydrating",
+              "Removes water elements from compounds",
+              "Sugar chars to black carbon; conc. acid chars paper and cloth"
+            ],
+            [
+              "Concentrated H2SO4, oxidising on heating",
+              "Oxidises copper and carbon with SO2 evolution",
+              "Cu + hot conc. H2SO4 → CuSO4 + SO2 + H2O"
+            ],
+            [
+              "Concentrated H2SO4, non-volatile",
+              "Displaces volatile acids from salts",
+              "NaCl → HCl and KNO3 → HNO3 on heating with the acid"
+            ]
+          ]
+        },
+        "callout": "Exam trap: with concentrated nitric acid copper gives brown NO₂, but with dilute nitric acid it gives colourless NO. State the acid concentration before naming the gas."
+      },
+      {
+        "heading": "Sulphuric Acid: Contact Process",
+        "paragraphs": [
+          "Sulphur or iron pyrites is burned in air to sulphur dioxide, which is purified and passed with oxygen over a vanadium pentoxide catalyst at about 450°C to form sulphur trioxide. The reversible reaction favours product at lower temperature but needs the stated temperature for a practical rate. Sulphur trioxide is absorbed in concentrated sulphuric acid to form oleum, avoiding a wasteful mist with water.",
+          "Oleum is then diluted carefully with water to give sulphuric acid of the required concentration. Because sulphuric acid has a very high boiling point, it is non-volatile and expels more volatile acids such as hydrogen chloride and nitric acid from their salts on heating, the principle used in both laboratory preparations in this chapter."
+        ],
+        "bullets": [
+          "Contact: SO2 + O2 ⇌ SO3 over V2O5 at about 450°C",
+          "SO3 absorbed in conc. H2SO4 as oleum, then diluted to acid",
+          "High boiling point makes H2SO4 non-volatile under school conditions",
+          "Always add acid to water with stirring, never the reverse, because dilution is highly exothermic"
+        ]
+      },
+      {
+        "heading": "Sulphuric Acid Properties and Sulphate Test",
+        "paragraphs": [
+          "Dilute sulphuric acid behaves as a strong dibasic acid with metals, carbonates, oxides and alkalis. Concentrated sulphuric acid additionally acts as a powerful dehydrating agent, charring sugar to a black mass of carbon, and as an oxidising agent when hot, oxidising copper to copper sulphate with sulphur dioxide evolution. These three roles must be separated in answers.",
+          "Sulphate ion is tested by acidifying the solution with dilute hydrochloric acid and adding barium chloride solution. A white precipitate of barium sulphate, insoluble in acid, confirms sulphate and distinguishes it from sulphite, whose barium salt dissolves in acid with sulphur dioxide evolution. Concentrated sulphuric acid itself chars organic matter and turns blue copper sulphate crystals white by dehydration."
+        ],
+        "bullets": [
+          "Dilute acid role: ordinary strong-acid reactions with H2 evolution from zinc",
+          "Conc. acid dehydrating role: sugar → black carbon + water",
+          "Conc. acid oxidising role: hot acid + Cu → SO2 evolved",
+          "Sulphate test: BaCl2/HCl white BaSO4↓ insoluble in acid"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ostwald catalytic oxidation",
+        "formula": "$4\\text{NH}_{3} + 5\\text{O}_{2} \\rightarrow 4\\text{NO} + 6\\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Pt-Rh gauze catalyst, very high temperature; first stage of nitric acid manufacture",
+        "trapOrCondition": "NO then oxidises to NO2 and is absorbed in water; do not write NH3 directly to HNO3 in one school step."
+      },
+      {
+        "name": "Nitric acid with copper, concentrated versus dilute",
+        "formula": "$\\text{Cu} + 4\\text{HNO}_{3}(conc) \\rightarrow \\text{Cu(NO}_{3})_{2} + 2\\text{NO}_{2} + 2\\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Brown NO2 with concentrated acid; dilute acid gives 3Cu + 8HNO3 → 3Cu(NO3)2 + 2NO + 4H2O",
+        "trapOrCondition": "Naming NO instead of NO2 with concentrated acid is a penalised error."
+      },
+      {
+        "name": "Contact process key equilibrium",
+        "formula": "$2\\text{SO}_{2} + \\text{O}_{2} \\rightleftharpoons 2\\text{SO}_{3} \\quad \\Delta H < 0$",
+        "variablesAndUnits": "V2O5 catalyst, about 450°C; SO3 absorbed in conc. H2SO4 as oleum",
+        "trapOrCondition": "SO3 is not bubbled directly into water in the industrial process because it forms a persistent acid mist."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Concentrated sulphuric acid with sugar",
+        "problem": "Concentrated sulphuric acid is added to white sugar and the mass turns black with heat evolved. Explain the role of the acid.",
+        "solutionSteps": [
+          "The acid removes the elements of water from sugar molecules",
+          "C12H22O11 → 12C + 11H2O leaves a black porous mass of carbon",
+          "This is dehydration, not burning by oxygen from the air"
+        ],
+        "finalAnswer": "Concentrated H2SO4 acts as a dehydrating agent, charring sugar to carbon and water."
+      },
+      {
+        "title": "Nitric acid oxidising copper",
+        "problem": "Copper turnings are warmed with concentrated nitric acid and brown fumes appear. Give the equation and identify the gas.",
+        "solutionSteps": [
+          "Copper is oxidised by concentrated nitric acid to copper nitrate",
+          "Nitrate is reduced to nitrogen dioxide, seen as brown fumes",
+          "Cu + 4HNO3(conc) → Cu(NO3)2 + 2NO2 + 2H2O balances atoms and charge"
+        ],
+        "finalAnswer": "Brown nitrogen dioxide is evolved as copper is oxidised to copper nitrate."
+      }
+    ],
+    "rapidRevision": [
+      "HNO3 lab prep: nitrate salt distilled with conc. H2SO4 in glass apparatus",
+      "Ostwald: NH3 oxidised over Pt-Rh gauze to NO, then NO2, then absorbed to HNO3",
+      "Conc. HNO3 + Cu gives brown NO2; dilute gives colourless NO",
+      "Conc. HNO3 passivates iron, aluminium and chromium",
+      "Contact: SO2 + O2 over V2O5 at about 450°C, absorbed as oleum",
+      "H2SO4 is non-volatile and displaces HCl and HNO3 from salts",
+      "Dilute H2SO4 acts as a strong dibasic acid; conc. acid dehydrates and oxidises",
+      "Sulphate test: BaCl2/HCl gives white BaSO4 insoluble in acid"
+    ],
+    "mnemonics": [
+      "Ostwald Orders NH3 to NO first: ammonia becomes nitric oxide before nitrogen dioxide",
+      "Sulphuric acid has three hats: dilute Acid, concentrated Dehydrator, hot Oxidiser — A-D-O"
+    ],
+    "ncertHighlights": [
+      "Trap: concentrated nitric acid with copper gives NO₂, dilute gives NO",
+      "Concentrated sulphuric acid charring sugar is dehydration, not ordinary burning",
+      "Passivation by conc. HNO3 protects Fe, Al and Cr instead of dissolving them freely",
+      "ICSE delta: Ostwald and Contact conditions, oleum absorption and non-volatile displacement are compulsory process chemistry"
+    ],
+    "faqs": [
+      {
+        "question": "Why is sulphuric acid called non-volatile in school chemistry?",
+        "answer": "It boils at a very high temperature and remains in the mixture on heating, so it can expel lower-boiling acids such as HCl and HNO3 from their salts instead of evaporating itself."
+      },
+      {
+        "question": "Why is SO3 absorbed in concentrated sulphuric acid in the Contact process?",
+        "answer": "Direct absorption in water forms a fine mist of sulphuric acid that is hard to collect. Absorption in concentrated acid forms oleum, which is then diluted in a controlled way."
+      },
+      {
+        "question": "How is sulphate distinguished from sulphite in solution?",
+        "answer": "With BaCl2/HCl, sulphate gives white BaSO4 insoluble in acid. Sulphite gives BaSO3 which dissolves in acid with evolution of SO2."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-11-organic-chemistry-hydrocarbons-ethanol-and-acetic-acid",
+    "slug": "organic-chemistry-hydrocarbons-ethanol-and-acetic-acid",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 11,
+    "title": "Organic Chemistry: Hydrocarbons, Ethanol and Acetic Acid",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Catenation and homologous series, alkane substitution versus alkene and alkyne addition, and the ethanol to ethanoic acid reaction chain with esterification.",
+    "readTime": "11 min",
+    "keyTakeaway": "Carbon forms long chains by catenation and four covalent bonds. Alkanes are saturated and react mainly by substitution, alkenes and alkynes are unsaturated and react by addition. Ethanol is oxidised to ethanoic acid, and ethanoic acid with ethanol under acid catalysis gives the fruity ester ethyl ethanoate.",
+    "sections": [
+      {
+        "heading": "Carbon Framework: Catenation, Series and Isomerism",
+        "paragraphs": [
+          "Carbon shows catenation, the ability to form strong bonds with other carbon atoms in long chains, rings and branches. Tetravalency means each carbon forms four bonds, which may be single, double or triple. Structural formulae to five carbon atoms, chain isomerism such as n-butane and isobutane, and position isomerism such as but-1-ene and but-2-ene are studied systematically.",
+          "A homologous series is a family of compounds with the same functional group and general formula, successive members differing by CH₂ and showing similar chemical properties with a gradual change in physical properties. Alkanes, alkenes and alkynes form the hydrocarbon series, while alcohols and carboxylic acids provide one-functional-group naming practice in trivial and IUPAC forms."
+        ],
+        "bullets": [
+          "Catenation: carbon-carbon self-linking into chains and branches",
+          "Isomers share a molecular formula but differ in structure or position of a bond/group",
+          "Homologous series members differ by CH2 and react similarly",
+          "Structural formulae are required to C5 in ICSE scope"
+        ]
+      },
+      {
+        "heading": "Alkanes, Alkenes and Alkynes: Preparation and Reaction Type",
+        "paragraphs": [
+          "Methane is prepared in the laboratory by heating sodium ethanoate with soda lime, while ethene is obtained by dehydrating ethanol with concentrated sulphuric acid at about 170°C. Ethyne is prepared by adding water to calcium carbide. Ethane follows the soda-lime pattern from sodium propanoate in the same family of preparations.",
+          "Saturated alkanes undergo substitution, exemplified by methane chlorination in ultraviolet light to chloromethane and further products. Unsaturated alkenes and alkynes undergo addition across multiple bonds: bromine water is decolourised, hydrogen adds over nickel or platinum, and hydrogen chloride adds to give chloroalkanes. The bromine-water test separates saturated from unsaturated hydrocarbons."
+        ],
+        "bullets": [
+          "Methane: CH3COONa + NaOH with CaO on heating → CH4 + Na2CO3",
+          "Ethene: ethanol + conc. H2SO4 at about 170°C → ethene + water",
+          "Ethyne: CaC2 + 2H2O → C2H2 + Ca(OH)2",
+          "Alkane substitution; alkene/alkyne addition, bromine water decolourised"
+        ],
+        "table": {
+          "caption": "Hydrocarbon families compared by formula and characteristic reaction",
+          "headers": [
+            "Family",
+            "General formula",
+            "Characteristic reaction and example"
+          ],
+          "rows": [
+            [
+              "Alkane",
+              "CnH2n+2",
+              "Substitution: CH4 + Cl2 in UV light → CH3Cl + HCl"
+            ],
+            [
+              "Alkene",
+              "CnH2n",
+              "Addition: C2H4 + Br2 → C2H4Br2, orange bromine water decolourised"
+            ],
+            [
+              "Alkyne",
+              "CnH2n-2",
+              "Addition: C2H2 + 2H2 over Ni → C2H6; also adds bromine and HCl"
+            ],
+            [
+              "Combustion, all families",
+              "CxHy + O2 → CO2 + H2O",
+              "Complete combustion in excess oxygen; sooty flame hints at unsaturation"
+            ]
+          ]
+        },
+        "callout": "Exam trap: alkanes react by substitution and need UV light for halogen reactions, while alkenes and alkyne react by addition in the dark. Do not swap the reaction types."
+      },
+      {
+        "heading": "Ethanol: Preparation, Properties and Denatured Alcohol",
+        "paragraphs": [
+          "Ethanol is prepared by fermentation of glucose solution by yeast enzyme zymase under warm anaerobic conditions, followed by distillation. Industrially, ethene also reacts with steam under pressure and acid catalysis to give ethanol. The product is a colourless, volatile liquid, miscible with water, burning with a clean blue flame.",
+          "Ethanol reacts with sodium to liberate hydrogen and form sodium ethoxide, dehydrates with concentrated sulphuric acid at about 170°C to ethene, and is oxidised by acidified potassium dichromate to ethanoic acid with the orange colour changing to green. Denatured alcohol is ethanol made undrinkable by adding methanol, pyridine and dye, and must never be confused with safe drinking ethanol."
+        ],
+        "bullets": [
+          "Fermentation: C6H12O6 by zymase → 2C2H5OH + 2CO2",
+          "Ethanol + Na → sodium ethoxide + H2",
+          "Ethanol + conc. H2SO4 at about 170°C → ethene + water",
+          "Denatured alcohol contains poisonous methanol and is dyed for identification"
+        ]
+      },
+      {
+        "heading": "Ethanoic Acid and Esterification",
+        "paragraphs": [
+          "Ethanoic acid, commonly called acetic acid, is a colourless liquid with a sour smell present in vinegar as a dilute solution. It is obtained in school work by oxidising ethanol with acidified potassium dichromate or alkaline potassium permanganate and distilling. As a weak carboxylic acid it turns blue litmus red, liberates carbon dioxide from carbonates and gives salts on neutralisation.",
+          "Ethanoic acid reacts with ethanol in presence of concentrated sulphuric acid catalyst to form ethyl ethanoate, a sweet-smelling ester, plus water. The reaction is reversible, and removing water or using excess alcohol drives it forward. Esterification is the characteristic functional-group reaction linking the alcohol and acid families."
+        ],
+        "bullets": [
+          "Ethanoic acid is weak, sour-smelling and miscible with water",
+          "Carbonate test: effervescence of CO2 turning limewater milky",
+          "Esterification: acid + alcohol with conc. H2SO4 catalyst → ester + water",
+          "Ethyl ethanoate has a fruity smell used in flavourings and perfumes"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Hydrocarbon general formulae",
+        "formula": "$\\text{Alkane } C_nH_{2n+2},\\quad \\text{Alkene } C_nH_{2n},\\quad \\text{Alkyne } C_nH_{2n-2}$",
+        "variablesAndUnits": "n is the number of carbon atoms; valid for acyclic hydrocarbons with one multiple bond where stated",
+        "trapOrCondition": "Cycloalkanes follow CnH2n, so the alkane formula must be tied to acyclic saturated chains."
+      },
+      {
+        "name": "Esterification",
+        "formula": "$\\text{CH}_{3}\\text{COOH} + \\text{C}_{2}\\text{H}_{5}\\text{OH} \\rightleftharpoons \\text{CH}_{3}\\text{COOC}_{2}\\text{H}_{5} + \\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Conc. H2SO4 catalyst; reversible reaction",
+        "trapOrCondition": "The ester is ethyl ethanoate; do not write the products as ethanoic acid plus ethanol."
+      },
+      {
+        "name": "Ethanol dehydration",
+        "formula": "$\\text{C}_{2}\\text{H}_{5}\\text{OH} \\xrightarrow{\\text{conc. H}_{2}\\text{SO}_{4},\\ 170^{\\circ}\\text{C}} \\text{C}_{2}\\text{H}_{4} + \\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Temperature about 170°C for ethene formation in school preparation",
+        "trapOrCondition": "At about 140°C with excess ethanol the ether is favoured in wider study; ICSE asks the 170°C alkene preparation."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Distinguishing ethene from ethane",
+        "problem": "Two colourless gases are passed separately into bromine water. One decolourises it rapidly. Identify the unsaturated gas and give the reaction.",
+        "solutionSteps": [
+          "Ethane is saturated and does not react rapidly with bromine water in the dark",
+          "Ethene has a carbon-carbon double bond and undergoes addition",
+          "C2H4 + Br2 → C2H4Br2 removes the orange bromine colour"
+        ],
+        "finalAnswer": "Ethene is unsaturated and decolourises bromine water by addition forming dibromoethane."
+      },
+      {
+        "title": "Esterification observation",
+        "problem": "Ethanoic acid and ethanol are warmed with a few drops of concentrated sulphuric acid. Predict the product and observation.",
+        "solutionSteps": [
+          "The acid and alcohol react reversibly under acid catalysis on warming",
+          "CH3COOH + C2H5OH ⇌ CH3COOC2H5 + H2O forms ethyl ethanoate",
+          "A sweet, fruity smell of the ester is noticeable on gentle warming"
+        ],
+        "finalAnswer": "Ethyl ethanoate is formed, recognised by its sweet fruity smell."
+      }
+    ],
+    "rapidRevision": [
+      "Catenation is carbon-carbon self-linking; carbon is tetravalent",
+      "Homologous series: same functional group, differ by CH2, similar reactions",
+      "Chain and position isomerism are the ICSE structural types to C5",
+      "Alkanes CnH2n+2 react by substitution; alkenes CnH2n and alkynes CnH2n-2 by addition",
+      "Methane from soda lime; ethene from ethanol/conc. H2SO4; ethyne from CaC2 + water",
+      "Bromine water test detects unsaturation by decolourisation",
+      "Ethanol oxidises to ethanoic acid; dichromate orange turns green",
+      "Esterification: carboxylic acid + alcohol ⇌ ester + water, conc. H2SO4 catalyst"
+    ],
+    "mnemonics": [
+      "Saturated Substitutes, Unsaturated Adds: alkanes substitute, alkenes/alkynes add",
+      "Ester = Acid + Alcohol gamble with sulphuric catalyst, sweet smell wins"
+    ],
+    "ncertHighlights": [
+      "Trap: methane chlorination needs UV light and is substitution, not addition",
+      "Bromine water decolourisation indicates a multiple bond, not purity or acidity",
+      "Ethanol dehydration at about 170°C gives ethene; state the temperature in the answer",
+      "ICSE delta: named preparations of methane, ethane, ethene and ethyne with soda lime, dehydration and carbide routes"
+    ],
+    "faqs": [
+      {
+        "question": "What is a homologous series?",
+        "answer": "It is a family of organic compounds with the same functional group and general formula. Members differ by CH2, show similar chemical reactions and have gradually changing physical properties such as boiling point."
+      },
+      {
+        "question": "Why does ethene decolourise bromine water but ethane does not?",
+        "answer": "Ethene contains a carbon-carbon double bond and adds bromine across it, consuming the orange bromine. Ethane is saturated, with only single bonds, and shows no rapid addition in the dark."
+      },
+      {
+        "question": "What is denatured alcohol?",
+        "answer": "Ethanol deliberately made poisonous and unfit to drink by adding methanol, pyridine and a dye. It is used for laboratory and industrial purposes and must be labelled as toxic."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-chemistry",
+    "id": "c10-chemistry-12-water-and-practical-chemistry",
+    "slug": "water-and-practical-chemistry",
+    "classGrade": 10,
+    "subjectSlug": "chemistry",
+    "subject": "Chemistry",
+    "chapterNumber": 12,
+    "title": "Water and Practical Chemistry",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Chemistry syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Hard and soft water with removal methods, and the practical observation language — gases, precipitates and colour changes — that ties every ICSE experiment together.",
+    "readTime": "9 min",
+    "keyTakeaway": "Temporary hardness from calcium hydrogencarbonate is removed by boiling, while permanent hardness from calcium and magnesium sulphates or chlorides needs washing soda, ion exchange or distillation. Practical chemistry rewards precise observation: name the gas test, precipitate colour and indicator change every time.",
+    "sections": [
+      {
+        "heading": "Hard Water, Soft Water and Soap",
+        "paragraphs": [
+          "Soft water lathers readily with soap, while hard water contains dissolved calcium and magnesium salts that waste soap by forming an insoluble scum instead of lather. Temporary hardness is caused mainly by calcium and magnesium hydrogencarbonates dissolved from limestone by rainwater containing carbon dioxide. Permanent hardness is caused by sulphates and chlorides of calcium and magnesium, which boiling cannot remove.",
+          "The soap test is a practical identification: hard water gives a scum of calcium or magnesium stearate and lathers only after excess soap is added, whereas soft water lathers immediately. Detergents are less affected because their calcium salts are more soluble, but the school distinction is still made with soap solution."
+        ],
+        "bullets": [
+          "Soft water lathers freely; hard water wastes soap as scum",
+          "Temporary hardness: Ca/Mg hydrogencarbonates, removed by boiling",
+          "Permanent hardness: Ca/Mg sulphates and chlorides, not removed by boiling",
+          "Hardness is a dissolved-salt property, not visible dirtiness"
+        ]
+      },
+      {
+        "heading": "Removal of Hardness and Purification",
+        "paragraphs": [
+          "Boiling decomposes calcium hydrogencarbonate to insoluble calcium carbonate, water and carbon dioxide, removing temporary hardness as a fur or precipitate. Permanent hardness is removed by adding washing soda, sodium carbonate, which precipitates calcium and magnesium as carbonates, or by passing water through zeolite ion-exchanger resin that swaps sodium ions for calcium and magnesium ions.",
+          "Distillation removes both temporary and permanent hardness by leaving salts behind. Zeolite softener is regenerated with concentrated sodium chloride solution. For drinking-water purification at school level, sedimentation, filtration and chlorination are the named steps, with boiling as a household disinfection method rather than a softening guarantee against permanent salts."
+        ],
+        "bullets": [
+          "Boiling removes temporary hardness only",
+          "Washing soda Na2CO3 precipitates Ca2+ and Mg2+ permanent hardness",
+          "Zeolite exchanges Na+ for Ca2+/Mg2+; regenerate with brine NaCl",
+          "Distillation removes both hardness types by leaving salts behind"
+        ],
+        "table": {
+          "caption": "Hardness types matched to removal method and chemistry",
+          "headers": [
+            "Hardness type",
+            "Main dissolved salts",
+            "Removal method and clue"
+          ],
+          "rows": [
+            [
+              "Temporary",
+              "Ca(HCO3)2 and Mg(HCO3)2",
+              "Boiling: Ca(HCO3)2 → CaCO3↓ + CO2 + H2O"
+            ],
+            [
+              "Permanent",
+              "CaSO4, MgSO4, CaCl2, MgCl2",
+              "Washing soda precipitates CaCO3/MgCO3; boiling fails"
+            ],
+            [
+              "Permanent, large scale",
+              "Ca2+ and Mg2+ ions",
+              "Zeolite ion exchange swaps Na+ in, hardness ions retained"
+            ],
+            [
+              "Both types",
+              "All dissolved salts",
+              "Distillation leaves salts behind in the still"
+            ]
+          ]
+        },
+        "callout": "Exam trap: boiling removes temporary hardness because hydrogencarbonates decompose. It does not remove permanent hardness from sulphates and chlorides."
+      },
+      {
+        "heading": "Practical Observation Language and Gas Tests",
+        "paragraphs": [
+          "ICSE practical marking is observation-led. A gas must be named only after its test is described: hydrogen pops with a burning splint, oxygen relights a glowing splint, carbon dioxide turns limewater milky, ammonia turns damp red litmus blue with a pungent smell, hydrogen chloride gives white fumes with ammonia, and sulphur dioxide turns acidified dichromate green with a burning-sulphur smell.",
+          "Precipitate observations must include colour and behaviour in excess reagent where relevant. White barium sulphate insoluble in acid confirms sulphate, white silver chloride confirms chloride, a brown precipitate confirms iron(III), a pale blue precipitate confirms copper(II), and a deep blue solution in excess ammonium hydroxide confirms copper specifically."
+        ],
+        "bullets": [
+          "H2: pop with burning splint; O2: relights glowing splint",
+          "CO2: limewater milky; NH3: damp red litmus blue, pungent",
+          "SO2: burning-sulphur smell, acidified dichromate orange to green",
+          "Always state precipitate colour and excess-reagent behaviour"
+        ]
+      },
+      {
+        "heading": "Laboratory Technique, Safety and Separation",
+        "paragraphs": [
+          "Practical work expects safe heating, correct gas collection and clean separation choices. Gases are collected over water only when insoluble, by downward displacement of air when soluble and lighter than air, and dried only with compatible agents such as concentrated sulphuric acid for acidic gases or quicklime for ammonia. Filtration separates insoluble solids, evaporation and crystallisation recover soluble salts, and distillation separates liquids by boiling point.",
+          "Safety notes are examinable in spirit even when not separately marked: concentrated acids are added to water with stirring, ammonia and chlorine are never inhaled directly, and wafting is used for smell tests. Unknown-salt analysis combines the cation chart, anion gas tests and flame or colour observations in a fixed sequence rather than random reagent addition."
+        ],
+        "bullets": [
+          "Match collection method to gas solubility and density",
+          "Acid to water, with stirring; never water to concentrated acid",
+          "Filtration, evaporation, crystallisation and distillation chosen by mixture type",
+          "Waft smells; never place nose directly over a reaction vessel"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Removal of temporary hardness by boiling",
+        "formula": "$\\text{Ca(HCO}_{3})_{2} \\xrightarrow{\\Delta} \\text{CaCO}_{3}\\downarrow + \\text{H}_{2}\\text{O} + \\text{CO}_{2}$",
+        "variablesAndUnits": "Insoluble CaCO3 precipitate or fur; heating decomposes hydrogencarbonate",
+        "trapOrCondition": "Magnesium hydrogencarbonate behaves analogously; permanent hardness salts do not decompose on boiling."
+      },
+      {
+        "name": "Washing soda removal of permanent hardness",
+        "formula": "$\\text{CaSO}_{4} + \\text{Na}_{2}\\text{CO}_{3} \\rightarrow \\text{CaCO}_{3}\\downarrow + \\text{Na}_{2}\\text{SO}_{4}$",
+        "variablesAndUnits": "Precipitation of insoluble calcium carbonate; analogous magnesium removal",
+        "trapOrCondition": "This is precipitation, not boiling decomposition, so it works for permanent hardness."
+      },
+      {
+        "name": "Limewater carbon dioxide test",
+        "formula": "$\\text{Ca(OH)}_{2} + \\text{CO}_{2} \\rightarrow \\text{CaCO}_{3}\\downarrow + \\text{H}_{2}\\text{O}$",
+        "variablesAndUnits": "Milky white CaCO3 suspension; excess CO2 can redissolve it as Ca(HCO3)2",
+        "trapOrCondition": "Prolonged CO2 passage can clear the milkiness, a classic practical observation point."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Temporary versus permanent hardness",
+        "problem": "Two water samples from limestone districts give scum with soap. Sample A becomes soft on boiling, sample B does not. Classify each and explain.",
+        "solutionSteps": [
+          "Both samples waste soap because Ca2+ or Mg2+ salts are present",
+          "Sample A softening on boiling indicates hydrogencarbonate hardness decomposing to carbonate precipitate",
+          "Sample B remaining hard indicates sulphate or chloride permanent hardness unaffected by boiling"
+        ],
+        "finalAnswer": "A has temporary hardness removable by boiling; B has permanent hardness needing washing soda, ion exchange or distillation."
+      },
+      {
+        "title": "Identifying an unknown gas",
+        "problem": "A colourless gas evolved from a carbonate with dilute acid turns limewater milky. Identify the gas and write the confirmatory equation.",
+        "solutionSteps": [
+          "Carbonate with dilute acid evolves carbon dioxide",
+          "Passing it into limewater gives CaCO3 as a milky white suspension",
+          "Ca(OH)2 + CO2 → CaCO3↓ + H2O confirms the gas"
+        ],
+        "finalAnswer": "The gas is carbon dioxide, confirmed by milky limewater from CaCO3 precipitation."
+      }
+    ],
+    "rapidRevision": [
+      "Hard water wastes soap as scum; soft water lathers readily",
+      "Temporary hardness from hydrogencarbonates is removed by boiling",
+      "Permanent hardness from sulphates/chlorides is not removed by boiling",
+      "Washing soda precipitates permanent hardness; zeolite exchanges ions; distillation removes both",
+      "Gas tests: H2 pop, O2 relights splint, CO2 milky limewater, NH3 red litmus blue",
+      "SO2 turns acidified dichromate orange to green and smells of burning sulphur",
+      "Collection depends on solubility and density; dry NH3 with CaO only",
+      "Add concentrated acid to water with stirring, never the reverse"
+    ],
+    "mnemonics": [
+      "Temporary = Thermally removed by boiling; Permanent = Precipitated or Processed away",
+      "Gas tests in one line: Pop H2, Relight O2, Milky CO2, Blue-red litmus NH3"
+    ],
+    "ncertHighlights": [
+      "Trap: boiling does not remove permanent hardness; it only decomposes hydrogencarbonates",
+      "Soap scum indicates hardness ions, not dirt disappearing from water",
+      "Excess CO2 can clear milky limewater by forming soluble hydrogencarbonate",
+      "ICSE delta: practical observation wording for gases, precipitates and excess-reagent behaviour is directly assessed"
+    ],
+    "faqs": [
+      {
+        "question": "Why does boiling remove temporary hardness?",
+        "answer": "Calcium and magnesium hydrogencarbonates decompose on heating to insoluble carbonates, carbon dioxide and water. The hardness ions are precipitated out as carbonate solids."
+      },
+      {
+        "question": "How does zeolite soften water?",
+        "answer": "Zeolite is a sodium aluminosilicate ion exchanger. Calcium and magnesium ions from hard water replace sodium ions in the zeolite, so hardness ions are retained and softened water leaves; brine regenerates the exchanger."
+      },
+      {
+        "question": "Why must concentrated acid be added to water and not water to acid?",
+        "answer": "Dilution of concentrated sulphuric acid is highly exothermic. Adding acid slowly to a larger volume of water with stirring spreads the heat safely, whereas water on concentrated acid can boil and spatter acid dangerously."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

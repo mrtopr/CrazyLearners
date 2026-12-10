@@ -1,0 +1,559 @@
+[
+  {
+    "bundleKey": "class-10-up-science",
+    "id": "c10-science-14-washing-soda-and-everyday-chemistry",
+    "slug": "washing-soda-and-everyday-chemistry",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 14,
+    "title": "Washing Soda and Everyday Chemistry",
+    "weightage": "Medium",
+    "examTags": [
+      "UP Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official UPMSP Class 10 Science syllabus/model papers",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://upmsp.edu.in"
+      }
+    ],
+    "excerpt": "Sodium carbonate, bicarbonate and washing soda: how they are made, how they differ, and why washing soda softens hard water for laundry.",
+    "readTime": "6 min",
+    "keyTakeaway": "Baking soda is sodium bicarbonate (NaHCO₃), a mild alkali used in cooking and as an antacid. Heating it gives sodium carbonate (Na₂CO₃, soda ash), whose decahydrate crystals are washing soda (Na₂CO₃·10H₂O). Washing soda is more strongly alkaline, softens hard water by precipitating calcium and magnesium salts, and is meant for cleaning and manufacture — not for food.",
+    "sections": [
+      {
+        "heading": "Three Related Salts: Bicarbonate, Carbonate and Washing Soda",
+        "paragraphs": [
+          "Sodium bicarbonate, NaHCO₃, is the familiar baking soda. It is a white powder whose solution is mildly alkaline. It reacts briskly with acids, releasing carbon dioxide, which is why it is used in baking powders and self-raising flour and, in diluted medicinal form, to neutralise excess stomach acid.",
+          "Sodium carbonate, Na₂CO₃, called soda ash in industry, is also a white powder but its solution is more strongly alkaline. When it is crystallised from water it takes up ten water molecules as water of crystallisation, forming large colourless crystals of washing soda, Na₂CO₃·10H₂O. The name records its main household job: boosting laundry washing."
+        ],
+        "bullets": [
+          "Baking soda = sodium bicarbonate, NaHCO₃ — mild alkali, used with food and as an antacid",
+          "Soda ash = sodium carbonate, Na₂CO₃ — stronger alkali, mainly industrial and cleaning use",
+          "Washing soda = sodium carbonate decahydrate, Na₂CO₃·10H₂O — crystalline form of soda ash",
+          "All three are sodium salts, so all three evolve CO₂ with acids, but their strength and uses differ sharply"
+        ],
+        "callout": "Exam trap: washing soda is not baking soda. Baking soda (NaHCO₃) is safe in food in small amounts; washing soda (Na₂CO₃·10H₂O) is a stronger alkali for laundry and cleaning and should never be eaten or used as an antacid."
+      },
+      {
+        "heading": "How Washing Soda Is Prepared",
+        "paragraphs": [
+          "Industrially, sodium carbonate is made by the Solvay (ammonia-soda) process. Brine is saturated with ammonia and carbon dioxide, sodium bicarbonate precipitates out, and heating that bicarbonate drives off carbon dioxide and water to leave sodium carbonate. The same heating step can be written at school level: 2NaHCO₃ on heating gives Na₂CO₃ + H₂O + CO₂.",
+          "To get washing soda, the sodium carbonate is dissolved in water and allowed to crystallise slowly. Each formula unit carries ten water molecules into the crystal, Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O. On standing in dry air these crystals lose some of this water and crumble to a white powder — a familiar example of efflorescence, loss of water of crystallisation."
+        ],
+        "bullets": [
+          "Solvay process, in brief: brine + NH₃ + CO₂ → NaHCO₃ precipitate, then heat → Na₂CO₃",
+          "Heating baking soda is the key school reaction: $2NaHCO_3 \\xrightarrow{\\Delta} Na_2CO_3 + H_2O + CO_2$",
+          "Crystallisation from water adds ten waters: $Na_2CO_3 + 10H_2O \\rightarrow Na_2CO_3 \\cdot 10H_2O$",
+          "Loss of crystal water on standing in dry air is called efflorescence"
+        ],
+        "table": {
+          "caption": "Baking soda, soda ash and washing soda compared",
+          "headers": [
+            "Substance",
+            "Formula",
+            "Nature in water",
+            "Main uses"
+          ],
+          "rows": [
+            [
+              "Baking soda",
+              "NaHCO₃",
+              "Mildly alkaline",
+              "Baking (with an acid), antacid, soda-acid fire extinguishers"
+            ],
+            [
+              "Soda ash",
+              "Na₂CO₃",
+              "Alkaline, stronger than baking soda",
+              "Glass, paper and detergent manufacture; water softening"
+            ],
+            [
+              "Washing soda",
+              "Na₂CO₃·10H₂O",
+              "Alkaline solution; crystals hold water of crystallisation",
+              "Laundry booster, softening hard water, removing grease"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Washing Soda Helps in Laundry: Softening Hard Water",
+        "paragraphs": [
+          "Hard water contains dissolved calcium and magnesium salts. Soap reacts with these ions to form an insoluble scum instead of lather, so clothes are wasted soap and dirt is redeposited. Washing soda removes the hardness first: its carbonate ions combine with Ca²⁺ and Mg²⁺ to precipitate insoluble calcium carbonate, which can then be rinsed away, leaving soft water in which soap works properly.",
+          "The same alkaline solution helps lift grease and acidic dirt from fibres, which is why a spoonful of washing soda is added to a wash tub or bucket. With dilute acid it also fizzes — Na₂CO₃ + 2HCl → 2NaCl + H₂O + CO₂ — the standard test that a carbonate, as opposed to a chloride or sulphate, is present."
+        ],
+        "bullets": [
+          "Hardness is caused by dissolved Ca²⁺ and Mg²⁺ salts in the water",
+          "Carbonate ions precipitate hardness as insoluble CaCO₃, softening the water",
+          "Soft water lathers freely with soap; hard water wastes soap as scum",
+          "Acid test for a carbonate: brisk effervescence of CO₂, which turns limewater milky"
+        ]
+      },
+      {
+        "heading": "Everyday Chemistry Around the Soda Family",
+        "paragraphs": [
+          "The three sodas sit in one family tree. Bicarbonate heated gives carbonate; carbonate crystallised from water gives washing soda; washing soda in acid gives back carbon dioxide and a sodium salt. Because each step changes the formula, the number of waters of crystallisation and the strength of the alkali, examiners love asking students to tell them apart rather than memorise a single name.",
+          "Handling follows from the chemistry. Washing soda solution is alkaline enough to irritate skin and eyes, so gloves and care are advised for concentrated solutions and the powder is kept away from food. Stored in a dry, closed container it keeps its sparkle; left open in dry air it effloresces to a dull powder and works less predictably."
+        ],
+        "bullets": [
+          "Family chain: NaHCO₃ --heat--> Na₂CO₃ --crystallise--> Na₂CO₃·10H₂O",
+          "Stronger alkali = more cleaning power but more care needed with skin and eyes",
+          "Store washing soda in a closed container to limit efflorescence",
+          "CO₂ released with acids links all three sodas to the carbonate test in the laboratory"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Heating baking soda to soda ash",
+        "formula": "$2NaHCO_3 \\xrightarrow{\\Delta} Na_2CO_3 + H_2O + CO_2$",
+        "variablesAndUnits": "NaHCO₃ sodium bicarbonate (molar mass 84 g/mol); Na₂CO₃ sodium carbonate (106 g/mol); CO₂ carbon dioxide gas",
+        "trapOrCondition": "Two moles of bicarbonate give one mole of carbonate; the equation must be balanced before any mass calculation."
+      },
+      {
+        "name": "Formation of washing soda crystals",
+        "formula": "$Na_2CO_3 + 10H_2O \\rightarrow Na_2CO_3 \\cdot 10H_2O$",
+        "variablesAndUnits": "10H₂O is water of crystallisation; washing soda molar mass is 286 g/mol",
+        "trapOrCondition": "The crystals lose water on standing in dry air (efflorescence), so the decahydrate formula applies only to fresh, well-stored crystals."
+      },
+      {
+        "name": "Carbonate with dilute acid (CO₂ test)",
+        "formula": "$Na_2CO_3 + 2HCl \\rightarrow 2NaCl + H_2O + CO_2 \\uparrow$",
+        "variablesAndUnits": "CO₂ effervescence; limewater Ca(OH)₂ turns milky with CO₂",
+        "trapOrCondition": "Bicarbonate also gives CO₂ with acid but needs only one HCl per formula unit: $NaHCO_3 + HCl \\rightarrow NaCl + H_2O + CO_2$."
+      },
+      {
+        "name": "Softening hard water (permanent hardness example)",
+        "formula": "$CaSO_4 + Na_2CO_3 \\rightarrow CaCO_3 \\downarrow + Na_2SO_4$",
+        "variablesAndUnits": "CaCO₃ precipitates as an insoluble white solid that is rinsed away",
+        "trapOrCondition": "This is why washing soda is added to wash water before soap; it removes Ca²⁺/Mg²⁺ hardness instead of letting soap form scum."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Mass of soda ash from baking soda",
+        "problem": "A student heats 33.6 g of sodium bicarbonate strongly until decomposition is complete. How much sodium carbonate is formed, and what mass of carbon dioxide escapes? (NaHCO₃ = 84 g/mol, Na₂CO₃ = 106 g/mol, CO₂ = 44 g/mol)",
+        "solutionSteps": [
+          "Moles of NaHCO₃ taken = 33.6 / 84 = 0.4 mol",
+          "From $2NaHCO_3 \\rightarrow Na_2CO_3 + H_2O + CO_2$, 2 mol bicarbonate give 1 mol carbonate and 1 mol CO₂, so 0.4 mol gives 0.2 mol of each product",
+          "Mass of Na₂CO₃ = 0.2 × 106 = 21.2 g; mass of CO₂ = 0.2 × 44 = 8.8 g",
+          "Check by conservation of mass: water formed = 0.2 × 18 = 3.6 g, and 21.2 + 8.8 + 3.6 = 33.6 g, matching the starting mass"
+        ],
+        "finalAnswer": "21.2 g of sodium carbonate is formed and 8.8 g of carbon dioxide escapes (with 3.6 g of water also produced)."
+      },
+      {
+        "title": "Identifying washing soda in the laboratory",
+        "problem": "An unknown white crystalline salt is added to dilute hydrochloric acid and gives brisk effervescence. The gas turns limewater milky. A little of the salt also makes hard wash water lather well with soap. Identify the salt and justify each observation.",
+        "solutionSteps": [
+          "Effervescence with acid that turns limewater milky is carbon dioxide, the standard test for a carbonate (or bicarbonate)",
+          "Improved lathering in hard water matches washing soda softening Ca²⁺/Mg²⁺ hardness by precipitating CaCO₃: $CaSO_4 + Na_2CO_3 \\rightarrow CaCO_3 \\downarrow + Na_2SO_4$",
+          "Stronger alkaline action than baking soda and crystalline form point to the decahydrate rather than NaHCO₃ or anhydrous Na₂CO₃",
+          "Reaction with acid: $Na_2CO_3 + 2HCl \\rightarrow 2NaCl + H_2O + CO_2 \\uparrow$"
+        ],
+        "finalAnswer": "The salt is washing soda, Na₂CO₃·10H₂O: it evolves CO₂ with acids and softens hard water for laundry."
+      }
+    ],
+    "rapidRevision": [
+      "Baking soda = NaHCO₃ (mild alkali, food/antacid); soda ash = Na₂CO₃; washing soda = Na₂CO₃·10H₂O",
+      "Heating $2NaHCO_3$ gives $Na_2CO_3 + H_2O + CO_2$ — the school preparation step after the Solvay process",
+      "Washing soda crystals carry 10 waters of crystallisation and effloresce (lose water) in dry air",
+      "Carbonates give CO₂ with dilute acids; the gas turns limewater milky",
+      "Washing soda softens hard water by precipitating CaCO₃/MgCO₃, so soap lathers instead of forming scum",
+      "Washing soda is for laundry, cleaning and industry — never for food or as an antacid",
+      "Molar masses to recall: NaHCO₃ = 84, Na₂CO₃ = 106, Na₂CO₃·10H₂O = 286 g/mol"
+    ],
+    "mnemonics": [
+      "Bicarbonate Bakes, Carbonate Cleans: NaHCO₃ for the kitchen, Na₂CO₃·10H₂O for the wash tub",
+      "Ten Waters Wash: washing soda carries 10H₂O — count the ten before writing Na₂CO₃·10H₂O"
+    ],
+    "ncertHighlights": [
+      "Trap: washing soda (Na₂CO₃·10H₂O) is not baking soda (NaHCO₃); only the bicarbonate belongs in food",
+      "Trap: soda ash Na₂CO₃ has no water of crystallisation; washing soda is its decahydrate, molar mass 286 not 106",
+      "Both carbonate and bicarbonate evolve CO₂ with acid, but Na₂CO₃ needs 2HCl per formula unit against 1HCl for NaHCO₃",
+      "Efflorescence (crystals losing water in dry air) is the opposite of deliquescence (absorbing water)"
+    ],
+    "faqs": [
+      {
+        "question": "How is washing soda prepared from baking soda?",
+        "answer": "Baking soda is heated strongly so it decomposes to sodium carbonate, carbon dioxide and water. The carbonate is then dissolved in water and crystallised, taking up ten molecules of water of crystallisation to form washing soda, Na₂CO₃·10H₂O."
+      },
+      {
+        "question": "Why does washing soda make soap lather better in hard water?",
+        "answer": "Hard water contains Ca²⁺ and Mg²⁺ ions that waste soap as scum. Carbonate ions from washing soda precipitate these ions as insoluble calcium or magnesium carbonate, softening the water so the remaining soap forms a proper lather."
+      },
+      {
+        "question": "Can washing soda be used in cooking or as an antacid like baking soda?",
+        "answer": "No. Washing soda is a stronger alkali meant for laundry and cleaning, and its concentrated solution irritates skin, eyes and the stomach. Only sodium bicarbonate is used in small amounts in food and medicine."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-up-science",
+    "id": "c10-science-15-domestic-electric-circuit-and-safety",
+    "slug": "domestic-electric-circuit-and-safety",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 15,
+    "title": "Domestic Electric Circuit and Safety",
+    "weightage": "Medium",
+    "examTags": [
+      "UP Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official UPMSP Class 10 Science syllabus/model papers",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://upmsp.edu.in"
+      }
+    ],
+    "excerpt": "Live, neutral and earth wires, the fuse and earthing, three-pin plugs and colour codes — how a home circuit is wired and kept safe.",
+    "readTime": "7 min",
+    "keyTakeaway": "Indian homes receive about 220–230 V, 50 Hz AC through a live wire and a neutral wire, with a separate earth wire for safety. Appliances are connected in parallel across live and neutral, each branch protected by a fuse or MCB in the live wire and controlled by a switch also in the live wire. Earthing connects metal bodies to the ground so fault current escapes harmlessly and blows the fuse instead of shocking the user.",
+    "sections": [
+      {
+        "heading": "From the Supply Pole to the Home: Three Wires",
+        "paragraphs": [
+          "Electric power reaches a house at about 220–230 V, 50 Hz alternating current, through three wires. The live (phase) wire is at high potential relative to the neutral wire, which completes the circuit back to the supply. The third wire, earth, is not meant to carry normal load current at all: it is a safety path bonded to a metal electrode buried in the ground near the house.",
+          "Older Indian wiring used the colour code red for live, black for neutral and green for earth. Many newer installations follow an international code — brown live, blue neutral, and green-yellow striped earth. Colour codes vary with age and standard, so the function of a wire is always confirmed by the electrician's test instruments, never by colour alone in the field."
+        ],
+        "bullets": [
+          "Live wire: carries current to the appliance at about 220–230 V relative to neutral",
+          "Neutral wire: return path to the supply; near earth potential in normal operation",
+          "Earth wire: safety conductor to a buried electrode; carries current only during a fault",
+          "School code: red live, black neutral, green earth; modern code: brown, blue, green-yellow"
+        ]
+      },
+      {
+        "heading": "The Distribution Box: Meter, Main Switch and Fuses or MCBs",
+        "paragraphs": [
+          "Supply first passes through the energy meter and a main switch or main fuse at the entrance, then reaches a distribution box with bus bars. From there separate parallel branches run to different rooms. Light, fan and socket points for small loads are typically on lighter-rated circuits (about 5 A), while high-power appliances such as heaters, geysers and air-conditioners get separate heavier circuits (about 15 A) so that one fault does not darken the whole house.",
+          "Within each branch the fuse or miniature circuit breaker (MCB) and the appliance switch are placed in the live wire. A fuse is a short length of low-melting-point alloy wire in series with the live conductor: if current exceeds its rating, Joule heating melts it and breaks the circuit. An MCB does the same job electromagnetically and can be reset after the fault is cleared."
+        ],
+        "bullets": [
+          "Meter and main switch sit at the entry; branches then run in parallel to rooms",
+          "Light circuits about 5 A; power circuits for heavy appliances about 15 A",
+          "Fuse/MCB and switch both belong in the live wire, never in neutral or earth",
+          "A fuse is sacrificial and must be replaced; an MCB trips and can be switched back on"
+        ],
+        "table": {
+          "caption": "The three wires of a domestic supply",
+          "headers": [
+            "Wire",
+            "Colour (school code / modern code)",
+            "Potential and role",
+            "Danger it guards against"
+          ],
+          "rows": [
+            [
+              "Live (phase)",
+              "Red / brown",
+              "About 220–230 V above neutral; supplies current to appliances",
+              "Shock if touched; protected by fuse/MCB and switch in this wire"
+            ],
+            [
+              "Neutral",
+              "Black / blue",
+              "Return wire to the supply, near earth potential normally",
+              "Not switched or fused; a break here can leave appliances at live potential"
+            ],
+            [
+              "Earth",
+              "Green / green-yellow",
+              "Connected to a buried electrode; zero potential normally, carries fault current",
+              "Drains leakage current from metal bodies so they cannot stay live"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Fuse, Short Circuit and Overloading",
+        "paragraphs": [
+          "A fuse works on the heating effect of current, H = I²Rt. Its wire has a low melting point and a rating slightly above the normal current of its branch. When current exceeds that rating — because live and neutral wires touch (a short circuit) or too many appliances draw power from one branch (overloading) — the fuse wire heats, melts and disconnects the supply before the house wiring itself can overheat and catch fire.",
+          "Two faults must not be confused. In a short circuit the resistance between live and neutral collapses almost to zero, so current becomes very large almost instantly. In overloading each appliance is correctly wired but the total demand exceeds the branch rating, so current rises moderately and steadily. Both are exactly what the fuse or MCB exists to interrupt, and both are made more likely by bypassing a fuse with a thick copper wire — a dangerous practice that removes all protection."
+        ],
+        "bullets": [
+          "Fuse principle: Joule heating H = I²Rt melts a low-melting-point alloy wire",
+          "Short circuit: live touches neutral, resistance near zero, current surges hugely",
+          "Overloading: too many appliances on one branch, current exceeds the rating steadily",
+          "Never replace a fuse with ordinary copper wire — it will not melt before the wiring does"
+        ],
+        "callout": "Exam trap: the fuse (and the switch) go in the live wire, not the neutral. If a fuse were in the neutral and it blew, the appliance would look dead yet its wiring would still sit at live potential — 'off' but still dangerous to touch."
+      },
+      {
+        "heading": "Earthing and the Three-Pin Plug",
+        "paragraphs": [
+          "Appliances with metal bodies — refrigerators, washing machines, irons, geysers — are earthed: their outer casing is connected by a wire to the earth electrode. If insulation fails and the live wire touches the casing, the casing would otherwise rise to live potential and shock anyone touching it. With earthing, the fault current flows through the low-resistance earth path instead, the large current blows the fuse or trips the MCB, and the appliance is disconnected before a person is harmed.",
+          "A three-pin plug embodies the same idea. The top, longer and thicker pin connects to earth; in a three-pin socket it enters its hole first and leaves last, so the metal body is earthed before the live connection is made and remains earthed after it is broken. Double-insulated appliances with plastic bodies, which have no exposed metal to become live, may safely use two-pin plugs."
+        ],
+        "bullets": [
+          "Earthing bonds metal casings to a buried electrode at zero potential",
+          "Fault current through the earth wire blows the fuse/trips the MCB, switching the appliance off",
+          "Three-pin plug: the long earth pin makes contact first and breaks last",
+          "Two-pin plugs are acceptable only for double-insulated appliances with no metal body"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Current drawn by an appliance",
+        "formula": "$I = \\frac{P}{V}$",
+        "variablesAndUnits": "P power in watts (W); V supply voltage in volts (V), about 220–230 V domestic; I current in amperes (A)",
+        "trapOrCondition": "Use the appliance rating plate power at the domestic supply voltage; this current decides which fuse/MCB rating the branch needs."
+      },
+      {
+        "name": "Joule heating in a fuse wire",
+        "formula": "$H = I^2 R t$",
+        "variablesAndUnits": "H heat in joules (J); I current in amperes (A); R resistance in ohms (Ω); t time in seconds (s)",
+        "trapOrCondition": "Heating rises with the square of current, so a short-circuit surge melts the fuse very quickly and breaks the circuit."
+      },
+      {
+        "name": "Electric power relations",
+        "formula": "$P = VI = I^2 R = \\frac{V^2}{R}$",
+        "variablesAndUnits": "P in watts (W); V in volts (V); I in amperes (A); R in ohms (Ω)",
+        "trapOrCondition": "In a parallel domestic branch each appliance gets the full supply voltage, so currents add while voltage stays the same."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Choosing protection for a room heater",
+        "problem": "A 2000 W room heater is to be run from the 220 V domestic supply on a power circuit. Calculate the current it draws and state what protection is needed. Why must the fuse be in the live wire?",
+        "solutionSteps": [
+          "Current drawn: $I = P/V = 2000/220 \\approx 9.1$ A",
+          "9.1 A exceeds a 5 A light circuit, so the heater belongs on a separate 15 A power circuit with a 15 A fuse or MCB",
+          "If a fault or overload pushes current above rating, I²R heating melts the fuse wire (or trips the MCB) and disconnects the branch",
+          "Placing the fuse in the live wire ensures that when it blows, the appliance is fully disconnected from the 220 V supply and cannot remain at live potential"
+        ],
+        "finalAnswer": "The heater draws about 9.1 A, needing a 15 A power circuit; its fuse/MCB sits in the live wire so a blown fuse removes all live potential from the appliance."
+      },
+      {
+        "title": "Why an earthed refrigerator does not shock its user",
+        "problem": "The insulation inside a refrigerator fails and the live wire touches its metal body. Explain, step by step, why a person touching the fridge does not get a shock when earthing and a fuse are present.",
+        "solutionSteps": [
+          "Without earthing, the metal body would rise to about 220 V and any person touching it would complete a path to earth through their body",
+          "With earthing, the body is bonded by a low-resistance wire to the buried earth electrode, held near zero potential",
+          "Fault current now rushes through the earth wire instead of through a person; this large current flows in the live branch",
+          "The excess current melts the fuse wire (or trips the MCB), disconnecting the refrigerator from the supply within moments, so the dangerous condition ends"
+        ],
+        "finalAnswer": "Earthing holds the body at earth potential and diverts fault current through the earth wire, where it blows the fuse and disconnects the supply before anyone is shocked."
+      }
+    ],
+    "rapidRevision": [
+      "Domestic supply: about 220–230 V, 50 Hz AC via live + neutral; earth wire is a separate safety path",
+      "School colour code: red live, black neutral, green earth; modern code: brown, blue, green-yellow",
+      "Appliances are wired in parallel so each gets full voltage and can switch independently",
+      "Fuse/MCB and switch both go in the live wire; fuse is a low-melting-point alloy in series",
+      "Fuse works on H = I²Rt: excess current melts it and breaks the circuit",
+      "Short circuit = live-neutral contact, near-zero resistance; overloading = too many appliances on one branch",
+      "Earthing + three-pin plug (long earth pin first in, last out) protect metal-bodied appliances",
+      "Light circuits about 5 A, power circuits about 15 A; $I = P/V$ checks which a load needs"
+    ],
+    "mnemonics": [
+      "Really Big Green: Red = Live, Black = Neutral (remember 'black returns'), Green = Earth — 'Red live, Black back, Green to ground'",
+      "Fuse Finds Fire, Live Side First: whenever placing a fuse or switch, ask 'live?' — both belong in the live wire"
+    ],
+    "ncertHighlights": [
+      "Trap: fuse and switch are in the live wire, never the neutral or earth; a blown neutral fuse leaves the appliance live",
+      "Trap: replacing a fuse wire with thick copper defeats protection — copper melts too late, after the house wiring overheats",
+      "Green/yellow earth is the wire that protects against shock; it carries no normal load current",
+      "Short circuit (near-zero resistance, huge current) is different from overloading (many appliances, current above rating)"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the fuse connected in series with the live wire?",
+        "answer": "So that when excess current melts the fuse wire, the appliance is completely disconnected from the live supply. A fuse in the neutral would stop current flow yet leave the appliance wiring at live potential, which is a shock hazard."
+      },
+      {
+        "question": "What is the purpose of the earth wire in a three-pin plug?",
+        "answer": "It connects the metal body of the appliance to the ground. If a live wire touches the body by fault, the current flows safely through the earth wire and blows the fuse, instead of the body staying live and shocking the user. The long earth pin connects first and disconnects last."
+      },
+      {
+        "question": "How is a short circuit different from overloading?",
+        "answer": "In a short circuit the live and neutral wires touch directly, resistance falls almost to zero and current surges very large instantly. In overloading, too many appliances run on one branch, so current rises above the branch rating more gradually. The fuse or MCB interrupts both conditions."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-up-science",
+    "id": "c10-science-16-reproductive-health",
+    "slug": "reproductive-health",
+    "classGrade": 10,
+    "subjectSlug": "science",
+    "subject": "Science",
+    "chapterNumber": 16,
+    "title": "Reproductive Health",
+    "weightage": "Medium",
+    "examTags": [
+      "UP Board"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official UPMSP Class 10 Science syllabus/model papers",
+        "readerHref": "/exams/state-boards",
+        "externalUrl": "https://upmsp.edu.in"
+      }
+    ],
+    "excerpt": "Reproductive health needs, family-planning methods, safe sex and HIV/AIDS prevention, and healthy maternity — the UP Board delta on reproduction.",
+    "readTime": "7 min",
+    "keyTakeaway": "Reproductive health means complete physical, mental and social well-being in all matters relating to reproduction — not merely the absence of disease. It needs correct information, access to healthcare, informed and shared choice in family planning, protection against sexually transmitted infections including HIV, and planned, cared-for pregnancy and maternity for mother and child.",
+    "sections": [
+      {
+        "heading": "What Reproductive Health Means",
+        "paragraphs": [
+          "Reproductive health is a state of complete physical, mental and social well-being in all matters relating to the reproductive system and its functions. It is not only about the absence of infection or disease: it includes the ability to have a responsible, satisfying and safe sex life, the capability to reproduce, and the freedom to decide, in an informed way, whether, when and how often to do so.",
+          "For adolescents this begins with correct information about puberty and menstruation, good nutrition (iron-rich food and folic acid guard against anaemia, which is common in teenage girls), menstrual hygiene, and confidential access to a doctor or health worker. Contraception and infection prevention are a shared responsibility of both partners, not a burden placed on women alone."
+        ],
+        "bullets": [
+          "Reproductive health = physical, mental and social well-being, more than absence of disease",
+          "Needs include correct information, nutrition, hygiene and confidential healthcare access",
+          "Decisions about children should be informed, voluntary and shared by both partners",
+          "Puberty and menstruation are normal; iron deficiency and anaemia need attention in adolescents"
+        ]
+      },
+      {
+        "heading": "Family Planning: Spacing and Limiting Births",
+        "paragraphs": [
+          "Family planning means deciding the number of children and the interval between births. Delaying a first pregnancy until both partners are mature, and spacing births by a few years, improves the health of the mother and children. Contraceptive methods fall into temporary, reversible methods — barrier methods such as condoms, hormonal pills and injections or implants, and intrauterine devices (IUCDs) such as the copper-T placed by a trained provider — and permanent surgical methods, vasectomy for men and tubectomy for women.",
+          "No temporary method works by forgetting or misuse, and only condoms additionally protect against sexually transmitted infections including HIV. Permanent methods should be chosen only after a couple is sure their family is complete, because reversal is not reliably possible. Choosing a method is an informed decision made with a health worker, considering health, effectiveness and personal circumstances."
+        ],
+        "bullets": [
+          "Family planning = choosing how many children and how far apart to space births",
+          "Temporary methods: condoms, pills/injections/implants, IUCD (copper-T) — reversible on stopping or removal",
+          "Permanent methods: vasectomy (male) and tubectomy (female) sterilisation",
+          "Delaying early pregnancy and spacing births protects the health of mother and child"
+        ],
+        "table": {
+          "caption": "Family-planning methods at a glance",
+          "headers": [
+            "Method",
+            "Type",
+            "Key features",
+            "Protects against STIs/HIV?"
+          ],
+          "rows": [
+            [
+              "Condom (male/female)",
+              "Barrier, temporary",
+              "Used correctly every time; no prescription needed; prevents pregnancy and infection",
+              "Yes — the only contraceptive that also protects against STIs/HIV"
+            ],
+            [
+              "Contraceptive pill / injection / implant",
+              "Hormonal, temporary",
+              "Highly effective when taken/used as directed; needs medical guidance",
+              "No — pregnancy prevention only"
+            ],
+            [
+              "IUCD (copper-T)",
+              "Intrauterine, temporary but long-acting",
+              "Placed and removed by a trained provider; reversible; lasts for years",
+              "No"
+            ],
+            [
+              "Vasectomy / tubectomy",
+              "Surgical, permanent",
+              "For couples who are sure their family is complete; treated as irreversible",
+              "No"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Safe Sex, Sexually Transmitted Infections and HIV/AIDS",
+        "paragraphs": [
+          "Safe sex means sexual activity protected against both unintended pregnancy and sexually transmitted infections (STIs). Its core practices are correct and consistent condom use, mutual faithfulness between uninfected partners, testing and treating infections early, and never sharing needles or blades that may carry blood. Many bacterial STIs are curable with antibiotics, but viral infections need continuing medical care, and untreated STIs can themselves cause infertility and complications in pregnancy.",
+          "HIV is a virus that gradually destroys the immune system's CD4 cells; untreated, this progresses to AIDS, in which the body cannot fight infections. HIV spreads through blood, sexual fluids and from mother to child during pregnancy, birth or breastfeeding — never through casual contact such as touching, sharing food or toilets, or mosquito bites. With modern antiretroviral treatment (ART), people living with HIV can stay healthy for decades, and treatment also sharply reduces transmission. Prevention rests on condoms, sterile needles and equipment, screened blood, and medical care during pregnancy to prevent mother-to-child transmission."
+        ],
+        "bullets": [
+          "Safe sex protects against pregnancy and STIs together; condoms are central to it",
+          "HIV spreads via blood, sexual fluids and mother-to-child — not by touch, food-sharing or toilets",
+          "Untreated HIV destroys immune cells and progresses to AIDS; ART controls the virus and prolongs healthy life",
+          "Never share needles, razors or blades; seek confidential testing and treatment early"
+        ],
+        "callout": "Exam trap: the contraceptive pill prevents pregnancy but gives no protection against HIV or other STIs. Only condoms protect against both pregnancy and infection — 'safe sex' needs STI protection, not contraception alone."
+      },
+      {
+        "heading": "Healthy Pregnancy, Maternity and Shared Responsibility",
+        "paragraphs": [
+          "A planned pregnancy with regular antenatal care — check-ups with a doctor or nurse, adequate food with iron and folic acid, tetanus protection and screening — greatly reduces risk to mother and baby. Pregnant women should avoid alcohol, tobacco and drugs, take medicines only on medical advice, and seek urgent care for danger signs such as severe bleeding, severe headache or fever. Delivery with a skilled attendant, ideally in a health facility, and postnatal care for mother and newborn protect both lives.",
+          "Maternity health continues after birth: breastfeeding, the child's immunisation and nutrition, the mother's recovery and iron intake, and spacing any next pregnancy. Families and society share this responsibility — delaying marriage and early pregnancy, supporting girls' education and nutrition, and involving men in planning and care all improve reproductive health outcomes."
+        ],
+        "bullets": [
+          "Antenatal care: regular check-ups, iron and folic acid, tetanus protection, screening",
+          "Avoid alcohol, tobacco and self-medication during pregnancy; seek urgent care for danger signs",
+          "Skilled/institutional delivery and postnatal care protect mother and newborn",
+          "Shared responsibility: delay early pregnancy, support girls' nutrition and education, involve both partners"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: choosing a family-planning method",
+        "problem": "A young couple wants to delay their first child for about three years and also wants protection against infections. They are unsure which method suits them. Advise on the choice in three points.",
+        "solutionSteps": [
+          "Delaying a first pregnancy is itself protective: mature parents and spacing improve outcomes for mother and future children",
+          "Among temporary, reversible methods, condoms are the only ones that prevent both pregnancy in the delay period and transmission of STIs including HIV",
+          "For longer cover without daily action, a health worker can discuss an IUCD (copper-T) or hormonal implant for the spacing years, with condoms continuing for infection protection",
+          "The decision should be informed and shared by both partners, made with a doctor or health worker, and revisited as circumstances change; permanent sterilisation is unsuitable at this stage"
+        ],
+        "finalAnswer": "Use condoms for dual pregnancy and infection protection now, and discuss a reversible long-acting method such as an IUCD or implant with a health worker for the three-year spacing period."
+      },
+      {
+        "title": "Case: myths about HIV in daily life",
+        "problem": "A classmate refuses to share a bench and lunch with a student living with HIV, saying HIV spreads by touch and food. Correct the misconception in three points.",
+        "solutionSteps": [
+          "HIV is transmitted through blood, sexual fluids and mother-to-child during pregnancy, birth or breastfeeding — not through touching, hugging, sharing food, utensils, toilets or mosquito bites",
+          "Casual classroom and social contact therefore carries no risk of HIV transmission",
+          "A person on effective antiretroviral treatment can remain healthy for many years; prevention in society rests on safe sex, sterile needles and screened blood, not on avoiding people"
+        ],
+        "finalAnswer": "HIV does not spread by touch, sharing food or benches; it spreads only through blood, sexual fluids and mother-to-child routes, so normal social contact is completely safe."
+      }
+    ],
+    "rapidRevision": [
+      "Reproductive health = complete physical, mental and social well-being, not merely absence of disease",
+      "Family planning: decide number of children and spacing; delay early pregnancy, space births",
+      "Temporary methods: condoms, pills/injections/implants, IUCD (copper-T); permanent: vasectomy, tubectomy",
+      "Condoms alone protect against both pregnancy and STIs/HIV; pills and IUCDs prevent pregnancy only",
+      "Safe sex: correct consistent condom use, faithful uninfected partners, testing, never share needles/blades",
+      "HIV attacks immune CD4 cells leading to AIDS if untreated; ART controls it; no spread by casual contact",
+      "Maternity: antenatal check-ups, iron/folic acid, no alcohol/tobacco/self-medication, skilled delivery, postnatal care"
+    ],
+    "mnemonics": [
+      "Plan, Protect, Prepare: Plan family size and spacing, Protect with condoms against STIs, Prepare for pregnancy with antenatal care",
+      "Condoms Cover Both: pregnancy and infection — every other contraceptive covers pregnancy alone"
+    ],
+    "ncertHighlights": [
+      "Trap: contraceptive pills prevent pregnancy but do not protect against HIV/STIs; only condoms do both",
+      "Trap: HIV does not spread by touching, sharing food, toilets or mosquitoes — routes are blood, sexual fluids, mother-to-child",
+      "Sterilisation (vasectomy/tubectomy) is treated as permanent; IUCDs and condoms are temporary and reversible",
+      "Reproductive health includes mental and social well-being and free informed choice, not only medical treatment"
+    ],
+    "faqs": [
+      {
+        "question": "Can contraceptive pills protect against HIV/AIDS?",
+        "answer": "No. Hormonal pills, injections, implants and IUCDs prevent pregnancy only. Condoms are the only contraceptive method that also protects against sexually transmitted infections including HIV, which is why safe sex requires condom use."
+      },
+      {
+        "question": "Does HIV spread by shaking hands or sharing food with an infected person?",
+        "answer": "No. HIV spreads through blood, sexual fluids and from mother to child during pregnancy, birth or breastfeeding. It does not spread through touch, sharing food or utensils, toilets, sweat, or mosquito bites, so ordinary social contact is safe."
+      },
+      {
+        "question": "What care does a pregnant woman need for reproductive health?",
+        "answer": "Regular antenatal check-ups with a doctor or nurse, nutritious food with iron and folic acid, tetanus protection, avoidance of alcohol, tobacco and self-medication, and delivery with a skilled attendant followed by postnatal care for mother and baby."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

@@ -1,0 +1,1265 @@
+[
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-14-pedigree-analysis-and-advanced-inheritance-patterns",
+    "slug": "pedigree-analysis-and-advanced-inheritance-patterns",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 14,
+    "title": "Pedigree Analysis and Advanced Inheritance Patterns",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC delta on Mendel: reading pedigree charts, deviations from dominance, multiple alleles, pleiotropy and polygenic traits with worked risks.",
+    "readTime": "11 min",
+    "keyTakeaway": "ISC expects pedigree reading as a skill, not only crosses on paper. Pattern clues - who is affected, whether a trait skips generations, and whether males or females are hit more - let you infer autosomal or X-linked dominant or recessive inheritance, then calculate carrier and offspring risks and distinguish incomplete dominance, codominance, multiple alleles, pleiotropy and polygenic inheritance.",
+    "sections": [
+      {
+        "heading": "1. Reading a Pedigree: Symbols and First Clues",
+        "paragraphs": [
+          "In a pedigree, squares are males, circles are females, shaded symbols are affected individuals, a horizontal line joins mates and a vertical line drops to their children. Unaffected parents who produce an affected child must both be carriers, so that trait is recessive. Affected children in every generation, with an affected parent in each generation, suggests dominance.",
+          "Sex-linked clues matter. If mostly males are affected and affected fathers never pass an X-linked trait to sons, suspect X-linked recessive inheritance. If an affected father passes the trait to all daughters and no sons, suspect X-linked dominant inheritance. Always test a hypothesis against every mating in the chart, not just one family.",
+          "Consanguinity, marriage between blood relatives, increases the chance that both parents carry the same rare recessive allele inherited from a common ancestor. ISC pedigree questions often use a consanguineous mating to explain a rare recessive disorder appearing in a family with no earlier cases."
+        ],
+        "bullets": [
+          "Unaffected parents, affected child: recessive trait; both parents are obligate carriers",
+          "Affected individuals in every generation: dominant trait is a strong possibility",
+          "X-linked recessive: more males affected; carrier females usually normal",
+          "Equal numbers of males and females affected: autosomal inheritance is likely",
+          "A horizontal line between partners may also include the number of children below each mating"
+        ],
+        "callout": "Exam trap: affected father to son transmission rules out X-linked dominant and X-linked recessive inheritance, because a father gives his son a Y chromosome, not his X."
+      },
+      {
+        "heading": "2. Deviations: Incomplete Dominance, Codominance and Multiple Alleles",
+        "paragraphs": [
+          "In incomplete dominance neither allele is fully dominant, so the heterozygote shows a blending or intermediate phenotype. Snapdragon flower colour is the standard example: red crossed with white gives pink heterozygotes, and selfing pink plants gives red, pink and white in a 1:2:1 ratio. Genotype and phenotype ratios therefore coincide in the F2.",
+          "In codominance both alleles are expressed fully in the heterozygote. AB blood group is codominant: alleles IA and IB are both expressed on red blood cells. Multiple alleles means more than two allelic forms exist in a population, although one diploid individual carries only two. The ABO system has three alleles, IA, IB and i, giving six genotypes and four phenotypes: A, B, AB and O."
+        ],
+        "bullets": [
+          "Incomplete dominance: heterozygote intermediate; F2 phenotype ratio 1 red : 2 pink : 1 white",
+          "Codominance: both alleles visible in heterozygote, as in IAIB blood group AB",
+          "Multiple alleles: population has many alleles, individual has at most two",
+          "ABO: IA and IB codominant to each other, both dominant to i",
+          "A person with blood group O can have only genotype ii"
+        ],
+        "table": {
+          "caption": "Pedigree patterns and ABO genotypes used in ISC problem solving",
+          "headers": [
+            "Pattern",
+            "Pedigree clue",
+            "Typical family result"
+          ],
+          "rows": [
+            [
+              "Autosomal recessive",
+              "Trait can skip generations; both sexes affected",
+              "Two carrier parents: 1/4 affected children"
+            ],
+            [
+              "Autosomal dominant",
+              "Trait usually appears every generation; both sexes affected",
+              "Heterozygous affected parent: 1/2 affected children"
+            ],
+            [
+              "X-linked recessive",
+              "Males affected far more often; carrier mother passes to half her sons",
+              "Haemophilia and red-green colour blindness"
+            ],
+            [
+              "X-linked dominant",
+              "Affected father passes trait to all daughters, no sons",
+              "Affected heterozygous mother passes to half of all children"
+            ],
+            [
+              "ABO multiple alleles",
+              "IAIB = AB; ii = O; IAi or IAIA = A",
+              "A mother IAi and father IBi can have A, B, AB or O children"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Pleiotropy and Polygenic Inheritance",
+        "paragraphs": [
+          "Pleiotropy is one gene affecting two or more apparently unrelated characters. Sickle cell anaemia is the classic ISC example: a mutant haemoglobin gene alters red cell shape, and the sickled cells then cause anaemia, pain crises, organ damage and increased resistance to malaria in heterozygotes. The effects are pleiotropic because one molecular change has many phenotypic consequences.",
+          "Polygenic inheritance is the opposite pattern: many genes each contribute a small additive effect to one trait. Human height, skin colour and kernel colour in wheat show continuous variation, because environmental effects also add to the phenotype. Polygenic traits do not fall into neat Mendelian phenotype classes, so ISC questions tend to ask for the principle or a distribution explanation rather than a simple 9:3:3:1 count."
+        ],
+        "bullets": [
+          "Pleiotropy: one gene, many effects; sickle cell gene affects blood, organs and malaria resistance",
+          "Polygenic: many genes, one trait; height and skin colour vary continuously",
+          "Pleiotropic effects may be harmful in homozygotes and advantageous in heterozygotes",
+          "Continuous variation reflects many genes plus environment, not a single allele pair",
+          "Do not confuse pleiotropy with linkage, where nearby genes are inherited together"
+        ]
+      },
+      {
+        "heading": "4. Problem-Solving Strategy for ISC Pedigree Questions",
+        "paragraphs": [
+          "Work in a fixed order. First decide dominant or recessive from unaffected parents with affected children (recessive) or affected parents with unaffected children (dominant, if the affected parent is heterozygous). Next decide autosomal or sex-linked from the sex distribution and father-to-son transmission. Then assign genotypes, marking obligate carriers, and finally calculate the risk asked for, stating whether the probability is for a child, for a son, or for a daughter.",
+          "The commonest calculation error is conditioning. Half the sons of a carrier mother are affected, but only one quarter of all her children are affected sons. Write the denominator clearly before giving a fraction. For two carrier parents, normal children have a 2/3 chance of being carriers, because among normal offspring the genotypes are AA and Aa in a 1:2 ratio."
+        ],
+        "bullets": [
+          "Step 1: recessive or dominant; Step 2: autosomal or X-linked; Step 3: genotypes; Step 4: risk",
+          "Normal child of two carriers: 2/3 carrier probability, not 1/2",
+          "Carrier mother: 1/2 sons affected and 1/2 daughters carriers, on average",
+          "Check every mating in the pedigree against your inferred pattern",
+          "State the condition: probability per child, per son, or given a normal phenotype"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Pedigree: unaffected parents, one affected daughter",
+        "problem": "Two unaffected parents have an affected daughter. Their son is unaffected. Infer the inheritance pattern and the risk in the next child, and the carrier risk for the unaffected son.",
+        "solutionSteps": [
+          "An affected child from unaffected parents proves the trait is recessive, and both parents are carriers Aa x Aa",
+          "Each child has 1/4 affected (aa), 1/2 carriers (Aa) and 1/4 homozygous normal (AA)",
+          "The unaffected son cannot be aa, so among normal children genotypes are AA:Aa = 1:2, giving him a 2/3 carrier probability"
+        ],
+        "finalAnswer": "Autosomal recessive with two carrier parents; next child 1/4 affected, and the normal son has a 2/3 chance of being a carrier."
+      },
+      {
+        "title": "ABO cross: IAi x IBi",
+        "problem": "A mother of blood group A, genotype IAi, and a father of blood group B, genotype IBi, have children. List the possible blood groups and probabilities.",
+        "solutionSteps": [
+          "Gametes from mother: IA or i; gametes from father: IB or i",
+          "Offspring: IAIB (AB), IAi (A), IBi (B), ii (O), each with probability 1/4",
+          "All four phenotypes are therefore possible in one family from these parents"
+        ],
+        "finalAnswer": "AB, A, B and O children are each expected with probability 1/4."
+      }
+    ],
+    "rapidRevision": [
+      "Unaffected parents with affected child = recessive; both parents carriers",
+      "Trait every generation + affected parent each time = dominant clue",
+      "Father to son transmission excludes X-linked inheritance",
+      "Incomplete dominance: heterozygote intermediate, F2 1:2:1 with phenotype matching genotype",
+      "Codominance: both alleles expressed, IAIB is blood group AB",
+      "Multiple alleles: ABO has IA, IB, i in population, two per person",
+      "Pleiotropy: one gene, many traits; sickle cell gene is the model example",
+      "Polygenic: many genes, continuous trait such as height or skin colour"
+    ],
+    "mnemonics": [
+      "Pedigree steps RAPR: Recessive or dominant, Autosomal or sex-linked, Parents genotypes, Risk with condition stated",
+      "Pleiotropy = Please, One Gene, Many Effects; Polygenic = Poly means many genes for one trait"
+    ],
+    "ncertHighlights": [
+      "Trap: a normal child of two carriers is a carrier with probability 2/3, because aa is excluded",
+      "Trap: incomplete dominance is not codominance; pink snapdragons show blending, AB blood shows both alleles",
+      "Trap: father-to-daughter-only transmission points to X-linked dominant, not autosomal dominant",
+      "Trap: multiple alleles does not mean one person has three alleles; every diploid has two"
+    ],
+    "faqs": [
+      {
+        "question": "How do I tell autosomal recessive from X-linked recessive in a pedigree?",
+        "answer": "Autosomal recessive affects males and females roughly equally and can be passed father to son. X-linked recessive affects mainly males, carrier females are usually normal, and an affected father passes the allele to all daughters but to no sons."
+      },
+      {
+        "question": "Why are there only four ABO phenotypes if there are three alleles?",
+        "answer": "Each person carries two alleles. IA and IB are codominant, so IAIB is AB; IAIA and IAi are both A; IBIB and IBi are both B; and ii alone is O."
+      },
+      {
+        "question": "What is the difference between pleiotropy and polygenic inheritance?",
+        "answer": "Pleiotropy is one gene influencing many characters. Polygenic inheritance is many genes together influencing one character, usually producing continuous variation."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-15-sex-determination-linkage-and-chromosomal-disorders-in-depth",
+    "slug": "sex-determination-linkage-and-chromosomal-disorders-in-depth",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 15,
+    "title": "Sex Determination, Linkage and Chromosomal Disorders in Depth",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC extensions beyond XX-XY: birds, grasshoppers and honeybees, recombination frequency and linkage maps, and Down, Turner and Klinefelter syndromes.",
+    "readTime": "11 min",
+    "keyTakeaway": "CISCE tests sex determination comparatively. Humans use XX-XY with the SRY gene on Y, birds reverse the pattern with ZW females, grasshoppers use XX-XO, and honeybees use haplodiploidy. The same unit links crossing over to recombination frequency and introduces chromosomal disorders caused by nondisjunction: trisomy 21, XO and XXY.",
+    "sections": [
+      {
+        "heading": "1. Human Sex Determination and the Role of SRY",
+        "paragraphs": [
+          "Human females are XX and males are XY. The Y chromosome carries the SRY gene, a key testis-determining factor that switches the undifferentiated gonad towards testis development. In its absence, ovarian development proceeds. The egg always contributes an X, so the sperm determines the chromosomal sex of the child: an X-bearing sperm gives XX and a Y-bearing sperm gives XY.",
+          "Androgen insensitivity and disorders of sex development show that chromosomes alone do not complete the story, but at ISC outline level the examinable chain is SRY present, testis pathway, absent, ovary pathway. XX males and XY females are rare exceptions explained by translocation of SRY or mutation of SRY, and they prove the importance of that single gene rather than the whole Y."
+        ],
+        "bullets": [
+          "Female XX homogametic: all eggs carry X",
+          "Male XY heterogametic: sperm carry X or Y, so sperm decides chromosomal sex",
+          "SRY on Y triggers testis development",
+          "Absence or non-function of SRY allows ovarian pathway",
+          "Rare XX males usually carry translocated SRY"
+        ],
+        "callout": "Exam trap: in humans the heterogametic sex is the male, but in birds it is the female; ISC loves this reversal."
+      },
+      {
+        "heading": "2. Birds, Grasshoppers and Honeybees: Comparative Systems",
+        "paragraphs": [
+          "Birds use a ZW system. Females are ZW and heterogametic, males are ZZ and homogametic, the mirror image of the human XX-XY system. A hen produces Z or W eggs and the sperm always carries Z, so the egg determines sex in birds. Dosage of Z-linked genes also contributes to sex determination in birds.",
+          "Grasshoppers use XX-XO. Females have XX, males have XO with only one X and no Y, so male sex is determined by the number of X chromosomes relative to autosome sets. Honeybees use haplodiploidy: fertilised diploid eggs become females, unfertilised haploid eggs become males, and males therefore have no father but do have a grandfather."
+        ],
+        "bullets": [
+          "Birds: female ZW heterogametic, male ZZ homogametic; egg decides sex",
+          "Grasshopper: female XX, male XO; no Y chromosome present",
+          "Honeybee: female diploid from fertilised egg, male haploid from unfertilised egg",
+          "Drone honeybees produce sperm by modified mitosis, keeping the haploid set",
+          "Queen, worker and drone castes in bees are not sexes; sex is haploid versus diploid"
+        ],
+        "table": {
+          "caption": "Comparative sex-determination systems tested in ISC",
+          "headers": [
+            "System",
+            "Female",
+            "Male",
+            "Deciding gamete"
+          ],
+          "rows": [
+            [
+              "Human XX-XY",
+              "XX",
+              "XY, SRY present",
+              "Sperm: X or Y"
+            ],
+            [
+              "Bird ZW-ZZ",
+              "ZW",
+              "ZZ",
+              "Egg: Z or W"
+            ],
+            [
+              "Grasshopper XX-XO",
+              "XX",
+              "XO, one X",
+              "Sperm: X or no sex chromosome"
+            ],
+            [
+              "Honeybee haplodiploidy",
+              "Diploid, fertilised egg",
+              "Haploid, unfertilised egg",
+              "Fertilisation or its absence"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Linkage, Crossing Over and Recombination Frequency",
+        "paragraphs": [
+          "Genes on the same chromosome are linked and tend to be inherited together, deviating from independent assortment predicted by Mendel for genes on different chromosomes. Crossing over between non-sister chromatids of homologous chromosomes during meiosis can exchange alleles and create recombinant combinations that neither parent carried as a haplotype.",
+          "Recombination frequency in a testcross equals recombinant offspring divided by total offspring multiplied by 100, and is a rough measure of map distance in centimorgans. Frequencies above 50 percent simply mean the genes assort almost independently. Morgan and Sturtevant used such data in Drosophila to construct early linkage maps, placing genes in linear order along chromosomes."
+        ],
+        "bullets": [
+          "Linked genes: parental combinations predominate over recombinants",
+          "Crossing over in prophase I produces recombinant chromatids",
+          "Recombination frequency percent approximates map distance in cM",
+          "Testcross to a homozygous recessive reveals gamete types directly",
+          "Frequency cannot exceed 50 percent for a meaningful linkage claim"
+        ]
+      },
+      {
+        "heading": "4. Chromosomal Disorders from Nondisjunction",
+        "paragraphs": [
+          "Nondisjunction is failure of chromosomes to separate in meiosis, producing gametes with one extra or one missing chromosome. Fertilisation gives trisomy or monosomy. Down syndrome is trisomy 21, the commonest autosomal trisomy compatible with life, usually from maternal meiotic nondisjunction whose risk rises with maternal age. Features include short stature, furrowed tongue, palm crease and intellectual disability, increasing in severity with dosage.",
+          "Turner syndrome is monosomy X, written XO, in phenotypically female individuals with short stature, webbed neck and sterile ovaries. Klinefelter syndrome is XXY in phenotypically male individuals, tall with sparse body hair, gynaecomastia and infertility. Presence of a Y, specifically SRY, gives male development in XXY, which is why Klinefelter individuals are male despite two Xs."
+        ],
+        "bullets": [
+          "Down syndrome: trisomy 21, three copies of chromosome 21",
+          "Turner syndrome: XO, one X only, female phenotype, sterile ovaries",
+          "Klinefelter syndrome: XXY, male phenotype because Y is present",
+          "Nondisjunction risk for trisomy 21 rises with maternal age",
+          "Chromosomal disorders change whole chromosome dosage, unlike point mutations"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Linkage: recombination frequency from a testcross",
+        "problem": "A testcross of a doubly heterozygous fly to a_a_b_b gives 400 offspring: 160 parental, 40 recombinant of one type and 40 of the other, plus the complementary parental class. If recombinants total 80 of 400, calculate recombination frequency and map distance.",
+        "solutionSteps": [
+          "Recombinant offspring are those with new allele combinations differing from parental haplotypes",
+          "Frequency = 80 divided by 400 multiplied by 100 = 20 percent",
+          "20 percent recombination corresponds to about 20 centimorgans between the loci"
+        ],
+        "finalAnswer": "Recombination frequency is 20 percent, so the genes are about 20 cM apart and clearly linked."
+      },
+      {
+        "title": "Sex determination: hen ZW crossed to cock ZZ",
+        "problem": "In birds a hen is ZW and a cock is ZZ. If the hen produces Z and W eggs in equal numbers, what are the sex chromosome constitutions of sons and daughters?",
+        "solutionSteps": [
+          "Cock sperm all carry Z because he is ZZ",
+          "Z egg plus Z sperm gives ZZ, a son; W egg plus Z sperm gives ZW, a daughter",
+          "Sons and daughters are therefore expected in equal numbers, but the egg decided the sex"
+        ],
+        "finalAnswer": "Sons are ZZ and daughters are ZW in a 1:1 ratio; in birds the female gamete determines sex."
+      }
+    ],
+    "rapidRevision": [
+      "Human: female XX, male XY; SRY on Y starts testis pathway",
+      "Bird: female ZW heterogametic, male ZZ; egg decides sex",
+      "Grasshopper: female XX, male XO, no Y chromosome",
+      "Honeybee: fertilised diploid female, unfertilised haploid male drone",
+      "Linkage: parental types exceed recombinants in a testcross",
+      "Recombination frequency percent approximates distance in centimorgans",
+      "Down syndrome: trisomy 21 from nondisjunction",
+      "Turner XO female sterile; Klinefelter XXY male because Y present"
+    ],
+    "mnemonics": [
+      "Birds Reverse Humans: ZW female flips the human XY pattern",
+      "DTK chromosome count: Down Three 21s, Turner One X only, Klinefelter XXY with Y making male"
+    ],
+    "ncertHighlights": [
+      "Trap: XO grasshopper males have no Y at all, unlike human XY males",
+      "Trap: honeybee drones have a mother but no father, being haploid from unfertilised eggs",
+      "Trap: recombination frequency above 50 percent is treated as about 50, indicating independent assortment",
+      "Trap: Klinefelter XXY individuals are male because SRY on the single Y overrides the extra X"
+    ],
+    "faqs": [
+      {
+        "question": "Which gamete determines sex in birds?",
+        "answer": "The egg. Hens are ZW and produce Z or W eggs, while cocks are ZZ and all sperm carry Z, so daughters receive W from the mother and sons receive Z."
+      },
+      {
+        "question": "How is distance between linked genes estimated?",
+        "answer": "From recombination frequency in a testcross. Recombinant offspring as a percentage of total offspring rises with physical distance, and 1 percent recombination is taken as roughly 1 centimorgan."
+      },
+      {
+        "question": "Why is Turner syndrome written as 45,XO rather than chromosome 23 monosomy?",
+        "answer": "Humans normally have 44 autosomes plus a sex pair. A Turner individual has 44 autosomes and only one X chromosome, so the karyotype is 45,XO, with a female phenotype and sterile ovaries."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-16-mutation-types-lac-operon-dna-fingerprinting-and-the-genome-project",
+    "slug": "mutation-types-lac-operon-dna-fingerprinting-and-the-genome-project",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 16,
+    "title": "Mutation Types, Lac Operon, DNA Fingerprinting and the Genome Project",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC molecular extensions: point and frameshift mutations, inducible lac operon logic, VNTR fingerprinting and Human Genome Project outcomes.",
+    "readTime": "11 min",
+    "keyTakeaway": "This delta turns molecular inheritance into mechanisms and applications. A single base change may be silent, missense or nonsense, while insertions or deletions shift the reading frame. The lac operon shows negative inducible regulation by a repressor, and differences in VNTR repeat number make DNA fingerprinting possible for identity and parentage.",
+    "sections": [
+      {
+        "heading": "1. Mutation Types and Their Consequences",
+        "paragraphs": [
+          "A point mutation changes one base pair. Because the genetic code is degenerate, a change in the third base may produce the same amino acid and be silent. A missense mutation changes the amino acid; a nonsense mutation creates a premature stop codon and usually truncates the protein. Sickle cell anaemia is a missense mutation in the beta-globin gene, replacing glutamic acid by valine at position six, which causes haemoglobin to polymerise when oxygen is low.",
+          "Insertions and deletions of bases that are not multiples of three cause frameshift mutations, altering every downstream amino acid and almost always destroying protein function. Mutagens such as ultraviolet radiation, certain chemicals and X-rays raise mutation rates, and errors in replication that escape proofreading also generate mutations. Chromosomal mutations, involving gain, loss or rearrangement of whole segments, are treated with sex chromosomes and aneuploidy in the previous note."
+        ],
+        "bullets": [
+          "Silent mutation: amino acid unchanged due to codon degeneracy",
+          "Missense: amino acid changed; sickle cell beta-globin Glu to Val is the model",
+          "Nonsense: premature stop codon, truncated protein",
+          "Frameshift: insertion or deletion not in multiples of three shifts the whole reading frame",
+          "Mutagen: agent raising mutation frequency, such as UV or chemicals"
+        ],
+        "callout": "Exam trap: an insertion of exactly three bases adds one amino acid but does not frameshift; only non-multiple-of-three indels shift the frame."
+      },
+      {
+        "heading": "2. The Lac Operon: Negative Inducible Regulation in E. coli",
+        "paragraphs": [
+          "The lac operon contains structural genes lacZ, lacY and lacA under one promoter and operator. lacZ codes for beta-galactosidase, which cleaves lactose into glucose and galactose; lacY codes for permease, which imports lactose; lacA codes for transacetylase. A separate regulator gene makes a repressor protein that normally binds the operator and blocks RNA polymerase, so the genes are off when lactose is absent.",
+          "When lactose is present, a small amount is converted to allolactose, the inducer. Allolactose binds and inactivates the repressor, the operator is freed, RNA polymerase transcribes the structural genes and lactose-metabolising enzymes are made. This is negative inducible control: a repressor normally stops transcription and an inducer removes the block. High glucose lowers cAMP and reduces CAP activation, a form of catabolite repression, but ISC outline questions centre on repressor, operator and inducer logic."
+        ],
+        "bullets": [
+          "lacZ beta-galactosidase, lacY permease, lacA transacetylase",
+          "No lactose: repressor binds operator, operon off",
+          "Lactose present: allolactose inducer inactivates repressor, operon on",
+          "Operator is the DNA binding site; repressor is the protein that binds it",
+          "The regulator gene is separate from the structural genes it controls"
+        ],
+        "table": {
+          "caption": "Lac operon states and mutation outcomes",
+          "headers": [
+            "Condition",
+            "Repressor state",
+            "Operon and result"
+          ],
+          "rows": [
+            [
+              "No lactose",
+              "Active, bound to operator",
+              "Off; RNA polymerase blocked"
+            ],
+            [
+              "Lactose present",
+              "Allolactose inactivates repressor",
+              "On; lacZ, lacY, lacA transcribed"
+            ],
+            [
+              "Silent point mutation",
+              "Protein sequence unchanged",
+              "No phenotypic effect"
+            ],
+            [
+              "Missense mutation",
+              "One amino acid substituted",
+              "Altered protein; sickle cell example"
+            ],
+            [
+              "Frameshift indel",
+              "Reading frame shifted downstream",
+              "Useless protein usually produced"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. DNA Fingerprinting Using VNTRs",
+        "paragraphs": [
+          "DNA fingerprinting, developed by Alec Jeffreys, exploits variable number tandem repeats, VNTRs, short DNA sequences repeated many times at particular loci. Repeat number differs greatly between individuals, yet is inherited in Mendelian fashion. DNA is cut with restriction enzymes, fragments are separated by gel electrophoresis, transferred to a membrane and hybridised with labelled probes in the classic method; modern work commonly uses PCR of short tandem repeats, STRs.",
+          "A child must inherit one allele at each VNTR locus from the mother and one from the father, so band matching can establish parentage, and near-unique multi-locus patterns identify individuals in forensic work. Because identical twins share DNA patterns and a single person's pattern is the same in blood, hair root or semen, the method works across tissues, provided enough intact DNA is available."
+        ],
+        "bullets": [
+          "VNTR repeat number varies between people, creating polymorphic fragment lengths",
+          "Classic steps: restriction cut, electrophoresis, blotting, probe hybridisation",
+          "Modern forensic work usually amplifies STR loci by PCR",
+          "Paternity: child bands must be traceable to mother or father at each locus",
+          "Identical twins give essentially identical patterns from these markers"
+        ]
+      },
+      {
+        "heading": "4. Human Genome Project: Goals and Applications",
+        "paragraphs": [
+          "The Human Genome Project sequenced the roughly 3 billion base pairs of human DNA and identified approximately 20,000 to 25,000 genes, far fewer than once expected, with only about 1 to 2 percent coding for protein. It produced maps, sequence databases and methods such as expressed sequence tags, searching for expressed genes, and sequence annotation, assigning functions to sequences. Humans share about 99.9 percent DNA identity with one another.",
+          "Applications followed in medicine, including locating genes for inherited disorders, pharmacogenomics and forensic identification, and in understanding evolution by comparing genomes. Ethical, legal and social issues, privacy of genetic information and the risk of genetic discrimination, were recognised from the start and form part of the ISC discussion expected alongside the science."
+        ],
+        "bullets": [
+          "About 3 billion base pairs, roughly 20,000 protein-coding genes",
+          "Only a small fraction of DNA codes for protein; most is non-coding",
+          "Humans are about 99.9 percent identical at DNA sequence level",
+          "ESTs find expressed genes; annotation assigns function to sequence",
+          "Benefits include disease gene location; concerns include privacy and discrimination"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Mutation effect: is a codon change silent?",
+        "problem": "A codon GAA for glutamic acid changes to GAG. It also changes in another case to GTA. Classify each change and state the likely protein effect.",
+        "solutionSteps": [
+          "GAA and GAG both code for glutamic acid because the code is degenerate at the third base, so the change is silent",
+          "GTA codes for valine, so the second change is missense, replacing glutamic acid with valine",
+          "Such a substitution at beta-globin position six is precisely the sickle cell missense change"
+        ],
+        "finalAnswer": "GAA to GAG is silent; GAA to GTA is missense and can alter protein properties, as in sickle cell anaemia."
+      },
+      {
+        "title": "Lac operon when lactose is added",
+        "problem": "E. coli is grown without lactose, then lactose is added. Predict repressor binding, transcription and enzymes produced in each phase.",
+        "solutionSteps": [
+          "Without lactose the repressor is active, binds the operator and blocks RNA polymerase, so lac genes are off",
+          "Added lactose yields allolactose, which binds and inactivates the repressor",
+          "The operator frees, lacZ, lacY and lacA are transcribed, and beta-galactosidase and permease are produced to import and cleave lactose"
+        ],
+        "finalAnswer": "No lactose means repressor on and operon off; lactose induces allolactose-mediated derepression and the enzymes appear."
+      }
+    ],
+    "rapidRevision": [
+      "Silent: codon change, same amino acid; missense: amino acid changed; nonsense: premature stop",
+      "Sickle cell: beta-globin Glu replaced by Val, a missense mutation",
+      "Frameshift: indel not a multiple of three destroys downstream amino acid sequence",
+      "Lac operon genes: lacZ beta-galactosidase, lacY permease, lacA transacetylase",
+      "No lactose: repressor binds operator; lactose/allolactose inactivates repressor",
+      "VNTRs vary in repeat number between individuals and are inherited",
+      "Fingerprinting: cut, separate, blot and probe, or PCR-STR today",
+      "Genome Project: about 3 billion bp, about 20,000 genes, 99.9 percent human identity"
+    ],
+    "mnemonics": [
+      "Silent stays Same, Missense Makes a swap, Nonsense Stops short",
+      "Lac logic: Lactose arrives, Allolactose Acts, Repressor Retires, genes switch On"
+    ],
+    "ncertHighlights": [
+      "Trap: allolactose is the actual inducer in cells, converted from lactose, not lactose itself binding the repressor",
+      "Trap: an operator mutation that prevents repressor binding gives constitutive expression, always on",
+      "Trap: DNA fingerprinting asks about inherited VNTR band patterns, not the whole genome sequence",
+      "Trap: only a small percentage of human DNA codes for protein despite the large genome size"
+    ],
+    "faqs": [
+      {
+        "question": "Why can a base change have no effect on the protein?",
+        "answer": "The genetic code is degenerate, so several codons can specify the same amino acid, most often differing at the third base. Such a silent mutation leaves the amino acid sequence unchanged."
+      },
+      {
+        "question": "What is the role of the operator in the lac operon?",
+        "answer": "The operator is a DNA segment next to the promoter where the repressor binds. When bound it physically blocks RNA polymerase, preventing transcription of lacZ, lacY and lacA."
+      },
+      {
+        "question": "How does DNA fingerprinting link a child to parents?",
+        "answer": "At each VNTR locus the child inherits one fragment pattern from the mother and one from the father. Bands in the child that are not maternal must be paternal, allowing parentage to be tested across many loci."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-17-human-health-diagnostics-immunity-in-depth-and-cancer",
+    "slug": "human-health-diagnostics-immunity-in-depth-and-cancer",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 17,
+    "title": "Human Health Diagnostics, Immunity in Depth and Cancer",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC health delta: pathogen-wise diseases, Widal and ELISA diagnostics, antibody classes and interferons, cancer mechanisms and the HIV lifecycle.",
+    "readTime": "11 min",
+    "keyTakeaway": "ISC goes behind disease names to recognition and detection. Widal detects agglutinating antibodies against Salmonella typhi, ELISA detects antigen-antibody binding through an enzyme colour reaction, antibody classes specialise in different defensive roles, interferons alert neighbouring cells, and cancer arises when proto-oncogenes are activated or tumour suppressors such as p53 are lost.",
+    "sections": [
+      {
+        "heading": "1. Diseases by Pathogen Type: Transmission and Prevention",
+        "paragraphs": [
+          "Viral diseases include common cold, influenza, measles, mumps, chickenpox, herpes, hepatitis and AIDS; bacterial diseases include typhoid, pneumonia, cholera, tuberculosis, tetanus and syphilis; protozoal diseases include malaria, amoebic dysentery and African sleeping sickness; helminth diseases include ascariasis, filariasis elephantiasis and taeniasis; fungal diseases include ringworm. The pathogen type predicts treatment in broad terms: antibiotics do not treat viruses, and anthelmintics are needed for helminths.",
+          "Transmission route decides prevention. Faecal-oral pathogens such as typhoid, cholera and amoebic dysentery are prevented by safe water, food hygiene and sanitation. Airborne pathogens need ventilation and masks or isolation in outbreaks. Vector-borne malaria and filariasis need mosquito control, nets and repellents. Sexual transmission, as in syphilis and HIV, needs barrier protection and screening of blood products.",
+          "ISC questions often give symptoms and ask for the pathogen type and control measure together. Menstrual hygiene, safe injection practice and cooked food are specific examples, but the underlying principle is to break the route by which the pathogen travels between hosts."
+        ],
+        "bullets": [
+          "Viral: influenza, measles, mumps, hepatitis, AIDS; antibiotics ineffective",
+          "Bacterial: typhoid, cholera, tuberculosis, pneumonia, tetanus",
+          "Protozoal: malaria by female Anopheles, amoebic dysentery faecal-oral",
+          "Helminth: ascariasis and filariasis; fungal: ringworm",
+          "Match prevention to route: water hygiene, vector control, barrier or airborne precautions"
+        ],
+        "callout": "Exam trap: malaria is protozoal, caused by Plasmodium, and transmitted by the female Anopheles mosquito; only females take blood meals."
+      },
+      {
+        "heading": "2. Diagnostics: Widal Test and ELISA",
+        "paragraphs": [
+          "The Widal test detects antibodies in a patient's serum that agglutinate Salmonella typhi antigen suspensions; visible clumping and a rising titre in paired samples support a typhoid diagnosis. It is an antibody-detection agglutination test, useful historically but limited because prior infection or vaccination can affect titres and results need clinical correlation.",
+          "ELISA, enzyme-linked immunosorbent assay, immobilises antigen or antibody on a plate, adds patient sample and enzyme-linked detecting reagent, and develops colour when binding has occurred. Colour intensity indicates amount of bound target. ELISA formats are used for HIV screening, hepatitis markers and many infections because the test is sensitive, scalable and produces an objective readout; a positive HIV ELISA screening result requires confirmatory testing before diagnosis."
+        ],
+        "bullets": [
+          "Widal: typhoid, serum antibodies agglutinate S. typhi antigens",
+          "Rising titre between acute and later samples strengthens Widal evidence",
+          "ELISA: enzyme-linked colour signal from antigen-antibody binding",
+          "ELISA detects very small amounts and suits screening programmes",
+          "Screening positive results need confirmatory tests, especially for HIV"
+        ],
+        "table": {
+          "caption": "Antibody classes, interferons and key diagnostics",
+          "headers": [
+            "Item",
+            "Main role",
+            "ISC distinguishing point"
+          ],
+          "rows": [
+            [
+              "IgG",
+              "Most abundant serum antibody; crosses placenta",
+              "Long-term protection and neonatal immunity"
+            ],
+            [
+              "IgM",
+              "First antibody in primary response; pentameric",
+              "Large agglutinating molecule in blood"
+            ],
+            [
+              "IgA",
+              "Mucosal secretions, milk and tears",
+              "Guards respiratory, gut and genital surfaces"
+            ],
+            [
+              "IgE",
+              "Mast cell and basophil binding; allergy",
+              "Parasite defence and allergic reactions"
+            ],
+            [
+              "IgD",
+              "B-cell surface receptor role",
+              "Low serum level, mainly signalling"
+            ],
+            [
+              "Interferons",
+              "Released by virus-infected cells",
+              "Protect neighbouring uninfected cells; antiviral state"
+            ],
+            [
+              "Widal / ELISA",
+              "Typhoid agglutination / enzyme colour assay",
+              "Antibody detection methods, not treatments"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Immunity in Depth: Antibodies, Interferons and Memory",
+        "paragraphs": [
+          "Innate immunity is present from birth and includes physical barriers, phagocytes, inflammation and fever. Acquired immunity is specific and has memory: B lymphocytes produce antibodies in humoral immunity against extracellular pathogens, while T lymphocytes mediate cellular immunity against infected cells and fungi. Primary response is slower on first exposure; secondary response is faster, stronger and longer because memory cells persist.",
+          "Antibody classes specialise. IgG is the most abundant serum antibody and crosses the placenta, giving passive natural immunity to the newborn. IgM appears first in a primary response and is a powerful agglutinator. IgA dominates secretions and milk. IgE binds mast cells and mediates allergy and anti-parasite defence. IgD acts mainly as a B-cell receptor. Interferons are signalling proteins released by virus-infected cells that induce an antiviral state in neighbouring cells; they are part of innate defence, not antibodies."
+        ],
+        "bullets": [
+          "Active immunity: own response, slow but with memory; vaccination model",
+          "Passive immunity: ready-made antibody, immediate but short-lived",
+          "B cells humoral antibody defence; T cells cellular defence",
+          "Secondary response faster and stronger than the primary response",
+          "Interferons warn neighbouring cells; they do not neutralise virus directly like antibody"
+        ]
+      },
+      {
+        "heading": "4. Cancer and the HIV Lifecycle Outline",
+        "paragraphs": [
+          "Normal cells divide under control from proto-oncogenes, which promote growth, and tumour suppressor genes such as p53, which restrain division and trigger repair or cell death after DNA damage. Cancer develops when carcinogens - physical agents such as radiation, chemical agents such as tobacco smoke constituents, and biological agents such as certain viruses - mutate these controls. Benign tumours stay localised; malignant tumours invade tissue and can metastasise through blood or lymph, which is why early detection matters.",
+          "HIV is a retrovirus. Its envelope glycoproteins bind CD4 receptors on helper T cells and macrophages, reverse transcriptase copies viral RNA into DNA, and viral DNA integrates into the host genome as a provirus. New viruses bud from infected cells, helper T cell numbers fall, and AIDS develops with opportunistic infections. Antiretroviral therapy suppresses replication but does not by itself eliminate integrated provirus, and prevention rests on barrier protection, sterile needles and screening blood."
+        ],
+        "bullets": [
+          "Proto-oncogene activation and tumour suppressor loss both favour cancer",
+          "p53 guards the genome; its loss allows damaged cells to keep dividing",
+          "Metastasis: spread from primary tumour through blood or lymph",
+          "HIV targets CD4 cells; reverse transcriptase makes viral DNA from RNA",
+          "Provirus integration explains persistence; ART suppresses replication"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: prolonged fever diagnosed by Widal",
+        "problem": "A patient with sustained fever, abdominal pain and constipation has a positive Widal test with a highrising titre. Identify the likely pathogen and why rising titre matters.",
+        "solutionSteps": [
+          "Widal detects serum antibodies agglutinating Salmonella typhi antigens, pointing to typhoid fever",
+          "A single low titre can reflect past exposure or vaccination, so it is weaker evidence alone",
+          "A rising titre between early and later paired samples indicates an active, evolving antibody response"
+        ],
+        "finalAnswer": "Typhoid caused by Salmonella typhi; a rising Widal titre supports current infection rather than past exposure."
+      },
+      {
+        "title": "Interpretation: HIV ELISA screening positive",
+        "problem": "A blood donor screens positive on HIV ELISA. Explain the test principle and the correct next step.",
+        "solutionSteps": [
+          "ELISA detects anti-HIV antibodies, or viral antigen in some formats, through enzyme-linked colour development",
+          "Screening assays are designed for sensitivity, so occasional false positives occur",
+          "A reactive screening result must be confirmed by a supplemental differentiation or confirmatory assay and counselling before any diagnosis is communicated"
+        ],
+        "finalAnswer": "The ELISA is a sensitive screening test for HIV markers; a positive screen requires confirmatory testing, not an immediate diagnosis."
+      }
+    ],
+    "rapidRevision": [
+      "Viral, bacterial, protozoal, helminth and fungal sets must be matched to examples",
+      "Female Anopheles transmits malaria; Plasmodium is the protozoal parasite",
+      "Widal: Salmonella typhi agglutination for typhoid antibody titre",
+      "ELISA: enzyme colour from antigen-antibody binding; confirmation needed for HIV",
+      "IgG crosses placenta; IgM first pentamer; IgA secretions; IgE allergy; IgD B-cell receptor",
+      "Interferons induce antiviral state in neighbouring cells",
+      "Cancer: oncogene on, tumour suppressor like p53 off, metastasis spreads",
+      "HIV: CD4 target, reverse transcriptase, integrated provirus, ART suppresses replication"
+    ],
+    "mnemonics": [
+      "Antibody classes G-M-A-E-D: Good Mothers Always Expect Delivery - IgG placenta, IgM first, IgA mucosa",
+      "Cancer control lost two ways: Accelerator stuck On (proto-oncogene), Brake cut Off (p53 suppressor)"
+    ],
+    "ncertHighlights": [
+      "Trap: interferons are not antibodies; they are signalling proteins protecting neighbouring cells",
+      "Trap: a positive ELISA screen alone is not an HIV diagnosis; confirmatory testing follows",
+      "Trap: passive immunity is immediate but temporary, whereas active immunity builds memory",
+      "Trap: benign tumours do not metastasise; invasion and spread define malignancy"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between Widal and ELISA?",
+        "answer": "Widal detects typhoid antibodies by visible agglutination of Salmonella antigens with patient serum. ELISA detects antigen-antibody binding through an enzyme that produces colour, allowing sensitive, measurable screening for many infections."
+      },
+      {
+        "question": "Why does IgG matter for newborn immunity?",
+        "answer": "IgG is the only antibody class that crosses the placenta efficiently, so maternal IgG protects the newborn during the first months before the infant's own active response and memory are fully established."
+      },
+      {
+        "question": "How does HIV cause AIDS over time?",
+        "answer": "HIV infects CD4 helper T cells, uses reverse transcriptase to make DNA and integrates as a provirus. Progressive loss of helper T cells weakens orchestrated immunity, allowing opportunistic infections that define AIDS."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-18-microbes-in-human-welfare-product-catalogue-sewage-biogas-and-biocontrol",
+    "slug": "microbes-in-human-welfare-product-catalogue-sewage-biogas-and-biocontrol",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 18,
+    "title": "Microbes in Human Welfare: Product Catalogue, Sewage, Biogas and Biocontrol",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "The ISC microbe catalogue with organisms attached: cyclosporin, statins and streptokinase, activated sludge and BOD, biogas methanogens, and biocontrol and biofertiliser agents.",
+    "readTime": "11 min",
+    "keyTakeaway": "ISC checks microbes with their exact products and applications. Cyclosporin A from Trichoderma polysporum suppresses immunity in organ transplants, statins from Monascus purpureus lower cholesterol synthesis, and streptokinase from Streptococcus clears clots. Sewage treatment, biogas formation and biocontrol then show the same organisms put to environmental work.",
+    "sections": [
+      {
+        "heading": "1. Industrial Products: Enzymes, Antibiotics and Special Molecules",
+        "paragraphs": [
+          "Microbes are factories because fermentation conditions can be controlled in bioreactors. Streptokinase, produced by Streptococcus, is a clot-dissolving enzyme used as a tissue plasminogen activator substitute after myocardial infarction. Cyclosporin A from Trichoderma polysporum is an immunosuppressant used in organ transplantation to prevent rejection. Statins from the yeast Monascus purpureus competitively inhibit HMG-CoA reductase, lowering cholesterol synthesis by blood.",
+          "Classic products include penicillin from Penicillium notatum and later Penicillium chrysogenum, organic acids, ethanol by Saccharomyces cerevisiae, and enzymes such as amylases, proteases and lipases for detergents and food processing. ISC wording often asks organism, product and use as a linked triple, so learning the product alone is not enough."
+        ],
+        "bullets": [
+          "Streptokinase - Streptococcus - dissolves blood clots",
+          "Cyclosporin A - Trichoderma polysporum - immunosuppressant for transplants",
+          "Statins - Monascus purpureus - lower cholesterol via HMG-CoA reductase inhibition",
+          "Penicillin - Penicillium species - landmark antibiotic",
+          "Saccharomyces cerevisiae - ethanol in brewing and baking fermentation"
+        ],
+        "callout": "Exam trap: cyclosporin suppresses the immune system and statins lower cholesterol; examiners swap these uses, so attach organism, product and use as one unit."
+      },
+      {
+        "heading": "2. Sewage Treatment and BOD",
+        "paragraphs": [
+          "Primary treatment is physical: screening and sedimentation remove grit and settleable solids as primary sludge. Secondary or biological treatment aerates the effluent in tanks where aerobic heterotrophic microbes form flocs, masses of bacteria held with fungal filaments. As these microbes metabolise organic matter, BOD of the effluent falls sharply. The effluent is then usually settled, part of the sludge returned as activated sludge inoculum and the rest sent to anaerobic digestion.",
+          "BOD, biochemical oxygen demand, is the oxygen microorganisms require to oxidise biodegradable organic matter in a sample, usually over five days at 20 degrees Celsius. High BOD means high organic pollution and low dissolved oxygen for aquatic life. Greater BOD is not cleaner water; it signals greater pollution load."
+        ],
+        "bullets": [
+          "Primary: physical screening, sedimentation, primary sludge",
+          "Secondary: aerobic flocs digest organics, BOD drops, activated sludge forms",
+          "Return sludge inoculates fresh effluent; excess goes to anaerobic digester",
+          "High BOD = polluted water needing much oxygen for decomposition",
+          "Discharge lowers river dissolved oxygen and harms aquatic organisms"
+        ],
+        "table": {
+          "caption": "Microbe product catalogue and environmental applications",
+          "headers": [
+            "Microbe or agent",
+            "Product or role",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Streptococcus",
+              "Streptokinase",
+              "Clot buster after heart attack"
+            ],
+            [
+              "Trichoderma polysporum",
+              "Cyclosporin A",
+              "Immunosuppressant in organ transplant"
+            ],
+            [
+              "Monascus purpureus",
+              "Statins",
+              "Lower blood cholesterol synthesis"
+            ],
+            [
+              "Methanobacterium",
+              "Methane in biogas",
+              "Anaerobic digestion of dung and waste"
+            ],
+            [
+              "Bacillus thuringiensis",
+              "Bt toxin crystals",
+              "Biocontrol of insect larvae"
+            ],
+            [
+              "Trichoderma species",
+              "Antagonism of plant pathogens",
+              "Biocontrol of fungal root diseases"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Biogas: Anaerobic Digestion by Methanogens",
+        "paragraphs": [
+          "Biogas is produced by anaerobic digestion of cellulose-rich dung and waste by methanogens such as Methanobacterium in the rumen and in biogas plants. These archaea grow anaerobically on cellulose and produce large amounts of methane along with carbon dioxide and hydrogen sulphide. Typical biogas contains about 65 percent methane and is a renewable fuel for cooking, lighting and engines.",
+          "The spent slurry is not waste: it is enriched in nitrogen and phosphorus and is used as manure, improving soil and reducing dependence on chemical fertiliser. Temperature, a suitable carbon to nitrogen balance and absence of oxygen matter, because methanogens are strict anaerobes and are inhibited by oxygen and some antibiotics."
+        ],
+        "bullets": [
+          "Methanogens are strict anaerobes producing methane from cellulose breakdown",
+          "Biogas is roughly two-thirds methane, a clean renewable fuel",
+          "Rumen microbes show the same digestion naturally in cattle",
+          "Spent slurry returns nitrogen and phosphorus to soil as manure",
+          "Oxygen exposure prevents methanogenesis"
+        ]
+      },
+      {
+        "heading": "4. Biocontrol, Biofertilisers and Integrated Pest Management",
+        "paragraphs": [
+          "Biological control uses natural enemies instead of broad-spectrum chemicals. Bacillus thuringiensis produces toxin crystals that kill lepidopteran larvae but are safe for many non-target organisms in approved use. Ladybird beetles and dragonflies control aphids and mosquitoes, Trichoderma species suppress soil fungal pathogens, and nucleopolyhedroviruses control caterpillars in IPM. IPM combines biological, cultural, mechanical and judicious chemical methods to keep pests below damaging levels.",
+          "Biofertilisers enrich soil nutrients biologically. Rhizobium in legume root nodules fixes atmospheric nitrogen symbiotically. Free-living and symbiotic cyanobacteria such as Anabaena and Nostoc fix nitrogen in paddy fields, including in Azolla fern mats. Mycorrhiza, Glomus associations with roots, improve phosphorus uptake and drought tolerance. These reduce chemical fertiliser need without the runoff costs of excess mineral fertiliser."
+        ],
+        "bullets": [
+          "Bt cotton and Bt sprays: crystal toxins act in insect larval gut",
+          "Ladybirds eat aphids; dragonflies eat mosquito larvae and adults",
+          "Trichoderma antagonises fungal plant pathogens in soil",
+          "Rhizobium legume symbiosis and Anabaena/Nostoc in paddies fix nitrogen",
+          "Mycorrhiza boosts phosphorus uptake; IPM integrates methods, not chemicals alone"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: choosing a microbe product for transplant and cholesterol",
+        "problem": "A patient needs an immunosuppressant after kidney transplant, and another needs cholesterol lowering. Name the microbial sources and products you would cite in an ISC answer.",
+        "solutionSteps": [
+          "Transplant immunosuppression: cyclosporin A from Trichoderma polysporum inhibits T-cell activation and helps prevent rejection",
+          "Cholesterol lowering: statins from Monascus purpureus inhibit HMG-CoA reductase, the rate-limiting enzyme in cholesterol synthesis",
+          "Neither product is an antibiotic in this context, despite both coming from fungi"
+        ],
+        "finalAnswer": "Cyclosporin A from Trichoderma for transplant immunosuppression; statins from Monascus purpureus for cholesterol control."
+      },
+      {
+        "title": "Sewage: why BOD falls in secondary treatment",
+        "problem": "Raw sewage entering an aeration tank leaves with much lower BOD after settling. Explain what happened biologically and what happens to sludge.",
+        "solutionSteps": [
+          "Aerobic heterotrophic bacteria in flocs consume dissolved organic matter during aeration",
+          "Oxidation of these organics reduces the oxygen demand remaining in the effluent, so BOD falls",
+          "Settled bacterial mass is activated sludge; part is recycled as inoculum and excess sludge goes to anaerobic digestion for biogas"
+        ],
+        "finalAnswer": "Microbial oxidation in flocs removes biodegradable organics and lowers BOD, while activated sludge is recycled or digested anaerobically."
+      }
+    ],
+    "rapidRevision": [
+      "Streptokinase from Streptococcus: clot buster",
+      "Cyclosporin A from Trichoderma polysporum: transplant immunosuppressant",
+      "Statins from Monascus purpureus: HMG-CoA reductase inhibited, cholesterol falls",
+      "Penicillin from Penicillium; ethanol from Saccharomyces cerevisiae",
+      "Primary sewage physical, secondary biological with flocs and activated sludge",
+      "High BOD means high organic pollution and oxygen demand",
+      "Methanobacterium anaerobes make biogas, about 65 percent methane",
+      "Bt, ladybirds, Trichoderma and NPV are biocontrol agents; Rhizobium and Anabaena fix nitrogen"
+    ],
+    "mnemonics": [
+      "CST microbe trio: Cyclosporin Suppresses T cells, Statins Stop cholesterol, sTreptokinase dissolves clots",
+      "BOD = Bad Oxygen Demand: high BOD is bad water needing oxygen, not good water"
+    ],
+    "ncertHighlights": [
+      "Trap: secondary sewage treatment is biological by flocs, not merely another filtration step",
+      "Trap: Methanobacterium in biogas plants are archaea and strict anaerobes, not aerobic decomposers",
+      "Trap: Bt toxin is activated in the alkaline insect gut, which protects the selectivity argument",
+      "Trap: biofertilisers add nutrients biologically but do not replace all soil nutrients instantly"
+    ],
+    "faqs": [
+      {
+        "question": "How do statins lower cholesterol?",
+        "answer": "Statins from Monascus purpureus competitively inhibit HMG-CoA reductase, the enzyme controlling the rate of cholesterol synthesis, so less cholesterol is made and blood cholesterol falls."
+      },
+      {
+        "question": "Why is activated sludge returned to the aeration tank?",
+        "answer": "Settled sludge contains dense aerobic microbes as flocs. Returning part of it inoculates fresh sewage with an active decomposer population, speeding BOD reduction in the next batch."
+      },
+      {
+        "question": "What advantage do biofertilisers have over chemical fertilisers?",
+        "answer": "Rhizobium, cyanobacteria and mycorrhiza supply nitrogen or improve nutrient uptake biologically, reducing chemical input, cost and runoff pollution while supporting soil biology."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-19-biotechnology-applications-depth-large-vectors-tissue-culture-gene-therapy-and-biosafety",
+    "slug": "biotechnology-applications-depth-large-vectors-tissue-culture-gene-therapy-and-biosafety",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 19,
+    "title": "Biotechnology Applications Depth: Large Vectors, Tissue Culture, Gene Therapy and Biosafety",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC biotech delta: BAC and YAC libraries, micropropagation and somatic hybridisation, insulin, SCID gene therapy, stem cells and GEAC, biopiracy and biopatents.",
+    "readTime": "12 min",
+    "keyTakeaway": "Beyond plasmid basics, ISC asks which tool fits which job. BACs and YACs carry very large inserts for genomic libraries, micropropagation exploits totipotency to clone plants rapidly, protoplast fusion creates somatic hybrids, and medical biotechnology spans recombinant insulin and vaccines to ADA gene therapy, stem cells, diagnostics and transgenic animals under GEAC biosafety oversight.",
+    "sections": [
+      {
+        "heading": "1. Large-Insert Vectors: BAC and YAC Libraries",
+        "paragraphs": [
+          "Plasmids typically carry inserts up to about 10 kilobases and lambda vectors somewhat more, which is limiting when a whole gene with its regulatory regions, or a genomic fragment, is far larger. BACs, bacterial artificial chromosomes, are F-factor based plasmids maintained in bacteria and accept inserts of roughly 100 to 300 kilobases. YACs, yeast artificial chromosomes, carry yeast centromeres and telomeres and can accept inserts approaching a megabase, but are harder to handle and purify.",
+          "Libraries are collections of clones representing a genome or cDNA pool. A genomic library contains fragments of total DNA, including introns and intergenic regions, whereas a cDNA library is made from messenger RNA by reverse transcription and therefore contains expressed coding sequences without introns. Choice of vector follows insert size first, then host and stability needs."
+        ],
+        "bullets": [
+          "Plasmid: small inserts, easy handling, bacterial host",
+          "BAC: bacterial artificial chromosome, about 100-300 kb inserts, stable",
+          "YAC: yeast artificial chromosome, largest inserts, yeast host, harder recovery",
+          "Genomic library: all DNA fragments; cDNA library: expressed sequences only",
+          "Vector choice starts with required insert size"
+        ],
+        "callout": "Exam trap: BAC means bacterial artificial chromosome and YAC means yeast artificial chromosome; the host organism in the name tells you where the vector is propagated."
+      },
+      {
+        "heading": "2. Plant Tissue Culture: Micropropagation and Somatic Hybridisation",
+        "paragraphs": [
+          "Plant cells are totipotent: a differentiated cell can, under suitable hormones, dedifferentiate into callus and then regenerate a whole plant. Micropropagation follows explant selection, surface sterilisation, callus induction on auxin-cytokinin media, shoot regeneration, rooting and hardening before transfer to soil. Advantages are rapid clonal multiplication, disease-free planting material from meristem culture, and year-round production of elite genotypes independent of season.",
+          "Somatic hybridisation fuses protoplasts, cells stripped of walls by cellulase and pectinase, using polyethylene glycol or electroporation. Hybrids can combine genomes that cannot be crossed sexually, for example potato and tomato to form a pomato concept, or transfer cytoplasmic traits such as male sterility. Regenerated hybrids must be verified, because fusion products may be heterokaryons or lose chromosomes."
+        ],
+        "bullets": [
+          "Totipotency underlies regeneration from explants and callus",
+          "Meristem culture helps obtain virus-free micropropagated plants",
+          "Auxin and cytokinin balance controls callus growth versus shoot or root formation",
+          "Protoplast fusion: enzyme wall removal, then PEG or electrical fusion",
+          "Somatic hybrids bypass sexual incompatibility barriers"
+        ],
+        "table": {
+          "caption": "Vectors and plant biotechnology tools compared",
+          "headers": [
+            "Tool",
+            "Insert or role",
+            "Key limitation or use"
+          ],
+          "rows": [
+            [
+              "Plasmid vector",
+              "Small inserts, roughly up to 10 kb",
+              "Routine gene cloning in bacteria"
+            ],
+            [
+              "BAC",
+              "100-300 kb genomic fragments",
+              "Stable genomic libraries"
+            ],
+            [
+              "YAC",
+              "Very large inserts up to about 1 Mb",
+              "Large-region mapping, harder handling"
+            ],
+            [
+              "Micropropagation",
+              "Clonal plants from explants",
+              "Rapid, disease-free multiplication"
+            ],
+            [
+              "Protoplast fusion",
+              "Somatic hybrid cells",
+              "Combines incompatible parents"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Medical and Animal Applications: Insulin, Vaccines, SCID, Stem Cells, Diagnostics",
+        "paragraphs": [
+          "Recombinant insulin production originally separated chains A and B into different E. coli cultures, then joined them; modern processes express proinsulin-like precursors in bacteria or yeast for large-scale supply as Humulin-type products. Recombinant vaccines present selected antigens, such as hepatitis B surface antigen, without a whole infectious pathogen. Molecular diagnostics use PCR and probes to detect pathogen DNA or mutations rapidly and sensitively.",
+          "ADA-SCID gene therapy was an early landmark: functional ADA cDNA carried by a retroviral vector was introduced into the patient's lymphocytes, which were returned after expansion. Because lymphocytes are short-lived, repeated treatment was needed and durable cure requires targeting stem cells. Stem cells divide to renew themselves and differentiate into specialised types. Transgenic animals carrying foreign genes model disease, produce biologicals in milk in some systems, and test vaccine safety, under strict ethical review."
+        ],
+        "bullets": [
+          "Humulin insulin shows rDNA scale-up for a human protein medicine",
+          "Recombinant subunit vaccines deliver antigen without whole pathogen",
+          "PCR-based diagnostics detect nucleic acid directly and early",
+          "ADA-SCID therapy targeted lymphocytes; stem-cell targeting aims for permanence",
+          "Transgenic animals serve as disease models and pharmaceutical producers"
+        ]
+      },
+      {
+        "heading": "4. Biosafety Regulation, Biopiracy and Biopatents",
+        "paragraphs": [
+          "In India, the Genetic Engineering Appraisal Committee, GEAC, under the Ministry of Environment, Forest and Climate Change, appraises proposals for environmental release of genetically engineered organisms and products above certain scales, through the wider regulatory framework including RCGM at institutional level and rules under the Environment Protection Act. Assessment covers allergenicity, toxicity, gene flow and ecological effects before field release or commercialisation.",
+          "Biopatents grant rights over biological inventions, while biopiracy is the use or patenting of biological resources and associated traditional knowledge without adequate consent, acknowledgement or benefit sharing. Cases frequently cited include turmeric wound-healing claims, neem-based products and Basmati rice lines, which led to tighter documentation of prior knowledge and benefit-sharing expectations under biodiversity law."
+        ],
+        "bullets": [
+          "GEAC appraises environmental release of GM organisms in India",
+          "Biosafety assessment asks about toxicity, allergenicity and gene flow",
+          "Biopatent: legal right over a biological invention or process",
+          "Biopiracy: appropriation without consent or benefit sharing",
+          "Turmeric, neem and Basmati are standard cases in ISC discussion"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Vector choice for a 180 kb genomic-region clone",
+        "problem": "A researcher must clone a human genomic region of about 180 kb with introns intact for later mapping. Plasmids accept 10 kb and YACs are difficult to purify. Choose a vector and justify it.",
+        "solutionSteps": [
+          "The insert is far above plasmid capacity, so plasmid cloning would fragment the region",
+          "A BAC accepts roughly 100-300 kb stably in bacteria and suits genomic library fragments",
+          "A YAC could carry it but recovery and chimerism are harder, so BAC is the practical first choice"
+        ],
+        "finalAnswer": "Use a BAC genomic library clone; its large, stable insert capacity matches a 180 kb region."
+      },
+      {
+        "title": "Micropropagation plan for virus-free elite plants",
+        "problem": "Outline how micropropagation can produce many disease-free copies of an elite, virus-infected plant variety.",
+        "solutionSteps": [
+          "Excise a small meristem tip, where virus titre is lowest, and surface-sterilise the explant",
+          "Culture on nutrient medium with hormones for callus or direct shoot multiplication",
+          "Root plantlets, harden them gradually, and transfer to soil as genetically uniform clones"
+        ],
+        "finalAnswer": "Meristem explants are cultured through multiplication and rooting stages to regenerate hardy, uniform, virus-free clonal plantlets."
+      }
+    ],
+    "rapidRevision": [
+      "BAC bacterial artificial chromosome, 100-300 kb; YAC yeast artificial chromosome, largest inserts",
+      "Genomic library has introns; cDNA library from mRNA lacks introns",
+      "Micropropagation uses totipotency, explants, callus hormones and hardening",
+      "Meristem culture reduces virus load in planting material",
+      "Somatic hybridisation fuses protoplasts after wall digestion",
+      "Recombinant insulin and hepatitis B vaccine are classic products",
+      "ADA-SCID retroviral lymphocyte therapy was early gene therapy landmark",
+      "GEAC regulates environmental release; biopiracy lacks consent and benefit sharing"
+    ],
+    "mnemonics": [
+      "BAC Big And Copied in Bacteria; YAC Yeast-sized inserts, Awkward to Carry",
+      "GEAC Guards Environment Against Careless release of engineered organisms"
+    ],
+    "ncertHighlights": [
+      "Trap: cDNA libraries contain expressed coding sequences, not introns or promoters of genomic DNA",
+      "Trap: protoplast fusion is somatic hybridisation, not fertilisation; no gametes are involved",
+      "Trap: bone-marrow stem-cell targeting was needed for durable ADA therapy because mature lymphocytes turn over",
+      "Trap: a biopatent is a legal right; biopiracy describes unconsented appropriation and lack of benefit sharing"
+    ],
+    "faqs": [
+      {
+        "question": "When would you choose YAC over BAC?",
+        "answer": "When inserts approaching several hundred kilobases to about a megabase are needed in a yeast chromosome context. BACs are preferred for most 100-300 kb genomic clones because they are more stable and easier to purify."
+      },
+      {
+        "question": "How does somatic hybridisation differ from sexual hybridisation?",
+        "answer": "Somatic hybridisation fuses wall-less protoplasts from somatic cells, bypassing pollen-pistil incompatibility and flower barriers. Sexual hybridisation requires gamete fusion within a flower and normal reproductive compatibility."
+      },
+      {
+        "question": "What does GEAC appraise?",
+        "answer": "The Genetic Engineering Appraisal Committee appraises activities involving genetically engineered organisms and environmental release, considering toxicity, allergenicity, gene flow and ecological risk before approval."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-biology",
+    "id": "c12-biology-20-ecology-extensions-population-growth-interactions-energy-flow-and-biodiversity-frameworks",
+    "slug": "ecology-extensions-population-growth-interactions-energy-flow-and-biodiversity-frameworks",
+    "classGrade": 12,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 20,
+    "title": "Ecology Extensions: Population Growth, Interactions, Energy Flow and Biodiversity Frameworks",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC ecology delta: exponential and logistic equations, Gause principle and interaction signs, pond energy flow and productivity, species-area patterns, hotspots, Ramsar sites and conservation law landmarks.",
+    "readTime": "12 min",
+    "keyTakeaway": "ISC ecology is quantitative and categorical at once. Population change is modelled by exponential and logistic growth, interactions are classified by plus, minus and zero effects with Gause exclusion as the competition warning, energy pyramids stay upright while biomass may invert in ponds, and biodiversity policy is anchored in hotspots, Ramsar wetlands, the Red Data Book and the 1992 Rio Convention on Biological Diversity.",
+    "sections": [
+      {
+        "heading": "1. Population Attributes and Growth Models with Equations",
+        "paragraphs": [
+          "Population attributes include density, natality or birth rate, mortality, sex ratio and age distribution. Expanding, stable and declining age pyramids reflect many pre-reproductive, equal, or many post-reproductive individuals respectively. Density changes through births and immigration raising it, and deaths and emigration lowering it, so examiners may ask you to increase or decrease density by naming the right process.",
+          "Exponential growth follows dN/dt equals rN, producing a J-shaped curve when resources are unlimited, where N is population size, t is time and r is intrinsic rate of natural increase. Logistic growth follows dN/dt equals rN multiplied by (K minus N) divided by K, where K is carrying capacity; growth slows near K and levels into an S-shaped curve. The logistic model is more realistic because resources, space and waste impose limits."
+        ],
+        "bullets": [
+          "Density rises by birth and immigration; falls by death and emigration",
+          "Exponential: dN/dt = rN, J-shaped under unlimited resources",
+          "Logistic: dN/dt = rN (K-N)/K, S-shaped towards carrying capacity K",
+          "Age pyramid with broad base is expanding; narrow base is declining",
+          "r is per capita intrinsic rate of increase"
+        ],
+        "callout": "Exam trap: when N equals K in the logistic equation, growth is zero even though births and deaths both continue; the population plateaus, it does not stop existing."
+      },
+      {
+        "heading": "2. Species Interactions and Gause Competitive Exclusion",
+        "paragraphs": [
+          "Interactions are classified by effects on each species: plus, minus or zero. Mutualism is plus-plus, commensalism plus-zero, parasitism plus-minus, predation plus-minus, competition minus-minus and amensalism minus-zero. Mutualists such as pollinators and flowering plants, mycorrhizae and lichens gain together, while commensals such as barnacles on a whale gain shelter without measurably affecting the host.",
+          "Gause principle of competitive exclusion states that two species competing for the same limiting resource cannot coexist indefinitely in the same niche; the superior competitor eliminates or displaces the other. Coexistence requires niche differentiation in resources, time, space or behaviour. Predators also act as keystone regulators by preventing prey from monopolising resources."
+        ],
+        "bullets": [
+          "Mutualism +/+; commensalism +/0; parasitism and predation +/-",
+          "Competition -/-; amensalism -/0; neutralism 0/0",
+          "Gause: identical niche, one species wins in the long run",
+          "Niche partitioning allows coexistence of competitors",
+          "Parasitism differs from predation: parasite usually harms but does not immediately kill host"
+        ],
+        "table": {
+          "caption": "Interaction signs, population growth and biodiversity landmarks",
+          "headers": [
+            "Topic",
+            "Pattern",
+            "Exam example"
+          ],
+          "rows": [
+            [
+              "Mutualism / commensalism",
+              "+/+ and +/0",
+              "Pollinator-plant; barnacle on whale"
+            ],
+            [
+              "Competition / amensalism",
+              "-/- and -/0",
+              "Goats and tortoises on Galapagos; penicillin fungi"
+            ],
+            [
+              "Gause exclusion",
+              "Same niche cannot be shared indefinitely",
+              "Paramecium species in laboratory culture"
+            ],
+            [
+              "Logistic growth",
+              "S-curve approaching K",
+              "Population stabilises near carrying capacity"
+            ],
+            [
+              "Biodiversity policy",
+              "Ramsar 1971, Rio CBD 1992",
+              "Wetland sites; global convention agenda"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "3. Ecosystem: Productivity, Decomposition, Energy Flow and the Pond",
+        "paragraphs": [
+          "Primary productivity is biomass produced per unit area per unit time by producers. Gross primary productivity is total photosynthesis, net primary productivity is gross minus respiration, and secondary productivity is production by consumers. Decomposition by detritivores and decomposers fragments detritus, leaches soluble nutrients, alters detritus chemically and mineralises organic matter into inorganic nutrients, with humification forming dark humus.",
+          "Energy flow is unidirectional from sun to producers to consumers and decomposers, losing energy as heat at transfer. Lindeman ten percent law is approximate: only about ten percent of energy at one trophic level becomes biomass at the next. Pyramid of energy is always upright, but pyramid of biomass can invert in a pond or sea where phytoplankton are cropped rapidly yet turn over fast. A pond shows producers, herbivore and carnivore consumers, decomposers, stratification of light and temperature, and nutrient cycling."
+        ],
+        "bullets": [
+          "GPP minus respiration equals NPP available to consumers",
+          "Decomposition: fragmentation, leaching, catabolism, humification, mineralisation",
+          "Energy flow one-way; nutrients cycle, energy does not",
+          "Energy pyramid always upright; biomass pyramid may invert in ponds",
+          "Pond producers include phytoplankton and rooted macrophytes"
+        ]
+      },
+      {
+        "heading": "4. Biodiversity Patterns, Importance, Loss and Conservation Frameworks",
+        "paragraphs": [
+          "Biodiversity generally increases from poles to equator, often called the latitudinal gradient, because tropical environments are older, less seasonal and more productive. Species-area relation follows a rectangular hyperbola on ordinary axes and a straight line on log-log axes, S equals C multiplied by A to the power Z, Z typically about 0.1 to 0.2 for a region. Importance is argued narrowly for direct human uses such as food, medicine and ecosystem services in the narrowly utilitarian sense, and broadly because species have intrinsic value and stabilise ecosystems, illustrated by the rivet popper hypothesis.",
+          "Loss is driven by the evil quartet: habitat loss and fragmentation, over-exploitation, alien species invasion and co-extinction. In-situ conservation protects species in natural habitats through national parks, sanctuaries and biosphere reserves; ex-situ conservation protects outside habitats in botanical gardens, zoos, seed banks and cryopreservation. Biodiversity hotspots are regions with high endemism under severe habitat threat. Ramsar sites protect wetlands under the 1971 Ramsar Convention, endangered listings appear in the Red Data Book, and the historic Rio Earth Summit of 1992 produced the Convention on Biological Diversity."
+        ],
+        "bullets": [
+          "Tropical regions hold most species; species-area log-log slope is Z",
+          "Narrow importance is direct use; broad importance includes stability and intrinsic value",
+          "Evil quartet: habitat loss, over-exploitation, aliens, co-extinction",
+          "In situ in habitat; ex situ in gardens, zoos, seed banks",
+          "Hotspot = rich in endemics and threatened; Ramsar = wetlands; Rio 1992 = CBD"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Logistic growth calculation",
+        "problem": "A population has intrinsic rate r = 0.5 per unit time, current size N = 200 and carrying capacity K = 1000. Calculate dN/dt in the logistic model and interpret it.",
+        "solutionSteps": [
+          "Logistic growth: dN/dt = rN (K-N)/K",
+          "Substitute: 0.5 x 200 x (1000-200)/1000 = 100 x 0.8 = 80",
+          "The population grows by 80 individuals per unit time at this density, slowing as N approaches K"
+        ],
+        "finalAnswer": "dN/dt = 80 per unit time; growth is positive but already reduced by the (K-N)/K factor of 0.8."
+      },
+      {
+        "title": "Interaction and conservation identification",
+        "problem": "Barnacles attached to a whale gain transport and shelter-food access while the whale is measurably unaffected. Classify the interaction and name the conservation mode for protecting a wetland bird inside its natural marsh.",
+        "solutionSteps": [
+          "Barnacle benefits (+), whale unaffected (0): commensalism, written +/0",
+          "Protecting a bird in its natural marsh habitat is in-situ conservation",
+          "If the marsh is a listed wetland, Ramsar status adds an international protection framework"
+        ],
+        "finalAnswer": "Commensalism (+/0); protection in natural habitat is in-situ conservation, strengthened if the wetland is a Ramsar site."
+      }
+    ],
+    "rapidRevision": [
+      "Exponential dN/dt = rN J-curve; logistic dN/dt = rN (K-N)/K S-curve to K",
+      "Density up by births and immigration, down by deaths and emigration",
+      "Mutualism +/+, commensalism +/0, competition -/-, amensalism -/0",
+      "Gause: two species, same niche, long-term exclusion of one",
+      "Energy pyramid always upright; pond biomass pyramid can invert",
+      "GPP - respiration = NPP; decomposition mineralises nutrients",
+      "Species-area S = C A^Z, log-log straight line; tropics richest",
+      "Hotspots endemic and threatened; Ramsar wetlands; Rio 1992 CBD; Red Data Book lists threatened species"
+    ],
+    "mnemonics": [
+      "Logistic slows near K: the bracket (K-N)/K shrinks to zero at capacity",
+      "Evil Quartet Eats Biodiversity: Habitat loss, Over-exploitation, Alien invasion, Co-extinction"
+    ],
+    "ncertHighlights": [
+      "Trap: pyramid of numbers can also invert in a single-tree ecosystem; energy is the pyramid that is always upright",
+      "Trap: predators are not always harmful to the ecosystem; they regulate prey and can maintain diversity",
+      "Trap: ex-situ means outside natural habitat; a zoo or seed bank is ex-situ, a national park is in-situ",
+      "Trap: species-area exponent Z on a log-log plot is the slope, not the intercept"
+    ],
+    "faqs": [
+      {
+        "question": "Why does logistic growth stop at carrying capacity?",
+        "answer": "As N approaches K, the factor (K-N)/K approaches zero, so net growth dN/dt approaches zero. Births and deaths still occur, but they balance as resources limit further increase."
+      },
+      {
+        "question": "How do energy and nutrient cycles differ?",
+        "answer": "Energy flows one way from sun through trophic levels and is lost as heat, so it must be continuously supplied. Nutrients cycle between organisms and environment through decomposition and uptake, without being lost in the same way."
+      },
+      {
+        "question": "What makes a region a biodiversity hotspot?",
+        "answer": "A hotspot has exceptionally high species richness and endemism together with severe, ongoing habitat loss. Protecting a small area there therefore saves many species found nowhere else."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

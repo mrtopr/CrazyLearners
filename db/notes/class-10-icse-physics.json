@@ -1,0 +1,2330 @@
+[
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-1-force-motion-and-turning-effect",
+    "slug": "force-motion-and-turning-effect",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 1,
+    "title": "Force, Motion and Turning Effect",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Moments, equilibrium and centre of gravity linked to one-dimensional motion: why a spanner, a seesaw and a braking car share the same few ideas.",
+    "readTime": "9 min",
+    "keyTakeaway": "A force can translate or turn a body. Its turning effect is measured by moment, its effect on motion by acceleration, and a pivoted body is in equilibrium when clockwise and anticlockwise moments balance. ICSE expects diagrams, directions and units, not derivations from scratch.",
+    "sections": [
+      {
+        "heading": "What a Force Does, and How Motion Is Described",
+        "paragraphs": [
+          "Force is a vector: it has magnitude and direction, and its effect depends on where it acts. On its own it can change speed, change direction, deform a body or start rotation. When an object moves in a straight line, school-level kinematics describes it with displacement, velocity (displacement per unit time) and acceleration (rate of change of velocity). Uniform acceleration problems use a small set of equations linking initial velocity u, final velocity v, time t, displacement s and acceleration a.",
+          "Newton's second law connects the two pictures: the resultant force on a mass is mass times acceleration, $F = ma$. If the resultant is zero the velocity does not change, even if individual forces are acting. That zero-resultant idea is the bridge between motion and the equilibrium of pivoted bodies studied next."
+        ],
+        "bullets": [
+          "Resultant force decides acceleration; balanced forces mean no change in velocity",
+          "SI units: force newton (N), velocity m/s, acceleration m/s$^{2}$",
+          "Distance travelled and displacement are equal only for straight-line motion without reversal",
+          "Free-body diagrams: draw forces at their points of action before calculating"
+        ],
+        "callout": "Exam trap: moment is zero when the line of action of the force passes through the pivot, however large the force is, because the perpendicular distance is zero."
+      },
+      {
+        "heading": "Moment of a Force and Conditions for Equilibrium",
+        "paragraphs": [
+          "The moment of a force about a fixed point, usually called the turning effect, is the product of the force and the perpendicular distance from the pivot to the line of action of the force. A longer spanner therefore turns a nut more easily with the same effort. Moments are measured in newton-metres (N m) and are clockwise or anticlockwise depending on sense.",
+          "For a rigid body pivoted at a point and in rotational equilibrium, the sum of clockwise moments equals the sum of anticlockwise moments. This principle of moments is the working tool for beams, seesaws, levers in balance and stability questions. If moments do not balance, the body has angular acceleration and rotates towards the larger moment."
+        ],
+        "bullets": [
+          "Moment = force x perpendicular distance from pivot",
+          "Perpendicular distance falls if the force is applied at an angle, use the perpendicular component distance",
+          "Equilibrium: clockwise moments = anticlockwise moments",
+          "A couple (two equal opposite parallel forces) gives pure turning with no resultant force"
+        ],
+        "table": {
+          "caption": "Quantities in this chapter and their SI units",
+          "headers": [
+            "Quantity",
+            "Symbol",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Force",
+              "F",
+              "newton (N)"
+            ],
+            [
+              "Moment of force",
+              "M",
+              "newton-metre (N m)"
+            ],
+            [
+              "Velocity",
+              "v",
+              "metre per second (m/s)"
+            ],
+            [
+              "Acceleration",
+              "a",
+              "metre per second squared (m/s$^{2}$)"
+            ],
+            [
+              "Weight",
+              "W = mg",
+              "newton (N), with g near 10 m/s$^{2}$"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Centre of Gravity and Stability",
+        "paragraphs": [
+          "The centre of gravity of a body is the point at which its whole weight may be taken to act for calculations of moment and balance. For a uniform regular body this coincides with the geometric centre; for an irregular lamina it is found experimentally, for example by the plumb-line method from two suspension points.",
+          "Stability improves when the centre of gravity is low and the base is wide. A body topples when the vertical line through its centre of gravity falls outside its base. Racing cars, ladders and loaded trucks are practical applications: lowering the centre of gravity reduces the turning moment that tips the body over on a tilt or a turn."
+        ],
+        "bullets": [
+          "Centre of gravity is fixed within a rigid body for a given orientation",
+          "Line of action of weight through the base means the body is supported",
+          "Low centre of gravity plus wide base gives greater stability",
+          "Tilting raises the centre of gravity until the toppling point is reached"
+        ]
+      },
+      {
+        "heading": "Class IX Motion Ideas Revisited at ICSE Depth",
+        "paragraphs": [
+          "ICSE Class X assumes Class IX work on motion in one dimension, distance-time and velocity-time graphs, and Newton's laws. In a velocity-time graph, gradient gives acceleration and area under the graph gives displacement. Examiners may combine a graph question with a moment question in the same paper, so graph reading is a revision skill worth keeping sharp.",
+          "Measured quantities also carry into Class X practical work: vernier calipers and screw gauges are used to reduce measurement error in density and machine experiments. Least count and zero error should be stated before any calculated quantity is trusted."
+        ],
+        "bullets": [
+          "Velocity-time graph: slope = acceleration, area = displacement",
+          "Distance-time graph: slope = speed, flat section means at rest",
+          "State least count when reporting lengths from vernier or screw gauge",
+          "Always check units before substituting into an equation"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Moment of a Force",
+        "formula": "$M = F \\times d$",
+        "variablesAndUnits": "$F$ in N, $d$ is perpendicular distance in m, $M$ in N m",
+        "trapOrCondition": "Use perpendicular distance, not the along-the-beam distance unless the force is perpendicular."
+      },
+      {
+        "name": "Rotational Equilibrium",
+        "formula": "$\\sum M_{clockwise} = \\sum M_{anticlockwise}$",
+        "variablesAndUnits": "Moments in N m about the same pivot",
+        "trapOrCondition": "Weight of the beam itself acts at its centre of gravity."
+      },
+      {
+        "name": "Newton's Second Law",
+        "formula": "$F = ma$",
+        "variablesAndUnits": "$F$ in N, $m$ in kg, $a$ in m/s$^{2}$",
+        "trapOrCondition": "$F$ is the resultant force, not one force in a balanced set."
+      },
+      {
+        "name": "Equations of Uniform Acceleration",
+        "formula": "$v = u + at,\\quad s = ut + \\frac{1}{2}at^{2},\\quad v^{2} = u^{2} + 2as$",
+        "variablesAndUnits": "$u,v$ in m/s, $a$ in m/s$^{2}$, $s$ in m, $t$ in s",
+        "trapOrCondition": "Valid only for constant acceleration in straight-line motion."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Moment of a Spanner Force",
+        "problem": "A force of 40 N is applied perpendicular to a spanner handle at 0.25 m from the centre of a nut. Calculate the turning moment.",
+        "solutionSteps": [
+          "Moment = force x perpendicular distance from the pivot",
+          "$M = 40 \\times 0.25 = 10$ N m",
+          "Doubling the handle length would double the moment at the same force"
+        ],
+        "finalAnswer": "The moment is $10$ N m, turning the nut anticlockwise or clockwise according to the direction of the applied force."
+      },
+      {
+        "title": "Numerical: Seesaw in Equilibrium",
+        "problem": "A child of weight 300 N sits 1.0 m from the pivot of a uniform seesaw. A second child sits 1.5 m on the other side and the seesaw balances horizontally. Find the second child's weight, neglecting the plank's own weight.",
+        "solutionSteps": [
+          "Clockwise moment = anticlockwise moment",
+          "$300 \\times 1.0 = W \\times 1.5$",
+          "$W = 300 / 1.5 = 200$ N"
+        ],
+        "finalAnswer": "The second child weighs $200$ N; sitting further from the pivot needs less weight for the same moment."
+      }
+    ],
+    "rapidRevision": [
+      "Moment = force x perpendicular distance from pivot, unit N m",
+      "Equilibrium of a pivoted body: clockwise moments = anticlockwise moments",
+      "Centre of gravity: point where total weight acts; low and wide base means more stability",
+      "$F = ma$ with resultant force; balanced forces give no acceleration",
+      "$v = u + at$ and $s = ut + \\frac{1}{2}at^{2}$ for uniform acceleration",
+      "On a velocity-time graph, gradient is acceleration and area is displacement",
+      "A couple produces turning with zero resultant force"
+    ],
+    "mnemonics": [
+      "MOM-D: Moment Of Force Needs Distance - never forget the perpendicular distance factor",
+      "Balance Beam Rule: Clockwise Equals Counterclockwise about the pivot for equilibrium"
+    ],
+    "ncertHighlights": [
+      "Trap: a large force through the pivot gives zero moment",
+      "Trap: moment uses perpendicular distance, so angled forces need resolving",
+      "Trap: centre of gravity is not always the geometric centre for irregular bodies",
+      "Tip: include the weight of a beam acting at its midpoint unless told to neglect it"
+    ],
+    "faqs": [
+      {
+        "question": "Why is a long spanner more effective than a short one?",
+        "answer": "Moment increases with perpendicular distance for the same force, so a longer handle lets a smaller force produce the same turning effect on the nut."
+      },
+      {
+        "question": "What happens if clockwise and anticlockwise moments are not equal?",
+        "answer": "The body is not in rotational equilibrium and accelerates rotationally in the direction of the larger moment until the moments balance or a stop is reached."
+      },
+      {
+        "question": "Where is the centre of gravity of a uniform metre ruler?",
+        "answer": "At its midpoint, 50 cm mark, because the ruler is uniform in cross-section and density, so weight acts symmetrically."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-2-work-energy-and-power",
+    "slug": "work-energy-and-power",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 2,
+    "title": "Work, Energy and Power",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Work done by a force, kinetic and potential energy, and power as its rate - the accounting language behind every machine and motor in the syllabus.",
+    "readTime": "9 min",
+    "keyTakeaway": "Work is force times displacement in the direction of the force, energy is the capacity to do work, and power is how fast work is done. ICSE numericals mainly use W = Fs, KE = mv2/2, PE = mgh and P = W/t, with conservation of mechanical energy when friction is neglected.",
+    "sections": [
+      {
+        "heading": "Work Done by a Force",
+        "paragraphs": [
+          "In physics, work is done by a force only when the body moves in the direction of the force (or has a component of displacement along it). Pushing a wall that does not move, or carrying a bag horizontally at constant height while the supporting force is vertical, does no work against gravity in the physics sense. Work is a scalar measured in joules: one joule is the work done by one newton moving one metre.",
+          "If a force acts at an angle, only the component along the displacement does work. Against friction, work done by the applied force is partly spent as heat and sound, which is why real machines have efficiency below 100 percent."
+        ],
+        "bullets": [
+          "No displacement, no work - holding a heavy load stationary does no mechanical work on it",
+          "Work against gravity = weight x vertical height gained",
+          "Unit: joule (J) = N m",
+          "Negative work occurs when a force opposes displacement, for example friction slowing a trolley"
+        ],
+        "callout": "Exam trap: carrying a load horizontally at constant height does no work against gravity, because the vertical force has no vertical displacement."
+      },
+      {
+        "heading": "Forms of Energy and Conversions",
+        "paragraphs": [
+          "Kinetic energy is energy of motion; potential energy is stored energy due to position or configuration, most simply gravitational potential energy mgh relative to a chosen datum. Chemical, electrical, heat, light and sound energies form a catalogue of conversions: a torch converts chemical to electrical to light, a hydroelectric plant converts potential to kinetic to electrical energy.",
+          "For a freely falling or swinging body with no friction, mechanical energy (KE + PE) stays constant, so energy lost in one form is gained in the other. With friction some mechanical energy becomes internal (heat) energy of the surroundings, and the total energy is still conserved."
+        ],
+        "bullets": [
+          "KE depends on mass and speed squared - doubling speed quadruples KE",
+          "PE depends on height above the chosen reference level",
+          "Pendulum: PE maximum at extremes, KE maximum at the lowest point",
+          "Energy is conserved overall; useful mechanical energy falls when friction acts"
+        ],
+        "table": {
+          "caption": "Energy forms and everyday conversions",
+          "headers": [
+            "Device or process",
+            "Energy change",
+            "Loss to note"
+          ],
+          "rows": [
+            [
+              "Electric bulb",
+              "Electrical to light and heat",
+              "Much of the input becomes heat"
+            ],
+            [
+              "Microphone",
+              "Sound to electrical",
+              "Small electrical losses as heat"
+            ],
+            [
+              "Hydro dam",
+              "PE to KE to electrical",
+              "Turbine friction and turbulence"
+            ],
+            [
+              "Petrol engine",
+              "Chemical to kinetic",
+              "Exhaust heat and sound"
+            ],
+            [
+              "Loudspeaker",
+              "Electrical to sound",
+              "Heat in the coil"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Power: How Fast Work Is Done",
+        "paragraphs": [
+          "Power is the rate of doing work. Two lifting machines may do the same total work but the more powerful one finishes sooner. Power is measured in watts, where one watt is one joule per second. For a force moving steadily, power can also be written as force times velocity.",
+          "Ratings on appliances are input power ratings. A 1000 W heater converts 1000 J of electrical energy every second, a fact used again in household electricity bills in a later chapter."
+        ],
+        "bullets": [
+          "Average power = work done / time taken",
+          "Steady motion: P = Fv",
+          "Kilowatt (kW) = 1000 W; horsepower is a larger traditional unit",
+          "Higher power does not mean more total work, only faster work"
+        ]
+      },
+      {
+        "heading": "Conservation of Mechanical Energy in Practice",
+        "paragraphs": [
+          "A stone dropped from a height gains kinetic energy exactly equal to the potential energy lost, if air resistance is ignored: mgh_initial = mv2/2 at ground level. A pendulum bob repeatedly exchanges PE and KE, slowing only because of air drag and pivot friction. These ideal exchanges are the standard ICSE numerical pattern.",
+          "Differences appear when the path matters: work against friction depends on distance slid, while work against gravity depends only on vertical height change. Recognising whether a problem is path-dependent is often the conceptual point being tested."
+        ],
+        "bullets": [
+          "Falling body gains speed as height falls, with mgh = KE gain",
+          "Roller coaster: highest point slowest, lowest point fastest",
+          "Friction work depends on sliding distance and surface roughness",
+          "Gravity work depends only on vertical displacement"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Work Done",
+        "formula": "$W = Fs\\cos\\theta$",
+        "variablesAndUnits": "$F$ in N, $s$ in m, $W$ in J; $\\theta$ is angle between force and displacement",
+        "trapOrCondition": "For a perpendicular force, $\\cos 90^{\\circ} = 0$ and no work is done."
+      },
+      {
+        "name": "Kinetic Energy",
+        "formula": "$KE = \\frac{1}{2}mv^{2}$",
+        "variablesAndUnits": "$m$ in kg, $v$ in m/s, KE in J",
+        "trapOrCondition": "Speed is squared, so speed changes matter far more than mass changes."
+      },
+      {
+        "name": "Gravitational Potential Energy",
+        "formula": "$PE = mgh$",
+        "variablesAndUnits": "$m$ in kg, $g$ near 10 m/s$^{2}$, $h$ in m, PE in J",
+        "trapOrCondition": "Height is measured from the chosen reference level."
+      },
+      {
+        "name": "Power",
+        "formula": "$P = \\frac{W}{t} = Fv$",
+        "variablesAndUnits": "W in J, t in s, P in watt (W); Fv valid for steady motion along the force",
+        "trapOrCondition": "Do not confuse power (W) with work (J)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Kinetic Energy of a Moving Trolley",
+        "problem": "A trolley of mass 20 kg moves at 5 m/s. Calculate its kinetic energy.",
+        "solutionSteps": [
+          "Use $KE = \\frac{1}{2}mv^{2}$",
+          "$KE = \\frac{1}{2} \\times 20 \\times 5^{2} = 10 \\times 25 = 250$ J",
+          "Energy unit is the joule"
+        ],
+        "finalAnswer": "The trolley has $250$ J of kinetic energy."
+      },
+      {
+        "title": "Numerical: Power of a Lift",
+        "problem": "A lift of mass 400 kg rises 12 m in 10 s. Taking g = 10 m/s$^{2}$, find the useful power needed to lift its load against gravity.",
+        "solutionSteps": [
+          "Weight lifted = $mg = 400 \\times 10 = 4000$ N",
+          "Work against gravity = $4000 \\times 12 = 48000$ J",
+          "Power = $48000 / 10 = 4800$ W"
+        ],
+        "finalAnswer": "Useful power is about $4.8$ kW, ignoring friction and motor losses."
+      }
+    ],
+    "rapidRevision": [
+      "Work = force x displacement along the force, unit joule",
+      "KE = mv$^{2}$/2; PE = mgh; mechanical energy conserved without friction",
+      "Power = work/time = Fv for steady motion, unit watt",
+      "No work against gravity for horizontal motion at constant height",
+      "Doubling speed makes KE four times larger",
+      "Pendulum: PE highest at extremes, KE highest at centre",
+      "1 unit of electrical energy = 1 kWh = 3.6 x 10$^{6}$ J"
+    ],
+    "mnemonics": [
+      "WEP sequence: Work needs Effort along Path; Power is Work Per second",
+      "K squared -2-S: Kinetic energy punishes speed Squared twice as fast"
+    ],
+    "ncertHighlights": [
+      "Trap: holding a load still feels tiring but does zero mechanical work on the load",
+      "Trap: watt is power, joule is energy - examiners swap them deliberately",
+      "Trap: work against gravity depends on height gained, not path length",
+      "Tip: state g = 10 m/s$^{2}$ when the question expects school values"
+    ],
+    "faqs": [
+      {
+        "question": "Why does a fast light bullet do more damage than a slow heavy one of same mass?",
+        "answer": "Kinetic energy depends on speed squared, so a much faster object carries far more kinetic energy for the same mass."
+      },
+      {
+        "question": "What is the difference between energy and power?",
+        "answer": "Energy is work done or capacity to do work, measured in joules; power is the rate at which that work is done, measured in watts."
+      },
+      {
+        "question": "Does a pendulum bob lose energy forever?",
+        "answer": "With friction and air resistance, some mechanical energy becomes heat each swing, so amplitude gradually falls unless energy is supplied."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-3-machines-levers-pulleys-and-efficiency",
+    "slug": "machines-levers-pulleys-and-efficiency",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 3,
+    "title": "Machines: Levers, Pulleys and Efficiency",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Class I, II and III levers, pulley systems, and the trio MA, VR and efficiency that ICSE asks about more than any other machine idea.",
+    "readTime": "10 min",
+    "keyTakeaway": "A machine trades force for distance. Mechanical advantage compares load with effort, velocity ratio compares distances moved, and efficiency compares the two or, equivalently, useful work out with work in. Friction always makes a real machine's efficiency less than 100 percent.",
+    "sections": [
+      {
+        "heading": "What Machines Do: Load, Effort and Advantage",
+        "paragraphs": [
+          "A simple machine multiplies force, changes its direction, or both, but it cannot multiply energy. What is gained in force is paid for in distance moved by the effort. The load is the resistance to be overcome and the effort is the applied force. Mechanical advantage (MA) is the ratio of load to effort, so a machine that lifts 400 N with 100 N of effort has MA 4.",
+          "Velocity ratio (VR) is the ratio of the distance moved by the effort to the distance moved by the load in the same time. For an ideal frictionless machine MA equals VR; in practice MA is smaller because part of the effort fights friction, giving efficiency below 100 percent. These three quantities and their links are derived and tested repeatedly at ICSE."
+        ],
+        "bullets": [
+          "MA = load / effort, useful for force multiplication",
+          "VR = distance moved by effort / distance moved by load",
+          "Ideal machine: MA = VR and efficiency = 100 percent",
+          "Real machine: efficiency < 100 percent because of friction and machine weight"
+        ],
+        "callout": "Exam trap: MA = load/effort and efficiency = MA/VR. Swapping MA and VR is the commonest machine error."
+      },
+      {
+        "heading": "Classes of Levers",
+        "paragraphs": [
+          "A lever is a rigid bar turning about a fulcrum. In a class I lever the fulcrum lies between load and effort, as in a seesaw or crowbar used to lift a stone. In a class II lever the load lies between fulcrum and effort, as in a wheelbarrow, nutcracker or bottle opener at the cap; MA is always greater than 1 in an ideal class II lever. In a class III lever the effort lies between fulcrum and load, as in fishing rods, tweezers and the human forearm; MA is less than 1 but distance and speed are multiplied.",
+          "For a lever, VR equals the ratio of effort arm to load arm. Drawing the three classes with fulcrum, load and effort positions correctly is itself a marked skill in ICSE diagrams."
+        ],
+        "bullets": [
+          "Class I: fulcrum between load and effort - seesaw, scissors",
+          "Class II: load between fulcrum and effort - wheelbarrow, MA > 1",
+          "Class III: effort between fulcrum and load - tweezers, forearm, MA < 1",
+          "Lever VR = effort arm / load arm"
+        ],
+        "table": {
+          "caption": "Lever classes at a glance",
+          "headers": [
+            "Class",
+            "Middle point",
+            "Examples",
+            "MA tendency"
+          ],
+          "rows": [
+            [
+              "Class I",
+              "Fulcrum",
+              "Seesaw, crowbar, scissors",
+              "Depends on arm lengths"
+            ],
+            [
+              "Class II",
+              "Load",
+              "Wheelbarrow, nutcracker",
+              "Greater than 1"
+            ],
+            [
+              "Class III",
+              "Effort",
+              "Tweezers, fishing rod, forearm",
+              "Less than 1"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Pulley Systems and Velocity Ratio",
+        "paragraphs": [
+          "A single fixed pulley changes only the direction of effort and has VR 1. A single movable pulley moves with the load, supports it with two rope segments, and has VR 2. Block-and-tackle systems combine fixed and movable blocks: the VR equals the number of rope strands supporting the movable block.",
+          "Direction matters in diagrams. In ICSE questions the effort is usually applied downward for convenience even when the system could be pulled in other directions, and the number of supporting strands must be counted from the diagram, including the strand where the effort is applied when it pulls up on the movable block."
+        ],
+        "bullets": [
+          "Fixed pulley: VR = 1, changes direction only",
+          "Movable pulley: VR = 2",
+          "Block and tackle: VR = number of supporting rope strands",
+          "Count strands at the movable block in pulley questions"
+        ]
+      },
+      {
+        "heading": "Efficiency and Work In, Work Out",
+        "paragraphs": [
+          "Efficiency compares useful work output with work input, often written as a percentage. It can equally be found as MA divided by VR. A machine with efficiency 80 percent converts four-fifths of the input work into useful lifting and the rest into heat against friction and in moving the machine's own parts.",
+          "Work out equals load times distance lifted; work in equals effort times distance moved by effort. Checking a numerical by energy is a good habit: if work out exceeds work in, an arithmetic or ratio error has been made, because no real machine creates energy."
+        ],
+        "bullets": [
+          "Efficiency = MA/VR x 100 percent",
+          "Work in = effort x distance moved by effort",
+          "Work out = load x distance moved by load",
+          "Efficiency can never reach 100 percent in a real machine"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Mechanical Advantage",
+        "formula": "$MA = \\frac{Load}{Effort} = \\frac{L}{E}$",
+        "variablesAndUnits": "Both forces in N, MA has no unit",
+        "trapOrCondition": "MA greater than 1 means force multiplication."
+      },
+      {
+        "name": "Velocity Ratio",
+        "formula": "$VR = \\frac{d_{E}}{d_{L}}$",
+        "variablesAndUnits": "Distances in m, VR has no unit",
+        "trapOrCondition": "For a lever VR = effort arm / load arm; for pulleys VR = supporting strands."
+      },
+      {
+        "name": "Efficiency",
+        "formula": "$\\eta = \\frac{MA}{VR} \\times 100\\% = \\frac{Work\\ Out}{Work\\ In} \\times 100\\%$",
+        "variablesAndUnits": "Efficiency as percent; ideal machine gives 100 percent",
+        "trapOrCondition": "Real efficiency is always less than 100 percent."
+      },
+      {
+        "name": "Work In and Out",
+        "formula": "$W_{in} = E \\times d_{E},\\quad W_{out} = L \\times d_{L}$",
+        "variablesAndUnits": "Forces in N, distances in m, work in J",
+        "trapOrCondition": "Useful work output may be less than load work if part lifts the machine itself."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Pulley System Efficiency",
+        "problem": "A block and tackle with VR = 5 lifts a load of 500 N with an effort of 125 N. Find its MA and efficiency.",
+        "solutionSteps": [
+          "MA = load / effort = 500 / 125 = 4",
+          "Efficiency = MA/VR x 100 percent = 4/5 x 100",
+          "Efficiency = 80 percent, the missing 20 percent being lost to friction"
+        ],
+        "finalAnswer": "MA is $4$ and efficiency is $80\\%$."
+      },
+      {
+        "title": "Numerical: Lever Arms",
+        "problem": "In a class II lever the effort arm is 0.80 m and the load arm is 0.20 m. A load of 600 N is lifted. Find VR, ideal effort and MA.",
+        "solutionSteps": [
+          "VR = effort arm / load arm = 0.80 / 0.20 = 4",
+          "Ideal MA = VR = 4, so ideal effort = 600 / 4 = 150 N",
+          "Any actual effort above 150 N reduces efficiency below 100 percent"
+        ],
+        "finalAnswer": "VR is $4$, MA is $4$, and ideal effort is $150$ N."
+      }
+    ],
+    "rapidRevision": [
+      "MA = load/effort; VR = effort distance/load distance",
+      "Efficiency = MA/VR x 100 percent, always below 100 percent for real machines",
+      "Class I: fulcrum middle; Class II: load middle; Class III: effort middle",
+      "Class II lever always has ideal MA > 1; class III always has MA < 1",
+      "Fixed pulley VR = 1; movable pulley VR = 2; block and tackle VR = strands",
+      "Work in = effort x its distance; work out = load x its distance",
+      "Machines trade force for distance; they never create energy"
+    ],
+    "mnemonics": [
+      "Load-Effort LEads MA: MA = Load divided by Effort, remember L over E",
+      "FLE-123: Fulcrum middle I, Load middle II, Effort middle III"
+    ],
+    "ncertHighlights": [
+      "Trap: efficiency = MA/VR, not VR/MA",
+      "Trap: class III levers sacrifice force for distance and speed - MA below 1 is not a mistake",
+      "Trap: count pulley strands supporting the moving block, not total rope length in the diagram",
+      "Tip: if work out exceeds work in, check the arithmetic - it cannot happen"
+    ],
+    "faqs": [
+      {
+        "question": "Can a machine's efficiency ever be 100 percent?",
+        "answer": "Only an ideal frictionless machine would reach 100 percent. Real machines lose work to friction and to moving their own parts, so efficiency in practice is always less."
+      },
+      {
+        "question": "Why is a wheelbarrow easier when the load is close to the wheel?",
+        "answer": "The wheel is the fulcrum and the load sits on a short load arm, giving a large effort arm to load arm ratio and hence high mechanical advantage."
+      },
+      {
+        "question": "What is the VR of a gun tackle with three supporting strands?",
+        "answer": "Three, because the effort must move three metres of rope for the load to rise one metre as each supporting strand shortens equally."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-4-pressure-in-fluids-and-upthrust",
+    "slug": "pressure-in-fluids-and-upthrust",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 4,
+    "title": "Pressure in Fluids and Upthrust",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Pressure on solids and in liquids, atmospheric pressure, Pascal transmission, and Archimedes upthrust - Class IX foundations that ICSE Class X carries into numericals.",
+    "readTime": "9 min",
+    "keyTakeaway": "Pressure is thrust per unit area. In a liquid at rest it grows with depth, acts in all directions, and is transmitted undiminished (Pascal). A body immersed in fluid feels an upthrust equal to the weight of fluid it displaces, which decides floating and sinking.",
+    "sections": [
+      {
+        "heading": "Pressure Due to a Solid on a Surface",
+        "paragraphs": [
+          "Pressure is force per unit area acting normal to a surface. Spreading the same force over a larger area reduces pressure, which is why drawing pins have sharp points, tank tracks are wide, and school bags have broad straps. The unit pascal (Pa) is one newton per square metre, a fairly small unit in everyday engineering where kilopascals are common.",
+          "For a solid resting on a horizontal surface, thrust equals its weight, so pressure can be calculated directly from weight and contact area. On an incline or a vertical surface, only the component of force normal to the surface counts as thrust."
+        ],
+        "bullets": [
+          "Pressure = thrust / area, unit pascal (N/m$^{2}$)",
+          "Sharper contact area means higher pressure for the same force",
+          "Thrust is the force normal to the surface",
+          "1 Pa is small; atmospheric pressure is about 1.01 x 10$^{5}$ Pa"
+        ],
+        "callout": "Exam trap: upthrust on a fully immersed incompressible body does not increase with depth, because the volume displaced stays the same even though pressure does."
+      },
+      {
+        "heading": "Pressure in a Liquid: Depth, Density and Direction",
+        "paragraphs": [
+          "Liquid pressure at a point depends on depth below the surface and on the density of the liquid, not on the shape or total volume of the container. At the same depth pressure is the same in all directions, and pressure at equal depths in a connected liquid balances, which is the principle behind manometers and communicating vessels.",
+          "Liquids are nearly incompressible, so container shape changes do not alter the hydrostatic formula. Pressure due to a liquid column of height h is simply density times g times h, added to any pressure acting on the surface, usually atmospheric pressure."
+        ],
+        "bullets": [
+          "Liquid pressure grows linearly with depth",
+          "Pressure acts sideways as well as downwards - dams are thicker at the base for this reason",
+          "Equal depths in connected vessels have equal pressure",
+          "Container shape does not change pressure at a given depth"
+        ],
+        "table": {
+          "caption": "Solid pressure versus liquid pressure",
+          "headers": [
+            "Feature",
+            "Solid on surface",
+            "Liquid at depth"
+          ],
+          "rows": [
+            [
+              "Formula",
+              "P = F/A",
+              "P = rho g h plus surface pressure"
+            ],
+            [
+              "Depends on",
+              "Force and contact area",
+              "Depth and density"
+            ],
+            [
+              "Direction",
+              "Normal to surface only",
+              "All directions at a point"
+            ],
+            [
+              "Effect of shape",
+              "Contact area matters",
+              "Container shape irrelevant"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Atmospheric Pressure and Pascal's Law",
+        "paragraphs": [
+          "The atmosphere presses on everything with about 1.01 x 10$^{5}$ Pa at sea level, and this pressure falls as altitude increases because less air lies above. A mercury barometer measures it; a change of weather is accompanied by a fall or rise in its reading. Our bodies are not crushed by it because internal air pressure and fluids push out equally.",
+          "Pascal's law states that pressure applied to an enclosed fluid is transmitted equally to every part of the fluid. Hydraulic brakes, lifts and presses exploit this: a small force on a small piston creates a large force on a larger piston because pressure, not force, is what is transmitted unchanged."
+        ],
+        "bullets": [
+          "Sea-level atmospheric pressure is about 1.01 x 10$^{5}$ Pa",
+          "Pressure falls with altitude; water boils below 100 degrees C at hills",
+          "Pascal: enclosed fluid transmits pressure equally in all directions",
+          "Hydraulic machines multiply force through unequal piston areas"
+        ]
+      },
+      {
+        "heading": "Upthrust, Archimedes Principle and Floating",
+        "paragraphs": [
+          "When a body is partly or wholly immersed, the fluid pressure is greater on its lower faces than on its upper faces, giving a net upward force called upthrust. Archimedes principle states this upthrust equals the weight of fluid displaced. A floating body displaces its own weight of fluid, so a ship floats by displacing a mass of water equal to ship plus cargo.",
+          "Whether a body floats depends on average density compared with the fluid. Less dense than the fluid: it rises until enough fluid is displaced. Denser: it sinks. Submarines adjust ballast tanks to change their average density for diving and surfacing."
+        ],
+        "bullets": [
+          "Upthrust = weight of fluid displaced by the immersed part",
+          "Floating body: upthrust = its own weight",
+          "Average density below fluid density means floating",
+          "A steel ship floats because its hollow shape displaces enough water"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Pressure on a Surface",
+        "formula": "$P = \\frac{F}{A}$",
+        "variablesAndUnits": "$F$ thrust in N, $A$ in m$^{2}$, $P$ in pascal (Pa)",
+        "trapOrCondition": "Convert cm$^{2}$ to m$^{2}$ before substituting."
+      },
+      {
+        "name": "Hydrostatic Pressure",
+        "formula": "$P = \\rho g h$",
+        "variablesAndUnits": "$\\rho$ in kg/m$^{3}$, $g$ near 10 m/s$^{2}$, $h$ depth in m, $P$ in Pa (gauge)",
+        "trapOrCondition": "Add atmospheric pressure only if absolute pressure is asked."
+      },
+      {
+        "name": "Upthrust (Archimedes)",
+        "formula": "$U = V_{displaced} \\rho_{fluid} g$",
+        "variablesAndUnits": "Displaced volume in m$^{3}$, density in kg/m$^{3}$, $U$ in N",
+        "trapOrCondition": "Use immersed volume for a floating body, not total volume."
+      },
+      {
+        "name": "Hydraulic Force Multiplication",
+        "formula": "$\\frac{F_{2}}{F_{1}} = \\frac{A_{2}}{A_{1}}$",
+        "variablesAndUnits": "Pressures $F/A$ equal on both pistons",
+        "trapOrCondition": "Force multiplies, distance divides - energy is still conserved."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Pressure Under a Box",
+        "problem": "A box of weight 600 N rests on a table over a contact area of 0.03 m$^{2}$. Find the pressure on the table. What happens if the area doubles?",
+        "solutionSteps": [
+          "Pressure = force / area = 600 / 0.03",
+          "$P = 20000$ Pa",
+          "Doubling area halves pressure to 10000 Pa"
+        ],
+        "finalAnswer": "Pressure is $2.0 \\times 10^{4}$ Pa, halved if the contact area doubles."
+      },
+      {
+        "title": "Numerical: Pressure at Depth and Upthrust",
+        "problem": "Find the gauge pressure 2.0 m below the surface of water (density 1000 kg/m$^{3}$, g = 10 m/s$^{2}$). A block immersed there displaces 0.002 m$^{3}$ of water. Find the upthrust.",
+        "solutionSteps": [
+          "Gauge pressure = rho g h = 1000 x 10 x 2.0 = 20000 Pa",
+          "Mass of displaced water = 1000 x 0.002 = 2 kg",
+          "Upthrust = weight displaced = 2 x 10 = 20 N"
+        ],
+        "finalAnswer": "Gauge pressure is $20000$ Pa and upthrust is $20$ N."
+      }
+    ],
+    "rapidRevision": [
+      "Pressure = thrust/area, unit pascal; liquid pressure = rho g h",
+      "Liquid pressure depends on depth and density, not container shape",
+      "Atmospheric pressure about 1.01 x 10$^{5}$ Pa at sea level, falls with altitude",
+      "Pascal law: enclosed fluid transmits pressure equally - basis of hydraulics",
+      "Upthrust = weight of fluid displaced (Archimedes principle)",
+      "Floating: upthrust equals weight of body",
+      "Fully immersed upthrust is independent of depth"
+    ],
+    "mnemonics": [
+      "Deeper Denser Decides: liquid pressure rises with Depth and Density, rho g h",
+      "Float Means Equal Weights: floating upthrust equals displaced fluid weight equals body weight"
+    ],
+    "ncertHighlights": [
+      "Trap: liquid pressure at a depth does not depend on how wide the vessel is",
+      "Trap: for floating bodies use immersed volume only in the upthrust formula",
+      "Trap: convert area from cm$^{2}$ to m$^{2}$ - this single slip loses many marks",
+      "Tip: dams are thicker at the bottom because liquid pressure is greatest at depth"
+    ],
+    "faqs": [
+      {
+        "question": "Why are dam walls thicker at the bottom than at the top?",
+        "answer": "Water pressure increases with depth, so the greatest sideways force acts near the base and the wall must be strongest there."
+      },
+      {
+        "question": "Why does a steel ship float when a solid steel block sinks?",
+        "answer": "The ship's hollow hull gives it a low average density and a large displaced volume; it sinks only until displaced water weighs as much as ship plus cargo."
+      },
+      {
+        "question": "Does pressure increase if water is poured into a narrow tube?",
+        "answer": "Only the depth of liquid matters. Height of column, not tube width or total volume, sets the pressure at the bottom."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-5-heat-temperature-and-calorimetry",
+    "slug": "heat-temperature-and-calorimetry",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 5,
+    "title": "Heat, Temperature and Calorimetry",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Heat capacity, specific heat capacity, the method of mixtures and latent heat of fusion - a whole ICSE unit with its own numerical style and exclusions.",
+    "readTime": "10 min",
+    "keyTakeaway": "Temperature measures hotness; heat is energy transferred because of temperature difference. Raising temperature needs Q = mc delta T, changing state at constant temperature needs Q = mL. In mixtures, heat lost by the hot body equals heat gained by the cold body when losses are neglected.",
+    "sections": [
+      {
+        "heading": "Temperature, Heat and Thermal Equilibrium",
+        "paragraphs": [
+          "Temperature is a measure of the average kinetic energy of particles; heat is energy in transit between bodies at different temperatures. Two bodies in thermal contact exchange heat until they reach a common temperature. A thermometer reads its own temperature after coming into equilibrium with the body it touches.",
+          "Heat capacity of a body is the heat needed to raise its temperature by one kelvin (or one degree Celsius). Specific heat capacity is that quantity per unit mass and is a property of the substance. Water's high specific heat capacity explains sea breezes, hot-water bottles and why coastal climates change temperature slowly."
+        ],
+        "bullets": [
+          "Temperature in kelvin: add 273 to Celsius reading",
+          "Heat capacity depends on mass of the sample; specific heat does not",
+          "Water c is about 4200 J/kg K, unusually high for a common liquid",
+          "Heat flows spontaneously from hotter to colder body"
+        ],
+        "callout": "Exam trap: supplied heat during melting does not raise temperature; it breaks bonds at constant temperature, shown by a flat plateau on heating curves."
+      },
+      {
+        "heading": "Method of Mixtures",
+        "paragraphs": [
+          "When a hot solid is dropped into cold water in a calorimeter, heat lost by the solid equals heat gained by the water and calorimeter, neglecting losses to the room. This method of mixtures measures specific heat capacities of solids and is a standard ICSE experiment-cum-numerical pattern. Stirring and reading the final steady temperature are essential steps.",
+          "In mixture numericals, write heat lost = heat gained first, then substitute Q = mc delta T for each body with its own specific heat. Temperatures used are differences, so Celsius and kelvin differences are numerically the same."
+        ],
+        "bullets": [
+          "Heat lost by hot body = heat gained by cold body and calorimeter",
+          "Each term uses its own mass and specific heat capacity",
+          "Temperature differences are the same in degrees Celsius and kelvin",
+          "Neglect calorimeter heat capacity only when the question says so"
+        ],
+        "table": {
+          "caption": "Key thermal quantities compared",
+          "headers": [
+            "Quantity",
+            "Definition",
+            "Unit"
+          ],
+          "rows": [
+            [
+              "Temperature",
+              "Measure of hotness, average particle KE",
+              "degree Celsius or kelvin"
+            ],
+            [
+              "Heat capacity C",
+              "Heat for 1 K rise of the whole body",
+              "J/K"
+            ],
+            [
+              "Specific heat capacity c",
+              "Heat for 1 K rise of 1 kg",
+              "J/kg K"
+            ],
+            [
+              "Latent heat of fusion L",
+              "Heat to melt 1 kg at melting point",
+              "J/kg"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Change of State and Latent Heat of Fusion",
+        "paragraphs": [
+          "At melting point, ice absorbs latent heat of fusion to become water at the same temperature; the energy loosens the ordered crystal structure rather than raising kinetic energy. The latent heat of fusion of ice is about 3.34 x 10$^{5}$ J/kg. This is why ice cools a drink effectively and why snow can lie on ground at 0 degrees Celsius while still absorbing heat.",
+          "ICSE scope here is deliberately limited: latent heat of fusion numericals are in, while latent heat of vaporisation numericals are excluded. Boiling is still described qualitatively - vaporisation at fixed temperature with bubbles through the liquid - but examinees are not expected to calculate with latent heat of vaporisation."
+        ],
+        "bullets": [
+          "Melting and freezing occur at the same temperature for a pure substance",
+          "Mixtures melt over a temperature range; pure substances melt sharply",
+          "Latent heat of fusion of ice is about 3.34 x 10$^{5}$ J/kg",
+          "ICSE excludes latent heat of vaporisation numericals - a named exclusion to note"
+        ]
+      },
+      {
+        "heading": "Heating and Cooling Curves",
+        "paragraphs": [
+          "A heating curve plots temperature against time (or heat supplied) for a substance heated steadily. Rising sections mean temperature increase and use Q = mc delta T; flat sections mean change of state at constant temperature and use Q = mL. The length of a flat plateau compared with a rising section can be used to compare latent heat with specific heat effects.",
+          "Cooling curves show the reverse: temperature falls, plateaus at freezing, then falls again as the solid cools. Impurities broaden melting ranges and shift melting points, which is why salt sprinkled on ice lowers the mixture temperature below 0 degrees Celsius in freezing experiments."
+        ],
+        "bullets": [
+          "Sloping part of curve: temperature changes, use mc delta T",
+          "Flat part of curve: state changes, use mL",
+          "Cooling curve plateaus mark the freezing point",
+          "Impurities depress melting point and broaden the melting range"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Heat for Temperature Change",
+        "formula": "$Q = mc\\Delta\\theta$",
+        "variablesAndUnits": "$m$ in kg, $c$ in J/kg K, $\\Delta\\theta$ in K, $Q$ in J",
+        "trapOrCondition": "Use mass in kg when c is per kg."
+      },
+      {
+        "name": "Heat Capacity",
+        "formula": "$C = mc$",
+        "variablesAndUnits": "$C$ in J/K for the whole body",
+        "trapOrCondition": "Heat capacity grows with sample mass; specific heat does not."
+      },
+      {
+        "name": "Method of Mixtures",
+        "formula": "$m_{1}c_{1}(\\theta_{1}-\\theta) = m_{2}c_{2}(\\theta-\\theta_{2})$",
+        "variablesAndUnits": "Subscript 1 hot body, 2 cold body, final temperature common",
+        "trapOrCondition": "Include the calorimeter term, $C_{cal}\\Delta\\theta$, when given."
+      },
+      {
+        "name": "Latent Heat of Fusion",
+        "formula": "$Q = mL_{f}$",
+        "variablesAndUnits": "$m$ in kg, $L_{f}$ in J/kg, $Q$ in J at constant temperature",
+        "trapOrCondition": "No temperature change term applies during melting itself."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Heating Water",
+        "problem": "How much heat is needed to raise 0.50 kg of water from 20 degrees Celsius to 60 degrees Celsius? Take c = 4200 J/kg K.",
+        "solutionSteps": [
+          "Temperature rise = 60 - 20 = 40 K",
+          "$Q = mc\\Delta\\theta = 0.50 \\times 4200 \\times 40$",
+          "$Q = 84000$ J = 84 kJ"
+        ],
+        "finalAnswer": "About $84$ kJ of heat is required."
+      },
+      {
+        "title": "Numerical: Melting Ice",
+        "problem": "Calculate the heat needed to melt 0.20 kg of ice at 0 degrees Celsius completely. Take latent heat of fusion of ice as 3.34 x 10$^{5}$ J/kg.",
+        "solutionSteps": [
+          "Melting occurs at constant temperature, so use $Q = mL_{f}$",
+          "$Q = 0.20 \\times 3.34 \\times 10^{5}$",
+          "$Q = 66800$ J, about 66.8 kJ"
+        ],
+        "finalAnswer": "About $66.8$ kJ melts the ice, with temperature staying at 0 degrees Celsius throughout melting."
+      }
+    ],
+    "rapidRevision": [
+      "Q = mc delta theta for temperature change; Q = mL for change of state",
+      "Heat capacity is for the whole body; specific heat capacity is per kg",
+      "Method of mixtures: heat lost = heat gained",
+      "Melting plateaus on heating curves use mL, slopes use mc delta theta",
+      "Latent heat of fusion of ice about 3.34 x 10$^{5}$ J/kg",
+      "ICSE excludes latent heat of vaporisation numericals",
+      "Water has high specific heat capacity, about 4200 J/kg K"
+    ],
+    "mnemonics": [
+      "Slope Sheds temperature, Flat Forms new state - read heating curves by shape",
+      "Mix Means Balance Books: heat lost in the mixture ledger equals heat gained"
+    ],
+    "ncertHighlights": [
+      "Trap: temperature stays constant while ice melts despite continuous heating",
+      "Trap: specific heat is a property of the substance; heat capacity depends on mass taken",
+      "Trap: ICSE does not set latent heat of vaporisation numericals - do not waste revision time deriving them",
+      "Tip: convert grams to kilograms when c is quoted per kg"
+    ],
+    "faqs": [
+      {
+        "question": "Why does steam at 100 degrees Celsius cause worse burns than boiling water?",
+        "answer": "Steam carries additional latent heat of vaporisation which it releases on condensing on skin, on top of the heat of cooling water from 100 degrees."
+      },
+      {
+        "question": "Why is water used as a coolant in car radiators?",
+        "answer": "Its high specific heat capacity means a given mass of circulating water absorbs a large amount of heat for a small temperature rise."
+      },
+      {
+        "question": "What does a flat section on a heating curve represent?",
+        "answer": "A change of state at constant temperature, where supplied heat is used as latent heat rather than to raise temperature."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-6-refraction-of-light-and-lenses",
+    "slug": "refraction-of-light-and-lenses",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 6,
+    "title": "Refraction of Light and Lenses",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Laws of refraction, refractive index, real and apparent depth, lateral shift, and lens image formation with power - the core ray-optics block of ICSE.",
+    "readTime": "11 min",
+    "keyTakeaway": "Light bends at a boundary because its speed changes. Refractive index compares speeds and angles, explains apparent depth, and governs lens behaviour. ICSE emphasises ray diagrams and direct use of the lens formula with care about sign conventions and units for power.",
+    "sections": [
+      {
+        "heading": "Laws of Refraction and Refractive Index",
+        "paragraphs": [
+          "When light passes obliquely from one transparent medium to another, it deviates from its path: refraction. The incident ray, refracted ray and normal at the point of incidence all lie in the same plane, and the ratio of sine of angle of incidence to sine of angle of refraction is constant for the pair of media, the second law of refraction. Going from rarer to denser medium bends the ray towards the normal; going from denser to rarer bends it away.",
+          "Refractive index of the denser medium relative to the rarer is the ratio of speeds, equivalently sin i / sin r for the rarer-to-denser direction. Glass has index about 1.5 relative to air, water about 1.33. A ray striking the normal head-on passes undeviated at any speed change."
+        ],
+        "bullets": [
+          "Rarer to denser: bends towards normal, slows down",
+          "Denser to rarer: bends away from normal, speeds up",
+          "Normal incidence: no deviation however large the speed change",
+          "Refractive index is greater than 1 for a medium measured against vacuum"
+        ],
+        "callout": "Exam trap: angles are always measured from the normal, not from the surface - most refraction errors start with the wrong reference line."
+      },
+      {
+        "heading": "Real Depth, Apparent Depth and Lateral Displacement",
+        "paragraphs": [
+          "A coin in a bucket of water looks raised because rays from it bend away from the normal on leaving water and the eye traces them back to a shallower virtual position. Apparent depth equals real depth divided by refractive index for near-normal viewing. The same effect makes a pool look shallower than it is and a pencil in water look bent.",
+          "Through a parallel-sided glass slab, a ray emerges parallel to its original direction but shifted sideways: lateral displacement. The shift grows with slab thickness and with angle of incidence, and it is the basis of simple slab experiments in ICSE practical work."
+        ],
+        "bullets": [
+          "Apparent depth = real depth / refractive index",
+          "Objects in denser medium look raised to observers in rarer medium",
+          "Glass slab: emergent ray parallel to incident ray, laterally shifted",
+          "Lateral shift increases with thickness and angle of incidence"
+        ],
+        "table": {
+          "caption": "Image formation by a convex lens (object beyond focal length)",
+          "headers": [
+            "Object position",
+            "Image position",
+            "Nature and size"
+          ],
+          "rows": [
+            [
+              "Beyond 2F",
+              "Between F and 2F on far side",
+              "Real, inverted, diminished"
+            ],
+            [
+              "At 2F",
+              "At 2F on far side",
+              "Real, inverted, same size"
+            ],
+            [
+              "Between F and 2F",
+              "Beyond 2F on far side",
+              "Real, inverted, magnified"
+            ],
+            [
+              "At F",
+              "At infinity",
+              "No finite image"
+            ],
+            [
+              "Within F",
+              "Same side as object, virtual",
+              "Erect, magnified - magnifying glass use"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Lenses: Converging, Diverging and Ray Diagrams",
+        "paragraphs": [
+          "A convex (converging) lens is thicker at the centre and brings parallel rays to a focus; a concave (diverging) lens is thinner at the centre and spreads parallel rays so they appear to come from a virtual focus. Three standard rays fix image position: parallel then through far focus, through near focus then parallel, and straight through the optical centre (undeviated for a thin lens).",
+          "ICSE expects ray diagrams for the main object positions with a converging lens and the general behaviour of a diverging lens, which always gives a diminished erect virtual image for a real object. Lens formula use is direct at this level, without derivation, but the sign convention must be declared and applied consistently."
+        ],
+        "bullets": [
+          "Convex lens converges parallel rays to focus F",
+          "Concave lens diverges parallel rays from virtual focus",
+          "Central ray through optical centre continues nearly straight",
+          "Diverging lens: real object always gives virtual diminished erect image"
+        ]
+      },
+      {
+        "heading": "Lens Formula, Power and the Magnifying Glass",
+        "paragraphs": [
+          "With the Cartesian convention (distances measured from the optical centre, positive in the direction of incident light), the lens formula relates object distance u, image distance v and focal length f. Magnification is v/u with sign: negative means inverted real image. Changing the sign convention changes intermediate signs, so state the convention in the answer.",
+          "Power of a lens in dioptres is the reciprocal of focal length in metres, positive for converging and negative for diverging lenses. A magnifying glass is a convex lens used with the object inside its focal length (or near F) so the eye sees a large erect virtual image. Spectacle prescriptions use the same dioptre idea."
+        ],
+        "bullets": [
+          "Power = 1 / f(metres), unit dioptre (D)",
+          "Shorter focal length means greater converging power",
+          "Magnifier: convex lens, object within F, erect magnified virtual image",
+          "Always convert focal length to metres before finding power"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Refractive Index",
+        "formula": "$\\mu = \\frac{\\sin i}{\\sin r} = \\frac{v_{rarer}}{v_{denser}}$",
+        "variablesAndUnits": "Angles from the normal; $\\mu$ has no unit",
+        "trapOrCondition": "Quote both media when defining an index, $\\mu_{glass/air}$ style."
+      },
+      {
+        "name": "Apparent Depth",
+        "formula": "$Apparent\\ Depth = \\frac{Real\\ Depth}{\\mu}$",
+        "variablesAndUnits": "Depths in m, $\\mu$ relative to air",
+        "trapOrCondition": "Applies for near-normal viewing; oblique viewing differs."
+      },
+      {
+        "name": "Lens Formula (Cartesian)",
+        "formula": "$\\frac{1}{f} = \\frac{1}{v} - \\frac{1}{u}$",
+        "variablesAndUnits": "All distances in cm or m consistently; signs per Cartesian convention",
+        "trapOrCondition": "For a real object on the left, u is negative in Cartesian signs."
+      },
+      {
+        "name": "Power of a Lens",
+        "formula": "$P = \\frac{1}{f}\\ \\text{(f in metres)}$",
+        "variablesAndUnits": "Power in dioptres (D); convex positive, concave negative",
+        "trapOrCondition": "A focal length in cm must be converted to metres first."
+      },
+      {
+        "name": "Magnification",
+        "formula": "$m = \\frac{v}{u} = \\frac{h_{i}}{h_{o}}$",
+        "variablesAndUnits": "Negative for inverted real image in Cartesian convention",
+        "trapOrCondition": "State sign convention; magnitude tells size change."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Apparent Depth of a Pool",
+        "problem": "A swimming pool is 2.4 m deep. Refractive index of water relative to air is 1.33. Find the apparent depth for a viewer looking almost vertically down.",
+        "solutionSteps": [
+          "Apparent depth = real depth / refractive index",
+          "$= 2.4 / 1.33$ metres",
+          "$\\approx 1.8$ m"
+        ],
+        "finalAnswer": "Apparent depth is about $1.8$ m, so the pool looks shallower than it really is."
+      },
+      {
+        "title": "Numerical: Power of a Lens",
+        "problem": "A convex lens has focal length 25 cm. Calculate its power in dioptres and state its sign.",
+        "solutionSteps": [
+          "Convert focal length: 25 cm = 0.25 m",
+          "Power = 1 / 0.25 = +4 D",
+          "Positive sign shows a converging lens"
+        ],
+        "finalAnswer": "Power is $+4$ dioptres."
+      }
+    ],
+    "rapidRevision": [
+      "Angles in refraction are measured from the normal",
+      "Rarer to denser bends towards normal; denser to rarer bends away",
+      "Apparent depth = real depth / refractive index",
+      "Glass slab gives lateral displacement, emergent ray parallel to incident ray",
+      "Lens formula 1/f = 1/v - 1/u (Cartesian); power P = 1/f(m)",
+      "Convex lens within F of object acts as magnifying glass: erect virtual image",
+      "Concave lens always gives diminished virtual erect image for real object"
+    ],
+    "mnemonics": [
+      "To Normal Towards Denser: ray bends to the normal entering a Denser medium",
+      "Power in Metres Please: convert f to metres before 1/f for dioptres"
+    ],
+    "ncertHighlights": [
+      "Trap: angles from the normal, never from the boundary surface",
+      "Trap: focal length in cm plugged into power formula gives a wrong dioptre value",
+      "Trap: at the focus of a convex lens the image forms at infinity, not at F",
+      "Tip: declare your sign convention before using the lens formula"
+    ],
+    "faqs": [
+      {
+        "question": "Why does a stick dipped in water appear bent at the surface?",
+        "answer": "Rays from the submerged part bend away from the normal on leaving water, so the eye traces them to a raised position and the stick looks displaced at the waterline."
+      },
+      {
+        "question": "Why does a magnifying glass need a short focal length lens?",
+        "answer": "The object must sit within the focal length for an erect virtual image, and a short focal length gives larger magnification for the same object distance."
+      },
+      {
+        "question": "Can a diverging lens ever form a real image?",
+        "answer": "With a real object it always gives a virtual image. A real image from a concave lens needs a virtual object, which does not arise in school lens problems."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-7-total-internal-reflection-prism-and-the-spectrum",
+    "slug": "total-internal-reflection-prism-and-the-spectrum",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 7,
+    "title": "Total Internal Reflection, Prism and the Spectrum",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Critical angle, TIR in prisms and optical fibres, dispersion into VIBGYOR, scattering of sunlight, and an outline of the electromagnetic spectrum.",
+    "readTime": "10 min",
+    "keyTakeaway": "When light travels from denser to rarer medium beyond the critical angle, no refraction occurs and the ray reflects wholly inside. Prisms use TIR and dispersion, the sky is blue by scattering, and the electromagnetic spectrum orders waves from radio to gamma by frequency.",
+    "sections": [
+      {
+        "heading": "Critical Angle and Conditions for Total Internal Reflection",
+        "paragraphs": [
+          "As the angle of incidence in a denser medium increases, the angle of refraction in the rarer medium increases faster until, at one special incidence angle, the refracted ray grazes the boundary at 90 degrees. That angle is the critical angle C for the dense medium. Beyond it there is no refracted ray at all: the light is totally internally reflected back into the denser medium.",
+          "TIR needs two conditions together: light travelling from denser to rarer medium, and angle of incidence greater than the critical angle. Reversing the direction (rarer to denser) can never produce TIR, however steep the incidence."
+        ],
+        "bullets": [
+          "$\\sin C = 1/\\mu$ for denser medium against air or vacuum",
+          "Conditions: denser to rarer travel AND incidence beyond C",
+          "At C the refracted ray travels along the boundary",
+          "Beyond C the boundary behaves like a perfect mirror"
+        ],
+        "callout": "Exam trap: TIR is impossible from air into glass, because light must first travel from the denser side - direction is part of the definition."
+      },
+      {
+        "heading": "Uses of Total Internal Reflection",
+        "paragraphs": [
+          "A glass prism used in binoculars and periscopes relies on TIR at its glass-air faces: incidence is arranged beyond the critical angle so reflection is essentially complete, brighter and sharper than silvered mirrors which absorb and tarnish. The classic ICSE diagram shows a ray entering one face, undergoing TIR at two internal faces and emerging deviated.",
+          "Optical fibres carry light around bends by repeated TIR at the core-cladding boundary, used in communications and endoscopy. The sparkling of a cut diamond is also TIR plus dispersion: its high refractive index (about 2.42) gives a small critical angle near 24 degrees, trapping light until it exits through chosen faces."
+        ],
+        "bullets": [
+          "Prisms in binoculars and periscopes use TIR instead of mirrors",
+          "Optical fibres guide light by repeated TIR",
+          "Diamond critical angle is small because refractive index is large",
+          "Sparkle comes from trapped light escaping through selected faces"
+        ],
+        "table": {
+          "caption": "Electromagnetic spectrum outline at ICSE level",
+          "headers": [
+            "Wave type",
+            "Increasing frequency",
+            "Common uses and notes"
+          ],
+          "rows": [
+            [
+              "Radio and microwave",
+              "Lowest frequencies",
+              "Broadcasting, communication; microwaves also cooking"
+            ],
+            [
+              "Infrared",
+              "Below visible red",
+              "Remote controls, night vision, felt as warmth"
+            ],
+            [
+              "Visible light",
+              "VIBGYOR band",
+              "Vision; only a narrow slice of the spectrum"
+            ],
+            [
+              "Ultraviolet",
+              "Above violet",
+              "Sterilising lamps; skin damage in excess"
+            ],
+            [
+              "X-rays and gamma rays",
+              "Highest frequencies",
+              "Medical imaging and treatment; gamma from nuclei"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Dispersion by a Prism and the Visible Spectrum",
+        "paragraphs": [
+          "White light is a mixture of colours with different refractive indices in glass: violet bends most, red least. A prism therefore separates white light into its constituent colours forming a spectrum, violet-deviated-most to red-deviated-least, remembered as VIBGYOR. Dispersion is the splitting of white light into colours by refraction through different angles for each wavelength.",
+          "Rainbows are natural dispersion: sunlight refracts into droplets, reflects inside them (often with TIR), and refracts out again spread into an arc. A second prism can recombine the spectrum back to white, showing colours are components of white light rather than colours added by the glass."
+        ],
+        "bullets": [
+          "Violet deviates most, red least through a prism",
+          "Spectrum order: VIBGYOR from violet to red",
+          "Rainbow: refraction, internal reflection, refraction in droplets",
+          "Recombining a spectrum restores white light"
+        ]
+      },
+      {
+        "heading": "Scattering and the Electromagnetic Spectrum Outline",
+        "paragraphs": [
+          "Sunlight is scattered by air molecules and fine particles, short blue wavelengths being scattered far more strongly than long red ones. This Rayleigh scattering makes the sky blue by day and the Sun reddish at sunset, when light travels through more air and most blue is scattered away before reaching the eye.",
+          "Beyond visible light lies the electromagnetic spectrum in order of increasing frequency: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma rays. ICSE expects the order, two properties or uses each for infrared and ultraviolet, and recognition that all travel at light speed in vacuum but carry very different energy per photon."
+        ],
+        "bullets": [
+          "Blue sky: short wavelengths scattered most by air",
+          "Red sunset: blue removed from direct sunlight over long air path",
+          "Spectrum order: radio, microwave, infrared, visible, ultraviolet, X, gamma",
+          "Higher frequency means higher energy and greater penetration"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Critical Angle",
+        "formula": "$\\sin C = \\frac{1}{\\mu}$",
+        "variablesAndUnits": "$\\mu$ is refractive index of denser medium relative to rarer",
+        "trapOrCondition": "Applies for denser-to-rarer boundary, usually against air."
+      },
+      {
+        "name": "Refraction to Critical Angle",
+        "formula": "$\\sin C = \\frac{v_{rarer}}{v_{denser}}$",
+        "variablesAndUnits": "Speeds in the two media",
+        "trapOrCondition": "Larger index difference gives smaller critical angle."
+      },
+      {
+        "name": "Speed-Frequency-Wavelength Link",
+        "formula": "$c = f\\lambda$",
+        "variablesAndUnits": "$c = 3 \\times 10^{8}$ m/s in vacuum for all EM waves",
+        "trapOrCondition": "Frequency set by source; wavelength changes with medium."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Critical Angle for Glass",
+        "problem": "Refractive index of glass relative to air is 1.50. Find the critical angle for a glass-air boundary.",
+        "solutionSteps": [
+          "Use $\\sin C = 1/\\mu = 1/1.50 = 0.667$",
+          "$C = \\sin^{-1}(0.667) \\approx 41.8$ degrees",
+          "Any incidence in glass beyond about 42 degrees undergoes TIR at a glass-air face"
+        ],
+        "finalAnswer": "Critical angle is about $41.8^{\\circ}$."
+      },
+      {
+        "title": "Reasoning Numerical: Will TIR Occur?",
+        "problem": "A ray inside glass (mu = 1.50) hits a glass-air face at 50 degrees, and another identical ray hits at 30 degrees. State what happens in each case.",
+        "solutionSteps": [
+          "Critical angle is about 41.8 degrees, so 50 degrees exceeds it: total internal reflection occurs, no refracted ray",
+          "At 30 degrees, refraction occurs: $\\sin r = 1.50 \\times \\sin 30^{\\circ} = 0.75$",
+          "Hence $r \\approx 48.6$ degrees from the normal in air"
+        ],
+        "finalAnswer": "The 50 degree ray undergoes TIR; the 30 degree ray refracts into air at about $48.6^{\\circ}$ to the normal."
+      }
+    ],
+    "rapidRevision": [
+      "sin C = 1/mu; TIR needs denser-to-rarer travel and incidence beyond C",
+      "At critical angle refracted ray grazes the boundary",
+      "Prism dispersion: violet deviates most, red least - VIBGYOR",
+      "Binocular prisms, periscopes and optical fibres use TIR",
+      "Blue sky and red sunset are Rayleigh scattering effects",
+      "EM order: radio, microwave, infrared, visible, ultraviolet, X-rays, gamma",
+      "All EM waves travel at 3 x 10$^{8}$ m/s in vacuum"
+    ],
+    "mnemonics": [
+      "Denser + Diagonally Steep = TIR: must exit denser medium beyond critical angle",
+      "Roy G. Biv order reversed for deviation: Violet Bends Best"
+    ],
+    "ncertHighlights": [
+      "Trap: no TIR is possible from rarer to denser medium at any angle",
+      "Trap: at exactly the critical angle the refracted ray runs along the surface",
+      "Trap: prism does not add colours - it separates wavelengths already in white light",
+      "Tip: diamond sparkle needs its small critical angle from a large refractive index"
+    ],
+    "faqs": [
+      {
+        "question": "Why are binocular prisms better than mirrors?",
+        "answer": "TIR at glass-air faces reflects essentially all light without the absorption and tarnishing losses of silvered mirrors, and prisms fold the optical path compactly."
+      },
+      {
+        "question": "Why is the sky blue but clouds white?",
+        "answer": "Air molecules scatter short blue wavelengths strongly, while cloud droplets are larger and scatter all visible wavelengths roughly equally, giving white."
+      },
+      {
+        "question": "What decides whether infrared or ultraviolet is more energetic?",
+        "answer": "Ultraviolet has higher frequency and shorter wavelength than infrared, so per photon it carries more energy, which is why UV can damage living tissue."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-8-sound-echo-and-resonance",
+    "slug": "sound-echo-and-resonance",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 8,
+    "title": "Sound, Echo and Resonance",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Echo and SONAR ranging, natural forced and damped vibrations and resonance, and the distinctions between loudness, pitch, quality, intensity and decibel.",
+    "readTime": "9 min",
+    "keyTakeaway": "Sound is a longitudinal wave needing a medium. Echo timing measures distance, resonance occurs when a forced vibration matches natural frequency, and loudness, pitch and quality must not be confused with intensity and its decibel scale.",
+    "sections": [
+      {
+        "heading": "Sound Waves and the Echo",
+        "paragraphs": [
+          "Sound travels as compressions and rarefactions, a longitudinal wave, and needs a material medium: it cannot cross vacuum. Speed rises with temperature in air (about 343 m/s at 20 degrees Celsius) and is much higher in liquids and solids. The ear distinguishes a separate echo only if the reflected sound arrives at least about 0.1 s after the original, the persistence time of hearing.",
+          "That delay sets a minimum reflecting distance near 17 m in air. Below it, direct and reflected sounds merge into a louder prolonged sound - reverberation - useful in halls but harmful to speech clarity, which is why auditoria use absorptive panels and curtains."
+        ],
+        "bullets": [
+          "Minimum echo distance in air is about 17 m (0.1 s at 340 m/s)",
+          "Echo = distinct repetition; reverberation = merged reflections",
+          "Sound speed increases with temperature",
+          "No medium, no sound: bells stop ringing heard in vacuum jars"
+        ],
+        "callout": "Exam trap: loudness is a sensation depending on amplitude and hearing, while intensity is the physical energy flux in W/m$^{2}$ - they are related but not identical."
+      },
+      {
+        "heading": "SONAR and Uses of Echo",
+        "paragraphs": [
+          "SONAR (Sound Navigation and Ranging) sends ultrasonic pulses from a ship, times their return after echoing from the seabed, a shoal of fish or a submarine, and computes distance from twice the distance travelled by sound. The factor of two is the commonest numerical slip in echo problems.",
+          "Echoes also serve medical ultrasound scanning, flaw detection in metal castings, and depth sounding in lakes. In each case distance = speed x time / 2, with the medium's speed used (about 1500 m/s in seawater)."
+        ],
+        "bullets": [
+          "SONAR distance = (speed x time) / 2",
+          "Ultrasound is used in medical scanning and flaw detection",
+          "Echo timing needs the speed in the actual medium",
+          "Do not forget to halve for the return journey"
+        ],
+        "table": {
+          "caption": "Loudness, pitch, quality, intensity and level compared",
+          "headers": [
+            "Quantity",
+            "Depends on",
+            "Measured by"
+          ],
+          "rows": [
+            [
+              "Loudness",
+              "Amplitude and ear sensitivity",
+              "Perceived loudness, sones informally"
+            ],
+            [
+              "Pitch",
+              "Frequency",
+              "Notes on a musical scale"
+            ],
+            [
+              "Quality (timbre)",
+              "Waveform and harmonics",
+              "Distinguishes instruments at same pitch"
+            ],
+            [
+              "Intensity",
+              "Energy per unit area per second",
+              "W/m$^{2}$"
+            ],
+            [
+              "Intensity level",
+              "Logarithm of intensity ratio",
+              "Decibel (dB)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Natural, Damped and Forced Vibrations: Resonance",
+        "paragraphs": [
+          "A body vibrating at its own natural frequency in the absence of driving force performs natural (free) vibrations. With friction present the amplitude dies away: damped vibrations, as in a pendulum in air or a tuning fork poorly mounted. If a periodic external force drives the body, it performs forced vibrations at the driving frequency, usually with small amplitude.",
+          "When the driving frequency equals the natural frequency, resonance occurs: amplitude becomes very large. Soldiers break step crossing bridges, singers crack glasses, and a swing is pumped at its natural frequency. Tuning-fork-and-resonance-tube experiments and musical instrument soundboxes are controlled uses of resonance."
+        ],
+        "bullets": [
+          "Natural frequency: body's own preferred vibration frequency",
+          "Damped: amplitude decays due to friction or resistance",
+          "Forced: vibration at the driving frequency",
+          "Resonance: driving frequency = natural frequency, amplitude maximum"
+        ]
+      },
+      {
+        "heading": "Loudness, Pitch, Quality, Intensity and Decibel",
+        "paragraphs": [
+          "Pitch rises with frequency: a child voice is higher pitched than a man's because of higher vocal-cord frequency. Loudness rises with amplitude and also with intensity reaching the ear, but it is physiological. Quality or timbre, set by the mixture of harmonics, lets us tell a violin from a flute playing the same note at the same loudness.",
+          "Intensity is objectively measured in watts per square metre, and because intensities span huge ranges its level is quoted in decibels on a logarithmic scale referenced to the threshold of hearing. A 10 dB increase means ten times the intensity, while perceived loudness roughly doubles for each increase of about 10 dB in the middle range."
+        ],
+        "bullets": [
+          "Frequency decides pitch; amplitude mainly decides loudness",
+          "Harmonics decide quality or timbre",
+          "Intensity unit W/m$^{2}$; level unit decibel, logarithmic",
+          "+10 dB means intensity x 10"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Wave Speed",
+        "formula": "$v = f\\lambda$",
+        "variablesAndUnits": "$v$ in m/s, $f$ in Hz, $\\lambda$ wavelength in m",
+        "trapOrCondition": "Frequency is fixed by the source when waves enter a new medium."
+      },
+      {
+        "name": "Echo Distance",
+        "formula": "$d = \\frac{vt}{2}$",
+        "variablesAndUnits": "$v$ speed of sound in medium, $t$ total go-and-return time",
+        "trapOrCondition": "Always halve: the pulse travels to the reflector and back."
+      },
+      {
+        "name": "Minimum Echo Distance",
+        "formula": "$d_{min} \\approx 17\\ \\text{m in air}$",
+        "variablesAndUnits": "At 340 m/s and 0.1 s persistence of hearing",
+        "trapOrCondition": "Use about 343 m/s only if the question supplies it."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Echo Timing",
+        "problem": "A person shouts towards a cliff and hears the echo after 0.80 s. Taking speed of sound in air as 340 m/s, find the distance to the cliff.",
+        "solutionSteps": [
+          "Sound travels to cliff and back in 0.80 s",
+          "Total path = 340 x 0.80 = 272 m",
+          "Distance = 272 / 2 = 136 m"
+        ],
+        "finalAnswer": "The cliff is $136$ m away."
+      },
+      {
+        "title": "Numerical: SONAR Depth",
+        "problem": "A ship's SONAR pulse returns from the seabed after 1.2 s. Speed of sound in seawater is 1500 m/s. Find the water depth.",
+        "solutionSteps": [
+          "Depth = speed x time / 2 = 1500 x 1.2 / 2",
+          "Depth = 900 m",
+          "The factor 2 accounts for the return echo"
+        ],
+        "finalAnswer": "Depth is $900$ m."
+      }
+    ],
+    "rapidRevision": [
+      "Echo distance = vt/2; minimum distinct echo in air about 17 m",
+      "SONAR uses ultrasonic echo timing in water, speed about 1500 m/s",
+      "Resonance: forced frequency equals natural frequency, maximum amplitude",
+      "Damped vibrations lose amplitude to friction",
+      "Pitch from frequency, loudness mainly from amplitude, quality from harmonics",
+      "Intensity in W/m$^{2}$; level in decibel, logarithmic, +10 dB = x10 intensity",
+      "Sound needs a medium and is fastest typically in solids"
+    ],
+    "mnemonics": [
+      "Halve The Homecoming: echo distance always halves the total path",
+      "Pitch-Frequency Partners, Loudness-Amplitude Addresses: keep the pairs straight"
+    ],
+    "ncertHighlights": [
+      "Trap: forgetting the factor of 2 in echo and SONAR distances",
+      "Trap: loudness (ear sensation) is not intensity (W/m$^{2}$)",
+      "Trap: resonance needs frequency matching, not merely a strong push",
+      "Tip: below 17 m reflections merge as reverberation, not a distinct echo"
+    ],
+    "faqs": [
+      {
+        "question": "Why can we not hear a distinct echo in a small room?",
+        "answer": "Walls are nearer than about 17 m, so reflections arrive within the 0.1 s persistence time and merge with the direct sound as reverberation instead of a separate echo."
+      },
+      {
+        "question": "Why does a tuning fork sound louder on a resonance box?",
+        "answer": "The box air column resonates at the fork frequency and larger surface radiates more sound energy, increasing loudness at the same pitch."
+      },
+      {
+        "question": "How do we distinguish two instruments playing the same note?",
+        "answer": "By quality or timbre, determined by the mixture and relative strengths of harmonics produced by each instrument."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-9-current-electricity-ohms-law-and-circuits",
+    "slug": "current-electricity-ohms-law-and-circuits",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 9,
+    "title": "Current Electricity: Ohm's Law and Circuits",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Ohm's law, emf and internal resistance, series and parallel combinations, resistivity, and electrical power and energy in circuit numericals.",
+    "readTime": "11 min",
+    "keyTakeaway": "Potential difference drives current through resistance. Series shares voltage, parallel shares current, a real cell loses terminal voltage internally, and power P = VI ties circuit theory to household energy use.",
+    "sections": [
+      {
+        "heading": "Current, Potential Difference and Ohm's Law",
+        "paragraphs": [
+          "Electric current is the rate of flow of charge past a point, measured in amperes (coulombs per second). Potential difference between two points is the work done per unit charge in moving between them, measured in volts. Resistance opposes current and is measured in ohms, where one ohm passes one ampere under one volt.",
+          "Ohm's law states that current through a conductor is directly proportional to potential difference across it, provided physical conditions such as temperature remain constant. A filament lamp departs from a straight V-I line because it heats and its resistance rises; the law is a material-and-conditions statement, not a definition valid for every device at every temperature."
+        ],
+        "bullets": [
+          "Current I = charge/time, unit ampere",
+          "Potential difference V = work/charge, unit volt",
+          "Resistance R = V/I for an ohmic conductor at fixed conditions",
+          "Heating changes resistance, most obviously in filament lamps"
+        ],
+        "callout": "Exam trap: Ohm's law needs constant physical conditions; a lamp filament V-I graph curves because temperature, and hence resistance, changes with current."
+      },
+      {
+        "heading": "Series and Parallel Combinations",
+        "paragraphs": [
+          "In series, the same current passes through each component and voltages add, so resistances simply add; the combined resistance is larger than the largest single resistor and one break stops the whole chain. In parallel, each branch has the full supply voltage, currents add, and the combined resistance is smaller than the smallest single resistor, which is why house wiring is parallel.",
+          "Equivalent resistance problems are reduced stepwise: combine the innermost series or parallel group first, redraw, and repeat. For two parallel resistors the shortcut product-over-sum gives the equivalent quickly and reliably."
+        ],
+        "bullets": [
+          "Series: same I, V adds, R adds",
+          "Parallel: same V in each branch, I adds, 1/R adds",
+          "Parallel equivalent is less than the smallest branch resistance",
+          "Household appliances are wired in parallel for independent switching"
+        ],
+        "table": {
+          "caption": "Series versus parallel at a glance",
+          "headers": [
+            "Feature",
+            "Series",
+            "Parallel"
+          ],
+          "rows": [
+            [
+              "Current",
+              "Same through all components",
+              "Divides between branches, total adds"
+            ],
+            [
+              "Voltage",
+              "Divides between components, total adds",
+              "Same across each branch"
+            ],
+            [
+              "Resistance",
+              "R = R1 + R2 + ... (increases)",
+              "1/R = 1/R1 + 1/R2 + ... (decreases)"
+            ],
+            [
+              "One failure",
+              "Whole circuit stops",
+              "Other branches keep working"
+            ],
+            [
+              "House use",
+              "Rare, e.g. decorative chains with care",
+              "Standard domestic wiring"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "EMF, Internal Resistance and Terminal Voltage",
+        "paragraphs": [
+          "The electromotive force (emf) of a cell is the work done per unit charge by the cell in driving charge round the complete circuit, measured in volts by the p.d. across its terminals on open circuit. A real cell has internal resistance r, due to its electrolyte and plates, so when current I flows the terminal voltage falls to E - Ir.",
+          "Internal resistance wastes energy inside the cell as heat and makes terminal voltage drop as current rises. Fresh cells have small r; exhausted or overheated cells have larger r, which is why a torch dims as batteries age. Short-circuiting a cell draws huge current limited only by r and heats the cell dangerously."
+        ],
+        "bullets": [
+          "EMF E = terminal voltage on open circuit",
+          "Terminal p.d. V = E - Ir while discharging",
+          "Internal resistance causes heating inside the source",
+          "Never short-circuit a cell or supply; current then is E/r, very large"
+        ]
+      },
+      {
+        "heading": "Resistivity, Power and Electrical Energy",
+        "paragraphs": [
+          "Resistance of a uniform wire depends on its length, cross-sectional area and material: longer and thinner means more resistance. Resistivity is the material constant in this relation, tabulated for copper, aluminium and nichrome, and it rises for metals as temperature rises. Nichrome's high resistivity and tolerance of heat make it the standard heater element material.",
+          "Electrical power converts energy at rate VI, equivalently I$^{2}$R in a resistor. Energy used over time is power times time; household consumption is billed in kilowatt-hours, where one unit equals one kilowatt for one hour or 3.6 x 10$^{6}$ joules. These relations connect circuit numericals to electricity bills."
+        ],
+        "bullets": [
+          "R = rho L / A: length up, area down means resistance up",
+          "P = VI = I$^{2}$R = V$^{2}$/R, unit watt",
+          "Energy = power x time; 1 kWh = 3.6 x 10$^{6}$ J",
+          "Metals have positive temperature coefficient of resistance"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ohm's Law",
+        "formula": "$V = IR$",
+        "variablesAndUnits": "$V$ in volt, $I$ in ampere, $R$ in ohm",
+        "trapOrCondition": "Valid at constant physical conditions for ohmic conductors."
+      },
+      {
+        "name": "Series and Parallel Resistance",
+        "formula": "$R_{s} = R_{1}+R_{2}+\\cdots,\\quad \\frac{1}{R_{p}} = \\frac{1}{R_{1}}+\\frac{1}{R_{2}}+\\cdots$",
+        "variablesAndUnits": "All resistances in ohm",
+        "trapOrCondition": "Parallel equivalent is always smaller than the smallest branch."
+      },
+      {
+        "name": "Terminal Voltage with Internal Resistance",
+        "formula": "$V = E - Ir$",
+        "variablesAndUnits": "$E$ emf, $r$ internal resistance, all in SI units",
+        "trapOrCondition": "On open circuit I = 0 and V = E."
+      },
+      {
+        "name": "Resistance of a Wire",
+        "formula": "$R = \\rho \\frac{L}{A}$",
+        "variablesAndUnits": "$L$ in m, $A$ in m$^{2}$, $\\rho$ in ohm-metre",
+        "trapOrCondition": "Doubling length doubles R; doubling diameter quadruples area and quarters R."
+      },
+      {
+        "name": "Electrical Power and Energy",
+        "formula": "$P = VI = I^{2}R = \\frac{V^{2}}{R},\\quad E_{elec} = Pt$",
+        "variablesAndUnits": "$P$ in W or kW, $t$ in s or h consistently; 1 kWh = 3.6 x 10$^{6}$ J",
+        "trapOrCondition": "Energy in kWh uses power in kW and time in hours."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Series and Parallel Resistors",
+        "problem": "Resistors of 4 ohm and 12 ohm are (a) in series and (b) in parallel across a 24 V supply. Find equivalent resistance and total current in each case.",
+        "solutionSteps": [
+          "(a) Series R = 4 + 12 = 16 ohm; I = 24/16 = 1.5 A",
+          "(b) Parallel 1/R = 1/4 + 1/12 = 1/3, so R = 3 ohm",
+          "Total current in parallel = 24/3 = 8 A (6 A + 2 A in the branches)"
+        ],
+        "finalAnswer": "(a) $16\\ \\Omega$, $1.5$ A. (b) $3\\ \\Omega$, $8$ A total."
+      },
+      {
+        "title": "Numerical: Internal Resistance",
+        "problem": "A cell of emf 6.0 V and internal resistance 0.5 ohm drives a 2.5 ohm external resistor. Find the current and terminal p.d.",
+        "solutionSteps": [
+          "Total resistance = 2.5 + 0.5 = 3.0 ohm",
+          "Current I = E/(R + r) = 6.0/3.0 = 2.0 A",
+          "Terminal p.d. V = IR = 2.0 x 2.5 = 5.0 V, also E - Ir = 6.0 - 1.0 = 5.0 V"
+        ],
+        "finalAnswer": "Current is $2.0$ A and terminal p.d. is $5.0$ V; $1.0$ V is lost internally."
+      }
+    ],
+    "rapidRevision": [
+      "V = IR at constant conditions; R = rho L/A for a wire",
+      "Series: resistances add; parallel: reciprocals add, equivalent falls",
+      "Terminal voltage V = E - Ir; emf is open-circuit p.d.",
+      "P = VI = I$^{2}$R = V$^{2}$/R; energy = Pt, 1 kWh = 3.6 x 10$^{6}$ J",
+      "Parallel equivalent smaller than smallest branch; series larger than largest",
+      "Nichrome heaters use high resistivity; copper wiring uses low resistivity",
+      "Short circuit current is limited only by internal resistance - avoid"
+    ],
+    "mnemonics": [
+      "Series Stacks, Parallel Pathways: series adds R, parallel adds pathways for current",
+      "E-rI Terminals: terminal voltage is EMF minus Ir drop"
+    ],
+    "ncertHighlights": [
+      "Trap: Ohm's law fails as a straight line for a lamp filament because heating changes R",
+      "Trap: parallel equivalent resistance can never exceed the smallest branch value",
+      "Trap: emf is not terminal voltage while current flows - subtract Ir",
+      "Tip: two resistors in parallel: R = product/sum is a fast check"
+    ],
+    "faqs": [
+      {
+        "question": "Why are bulbs brighter in parallel than in series on the same supply?",
+        "answer": "In parallel each bulb gets full supply voltage and draws full power; in series they share voltage, so each gets less than full voltage and glows dimly."
+      },
+      {
+        "question": "Why does a torch dim as cells age?",
+        "answer": "Internal resistance of the cells rises and emf falls, so terminal voltage under load drops and lamp current and brightness decrease."
+      },
+      {
+        "question": "Why is copper used for connecting wires and nichrome for heater coils?",
+        "answer": "Copper has low resistivity so wires waste little energy as heat, while nichrome has high resistivity and withstands red heat, giving concentrated I$^{2}$R heating where wanted."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-10-domestic-electricity-power-bills-and-safety",
+    "slug": "domestic-electricity-power-bills-and-safety",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 10,
+    "title": "Domestic Electricity, Power Bills and Safety",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "House wiring, live neutral and earth wires, fuses and MCBs, three-pin plugs, wire colours, and kWh billing - the safety-and-bills chapter unique to ICSE.",
+    "readTime": "10 min",
+    "keyTakeaway": "Domestic supply is about 230 V AC at 50 Hz distributed in parallel through a meter and distribution board. Fuses or MCBs protect against overload, earthing carries fault current safely away, and consumption is billed per kilowatt-hour.",
+    "sections": [
+      {
+        "heading": "Domestic Supply and Distribution",
+        "paragraphs": [
+          "Electricity arrives from the mains through an energy meter to a distribution board, from which separate circuits feed lights and power points in parallel. Switching a load on or off does not affect the voltage across other loads because each branch is connected directly across the supply. The main switch or isolator can cut the whole installation for maintenance.",
+          "Supply in Indian homes is alternating current at about 230 V rms and 50 Hz. Alternating current suits transformers for transmission and distribution, unlike steady direct current. Socket outlets provide live, neutral and earth connections; the neutral completes the circuit back to the supply transformer."
+        ],
+        "bullets": [
+          "Meter then distribution board then parallel branch circuits",
+          "Domestic supply about 230 V, 50 Hz AC",
+          "Parallel branches allow independent switching at full voltage",
+          "Main switch isolates the whole house installation"
+        ],
+        "callout": "Exam trap: the earth wire is a safety path, not a current-carrying conductor in normal use - current returns through the neutral, not the earth."
+      },
+      {
+        "heading": "Wire Colours, Plugs and Earthing",
+        "paragraphs": [
+          "School materials commonly list the live wire as red, neutral as black and earth as green; newer harmonised colour code uses brown for live, blue for neutral and green-yellow for earth, so both sets are recognised in modern installations. The essential point is discrimination: live is at supply potential, neutral is return, earth is bonded to ground.",
+          "A three-pin plug has a larger, longer earth pin that connects first and disconnects last, protecting the user, and connects the metal case of appliances to earth. If insulation fails and live touches the case, earth provides a low-resistance fault path, current surges, and the fuse or MCB operates, holding the case near earth potential instead of mains potential."
+        ],
+        "bullets": [
+          "Live: red (brown in newer code); neutral: black (blue); earth: green or green-yellow",
+          "Earth pin is bigger and longer - connects first, breaks last",
+          "Earthing keeps exposed metalwork near zero potential during faults",
+          "Metal-cased appliances especially need reliable earthing"
+        ],
+        "table": {
+          "caption": "The three domestic wires and their roles",
+          "headers": [
+            "Wire",
+            "Colours taught",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Live",
+              "Red; brown in newer code",
+              "At about 230 V, supplies energy to appliances, passes through switch/fuse/MCB"
+            ],
+            [
+              "Neutral",
+              "Black; blue in newer code",
+              "Return path to supply, near earth potential in normal use"
+            ],
+            [
+              "Earth",
+              "Green; green-yellow in newer code",
+              "Safety path to ground for fault current, not for normal current"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Fuses and MCBs: Overload Protection",
+        "paragraphs": [
+          "A fuse is a wire of low-melting-point alloy in series with the live wire. If current exceeds its rating due to overload or short circuit, I$^{2}$R heating melts it and breaks the circuit. It must be replaced after operating, and must never be bypassed with thicker wire, which defeats protection and risks fire.",
+          "A miniature circuit breaker (MCB) trips magnetically or thermally under fault current and can be reset after the fault is cleared. Both devices are rated slightly above the normal working current of the circuit they protect: too small causes nuisance blowing, too large fails to protect wiring."
+        ],
+        "bullets": [
+          "Fuse wire melts on excess current (I$^{2}$R heating), breaking the circuit",
+          "MCB trips automatically and can be reset; fuse must be replaced",
+          "Protection sits in series in the live wire",
+          "Rating just above normal load current, never improvise thicker fuse wire"
+        ]
+      },
+      {
+        "heading": "Electrical Energy Consumption and Bills",
+        "paragraphs": [
+          "The meter records energy in kilowatt-hours, popularly called units. Energy used by an appliance equals its power rating in kilowatts multiplied by hours on. A 100 W bulb burning for 10 hours uses 1 kWh, costing the tariff multiplied by one unit.",
+          "Billing numericals are pure power-energy arithmetic with unit conversions: watts to kilowatts and minutes to hours. Sanity checks help - a 2 kW geyser running half an hour uses one unit, while a 60 W fan running ten hours uses 0.6 units."
+        ],
+        "bullets": [
+          "1 unit = 1 kWh = 3.6 x 10$^{6}$ J",
+          "Energy (kWh) = power (kW) x time (hours)",
+          "Cost = units consumed x tariff per unit",
+          "Convert W to kW and minutes to hours carefully"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Appliance Current",
+        "formula": "$I = \\frac{P}{V}$",
+        "variablesAndUnits": "$P$ in W, $V$ about 230 V, $I$ in A",
+        "trapOrCondition": "Use actual supply voltage in fuse-rating questions."
+      },
+      {
+        "name": "Energy in Units (kWh)",
+        "formula": "$Units = \\frac{P(W)}{1000} \\times t(h)$",
+        "variablesAndUnits": "Power in kW times hours gives kWh",
+        "trapOrCondition": "Time must be in hours, not minutes or seconds."
+      },
+      {
+        "name": "Cost of Electricity",
+        "formula": "$Cost = Units \\times Tariff$",
+        "variablesAndUnits": "Tariff in rupees per kWh",
+        "trapOrCondition": "Include a standing or fixed charge only if the question states it."
+      },
+      {
+        "name": "Joule Equivalence of a Unit",
+        "formula": "$1\\ kWh = 3.6 \\times 10^{6}\\ J$",
+        "variablesAndUnits": "1000 W x 3600 s",
+        "trapOrCondition": "Do not confuse kW (power) with kWh (energy)."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Cost of Running a Heater",
+        "problem": "A 1000 W electric heater is used for 2.5 hours daily. Electricity costs Rs 8 per unit. Find the monthly (30 day) cost of running it.",
+        "solutionSteps": [
+          "Energy per day = 1.0 kW x 2.5 h = 2.5 kWh = 2.5 units",
+          "Monthly units = 2.5 x 30 = 75 units",
+          "Cost = 75 x 8 = Rs 600"
+        ],
+        "finalAnswer": "Monthly cost is Rs $600$."
+      },
+      {
+        "title": "Numerical: Choosing a Fuse Rating",
+        "problem": "An iron rated 1500 W works on a 230 V supply. Estimate its working current and suggest a fuse rating.",
+        "solutionSteps": [
+          "Current = power / voltage = 1500 / 230, about 6.5 A",
+          "Fuse rating must exceed 6.5 A but protect the wiring",
+          "A 10 A fuse is a suitable standard choice above normal current"
+        ],
+        "finalAnswer": "Working current is about $6.5$ A, so a $10$ A fuse is appropriate; a much larger fuse would not protect the circuit."
+      }
+    ],
+    "rapidRevision": [
+      "Domestic supply about 230 V AC, 50 Hz, distributed in parallel",
+      "Live through switch and fuse/MCB; neutral returns current; earth is safety only",
+      "Earth pin longer and thicker: connects first, disconnects last",
+      "Fuse melts on overload; MCB trips and resets; both in the live wire",
+      "1 unit = 1 kWh = 3.6 x 10$^{6}$ J; units = kW x hours",
+      "Metal appliance cases must be earthed",
+      "Never bypass or uprate a fuse with thick wire"
+    ],
+    "mnemonics": [
+      "Live Feeds, Neutral Returns, Earth Rescues: sorted roles of the three wires",
+      "kW times Hours make Units: multiply power in kW by time in hours"
+    ],
+    "ncertHighlights": [
+      "Trap: earth carries no normal load current; neutral is the return conductor",
+      "Trap: fuse rating is chosen just above working current, not far above it",
+      "Trap: older red/black/green and newer brown/blue/green-yellow codes both occur - recognise both",
+      "Tip: billing numericals fail on minutes-to-hours conversion more than on physics"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the switch always placed in the live wire?",
+        "answer": "Switching the live wire disconnects the appliance from supply potential when off; a neutral switch would leave the appliance at live voltage internally despite appearing off."
+      },
+      {
+        "question": "What happens if an appliance with a metal case is not earthed and develops a fault?",
+        "answer": "The case can rise to mains potential. Touching it then gives a dangerous shock path through the body, whereas earthing would blow the fuse and hold the case near earth potential."
+      },
+      {
+        "question": "What is meant by one unit of electricity?",
+        "answer": "One kilowatt-hour: the energy consumed by a 1000 W appliance running for one hour, equal to 3.6 x 10$^{6}$ joules."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-11-magnetism-and-electromagnetic-induction",
+    "slug": "magnetism-and-electromagnetic-induction",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 11,
+    "title": "Magnetism and Electromagnetic Induction",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Magnetic field of a current, force on a conductor, Fleming rules for motor and generator, induction, electromagnets and the transformer principle.",
+    "readTime": "10 min",
+    "keyTakeaway": "A current produces a magnetic field around it, a field exerts force on a current-carrying conductor (motor effect), and changing magnetic flux induces emf (generator effect). The transformer uses mutual induction between coils at AC.",
+    "sections": [
+      {
+        "heading": "Magnetic Effect of a Current and Electromagnets",
+        "paragraphs": [
+          "A current-carrying wire produces a circular magnetic field around it whose direction is given by the right-hand grip rule: thumb along current, curled fingers give field direction. A coil (solenoid) concentrates the field like a bar magnet, north at the end where current enters anticlockwise when viewed from that end.",
+          "Winding a coil round a soft-iron core makes an electromagnet: strong while current flows, almost losing magnetism when switched off, unlike a permanent magnet. Soft iron is used because it magnetises and demagnetises readily and concentrates flux, making electromagnets in cranes, bells and relays."
+        ],
+        "bullets": [
+          "Right-hand grip: thumb current, fingers field around a straight wire",
+          "Solenoid field resembles a bar magnet with calculable poles",
+          "Soft iron core makes a strong electromagnet that switches off with current",
+          "Field strength rises with current and number of turns"
+        ],
+        "callout": "Exam trap: Fleming left hand is for motor effect (force), right hand for generator effect (induced current) - swapping hands loses the direction marks."
+      },
+      {
+        "heading": "Force on a Current-Carrying Conductor: Fleming Left Hand",
+        "paragraphs": [
+          "A charged particle or current-carrying conductor in a magnetic field experiences a force perpendicular to both field and current. Its magnitude is BIL sin theta, maximum when conductor is perpendicular to the field. This is the motor principle: an electric motor converts electrical energy to mechanical energy by this force on coil sides.",
+          "In Fleming's left-hand rule for the motor, thumb gives motion (force), first finger field (from N to S outside the magnet), and middle finger current. Reversing either current or field reverses the force; reversing both leaves it unchanged."
+        ],
+        "bullets": [
+          "Motor effect: field exerts force on moving charges in a conductor",
+          "Fleming left: thumb Force, first finger Field, middle finger Current",
+          "Force maximum when current is perpendicular to field",
+          "Reversing current or field alone reverses force direction"
+        ],
+        "table": {
+          "caption": "Motor versus generator rules and effects",
+          "headers": [
+            "Feature",
+            "Motor",
+            "Generator"
+          ],
+          "rows": [
+            [
+              "Effect",
+              "Force on current-carrying conductor",
+              "Emf induced by changing flux"
+            ],
+            [
+              "Energy change",
+              "Electrical to mechanical",
+              "Mechanical to electrical"
+            ],
+            [
+              "Fleming hand",
+              "Left hand",
+              "Right hand"
+            ],
+            [
+              "Thumb means",
+              "Motion / force",
+              "Motion of conductor"
+            ],
+            [
+              "Middle finger",
+              "Current supplied",
+              "Induced current"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Electromagnetic Induction and Flemings Right Hand",
+        "paragraphs": [
+          "Michael Faraday found that a changing magnetic flux through a coil induces an emf, and the magnitude grows with rate of change of flux and number of turns. Moving a magnet into or out of a coil, or a conductor through a field, induces current while motion continues and stops when motion stops. This is electromagnetic induction, the generator principle.",
+          "Fleming's right-hand rule gives induced current direction: thumb motion, first finger field, middle finger induced current. Lenz's law in qualitative school form says the induced current opposes the change causing it, which is why work must be done to push a magnet into a coil connected to a load."
+        ],
+        "bullets": [
+          "Induction needs changing flux, not merely a static field",
+          "Fleming right: thumb Motion, first Field, middle induced Current",
+          "Faster change and more turns give larger induced emf",
+          "Induced effects oppose the change producing them (Lenz idea)"
+        ]
+      },
+      {
+        "heading": "Transformer Principle and AC",
+        "paragraphs": [
+          "A transformer has primary and secondary coils on a common iron core. Alternating current in the primary creates alternating flux in the core, inducing emf in the secondary by mutual induction. Voltage ratio equals turns ratio for an ideal transformer, stepping AC voltage up or down; power in is approximately power out apart from losses.",
+          "A transformer does not work on steady DC because flux is then constant and no emf is induced in the secondary after the initial transient. This is why transmission uses AC: transformers raise voltage for low-current long-distance transmission, then step it down near homes for safety."
+        ],
+        "bullets": [
+          "Transformer works on AC only, by mutual induction",
+          "Vs/Vp = Ns/Np for an ideal transformer",
+          "Step-up: secondary turns more, current less; step-down vice versa",
+          "Iron core guides flux linking the coils, reducing loss"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Force on a Conductor in a Field",
+        "formula": "$F = BIL\\sin\\theta$",
+        "variablesAndUnits": "$B$ in tesla, $I$ in A, $L$ length in m, $F$ in N",
+        "trapOrCondition": "Maximum when conductor is perpendicular to field, sin theta = 1."
+      },
+      {
+        "name": "Ideal Transformer Voltage Ratio",
+        "formula": "$\\frac{V_{s}}{V_{p}} = \\frac{N_{s}}{N_{p}}$",
+        "variablesAndUnits": "Voltages in V, turns counts have no unit",
+        "trapOrCondition": "AC only; ideal case neglects losses."
+      },
+      {
+        "name": "Ideal Transformer Power (approx.)",
+        "formula": "$V_{p}I_{p} \\approx V_{s}I_{s}$",
+        "variablesAndUnits": "Power in W on both sides",
+        "trapOrCondition": "Real transformers lose some power as heat and eddy currents."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Force on a Wire in a Magnetic Field",
+        "problem": "A straight conductor of length 0.40 m carries 3.0 A perpendicular to a uniform magnetic field of 0.50 T. Find the force on it.",
+        "solutionSteps": [
+          "Use $F = BIL$ for perpendicular conductor",
+          "$F = 0.50 \\times 3.0 \\times 0.40$",
+          "$F = 0.60$ N, direction by Fleming left-hand rule"
+        ],
+        "finalAnswer": "Force is $0.60$ N at right angles to both field and current."
+      },
+      {
+        "title": "Numerical: Step-Down Transformer",
+        "problem": "A transformer primary has 800 turns connected to 240 V AC. The secondary has 20 turns. Find the ideal secondary voltage and state the type of transformer.",
+        "solutionSteps": [
+          "$V_{s} = V_{p} \\times N_{s}/N_{p} = 240 \\times 20/800$",
+          "$V_{s} = 6.0$ V",
+          "Output below input, so it is a step-down transformer"
+        ],
+        "finalAnswer": "Secondary voltage is $6.0$ V AC; the transformer steps down."
+      }
+    ],
+    "rapidRevision": [
+      "Current creates a circular magnetic field; grip rule gives direction",
+      "Motor effect F = BIL sin theta; Fleming left hand for force",
+      "Generator effect: changing flux induces emf; Fleming right hand",
+      "Electromagnet: coil plus soft iron, field controlled by current",
+      "Transformer Vs/Vp = Ns/Np, AC only, mutual induction",
+      "Induced effects oppose the change producing them",
+      "Laminated iron core reduces eddy-current losses in transformers"
+    ],
+    "mnemonics": [
+      "Left Lifts Loads (motor force), Right Generates Right away (generator current)",
+      "Turns Ratio Rules Voltage: Vs/Vp equals Ns/Np every time"
+    ],
+    "ncertHighlights": [
+      "Trap: left hand motor, right hand generator - do not swap",
+      "Trap: a transformer on steady DC gives about zero secondary output",
+      "Trap: induction needs flux change; a stationary magnet in a coil induces nothing",
+      "Tip: reversing both field and current leaves motor force direction unchanged"
+    ],
+    "faqs": [
+      {
+        "question": "Why does a transformer core use laminated iron sheets?",
+        "answer": "Laminations interrupt eddy-current paths in the core, reducing heating losses and improving efficiency."
+      },
+      {
+        "question": "Why is soft iron used for electromagnet cores rather than steel?",
+        "answer": "Soft iron magnetises strongly in a field but loses most magnetism when current stops, whereas steel retains magnetism and would spoil switching behaviour."
+      },
+      {
+        "question": "What happens to secondary current when secondary voltage is stepped up?",
+        "answer": "For the same power, higher voltage means lower current since power is approximately conserved in an ideal transformer."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-physics",
+    "id": "c10-physics-12-radioactivity-and-modern-physics",
+    "slug": "radioactivity-and-modern-physics",
+    "classGrade": 10,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 12,
+    "title": "Radioactivity and Modern Physics",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Alpha beta gamma decay, half-life, background radiation and safety, isotope uses, and fission versus fusion - qualitative modern physics at ICSE depth.",
+    "readTime": "9 min",
+    "keyTakeaway": "Unstable nuclei spontaneously emit alpha, beta or gamma radiation and move towards stability with a predictable half-life. Isotopes serve medicine, industry and dating, background radiation is unavoidable and managed by time, distance and shielding, and fission splits heavy nuclei while fusion joins light ones.",
+    "sections": [
+      {
+        "heading": "Radioactivity and Alpha, Beta, Gamma Radiation",
+        "paragraphs": [
+          "Some nuclei are unstable because of an unfavourable proton-neutron balance and spontaneously decay, emitting radiation and changing into another nucleus. This spontaneous emission is radioactivity; it proceeds at a steady statistical rate unaffected by temperature, pressure or chemical state. Henri Becquerel's discovery with uranium salts opened the subject, followed by the Curies' work on polonium and radium.",
+          "Alpha radiation is a helium nucleus (2 protons, 2 neutrons), positively charged, massive and weakly penetrating - stopped by paper or skin's outer layer but dangerous if alpha emitters are inhaled or ingested. Beta radiation is a fast electron (or positron) from neutron-proton conversion, penetrating millimetres of aluminium. Gamma radiation is high-energy electromagnetic radiation from the excited nucleus, penetrating deeply and needing thick lead or concrete shielding."
+        ],
+        "bullets": [
+          "Alpha: He nucleus, charge +2, stopped by paper, ionises strongly",
+          "Beta: fast electron, stopped by thin aluminium sheet",
+          "Gamma: EM wave, needs lead shielding, emitted after alpha/beta decay",
+          "Decay rate is independent of physical and chemical conditions"
+        ],
+        "callout": "Exam trap: gamma emission changes neither proton number nor mass number; only energy leaves the nucleus."
+      },
+      {
+        "heading": "Decay Equations and Half-Life",
+        "paragraphs": [
+          "In alpha decay, mass number falls by 4 and atomic number by 2, as uranium-238 becomes thorium-234 plus a helium-4 nucleus. In beta-minus decay a neutron becomes a proton plus an electron, so mass number is unchanged and atomic number rises by 1, as carbon-14 becomes nitrogen-14. Balancing both mass numbers and charges checks any decay equation.",
+          "Half-life is the time in which half the nuclei in a sample decay, equivalently half the activity remains. After each half-life the amount halves: three half-lives leave one-eighth. Half-life is a property of the isotope, independent of sample size, and underpins carbon-14 dating of ancient organic remains up to tens of thousands of years."
+        ],
+        "bullets": [
+          "Alpha: A drops by 4, Z drops by 2",
+          "Beta-minus: A unchanged, Z rises by 1",
+          "Gamma: A and Z unchanged",
+          "Remaining fraction after n half-lives is (1/2)$^{n}$"
+        ],
+        "table": {
+          "caption": "Alpha, beta and gamma compared",
+          "headers": [
+            "Radiation",
+            "Nature",
+            "Penetration and shielding"
+          ],
+          "rows": [
+            [
+              "Alpha",
+              "He-4 nucleus, +2 charge",
+              "Stopped by paper; internal hazard if inhaled"
+            ],
+            [
+              "Beta",
+              "Fast electron, -1 charge",
+              "Stopped by thin aluminium; damages skin at close range"
+            ],
+            [
+              "Gamma",
+              "High-energy photons, no charge",
+              "Needs lead or thick concrete; passes through body"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Background Radiation, Uses of Isotopes and Safety",
+        "paragraphs": [
+          "Everyone is exposed to natural background radiation from cosmic rays, rocks and soil (including radon gas), building materials and food, plus fallout and medical sources. Average dose is small; risk is managed by keeping exposure as low as reasonably achievable. The three protections are shielding with suitable material, maximising distance (intensity falls rapidly with distance), and minimising time near sources.",
+          "Radioactive isotopes are valuable tracers and sources: cobalt-60 gamma rays treat cancers, iodine-131 is used for thyroid diagnosis and treatment, carbon-14 dates archaeological material, and radioisotopes trace leaks and check thickness in industry. Their short half-lives are often an advantage because activity dies away quickly after use."
+        ],
+        "bullets": [
+          "Background sources: cosmic rays, Earth materials and radon, food",
+          "Safety triad: time, distance, shielding",
+          "Uses: Co-60 therapy, I-131 thyroid, C-14 dating, industrial tracers",
+          "Short half-life aids safe medical and industrial use"
+        ]
+      },
+      {
+        "heading": "Nuclear Fission and Fusion",
+        "paragraphs": [
+          "In fission a heavy nucleus such as uranium-235 splits into two lighter fragments plus two or three neutrons and a large energy release, because fragments are more tightly bound. Each new neutron can split another nucleus, giving a chain reaction: controlled in a reactor for power, uncontrolled in a nuclear weapon. Moderators slow neutrons and control rods absorb them in reactors.",
+          "In fusion two light nuclei, typically hydrogen isotopes deuterium and tritium, join into helium plus a neutron with even larger energy release per unit mass. The Sun and stars fuse hydrogen by gravity-confined hot plasma; on Earth, sustained controlled fusion for power remains a research goal because of extreme temperature and containment demands."
+        ],
+        "bullets": [
+          "Fission: heavy nucleus splits, chain reaction possible",
+          "Fusion: light nuclei join, needs very high temperature",
+          "Sun's energy comes from fusion of hydrogen to helium",
+          "Controlled fission in reactors; fusion power still experimental"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Alpha Decay Balance",
+        "formula": "$^{238}_{92}U \\rightarrow {}^{234}_{90}Th + {}^{4}_{2}He$",
+        "variablesAndUnits": "Mass numbers and charges must balance on both sides",
+        "trapOrCondition": "Mass number falls by 4 and atomic number by 2 in alpha decay."
+      },
+      {
+        "name": "Beta-Minus Decay Balance",
+        "formula": "$^{14}_{6}C \\rightarrow {}^{14}_{7}N + {}^{0}_{-1}e$",
+        "variablesAndUnits": "Neutron converts to proton plus electron",
+        "trapOrCondition": "Mass number unchanged, atomic number rises by 1."
+      },
+      {
+        "name": "Half-Life Remaining Amount",
+        "formula": "$N = N_{0}\\left(\\frac{1}{2}\\right)^{n}$",
+        "variablesAndUnits": "$n$ is number of half-lives elapsed = elapsed time / half-life",
+        "trapOrCondition": "Half-life is independent of initial amount."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Numerical: Half-Life Decay",
+        "problem": "A sample contains 320 g of an isotope whose half-life is 4 days. How much remains after 12 days?",
+        "solutionSteps": [
+          "Number of half-lives = 12 / 4 = 3",
+          "Remaining fraction = (1/2)$^{3}$ = 1/8",
+          "Amount remaining = 320 / 8 = 40 g"
+        ],
+        "finalAnswer": "About $40$ g remains after $12$ days."
+      },
+      {
+        "title": "Equation: Identify the Decay",
+        "problem": "Uranium-238 decays to thorium-234 by emitting a particle. Write the decay equation and name the emission.",
+        "solutionSteps": [
+          "Mass number falls by 4 from 238 to 234, atomic number falls by 2 from 92 to 90",
+          "Emitted particle has mass number 4 and charge 2: a helium nucleus",
+          "Equation balances on both mass numbers and charges"
+        ],
+        "finalAnswer": "$^{238}_{92}U \\rightarrow {}^{234}_{90}Th + {}^{4}_{2}He$; this is alpha decay."
+      }
+    ],
+    "rapidRevision": [
+      "Alpha = He nucleus, beta = fast electron, gamma = energetic photons",
+      "Alpha decay: A -4, Z -2; beta-minus: A same, Z +1; gamma: unchanged",
+      "Half-life: amount halves each period, fraction (1/2)$^{n}$ remains",
+      "Background radiation from cosmic rays, rocks, radon and food",
+      "Safety: minimise time, maximise distance, use shielding",
+      "Isotope uses: Co-60 cancer therapy, I-131 thyroid, C-14 dating",
+      "Fission splits heavy nuclei in a chain; fusion joins light nuclei as in the Sun"
+    ],
+    "mnemonics": [
+      "Alpha Article-heavy but Paper-stopped, Gamma Goes through: penetration alpha < beta < gamma",
+      "Halve It n Times: (1/2)$^{n}$ pattern for every half-life count"
+    ],
+    "ncertHighlights": [
+      "Trap: gamma rays carry energy only - mass and atomic numbers unchanged",
+      "Trap: alpha is most ionising but least penetrating externally; internally it is hazardous",
+      "Trap: half-life does not mean whole sample decays in two half-lives; it halves each time",
+      "Tip: always balance mass numbers and charges in decay equations"
+    ],
+    "faqs": [
+      {
+        "question": "Why is external alpha radiation relatively safe but internal alpha dangerous?",
+        "answer": "Alpha particles are stopped by the dead outer skin layer, so external exposure is low hazard, but inhaled or ingested alpha emitters deposit all their ionising energy in living tissue."
+      },
+      {
+        "question": "How does carbon-14 dating work?",
+        "answer": "Living organisms maintain a steady C-14 proportion; after death it decays with a half-life of about 5730 years, so remaining activity measures time since death."
+      },
+      {
+        "question": "What is the main difference between fission and fusion energy?",
+        "answer": "Fission splits heavy nuclei such as U-235 in a neutron chain reaction, while fusion joins light hydrogen nuclei at extreme temperatures, as in the Sun, releasing more energy per unit mass."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

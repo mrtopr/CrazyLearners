@@ -1,0 +1,2446 @@
+[
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-1-cells-and-tissues",
+    "slug": "cells-and-tissues",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 1,
+    "title": "Cells and Tissues",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Cell structure and organelles, transport across membranes, osmosis and plasmolysis, and the main plant and animal tissues CISCE expects you to identify.",
+    "readTime": "9 min",
+    "keyTakeaway": "The cell is the structural and functional unit of life. Its membrane, cytoplasm and organelles carry out respiration, protein synthesis, packaging and digestion, while diffusion, osmosis and active transport move substances across it. Groups of similar cells form tissues specialised for support, protection, conduction, movement or control.",
+    "sections": [
+      {
+        "heading": "Cell Theory, Cell Types and Organelles",
+        "paragraphs": [
+          "Cell theory, developed from the work of Schleiden, Schwann and Virchow, states that all organisms are made of cells, the cell is the basic unit of life, and new cells arise by division of existing cells. Prokaryotic cells, as in bacteria, lack a membrane-bound nucleus and most organelles. Eukaryotic plant and animal cells have a true nucleus and membrane-bound organelles such as mitochondria, endoplasmic reticulum and Golgi apparatus.",
+          "Plant cells differ from animal cells in having a cellulose cell wall outside the plasma membrane, chloroplasts for photosynthesis, and usually one very large central vacuole that stores sap and maintains turgor. Animal cells lack a wall and chloroplasts, have centrioles in many types, and have several small vacuoles or none. The nucleus contains DNA and controls cell activities; mitochondria release energy as ATP during respiration; ribosomes make proteins; the Golgi apparatus packages and secretes materials; and lysosomes contain digestive enzymes."
+        ],
+        "bullets": [
+          "Plasma membrane: selectively permeable lipid and protein layer controlling entry and exit",
+          "Ribosomes: sites of protein synthesis, free in cytoplasm or attached to rough endoplasmic reticulum",
+          "Mitochondria: folded inner membrane increases surface area for respiration and ATP production",
+          "Large vacuole in plant cells maintains shape; cell wall gives support and protection but does not control movement"
+        ],
+        "callout": "Exam trap: the cell wall is fully permeable and is not the selectively permeable membrane. Osmosis and plasmolysis are explained by movement across the plasma membrane, not the wall."
+      },
+      {
+        "heading": "Diffusion, Osmosis and Active Transport",
+        "paragraphs": [
+          "Diffusion is the net movement of particles from a region of higher concentration to lower concentration until equilibrium is reached. It explains gas exchange in alveoli and leaves and the spread of oxygen from blood to respiring tissues. Osmosis is the specialized diffusion of water molecules across a selectively permeable membrane from a dilute solution, with higher water concentration, to a concentrated solution, with lower water concentration.",
+          "A hypotonic solution has lower solute concentration than the cell contents, so water enters and the cell swells. In a hypertonic solution water leaves and an animal cell shrinks while a walled plant cell undergoes plasmolysis when the membrane pulls away from the wall. An isotonic solution causes no net water movement. Active transport moves ions or molecules against the concentration gradient using ATP, for example mineral uptake by root hairs and sodium-potassium exchange in nerve cells."
+        ],
+        "bullets": [
+          "Endosmosis: water enters a cell placed in a hypotonic solution",
+          "Exosmosis: water leaves a cell placed in a hypertonic solution",
+          "Plasmolysis: hypertonic loss of water pulls the plant plasma membrane away from the cell wall",
+          "Active transport needs ATP and carrier proteins and can maintain a concentration difference"
+        ]
+      },
+      {
+        "heading": "Plant Tissues: Meristematic and Permanent",
+        "paragraphs": [
+          "A tissue is a group of cells with similar structure and function. Meristematic tissue consists of actively dividing cells found at root and shoot tips, in cambium and between mature regions as intercalary tissue. Apical meristem increases length, lateral meristem increases thickness, and intercalary meristem regains length after grazing or mowing in grasses.",
+          "Permanent tissues have lost the power of division and become specialised. Simple permanent tissues contain one cell type: parenchyma for packing, storage and photosynthesis when chloroplasts are present; collenchyma for flexible support in growing parts; and sclerenchyma, with thick lignified walls, for strong mechanical support. Complex permanent tissues have several cell types: xylem conducts water and minerals and supports the plant, while phloem translocates food from leaves to storage and growing regions."
+        ],
+        "bullets": [
+          "Parenchyma: thin-walled living cells, spaces between cells allow diffusion and storage",
+          "Collenchyma: living cells with unevenly thickened corners, support without preventing growth",
+          "Sclerenchyma fibres and sclereids: dead, lignified cells for hardness and strength",
+          "Xylem vessels and tracheids are dead hollow tubes; phloem sieve tubes are living with companion cells"
+        ],
+        "table": {
+          "caption": "Main tissues to identify in a diagram or spot description",
+          "headers": [
+            "Tissue",
+            "Cell features",
+            "Main function"
+          ],
+          "rows": [
+            [
+              "Epithelial tissue",
+              "Closely packed cells with little space between them",
+              "Protection, absorption and secretion at surfaces"
+            ],
+            [
+              "Connective tissue",
+              "Cells scattered in a matrix; includes blood, bone, cartilage, tendon and ligament",
+              "Support, binding, transport and defence"
+            ],
+            [
+              "Muscular tissue",
+              "Elongated contractile fibres: skeletal, smooth or cardiac",
+              "Movement of body parts, organs and blood"
+            ],
+            [
+              "Nervous tissue",
+              "Neurons with dendrites and long axons",
+              "Reception and rapid transmission of impulses"
+            ],
+            [
+              "Xylem",
+              "Dead lignified vessels and tracheids",
+              "Upward conduction of water and minerals; support"
+            ],
+            [
+              "Phloem",
+              "Living sieve tubes with companion cells",
+              "Translocation of food in both directions as needed"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Animal Tissues and How to Spot Them",
+        "paragraphs": [
+          "Epithelial tissue covers body surfaces and lines cavities and ducts. Squamous epithelium forms a thin layer for exchange in alveoli and kidney glomeruli. Columnar epithelium absorbs in the intestine and often bears microvilli or cilia, while cuboidal epithelium lines ducts and secretory glands. Glandular epithelium secretes hormones, enzymes or mucus.",
+          "Connective tissue binds and supports other tissues. Tendons connect muscle to bone, ligaments connect bone to bone, cartilage cushions joints and supports flexible parts such as the ear pinna and tracheal rings, and bone is a hard mineralised matrix with living cells. Blood is a fluid connective tissue. Muscular and nervous tissues are treated in detail with movement and control systems, but their cell shapes are common identification questions."
+        ],
+        "bullets": [
+          "Tendon: muscle to bone; ligament: bone to bone; both are dense connective tissue",
+          "Cartilage matrix is firm but flexible; bone matrix contains calcium salts and is rigid",
+          "Ciliated epithelium moves mucus and trapped particles out of air passages",
+          "Blood has a fluid plasma matrix, so it is classified as connective tissue"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Experiment spot: Onion cells in strong salt solution",
+        "problem": "Peel of onion epidermis is placed in concentrated salt solution. Under the microscope the purple contents shrink away from the cell corners. Name the process, the solutions involved, and what happens if the peel is then put in distilled water.",
+        "solutionSteps": [
+          "Salt solution outside the cells is hypertonic, so water leaves by exosmosis",
+          "The plasma membrane pulls away from the cellulose wall: this is plasmolysis, made visible by coloured cell sap",
+          "In distilled water, which is hypotonic, water re-enters by endosmosis and the cells become turgid again, called deplasmolysis",
+          "Animal cells have no wall, so they shrink or swell but do not show true plasmolysis"
+        ],
+        "finalAnswer": "Hypertonic exosmosis causes plasmolysis; return to a hypotonic solution reverses it by endosmosis."
+      },
+      {
+        "title": "Spot the tissue from the clue",
+        "problem": "A section shows dead hollow cells with thick lignified walls in a continuous vertical tube, with no cytoplasm. A second section shows living tubes with perforated cross-walls and small nucleated cells beside them. Identify both tissues and their transport roles.",
+        "solutionSteps": [
+          "Dead, hollow, lignified tubes are xylem vessels or tracheids",
+          "They conduct water and mineral salts upward from roots to leaves and add strength",
+          "Living sieve tubes with companion cells are phloem",
+          "Phloem translocates prepared food from leaves to roots, fruits and growing points"
+        ],
+        "finalAnswer": "Xylem carries water and minerals upward; phloem carries food to where it is used or stored."
+      }
+    ],
+    "rapidRevision": [
+      "Prokaryote: no true nucleus or membrane organelles; eukaryote: membrane-bound nucleus and organelles",
+      "Plant cell extras: cellulose wall, chloroplasts, large central vacuole and turgor",
+      "Diffusion is down a gradient; osmosis is water diffusion across a selectively permeable membrane",
+      "Hypotonic solution: water enters; hypertonic solution: water leaves; isotonic: no net movement",
+      "Plasmolysis occurs only in walled plant cells in a hypertonic solution",
+      "Active transport moves substances against the gradient using ATP, as in root hair mineral uptake",
+      "Meristematic tissues divide; xylem conducts water, phloem translocates food"
+    ],
+    "mnemonics": [
+      "Mitochondria Make ATP Money for the cell: link mitochondria with power and respiration",
+      "Hyper = Higher solute outside, water leaves; Hypo = Lower solute outside, water enters"
+    ],
+    "ncertHighlights": [
+      "Trap: osmosis moves water, not solute, and needs a selectively permeable membrane",
+      "Trap: mature mammalian red blood cells have no nucleus, but most other animal cells do",
+      "Trap: sclerenchyma cells are dead at maturity, whereas collenchyma cells remain living",
+      "Identification: sieve tube elements have perforated end walls and no nucleus; companion cells do have nuclei"
+    ],
+    "faqs": [
+      {
+        "question": "Why does a plant placed in very salty water wilt?",
+        "answer": "The soil solution becomes hypertonic to root cells, water leaves by exosmosis, turgor pressure falls, and the soft parts lose rigidity even though the cell walls remain."
+      },
+      {
+        "question": "What is the difference between diffusion and active transport?",
+        "answer": "Diffusion is passive movement down a concentration gradient. Active transport moves selected substances against the gradient and requires carrier proteins and ATP."
+      },
+      {
+        "question": "Why is blood called a connective tissue?",
+        "answer": "Its cells are suspended in and separated by a matrix, plasma, as in other connective tissues, and its main role is transport and connection between body parts."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-2-chromosomes-and-cell-division",
+    "slug": "chromosomes-and-cell-division",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 2,
+    "title": "Chromosomes and Cell Division",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Chromatin, chromatids, centromeres and genes; the cell cycle; mitosis in plant and animal cells; and meiosis as the reduction division that makes gametes.",
+    "readTime": "9 min",
+    "keyTakeaway": "Before division, DNA is copied so each daughter cell can receive a complete set. In mitosis daughter cells are genetically identical diploid cells used for growth and repair. In meiosis chromosome number is halved, producing haploid gametes and new combinations on which sexual reproduction and variation depend.",
+    "sections": [
+      {
+        "heading": "Chromatin, Chromosomes, DNA and Genes",
+        "paragraphs": [
+          "In a resting nucleus DNA is associated with proteins as chromatin, a loose network that allows genes to be copied and read. As division begins chromatin coils and condenses into compact rod-shaped chromosomes. Each replicated chromosome consists of two identical sister chromatids joined at the centromere. A gene is a segment of DNA that carries instructions for a protein or trait, and the complete set of chromosomes in a cell is shown in a karyotype.",
+          "Humans normally have 46 chromosomes in body cells, arranged as 23 homologous pairs: one chromosome of each pair comes from the mother and one from the father. Pairs 1 to 22 are autosomes, common to males and females. The remaining pair consists of sex chromosomes, XX in females and XY in males. Chromosome number stays correct in mitosis because DNA is replicated before division and sister chromatids separate accurately."
+        ],
+        "bullets": [
+          "Chromatin: DNA plus protein in the non-dividing nucleus",
+          "Chromatid: one of the two identical strands of a replicated chromosome",
+          "Centromere: constriction joining sister chromatids and attaching spindle fibres",
+          "Homologous chromosomes: same length, gene positions and centromere position, but may carry different alleles"
+        ],
+        "callout": "ICSE depth trap: meiosis is required as a reduction division with its significance and differences from mitosis. Detailed meiotic stages are not required, so do not spend marks reproducing a Class 12 timetable."
+      },
+      {
+        "heading": "The Cell Cycle and Interphase",
+        "paragraphs": [
+          "The cell cycle is the sequence from the formation of a daughter cell to its own division. Interphase occupies most of the cycle. In G1 the cell grows and makes proteins and organelles; in S phase DNA is replicated so each chromosome becomes two sister chromatids; and in G2 the cell checks the copied DNA and prepares proteins needed for mitosis.",
+          "After interphase the cell enters mitosis, division of the nucleus, followed by cytokinesis, division of cytoplasm. Mitosis maintains chromosome number because sister chromatids separate and each daughter nucleus receives one chromatid from every chromosome. Cells that will not divide, such as mature neurons, may leave the cycle after G1, while growth and repair tissues cycle rapidly."
+        ],
+        "bullets": [
+          "S phase doubles DNA content but not chromosome number",
+          "Chromosome number is counted by centromeres, not by DNA molecules",
+          "G1: growth; S: synthesis of DNA; G2: preparation and checking",
+          "Cytokinesis completes division after nuclear division is finished"
+        ]
+      },
+      {
+        "heading": "Mitosis: Stages and Plant versus Animal Cells",
+        "paragraphs": [
+          "In prophase chromatin condenses into chromosomes, the nucleolus disappears and spindle fibres form. In metaphase chromosomes align at the equator, the best stage for counting because they are most condensed and visible. In anaphase sister chromatids separate and move to opposite poles; each chromatid is now called a daughter chromosome. In telophase two nuclei reform, chromosomes loosen back to chromatin, and cytokinesis begins or completes.",
+          "Plant and animal mitosis are similar in nuclear stages. Animal cells form a cleavage furrow at the equator and pinch into two daughter cells; higher plant cells lack centrioles and instead build a cell plate across the middle, which becomes the new wall. Mitosis produces two genetically identical diploid daughter cells and supports growth, replacement of worn cells, wound healing and asexual reproduction."
+        ],
+        "bullets": [
+          "Key order: prophase, metaphase, anaphase, telophase, then cytokinesis",
+          "Anaphase separation makes each pole receive a complete chromosome set",
+          "Animal cytokinesis: cleavage furrow; plant cytokinesis: cell plate",
+          "Mitotic daughter cells have the same chromosome number as the parent cell"
+        ]
+      },
+      {
+        "heading": "Meiosis as Reduction Division",
+        "paragraphs": [
+          "Meiosis occurs in cells forming gametes. DNA is replicated once, but the nucleus divides twice in succession, so a diploid parent cell with 46 chromosomes produces four haploid cells with 23 chromosomes. During the first division homologous chromosome pairs separate; sister chromatids separate in the second division. Crossing over between homologous chromatids and independent alignment of pairs create new allele combinations.",
+          "Fertilisation restores the diploid number when a haploid sperm and egg fuse. Meiosis therefore keeps chromosome number constant from generation to generation, produces genetically varied gametes, and is a source of variation on which natural selection can act. Body cells divide by mitosis; only gamete-forming cells use meiosis."
+        ],
+        "bullets": [
+          "One DNA replication followed by two divisions gives four haploid cells",
+          "Homologous pairs separate in meiosis I; sister chromatids separate in meiosis II",
+          "Crossing over exchanges segments between homologous chromatids",
+          "Fertilisation restores 46 chromosomes in humans"
+        ],
+        "table": {
+          "caption": "Mitosis and meiosis compared for spot questions",
+          "headers": [
+            "Feature",
+            "Mitosis",
+            "Meiosis"
+          ],
+          "rows": [
+            [
+              "Where it occurs",
+              "Body and growth tissues",
+              "Cells forming gametes"
+            ],
+            [
+              "Number of divisions",
+              "One nuclear division",
+              "Two successive divisions after one replication"
+            ],
+            [
+              "Daughter cells",
+              "Two diploid cells, genetically identical to parent",
+              "Four haploid cells, genetically different"
+            ],
+            [
+              "Chromosome number",
+              "Unchanged from parent",
+              "Halved to the gamete number"
+            ],
+            [
+              "Main significance",
+              "Growth, repair and asexual reproduction",
+              "Sexual reproduction and variation"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Counting chromosomes after S phase",
+        "problem": "A human cell with 46 chromosomes has completed S phase and is about to enter mitosis. How many chromosomes, chromatids and DNA molecules does it have, ignoring the short period after chromatids separate?",
+        "solutionSteps": [
+          "S phase replicates DNA, so each chromosome now has two sister chromatids",
+          "Chromosome number is counted by centromeres, so it remains 46",
+          "There are 46 times 2, that is 92 chromatids, each containing one DNA molecule",
+          "In anaphase, when chromatids separate, each is counted as a chromosome in its pole"
+        ],
+        "finalAnswer": "46 chromosomes, 92 sister chromatids and double the original DNA content before anaphase."
+      },
+      {
+        "title": "Experiment spot: Root tip under the microscope",
+        "problem": "A stained root tip squash shows many cells at different stages. Most cells show a loose nuclear network, many show paired strands aligned across the middle, and a few show strands moving to opposite ends. Identify the stages and say which cells are dividing.",
+        "solutionSteps": [
+          "Loose nuclear network is interphase chromatin; the cell is growing or copying DNA",
+          "Strands aligned across the middle are metaphase chromosomes at the equator",
+          "Strands moving to opposite poles indicate anaphase",
+          "Only metaphase and anaphase cells are visibly in mitosis; interphase cells are between divisions"
+        ],
+        "finalAnswer": "The squash catches an asynchronous population: interphase cells predominate, metaphase is best for counting, and anaphase shows chromatid separation."
+      }
+    ],
+    "rapidRevision": [
+      "Chromatin condenses into chromosomes as division begins; genes are DNA segments",
+      "Humans: 46 body-cell chromosomes, 22 autosome pairs plus XX or XY",
+      "Cell cycle: G1 growth, S DNA replication, G2 preparation, then mitosis and cytokinesis",
+      "Mitosis order: prophase, metaphase, anaphase, telophase",
+      "Metaphase alignment is best for chromosome counting",
+      "Animal cytokinesis uses a cleavage furrow; plant cytokinesis uses a cell plate",
+      "Meiosis halves chromosome number and produces four varied haploid gametes"
+    ],
+    "mnemonics": [
+      "Please Mrs Avery Take Cells: Prophase, Metaphase, Anaphase, Telophase, Cytokinesis",
+      "Meiosis Makes Mixed gametes: halving and crossing over create variation before fertilisation"
+    ],
+    "ncertHighlights": [
+      "Trap: chromatid number doubles at S phase, chromosome number does not",
+      "Trap: mitosis is one division giving two identical cells; meiosis is two divisions after one replication",
+      "Trap: plant cells do not form a cleavage furrow; they form a cell plate",
+      "ICSE boundary: learn meiosis as a reduction division and its differences, not all detailed meiotic stages"
+    ],
+    "faqs": [
+      {
+        "question": "Why is metaphase the easiest stage for counting chromosomes?",
+        "answer": "Chromosomes are maximally condensed and aligned at the cell equator, so each chromosome and centromere can be seen and counted separately."
+      },
+      {
+        "question": "How does fertilisation correct the halving caused by meiosis?",
+        "answer": "A gamete carries 23 chromosomes. Fusion of egg and sperm adds the two haploid sets to restore the diploid zygote number of 46."
+      },
+      {
+        "question": "Are daughter cells in mitosis always exactly identical?",
+        "answer": "They receive the same chromosome set, so they are genetically identical apart from rare replication errors or mutations."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-3-skeleton-and-movement",
+    "slug": "skeleton-and-movement",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 3,
+    "title": "Skeleton and Movement",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Axial and appendicular skeleton, types of joints, antagonistic muscles and common bone and joint disorders.",
+    "readTime": "8 min",
+    "keyTakeaway": "The skeleton protects organs, supports the body, forms levers for movement and makes blood cells in marrow. Muscles pull on bones through tendons, and antagonistic pairs such as biceps and triceps produce controlled bending and straightening at joints.",
+    "sections": [
+      {
+        "heading": "Axial and Appendicular Skeleton",
+        "paragraphs": [
+          "The axial skeleton lies along the midline and includes the skull, vertebral column, sternum and ribs. The cranium protects the brain and the facial bones form the upper jaw and eye sockets; the mandible is the only movable skull bone. Vertebrae are typically 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral and 4 fused coccygeal in the usual teaching count, with cartilage discs allowing slight movement and shock absorption.",
+          "The rib cage consists of 12 pairs of ribs joined to the thoracic vertebrae behind and mostly to the sternum in front. The appendicular skeleton comprises the pectoral girdle with clavicle and scapula, the arms, the pelvic girdle formed by the hip bones, and the legs. An adult has about 206 separate bones; many infant bones fuse during growth, which explains the higher infant count."
+        ],
+        "bullets": [
+          "Axial: skull, vertebral column, sternum and ribs",
+          "Appendicular: shoulder girdle, arms, pelvic girdle and legs",
+          "Vertebral column protects the spinal cord and supports trunk posture",
+          "Ribs and sternum protect heart and lungs and move during breathing"
+        ],
+        "callout": "Exam trap: tendons connect muscle to bone, while ligaments connect bone to bone. Reversing these two is one of the commonest one-mark errors."
+      },
+      {
+        "heading": "Joints and Types of Movement",
+        "paragraphs": [
+          "Immovable joints such as sutures in the skull allow no movement and interlock the bones. Slightly movable joints, with cartilage between bones in the vertebral column and pubic symphysis, permit limited movement and absorb shock. Freely movable synovial joints have a fluid-filled cavity, articular cartilage and a capsule, allowing smooth movement.",
+          "A hinge joint such as elbow or knee moves in one plane. A ball-and-socket joint at shoulder or hip permits movement in many planes. The pivot joint between atlas and axis allows rotation of the head, and gliding joints at the wrist and ankle allow sliding. Ligaments hold bones together around joints, while surrounding muscles and the nervous system control the joint."
+        ],
+        "bullets": [
+          "Synovial fluid lubricates freely movable joints and reduces friction",
+          "Hinge: elbow and knee; ball-and-socket: shoulder and hip",
+          "Pivot: atlas and axis rotate the head side to side",
+          "Cartilage discs between vertebrae act as cushions"
+        ]
+      },
+      {
+        "heading": "Muscles and Antagonistic Action",
+        "paragraphs": [
+          "Skeletal muscle is voluntary and striated; its cells contain actin and myosin filaments. When a muscle contracts, myosin heads pull actin filaments inward using ATP and calcium released from the sarcoplasmic reticulum, so the muscle shortens and pulls its tendon. Muscles can only pull, never push, so they work in antagonistic pairs.",
+          "When biceps contracts, the forearm bends at the elbow and triceps relaxes. When triceps contracts, the elbow straightens and biceps relaxes. Smooth muscle in walls of the gut, bladder and blood vessels is involuntary and unstriated, while cardiac muscle is branched, involuntary and fatigue-resistant, with intercalated discs helping cells contract together."
+        ],
+        "bullets": [
+          "Skeletal muscle: voluntary, striated, attached to bones by tendons",
+          "Smooth muscle: involuntary, in gut and vessel walls",
+          "Cardiac muscle: involuntary, branched and never normally fatigues",
+          "Antagonistic pair: contraction of one relaxes the opposing muscle"
+        ]
+      },
+      {
+        "heading": "Disorders of Bones and Joints",
+        "paragraphs": [
+          "A fracture is a break in a bone; a compound fracture pierces the skin, while a greenstick fracture is an incomplete break common in children. Dislocation occurs when a bone is forced out of its joint socket, often at the shoulder. Sprains damage ligaments, and gout is painful inflammation caused by uric acid crystal deposition in joints.",
+          "Osteoarthritis involves wear of articular cartilage, while rheumatoid arthritis is autoimmune inflammation of synovial joints. Osteoporosis reduces bone mass and strength, especially after menopause, and is worsened by low calcium, vitamin D deficiency, inactivity and smoking. Rickets in children causes soft weakened bones from vitamin D or calcium deficiency; adequate sunlight, diet and exercise support healthy bone development."
+        ],
+        "bullets": [
+          "Fracture: broken bone; dislocation: bone leaves the joint socket; sprain: injured ligament",
+          "Osteoporosis: low bone density and fracture risk, linked to calcium and vitamin D",
+          "Rickets: soft bones in children from vitamin D deficiency",
+          "Gout: uric acid crystals in joints, often causing sudden severe pain"
+        ],
+        "table": {
+          "caption": "Joint types with examples examiners commonly ask",
+          "headers": [
+            "Joint type",
+            "Movement allowed",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Immovable suture",
+              "No movement",
+              "Bones of the skull cranium"
+            ],
+            [
+              "Slightly movable cartilaginous",
+              "Limited bending and compression",
+              "Between vertebrae; pubic symphysis"
+            ],
+            [
+              "Hinge synovial",
+              "One plane, back and forth",
+              "Elbow and knee"
+            ],
+            [
+              "Ball-and-socket synovial",
+              "Wide movement in many planes",
+              "Shoulder and hip"
+            ],
+            [
+              "Pivot synovial",
+              "Rotation around one axis",
+              "Atlas and axis of the neck"
+            ],
+            [
+              "Gliding synovial",
+              "Sliding over another bone",
+              "Wrist and ankle carpal and tarsal bones"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Spot the structure from a joint injury",
+        "problem": "A sports injury causes the forearm to swell at the elbow, the bone ends remain aligned, and movement is painful. Would you first suspect tendon, ligament or bone damage, and why?",
+        "solutionSteps": [
+          "Bone ends remain aligned, so a fracture or dislocation is less likely",
+          "Pain and swelling at a joint after twisting often mean stretched or torn ligaments holding bone to bone",
+          "Tendons connect muscle to bone and would more likely cause weakness of movement or pain where muscle attaches",
+          "Rest, support and medical assessment prevent further joint instability"
+        ],
+        "finalAnswer": "A sprain of ligaments is most likely because ligaments stabilise bone to bone at the joint."
+      },
+      {
+        "title": "Explain bending the elbow in three steps",
+        "problem": "Explain elbow flexion using antagonistic muscles, tendons and the joint involved.",
+        "solutionSteps": [
+          "Motor impulses make biceps brachii contract and shorten",
+          "Biceps pulls through its tendon on the radius, rotating the forearm at the hinge elbow joint",
+          "Triceps relaxes to allow flexion; reversing the pair extends the elbow"
+        ],
+        "finalAnswer": "Biceps contraction pulls the forearm up at the elbow hinge while triceps relaxes; extension reverses the roles."
+      }
+    ],
+    "rapidRevision": [
+      "Axial skeleton: skull, vertebral column, ribs and sternum",
+      "Appendicular skeleton: girdles, arms and legs",
+      "Adult skeleton has about 206 bones; infant bones fuse during growth",
+      "Immovable: skull sutures; freely movable synovial joints have fluid and cartilage",
+      "Hinge elbow and knee; ball-and-socket shoulder and hip; pivot atlas-axis",
+      "Tendon joins muscle to bone; ligament joins bone to bone",
+      "Muscles pull only, so antagonistic pairs produce controlled movement"
+    ],
+    "mnemonics": [
+      "Tendon Tears when muscle pulls Tight: tendon attaches muscle to bone",
+      "Ball-and-Socket Swings widely, like shoulder and hip; Hinge swings one way, like a door"
+    ],
+    "ncertHighlights": [
+      "Trap: cartilage is flexible connective tissue; bone is mineralised and rigid",
+      "Trap: a sprain damages ligaments, not tendons",
+      "Trap: rib pairs are 12, formed by ribs meeting sternum and vertebrae, not by the skull",
+      "Disorder link: vitamin D deficiency causes rickets in children and contributes to osteoporosis"
+    ],
+    "faqs": [
+      {
+        "question": "Why can muscles only pull and not push a bone?",
+        "answer": "Muscle fibres shorten during contraction and go slack when relaxed. They cannot lengthen actively to push a bone, so an opposing muscle is needed for the reverse movement."
+      },
+      {
+        "question": "What protects the brain and spinal cord?",
+        "answer": "The cranium protects the brain, the vertebral column surrounds the spinal cord, and cerebrospinal fluid cushions both against shock."
+      },
+      {
+        "question": "How is cartilage different from bone?",
+        "answer": "Cartilage has a firm flexible matrix and no calcium salts to the same extent, so it cushions joints and supports flexible structures; bone has a hard calcified matrix for strength."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-4-digestive-system-and-nutrition",
+    "slug": "digestive-system-and-nutrition",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 4,
+    "title": "Digestive System and Nutrition",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Mouth to rectum: enzymes, glands, absorption by villi and the roles of liver and pancreas in digestion.",
+    "readTime": "9 min",
+    "keyTakeaway": "Digestion breaks large insoluble food molecules into small soluble ones that can be absorbed. Mechanical breakdown, enzyme action, emulsification by bile and absorption across millions of intestinal villi convert food into materials for energy, growth and repair.",
+    "sections": [
+      {
+        "heading": "Alimentary Canal from Mouth to Stomach",
+        "paragraphs": [
+          "In the mouth teeth mechanically chew food, the tongue mixes it, and salivary glands secrete saliva containing salivary amylase and mucus. Amylase begins starch digestion to maltose, mucus lubricates the bolus, and saliva moistens food. Swallowing pushes the bolus into the oesophagus, where peristalsis, rhythmic muscle contractions behind the bolus, moves it to the stomach without digestion.",
+          "The stomach churns food with gastric juice containing hydrochloric acid, mucus and pepsinogen. Acid kills many microbes, provides the low pH pepsin needs, and converts pepsinogen to active pepsin, which starts protein digestion. Mucus protects the stomach wall from its own acid and enzymes. The resulting soupy chyme enters the small intestine in small amounts through the pyloric sphincter."
+        ],
+        "bullets": [
+          "Salivary amylase acts on cooked starch in the mouth",
+          "Hydrochloric acid in stomach activates pepsin and kills microbes",
+          "Pepsin digests proteins; rennin in infants curdles milk protein",
+          "Peristalsis moves food along the gut even if a person is upside down"
+        ],
+        "callout": "Exam trap: bile does not chemically digest fat. It emulsifies fat into tiny droplets, greatly increasing surface area so pancreatic lipase can work faster."
+      },
+      {
+        "heading": "Small Intestine, Absorption and Villi",
+        "paragraphs": [
+          "The small intestine is the main site of digestion and absorption. Pancreatic juice entering the duodenum contains amylase, trypsin and lipase; bile from the liver and gall bladder emulsifies fats; and intestinal juice completes digestion with peptidases, maltase, sucrase, lactase and lipase. Products are amino acids, fatty acids and glycerol, glucose, other simple sugars, vitamins, minerals and water.",
+          "The ileum wall has millions of villi, finger-like projections covered by a single layer of columnar cells. Each villus has a rich capillary network and a central lacteal lymph vessel. This structure gives enormous surface area, a short diffusion distance and a good blood supply. Glucose and amino acids enter blood capillaries and travel in the hepatic portal vein to the liver, while absorbed fats are packaged into droplets that enter lacteals and eventually reach the blood."
+        ],
+        "bullets": [
+          "Villi increase surface area and keep diffusion distance very short",
+          "Blood from intestine goes first to liver through hepatic portal vein",
+          "Fats enter lacteals; water-soluble nutrients enter capillaries",
+          "Large intestine absorbs water and mineral salts and forms faeces"
+        ]
+      },
+      {
+        "heading": "Liver and Pancreas as Digestive Glands",
+        "paragraphs": [
+          "The liver is the largest gland in the body and receives blood rich in absorbed nutrients from the intestine. It produces bile, stores glycogen, vitamins A, D and B12 and iron, breaks down old red blood cells, detoxifies alcohol and drugs, and converts toxic ammonia from protein breakdown into less toxic urea for excretion by kidneys. The gall bladder stores and concentrates bile but does not make it.",
+          "The pancreas has both exocrine tissue secreting alkaline digestive juice into the duodenum and endocrine islets of Langerhans secreting insulin and glucagon into blood. Pancreatic juice neutralises acidic stomach chyme so intestinal enzymes can act. Failure of insulin control causes diabetes mellitus, treated in the endocrine system chapter, but the dual role of pancreas is a frequent cross-system question."
+        ],
+        "bullets": [
+          "Liver makes bile; gall bladder only stores and concentrates it",
+          "Liver converts ammonia to urea and detoxifies harmful substances",
+          "Pancreatic juice is alkaline and neutralises stomach acid in duodenum",
+          "Pancreas is both exocrine digestive gland and endocrine gland of islets"
+        ]
+      },
+      {
+        "heading": "Balanced Diet and Deficiency Diseases",
+        "paragraphs": [
+          "A balanced diet supplies energy mainly from carbohydrates and fats, building and repair material from proteins, and protective substances from vitamins and minerals, plus water and roughage. Roughage or dietary fibre from whole grains, vegetables and fruits stimulates bowel movement and prevents constipation, though it is not digested by human enzymes. Requirements vary with age, sex, activity and physiological state such as pregnancy or lactation.",
+          "Deficiency diseases follow when a nutrient is missing for long. Vitamin C deficiency causes scurvy with bleeding gums; vitamin A deficiency causes night blindness; vitamin D deficiency causes rickets in children; iron or B12 deficiency causes anaemia; and severe protein deficiency in children can cause kwashiorkor with oedema and stunted growth. Iodine deficiency impairs thyroxine production and causes goitre, linking nutrition to the thyroid."
+        ],
+        "bullets": [
+          "Carbohydrates and fats supply energy; proteins build and repair tissues",
+          "Vitamin C deficiency: scurvy; vitamin A deficiency: night blindness",
+          "Iron deficiency: anaemia with reduced haemoglobin formation",
+          "Fibre aids bowel movement although human enzymes do not digest it"
+        ],
+        "table": {
+          "caption": "Digestive juices: where they act and what they digest",
+          "headers": [
+            "Juice and site",
+            "Enzyme or action",
+            "Substrate to products"
+          ],
+          "rows": [
+            [
+              "Saliva, mouth",
+              "Salivary amylase",
+              "Starch to maltose and dextrins"
+            ],
+            [
+              "Gastric juice, stomach",
+              "Pepsin in hydrochloric acid",
+              "Proteins to peptones and peptides"
+            ],
+            [
+              "Bile, duodenum",
+              "Emulsification, no enzyme",
+              "Large fat globules to fine droplets"
+            ],
+            [
+              "Pancreatic juice, duodenum",
+              "Amylase, trypsin, lipase",
+              "Starch, proteins and fats partly digested"
+            ],
+            [
+              "Intestinal juice, small intestine",
+              "Maltase, peptidases, lipase and others",
+              "Disaccharides, peptides and fats to absorbable units"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case spot: Blocked bile duct",
+        "problem": "A patient has pale bulky stools and difficulty digesting fatty food after gallstones block bile flow. Explain the symptoms from liver and gall bladder function.",
+        "solutionSteps": [
+          "The liver still makes bile, but blocked flow prevents bile reaching the duodenum in normal amount",
+          "Without emulsification, fat remains in large globules with small surface area for lipase",
+          "Undigested fat passes onward, giving pale bulky stools and poorer absorption of fat-soluble vitamins A, D, E and K",
+          "Pain may arise from gall bladder contraction attempting to expel bile against blockage"
+        ],
+        "finalAnswer": "Loss of bile emulsification slows fat digestion and fat absorption; bile is made by liver and stored in gall bladder."
+      },
+      {
+        "title": "Why absorption fails after extensive intestinal damage",
+        "problem": "Severe disease destroys many intestinal villi. Predict effects on nutrition, using the normal design of villi.",
+        "solutionSteps": [
+          "Villi normally provide a huge surface area with a one-cell-thick covering and dense capillaries",
+          "Villous loss reduces contact between digested food and absorbing cells and lengthens diffusion paths",
+          "Less glucose, amino acids, fats and vitamins enter blood and lymph, causing weight loss and deficiencies",
+          "Reduced water absorption can also cause persistent diarrhoea"
+        ],
+        "finalAnswer": "Villous damage cuts the absorptive area and blood supply, so even well-digested food is poorly absorbed."
+      }
+    ],
+    "rapidRevision": [
+      "Mouth: chewing, saliva and salivary amylase start starch digestion",
+      "Stomach: acid and pepsin digest protein; mucus protects stomach wall",
+      "Small intestine: pancreatic juice, bile and intestinal juice complete digestion",
+      "Villi absorb nutrients into capillaries and fats mainly into lacteals",
+      "Hepatic portal vein carries absorbed nutrients first to the liver",
+      "Liver makes bile and urea, stores glycogen and detoxifies; gall bladder stores bile",
+      "Large intestine absorbs water; rectum stores faeces until egestion"
+    ],
+    "mnemonics": [
+      "Small Intestine Shortens Big Molecules: it completes digestion and absorbs the pieces",
+      "Bile Breaks fat into droplets but does not digest it chemically"
+    ],
+    "ncertHighlights": [
+      "Trap: bile has no enzyme; lipase does the chemical digestion of fat",
+      "Trap: digestion is not absorption; most absorption occurs in ileum, not stomach",
+      "Trap: gall bladder stores bile, liver manufactures it",
+      "Trap: roughage is not digested but is essential for bowel movement"
+    ],
+    "faqs": [
+      {
+        "question": "Why does food not digest the stomach wall itself?",
+        "answer": "A mucus layer and bicarbonate-rich secretions protect the epithelium, and pepsin is activated by acid in the lumen rather than inside stomach cells."
+      },
+      {
+        "question": "Where does absorbed fat go first?",
+        "answer": "Fatty acids and glycerol are rebuilt into fat droplets in intestinal cells, enter lacteals and lymph, and reach the blood near the neck veins before delivery to tissues and liver."
+      },
+      {
+        "question": "What is the hepatic portal vein?",
+        "answer": "It carries nutrient-rich blood from stomach and intestines directly to the liver so nutrients can be processed and toxins removed before entering general circulation."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-5-respiratory-system",
+    "slug": "respiratory-system",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 5,
+    "title": "Respiratory System",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Breathing mechanism, alveolar exchange, lung volumes, tissue respiration, altitude effects and control of breathing.",
+    "readTime": "9 min",
+    "keyTakeaway": "Air reaches hundreds of millions of alveoli where oxygen loads onto haemoglobin and carbon dioxide is removed. Ventilation is driven by diaphragm and intercostal muscles changing thoracic pressure, while blood carbon dioxide and acidity regulate breathing rate and tissue cells carry out aerobic respiration.",
+    "sections": [
+      {
+        "heading": "Air Pathway and Alveolar Design",
+        "paragraphs": [
+          "Air enters through the nostrils, where hairs and mucus trap particles and blood vessels warm the air. It passes through the pharynx and larynx into the trachea, whose C-shaped cartilage rings keep it open. The trachea divides into bronchi, which branch into bronchioles inside the lungs. Ciliated cells and mucus in these passages sweep trapped particles upward.",
+          "Each bronchiole ends in clusters of alveoli, tiny air sacs with walls one cell thick, a moist inner surface and a dense capillary network. Surfactant lowers surface tension and prevents alveoli collapsing. This design gives a very large surface area, a short diffusion distance and a continuous blood supply, all ideal for gas exchange by diffusion down partial-pressure gradients."
+        ],
+        "bullets": [
+          "Tracheal cartilage rings prevent collapse during breathing",
+          "Alveoli: thin wall, moist surface, dense capillaries for diffusion",
+          "Oxygen partial pressure is higher in alveolar air than in venous blood",
+          "Carbon dioxide diffuses from blood into alveoli in the opposite direction"
+        ],
+        "callout": "Exam trap: exchange of gases occurs in alveoli, not in trachea or bronchi. Those passages only conduct air to and from the exchange surface."
+      },
+      {
+        "heading": "Mechanism of Breathing",
+        "paragraphs": [
+          "During inspiration the diaphragm contracts and flattens, external intercostal muscles lift the ribs up and out, and thoracic volume increases. Pressure inside the thorax falls below atmospheric pressure, so air flows into the lungs and they expand. Inspiration is an active process requiring muscle contraction.",
+          "During quiet expiration the diaphragm relaxes and domes upward, ribs fall back under elastic recoil, thoracic volume decreases and pressure rises, forcing air out. Forced expiration uses abdominal and internal intercostal muscles. The pleural membranes around each lung allow the lung surface to slide smoothly as it expands and contracts within the thoracic cavity."
+        ],
+        "bullets": [
+          "Inspiration: diaphragm flattens, ribs lift, volume up, pressure down, air in",
+          "Quiet expiration: diaphragm domes, ribs fall, volume down, pressure up, air out",
+          "Quiet expiration is largely passive elastic recoil",
+          "Air always moves from higher pressure to lower pressure"
+        ]
+      },
+      {
+        "heading": "Lung Volumes, Altitude and Hypoxia",
+        "paragraphs": [
+          "Tidal volume is the air moved in or out during quiet breathing, about 500 mL in an adult. Inspiratory and expiratory reserve volumes are the extra air that can be taken in or forced out. Vital capacity is the maximum air expired after maximum inspiration, typically around 4 to 5 litres in adult males and 3 to 4 litres in adult females, varying with size and training. Residual volume remains in the lungs even after forced expiration and prevents complete collapse.",
+          "At high altitude atmospheric pressure and oxygen partial pressure fall, so less oxygen diffuses into blood. The body breathes faster and deeper, heart rate rises, and over days produces more red blood cells. Rapid ascent can cause headache, nausea and breathlessness called mountain sickness or hypoxia. Gradual ascent and acclimatisation reduce risk, which is why mountaineers ascend slowly."
+        ],
+        "bullets": [
+          "Tidal volume about 500 mL; vital capacity is tidal plus both reserves",
+          "Residual volume cannot be expired and keeps alveoli partly open",
+          "Altitude lowers oxygen partial pressure, causing hypoxia",
+          "Acclimatisation increases breathing rate and red blood cell production"
+        ]
+      },
+      {
+        "heading": "Tissue Respiration and Breathing Control",
+        "paragraphs": [
+          "Cellular respiration in mitochondria oxidises glucose with oxygen to release usable energy as ATP, producing carbon dioxide and water. Anaerobic respiration in muscles during intense exercise produces lactic acid without oxygen and yields less ATP; during recovery extra oxygen is needed to oxidise lactate and restore stores, historically called oxygen debt. Oxygen carried by haemoglobin is unloaded where tissues have low oxygen partial pressure and high carbon dioxide.",
+          "The medulla oblongata contains respiratory centres sensitive mainly to carbon dioxide and blood acidity through chemoreceptors. Rising blood carbon dioxide lowers pH and increases breathing rate and depth; falling carbon dioxide reduces the drive. Stretch receptors in lungs limit over-inflation. Voluntary control from the cerebrum can briefly override automatic breathing, but rising carbon dioxide soon forces breathing again."
+        ],
+        "bullets": [
+          "Aerobic respiration: glucose plus oxygen gives carbon dioxide, water and ATP in mitochondria",
+          "Anaerobic muscle respiration produces lactic acid and less ATP",
+          "Blood carbon dioxide and pH, sensed in medulla, are the main breathing stimulus",
+          "Haemoglobin loads oxygen in lungs and unloads it in respiring tissues"
+        ],
+        "table": {
+          "caption": "Respiratory volumes named in CISCE questions (adult approximations)",
+          "headers": [
+            "Term",
+            "Meaning",
+            "Approximate value"
+          ],
+          "rows": [
+            [
+              "Tidal volume",
+              "Air breathed in or out in quiet breathing",
+              "About 500 mL"
+            ],
+            [
+              "Inspiratory reserve volume",
+              "Extra air taken in after a normal inspiration",
+              "About 1900 to 3300 mL, varies"
+            ],
+            [
+              "Expiratory reserve volume",
+              "Extra air forced out after normal expiration",
+              "About 700 to 1200 mL, varies"
+            ],
+            [
+              "Vital capacity",
+              "Maximum expiration after maximum inspiration",
+              "About 3 to 5 litres, varies with size and sex"
+            ],
+            [
+              "Residual volume",
+              "Air remaining after forced expiration",
+              "About 1000 to 1200 mL"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Experiment spot: Bell-jar model of breathing",
+        "problem": "In a model, pulling a rubber sheet at the base downward makes air rush into balloons tied to glass tubes, and releasing it pushes air out. Map the model parts to the body and state the pressure change in each phase.",
+        "solutionSteps": [
+          "Rubber sheet represents diaphragm; glass case is thoracic cavity and balloons are lungs",
+          "Pulling the sheet down increases thoracic volume and lowers pressure, so air enters as in inspiration",
+          "Releasing the sheet lets it dome up, volume falls and pressure rises, so air leaves as in expiration",
+          "The model shows ventilation only; gas exchange still occurs across alveolar walls in the real lung"
+        ],
+        "finalAnswer": "Diaphragm flattening lowers thoracic pressure and draws air in; relaxation raises pressure and expels air."
+      },
+      {
+        "title": "Case spot: Breathlessness at high altitude",
+        "problem": "A trekker ascending rapidly to 4000 metres develops headache and rapid breathing, while local porters living there breathe normally at rest. Explain both observations.",
+        "solutionSteps": [
+          "At altitude, lower barometric pressure means lower oxygen partial pressure in alveolar air",
+          "Less oxygen diffuses into blood, arterial oxygen falls and chemoreceptors drive faster, deeper breathing",
+          "Rapid ascent gives no time for acclimatisation, causing hypoxia symptoms",
+          "Long-term residents adapt with deeper breathing, larger chest capacity and more haemoglobin and red cells"
+        ],
+        "finalAnswer": "Low oxygen partial pressure at altitude causes hypoxia; acclimatisation restores adequate oxygen delivery over days to generations."
+      }
+    ],
+    "rapidRevision": [
+      "Exchange surface is the alveolus: thin, moist, huge area, rich capillaries",
+      "Inspiration is active: diaphragm flattens and ribs lift, pressure falls",
+      "Quiet expiration is passive elastic recoil as volume falls and pressure rises",
+      "Tidal volume about 500 mL; residual volume remains after forced expiration",
+      "Vital capacity equals tidal volume plus inspiratory and expiratory reserves",
+      "Altitude lowers oxygen partial pressure and causes hypoxia without acclimatisation",
+      "Rising blood carbon dioxide and falling pH increase breathing rate via medulla"
+    ],
+    "mnemonics": [
+      "Down Diaphragm, Air Down in: flattening diaphragm draws air downward into lungs",
+      "CO2 Calls for more breaths: rising blood carbon dioxide stimulates the medulla"
+    ],
+    "ncertHighlights": [
+      "Trap: quiet expiration does not need muscle contraction in the same active way as inspiration",
+      "Trap: diaphragm doming pushes air out; flattening pulls air in",
+      "Trap: residual volume means lungs never empty completely",
+      "Trap: breathing (ventilation) and respiration (cellular ATP production) are different processes"
+    ],
+    "faqs": [
+      {
+        "question": "Why do alveoli have such thin walls and many capillaries?",
+        "answer": "Thin walls shorten the diffusion path and dense capillaries maintain partial-pressure gradients, so oxygen and carbon dioxide exchange rapidly and efficiently."
+      },
+      {
+        "question": "Why do we breathe faster during exercise?",
+        "answer": "Muscles produce more carbon dioxide and acidity. Chemoreceptors detect this and the medulla increases breathing rate and depth to supply oxygen and remove carbon dioxide."
+      },
+      {
+        "question": "Can all air be breathed out of the lungs?",
+        "answer": "No. Residual volume stays in alveoli and airways after maximum expiration, keeping some airways open and preventing lung collapse."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-6-circulatory-system-blood-and-heart",
+    "slug": "circulatory-system-blood-and-heart",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 6,
+    "title": "Circulatory System: Blood and Heart",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Blood composition and clotting, heart structure and double circulation, pulse and blood pressure, ABO and Rh groups, hepatic portal system and lymph.",
+    "readTime": "10 min",
+    "keyTakeaway": "Blood transports oxygen, food, hormones, wastes, heat and defence cells. The four-chambered heart drives separate pulmonary and systemic circuits so oxygenated and deoxygenated blood do not mix, while vessels, valves and lymph return maintain delivery and tissue drainage.",
+    "sections": [
+      {
+        "heading": "Blood Composition and Clotting",
+        "paragraphs": [
+          "Blood is about 55 percent plasma and 45 percent formed elements by volume. Plasma is mostly water with proteins, dissolved food, gases, salts, hormones and wastes. Red blood cells are biconcave discs without a nucleus in mammals, packed with haemoglobin whose four haem groups each bind one oxygen molecule reversibly. Their shape and flexibility suit them to squeeze through capillaries and load and unload oxygen efficiently.",
+          "White blood cells defend the body: phagocytes engulf microbes and lymphocytes produce antibodies and mediate immunity. Platelets are cell fragments from megakaryocytes that initiate clotting. When a vessel is cut, platelets and damaged tissue trigger conversion of soluble fibrinogen to insoluble fibrin threads, which trap cells and form a clot and scab. Calcium ions and vitamin K-dependent factors are needed, and the natural anticoagulant heparin prevents clotting inside intact vessels."
+        ],
+        "bullets": [
+          "Plasma carries dissolved substances; cells carry oxygen and defence",
+          "Haemoglobin binds oxygen in lungs and releases it in tissues",
+          "Fibrinogen to fibrin forms the mesh of a blood clot",
+          "Lymph is plasma-like fluid drained from tissues, rich in lymphocytes"
+        ],
+        "callout": "Exam trap: blood groups depend on antigens on red cells and antibodies in plasma. Group O cells have no A or B antigens, but group O plasma contains both anti-A and anti-B."
+      },
+      {
+        "heading": "Heart Structure and Double Circulation",
+        "paragraphs": [
+          "The heart is a muscular pump between the lungs with four chambers separated by a septum. The right atrium receives deoxygenated blood from superior and inferior venae cavae; after passing the tricuspid valve the right ventricle pumps it through the pulmonary artery to the lungs. The left atrium receives oxygenated blood from pulmonary veins; the mitral or bicuspid valve leads to the thick-walled left ventricle, which pumps blood into the aorta for the systemic circuit.",
+          "In double circulation blood passes through the heart twice for each complete circuit: pulmonary circulation to lungs and systemic circulation to body. This keeps oxygenated blood at high pressure for tissues and prevents mixing. Valves prevent backflow: atrioventricular valves between atria and ventricles and semilunar valves at pulmonary artery and aorta exits. Chordae tendineae anchor atrioventricular valves so they do not invert under ventricular pressure."
+        ],
+        "bullets": [
+          "Right side: deoxygenated blood to lungs; left side: oxygenated blood to body",
+          "Left ventricular wall is thickest because it drives systemic circulation",
+          "Pulmonary artery carries deoxygenated blood; pulmonary veins carry oxygenated blood",
+          "Septum prevents mixing of oxygenated and deoxygenated blood"
+        ]
+      },
+      {
+        "heading": "Cardiac Cycle, Pulse and Blood Pressure",
+        "paragraphs": [
+          "The sino-atrial node in the right atrium acts as pacemaker, generating impulses that spread over atria causing atrial systole. After a delay at the atrio-ventricular node, impulses pass through the bundle of His and Purkyne fibres to ventricles, causing ventricular systole slightly later. One cardiac cycle lasts about 0.8 seconds at rest, giving roughly 72 beats per minute; stroke volume about 70 mL gives cardiac output near 5 litres per minute.",
+          "Pulse is the wave of expansion felt in arteries when the left ventricle contracts. Blood pressure measured with a sphygmomanometer is recorded as systolic over diastolic pressure in millimetres of mercury, typically about 120 over 80 for a resting healthy adult. Systolic pressure peaks during ventricular systole; diastolic pressure is maintained during diastole by elastic arteries. Persistent high pressure, hypertension, strains heart and vessels and raises stroke and kidney disease risk."
+        ],
+        "bullets": [
+          "SAN pacemaker starts each beat; AV node delays impulse to ventricles",
+          "Cardiac cycle about 0.8 seconds; output about 5 litres per minute at rest",
+          "Pulse reflects ventricular systole in arterial walls",
+          "Normal blood pressure often quoted near 120/80 mmHg, varies with activity"
+        ]
+      },
+      {
+        "heading": "Blood Groups, Hepatic Portal System and Lymph",
+        "paragraphs": [
+          "ABO grouping rests on A and B antigens on red cells. Group A cells carry A antigen and plasma anti-B; group B carries B and anti-A; group AB carries both and neither antibody; group O carries neither and both antibodies. For red-cell transfusion the safe rule taught at this level is that O negative is the universal donor and AB positive the universal recipient, because donor cells lack the major antigens attacked by recipient plasma, though modern practice matches blood closely.",
+          "The hepatic portal vein is unusual because it carries blood from capillaries of stomach and intestines directly to capillaries in the liver rather than back to heart. The liver removes excess glucose to store as glycogen, processes amino acids, detoxifies substances and stores vitamins. Hepatic vein then returns blood to inferior vena cava. Lymph formed from tissue fluid returns to venous blood via lymphatic vessels and nodes and carries absorbed fats and lymphocytes."
+        ],
+        "bullets": [
+          "Rh positive means D antigen present on red cells; Rh negative lacks it",
+          "Rh negative mother carrying Rh positive foetus can be sensitised, risking haemolytic disease in later pregnancies",
+          "Hepatic portal vein: gut capillaries to liver capillaries, then to heart",
+          "Lymph drains excess tissue fluid and carries fats from lacteals to blood"
+        ],
+        "table": {
+          "caption": "ABO blood groups: antigens, plasma antibodies and transfusion for red cells",
+          "headers": [
+            "Group",
+            "Antigens on red cells",
+            "Antibodies in plasma",
+            "Can receive red cells from"
+          ],
+          "rows": [
+            [
+              "A",
+              "A",
+              "Anti-B",
+              "A and O"
+            ],
+            [
+              "B",
+              "B",
+              "Anti-A",
+              "B and O"
+            ],
+            [
+              "AB",
+              "A and B",
+              "Neither",
+              "A, B, AB and O"
+            ],
+            [
+              "O",
+              "Neither",
+              "Anti-A and anti-B",
+              "O only"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Spot the vessel from pressure and valves",
+        "problem": "A vessel has thick elastic walls, no valves, blood under high pressure moving away from the heart. A second vessel is thin-walled with pocket valves and blood moving toward the heart. Identify them and explain the design links.",
+        "solutionSteps": [
+          "Thick elastic wall, high pressure and flow away from heart identify an artery, which smooths pulsatile flow",
+          "Veins return blood at low pressure, so thin walls suffice but valves prevent backflow toward tissues",
+          "Capillaries, though not described, would be one cell thick for exchange",
+          "Pulmonary artery is the exception carrying deoxygenated blood away from the right ventricle"
+        ],
+        "finalAnswer": "First vessel is an artery, second is a vein; wall structure and valves match pressure and direction of flow."
+      },
+      {
+        "title": "Blood group reasoning: A patient needs blood",
+        "problem": "A patient has group B positive blood. Which ABO red-cell groups can be transfused in an emergency, and why would group A be dangerous?",
+        "solutionSteps": [
+          "Group B red cells carry B antigen and plasma contains anti-A",
+          "Donor A cells carry A antigen and would be attacked and clumped by recipient anti-A",
+          "Donor B cells match the recipient antigen and donor O cells carry neither A nor B antigen",
+          "Rh positive recipient can receive Rh positive or Rh negative red cells in this simplified teaching rule"
+        ],
+        "finalAnswer": "Group B or O red cells are compatible; group A cells would agglutinate because of recipient anti-A antibody."
+      }
+    ],
+    "rapidRevision": [
+      "Plasma about 55 percent; red cells carry haemoglobin and oxygen",
+      "Fibrin threads formed from fibrinogen trap cells to clot a wound",
+      "Right heart pumps deoxygenated blood to lungs; left heart pumps oxygenated blood to body",
+      "Pulmonary artery is deoxygenated and pulmonary veins are oxygenated",
+      "SAN is pacemaker; cardiac cycle about 0.8 seconds at rest",
+      "Group O cells have no A or B antigens; AB plasma has neither anti-A nor anti-B",
+      "Hepatic portal vein carries gut blood to liver before general circulation"
+    ],
+    "mnemonics": [
+      "Right to Lungs, Left to Body: trace double circulation through the four chambers",
+      "O is the universal donor of cells because it has No antigens: O for none on the cell"
+    ],
+    "ncertHighlights": [
+      "Trap: arteries always carry blood away from heart, veins toward it, whatever the oxygen level",
+      "Trap: universal recipient refers to red cells in the school rule; plasma compatibility is reversed",
+      "Trap: hepatic portal blood goes to liver first, not directly to heart",
+      "Heart sounds are valve closures; the heartbeat impulse sequence begins at the SAN"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the left ventricle wall thicker than the right?",
+        "answer": "It must pump blood through the long systemic circuit to the whole body at high pressure, whereas the right ventricle only supplies the short pulmonary circuit to the lungs."
+      },
+      {
+        "question": "What does the lymphatic system do that blood does not?",
+        "answer": "It drains excess interstitial fluid, returns escaped plasma proteins and carries absorbed fats and lymphocytes from tissues and intestine back to venous blood."
+      },
+      {
+        "question": "Why must donated blood be matched?",
+        "answer": "If donor red-cell antigens meet opposite recipient antibodies, cells agglutinate and block vessels, so ABO and Rh compatibility must be checked."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-7-excretory-system",
+    "slug": "excretory-system",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 7,
+    "title": "Excretory System",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Kidney and nephron, ultrafiltration, selective reabsorption and secretion, normal and abnormal urine, dialysis, stones and gout.",
+    "readTime": "10 min",
+    "keyTakeaway": "Each kidney contains about a million nephrons that filter blood, reabsorb useful substances and secrete wastes to make urine. Controlling water, salts, pH and nitrogenous waste keeps internal fluid composition stable even when diet and fluid intake change.",
+    "sections": [
+      {
+        "heading": "Kidney Structure and the Nephron",
+        "paragraphs": [
+          "The kidneys are bean-shaped retroperitoneal organs supplied by renal arteries and drained by renal veins, with ureters carrying urine to the urinary bladder and the urethra expelling it. Inside, the cortex contains renal corpuscles and convoluted tubules, while medullary pyramids contain loops of Henle and collecting ducts. The structural and functional unit is the nephron, roughly a million per kidney with wide individual variation.",
+          "Blood enters the glomerulus, a capillary tuft inside Bowmans capsule. Filtrate passes through proximal convoluted tubule, loop of Henle, distal convoluted tubule and collecting duct. Peritubular capillaries and vasa recta surround the tubule and return reabsorbed substances to blood. This arrangement places filtration, reabsorption and secretion in sequence along one tubule."
+        ],
+        "bullets": [
+          "Nephron: glomerulus, Bowmans capsule, tubule and collecting duct",
+          "Renal artery brings blood to kidney; renal vein drains filtered blood",
+          "Ureter carries urine to bladder; urethra expels urine from body",
+          "Loop of Henle helps concentrate urine in medulla"
+        ],
+        "callout": "Exam trap: glomerular filtrate normally contains glucose but no cells or plasma proteins, whereas normal final urine contains no glucose because it is fully reabsorbed."
+      },
+      {
+        "heading": "Ultrafiltration at the Glomerulus",
+        "paragraphs": [
+          "High hydrostatic pressure in glomerular capillaries forces water, glucose, amino acids, salts, urea and other small molecules through fenestrated endothelium, basement membrane and podocyte slits into Bowmans capsule. Red cells, white cells, platelets and plasma proteins are too large to pass and remain in blood. About 180 litres of filtrate form daily in both kidneys, far more than final urine volume.",
+          "Ultrafiltration is therefore a pressure-driven, non-selective sieve based mainly on size. Anything small enough enters the capsular filtrate, including useful glucose and harmful drugs. Selectivity for what the body keeps is achieved later by tubular reabsorption, while secretion adds particular substances the body needs to remove."
+        ],
+        "bullets": [
+          "Filter size excludes cells and plasma proteins normally",
+          "Glucose, amino acids, salts, urea and water enter filtrate",
+          "Very high filtrate volume is reduced by reabsorption",
+          "Protein in urine suggests glomerular damage or nephritis"
+        ]
+      },
+      {
+        "heading": "Reabsorption, Secretion and Urine Formation",
+        "paragraphs": [
+          "In the proximal tubule almost all glucose and amino acids, most sodium, chloride, bicarbonate and water are reabsorbed by active transport and osmosis into peritubular capillaries. The loop of Henle uses countercurrent exchange to build medullary salt concentration, allowing collecting ducts under antidiuretic hormone ADH to reabsorb more water when the body is dehydrated. Aldosterone in the distal tubule increases sodium reabsorption and potassium secretion.",
+          "Tubular secretion moves hydrogen ions, potassium, creatinine, drugs and toxins from capillary blood into tubule fluid, fine-tuning blood pH and removing substances that escaped filtration. Final urine, normally about 1 to 1.5 litres daily depending on intake and losses, is about 95 percent water with urea near 2 percent plus salts and creatinine. Micturition is controlled emptying of the bladder, distinct from urine formation."
+        ],
+        "bullets": [
+          "Proximal tubule reabsorbs all normal glucose and amino acids",
+          "ADH increases water reabsorption from collecting duct",
+          "Aldosterone conserves sodium and increases potassium secretion",
+          "Tubular secretion removes hydrogen ions, drugs and creatinine"
+        ]
+      },
+      {
+        "heading": "Abnormal Urine, Dialysis, Stones and Gout",
+        "paragraphs": [
+          "Glucose in urine suggests diabetes mellitus when blood glucose exceeds the renal threshold and transporters saturate. Proteinuria may follow glomerular damage, blood can arise from stones or infection, pus and cells suggest urinary infection, ketones appear in uncontrolled diabetes, and bile pigments indicate liver disease or jaundice. Colour, volume and specific gravity also change with dehydration, kidney failure or hormonal disorders.",
+          "When kidneys fail, haemodialysis passes blood over an artificial semipermeable membrane against dialysate lacking urea and excess salts, so wastes diffuse out while useful substances remain. Kidney stones, often calcium oxalate, form when urine is concentrated and crystals precipitate, causing severe pain and possible obstruction. Gout is caused by excess uric acid crystallising in joints. Skin sweat, lungs and liver also excrete water, salts, carbon dioxide and urea respectively."
+        ],
+        "bullets": [
+          "Normal urine: no glucose, protein, blood or ketones in significant amount",
+          "Dialysis removes wastes by diffusion across a membrane when kidneys fail",
+          "Calcium oxalate stones can obstruct ureter and cause renal colic",
+          "Gout: uric acid crystals in joints from excess purine breakdown"
+        ],
+        "table": {
+          "caption": "Three steps of urine formation",
+          "headers": [
+            "Process",
+            "Site",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Ultrafiltration",
+              "Glomerulus and Bowmans capsule",
+              "Water and small solutes forced out; cells and proteins retained"
+            ],
+            [
+              "Selective reabsorption",
+              "Proximal tubule, loop, distal tubule and collecting duct",
+              "Glucose, amino acids, most water and salts return to blood"
+            ],
+            [
+              "Tubular secretion",
+              "Distal and proximal tubule capillaries",
+              "Hydrogen ions, potassium, creatinine, drugs and toxins added to tubule"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Urine test spot: Sugar and protein found",
+        "problem": "A urine sample tests positive for both glucose and protein. Explain the separate mechanisms that could allow each substance into final urine.",
+        "solutionSteps": [
+          "Glucose is normally filtered but completely reabsorbed in proximal tubule; in diabetes high blood glucose saturates transporters and excess escapes",
+          "Protein is normally retained at glomerular filter because of its large size and charge barrier",
+          "Proteinuria therefore suggests increased glomerular permeability or damage, as in nephritis",
+          "Finding both points to systemic metabolic disease plus possible kidney filter damage rather than one simple cause"
+        ],
+        "finalAnswer": "Glucose appears when reabsorption saturates in high blood sugar; protein appears when the glomerular filter leaks."
+      },
+      {
+        "title": "Why dialysate contains glucose but no urea",
+        "problem": "Dialysis fluid contains salts and glucose at near-normal blood levels but no urea. Explain the design using diffusion across the machine membrane.",
+        "solutionSteps": [
+          "Blood and dialysate are separated by a semipermeable membrane with pores for small molecules",
+          "Urea concentration is high in patient blood and zero in fresh dialysate, so urea diffuses out and is carried away",
+          "Glucose at similar levels on both sides has no net gradient and is not lost excessively",
+          "Cells and plasma proteins are too large to cross and remain in blood"
+        ],
+        "finalAnswer": "Dialysis exploits concentration gradients: wastes diffuse out while useful substances at plasma levels are retained."
+      }
+    ],
+    "rapidRevision": [
+      "Nephron filters, reabsorbs and secretes; kidney makes urine, bladder stores it",
+      "Ultrafiltration occurs under pressure at glomerulus into Bowmans capsule",
+      "Normal filtrate has glucose and no protein; normal urine has neither",
+      "Proximal tubule reabsorbs nearly all glucose, amino acids and most water and salts",
+      "ADH conserves water; aldosterone conserves sodium",
+      "About 180 litres filtered daily become about 1 to 1.5 litres urine",
+      "Dialysis removes waste by diffusion when kidneys fail"
+    ],
+    "mnemonics": [
+      "Filter/Reabsorb/Secret: first sieve at glomerulus, then reclaim useful, then send out extra waste",
+      "No Protein in the Pot normally: proteins stay in blood at the glomerulus"
+    ],
+    "ncertHighlights": [
+      "Trap: urine formation in nephron is not the same event as micturition from bladder",
+      "Trap: glucose is present in filtrate but absent from normal urine",
+      "Trap: liver makes urea from ammonia; kidney excretes it, so liver is excretory in function",
+      "Trap: gout is uric acid in joints, kidney stones are often calcium oxalate in urinary tract"
+    ],
+    "faqs": [
+      {
+        "question": "Why is so much more filtrate formed than urine passed?",
+        "answer": "Most filtrate is reabsorbed. About 180 litres are filtered daily but roughly 99 percent of water and useful solutes return to blood, leaving 1 to 1.5 litres as urine."
+      },
+      {
+        "question": "How does ADH affect urine volume?",
+        "answer": "When the body is dehydrated ADH rises and collecting ducts become more permeable to water. More water is reabsorbed, producing a smaller volume of concentrated urine."
+      },
+      {
+        "question": "What other organs help in excretion?",
+        "answer": "Lungs expel carbon dioxide and water vapour, skin loses water salts and trace urea in sweat, and liver converts toxic ammonia to urea and removes some pigments and drugs."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-8-nervous-system-and-sense-organs",
+    "slug": "nervous-system-and-sense-organs",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 8,
+    "title": "Nervous System and Sense Organs",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Neuron and synapse, brain regions, reflex arc, autonomic control, and structure and defects of eye and ear with stereoscopic vision.",
+    "readTime": "10 min",
+    "keyTakeaway": "The nervous system detects stimuli, processes information and coordinates rapid responses. Neurons transmit impulses to synapses, spinal reflex arcs protect the body quickly, the autonomic system regulates internal organs, and the eye and ear convert light and sound into nerve impulses for interpretation in the brain.",
+    "sections": [
+      {
+        "heading": "Neuron, Synapse and Nerve Impulse",
+        "paragraphs": [
+          "A neuron has a cell body with nucleus, dendrites that receive signals, and usually one long axon that conducts the impulse away. Many axons are insulated by myelin made by Schwann cells, with gaps at nodes of Ranvier where the impulse is regenerated rapidly. Axon terminals form synapses with the next neuron or effector, where electrical impulse causes vesicles to release neurotransmitter such as acetylcholine or noradrenaline.",
+          "Sensory neurons carry impulses from receptors to central nervous system, motor neurons carry commands to muscles and glands, and relay or interneurons connect them within brain and spinal cord. The sodium-potassium pump maintains membrane potential; when a threshold stimulus arrives, ion channels open and a propagating action potential travels without fading. Synaptic delay and chemical messengers allow integration and one-way transmission."
+        ],
+        "bullets": [
+          "Dendrites receive; axon conducts away from cell body",
+          "Myelin speeds conduction; nodes of Ranvier are gaps in myelin",
+          "Synapse converts electrical signal to chemical neurotransmitter signal",
+          "Sensory to CNS, relay within CNS, motor to effector"
+        ],
+        "callout": "Exam trap: impulses travel across a synapse chemically, but along an axon electrically. Neurotransmitter is released into the synaptic cleft, not passed through the axon itself."
+      },
+      {
+        "heading": "Brain, Spinal Cord and Reflex Arc",
+        "paragraphs": [
+          "The brain has the cerebrum for conscious thought, memory, language and voluntary movement; the cerebellum for balance, posture and coordination of fine movement; and the brain stem where midbrain, pons and medulla relay signals and control breathing, heart rate, blood pressure, swallowing and vomiting. Twelve pairs of cranial nerves arise from the brain and 31 pairs of spinal nerves from the spinal cord.",
+          "A reflex arc is the fastest protective pathway: receptor detects stimulus, sensory neuron goes to spinal cord, relay neuron connects to motor neuron, effector muscle responds. Knee-jerk and withdrawal reflexes bypass conscious decision, although the brain becomes aware afterwards. Spinal cord also relays ascending sensory and descending motor tracts between brain and body, protected by vertebrae and cerebrospinal fluid."
+        ],
+        "bullets": [
+          "Cerebrum: intelligence and voluntary action; cerebellum: balance and coordination",
+          "Medulla: breathing, heartbeat and reflex centres",
+          "Reflex arc: receptor, sensory, relay, motor, effector",
+          "Cranial nerves 12 pairs; spinal nerves 31 pairs"
+        ]
+      },
+      {
+        "heading": "Autonomic System and Eye Structure",
+        "paragraphs": [
+          "The autonomic nervous system controls involuntary organs in two opposing divisions. Sympathetic nerves prepare the body for emergency activity: heart rate rises, pupils dilate, bronchi open and digestion slows. Parasympathetic nerves, especially the vagus, promote rest and digestion: heart slows, pupils constrict and gut activity increases. Many organs receive dual innervation and overall tone balances the two systems.",
+          "The eyeball has cornea and lens focusing light, iris controlling pupil size, ciliary muscles changing lens shape for accommodation, retina with rods for dim light and cones for colour and detail, fovea for sharpest vision, and blind spot at optic disc where no photoreceptors occur. Aqueous humour fills the front chamber and vitreous humour the main cavity, maintaining shape and optical clarity."
+        ],
+        "bullets": [
+          "Sympathetic: fight or flight; parasympathetic: rest and digest",
+          "Rods detect dim light; cones detect colour and fine detail",
+          "Accommodation changes lens thickness for near and far objects",
+          "Blind spot has optic nerve fibres but no rods or cones"
+        ]
+      },
+      {
+        "heading": "Ear, Stereoscopic Vision and Eye Defects",
+        "paragraphs": [
+          "Sound waves collected by the pinna travel down the auditory canal to the tympanum. Malleus, incus and stapes ossicles amplify vibrations to the oval window of the cochlea, where fluid waves bend hair cells and generate impulses in the auditory nerve. Semicircular canals and vestibule detect rotation and balance, sending signals through the vestibular nerve. The Eustachian tube equalises pressure on both sides of the eardrum via the pharynx.",
+          "Two eyes set apart produce slightly different retinal images; the brain combines them as stereoscopic vision for depth and distance judgement. In myopia the eyeball is long or lens focuses before retina, corrected by concave lens. Hypermetropia results in focus behind retina, corrected by convex lens. Astigmatism comes from irregular corneal curvature needing cylindrical lens, presbyopia is age-related loss of accommodation, and cataract is lens opacity treated by replacement."
+        ],
+        "bullets": [
+          "Ear ossicles amplify sound; cochlea provides hearing; canals provide balance",
+          "Stereoscopic vision needs two eyes with overlapping fields and brain fusion",
+          "Myopia: concave lens; hypermetropia: convex lens",
+          "Astigmatism: irregular cornea; cataract: opaque lens"
+        ],
+        "table": {
+          "caption": "Common eye defects, cause and correction",
+          "headers": [
+            "Defect",
+            "Optical cause",
+            "Correction"
+          ],
+          "rows": [
+            [
+              "Myopia, short sight",
+              "Eyeball too long or focal point in front of retina",
+              "Concave, diverging lens"
+            ],
+            [
+              "Hypermetropia, long sight",
+              "Eyeball too short or focal point behind retina",
+              "Convex, converging lens"
+            ],
+            [
+              "Astigmatism",
+              "Cornea irregularly curved in different meridians",
+              "Cylindrical lens"
+            ],
+            [
+              "Presbyopia",
+              "Lens loses elasticity with age; accommodation weakens",
+              "Bifocal or reading spectacles"
+            ],
+            [
+              "Cataract",
+              "Lens becomes opaque, often with ageing",
+              "Surgical replacement with artificial lens"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Reflex spot: Knee jerk and spinal injury",
+        "problem": "A tap below the kneecap causes the lower leg to kick before the person feels the tap. Trace the pathway and say why sensation feels delayed.",
+        "solutionSteps": [
+          "Stretch receptors in thigh muscle send impulses through sensory neuron to spinal cord",
+          "Relay neuron in cord activates motor neuron to quadriceps, causing contraction and leg kick",
+          "Ascending pathways inform the brain of the tap after the spinal reflex has already acted",
+          "Damage to the cord pathway can abolish the reflex below the lesion while brain awareness pathways are also disrupted"
+        ],
+        "finalAnswer": "The spinal reflex arc acts before conscious perception because it bypasses the brain for speed and protection."
+      },
+      {
+        "title": "Spectacle spot: Distant signs blur, near reading is clear",
+        "problem": "A student sees nearby books clearly but distant boards blur and squints. Identify the likely defect, optical cause and lens correction.",
+        "solutionSteps": [
+          "Clear near vision with blurred distance indicates myopia",
+          "Parallel rays from distant objects focus in front of retina because the eyeball is long or optical power too strong",
+          "A concave diverging lens spreads incoming rays so focal point shifts back onto the retina",
+          "Squinting narrows the pupil and partly sharpens the image, a common clue"
+        ],
+        "finalAnswer": "Myopia: image forms before the retina and a concave lens corrects it."
+      }
+    ],
+    "rapidRevision": [
+      "Neuron: dendrites receive, axon conducts, synapse transmits chemically",
+      "Sensory neuron to CNS, motor neuron to effector, relay neuron connects",
+      "Cerebrum thinks and wills; cerebellum balances; medulla controls breathing and heartbeat",
+      "Reflex arc acts through spinal cord faster than conscious response",
+      "Sympathetic prepares emergency action; parasympathetic promotes rest and digestion",
+      "Rods for dim light, cones for colour; blind spot has no photoreceptors",
+      "Myopia concave lens, hypermetropia convex lens, astigmatism cylindrical lens"
+    ],
+    "mnemonics": [
+      "Somebody Comes To Play, Motor Car To Garage: Sensory to CNS and Motor to effector",
+      "Sympathetic Speeds the body for flight, Parasympathetic Pauses and digests"
+    ],
+    "ncertHighlights": [
+      "Trap: synapse transmission is chemical, axonal conduction is electrical",
+      "Trap: cerebellum damage affects coordination, not intelligence directly",
+      "Trap: blind spot cannot see because it lacks rods and cones, not because the lens is absent",
+      "Trap: myopia correction is concave and hypermetropia correction is convex, not the reverse"
+    ],
+    "faqs": [
+      {
+        "question": "Why does the knee-jerk reflex happen before we feel the tap?",
+        "answer": "The reflex uses a short spinal pathway from receptor to muscle. Signals ascending to the brain for conscious feeling arrive after the motor response has begun."
+      },
+      {
+        "question": "How do we judge depth with two eyes?",
+        "answer": "Each eye sees a slightly different view because the eyes are separated. The brain combines the disparity between images into stereoscopic depth perception."
+      },
+      {
+        "question": "What is the role of the Eustachian tube?",
+        "answer": "It connects the middle ear to the pharynx and equalises air pressure on both sides of the eardrum, preventing pain or rupture during altitude and pressure changes."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-9-endocrine-system",
+    "slug": "endocrine-system",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 9,
+    "title": "Endocrine System",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Pituitary, thyroid, adrenal, pancreas and gonads: hormones, hypo and hyper secretion disorders, and negative feedback.",
+    "readTime": "9 min",
+    "keyTakeaway": "Endocrine glands release hormones into blood to regulate growth, metabolism, stress responses, blood glucose and reproduction over minutes to hours. Negative feedback keeps hormone levels within limits, and either too little or too much secretion produces recognisable disorders.",
+    "sections": [
+      {
+        "heading": "Pituitary and Hypothalamus",
+        "paragraphs": [
+          "The pituitary gland beneath the brain is often called the master gland because its anterior lobe secretes growth hormone, prolactin, thyroid-stimulating hormone, adrenocorticotropic hormone and gonadotropins FSH and LH that control other glands. The hypothalamus above it integrates nervous and endocrine control, regulates hunger, thirst, temperature and sleep, and controls the pituitary through releasing hormones carried in portal blood.",
+          "The posterior pituitary stores and releases antidiuretic hormone ADH, which increases water reabsorption in kidneys, and oxytocin, which stimulates uterine contraction in childbirth and milk ejection. These two hormones are actually made in hypothalamic neurons and transported down axons to the posterior lobe. Too little growth hormone in childhood causes dwarfism, while excess causes gigantism and later acromegaly with enlarged hands, feet and jaw."
+        ],
+        "bullets": [
+          "Anterior pituitary: GH, prolactin, TSH, ACTH, FSH and LH",
+          "Posterior pituitary releases ADH and oxytocin made in hypothalamus",
+          "Hypothalamus links nervous input to endocrine output",
+          "Growth hormone excess before growth ends causes gigantism"
+        ],
+        "callout": "Exam trap: ADH and oxytocin are synthesised in the hypothalamus and only stored and released by the posterior pituitary; they are not made by the anterior pituitary."
+      },
+      {
+        "heading": "Thyroid, Parathyroid and Adrenal Glands",
+        "paragraphs": [
+          "The thyroid in the neck makes thyroxine using iodine, raising metabolic rate, oxygen consumption, growth and nervous development. Hypothyroidism in children causes cretinism with stunted growth and mental retardation if untreated, while in adults myxoedema causes lethargy, weight gain and cold intolerance. Hyperthyroidism causes weight loss, heat intolerance, tremor and protruding eyes in Graves disease. Small parathyroid glands behind the thyroid secrete parathormone raising blood calcium.",
+          "Each adrenal gland has an outer cortex and inner medulla. Cortical aldosterone conserves sodium and water, cortisol raises blood glucose and helps stress responses. The medulla secretes adrenaline and noradrenaline within seconds of danger, increasing heart rate, blood pressure, bronchodilation and glucose release. Cortical deficiency causes Addisons disease with weakness and low blood pressure; excess cortisol causes Cushings syndrome with obesity, moon face and hypertension."
+        ],
+        "bullets": [
+          "Thyroxine needs dietary iodine and controls basal metabolic rate",
+          "Hypothyroid children: cretinism; hyperthyroid adults: weight loss and tremor",
+          "Adrenal cortex: aldosterone and cortisol; medulla: adrenaline",
+          "Adrenaline gives immediate fight-or-flight effects within seconds"
+        ]
+      },
+      {
+        "heading": "Pancreas, Gonads and Blood Glucose Control",
+        "paragraphs": [
+          "Pancreatic islets contain beta cells secreting insulin, which lowers blood glucose by promoting cellular uptake, glycogenesis in liver and fat storage, and alpha cells secreting glucagon, which raises glucose by glycogenolysis and gluconeogenesis. When blood glucose rises after a meal insulin dominates; when it falls glucagon dominates. This antagonistic pair is a model of homeostasis.",
+          "In insulin deficiency or resistance, diabetes mellitus produces hyperglycaemia, glucose in urine when transporters saturate, thirst, excessive urine and long-term vessel, nerve, kidney and eye damage. Testes secrete testosterone for sperm production and male secondary sexual characters, while ovaries secrete oestrogen and progesterone controlling menstrual cycle, fertility and female secondary characters. Placental hCG also acts hormonally in pregnancy."
+        ],
+        "bullets": [
+          "Insulin lowers blood glucose; glucagon raises it",
+          "Diabetes mellitus: high blood glucose and glucose in urine",
+          "Testosterone from testes; oestrogen and progesterone from ovaries",
+          "Pancreas is mixed exocrine and endocrine gland"
+        ]
+      },
+      {
+        "heading": "Negative Feedback Explained",
+        "paragraphs": [
+          "Most hormone levels are controlled by negative feedback: the output of a chain inhibits its own stimulation. Hypothalamic releasing hormone stimulates pituitary TSH, TSH stimulates thyroid thyroxine, and rising thyroxine then inhibits both hypothalamus and pituitary. If thyroxine falls, inhibition is removed and TSH rises. The same logic regulates cortisol through ACTH and sex hormones through gonadotropins.",
+          "Feedback keeps variables near a set point but can be overridden by stress, illness or nervous signals. Adrenaline release is mainly neural from the medulla during emergency rather than a slow pituitary feedback loop. Distinguishing which gland makes which hormone, and whether hypo or hyper secretion explains symptoms, earns most marks in this unit."
+        ],
+        "bullets": [
+          "Negative feedback: rising output suppresses its upstream stimulus",
+          "Thyroid loop: TRH to TSH to thyroxine, then inhibition of TRH and TSH",
+          "Cortisol loop uses ACTH from anterior pituitary similarly",
+          "Symptoms of excess mimic giving extra hormone; deficiency mimics removal"
+        ],
+        "table": {
+          "caption": "Major glands, hormones and effects of abnormal secretion",
+          "headers": [
+            "Gland and hormone",
+            "Main action",
+            "Too little / too much"
+          ],
+          "rows": [
+            [
+              "Pituitary, growth hormone",
+              "Body growth and protein synthesis",
+              "Dwarfism in child / gigantism and acromegaly"
+            ],
+            [
+              "Thyroid, thyroxine",
+              "Metabolic rate using iodine",
+              "Cretinism or myxoedema / hyperthyroidism with weight loss"
+            ],
+            [
+              "Adrenal medulla, adrenaline",
+              "Emergency fight-or-flight responses",
+              "Weak stress response / high pressure and anxiety symptoms"
+            ],
+            [
+              "Pancreas beta cells, insulin",
+              "Lowers blood glucose",
+              "Diabetes mellitus with hyperglycaemia"
+            ],
+            [
+              "Pancreas alpha cells, glucagon",
+              "Raises blood glucose",
+              "Excess contributes to hyperglycaemia"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case spot: Child with very short stature and low metabolic clues",
+        "problem": "A child is far below height charts, feels cold, gains weight and is mentally slow unless treated early. A second child grows excessively tall with large hands. Link each case to a gland-hormone pair.",
+        "solutionSteps": [
+          "Cold intolerance, weight gain and slow development suggest hypothyroidism from low thyroxine, which in childhood can cause cretinism",
+          "Excessive linear growth in childhood suggests excess growth hormone from anterior pituitary causing gigantism",
+          "Both are endocrine hypo or hyper secretion diagnosed by hormone levels and treated by replacement or suppression as appropriate",
+          "Distinguishing pituitary growth effects from thyroid metabolic and developmental effects is the key step"
+        ],
+        "finalAnswer": "Low thyroxine explains the first child; excess growth hormone explains the second."
+      },
+      {
+        "title": "Feedback spot: Falling blood thyroxine",
+        "problem": "Blood thyroxine falls. Predict changes in hypothalamic releasing hormone and pituitary TSH, and the eventual effect if the thyroid itself is healthy.",
+        "solutionSteps": [
+          "Historically low thyroxine removes negative feedback inhibition on hypothalamus and pituitary",
+          "Releasing hormone and TSH secretion therefore rise",
+          "Higher TSH stimulates a healthy thyroid to make more thyroxine",
+          "As thyroxine returns to normal, feedback inhibition restores TSH to baseline"
+        ],
+        "finalAnswer": "Low thyroxine disinhibits TRH and TSH; raised TSH drives the thyroid until thyroxine normalises feedback."
+      }
+    ],
+    "rapidRevision": [
+      "Anterior pituitary controls growth, thyroid, adrenal cortex and gonads",
+      "ADH and oxytocin are made in hypothalamus, released from posterior pituitary",
+      "Thyroxine needs iodine; deficiency causes cretinism or myxoedema",
+      "Adrenal cortex makes aldosterone and cortisol; medulla makes adrenaline",
+      "Insulin lowers blood glucose; glucagon raises it",
+      "Diabetes mellitus results from insulin deficiency or resistance",
+      "Negative feedback suppresses upstream stimulus when output is high"
+    ],
+    "mnemonics": [
+      "Master Pituitary Gives Orders: GH, TSH, ACTH and gonadotropins direct body glands",
+      "Insulin Inserts glucose into cells; Glucagon Gets glucose out of liver storage"
+    ],
+    "ncertHighlights": [
+      "Trap: posterior pituitary hormones are made in hypothalamus, not in the pituitary itself",
+      "Trap: adrenaline comes from adrenal medulla, cortisol and aldosterone from cortex",
+      "Trap: iodine deficiency causes thyroid enlargement goitre because TSH rises trying to compensate",
+      "Trap: insulin and glucagon are antagonistic; both raising and lowering glucose is not their combined action"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the pituitary called the master gland if the hypothalamus controls it?",
+        "answer": "It controls several other endocrine glands through tropic hormones, but hypothalamic releasing hormones in turn regulate the pituitary, so the hypothalamus sits above the pituitary in the hierarchy."
+      },
+      {
+        "question": "How is diabetes mellitus different from diabetes insipidus?",
+        "answer": "Mellitus involves insulin and high blood glucose with glucose in urine. Insipidus involves lack of ADH, causing very dilute urine and thirst without hyperglycaemia."
+      },
+      {
+        "question": "What is negative feedback in one line?",
+        "answer": "The product of a hormonal chain inhibits the stimulus that produced it, keeping hormone concentration near a set point."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-10-plant-physiology-absorption-transpiration-and-photosynthesis",
+    "slug": "plant-physiology-absorption-transpiration-and-photosynthesis",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 10,
+    "title": "Plant Physiology: Absorption, Transpiration and Photosynthesis",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Root absorption and ascent of sap, potometer and cobalt chloride experiments, stomatal theory, photosynthesis factor experiments and plant growth regulators.",
+    "readTime": "11 min",
+    "keyTakeaway": "Roots absorb water by osmosis and minerals by active transport, xylem lifts sap mainly by transpiration pull, and leaves make food by photosynthesis. CISCE examines these processes through described experiments, so every setup must be read for its control, observation and inference.",
+    "sections": [
+      {
+        "heading": "Absorption by Roots and Ascent of Sap",
+        "paragraphs": [
+          "Root hairs in the absorption zone have enormous surface area, thin walls and lie close to soil particles. Soil solution is normally hypotonic to root hair cell sap, so water enters by osmosis across the plasma membrane, passes cell to cell and through xylem vessels to the stem. Mineral ions enter partly by diffusion through channels and partly by active transport against the gradient using ATP, giving roots selective absorption even from dilute soil.",
+          "Water and minerals ascend in xylem dead hollow vessels by cohesion-tension: evaporation from leaves creates transpiration pull, cohesive water columns resist breaking, and adhesive forces to walls help lift the column. Root pressure from active ion loading into xylem can push sap up at night or in spring but is too small alone for tall trees. Phloem separately translocates food by pressure flow from source leaves to sinks."
+        ],
+        "bullets": [
+          "Root hair zone absorbs water by osmosis and minerals by active transport",
+          "Xylem conducts water upward; phloem translocates food",
+          "Ascent of sap mainly by cohesion-tension under transpiration pull",
+          "Root pressure is secondary and can cause guttation and bleeding"
+        ],
+        "callout": "Exam trap: a potometer measures water uptake by a cut shoot, which approximates transpiration under the same conditions. It does not directly measure water vapour lost."
+      },
+      {
+        "heading": "Transpiration Experiments and Stomatal Opening",
+        "paragraphs": [
+          "Transpiration is loss of water vapour mainly through stomata, driven by light, temperature, wind and low humidity, and reduced by high humidity and closed stomata. In a potometer a leafy twig draws water from a capillary; an air bubble moves as uptake increases with transpiration conditions. Limitations are that the shoot is cut, surfaces are artificial and uptake equals loss only if internal water stores are steady.",
+          "Dry cobalt chloride paper is blue and turns pink when moist, so paper pressed to lower and upper leaf surfaces compares relative stomatal transpiration and shows more stomata usually on the lower epidermis. Bell-jar experiments show water vapour condensing inside. Guard cells open stomata when potassium and chloride ions with malate accumulate, water enters by osmosis and turgor bends them apart in light; potassium loss, darkness or abscisic acid in drought closes them. Guttation is liquid water from hydathodes under root pressure at night, unlike vapour transpiration, and bleeding is sap exuding from a cut stem."
+        ],
+        "bullets": [
+          "Potometer measures uptake, used as estimate of transpiration rate",
+          "Cobalt chloride blue to pink indicates moisture and water loss surface",
+          "Stomatal opening follows potassium uptake and osmotic water entry into guard cells",
+          "Guttation is liquid droplets; transpiration is vapour loss"
+        ]
+      },
+      {
+        "heading": "Photosynthesis: Site, Phases and Experiments",
+        "paragraphs": [
+          "Photosynthesis in chloroplasts uses light energy captured by chlorophyll to build glucose from carbon dioxide and water, releasing oxygen: 6CO2 + 6H2O gives C6H12O6 + 6O2. Palisade mesophyll with many chloroplasts lies near the upper leaf surface where light is strongest. The light reactions on thylakoid membranes split water, release oxygen and make ATP and NADPH; the carbon-fixation cycle in the stroma uses ATP and NADPH to fix carbon dioxide into sugar precursors, so it depends on light products even though it occurs in darkness briefly.",
+          "Experiments must remove pre-existing starch by destarching the plant in darkness for two or three days. Iodine then tests starch as blue-black. A variegated leaf shows starch only in green parts proving chlorophyll is needed; covering half a leaf with black paper shows starch only in illuminated part proving light is needed; a flask with potassium hydroxide absorbing carbon dioxide shows little or no starch proving carbon dioxide is needed; and oxygen bubbles from an aquatic plant in sunlight prove oxygen release. Rate rises with light intensity, carbon dioxide concentration and favourable temperature until another factor limits, the law of limiting factors, and carbon dioxide returned by respiration, decay and combustion completes the carbon cycle."
+        ],
+        "bullets": [
+          "Equation: carbon dioxide plus water in light and chlorophyll gives glucose plus oxygen",
+          "Destarching in darkness removes stored starch so iodine test is valid",
+          "Variegated leaf proves chlorophyll; half-leaf cover proves light; KOH flask proves carbon dioxide",
+          "Light reactions make ATP, NADPH and oxygen; stroma cycle fixes carbon dioxide"
+        ]
+      },
+      {
+        "heading": "Growth Regulators and Tropic Movements",
+        "paragraphs": [
+          "Auxins such as indole-acetic acid promote cell elongation, apical dominance and rooting of cuttings, and shaded-side accumulation bends shoots toward light in phototropism while roots commonly bend away. Synthetic auxins like 2,4-D at high concentration act as selective weedkillers. Gibberellins elongate stems, break seed dormancy and stimulate amylase in germinating grain; cytokinins promote cell division and delay leaf senescence and are used in tissue culture.",
+          "Abscisic acid ABA is a growth inhibitor and stress hormone promoting dormancy and stomatal closure in drought. Ethylene, a gas, promotes fruit ripening and abscission, and ethephon is used commercially to ripen fruit. Tropic movements are directional growth responses: phototropism to light, geotropism to gravity, hydrotropism to water and thigmotropism by contact in tendrils. Positive means growth toward the stimulus, negative away from it."
+        ],
+        "bullets": [
+          "Auxin: elongation and phototropic bending; gibberellin: stem elongation and germination",
+          "Cytokinin: cell division; ABA: dormancy and drought stomatal closure",
+          "Ethylene: fruit ripening and leaf or fruit fall",
+          "Tropisms are directional growth responses to light, gravity, water or contact"
+        ],
+        "table": {
+          "caption": "Experiment setups CISCE describes in words: observation and inference",
+          "headers": [
+            "Experiment",
+            "Observation",
+            "Inference"
+          ],
+          "rows": [
+            [
+              "Destarching then half-leaf covered, iodine test",
+              "Blue-black starch only in exposed green part",
+              "Light is necessary for photosynthesis"
+            ],
+            [
+              "Variegated leaf after sunlight, iodine test",
+              "Starch only in green regions, not white patches",
+              "Chlorophyll is necessary for photosynthesis"
+            ],
+            [
+              "Leaf in flask with KOH absorbing carbon dioxide",
+              "Little or no starch forms compared with control",
+              "Carbon dioxide is necessary for photosynthesis"
+            ],
+            [
+              "Aquatic plant in sunlight, gas collected over water",
+              "Bubbles relight a glowing splinter",
+              "Oxygen is released during photosynthesis"
+            ],
+            [
+              "Potometer with leafy shoot in wind and dry air",
+              "Air bubble moves faster in capillary",
+              "Transpiration pull and water uptake increase in dry windy conditions"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Experiment spot: Leaf half covered with black paper",
+        "problem": "A destarched plant is kept in sunlight with half of one leaf covered by opaque paper. Evening iodine testing shows blue-black colour only on the exposed half. State the conclusion and why destarching was essential.",
+        "solutionSteps": [
+          "Destarching in darkness removes starch made earlier, so any starch found was made during the experiment",
+          "Exposed half receives light and makes glucose polymerised to starch, turning iodine blue-black",
+          "Covered half receives no light and shows no starch",
+          "The only changed factor is light exposure, so light is necessary for photosynthesis"
+        ],
+        "finalAnswer": "Light is required for photosynthesis; destarching removes the confounding store of old starch."
+      },
+      {
+        "title": "Experiment spot: Cobalt chloride paper on two leaf surfaces",
+        "problem": "Dry blue cobalt chloride papers pressed to upper and lower surfaces of a leaf in sunlight. The lower paper turns pink faster. Interpret the result and name the limitation in calling it exact transpiration rate.",
+        "solutionSteps": [
+          "Blue cobalt chloride turns pink on absorbing moisture, so faster pinkening shows greater water loss from lower surface",
+          "Lower epidermis usually bears more stomata, the main route of transpiration",
+          "Paper contact and local humidity alter the microenvironment compared with free air",
+          "The test compares surfaces qualitatively; it does not measure volume of water lost per unit time"
+        ],
+        "finalAnswer": "More stomatal transpiration occurs from the lower surface; cobalt chloride gives a comparative, not quantitative, measure."
+      }
+    ],
+    "rapidRevision": [
+      "Water enters root hairs by osmosis; minerals mainly by active transport using ATP",
+      "Ascent of sap is mainly cohesion-tension pulled by transpiration from leaves",
+      "Potometer measures water uptake as an estimate of transpiration",
+      "Cobalt chloride paper turns blue to pink with moisture from transpiring surfaces",
+      "Stomata open when potassium enters guard cells and water follows by osmosis",
+      "Photosynthesis equation: 6CO2 + 6H2O to glucose + 6O2 in chloroplasts",
+      "Destarching plus iodine test is essential to prove light, chlorophyll or carbon dioxide necessity"
+    ],
+    "mnemonics": [
+      "Pull Through Xylem: transpiration Pull lifts water Through cohesive Xylem columns",
+      "Dark Destarch, then Test: remove old starch in darkness before any iodine experiment"
+    ],
+    "ncertHighlights": [
+      "Trap: potometer measures uptake, not direct vapour loss, and uses a cut shoot",
+      "Trap: guttation is liquid water at hydathodes under root pressure, not stomatal vapour",
+      "Trap: carbon fixation cycle is light-independent in name but needs ATP and NADPH from light reactions",
+      "Trap: without destarching, iodine may detect starch made yesterday and invalidate the conclusion"
+    ],
+    "faqs": [
+      {
+        "question": "Why can water rise to the top of a tall tree?",
+        "answer": "Evaporation from leaves lowers water potential and creates pull. Cohesion between water molecules and adhesion to xylem walls transmit this tension down continuous columns, lifting water despite gravity."
+      },
+      {
+        "question": "How does drought close stomata?",
+        "answer": "Water stress raises abscisic acid, guard cells lose potassium and water, turgor falls and the pore closes, reducing transpiration but also limiting carbon dioxide intake."
+      },
+      {
+        "question": "What is the difference between transpiration and guttation?",
+        "answer": "Transpiration is mainly vapour loss through stomata in daytime driven by evaporation. Guttation is liquid exudation through hydathodes at leaf margins at night under root pressure when transpiration is low."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-11-reproduction-in-flowering-plants-and-humans",
+    "slug": "reproduction-in-flowering-plants-and-humans",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 11,
+    "title": "Reproduction in Flowering Plants and Humans",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Pollination and double fertilisation in flowers, human gametes, fertilisation and placenta, menstrual cycle hormones and types of twins.",
+    "readTime": "11 min",
+    "keyTakeaway": "Flowering plants transfer haploid pollen to a stigma and fuse two male gametes with egg and central cell, while humans produce sperm and eggs that fuse in the fallopian tube. Hormones coordinate gamete production, the menstrual cycle, implantation, pregnancy and birth.",
+    "sections": [
+      {
+        "heading": "Flower, Pollination and Embryo Sac",
+        "paragraphs": [
+          "A bisexual flower has both stamens and carpels, while a unisexual flower has only one; maize bears separate male and female flowers on one plant. The anther makes pollen grains by meiosis, each developing into a male gametophyte with a vegetative cell and generative cell. In the ovule a megaspore forms the embryo sac, typically seven cells with eight nuclei including egg apparatus, central cell with two polar nuclei and antipodals.",
+          "Pollination is transfer of pollen to stigma: autogamy within the same flower, geitonogamy between flowers of the same plant, and allogamy or cross-pollination between plants favoured by preventing selfing. Wind, water, insects and other animals are agents, with adaptations such as light feathery pollen for wind and nectar and scent for insects. Compatible pollen germinates, grows a pollen tube through the style, and discharges two male gametes into the embryo sac."
+        ],
+        "bullets": [
+          "Stamen produces pollen; carpel contains ovary, style and stigma",
+          "Embryo sac has egg cell and central cell with two polar nuclei",
+          "Pollination is transfer; fertilisation is fusion of gametes",
+          "Cross-pollination increases genetic variation"
+        ],
+        "callout": "Exam trap: double fertilisation means syngamy of one male gamete with the egg to form diploid zygote, and triple fusion of the other male gamete with the central cell to form triploid endosperm."
+      },
+      {
+        "heading": "Double Fertilisation, Seed and Fruit",
+        "paragraphs": [
+          "After pollen tube entry, one male gamete fuses with the egg nucleus to form the zygote, which develops into the embryo with plumule, radicle and cotyledons. The second male gamete fuses with the two polar nuclei of the central cell to form the primary endosperm cell, triploid, which divides to produce endosperm nutritive tissue used by the embryo. Ovule integuments become the seed coat, so the ovule becomes the seed.",
+          "The ovary wall usually becomes fruit wall or pericarp, while other floral parts wither. Seeds may be albuminous retaining endosperm such as maize and castor, or exalbuminous where cotyledons absorb endosperm as in pea and bean. Vegetative propagation by runners, tubers, bulbs, stem cuttings, layering and grafting produces clones and preserves desirable fruit qualities, with juvenile advantages of speed and true-to-type offspring."
+        ],
+        "bullets": [
+          "Syngamy: male gamete plus egg gives diploid zygote and embryo",
+          "Triple fusion: male gamete plus two polar nuclei gives triploid endosperm",
+          "Ovule becomes seed; ovary becomes fruit",
+          "Vegetative propagation gives genetically identical offspring"
+        ]
+      },
+      {
+        "heading": "Human Reproductive Systems and Gametes",
+        "paragraphs": [
+          "In males testes in the scrotum, kept about 2 to 3 degrees Celsius below body temperature, contain seminiferous tubules where spermatogenesis produces sperm continuously from puberty under testosterone. A sperm has a head with haploid nucleus and acrosome enzymes for penetrating egg coverings, a midpiece packed with mitochondria for swimming energy, and a tail for propulsion. Epididymis stores and matures sperm, vas deferens carries sperm, and seminal vesicles, prostate and bulbourethral glands form seminal plasma.",
+          "In females ovaries contain follicles within which oogenesis produces one ovum per cycle. The fallopian tube collects the released ovum, is the usual site of fertilisation, and moves the early embryo to the uterus. The uterus has a thick endometrium prepared for implantation and strong myometrium for contractions at birth; the cervix guards the uterine opening. Fertilisation requires capacitated sperm penetrating corona radiata and zona pellucida, after which cortical reaction helps block polyspermy."
+        ],
+        "bullets": [
+          "Sperm: head nucleus and acrosome, midpiece mitochondria, tail movement",
+          "Ovum released at ovulation is collected by fallopian tube",
+          "Fertilisation normally occurs in fallopian tube, not uterus",
+          "Testosterone and oestrogen-progesterone control reproductive functions"
+        ]
+      },
+      {
+        "heading": "Menstrual Cycle, Placenta and Twins",
+        "paragraphs": [
+          "The average menstrual cycle of about 28 days, normally 21 to 35, begins with menstruation when low oestrogen and progesterone allow endometrial shedding for about five days. In the follicular phase FSH stimulates follicle growth and oestrogen rebuilds endometrium. A mid-cycle LH surge triggers ovulation around day 14. In the luteal phase the corpus luteum secretes progesterone making endometrium secretory; without fertilisation it degenerates, hormone levels fall and menstruation recurs.",
+          "After fertilisation the zygote cleaves to blastocyst, implants in endometrium about six to seven days later, and forms embryonic and extra-embryonic membranes. The placenta, largely foetal chorionic tissue apposed to maternal endometrium, exchanges gases, nutrients and wastes across membranes without maternal and foetal blood mixing, produces hCG maintaining corpus luteum then progesterone, and protects and nourishes the foetus in amniotic fluid. Oxytocin drives uterine contractions in labour and milk ejection, prolactin stimulates milk production. Monozygotic identical twins arise when one zygote splits and share genes and sex, while dizygotic fraternal twins arise from two eggs fertilised by two sperm and may differ in sex."
+        ],
+        "bullets": [
+          "Menstruation: low hormones, endometrium sheds; follicular: FSH and oestrogen rise",
+          "LH surge causes ovulation; corpus luteum progesterone prepares secretory endometrium",
+          "Implantation is in uterus; placental blood streams do not mix directly",
+          "Identical twins: one egg and zygote; fraternal twins: two eggs and zygotes"
+        ],
+        "table": {
+          "caption": "Menstrual cycle phases, hormones and events",
+          "headers": [
+            "Phase",
+            "Hormone pattern",
+            "Event in ovary and uterus"
+          ],
+          "rows": [
+            [
+              "Menstrual days 1 to 5",
+              "Oestrogen and progesterone low",
+              "Endometrium sheds as menstrual flow"
+            ],
+            [
+              "Follicular days 5 to 13",
+              "FSH rises then oestrogen rises",
+              "Follicle matures; endometrium proliferates"
+            ],
+            [
+              "Ovulation about day 14",
+              "Sharp LH surge",
+              "Mature follicle releases ovum"
+            ],
+            [
+              "Luteal days 15 to 28",
+              "Progesterone from corpus luteum",
+              "Secretory endometrium; if no fertilisation, corpus luteum degenerates"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Flower spot: Pollen tube reaches embryo sac",
+        "problem": "A pollen tube discharges two male gametes near the egg apparatus. One fuses with egg and the other with central cell. Name both products with chromosome numbers and their fates.",
+        "solutionSteps": [
+          "Each male gamete is haploid with one set, n, and the egg is also n",
+          "Syngamy gives a diploid 2n zygote, which develops into the embryo",
+          "Central cell has two haploid polar nuclei, so fusion with the second n gamete gives triploid 3n primary endosperm cell",
+          "Endosperm divides to nourish the developing embryo, while the ovule elsewhere becomes seed"
+        ],
+        "finalAnswer": "Diploid zygote becomes embryo and triploid endosperm becomes food tissue; together this is double fertilisation."
+      },
+      {
+        "title": "Cycle spot: LH surge detected",
+        "problem": "Hormone testing shows a sharp LH rise on day 13. Predict ovulation timing, the site where fertilisation could occur, and the next event if no fertilisation happens.",
+        "solutionSteps": [
+          "LH surge triggers ovulation, usually within about a day, releasing the secondary oocyte",
+          "The ovum enters the fallopian tube where sperm can fertilise it",
+          "Without fertilisation the corpus luteum degenerates after the luteal phase, progesterone falls",
+          "Falling hormones cause endometrial shedding and the next menstrual period begins"
+        ],
+        "finalAnswer": "Ovulation follows the LH surge; fertilisation is tubal, and non-fertilisation leads to luteal regression and menstruation."
+      }
+    ],
+    "rapidRevision": [
+      "Pollen to stigma is pollination; gamete fusion is fertilisation",
+      "Double fertilisation: zygote 2n embryo and primary endosperm cell 3n",
+      "Ovule becomes seed and ovary becomes fruit after fertilisation",
+      "Sperm made in testes at scrotal temperature; eggs mature in ovarian follicles",
+      "Fertilisation occurs in fallopian tube; implantation occurs in uterus",
+      "LH surge triggers ovulation; progesterone maintains secretory endometrium",
+      "Identical twins share one zygote; fraternal twins come from two zygotes"
+    ],
+    "mnemonics": [
+      "Egg plus Eggcell gives Embryo, Polar plus Pollen gives Provision: double fertilisation in one line",
+      "LH Launches the egg: the luteinising hormone surge triggers ovulation"
+    ],
+    "ncertHighlights": [
+      "Trap: pollination does not guarantee fertilisation; pollen must germinate and grow a tube",
+      "Trap: endosperm in flowering plants is triploid because central cell has two polar nuclei",
+      "Trap: placenta exchanges substances without direct mixing of maternal and foetal blood",
+      "Trap: identical twins can be different in fingerprints and environment, but share the same genes and sex"
+    ],
+    "faqs": [
+      {
+        "question": "Why is fertilisation in flowers called double?",
+        "answer": "Two fusions occur with the two male gametes from one pollen grain: one forms the zygote and the other forms the primary endosperm cell."
+      },
+      {
+        "question": "What keeps pregnancy going hormonally in early weeks?",
+        "answer": "Placental hCG rescues the corpus luteum, which continues secreting progesterone to maintain endometrium until the placenta takes over hormone production."
+      },
+      {
+        "question": "Are identical twins always exactly alike?",
+        "answer": "They begin with the same genome and usually the same sex, but uterine environment, random developmental events and later exposures produce differences in appearance, health and fingerprints."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-12-heredity-and-evolution",
+    "slug": "heredity-and-evolution",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 12,
+    "title": "Heredity and Evolution",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Mendel crosses and ratios, sex determination, haemophilia and colour blindness, mutation, Lamarck and Darwin, and human ancestors.",
+    "readTime": "10 min",
+    "keyTakeaway": "Genes on chromosomes segregate and assort during gamete formation, producing predictable ratios and sex-linked inheritance patterns. Variation arising by mutation and recombination, acted on by natural selection over generations, explains evolutionary change and human ancestry.",
+    "sections": [
+      {
+        "heading": "Mendel Laws and Monohybrid Cross",
+        "paragraphs": [
+          "Gregor Mendel crossed garden pea varieties differing in single traits such as tall or dwarf height and round or wrinkled seeds. The law of dominance states that in a heterozygote one allele, the dominant, masks the recessive allele in phenotype: Tt plants are tall although they carry t. The law of segregation states that the paired alleles separate during gamete formation, so each gamete receives only one allele and parents pass on either form with equal chance.",
+          "Crossing true-breeding tall TT with dwarf tt gives all tall Tt in F1. Selfing F1 produces F2 genotypes TT, Tt and Tt, tt, a genotypic ratio of 1:2:1, but phenotypes are three tall to one dwarf because TT and Tt look alike. Allele means one of the alternative forms of a gene at a locus; homozygous means identical alleles TT or tt, heterozygous means different Tt; phenotype is observable appearance and genotype is allele constitution. A mutation is a sudden heritable change in DNA sequence and is a source of new alleles."
+        ],
+        "bullets": [
+          "Segregation: allele pair separates into gametes, one allele per gamete",
+          "Dominant masks recessive in heterozygote phenotype",
+          "Monohybrid F2 phenotype 3:1 and genotype 1:2:1",
+          "Phenotype is appearance; genotype is allele composition"
+        ],
+        "callout": "Exam trap: a tall F2 plant may be TT or Tt. Phenotype alone does not prove genotype; breeding behaviour or test crossing reveals hidden alleles."
+      },
+      {
+        "heading": "Dihybrid Cross, Sex Determination and X-Linked Traits",
+        "paragraphs": [
+          "The law of independent assortment states that allele pairs for different genes separate independently when they lie on different chromosomes or far apart. Mendel found dihybrid F2 phenotype ratio 9:3:3:1, for example yellow round to yellow wrinkled to green round to green wrinkled. ICSE commonly asks dihybrid crosses by phenotype, using forked-line or Punnett reasoning without repeatedly writing all genotypes, while monohybrid crosses require genotype explanation.",
+          "Humans have 22 autosome pairs plus sex chromosomes. Females are XX and therefore homogametic, producing all X eggs; males are XY and heterogametic, producing X-bearing and Y-bearing sperm in equal numbers. The sperm therefore determines genetic sex: X sperm gives XX daughter and Y sperm gives XY son. X-linked recessive disorders illustrate the pattern: haemophilia from a defective clotting factor gene on X and red-green colour blindness from opsin genes on X affect sons of carrier mothers at 50 percent risk, while carrier daughters are usually phenotypically normal."
+        ],
+        "bullets": [
+          "Independent assortment gives dihybrid F2 phenotype ratio 9:3:3:1",
+          "Male sperm determines sex because eggs are all X",
+          "Autosomes are pairs 1 to 22; sex chromosomes are pair 23",
+          "Carrier mother: half sons affected, half daughters carriers for X-recessive traits"
+        ]
+      },
+      {
+        "heading": "Lamarck, Darwin and Evidence for Evolution",
+        "paragraphs": [
+          "Jean-Baptiste Lamarck proposed use and disuse of organs and inheritance of acquired characters, famously explaining the giraffe neck by stretching to reach leaves during life. Experiments and genetics do not support inheritance of acquired modifications such as tail loss from docking or muscles developed by exercise, and Lamarckism is rejected as a general mechanism, although environment can affect phenotype within a lifetime.",
+          "Charles Darwin proposed natural selection: organisms vary, more offspring are produced than survive, individuals with favourable heritable variations leave more descendants, and allele frequencies change over generations, summarised as survival of the fittest in the sense of reproductive success. Alfred Russel Wallace reached a similar conclusion independently. Fossils, comparative anatomy and homologous structures, embryology, vestigial organs and DNA similarities provide converging evidence of common descent, while modern synthesis adds mutation, recombination, gene flow and genetic drift to selection."
+        ],
+        "bullets": [
+          "Lamarck: use/disuse and inherited acquired characters, now rejected",
+          "Darwin: variation plus struggle plus differential survival and reproduction",
+          "Selection acts on phenotypes; evolution is population allele change over generations",
+          "Homologous structures share ancestry despite different functions"
+        ]
+      },
+      {
+        "heading": "Human Evolution in Outline",
+        "paragraphs": [
+          "Fossil and genetic evidence place humans in primate lineage with successive hominin forms showing trends toward bipedal walking, reduced canine teeth, larger brain, tool use, controlled fire, language and culture. Australopithecus species about four to two million years ago were bipedal with small brains and ape-like faces. Homo habilis, about 2.4 million years ago, is associated with early stone tools and somewhat larger brain, while Homo erectus, from about 1.9 million years ago, had a larger brain and controlled fire.",
+          "Neanderthals living roughly 400,000 to 40,000 years ago had large brains, made tools and buried their dead, and interbred in small amounts with modern humans whose ancestors left Africa. Homo sapiens anatomically modern humans appear about 300,000 years ago with high forehead, small face and chin, large brain, speech and symbolic culture. Evolution is branching adaptation, not a ladder with a goal, and present-day apes are cousins, not ancestors, of humans."
+        ],
+        "bullets": [
+          "Bipedalism appeared before very large brains in human lineage",
+          "Homo habilis made stone tools; Homo erectus controlled fire",
+          "Neanderthals were close human relatives with large brains",
+          "Homo sapiens shows modern anatomy, language and culture"
+        ],
+        "table": {
+          "caption": "Mendel crosses and evolutionists to keep separate",
+          "headers": [
+            "Topic",
+            "Key result",
+            "Interpretation"
+          ],
+          "rows": [
+            [
+              "Monohybrid TT x tt, F1 selfed",
+              "F2 phenotype 3 tall : 1 dwarf",
+              "Segregation of one allele pair; recessive reappears"
+            ],
+            [
+              "Dihybrid YYRR x yyrr, F1 selfed",
+              "F2 phenotypes 9 : 3 : 3 : 1",
+              "Independent assortment of two gene pairs"
+            ],
+            [
+              "Carrier mother XHXh x normal father XHY",
+              "Half sons haemophilic, half daughters carriers",
+              "X-linked recessive pattern; father gives Y to sons"
+            ],
+            [
+              "Lamarck giraffe explanation",
+              "Neck stretched by reaching, length inherited",
+              "Rejected: acquired characters are not generally inherited"
+            ],
+            [
+              "Darwin finch variation",
+              "Beak variants survive better on available food",
+              "Natural selection changes population over generations"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Cross spot: Tall plant of unknown genotype",
+        "problem": "A tall pea plant self-pollinates and produces both tall and dwarf offspring. Deduce its genotype and explain what the offspring reveal.",
+        "solutionSteps": [
+          "Dwarf offspring are tt and must receive t from both parents, which here is the same selfed plant",
+          "The tall parent therefore carries a hidden recessive t allele despite appearing tall",
+          "Its genotype must be heterozygous Tt",
+          "Selfing Tt gives TT, Tt and tt in genotype ratio 1:2:1 and phenotype ratio 3 tall:1 dwarf"
+        ],
+        "finalAnswer": "The tall parent is Tt; dwarf offspring prove it carried the recessive allele."
+      },
+      {
+        "title": "Pedigree spot: Colour-blind son, normal-vision parents",
+        "problem": "A colour-blind boy, XbY, is born to parents with normal vision. Deduce the mother genotype and risks for future children with the normal father.",
+        "solutionSteps": [
+          "The son receives Y from father and Xb from mother, so mother must carry Xb",
+          "Mother is phenotypically normal, therefore she is carrier XBXb",
+          "Each future son receives either XB or Xb from mother: half normal, half colour-blind",
+          "Each daughter receives XB from father and either maternal X, so half are carriers and none are colour-blind with this father"
+        ],
+        "finalAnswer": "Mother is a carrier; future sons have 50 percent risk and daughters are never affected here but may be carriers."
+      }
+    ],
+    "rapidRevision": [
+      "Segregation separates allele pairs into gametes; dominance masks recessive in phenotype",
+      "Monohybrid F2: genotype 1:2:1, phenotype 3:1",
+      "Independent assortment gives dihybrid F2 phenotypes 9:3:3:1",
+      "Homozygous identical alleles; heterozygous different; phenotype appearance, genotype constitution",
+      "Females XX homogametic; males XY heterogametic and sperm determines sex",
+      "Haemophilia and red-green colour blindness are the ICSE X-linked examples",
+      "Darwinian selection over generations, not Lamarckian acquired inheritance, drives evolution"
+    ],
+    "mnemonics": [
+      "Segregate at Gamete Formation: alleles split before entering gametes",
+      "Daddy Decides Sex: X or Y sperm from father determines XX daughter or XY son"
+    ],
+    "ncertHighlights": [
+      "Trap: evolution acts on populations over generations, an individual does not evolve by wishing or effort",
+      "Trap: survival of the fittest means leaving more offspring, not being strongest",
+      "Trap: an affected father passes his X to all daughters but Y to all sons, so he cannot give an X-linked trait to sons",
+      "Year check: standalone Human Evolution is a 2027 CISCE delta; keep ancestor traits concise for 2028 cohorts"
+    ],
+    "faqs": [
+      {
+        "question": "Why did dwarf plants reappear in Mendel F2?",
+        "answer": "F1 plants were Tt and formed T and t gametes. Fusion of t gamete from both parents in F2 produced tt dwarf plants, showing the recessive allele was hidden, not lost."
+      },
+      {
+        "question": "What is the difference between genotype and phenotype?",
+        "answer": "Genotype is the allele combination such as Tt, while phenotype is the expressed trait such as tall. TT and Tt share the tall phenotype but differ in genotype."
+      },
+      {
+        "question": "Did humans evolve from chimpanzees?",
+        "answer": "No. Humans and chimpanzees share a common ape ancestor. Modern chimpanzees are living cousins that evolved along their own lineage, while hominins evolved bipedalism and larger brains."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-13-microorganisms-and-human-disease",
+    "slug": "microorganisms-and-human-disease",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 13,
+    "title": "Microorganisms and Human Disease",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Bacteria, viruses, fungi and protozoa; transmission and prevention of major diseases; immunity, vaccines and public health measures.",
+    "readTime": "10 min",
+    "keyTakeaway": "Microorganisms drive fermentation, nutrient cycling and medicine, yet pathogenic bacteria, viruses, protozoa, fungi and worms cause disease through specific routes. Breaking transmission by hygiene, safe water, vector control and immunisation prevents most infections, and immunity provides lasting protection.",
+    "sections": [
+      {
+        "heading": "Types of Microorganisms and Economic Uses",
+        "paragraphs": [
+          "Bacteria are unicellular prokaryotes that reproduce by binary fission and include decomposers, nitrogen fixers and pathogens. Viruses are non-cellular particles of DNA or RNA in a protein coat that replicate only inside living host cells, so antibiotics do not kill them. Fungi are eukaryotic organisms including yeasts and moulds that decompose dead matter and ferment sugars; protozoa are single-celled heterotrophs, some parasitic; and algae are photosynthetic organisms ranging from microscopic plankton to seaweeds.",
+          "Useful microbes make curd with Lactobacillus, bread and alcohol with yeast Saccharomyces, antibiotics such as penicillin from fungus, insulin by recombinant bacteria, organic acids, vitamins and biofuels. Rhizobium bacteria in legume roots fix atmospheric nitrogen, Azotobacter and phosphate-solubilising microbes aid soil fertility, and microbes in sewage treatment and biogas digesters break down waste and produce methane. Harmful microbes spoil food, corrode materials and cause disease."
+        ],
+        "bullets": [
+          "Bacteria: prokaryotic cells dividing by binary fission",
+          "Viruses: acellular, need host cells, unaffected by antibiotics",
+          "Yeast ferments sugars to alcohol and carbon dioxide anaerobically",
+          "Rhizobium fixes nitrogen in legume root nodules"
+        ],
+        "callout": "Exam trap: viruses are not cells and cannot make ATP or multiply outside a host. Antibiotics act on bacteria, while vaccines and antivirals address viruses."
+      },
+      {
+        "heading": "Infection, Transmission and Immunity",
+        "paragraphs": [
+          "Infectious or communicable diseases spread from an infected person, animal or environment to a susceptible host through direct contact, droplets, contaminated food and water, fomites, sexual contact, blood, mother-to-child routes or vectors such as mosquitoes, flies and ticks. Non-communicable conditions such as diabetes or deficiency diseases do not spread this way. After entry a pathogen multiplies during incubation before symptoms appear, and shedding may begin before diagnosis.",
+          "Innate defences include skin, mucus and stomach acid barriers, phagocytes, inflammation and fever. Acquired immunity uses B lymphocytes making antibodies against antigens and T lymphocytes killing infected cells and coordinating responses, with memory cells giving faster secondary responses. Active immunity follows infection or vaccination and lasts long; passive immunity from ready-made antibodies or antiserum acts immediately but briefly. Herd protection reduces transmission when enough people are immune."
+        ],
+        "bullets": [
+          "Transmission routes determine prevention measure for each disease",
+          "Antigens trigger antibodies; memory cells speed later responses",
+          "Active immunity from vaccine or infection is long-lasting",
+          "Passive immunity from antiserum is immediate but temporary"
+        ]
+      },
+      {
+        "heading": "Major Diseases by Pathogen",
+        "paragraphs": [
+          "Malaria is caused by Plasmodium protozoa transmitted by female Anopheles mosquitoes, cycling through liver and red blood cells and causing recurrent fever; prevention uses nets, repellents, larvicides, drainage and prompt antimalarial treatment. Typhoid from Salmonella typhi and cholera from Vibrio cholerae spread through contaminated water and food, causing prolonged fever or severe watery diarrhoea respectively; safe water, sanitation, food hygiene, oral rehydration for cholera and vaccines where advised are key.",
+          "Tuberculosis from Mycobacterium tuberculosis spreads by airborne droplets and needs prolonged combination antibiotics and BCG vaccination in children. Hepatitis viruses damage liver by faecal-oral route for A and blood or sexual route for B, with vaccines for A and B. Influenza and other respiratory viruses spread by droplets and are reduced by ventilation, masks during outbreaks and vaccination. HIV attacks helper T cells and destroys immunity gradually; it spreads by blood, sexual fluids and mother-to-child routes, not by touch or air, and antiretroviral therapy suppresses virus and prevents transmission when viral load is undetectable."
+        ],
+        "bullets": [
+          "Malaria: Plasmodium protozoan, Anopheles vector, periodic fever",
+          "Typhoid and cholera: water and food borne bacterial diseases",
+          "Tuberculosis: airborne bacteria treated with prolonged combination antibiotics",
+          "HIV weakens immunity and is not spread by casual contact"
+        ]
+      },
+      {
+        "heading": "Prevention, Vaccines and Public Health",
+        "paragraphs": [
+          "Personal hygiene includes handwashing, safe food storage, covering coughs and not sharing needles. Public measures supply protected drinking water, chlorination and boiling where needed, sewage treatment, pasteurisation of milk, vector control, notification and isolation for dangerous infections, and health education. Food industries use refrigeration, drying, pickling, canning and preservatives to limit microbes, while hospitals use sterilisation, disinfection, disposable equipment and biomedical waste segregation.",
+          "Vaccines contain weakened, killed or component antigens that train memory without causing full disease; examples taught at school level include BCG for tuberculosis, oral polio vaccine, DPT, measles and hepatitis B. Antibiotics should be used only for bacterial infections and completed as prescribed to reduce resistance. Early diagnosis, notification and treatment of carriers interrupt chains of transmission more effectively than treatment alone."
+        ],
+        "bullets": [
+          "Safe water and sanitation prevent enteric diseases",
+          "Vaccination gives active immunity through memory cells",
+          "Pasteurisation kills many milk-borne pathogens by heating",
+          "Antibiotic misuse promotes resistant bacteria and does not treat viruses"
+        ],
+        "table": {
+          "caption": "Diseases examiners match to pathogen, route and prevention",
+          "headers": [
+            "Disease",
+            "Pathogen and route",
+            "Key prevention or treatment point"
+          ],
+          "rows": [
+            [
+              "Malaria",
+              "Plasmodium protozoan by female Anopheles mosquito",
+              "Nets, drainage, larvicides and antimalarial drugs"
+            ],
+            [
+              "Typhoid",
+              "Salmonella bacteria in contaminated food and water",
+              "Safe water, food hygiene and vaccination"
+            ],
+            [
+              "Cholera",
+              "Vibrio bacteria in contaminated water",
+              "Sanitation, safe water and oral rehydration salts"
+            ],
+            [
+              "Tuberculosis",
+              "Mycobacterium bacteria by airborne droplets",
+              "BCG vaccination in children and prolonged antibiotics"
+            ],
+            [
+              "Hepatitis B",
+              "Virus by blood and sexual fluids",
+              "Vaccination, sterile needles and screened blood"
+            ],
+            [
+              "AIDS",
+              "HIV virus attacking helper T cells",
+              "Condoms, sterile equipment and antiretroviral therapy"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Outbreak spot: Diarrhoea in one locality",
+        "problem": "Many people sharing one neighbourhood water tap develop severe watery diarrhoea within days, while nearby areas using another supply remain well. Infer the likely route and control steps.",
+        "solutionSteps": [
+          "Clustering by water supply rather than household contacts points to a common-source waterborne infection such as cholera",
+          "Vibrio or other enteric bacteria in contaminated water are ingested and multiply in intestine",
+          "Immediate steps are safe boiled or chlorinated water, repair and disinfection of supply, oral rehydration for patients and notification",
+          "Long-term prevention needs protected source, sewage separation from water lines and hygiene education"
+        ],
+        "finalAnswer": "A common contaminated water supply is the likely source; stop exposure and rehydrate while water safety is restored."
+      },
+      {
+        "title": "Fever pattern spot: Malaria versus typhoid clue",
+        "problem": "A patient has recurrent high fever every two days with shivering, lives near stagnant water and improvement follows antimalarial treatment. Distinguish malaria from a waterborne fever.",
+        "solutionSteps": [
+          "Recurrent fever with chills suggests synchronous rupture of infected red blood cells by Plasmodium",
+          "Stagnant water breeds Anopheles mosquitoes that transmit the protozoan",
+          "Response to antimalarial therapy supports malaria over Salmonella typhoid",
+          "Prevention targets vectors and parasite with nets, drainage and treatment rather than water chlorination alone"
+        ],
+        "finalAnswer": "Periodic fever with mosquito exposure indicates malaria, a protozoal vector-borne disease."
+      }
+    ],
+    "rapidRevision": [
+      "Bacteria are cells; viruses are acellular particles needing host cells",
+      "Yeast fermentation makes alcohol and carbon dioxide; Lactobacillus makes curd",
+      "Malaria is Plasmodium by Anopheles mosquito; typhoid and cholera are water borne",
+      "Tuberculosis spreads by air and needs prolonged combination treatment",
+      "HIV attacks helper T cells and spreads by blood and sexual fluids, not casual contact",
+      "Vaccines give active immunity with memory; antiserum gives passive immunity",
+      "Safe water, sanitation, vector control and hygiene break transmission"
+    ],
+    "mnemonics": [
+      "Anopheles Carries Malaria Parasite: female Anopheles mosquito carries Plasmodium",
+      "WASH Water Away cholera and typhoid: Water, Sanitation and Hygiene prevent enteric disease"
+    ],
+    "ncertHighlights": [
+      "Trap: malaria parasite is Plasmodium; the mosquito is vector, not the pathogen",
+      "Trap: BCG vaccine is against tuberculosis; do not confuse abbreviations in matching questions",
+      "Trap: antibiotics do not cure influenza, hepatitis viruses or HIV",
+      "Trap: HIV does not spread by shaking hands, sharing food or mosquito bites"
+    ],
+    "faqs": [
+      {
+        "question": "Why do vaccines protect against a disease without causing it?",
+        "answer": "They present antigens in weakened, killed or subunit form. The immune system makes antibodies and memory cells, so later exposure produces a rapid protective response."
+      },
+      {
+        "question": "What is the difference between a vector and a pathogen?",
+        "answer": "The pathogen causes disease, such as Plasmodium in malaria. A vector such as the female Anopheles mosquito transports and inoculates the pathogen into a new host."
+      },
+      {
+        "question": "Why must tuberculosis treatment be completed?",
+        "answer": "Bacteria are slow-growing and some persist. Stopping early leaves survivors, relapses the patient and can select drug-resistant strains."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-biology",
+    "id": "c10-biology-14-population-and-pollution",
+    "slug": "population-and-pollution",
+    "classGrade": 10,
+    "subjectSlug": "biology",
+    "subject": "Biology",
+    "chapterNumber": 14,
+    "title": "Population and Pollution",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Biology syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Population explosion, demography and control methods; pollutants by medium, waste types, greenhouse effect, acid rain and ozone depletion.",
+    "readTime": "10 min",
+    "keyTakeaway": "Population grows fast when death rates fall through medicine and sanitation while birth rates stay high, straining food, housing, jobs and services. Pollution introduces harmful substances into air, water, soil and surroundings, and sustainable control combines cleaner technology, waste segregation and lower resource demand.",
+    "sections": [
+      {
+        "heading": "Population Explosion and Demography",
+        "paragraphs": [
+          "Population explosion is rapid growth when improved nutrition, sanitation, safe water, immunisation and medical care reduce death rate sharply but birth rate remains high because of early marriage, social preference for large families, low female education and limited contraceptive use. Medical advances alone therefore increase numbers unless family size adapts. Densely populated regions face pressure even at moderate growth if resources and employment lag.",
+          "Demography studies population size, density, distribution, age and sex composition and change. Crude birth rate and death rate are events per 1000 people per year; fertility rate is average children per woman; infant mortality and life expectancy summarise survival; and migration alters local density without births or deaths. Age-sex pyramids show proportions of young, working-age and older people and predict needs for schools, jobs, pensions and health care."
+        ],
+        "bullets": [
+          "Explosion: death rate falls first, birth rate falls later",
+          "Birth and death rates are per 1000 per year in crude demography",
+          "High fertility, early marriage and illiteracy sustain high birth rates",
+          "Migration changes local population without births or deaths"
+        ],
+        "callout": "Exam trap: population explosion is driven mainly by falling death rate with birth rate remaining high, not by birth rate suddenly rising above earlier levels."
+      },
+      {
+        "heading": "Consequences and Population Control",
+        "paragraphs": [
+          "Rapid growth increases demand for food, water, housing, schools, hospitals, transport and jobs. If supply lags, malnutrition, unemployment, slums, disease spread, deforestation, soil erosion, water scarcity and pollution intensify, and per-capita income and savings fall. Pressure on common resources lowers quality of life particularly for the poor, creating a cycle in which large families seek labour security but strain household resources.",
+          "Control combines education especially of girls, raising age at marriage, economic security and social norms favouring small families with accessible family-planning services. Temporary methods include barrier condoms and diaphragms, chemical spermicides, natural methods such as abstinence, periodic abstinence and withdrawal which are less reliable, intrauterine devices like Cu-T, and hormonal pills, implants and injectables. Permanent surgical methods are vasectomy in males and tubectomy in females. Condoms are unique in also reducing sexually transmitted infections including HIV, and informed voluntary choice is essential in all methods."
+        ],
+        "bullets": [
+          "Consequences: food, housing, jobs, health services and environment all strained",
+          "Delayed marriage and female education lower fertility effectively",
+          "Barrier, hormonal, IUD and chemical methods are temporary contraceptives",
+          "Vasectomy and tubectomy are permanent surgical methods"
+        ]
+      },
+      {
+        "heading": "Pollutants by Medium",
+        "paragraphs": [
+          "Air pollutants include smoke, dust and particulates, sulphur dioxide, nitrogen oxides, carbon monoxide and hydrocarbons from vehicles, industries, refuse burning and power plants. They cause respiratory and heart disease, smog and damage to buildings and crops. Water pollutants include sewage, detergents, fertilisers, pesticides, industrial effluents, oil and plastics that raise biochemical oxygen demand, poison organisms and spread disease. Soil pollutants include pesticide residues, plastic waste, heavy metals and excess salts that reduce fertility and enter food chains.",
+          "Noise above about 85 decibels for prolonged periods damages hearing and causes stress and sleep disturbance. Thermal pollution from heated industrial and power-plant discharge lowers oxygen solubility and harms aquatic life. Radiation pollution from radioactive waste and accidents can mutate cells and cause cancer. Biomedical waste from hospitals including infectious materials and sharps needs segregation at source, colour-coded containers, autoclaving or incineration and safe disposal to protect workers and public."
+        ],
+        "bullets": [
+          "Air: smoke, SO2, NOx, CO and particulates from vehicles and industry",
+          "Water: sewage, fertilisers, pesticides, oil and industrial effluents",
+          "Soil: plastics, pesticides, heavy metals and salts reduce fertility",
+          "Noise, thermal heat and radiation are physical pollutants listed separately from chemical ones"
+        ]
+      },
+      {
+        "heading": "Waste, Greenhouse Effect, Acid Rain and Ozone",
+        "paragraphs": [
+          "Biodegradable waste such as food scraps, paper, cotton and plant matter is broken down by microbes into carbon dioxide, water and humus, but excess sewage still overloads water bodies. Non-biodegradable waste such as plastics, glass, metals and persistent pesticides like DDT is not decomposed readily, accumulates in environment and can biomagnify through food chains. The 3Rs reduce, reuse and recycle, with segregation of wet, dry, hazardous and biomedical waste before treatment, composting and material recovery.",
+          "Greenhouse gases carbon dioxide, methane, nitrous oxide and chlorofluorocarbons trap outgoing infrared radiation, warming climate and causing sea-level rise and weather extremes; burning fossil fuels and deforestation raise carbon dioxide. Sulphur dioxide and nitrogen oxides react with water vapour to form sulphuric and nitric acids falling as acid rain that corrodes buildings, acidifies lakes and leaches soil nutrients. Stratospheric ozone absorbs harmful ultraviolet radiation, but chlorofluorocarbons and halons deplete it, increasing skin cancer, cataracts and immune suppression, whereas ground-level ozone from vehicle exhaust irritates lungs. Controls include catalytic converters, scrubbers, renewable energy, efficient transport, afforestation, sewage treatment, emission standards and phasing out ozone-depleting chemicals under international agreements."
+        ],
+        "bullets": [
+          "Biodegradable waste decomposes; non-biodegradable persists and may biomagnify",
+          "Greenhouse gases trap heat and warm the climate",
+          "Acid rain comes from sulphur and nitrogen oxides forming strong acids",
+          "Stratospheric ozone protects from UV; ground-level ozone is a pollutant"
+        ],
+        "table": {
+          "caption": "Pollution by medium: source, effect and control",
+          "headers": [
+            "Medium and pollutant",
+            "Main sources and effects",
+            "Control measures"
+          ],
+          "rows": [
+            [
+              "Air: smoke, SO2, NOx, CO, particulates",
+              "Vehicles and industry; respiratory disease, smog and acid rain",
+              "Catalytic converters, scrubbers, cleaner fuels, public transport and green belts"
+            ],
+            [
+              "Water: sewage, fertilisers, pesticides, oil",
+              "Domestic and farm runoff; oxygen depletion, eutrophication and disease",
+              "Sewage treatment, buffer strips, controlled fertiliser use and oil-spill prevention"
+            ],
+            [
+              "Soil and solid waste: plastics, metals, pesticides",
+              "Dumping and runoff; infertility and biomagnification",
+              "Segregation, recycling, composting and safe hazardous disposal"
+            ],
+            [
+              "Noise, thermal and radiation pollution",
+              "Traffic and industry noise, heated discharge, radioactive waste",
+              "Quiet zones, cooling treatment, shielded storage and strict regulation"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case spot: Fish death after fertiliser runoff",
+        "problem": "After heavy rain, farm fertiliser washes into a pond. Algae bloom densely, then fish die a week later although water looks green and plant-rich. Explain the chain and the pollution type.",
+        "solutionSteps": [
+          "Nitrates and phosphates enrich pond water, causing eutrophication and rapid algal growth",
+          "Algae shade submerged plants and then die; bacteria decomposing dead algae consume dissolved oxygen",
+          "Oxygen falls below fish survival needs, especially at night, causing fish kill despite green appearance",
+          "Control is balanced fertiliser use, buffer vegetation strips, wetland treatment and preventing direct runoff"
+        ],
+        "finalAnswer": "Nutrient enrichment causes algal bloom followed by decomposition-driven oxygen depletion and fish death."
+      },
+      {
+        "title": "Demography spot: Falling deaths, unchanged births",
+        "problem": "A district improves water supply and immunisation. Death rate drops from 20 to 8 per 1000, birth rate stays at 32 per 1000. Is population exploding, and what is the growth rate?",
+        "solutionSteps": [
+          "Natural increase equals birth rate minus death rate per 1000 per year",
+          "After improvement increase is 32 minus 8, that is 24 per 1000 or 2.4 percent annually before migration",
+          "Before improvement increase was only 12 per 1000, so growth accelerates when deaths fall first",
+          "Over time education, delayed marriage and contraception are needed to lower birth rate for stabilisation"
+        ],
+        "finalAnswer": "Yes, natural increase doubles to about 2.4 percent yearly because mortality fell while fertility remained high."
+      }
+    ],
+    "rapidRevision": [
+      "Explosion follows death rate falling before birth rate in demographic transition",
+      "Crude birth and death rates are per 1000 people per year",
+      "Overpopulation strains food, housing, jobs, health care and environment",
+      "Contraceptives include barriers, hormonal methods, IUDs and chemicals; surgery is permanent",
+      "Biodegradable waste decomposes; plastics and DDT persist and may biomagnify",
+      "Greenhouse gases warm climate; SO2 and NOx cause acid rain",
+      "Stratospheric ozone shields UV; CFCs deplete it and ground ozone is harmful"
+    ],
+    "mnemonics": [
+      "Deaths Drop First, Births Drop Later: remember the demographic transition lag causing explosion",
+      "Reduce, Reuse, Recycle in that order: first use less, then reuse, finally recycle what remains"
+    ],
+    "ncertHighlights": [
+      "Trap: biodegradable does not mean harmless in excess; sewage overload drops dissolved oxygen",
+      "Trap: ozone is beneficial in stratosphere but a respiratory pollutant at ground level",
+      "Trap: vasectomy and tubectomy are surgical permanent methods, pills and Cu-T are reversible",
+      "Trap: eutrophication first boosts algae, fish die later from oxygen consumed by decomposition"
+    ],
+    "faqs": [
+      {
+        "question": "Why does female education reduce population growth?",
+        "answer": "Educated women tend to marry later, use contraception more effectively, seek income and health care, and invest more in fewer children, lowering fertility and improving child survival."
+      },
+      {
+        "question": "What is biomagnification?",
+        "answer": "Persistent pollutants such as DDT or mercury accumulate in tissues and become more concentrated at each trophic level of a food chain, harming top predators most."
+      },
+      {
+        "question": "How does acid rain form?",
+        "answer": "Sulphur dioxide and nitrogen oxides dissolve and react in atmospheric water to form sulphuric and nitric acids, which fall in rain, snow or fog and acidify soil and water."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

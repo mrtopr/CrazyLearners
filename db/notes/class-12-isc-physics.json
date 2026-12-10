@@ -1,0 +1,1321 @@
+[
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-15-potentiometer-wheatstone-bridge-and-meter-bridge-isc-numerical-emphasis",
+    "slug": "potentiometer-wheatstone-bridge-and-meter-bridge-isc-numerical-emphasis",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 15,
+    "title": "Potentiometer, Wheatstone Bridge and Meter Bridge: ISC Numerical Emphasis",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC delta on measurement precision: zero-current potentiometer comparisons, bridge balance, meter-bridge unknowns and internal resistance.",
+    "readTime": "10 min",
+    "keyTakeaway": "The potentiometer and bridge methods taught in NCERT become ISC numerical workhorses when the balance condition is drawn as a circuit: at balance no current is drawn from the cell under test, so length ratios give emf, internal resistance or an unknown resistance directly.",
+    "sections": [
+      {
+        "heading": "Why the Potentiometer Measures EMF, Not Terminal Voltage under Load",
+        "paragraphs": [
+          "A potentiometer balances the emf of a test cell against the potential drop along a uniform resistance wire carrying a steady current from a driver cell. At the balance (null) point the galvanometer shows zero current, so the test cell supplies no current and its terminal p.d. equals its emf. This is the central advantage over a voltmeter, which draws current and reads terminal voltage, reduced by internal resistance.",
+          "If the same driver current flows throughout, potential drop is proportional to length. Comparing two cells on the same wire therefore gives an emf ratio from a length ratio, independent of the wire's resistivity and of the driver emf, provided the driver current and wire are undisturbed between the two balances."
+        ],
+        "bullets": [
+          "Null method: zero galvanometer current at balance; test cell is unloaded",
+          "Longer balance length means larger emf, for the same wire current",
+          "Driver cell must outlast the test emfs, otherwise no balance point exists on the wire",
+          "Sensitivity improves with a long wire, a suitable high-resistance wire and a steady driver current"
+        ]
+      },
+      {
+        "heading": "Wheatstone Bridge: Four Resistances, One Balance Condition",
+        "paragraphs": [
+          "In a Wheatstone bridge four resistances form a quadrilateral with the battery across one diagonal and the galvanometer across the other. Balance means the galvanometer diagonal carries no current, so the two divider chains have equal potential ratios. Writing P/Q = R/S (with the arms labelled consistently) is the whole method; every ISC numerical is this condition plus series-parallel reduction.",
+          "The bridge measures resistance without needing to know the battery emf or the galvanometer resistance at balance, because both diagonals are current-free or separately fixed. Precision depends on choosing ratio arms near the unknown value and on firm, clean contacts."
+        ],
+        "bullets": [
+          "Balance condition: ratio of resistances in one pair equals ratio in the other pair",
+          "At balance, galvanometer current is zero: potentials at its two junctions are equal",
+          "Battery emf and galvanometer resistance drop out at exact balance",
+          "Interchanging battery and galvanometer in explanation, not in labelling, is a common diagram trap"
+        ],
+        "callout": "ISC trap: a potentiometer reading taken with current flowing from the test cell is terminal p.d., not emf. Only the null (no-current) balance length measures emf; the internal-resistance experiment deliberately shunts the cell to create that difference."
+      },
+      {
+        "heading": "Meter Bridge: Wheatstone Balance on a One-Metre Wire",
+        "paragraphs": [
+          "A meter bridge is a Wheatstone bridge stretched along a metre rule: the unknown resistance X and a known resistance R occupy the two gaps, and the ratio arms are the two lengths of a uniform wire. Sliding the jockey to the null point gives l1/l2 = X/R, so X = R(l2/l1) with lengths labelled from the correct end.",
+          "Good practice is part of the method and is frequently asked: take the balance near the middle of the wire, repeat with connections interchanged to cancel end errors, and place the unknown and standard values close together. End corrections arise because the effective wire length differs slightly from the scale reading at each end."
+        ],
+        "bullets": [
+          "Middle balances (40-60 cm) minimise end and reading errors",
+          "Interchanging X and R and averaging cancels systematic end error",
+          "Unknown near the standard value gives a central null point and better accuracy",
+          "Heating during long current flow changes resistance; keep currents brief"
+        ],
+        "table": {
+          "caption": "Three ISC measurement methods compared",
+          "headers": [
+            "Method",
+            "Balance/null condition",
+            "Main quantity obtained"
+          ],
+          "rows": [
+            [
+              "Potentiometer (comparison)",
+              "No current from test cell at balance length",
+              "Ratio of emfs, or emf if calibrated"
+            ],
+            [
+              "Potentiometer (internal resistance)",
+              "Balance length falls when cell is shunted by R",
+              "Internal resistance r of the cell"
+            ],
+            [
+              "Wheatstone bridge",
+              "Galvanometer current zero; P/Q = R/S",
+              "Unknown resistance from ratio arms"
+            ],
+            [
+              "Meter bridge",
+              "Jockey null on uniform wire; l1/l2 = X/R",
+              "Unknown resistance versus standard R"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Internal Resistance from Balance-Length Shift",
+        "paragraphs": [
+          "Connect the cell alone and note balance length L, proportional to emf E. Then shunt the cell with a known resistance R, so it now supplies current and the potentiometer balances its terminal voltage V at a shorter length l. Since E/V = L/l for the same wire current, and V = IR with E = I(R + r), the internal resistance follows as r = R(L/l - 1).",
+          "ISC papers also test the limits of the method: the shunt resistance should not be so small that heating or excessive current alters the cell, and the driver circuit must remain unchanged between the two balances. If the wire current drifts, the length ratio no longer represents the voltage ratio."
+        ],
+        "bullets": [
+          "Unshunted balance gives emf; shunted balance gives terminal voltage",
+          "Shunt current flows through the cell's internal resistance, making V < E",
+          "Keep driver current identical for both balances",
+          "Result is unreliable if balance lengths are very short or near the wire ends"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Potentiometer Comparison of Emfs",
+        "formula": "$\\frac{E_1}{E_2} = \\frac{l_1}{l_2}$",
+        "variablesAndUnits": "$E_1, E_2$: emfs (V); $l_1, l_2$: balance lengths (m or cm)",
+        "trapOrCondition": "Same wire, same driver current, undisturbed between balances; cell under test carries no current at balance."
+      },
+      {
+        "name": "Internal Resistance by Potentiometer",
+        "formula": "$r = R\\left(\\frac{L}{l} - 1\\right)$",
+        "variablesAndUnits": "$r$: internal resistance ($\\Omega$); $R$: shunt resistance ($\\Omega$); $L$: balance length unshunted; $l$: balance length with shunt connected",
+        "trapOrCondition": "$L > l$ always in a valid reading; $E/V = L/l$ because potential gradient is unchanged."
+      },
+      {
+        "name": "Meter Bridge Unknown Resistance",
+        "formula": "$X = R\\frac{l_2}{l_1}$",
+        "variablesAndUnits": "$X$: unknown resistance ($\\Omega$); $R$: known resistance ($\\Omega$); $l_1$: wire length balancing the X side; $l_2$: remaining wire length",
+        "trapOrCondition": "Lengths must be assigned to the correct ratio arms from the diagram; interchange-and-average cancels end errors."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Comparing Two Cells on One Potentiometer Wire",
+        "problem": "A cell of emf 1.50 V balances at 60.0 cm on a potentiometer wire. A second cell balances at 45.0 cm with the same driver current. Find the emf of the second cell.",
+        "solutionSteps": [
+          "For unchanged potential gradient, emf is proportional to balance length",
+          "E2 = E1 x (l2/l1) = 1.50 x (45.0/60.0)",
+          "No knowledge of wire resistivity or driver emf is needed"
+        ],
+        "finalAnswer": "E2 = 1.125 V (about 1.13 V)."
+      },
+      {
+        "title": "Internal Resistance from a Shunted Balance",
+        "problem": "A cell balances at 75 cm unshunted. With a 5.0 ohm shunt across it, the balance falls to 60 cm. Find the internal resistance.",
+        "solutionSteps": [
+          "E/V = L/l = 75/60 = 1.25",
+          "r = R(L/l - 1) = 5.0 x (1.25 - 1)",
+          "Terminal voltage with shunt is lower because the cell's own internal resistance drops part of the emf"
+        ],
+        "finalAnswer": "r = 1.25 ohm."
+      }
+    ],
+    "rapidRevision": [
+      "Potentiometer at null: test cell draws no current, so balance length measures emf, not loaded terminal voltage",
+      "Emf comparison: E1/E2 = l1/l2 for the same potential gradient",
+      "Internal resistance: r = R(L/l - 1), L unshunted balance length, l shunted balance length",
+      "Wheatstone balance: galvanometer current zero and P/Q = R/S with arms labelled from the circuit",
+      "Meter bridge: X = R(l2/l1); aim for a balance near 50 cm and average after interchanging X and R",
+      "Both potentiometer and bridge are null methods: accuracy comes from detecting zero, not from meter calibration",
+      "End corrections, heating and drifting driver current are the standard error sources asked in ISC practical-theory questions"
+    ],
+    "mnemonics": [
+      "PEI: Potentiometer EMF, Internal resistance by shifting balance; P-E-L: Potentiometer Emfs compare by Lengths",
+      "Bridge balance: 'no current, equal ratios' - if the galvanometer needle sits at zero, the two dividers must match"
+    ],
+    "ncertHighlights": [
+      "Trap: a voltmeter across a cell reads terminal p.d. under its own current draw; the potentiometer null reading is emf",
+      "Trap: in r = R(L/l - 1), L is the longer unshunted length; reversing L and l gives a negative resistance, an immediate sign check",
+      "Meter-bridge lengths: always map l1 and l2 onto the two ratio arms from the drawn circuit, not from memory",
+      "ISC style point: state what remains constant between balances (wire current) before using any length ratio"
+    ],
+    "faqs": [
+      {
+        "question": "Why does the potentiometer give emf while a voltmeter gives less?",
+        "answer": "At the potentiometer null point no current flows from the test cell, so there is no drop across its internal resistance and the balanced p.d. equals emf. A voltmeter draws current, so it reads terminal voltage V = E - Ir, which is smaller."
+      },
+      {
+        "question": "Does the Wheatstone bridge balance depend on battery emf?",
+        "answer": "No. At balance the galvanometer carries no current and the two potential dividers have equal node potentials. The condition P/Q = R/S contains only resistances; battery emf affects how sharply balance can be detected, not where it occurs."
+      },
+      {
+        "question": "Why interchange unknown and standard resistances in a meter bridge?",
+        "answer": "The scale lengths at the ends of the wire have end corrections. Swapping X and R and averaging the two results largely cancels those systematic errors and improves accuracy."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-16-lens-maker-formula-lens-combinations-and-refraction-at-a-spherical-surface",
+    "slug": "lens-maker-formula-lens-combinations-and-refraction-at-a-spherical-surface",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 16,
+    "title": "Lens Maker Formula, Lens Combinations and Refraction at a Spherical Surface",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC derivations NCERT treats briefly: sequential refraction at two spherical surfaces, lens maker formula, powers of lenses in contact and single-surface imaging.",
+    "readTime": "10 min",
+    "keyTakeaway": "A thin lens is two spherical refracting surfaces used in immediate succession. ISC asks for that derivation, the sign discipline behind the lens maker formula, and numerical use of single-surface refraction and combined powers.",
+    "sections": [
+      {
+        "heading": "Refraction at One Spherical Surface",
+        "paragraphs": [
+          "For a spherical surface separating media of refractive indices mu1 and mu2, with distances measured from the pole and the Cartesian sign convention (light travels left to right, distances to the right positive), the paraxial formula is mu2/v - mu1/u = (mu2 - mu1)/R. It is the building block for both lenses and the eye-instrument problems ISC sets.",
+          "The radius R is positive when the centre of curvature lies on the outgoing-light side. For a convex surface bulging toward the incoming light in air-to-glass refraction, R is positive; reversing the light direction or swapping media changes signs, which is why ISC numericals reward drawing the surface before substituting."
+        ],
+        "bullets": [
+          "u is negative for a real object on the incident-light side in the Cartesian convention",
+          "R carries the sign of the centre of curvature relative to light travel",
+          "Formula is paraxial: small angles, near-axis rays; wide apertures deviate",
+          "A plane surface is the R = infinity limit and gives real/apparent depth results"
+        ]
+      },
+      {
+        "heading": "Lens Maker Formula by Sequential Refraction",
+        "paragraphs": [
+          "In a thin lens, refraction at the first surface forms an intermediate image that acts as the object for the second surface; because the lens is thin, the separation of surfaces is neglected. Applying the single-surface formula twice and eliminating the intermediate image gives 1/f = (mu_rel - 1)(1/R1 - 1/R2), where mu_rel is the lens index relative to the surrounding medium.",
+          "Signs decide convexity: for a biconvex lens in air, R1 is positive and R2 is negative, so both curvature terms add. A biconcave lens reverses both signs and gives a negative focal length. If the lens is immersed in a liquid of higher index than its own, mu_rel falls below 1 and a convex lens can behave as a diverging lens."
+        ],
+        "bullets": [
+          "Derivation order: surface 1, intermediate image = object for surface 2, combine",
+          "mu_rel = mu_lens/mu_medium for a lens in a medium other than air",
+          "Meniscus and plano-convex shapes follow from the same R1, R2 signs, not from memorised shapes",
+          "Thin-lens assumption: thickness negligible compared with radii and focal length"
+        ],
+        "callout": "ISC trap: R2 for the second surface of a biconvex lens is negative in the Cartesian convention because its centre lies to the left of the surface. Writing 1/R1 + 1/R2 with both positive only works if that sign convention is stated consistently."
+      },
+      {
+        "heading": "Lenses in Contact and Power Addition",
+        "paragraphs": [
+          "Two thin lenses placed in contact behave as one lens whose power is the sum of the powers: 1/F = 1/f1 + 1/f2, or P = P1 + P2 in dioptres when focal lengths are in metres. The derivation assumes the image formed by the first lens is effectively at the second lens, true when separation is negligible compared with focal lengths.",
+          "ISC extends this with silvered lenses, lenses cut and recombined, and lenses immersed in liquid. Each variant changes either the effective power sum or mu_rel; the safe method is to identify surfaces and powers rather than recall a formula for the picture."
+        ],
+        "bullets": [
+          "Powers in dioptres add directly for thin lenses in contact",
+          "A converging and a diverging lens in contact can cancel to a weak or glass-slab-like combination",
+          "Silvering a lens makes light refract, reflect and refract again: count passes through the lens power",
+          "Cutting a lens along a diameter keeps focal length; cutting across the axis changes power per piece"
+        ],
+        "table": {
+          "caption": "Sign and formula checks for ISC optics derivations",
+          "headers": [
+            "Quantity",
+            "Biconvex in air",
+            "Biconcave in air"
+          ],
+          "rows": [
+            [
+              "R1 (first surface)",
+              "Positive",
+              "Negative"
+            ],
+            [
+              "R2 (second surface)",
+              "Negative",
+              "Positive"
+            ],
+            [
+              "1/f from lens maker formula",
+              "(mu - 1)(1/R1 - 1/R2), positive",
+              "(mu - 1)(1/R1 - 1/R2), negative"
+            ],
+            [
+              "Focal length sign",
+              "Positive (converging)",
+              "Negative (diverging)"
+            ],
+            [
+              "Power",
+              "Positive dioptres",
+              "Negative dioptres"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Apparent Depth and Single-Surface Numericals",
+        "paragraphs": [
+          "With a plane surface, rays from an underwater object bend away from the normal on entering air, so the object appears raised: apparent depth = real depth/mu for near-normal viewing. The spherical-surface formula generalises this to curved surfaces such as a fish seen through a spherical bowl or light entering the cornea.",
+          "In numericals, first write mu1, mu2, u and the sign of R, then solve; only at the end interpret v. A virtual image on the incident side has negative v in this convention, which matches an observer seeing the image from the same side as the object."
+        ],
+        "bullets": [
+          "Apparent depth (plane surface, near-normal): real depth divided by refractive index",
+          "Always name incident and refracting media before assigning mu1 and mu2",
+          "Check the limiting case R to infinity to verify algebra",
+          "Magnification for a single surface is (mu1 v)/(mu2 u) with signs as measured"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Refraction at a Spherical Surface",
+        "formula": "$\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$",
+        "variablesAndUnits": "$\\mu_1, \\mu_2$: indices of incident and refracting media; $u, v$: object and image distances (m); $R$: radius of curvature (m)",
+        "trapOrCondition": "Cartesian signs: u negative for a real object; R positive if centre is on the refracted-light side."
+      },
+      {
+        "name": "Lens Maker Formula",
+        "formula": "$\\frac{1}{f} = (\\mu_{rel} - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$",
+        "variablesAndUnits": "$f$: focal length (m); $\\mu_{rel}$: lens index relative to surrounding medium; $R_1, R_2$: signed surface radii (m)",
+        "trapOrCondition": "For a biconvex lens in air R1 > 0 and R2 < 0; in a liquid use the relative index."
+      },
+      {
+        "name": "Power of Lenses in Contact",
+        "formula": "$P = P_1 + P_2, \\qquad \\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2}$",
+        "variablesAndUnits": "$P$: combined power (dioptre); focal lengths in metres for dioptre values",
+        "trapOrCondition": "Powers add only for thin lenses in (near) contact; separated lenses need the separation term."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Lens Maker Formula for an Unequal Biconvex Lens",
+        "problem": "A biconvex lens of mu = 1.50 has surface radii 20 cm and 10 cm (magnitudes). Find its focal length in air.",
+        "solutionSteps": [
+          "Signs: R1 = +20 cm, R2 = -10 cm for a biconvex lens",
+          "1/f = (1.50 - 1)(1/20 - 1/(-10)) = 0.50 (0.05 + 0.10) = 0.075 cm^-1",
+          "f = 1/0.075 = 13.3 cm, positive: converging lens"
+        ],
+        "finalAnswer": "f = 13.3 cm (converging)."
+      },
+      {
+        "title": "Image by a Single Convex Refracting Surface",
+        "problem": "An object 30 cm from a convex spherical surface (R = +10 cm) separating air (mu1 = 1) from glass (mu2 = 1.50). Find the image position.",
+        "solutionSteps": [
+          "u = -30 cm (real object, Cartesian convention); mu2/v - mu1/u = (mu2 - mu1)/R",
+          "1.50/v - 1/(-30) = (0.50)/10 = 0.050 cm^-1",
+          "1.50/v = 0.050 - 0.0333 = 0.0167, so v = +90 cm: a real image 90 cm inside the glass side"
+        ],
+        "finalAnswer": "v = +90 cm from the surface, on the refracting side."
+      }
+    ],
+    "rapidRevision": [
+      "Single spherical surface: mu2/v - mu1/u = (mu2 - mu1)/R, paraxial rays only",
+      "Lens maker: 1/f = (mu_rel - 1)(1/R1 - 1/R2); derive by two successive surface refractions",
+      "Biconvex in air: R1 positive, R2 negative, f positive",
+      "Lens in a denser liquid: relative index drops, power weakens and can reverse",
+      "Lenses in contact: powers add, P = P1 + P2, F from 1/F = sum of 1/fi",
+      "Plane-surface limit R to infinity gives apparent depth = real depth/mu near normal incidence",
+      "Silvered-lens problems: light passes the lens twice, so count lens power twice plus mirror power"
+    ],
+    "mnemonics": [
+      "Two surfaces, one lens: 'First image becomes second object' - eliminating the intermediate image is the whole lens maker derivation",
+      "Powers in contact add like resistors in parallel: 1/F is the sum, so one short focal length dominates the combination"
+    ],
+    "ncertHighlights": [
+      "Trap: using magnitudes for R1 and R2 in the lens maker formula without stating a sign convention flips meniscus and biconcave answers",
+      "Trap: a convex lens in a liquid denser than the lens material acts as a diverging lens because mu_rel < 1",
+      "Check: as R2 tends to infinity (plano-convex), 1/f reduces to (mu_rel - 1)/R1",
+      "ISC derivation policy: mirror and lens formulae with derivations are expected in optics, not formula substitution alone"
+    ],
+    "faqs": [
+      {
+        "question": "Where does the lens maker formula come from?",
+        "answer": "Apply the single spherical-surface refraction formula at the first surface, use that intermediate image as the object for the second surface, and eliminate it for a thin lens. The result is 1/f = (mu_rel - 1)(1/R1 - 1/R2)."
+      },
+      {
+        "question": "Why can a convex lens diverge in a liquid?",
+        "answer": "Refraction at each surface depends on the relative index mu_lens/mu_liquid. If the liquid is denser, mu_rel is below 1, the (mu_rel - 1) factor is negative, and the focal length changes sign: the lens diverges."
+      },
+      {
+        "question": "When do powers of two lenses simply add?",
+        "answer": "When two thin lenses are in contact, the image from the first is formed essentially at the second lens, so their powers add: P = P1 + P2. For separated lenses the interaction depends on separation and powers do not simply add."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-17-optical-instruments-magnifying-power-and-resolving-power",
+    "slug": "optical-instruments-magnifying-power-and-resolving-power",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 17,
+    "title": "Optical Instruments: Magnifying Power and Resolving Power",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC optics weightage in instruments: simple and compound microscopes, refracting and reflecting telescopes, magnifying powers with derivations, and resolving power.",
+    "readTime": "11 min",
+    "keyTakeaway": "Magnifying power compares the angle subtended at the eye with and without the instrument; resolving power is the smallest angular or linear separation still seen as two. ISC examines both quantities, with derivations, for microscopes and telescopes.",
+    "sections": [
+      {
+        "heading": "Simple Microscope: One Convex Lens as a Magnifier",
+        "paragraphs": [
+          "A simple microscope is a convex lens of short focal length used with the object inside its focal length, producing a virtual, erect, magnified image. Magnifying power M is the ratio of the angle subtended at the eye by the image to the angle subtended by the object at the near point (25 cm) without the lens.",
+          "If the final image forms at the near point, M = 1 + D/f; if it forms at infinity with a relaxed eye, M = D/f. The object-to-eye distance is D throughout, which is why a shorter focal length magnifier gives larger M for the same reading distance."
+        ],
+        "bullets": [
+          "Object placed within focal length; image virtual and erect",
+          "Final image at near point: M = 1 + D/f; at infinity: M = D/f",
+          "D = 25 cm (near point) unless a question states otherwise",
+          "Shorter f gives larger magnification but a smaller field and more aberration"
+        ]
+      },
+      {
+        "heading": "Compound Microscope: Objective Times Eyepiece",
+        "paragraphs": [
+          "A compound microscope uses a short-focus objective to form a real, inverted, magnified intermediate image near the focus of a short-focus eyepiece, which acts as a simple magnifier for that image. Its magnifying power is the product M = M_objective x M_eyepiece, negative in sign for the inverted final image; magnitudes are quoted in most ISC numericals.",
+          "The objective magnification is approximately -L/f_o, where L is the tube length (distance between objective and eyepiece, more precisely the optical tube length), and the eyepiece contributes (1 + D/f_e) at the near point or D/f_e at infinity. Derivations follow this two-stage imaging and are a named ISC expectation."
+        ],
+        "bullets": [
+          "Objective: real, inverted, enlarged image; eyepiece: virtual magnifier",
+          "Total M is the product of stage magnifications, with inversion sign",
+          "Tube length L raises objective magnification for fixed f_o",
+          "Adjusting final image between near point and infinity trades magnification for eye comfort"
+        ],
+        "callout": "ISC trap: magnification is not resolving power. Enlarging a blurred image (empty magnification) does not reveal finer detail; resolving power is limited by wavelength and aperture/acceptance angle, especially for the compound microscope."
+      },
+      {
+        "heading": "Telescopes: Refracting and Reflecting",
+        "paragraphs": [
+          "In an astronomical refracting telescope the objective of long focal length forms a real image of a distant object at its focus, and the eyepiece magnifies that image. Angular magnification is M = -f_o/f_e for the normal-adjustment (final image at infinity) case, the negative sign denoting inversion, desirable in astronomy.",
+          "A reflecting telescope replaces the objective lens with a concave mirror of long focal length, removing chromatic aberration and problem of large lens diameter. Its angular magnification has the same form with the mirror focal length in place of f_o; resolving power rises with mirror diameter."
+        ],
+        "bullets": [
+          "Distant object, so angle, not size, defines magnification",
+          "Normal adjustment: M = -f_o/f_e; at near point use f_o(1 + D/f_e)/f_e forms from the derivation",
+          "Longer objective focal length and shorter eyepiece focal length raise M",
+          "Reflecting telescopes avoid chromatic aberration and ease large-aperture construction"
+        ],
+        "table": {
+          "caption": "Instrument stages and magnification formulas (normal adjustment unless stated)",
+          "headers": [
+            "Instrument",
+            "Objective stage",
+            "Magnifying power"
+          ],
+          "rows": [
+            [
+              "Simple microscope",
+              "Single convex lens, virtual image",
+              "M = 1 + D/f (near point); D/f (infinity)"
+            ],
+            [
+              "Compound microscope",
+              "Real inverted intermediate image, m_o approx -L/f_o",
+              "M = m_o x M_e (product of stages)"
+            ],
+            [
+              "Refracting telescope",
+              "Image at focus of long-f objective",
+              "M = -f_o/f_e (image at infinity)"
+            ],
+            [
+              "Reflecting telescope",
+              "Concave mirror objective, long f",
+              "M = -f_mirror/f_e (image at infinity)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Resolving Power of Microscopes and Telescopes",
+        "paragraphs": [
+          "For a microscope, diffraction at the objective aperture limits the smallest resolvable spacing to about d_min = lambda/(2 mu sin theta), where mu sin theta is the numerical aperture set by the immersion medium and the acceptance half-angle theta. Resolving power, the reciprocal of d_min, is therefore 2 mu sin theta/lambda: shorter wavelength, oil immersion and wider cone all improve resolution.",
+          "For a telescope the angular limit of resolution is theta_min = 1.22 lambda/D for a circular aperture of diameter D, so resolving power (angle) is D/(1.22 lambda). Larger objective diameter, not higher magnification, is what separates close double stars; this distinction is the conceptual heart of ISC questions."
+        ],
+        "bullets": [
+          "Microscope: RP = 2(mu sin theta)/lambda; oil immersion raises mu",
+          "Telescope: theta_min = 1.22 lambda/D; resolving power = D/(1.22 lambda)",
+          "Magnification only helps if it spreads an already-resolved image across the eye's resolution",
+          "Green light is often chosen for microscopes as a balance of resolution and eye sensitivity"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Compound Microscope Magnifying Power (near point)",
+        "formula": "$M \\approx \\left(-\\frac{L}{f_o}\\right)\\left(1 + \\frac{D}{f_e}\\right)$",
+        "variablesAndUnits": "$L$: tube length (m); $f_o, f_e$: objective and eyepiece focal lengths (m); $D$: near point distance (m)",
+        "trapOrCondition": "Approximate form; minus sign marks inversion. At infinity replace eyepiece factor by D/f_e."
+      },
+      {
+        "name": "Microscope Resolving Power",
+        "formula": "$\\text{RP} = \\frac{2\\mu\\sin\\theta}{\\lambda} = \\frac{1}{d_{min}}$",
+        "variablesAndUnits": "$\\mu$: immersion medium index; $\\theta$: acceptance half-angle; $\\lambda$: wavelength (m); $d_{min}$: minimum resolvable spacing (m)",
+        "trapOrCondition": "Numerical aperture mu sin theta, not magnification, sets microscope resolution."
+      },
+      {
+        "name": "Telescope Angular Magnification and Resolution",
+        "formula": "$M = -\\frac{f_o}{f_e}, \\qquad \\theta_{min} = \\frac{1.22\\lambda}{D}$",
+        "variablesAndUnits": "$f_o$: objective focal length; $f_e$: eyepiece focal length; $D$: objective diameter; $\\lambda$: wavelength",
+        "trapOrCondition": "Normal adjustment (final image at infinity) for the magnification form; larger D improves resolution, not M by itself."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Compound Microscope Magnification",
+        "problem": "Objective f_o = 1.0 cm, eyepiece f_e = 2.5 cm, tube length L = 16 cm, D = 25 cm, final image at near point. Estimate magnifying power.",
+        "solutionSteps": [
+          "Objective magnification m_o approx -L/f_o = -16/1.0 = -16",
+          "Eyepiece magnification at near point: 1 + D/f_e = 1 + 25/2.5 = 11",
+          "Total M = (-16)(11) = -176; magnitude 176 with inverted image"
+        ],
+        "finalAnswer": "M approx -176 (176 times, inverted)."
+      },
+      {
+        "title": "Limit of Resolution of an Oil-Immersion Objective",
+        "problem": "Light of 550 nm, numerical aperture mu sin theta = 1.25. Find the minimum resolvable separation.",
+        "solutionSteps": [
+          "d_min = lambda/(2 mu sin theta)",
+          "d_min = 550 nm/(2 x 1.25) = 550/2.5 nm",
+          "Resolving power = 1/d_min approx 4.5 x 10^6 m^-1"
+        ],
+        "finalAnswer": "d_min = 220 nm; resolving power approx 4.5 x 10^6 per metre."
+      }
+    ],
+    "rapidRevision": [
+      "Simple microscope: M = 1 + D/f at near point, D/f at infinity; D = 25 cm",
+      "Compound microscope: M is objective magnification times eyepiece magnification",
+      "Objective magnification approx -L/f_o; eyepiece acts as simple magnifier",
+      "Telescope (normal adjustment): M = -f_o/f_e; negative sign = inverted image",
+      "Reflecting telescope: concave mirror objective, same magnification form, no chromatic aberration",
+      "Microscope resolving power = 2 mu sin theta/lambda; oil immersion beats empty magnification",
+      "Telescope resolution angle = 1.22 lambda/D; bigger objective diameter resolves closer stars"
+    ],
+    "mnemonics": [
+      "M = O times E: Objective Makes it, Eyepiece Enlarges it; 'Magnify does not Resolve'",
+      "Telescope: long Objective focus over short Eyepiece focus, M = f_o/f_e; resolution wants Diameter, not just magnification"
+    ],
+    "ncertHighlights": [
+      "Trap: quoting only a magnification number for a microscope without the near-point/infinity adjustment loses the ISC derivation mark",
+      "Trap: negative magnification in telescope and compound microscope denotes inversion, not an error",
+      "Trap: increasing eyepiece power increases M but cannot improve resolution beyond the objective diffraction limit",
+      "ISC named item: resolving power of the compound microscope must be stated using numerical aperture, not wavelength alone"
+    ],
+    "faqs": [
+      {
+        "question": "Why is compound microscope magnification a product?",
+        "answer": "The objective first forms a real magnified intermediate image, and the eyepiece then magnifies that image as a simple magnifier. Total angular magnification is the product of the two stage magnifications."
+      },
+      {
+        "question": "What limits microscope resolution?",
+        "answer": "Diffraction at the objective aperture. The minimum resolvable spacing is about lambda/(2 NA), where NA = mu sin theta. Shorter wavelength, immersion oil (higher mu) and a wider acceptance cone improve resolution."
+      },
+      {
+        "question": "How does a reflecting telescope differ from a refracting one?",
+        "answer": "It uses a concave mirror objective instead of a lens. This removes chromatic aberration, avoids thick large lenses, and allows large diameters for better light gathering and resolution; angular magnification still follows -f_objective/f_eyepiece."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-18-bar-magnet-as-solenoid-magnetic-materials-and-electromagnets",
+    "slug": "bar-magnet-as-solenoid-magnetic-materials-and-electromagnets",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 18,
+    "title": "Bar Magnet as Solenoid, Magnetic Materials and Electromagnets",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC delta treating a bar magnet as a solenoid of bound currents: axial fields, magnetic moment, dia/para/ferromagnetism and electromagnet design.",
+    "readTime": "10 min",
+    "keyTakeaway": "A uniformly magnetised bar is externally equivalent to a solenoid wound over its length carrying bound surface currents. That single model explains its axial field, its magnetic moment, and why materials respond differently to an applied field.",
+    "sections": [
+      {
+        "heading": "Bar Magnet as a Solenoid",
+        "paragraphs": [
+          "Inside a uniformly magnetised bar, atomic current loops align; their effects on opposite faces cancel except at the lateral surface, leaving an equivalent surface current circulating around the bar like the turns of a solenoid whose axis is the magnet's axis. Outside the bar, field lines of the magnet and of that solenoid coincide, which is why the bar-magnet field formulas mirror solenoid results with magnetic moment replacing nIA.",
+          "The equivalence is external only: there are no isolated magnetic poles, and cutting a magnet gives two smaller magnets, each still a solenoid-like dipole. The direction of the equivalent current at the north end follows the right-hand rule with the moment pointing from south to north inside the magnet."
+        ],
+        "bullets": [
+          "Bound surface current replaces pole-pair language outside the magnet",
+          "Magnetic moment M = m x 2l for pole strength m and length 2l, or nIA L for the equivalent solenoid",
+          "Cutting a magnet does not isolate poles; each piece is a fresh dipole",
+          "Inside the magnet the field points south to north, as inside a solenoid"
+        ]
+      },
+      {
+        "heading": "Axial and Equatorial Fields of a Bar Magnet",
+        "paragraphs": [
+          "For a short bar magnet of moment M, the field on its axis at distance r (r much greater than magnet length) is B_axial = (mu0/4pi)(2M/r^3), twice the equatorial field B_eq = (mu0/4pi)(M/r^3) at the same distance. The exact short-magnet formulas include the half-length l in the denominator, [(r^2 - l^2)^2], and ISC numericals with given length should use the exact form.",
+          "The factor of two between axial and equatorial points and the inverse-cube falloff are the identifying features of a dipole field, shared with a small solenoid or current loop. Comparing a magnet and a solenoid of equal moment is a favourite ISC short-question route into this chapter."
+        ],
+        "bullets": [
+          "Axial field is twice equatorial field at equal distance for a short magnet",
+          "Both fall as 1/r^3 (dipole), faster than a long solenoid's interior field",
+          "Use exact (r^2 - l^2)^2 form when r is not much larger than length",
+          "Field direction: away from north pole axially; opposite to M at equatorial points"
+        ],
+        "callout": "ISC trap: the bar-magnet-as-solenoid picture has bound currents, not free poles. Pole strength is a useful bookkeeping device for outside fields, but no experiment isolates a single pole, and the moment M is the physical quantity that carries over to the solenoid equivalence."
+      },
+      {
+        "heading": "Diamagnetism, Paramagnetism and Ferromagnetism",
+        "paragraphs": [
+          "Diamagnetic materials develop induced moments opposite to the applied field, giving small negative susceptibility and weak repulsion; because the effect is induced by the field itself, it is present in all materials but usually masked in para- and ferromagnetic ones. Paramagnetic materials have permanent atomic moments that align thermally against disorder, giving small positive susceptibility that falls with temperature (Curie's law behaviour).",
+          "Ferromagnetic materials have strongly coupled atomic moments grouped in domains; below the Curie temperature domains align with the field giving large susceptibility, hysteresis and remanence. Heating above the Curie point destroys spontaneous domain order and the material becomes paramagnetic."
+        ],
+        "bullets": [
+          "Dia: chi negative, weak repulsion, induced moment opposite B",
+          "Para: chi positive, weak attraction, permanent moments disordered by heat",
+          "Ferro: domains, large chi, hysteresis; above Curie temperature becomes paramagnetic",
+          "Susceptibility chi = I_m/H and mu_r = 1 + chi connect material response to field"
+        ],
+        "table": {
+          "caption": "Magnetic materials at a glance",
+          "headers": [
+            "Property",
+            "Diamagnetic",
+            "Paramagnetic",
+            "Ferromagnetic"
+          ],
+          "rows": [
+            [
+              "Susceptibility chi",
+              "Small, negative",
+              "Small, positive",
+              "Large, positive"
+            ],
+            [
+              "Response to magnet",
+              "Weakly repelled",
+              "Weakly attracted",
+              "Strongly attracted"
+            ],
+            [
+              "Microscopic picture",
+              "Induced currents oppose field",
+              "Permanent moments, thermal disorder",
+              "Aligned domains, hysteresis"
+            ],
+            [
+              "Temperature effect",
+              "Roughly independent",
+              "Chi falls as T rises",
+              "Lost above Curie temperature"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Electromagnets and Soft Iron Cores",
+        "paragraphs": [
+          "A solenoid with a soft-iron core is an electromagnet: B inside is mu0 n I times mu_r of the core in the idealised linear picture, switchable with current and far stronger than an air-core solenoid of the same turns. Soft iron is chosen for cores because its high permeability gives strong field while its narrow hysteresis loop loses little energy to remagnetisation and leaves little remanence when switched off.",
+          "Permanent magnets conversely use hard steel with a wide hysteresis loop and high remanence. ISC questions pair the two: why soft iron for electromagnets and transformer cores, why steel for permanent magnets, with hysteresis area as mechanical work converted to heat each cycle."
+        ],
+        "bullets": [
+          "Core multiplies solenoid field by relative permeability (until saturation)",
+          "Soft iron: high mu, low retentivity, narrow loop; cores and electromagnets",
+          "Hard steel: high retentivity, wide loop; permanent magnets",
+          "Hysteresis-loss area = energy dissipated as heat per cycle per unit volume"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Axial Field of a Short Bar Magnet",
+        "formula": "$B_{axial} = \\frac{\\mu_0}{4\\pi}\\frac{2M}{r^3}$",
+        "variablesAndUnits": "$B$: magnetic field (T); $M$: magnetic moment (A m^2); $r$: axial distance (m); valid for $r$ large compared with magnet length",
+        "trapOrCondition": "Exact finite-length form uses $(r^2-l^2)^2$ in the denominator; equatorial field is half the axial value at the same r."
+      },
+      {
+        "name": "Solenoid Field (bar-magnet equivalent)",
+        "formula": "$B = \\mu_0 n I$",
+        "variablesAndUnits": "$B$: field inside long solenoid (T); $n$: turns per metre; $I$: current (A); $\\mu_0 = 4\\pi \\times 10^{-7}$ T m/A",
+        "trapOrCondition": "Long-solenoid interior result; with a linear core multiply by $\\mu_r$, subject to saturation."
+      },
+      {
+        "name": "Susceptibility and Relative Permeability",
+        "formula": "$\\mu_r = 1 + \\chi, \\qquad \\chi = \\frac{I_m}{H}$",
+        "variablesAndUnits": "$\\chi$: susceptibility (dimensionless); $I_m$: magnetisation (A/m); $H$: magnetising field (A/m)",
+        "trapOrCondition": "$\\chi$ negative for diamagnets; large and field-dependent for ferromagnets."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Axial Field of a Short Bar Magnet",
+        "problem": "A short bar magnet of moment 1.0 A m^2. Find its axial field at 20 cm, using the short-magnet approximation.",
+        "solutionSteps": [
+          "B_axial = (mu0/4pi)(2M/r^3) with mu0/4pi = 10^-7 in SI",
+          "B = 10^-7 x 2 x 1.0/(0.20)^3 = 2 x 10^-7/8.0 x 10^-3",
+          "B = 2.5 x 10^-5 T along the magnet axis, away from the north pole"
+        ],
+        "finalAnswer": "B_axial = 2.5 x 10^-5 T (equatorial field at 20 cm would be half this)."
+      },
+      {
+        "title": "Field of a Solenoid with an Iron Core",
+        "problem": "A solenoid has 800 turns per metre carrying 1.5 A. Find the air-core field, then the idealised field with a core of mu_r = 500 (below saturation).",
+        "solutionSteps": [
+          "Air core: B = mu0 n I = (4pi x 10^-7)(800)(1.5)",
+          "B approx 1.5 x 10^-3 T",
+          "With core: B multiplied by mu_r = 500 gives approx 0.75 T, in the ideal linear (unsaturated) model"
+        ],
+        "finalAnswer": "Air core approx 1.5 mT; with the idealised core approx 0.75 T."
+      }
+    ],
+    "rapidRevision": [
+      "Bar magnet externally equals a solenoid of bound surface currents; moment M is the shared quantity",
+      "Short magnet: axial field twice equatorial, both proportional to M/r^3",
+      "Exact axial formula replaces r^3 by (r^2 - l^2)^2/r when length is not negligible",
+      "Dia: chi < 0, induced opposition; Para: chi > 0 small, moments disordered by heat",
+      "Ferro: domains and hysteresis; paramagnetic above Curie temperature",
+      "Electromagnet core: soft iron, high mu_r, low retentivity; steel for permanent magnets",
+      "Long solenoid interior: B = mu0 n I; core multiplies by mu_r until saturation"
+    ],
+    "mnemonics": [
+      "Axis is Twice Equator: B_axial = 2 B_eq at the same distance - 'Axial Ahead, double'",
+      "Soft iron Switches off, hard Steel Stays: cores use soft iron, permanent magnets use steel"
+    ],
+    "ncertHighlights": [
+      "Trap: pole strength reasoning gives correct outside fields but poles cannot be isolated; the solenoid/bound-current view is the physical model",
+      "Trap: susceptibility of ferromagnets is not a fixed constant; it depends on field and history (hysteresis)",
+      "Check: axial-to-equatorial ratio 2:1 distinguishes a dipole from a monopole field (inverse-square)",
+      "ISC link: the same mu0 n I solenoid result underlies galvanometer torque and electromagnet strength"
+    ],
+    "faqs": [
+      {
+        "question": "In what sense is a bar magnet a solenoid?",
+        "answer": "A uniformly magnetised bar can be pictured as a solenoid wound along its length carrying bound surface currents. Outside the bar its field matches that solenoid's field for the same magnetic moment, though inside the material the currents are atomic, not free conduction currents."
+      },
+      {
+        "question": "Why is soft iron used for electromagnet cores?",
+        "answer": "Its high permeability strongly multiplies the solenoid field, and its narrow hysteresis loop means little remanence when current stops and little energy is lost each magnetisation cycle. That makes the magnet strong when on and properly off when switched off."
+      },
+      {
+        "question": "How do diamagnetic and paramagnetic responses differ?",
+        "answer": "Diamagnetism is an induced moment opposing the field (negative susceptibility, weak repulsion). Paramagnetism comes from permanent atomic moments partially aligning with the field (positive susceptibility, weak attraction), an alignment heat progressively destroys."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-19-electronic-devices-zener-regulator-led-photodiode-and-solar-cell",
+    "slug": "electronic-devices-zener-regulator-led-photodiode-and-solar-cell",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 19,
+    "title": "Electronic Devices: Zener Regulator, LED, Photodiode and Solar Cell",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "The ISC-specific device catalogue beyond rectifiers: Zener voltage regulation, LED colour from band gap, photodiode sensing and solar-cell power conversion.",
+    "readTime": "11 min",
+    "keyTakeaway": "ISC device questions are application-specific: hold a Zener in reverse breakdown to regulate voltage, choose a semiconductor band gap for LED colour, run a photodiode in reverse bias for sensing, and convert light to electrical power in a solar cell.",
+    "sections": [
+      {
+        "heading": "Energy Bands and the p-n Junction in Brief",
+        "paragraphs": [
+          "In a semiconductor, electrons occupy a valence band separated from the conduction band by a forbidden gap of order 1 eV. Donor impurities add electrons just below the conduction band (n-type); acceptor impurities add holes just above the valence band (p-type). Joining p and n material creates a depletion region and a built-in potential barrier that current must surmount in forward bias.",
+          "This band picture is the prerequisite for every device in this chapter: forward bias narrows the barrier and injects carriers, reverse bias widens it, and in a Zener diode heavy doping makes the depletion layer so thin that reverse breakdown occurs at a controlled, sharp voltage."
+        ],
+        "bullets": [
+          "n-type: donor electrons; p-type: acceptor holes",
+          "Forward bias lowers barrier; reverse bias widens depletion region",
+          "Band gap sets photon energies for emission and absorption",
+          "Heavy doping in a Zener gives a thin depletion layer and sharp breakdown"
+        ]
+      },
+      {
+        "heading": "Zener Diode as a Voltage Regulator",
+        "paragraphs": [
+          "A Zener diode is operated in reverse breakdown, where its I-V characteristic is nearly vertical: current can vary over a wide range while voltage stays almost constant at the Zener voltage Vz. In a regulator circuit an unregulated input feeds a series resistor and the reverse-biased Zener in parallel with the load; the series resistor absorbs input-voltage and load variations as voltage drop, while the Zener absorbs the current variation.",
+          "Safe operation needs minimum Zener current to stay in breakdown and maximum current (when load is removed or input is highest) below the diode rating, with resistor power dissipation checked. ISC numericals typically ask for series-resistor current, load current and Zener current from Kirchhoff's current law at the output node."
+        ],
+        "bullets": [
+          "Regulator uses reverse breakdown, not forward conduction",
+          "Series resistor takes the variable voltage; Zener takes the variable current",
+          "I_series = I_load + I_Zener at the output node",
+          "Check both minimum (regulating) and maximum (rating) Zener current cases"
+        ],
+        "callout": "ISC scope note: the four-diode bridge rectifier is explicitly excluded from ISC Physics. Do not spend device-mark time deriving it; the examinable rectifier topic is the half-wave/full-wave diode behaviour already in the NCERT spine, plus Zener regulation here."
+      },
+      {
+        "heading": "LED and Photodiode: Emission and Detection by Band Gap",
+        "paragraphs": [
+          "In a light-emitting diode, forward-injected electrons and holes recombine across the band gap and release photon energy approximately equal to Eg, so the emitted wavelength is lambda approx hc/Eg. Materials with Eg near 1.9 eV emit red; larger gaps give shorter-wavelength colours, and direct-band-gap semiconductors are chosen so recombination is radiative and efficient.",
+          "A photodiode is used in reverse bias: absorbed photons with energy above Eg create electron-hole pairs in or near the depletion region, and the field sweeps them out as a photocurrent proportional (over the useful range) to light intensity. It is therefore a light sensor and optical-communication receiver, the working reverse of the LED."
+        ],
+        "bullets": [
+          "LED: forward bias, recombination radiates h nu approx Eg; lambda (nm) approx 1240/Eg(eV)",
+          "Photodiode: reverse bias; photocurrent grows with intensity for h nu above Eg",
+          "Below-gap photons largely pass or heat the device without useful photocurrent",
+          "LEDs need current limiting; photodiodes are read out through a load resistor or transimpedance stage"
+        ],
+        "table": {
+          "caption": "Four ISC device applications compared",
+          "headers": [
+            "Device",
+            "Bias and region",
+            "Function / ISC use"
+          ],
+          "rows": [
+            [
+              "Zener diode",
+              "Reverse breakdown",
+              "Constant-voltage regulator; absorbs current variations"
+            ],
+            [
+              "LED",
+              "Forward bias",
+              "Light emission; colour set by band gap Eg approx h nu"
+            ],
+            [
+              "Photodiode",
+              "Reverse bias",
+              "Light detection; photocurrent proportional to intensity"
+            ],
+            [
+              "Solar cell",
+              "Illuminated junction (photovoltaic)",
+              "Light-to-electricity conversion; efficiency = P_out/P_in"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Solar Cell: Photovoltaic Power Conversion",
+        "paragraphs": [
+          "A solar cell is a large-area p-n junction illuminated so that absorbed photons create carriers separated by the junction field, producing an open-circuit voltage of a few tenths of a volt per silicon cell and a short-circuit current proportional to illuminated area and irradiance. Connecting cells in series raises voltage; in parallel raises current.",
+          "Efficiency is electrical output power over incident optical power, typically limited by below-gap photons passing through, above-gap excess energy lost as heat, reflection and recombination. ISC numericals are usually budgeting exercises: incident power from irradiance times area, output from V x I or a stated efficiency, and series-parallel scaling of a panel."
+        ],
+        "bullets": [
+          "Photons below Eg: no useful carrier generation; excess photon energy: heat",
+          "Open-circuit voltage per cell is material-limited; series strings add voltage",
+          "Short-circuit current scales with area and irradiance",
+          "Maximum-power point is below V_oc x I_sc product; fill factor accounts for the difference"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "LED Photon Energy and Wavelength",
+        "formula": "$E_g \\approx h\\nu = \\frac{hc}{\\lambda}, \\qquad \\lambda(\\text{nm}) \\approx \\frac{1240}{E_g(\\text{eV})}$",
+        "variablesAndUnits": "$E_g$: band gap (eV or J); $\\lambda$: emitted wavelength (nm); $h$: Planck constant",
+        "trapOrCondition": "Requires a direct-gap material for efficient radiative recombination; colour follows Eg, not applied voltage alone."
+      },
+      {
+        "name": "Zener Regulator Node Current",
+        "formula": "$I_s = I_L + I_Z, \\qquad I_L = \\frac{V_z}{R_L}$",
+        "variablesAndUnits": "$I_s$: current through series resistor; $I_L$: load current; $I_Z$: Zener current; $V_z$: Zener (output) voltage",
+        "trapOrCondition": "Regulation holds only while $I_Z$ stays between its minimum regulating and maximum rated values."
+      },
+      {
+        "name": "Solar Cell Efficiency",
+        "formula": "$\\eta = \\frac{P_{out}}{P_{in}} = \\frac{V I}{E_{irr} A}$",
+        "variablesAndUnits": "$\\eta$: efficiency; $V, I$: operating voltage and current; $E_{irr}$: irradiance (W/m^2); $A$: illuminated area (m^2)",
+        "trapOrCondition": "Use maximum-power operating point, not the $V_{oc} \\times I_{sc}$ product, for real output estimates."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Zener Regulator Currents",
+        "problem": "Input 12 V, Zener voltage 6 V, series resistor 100 ohm, load 600 ohm across the Zener. Find load and Zener currents.",
+        "solutionSteps": [
+          "Output is held at Vz = 6 V while the Zener remains in breakdown",
+          "Load current I_L = 6/600 = 0.010 A = 10 mA",
+          "Series current I_s = (12 - 6)/100 = 0.060 A = 60 mA, so I_Z = I_s - I_L = 50 mA"
+        ],
+        "finalAnswer": "I_L = 10 mA and I_Z = 50 mA (regulating, if within diode ratings)."
+      },
+      {
+        "title": "LED Colour from Band Gap",
+        "problem": "A direct-gap semiconductor has Eg = 1.90 eV. Estimate the LED emission wavelength and colour.",
+        "solutionSteps": [
+          "lambda (nm) approx 1240/Eg(eV) = 1240/1.90",
+          "lambda approx 653 nm",
+          "653 nm lies in the red part of the visible spectrum"
+        ],
+        "finalAnswer": "lambda approx 650 nm: red LED."
+      }
+    ],
+    "rapidRevision": [
+      "Zener regulator: reverse breakdown, near-constant Vz; series R absorbs voltage changes",
+      "Regulator currents: I_s = I_L + I_Z; check minimum and maximum Zener current",
+      "LED: forward recombination, h nu approx Eg; lambda(nm) approx 1240/Eg(eV)",
+      "Photodiode: reverse bias, photocurrent proportional to intensity for photons above Eg",
+      "Solar cell: photovoltaic junction; eta = P_out/(irradiance x area)",
+      "Series cells add voltage, parallel cells add current; per-cell voltage is material-limited",
+      "ISC exclusion to remember: four-diode bridge rectifier is not in the ISC Physics device list"
+    ],
+    "mnemonics": [
+      "Zener holds Voltage by taking Current: 'Zener soaks surplus current, series resistor soaks surplus voltage'",
+      "LED emits Eg, photodiode eats Eg: Lead Emit across gap, Diode Detect above gap"
+    ],
+    "ncertHighlights": [
+      "Trap: a Zener regulator works in reverse breakdown; forward voltage is an ordinary diode drop, not Vz",
+      "Trap: LED colour is set by band gap, so red, green and blue LEDs are different materials, not one LED at different voltages",
+      "Trap: photodiode signal current rises with light intensity under reverse bias; forward bias would swamp it with injection current",
+      "Check: solar efficiency uses incident optical power on the cell area, not electrical nameplate ratings alone"
+    ],
+    "faqs": [
+      {
+        "question": "How does a Zener diode regulate voltage?",
+        "answer": "It is held in reverse breakdown, where voltage changes very little while current varies widely. A series resistor drops the excess input voltage, and the Zener absorbs the resulting current changes (I_Z = I_s - I_L), holding the load at Vz."
+      },
+      {
+        "question": "Why do different LED colours need different materials?",
+        "answer": "The photon energy is approximately the band gap, h nu approx Eg. Red, green and blue photons have different energies, so they require semiconductors with correspondingly different band gaps, chosen direct-gap for efficient emission."
+      },
+      {
+        "question": "How is a photodiode different from a solar cell?",
+        "answer": "Both use a junction generating carriers from light and run in reverse/photovoltaic operation. A photodiode is optimised as a fast, linear light sensor whose reverse photocurrent signals intensity; a solar cell is a large-area power device optimised for output power and efficiency."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-20-davisson-germer-experiment-and-applications-of-dual-nature",
+    "slug": "davisson-germer-experiment-and-applications-of-dual-nature",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 20,
+    "title": "Davisson-Germer Experiment and Applications of Dual Nature",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC qualitative delta: electron diffraction by a crystal as proof of matter waves, with de Broglie wavelength numericals and photoelectric applications.",
+    "readTime": "9 min",
+    "keyTakeaway": "Davisson-Germer showed electrons accelerated through tens of volts diffract from a crystal with the wavelength de Broglie predicts. ISC treats the experiment qualitatively but expects fluent lambda = h/p numericals and the resolution advantage of electron microscopes.",
+    "sections": [
+      {
+        "heading": "Photoelectric Effect as the Photon Baseline",
+        "paragraphs": [
+          "Einstein's photoelectric equation, K_max = h nu - phi0, treats light as photons and explains the threshold frequency, intensity independence of maximum electron energy, and instantaneous emission. ISC numericals combine it with stopping potential: eV0 = K_max, so V0 measures photon energy minus work function directly in electron-volts.",
+          "The work function phi0 is a surface property of the emitter, the one material constant in otherwise universal photon-energy arithmetic. Keeping energy bookkeeping in eV (1 eV = 1.602 x 10^-19 J) removes most unit errors in this section."
+        ],
+        "bullets": [
+          "No emission below threshold frequency nu0 = phi0/h, however bright the light",
+          "Intensity changes electron number, not K_max; frequency changes K_max",
+          "Stopping potential satisfies eV0 = h nu - phi0",
+          "Work function is emitter-specific; Planck constant is universal"
+        ]
+      },
+      {
+        "heading": "Davisson-Germer: Electrons Diffracting from a Crystal",
+        "paragraphs": [
+          "Davisson and Germer (1927) accelerated electrons through about 54 V onto a nickel crystal and measured scattered intensity versus angle. A strong diffraction maximum appeared at a scattering angle consistent with Bragg reflection of waves of wavelength about 1.65 angstrom from the crystal's atomic planes - the de Broglie wavelength predicted for 54 V electrons.",
+          "ISC examines this qualitatively: apparatus (electron gun, nickel single crystal, Faraday cylinder/collector rotated to scan angle), observation (intensity peak at a definite angle for a given accelerating voltage), and inference (electrons have wave character with lambda = h/mv). The peak angle shifts with voltage exactly as lambda proportional to 1/sqrt(V) requires."
+        ],
+        "bullets": [
+          "Electrons of tens of eV have angstrom-scale de Broglie wavelengths, matching crystal spacings",
+          "Crystal lattice acts as a three-dimensional diffraction grating",
+          "Peak position verifying lambda = h/p is the proof, not merely the existence of scattering",
+          "Independent electron-diffraction work by Thomson supported the same conclusion"
+        ],
+        "callout": "Scale check: a 54 V electron has lambda approx 0.167 nm. That accidental match to atomic spacings (about 0.1 nm) is why crystals, and only crystals, could reveal electron diffraction with laboratory voltages."
+      },
+      {
+        "heading": "De Broglie Wavelength Numericals and Electron Optics",
+        "paragraphs": [
+          "For a particle of momentum p, lambda = h/p. For an electron accelerated from rest through V volts, kinetic energy eV gives lambda = h/sqrt(2 m_e e V), numerically lambda(nm) approx 1.227/sqrt(V) with V in volts. Thermal neutrons and atoms follow the same formula with their own masses, giving progressively shorter wavelengths.",
+          "Electron microscopes exploit picometre-scale wavelengths to resolve far below the optical diffraction limit, trading wavelength advantage against lens aberrations and vacuum requirements. The same wavelength logic sets electron diffraction cameras used to determine crystal structures."
+        ],
+        "bullets": [
+          "lambda = h/p for photons and matter alike; p = sqrt(2 m K) non-relativistically",
+          "Electrons: lambda(nm) = 1.227/sqrt(V) for accelerating voltage V",
+          "Shorter lambda than visible light is the electron microscope's resolution advantage",
+          "Bragg form 2d sin theta = n lambda connects crystal diffraction to wavelength measurement"
+        ],
+        "table": {
+          "caption": "Two wave-particle evidences compared",
+          "headers": [
+            "Experiment",
+            "Particles behaving as waves/photons",
+            "Key quantitative test"
+          ],
+          "rows": [
+            [
+              "Photoelectric effect",
+              "Light as photons ejects electrons",
+              "K_max = h nu - phi0; stopping potential"
+            ],
+            [
+              "Davisson-Germer (1927)",
+              "Electrons diffract from Ni crystal",
+              "Peak angle gives lambda = h/p approx 1.65 angstrom at 54 V"
+            ],
+            [
+              "Electron microscope",
+              "Electron beams image specimens",
+              "Resolution improves as lambda shrinks with accelerating voltage"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Limits and ISC Scope",
+        "paragraphs": [
+          "Davisson-Germer in ISC is qualitative: the derivation-level treatment of crystal scattering theory and relativistic electron wavelengths belong to advanced study. The examinable core is the experiment's logic - known crystal spacing plus measured diffraction angle yields the electron wavelength, which matches de Broglie's prediction within experimental accuracy.",
+          "Similarly, macroscopic objects have de Broglie wavelengths far below any measurable scale (h divided by kilogram-metre-per-second momenta), which is why wave behaviour is a microscopic phenomenon in practice, not a statement that tables diffract observably."
+        ],
+        "bullets": [
+          "Qualitative experiment, quantitative wavelength check: both are examinable",
+          "Non-relativistic formulas suffice at ISC voltages (tens to hundreds of volts)",
+          "Macroscopic lambda is unobservably small; diffraction needs structures comparable to lambda",
+          "Wave and particle descriptions are complementary limits, not alternatives chosen per experimenter whim"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Electron de Broglie Wavelength",
+        "formula": "$\\lambda = \\frac{h}{\\sqrt{2 m_e e V}} \\approx \\frac{1.227}{\\sqrt{V}} \\text{ nm}$",
+        "variablesAndUnits": "$V$: accelerating voltage (volts); $\\lambda$ in nm with the numerical form; $m_e, e$: electron mass and charge",
+        "trapOrCondition": "Non-relativistic electron starting from rest; V in volts for the 1.227 shortcut."
+      },
+      {
+        "name": "Photoelectric Equation via Stopping Potential",
+        "formula": "$eV_0 = h\\nu - \\phi_0 = \\frac{hc}{\\lambda} - \\phi_0$",
+        "variablesAndUnits": "$V_0$: stopping potential (V); $\\phi_0$: work function (eV or J); $\\lambda$: photon wavelength",
+        "trapOrCondition": "Emission only if $h\\nu > \\phi_0$; energies in eV via $E(\\text{eV}) = 1240/\\lambda(\\text{nm})$."
+      },
+      {
+        "name": "General de Broglie Relation",
+        "formula": "$\\lambda = \\frac{h}{p} = \\frac{h}{mv}$",
+        "variablesAndUnits": "$p$: momentum (kg m/s); $m$: particle mass (kg); $v$: speed (m/s)",
+        "trapOrCondition": "For composite/spatial wavelength use the relevant momentum; macroscopic values are immeasurably small."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Davisson-Germer Wavelength at 54 Volts",
+        "problem": "Electrons accelerated through 54 V strike a nickel crystal. Estimate their de Broglie wavelength.",
+        "solutionSteps": [
+          "lambda (nm) = 1.227/sqrt(V) = 1.227/sqrt(54)",
+          "sqrt(54) = 7.35, so lambda = 1.227/7.35 = 0.167 nm",
+          "0.167 nm = 1.67 angstrom, matching the crystal-diffraction value (about 1.65 angstrom)"
+        ],
+        "finalAnswer": "lambda approx 0.167 nm (1.67 angstrom), the Davisson-Germer confirmation."
+      },
+      {
+        "title": "Stopping Potential for 400 nm Light",
+        "problem": "Light of 400 nm falls on a metal of work function 2.30 eV. Find maximum photoelectron energy and stopping potential.",
+        "solutionSteps": [
+          "Photon energy E = 1240/400 = 3.10 eV",
+          "K_max = E - phi0 = 3.10 - 2.30 = 0.80 eV",
+          "eV0 = K_max, so V0 = 0.80 V"
+        ],
+        "finalAnswer": "K_max = 0.80 eV; stopping potential 0.80 V."
+      }
+    ],
+    "rapidRevision": [
+      "Photoelectric: K_max = h nu - phi0 = eV0; intensity affects count, frequency affects energy",
+      "Davisson-Germer: 54 V electrons on nickel crystal diffract with lambda approx 1.65 angstrom",
+      "de Broglie: lambda = h/p; electrons lambda(nm) = 1.227/sqrt(V)",
+      "Crystal spacing (about 0.1 nm) matches electron wavelengths at tens of volts - the experimental key",
+      "Bragg relation 2d sin theta = n lambda links diffraction angle to wavelength",
+      "Electron microscope resolution beats optical limits because its lambda is picometres, not hundreds of nm",
+      "ISC treats Davisson-Germer qualitatively: apparatus, peak observation, wavelength inference"
+    ],
+    "mnemonics": [
+      "54 volts, 1.65 angstrom: 'Fifty-four volts, Nickel crystal, 1.65 angstrom' - 54 V electrons on Ni give lambda near 1.65 A",
+      "Electrons shortcut: 1.227 over root-V - 'one-point-two-two-seven' for nm"
+    ],
+    "ncertHighlights": [
+      "Trap: Davisson-Germer proves electrons (matter) are waves; the photoelectric effect proves light (radiation) has particle character - do not swap the conclusions",
+      "Trap: doubling accelerating voltage does not halve lambda; lambda varies as 1/sqrt(V)",
+      "Check: 100 V electrons give lambda approx 0.123 nm, the standard electron-diffraction scale",
+      "ISC scope: experimental arrangement and inference are examinable; deep scattering theory is not"
+    ],
+    "faqs": [
+      {
+        "question": "What did Davisson and Germer observe?",
+        "answer": "Electrons accelerated through about 54 V and scattered from a nickel crystal showed a strong intensity maximum at a definite angle. Analysed with Bragg reflection, the angle gave a wavelength of about 1.65 angstrom, agreeing with de Broglie's h/p prediction for those electrons."
+      },
+      {
+        "question": "Why are crystal wavelengths needed to see electron diffraction?",
+        "answer": "Diffraction requires structure spacing comparable to the wavelength. Electrons at laboratory voltages have de Broglie wavelengths of order 0.1 nm, matching atomic-plane spacings in crystals, whereas optical gratings are far too coarse."
+      },
+      {
+        "question": "Why does an electron microscope resolve better than an optical microscope?",
+        "answer": "Its effective wavelength at tens of kilovolts is picometres, thousands of times smaller than visible light, so the diffraction limit shrinks accordingly. Practical resolution is then set by lens aberrations rather than wavelength alone."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-physics",
+    "id": "c12-physics-21-nuclear-fission-chain-reaction-reactor-and-fusion",
+    "slug": "nuclear-fission-chain-reaction-reactor-and-fusion",
+    "classGrade": 12,
+    "subjectSlug": "physics",
+    "subject": "Physics",
+    "chapterNumber": 21,
+    "title": "Nuclear Fission, Chain Reaction, Reactor and Fusion",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Physics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC depth on nuclei applications: mass defect and binding energy, controlled chain reaction in a reactor versus bomb, and fusion conditions.",
+    "readTime": "10 min",
+    "keyTakeaway": "Fission releases about 200 MeV per U-235 nucleus because the products are more tightly bound. ISC expects the chain-reaction multiplication logic, reactor component functions, and a quantitative sense of fission energy.",
+    "sections": [
+      {
+        "heading": "Mass Defect, Binding Energy and the Energy Scale",
+        "paragraphs": [
+          "A nucleus weighs less than its separated nucleons by the mass defect Delta m; binding energy B = (Delta m)c^2 is the energy needed to disassemble it, and B/A (per nucleon) peaks near iron-56 in the stability curve. Fission of a heavy nucleus moves products toward that peak, releasing the difference in binding energy - roughly 200 MeV per U-235 fission, of which most appears as kinetic energy of the fragments.",
+          "With 1 u = 931.5 MeV/c^2, mass defects read straight off in MeV: a defect of 0.03 u is about 28 MeV. ISC numericals are unit conversions of this kind plus per-nucleon comparisons, not nuclear-structure derivations."
+        ],
+        "bullets": [
+          "B = (Delta m)c^2; 1 u corresponds to 931.5 MeV",
+          "B/A peaks near A = 56 (iron region): stability maximum",
+          "Fission (heavy) and fusion (light) both move products up the B/A curve",
+          "Energy per fission of U-235 approx 200 MeV, mostly fragment kinetic energy"
+        ]
+      },
+      {
+        "heading": "Chain Reaction and Multiplication Factor",
+        "paragraphs": [
+          "Thermal-neutron fission of U-235 releases on average about 2.5 neutrons. If on average k of them cause further fissions (the rest escaping or being captured uselessly), the chain multiplies when k > 1 (supercritical), holds steady at k = 1 (critical), and dies out when k < 1 (subcritical). Delayed neutrons from fission products, a small fraction released seconds later, make k controllable by mechanical absorbers on human timescales.",
+          "A nuclear bomb maximises k far above 1 with fast neutrons and prompt supercritical assembly, while a power reactor holds k = 1 at low power density with moderation, enrichment and control rods. The same multiplication algebra describes both; geometry, enrichment and neutron economy set the regime."
+        ],
+        "bullets": [
+          "k = neutrons causing next-generation fissions per fission",
+          "k = 1 critical (steady reactor), k > 1 supercritical (bomb or excursion), k < 1 subcritical",
+          "Delayed neutrons enable control-rod regulation",
+          "Moderator slows fast neutrons to thermal energies where U-235 fission probability is high"
+        ],
+        "callout": "ISC trap: a reactor is critical by design at k_eff = 1, which means steady power, not explosion. The dangerous states are prompt-supercritical excursion (k well above 1) or loss of cooling at high power - distinct failure modes, not synonyms for criticality."
+      },
+      {
+        "heading": "Reactor Components: Moderator, Control, Coolant, Shielding",
+        "paragraphs": [
+          "A thermal reactor couples enriched uranium fuel elements with a moderator (heavy water, graphite or ordinary water) that slows fission neutrons to thermal energies, a coolant that carries fission heat to turbines, neutron-absorbing control rods (boron or cadmium steel) inserted to hold k = 1, and thick shielding against radiation. Each component answers one line of the chain-reaction budget.",
+          "Fast-breeder designs omit the moderator and convert U-238 to fissile Pu-239, extending fuel supply, while thermal designs rely on the large thermal fission cross-section of U-235. ISC-level treatment names functions and typical materials rather than reactor-engineering calculations."
+        ],
+        "bullets": [
+          "Moderator: slows neutrons; control rods: absorb neutrons, regulate k",
+          "Coolant: removes heat to steam cycle; shielding: protects surroundings",
+          "Enrichment raises fissile fraction so k = 1 is attainable with moderation",
+          "Breeders convert fertile U-238 into fissile Pu-239"
+        ],
+        "table": {
+          "caption": "Reactor functions and the controlled chain reaction",
+          "headers": [
+            "Component",
+            "Function",
+            "Typical example / note"
+          ],
+          "rows": [
+            [
+              "Fuel",
+              "Fission with neutron release",
+              "Enriched uranium (U-235), fuel rods"
+            ],
+            [
+              "Moderator",
+              "Slows neutrons to thermal energies",
+              "Heavy water, graphite, light water"
+            ],
+            [
+              "Control rods",
+              "Absorb excess neutrons, set k = 1",
+              "Boron carbide, cadmium steel"
+            ],
+            [
+              "Coolant",
+              "Transfers heat to power cycle",
+              "Water/steam loop, heat exchangers"
+            ],
+            [
+              "Shielding",
+              "Absorbs radiation leakage",
+              "Concrete, lead, steel and water layers"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Fusion: Conditions and Energy Release",
+        "paragraphs": [
+          "Light nuclei fuse toward the binding-energy peak, e.g. deuterium plus tritium gives helium-4 plus a neutron with 17.6 MeV released. The Coulomb barrier between positive nuclei demands temperatures of order 10^8 K (or inertial confinement pressures) for reaction rates to be useful, conditions matched in stellar cores and attempted in tokamaks and laser inertial-confinement devices.",
+          "Fusion's appeal at ISC level is fuel abundance (deuterium from seawater) and products free of long-lived fission waste, set against the confinement difficulty: the plasma must be hot and dense enough for long enough that fusion power exceeds heating and losses, the triple-product criterion stated qualitatively."
+        ],
+        "bullets": [
+          "D + T fusion releases 17.6 MeV, mostly carried by the fast neutron",
+          "Needs about 10^8 K to overcome Coulomb repulsion at useful rates",
+          "Fuel abundant; no chain-reaction runaway or long-lived actinide waste",
+          "Confinement (magnetic or inertial) is the unsolved engineering core"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Binding Energy from Mass Defect",
+        "formula": "$B = (\\Delta m)c^2, \\qquad 1\\,\\text{u} = 931.5\\,\\text{MeV}/c^2$",
+        "variablesAndUnits": "$\\Delta m$: mass defect (u); $B$: binding energy (MeV with the u conversion); $c$: speed of light",
+        "trapOrCondition": "Use consistent atomic masses (nuclei plus electrons cancel appropriately) when computing $\\Delta m$ from atomic masses."
+      },
+      {
+        "name": "Energy per Fission and per Gram",
+        "formula": "$E_{total} = N \\times 200\\,\\text{MeV} \\approx N \\times 3.2 \\times 10^{-11}\\ \\text{J}$",
+        "variablesAndUnits": "$N$: number of U-235 nuclei fissioned; 200 MeV average energy released per fission",
+        "trapOrCondition": "200 MeV is total recoverable energy including later decays; fragment kinetic energy is about 168 MeV."
+      },
+      {
+        "name": "D-T Fusion Energy Release",
+        "formula": "${}_1^2\\text{H} + {}_1^3\\text{H} \\rightarrow {}_2^4\\text{He} + {}_0^1\\text{n} + 17.6\\,\\text{MeV}$",
+        "variablesAndUnits": "Deuterium plus tritium form helium-4 and a neutron; Q value 17.6 MeV (about 14.1 MeV to the neutron)",
+        "trapOrCondition": "Highest cross-section fusion reaction at lowest temperature, hence the reference reaction in fusion studies."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Binding Energy of Helium-4",
+        "problem": "Atomic masses: H-1 = 1.007825 u, neutron = 1.008665 u, He-4 atom = 4.002600 u. Find binding energy and per nucleon.",
+        "solutionSteps": [
+          "Separated total: 2(1.007825) + 2(1.008665) = 4.032980 u (using H atoms accounts for the electrons)",
+          "Mass defect Delta m = 4.032980 - 4.002600 = 0.030380 u",
+          "B = 0.030380 x 931.5 = 28.3 MeV; per nucleon = 28.3/4 = 7.08 MeV"
+        ],
+        "finalAnswer": "B = 28.3 MeV; B/A = 7.08 MeV per nucleon."
+      },
+      {
+        "title": "Energy from Fissioning One Gram of U-235",
+        "problem": "Estimate energy released if all nuclei in 1.0 g of U-235 fission at 200 MeV each.",
+        "solutionSteps": [
+          "Number of nuclei N = (1.0/235) x 6.022 x 10^23 = 2.56 x 10^21",
+          "Energy per fission = 200 MeV = 200 x 1.602 x 10^-13 J = 3.20 x 10^-11 J",
+          "Total E = 2.56 x 10^21 x 3.20 x 10^-11 = 8.2 x 10^10 J"
+        ],
+        "finalAnswer": "E approx 8 x 10^10 J, about 2.7 million times the roughly 3 x 10^4 J from burning 1 g of coal."
+      }
+    ],
+    "rapidRevision": [
+      "Binding energy B = (Delta m)c^2; 1 u = 931.5 MeV; B/A peaks near iron-56",
+      "U-235 fission releases about 200 MeV per nucleus; about 2.5 neutrons per fission on average",
+      "Multiplication k: k = 1 reactor steady, k > 1 supercritical, k < 1 dying chain",
+      "Moderator slows neutrons; control rods absorb them; coolant removes heat; shielding protects",
+      "Delayed neutrons make mechanical control of k possible",
+      "D + T fusion gives He-4 + n + 17.6 MeV; needs about 10^8 K for useful rates",
+      "1 g fully fissioned U-235 yields roughly 8 x 10^10 J"
+    ],
+    "mnemonics": [
+      "k = 1 is Critical and Calm: reactor steady state, not a bomb; 'k above 1 multiplies'",
+      "Moderator Makes neutrons thermal, Rods Regulate, Coolant Carries heat away"
+    ],
+    "ncertHighlights": [
+      "Trap: critical (k = 1) is the normal reactor operating state; explosions need prompt supercriticality, a different condition",
+      "Trap: binding energy per nucleon, not total binding energy, indicates stability - heavy nuclei have huge B but smaller B/A",
+      "Check: fission of U-235 releases 200 MeV spread over fragments, neutrons, gammas and later decays, not a single particle's energy",
+      "ISC scope: reactor, bomb and fusion are compared qualitatively with energy arithmetic; engineering design detail is beyond the paper"
+    ],
+    "faqs": [
+      {
+        "question": "What keeps a reactor's chain reaction steady?",
+        "answer": "Control rods absorb just enough neutrons that each fission leads on average to exactly one further fission (k = 1), assisted by the small fraction of delayed neutrons that slow the response enough for mechanical regulation. Coolant removes the heat at steady power."
+      },
+      {
+        "question": "Why does fission release energy while nuclei are described as bound?",
+        "answer": "The fission fragments are more tightly bound per nucleon than U-235, closer to the binding-energy peak near iron. The increase in total binding energy, about 200 MeV, is released as fragment kinetic energy and radiation; binding energy is energy that must be supplied to split a nucleus, and fission products need less of it."
+      },
+      {
+        "question": "Why is fusion hard if its fuels are abundant?",
+        "answer": "Positive nuclei repel: useful reaction rates need temperatures around 10^8 K and sufficient density for sufficient time. Containing such a plasma without it touching walls or cooling is the confinement problem, unlike fission where a room-temperature solid core sustains the reaction."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

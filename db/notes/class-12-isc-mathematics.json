@@ -1,0 +1,1354 @@
+[
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-14-removable-discontinuities-and-differentiability-of-x-and-x-isc-delta",
+    "slug": "removable-discontinuities-and-differentiability-of-x-and-x-isc-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 14,
+    "title": "Removable Discontinuities and Differentiability of |x| and [x] (ISC Delta)",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC Calculus delta: classify removable, jump and infinite discontinuities, and test |x| and [x] at corner and jump points.",
+    "readTime": "9 min",
+    "keyTakeaway": "Continuity at a point needs the two-sided limit and the value to agree. If the limit exists but differs from f(a) (or f(a) is merely mis-set), the hole is removable by redefining one point. Differentiability is stricter: left-hand and right-hand derivatives must match, which fails at the corner of |x| and at every integer jump of [x].",
+    "sections": [
+      {
+        "heading": "Four Tests at a Point a",
+        "paragraphs": [
+          "For f continuous at a, three quantities must agree: the left limit, the right limit and f(a). If the left and right limits exist and are equal but not equal to f(a), the discontinuity is removable: changing the single value f(a) to that common limit closes the hole and does not affect values elsewhere.",
+          "If the left and right limits are finite but unequal, the graph has a jump. If at least one one-sided limit is infinite, the discontinuity is of infinite type. If limits oscillate, as with sin(1/x) near 0, no limit exists at all; do not force it into the removable category."
+        ],
+        "bullets": [
+          "Removable: lim_{x\\to a} f(x) exists, but differs from f(a) (or f(a) is undefined in the formula)",
+          "Jump: both one-sided limits finite, left limit not equal to right limit",
+          "Infinite: at least one one-sided limit is +infinity or -infinity",
+          "Oscillatory: values keep swinging, e.g. sin(1/x) as x approaches 0, so no limit exists"
+        ],
+        "callout": "ISC trap: a function can be changed at one point to become continuous only in the removable case. Redefining f(a) can never repair a jump or an infinite discontinuity."
+      },
+      {
+        "heading": "Removable Holes from Factorisation",
+        "paragraphs": [
+          "The most common ISC removable case is a rational expression with a common factor in numerator and denominator. Cancel that factor only for the limit, because the original expression is still undefined at the hole. The cancelled limit tells you the value to assign if the function is redefined.",
+          "Always separate two questions: is the formula as written continuous at a, and can it be made continuous by redefining f(a)? The first answer is no at a hole; the second is yes, with the limiting value."
+        ],
+        "bullets": [
+          "Cancel a common (x-a) factor for the limit computation, then state x not equal to a",
+          "Piecewise functions: compute each side separately before judging removability",
+          "A single-point redefinition never changes limits, derivatives elsewhere, or integrability on an interval in a way examiners usually test here",
+          "Check f(a) itself: if it already equals the limit, there is no discontinuity to remove"
+        ]
+      },
+      {
+        "heading": "Differentiability of |x-a| at the Corner",
+        "paragraphs": [
+          "The modulus graph is continuous everywhere, but it has a sharp corner at its zero. For |x-a|, the slope approaching from the left is -1 and from the right is +1. Since the left-hand derivative (LHD) and right-hand derivative (RHD) differ, the function is not differentiable at x=a, although it is differentiable at every other point.",
+          "In general, differentiability at a point implies continuity there, but continuity does not imply differentiability. The corner of |x-a| is the standard counterexample and is repeatedly asked in this ISC form."
+        ],
+        "bullets": [
+          "|x-a| is continuous for all real x, differentiable for x not equal to a",
+          "At x=a: LHD = -1, RHD = +1 for the plain modulus",
+          "For k|x-a| with k not zero, LHD = -k and RHD = k when k is positive in the simple scaled case; sign of k matters",
+          "A corner means no unique tangent line at that point"
+        ],
+        "table": {
+          "caption": "Continuity versus differentiability at special points",
+          "headers": [
+            "Function and point",
+            "Continuous?",
+            "Differentiable?",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "|x| at x = 0",
+              "Yes",
+              "No",
+              "LHD = -1, RHD = +1"
+            ],
+            [
+              "[x] at a non-integer, e.g. 2.5",
+              "Yes",
+              "Yes",
+              "Locally constant, derivative 0"
+            ],
+            [
+              "[x] at an integer, e.g. 3",
+              "No",
+              "No",
+              "Jump from 2 to 3"
+            ],
+            [
+              "(x^2-4)/(x-2) at x = 2, f(2) = 5",
+              "No, removable",
+              "No as written",
+              "Limit 4 differs from f(2)"
+            ],
+            [
+              "sin(1/x) near x = 0 (value set arbitrarily)",
+              "No",
+              "No at 0",
+              "Limit does not exist"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The Greatest-Integer Function [x] and Jump Points",
+        "paragraphs": [
+          "The function [x], the greatest integer less than or equal to x, is a staircase. Between consecutive integers it is constant, so it is continuous and differentiable there with derivative 0. At each integer n, the left limit is n-1 while the value and right limit are n, giving a jump discontinuity.",
+          "Because [x] is not even continuous at integers, it cannot be differentiable there. Examiners like the contrast in one line: [x] fails differentiability at integers because it fails continuity, whereas |x| fails differentiability at 0 despite being continuous."
+        ],
+        "bullets": [
+          "[x] at integer n: left limit n-1, f(n) = n, right limit n",
+          "[x] is right-continuous at integers but not left-continuous",
+          "Derivative of [x] is 0 on every open interval (n, n+1) where it is defined simply",
+          "Always test continuity before differentiability at staircase and corner points"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Removable Discontinuity Condition",
+        "formula": "$\\lim_{x\\to a} f(x) \\text{ exists but } \\lim_{x\\to a} f(x) \\ne f(a)$",
+        "variablesAndUnits": "a is the point of discontinuity; the common limit exists finitely.",
+        "trapOrCondition": "Redefining f(a) to equal the limit removes it; a jump cannot be removed this way."
+      },
+      {
+        "name": "Left-Hand and Right-Hand Derivatives",
+        "formula": "$LHD = \\lim_{h\\to 0^-} \\frac{f(a+h)-f(a)}{h}, \\quad RHD = \\lim_{h\\to 0^+} \\frac{f(a+h)-f(a)}{h}$",
+        "variablesAndUnits": "h is a small increment approaching 0 from either side.",
+        "trapOrCondition": "Differentiable at a only if LHD = RHD (both finite)."
+      },
+      {
+        "name": "Modulus Corner Derivatives",
+        "formula": "$\\frac{d}{dx}|x-a| = -1 \\text{ for } x<a, \\quad = +1 \\text{ for } x>a$",
+        "variablesAndUnits": "a is the zero of the modulus expression.",
+        "trapOrCondition": "No derivative at x=a because -1 is not equal to +1."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Removable hole: (x^2-4)/(x-2) with f(2)=5",
+        "problem": "Let f(x)=(x^2-4)/(x-2) for x not equal to 2, and f(2)=5. Classify the discontinuity at x=2 and state the redefinition that makes f continuous.",
+        "solutionSteps": [
+          "Factor for x not equal to 2: (x^2-4)/(x-2)=(x-2)(x+2)/(x-2)=x+2",
+          "Limit as x approaches 2 of (x+2) is 4, so the two-sided limit exists and equals 4",
+          "But f(2)=5, which differs from 4, so the discontinuity is removable",
+          "Redefine f(2)=4; then limit, value and graph agree"
+        ],
+        "finalAnswer": "Removable discontinuity at x=2; redefine f(2)=4 to make f continuous."
+      },
+      {
+        "title": "Modulus at its corner: |x-1| at x=1",
+        "problem": "Discuss continuity and differentiability of f(x)=|x-1| at x=1 using one-sided derivatives.",
+        "solutionSteps": [
+          "Value: f(1)=0. Left limit and right limit are both 0, so f is continuous at x=1",
+          "For x<1, f(x)=1-x with slope -1, so LHD=-1",
+          "For x>1, f(x)=x-1 with slope +1, so RHD=+1",
+          "LHD is not equal to RHD, so f is not differentiable at x=1"
+        ],
+        "finalAnswer": "Continuous at x=1 but not differentiable there; the graph has a corner."
+      }
+    ],
+    "rapidRevision": [
+      "Removable: limit exists finitely but differs from f(a); one-point redefinition fixes it",
+      "Jump: both one-sided limits finite but unequal; cannot be fixed by redefining f(a)",
+      "Infinite: at least one one-sided limit is infinite",
+      "|x-a|: continuous everywhere, not differentiable only at x=a (LHD -1, RHD +1)",
+      "[x]: continuous and differentiable (derivative 0) strictly between integers; jump at every integer",
+      "Differentiable at a point implies continuous there; the converse is false",
+      "Oscillatory limit such as sin(1/x) near 0 is neither removable nor a jump",
+      "Always check continuity before differentiability at a special point"
+    ],
+    "mnemonics": [
+      "R-J-I-O check: Removable (redefine one point), Jump (two finite unequal sides), Infinite, Oscillatory (no limit)",
+      "Corner vs Staircase: |x| has a Corner but is Continuous; [x] has Staircase jumps, so it is not even Continuous at integers"
+    ],
+    "ncertHighlights": [
+      "Trap: cancelling (x-2) gives the limit 4, not the value of the original formula at x=2",
+      "Trap: |x| at 0 is continuous yet not differentiable; do not write its derivative at 0 as 0",
+      "Trap: [x] at an integer fails differentiability because it is discontinuous, a different reason from |x|",
+      "ISC emphasis: removable-discontinuity taxonomy and |x|/[x] differentiability are named delta items, so state LHD and RHD explicitly"
+    ],
+    "faqs": [
+      {
+        "question": "When is a discontinuity removable?",
+        "answer": "When the finite two-sided limit exists but is not equal to f(a) (or the formula is undefined at a). Setting f(a) equal to that limit makes the function continuous at a."
+      },
+      {
+        "question": "Why is |x| not differentiable at 0 even though it is continuous?",
+        "answer": "Its left-hand derivative is -1 and its right-hand derivative is +1. Differentiability needs the two one-sided derivatives to be equal, and the corner has no single tangent slope."
+      },
+      {
+        "question": "What is special about [x] at an integer n?",
+        "answer": "The left limit is n-1 while f(n) and the right limit are n, so there is a jump discontinuity; hence [x] is neither continuous nor differentiable at n."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-15-differentiation-with-respect-to-another-function-isc-delta",
+    "slug": "differentiation-with-respect-to-another-function-isc-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 15,
+    "title": "Differentiation with Respect to Another Function (ISC Delta)",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC Calculus delta: dy/dx through a parameter or an intermediate function, including second derivatives, without the dx/dt = 0 trap.",
+    "readTime": "9 min",
+    "keyTakeaway": "When y and x are both functions of a third variable t (or u), dy/dx is the ratio (dy/dt)/(dx/dt), provided dx/dt is not zero. The second derivative is not the ratio of second derivatives: differentiate dy/dx with respect to t again and divide by dx/dt again. The same idea handles y expressed through an intermediate function u(x).",
+    "sections": [
+      {
+        "heading": "The Ratio Rule dy/dx = (dy/dt) / (dx/dt)",
+        "paragraphs": [
+          "Parametric curves give x and y separately as functions of a parameter t. Even though y is not written directly in terms of x, rates per unit t combine by cancellation: dy/dx = (dy/dt) divided by (dx/dt). This is the workhorse for parametric tangents and slopes.",
+          "The condition dx/dt not equal to 0 at the point matters. If dx/dt vanishes, the slope dy/dx may be infinite (a vertical tangent) or may need a separate limit argument; never divide by zero and hope."
+        ],
+        "bullets": [
+          "Compute dy/dt and dx/dt separately, then form the ratio",
+          "Slope of tangent at a parameter value is dy/dx evaluated at that t",
+          "If dx/dt = 0 but dy/dt is not zero, expect a vertical tangent, not a finite slope",
+          "Keep the parameter value attached: a slope without its t is usually meaningless"
+        ],
+        "callout": "Biggest ISC trap: d2y/dx2 is NOT (d2y/dt2)/(d2x/dt2). You must differentiate the first derivative dy/dx with respect to t, then divide by dx/dt again."
+      },
+      {
+        "heading": "y as a Function of Another Function u(x)",
+        "paragraphs": [
+          "Sometimes y is given through an intermediate function u of x, for example y = u^3 where u = x^2+1. The chain rule in ratio form, dy/dx = (dy/du)(du/dx), is exactly the same cancellation idea with u in place of t.",
+          "Label the intermediate variable clearly in rough work. Most errors here come from differentiating y with respect to x directly while forgetting that u itself moves with x."
+        ],
+        "bullets": [
+          "Write y as a function of u, and u as a function of x, on separate lines",
+          "dy/dx = (dy/du) x (du/dx) by the chain rule",
+          "Substitute the u value at the given x only after differentiating",
+          "The method also underlies implicit and logarithmic differentiation questions"
+        ]
+      },
+      {
+        "heading": "Second Derivative with Respect to x",
+        "paragraphs": [
+          "Let p = dy/dx = (dy/dt)/(dx/dt). Then d2y/dx2 = dp/dx = (dp/dt)/(dx/dt). So the recipe is: form p, differentiate p with respect to the parameter, and divide by dx/dt once more.",
+          "This extra division is because p is being differentiated with respect to x, not with respect to t. Skipping it is the single most common parametric second-derivative error."
+        ],
+        "bullets": [
+          "Step 1: p = dy/dx = (dy/dt)/(dx/dt)",
+          "Step 2: differentiate p with respect to t to get dp/dt",
+          "Step 3: d2y/dx2 = (dp/dt)/(dx/dt)",
+          "For a direct y(u(x)) chain, differentiate dy/dx with respect to x by the ordinary chain rule"
+        ],
+        "table": {
+          "caption": "Parametric and intermediate-function differentiation at a glance",
+          "headers": [
+            "Situation",
+            "First derivative",
+            "Second derivative"
+          ],
+          "rows": [
+            [
+              "x = x(t), y = y(t)",
+              "dy/dx = (dy/dt)/(dx/dt)",
+              "d2y/dx2 = [d/dt(dy/dx)] / (dx/dt)"
+            ],
+            [
+              "y = f(u), u = u(x)",
+              "dy/dx = (dy/du)(du/dx)",
+              "Differentiate dy/dx again w.r.t. x"
+            ],
+            [
+              "Tangent slope at t = t0",
+              "Evaluate (dy/dt)/(dx/dt) at t0",
+              "Not needed for slope; needed for concavity questions"
+            ],
+            [
+              "dx/dt = 0 at the point",
+              "Ratio undefined; check tangent direction",
+              "Do not divide by zero; use limits or geometry"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Tangents, Slopes and Checking Conditions",
+        "paragraphs": [
+          "For a tangent question, compute dy/dx at the specified parameter value and then use point-slope form with the corresponding (x, y) point. Examiners often give the parameter value rather than the Cartesian point, so converting t to (x, y) is part of the question.",
+          "Before presenting a slope, sanity-check the denominator. If dx/dt is zero at the requested point, state the vertical-tangent conclusion rather than a number; if both derivatives vanish, say the ratio is indeterminate and a limit is required."
+        ],
+        "bullets": [
+          "Get the Cartesian point from the parameter value first",
+          "Slope m = dy/dx at that t; tangent: y-y1 = m(x-x1)",
+          "Normal slope is -1/m when m is finite and non-zero",
+          "If dx/dt = 0 and dy/dt not zero, tangent is vertical (x = constant)"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Parametric First Derivative",
+        "formula": "$\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt}$",
+        "variablesAndUnits": "t is the parameter; dx/dt must be non-zero at the point.",
+        "trapOrCondition": "Undefined ratio when dx/dt = 0; interpret the tangent geometrically instead."
+      },
+      {
+        "name": "Parametric Second Derivative",
+        "formula": "$\\frac{d^2y}{dx^2} = \\frac{d}{dt}\\left(\\frac{dy}{dx}\\right) \\Big/ \\frac{dx}{dt}$",
+        "variablesAndUnits": "Differentiate p=dy/dx with respect to t, then divide by dx/dt.",
+        "trapOrCondition": "Never (d2y/dt2)/(d2x/dt2); the extra division by dx/dt is essential."
+      },
+      {
+        "name": "Chain Through an Intermediate Function",
+        "formula": "$\\frac{dy}{dx} = \\frac{dy}{du} \\cdot \\frac{du}{dx}$",
+        "variablesAndUnits": "u is an intermediate function of x, and y is a function of u.",
+        "trapOrCondition": "Substitute the correct u value only after differentiating both factors."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Parametric slope and second derivative",
+        "problem": "For x=2t and y=t^2+3t, find dy/dx and d2y/dx2 at t=1.",
+        "solutionSteps": [
+          "dx/dt=2 and dy/dt=2t+3, so dy/dx=(2t+3)/2",
+          "At t=1, dy/dx=(2+3)/2=5/2",
+          "Differentiate p=(2t+3)/2 with respect to t: dp/dt=1",
+          "d2y/dx2=(dp/dt)/(dx/dt)=1/2"
+        ],
+        "finalAnswer": "At t=1, dy/dx=5/2 and d2y/dx2=1/2."
+      },
+      {
+        "title": "y through u where u=x^2+1",
+        "problem": "Let u=x^2+1 and y=u^3. Find dy/dx at x=1.",
+        "solutionSteps": [
+          "dy/du=3u^2 and du/dx=2x",
+          "dy/dx=(dy/du)(du/dx)=3u^2(2x)=6x u^2",
+          "Substitute u=x^2+1: dy/dx=6x(x^2+1)^2",
+          "At x=1, u=2, so dy/dx=6*1*(2)^2=24"
+        ],
+        "finalAnswer": "dy/dx=6x(x^2+1)^2, so at x=1, dy/dx=24."
+      }
+    ],
+    "rapidRevision": [
+      "Parametric: dy/dx = (dy/dt)/(dx/dt), needs dx/dt not zero",
+      "Second derivative: differentiate dy/dx w.r.t. t, then divide by dx/dt again",
+      "Intermediate function: dy/dx = (dy/du)(du/dx)",
+      "dx/dt=0 with dy/dt not zero signals a vertical tangent",
+      "Convert the parameter value to the Cartesian point before writing a tangent",
+      "d2y/dx2 is never the ratio of the two second derivatives w.r.t. t",
+      "State the t value when quoting a parametric slope",
+      "Check denominators before dividing in every parametric answer"
+    ],
+    "mnemonics": [
+      "Ratio twice for second: form the Ratio, differentiate it, then divide by dx/dt Once more (R-R-O)",
+      "Parameter point first: convert t to (x, y) before the tangent line, never slope first and point later"
+    ],
+    "ncertHighlights": [
+      "Trap: d2y/dx2 = (d2y/dt2)/(d2x/dt2) is false and loses full marks in ISC parametric questions",
+      "Trap: dividing by dx/dt without checking it is non-zero at the given t",
+      "Trap: quoting dy/dx without stating the parameter value it belongs to",
+      "ISC delta: differentiation with respect to another function is named explicitly, so show the dy/dt over dx/dt step even when it looks obvious"
+    ],
+    "faqs": [
+      {
+        "question": "How is the parametric second derivative computed correctly?",
+        "answer": "Let p=dy/dx=(dy/dt)/(dx/dt). Then d2y/dx2=(dp/dt)/(dx/dt): differentiate p with respect to t and divide by dx/dt again."
+      },
+      {
+        "question": "What if dx/dt=0 at the point asked?",
+        "answer": "The ratio dy/dx is undefined there. If dy/dt is non-zero the tangent is vertical; if both vanish, a limit argument is needed rather than direct division."
+      },
+      {
+        "question": "Is dy/dx=(dy/du)(du/dx) different from the parametric rule?",
+        "answer": "No, it is the same cancellation idea. In the parametric case u is usually called t and the second factor is written as a division because x is also expressed through t."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-16-homogeneous-and-swapped-linear-differential-equations-isc-delta",
+    "slug": "homogeneous-and-swapped-linear-differential-equations-isc-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 16,
+    "title": "Homogeneous and Swapped Linear Differential Equations (ISC Delta)",
+    "weightage": "High",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC Differential Equations delta: y=vx substitution for homogeneous equations and the x/y-swapped linear form, with second order excluded.",
+    "readTime": "10 min",
+    "keyTakeaway": "A homogeneous equation dy/dx=F(y/x) becomes separable after y=vx. A linear equation dy/dx+P(x)y=Q(x) is solved with integrating factor e^{integral P dx}. ISC also expects the swapped linear form dx/dy+P(y)x=Q(y), solved by treating x as the dependent variable; second-order equations are excluded from ISC.",
+    "sections": [
+      {
+        "heading": "Recognising a Homogeneous Equation",
+        "paragraphs": [
+          "An equation is homogeneous (of degree zero in the ISC sense) when dy/dx can be written as a function of y/x alone, or equivalently the equation is unchanged if x and y are both scaled by the same constant. Ratios like (x^2+y^2)/(xy) and (x-y)/(x+y) both qualify after rewriting.",
+          "The decisive test is algebraic, not visual: try to express the right-hand side purely through the ratio v=y/x. If a stray standalone x or y remains after that attempt, it is not homogeneous in this form."
+        ],
+        "bullets": [
+          "Test: dy/dx = F(y/x) for some function F",
+          "Equivalently numerator and denominator are homogeneous of the same degree",
+          "Constants added unevenly, e.g. ax+by+c with c not zero, usually break homogeneity",
+          "If it fails the test, do not force y=vx; look for a shift or another method instead"
+        ],
+        "callout": "ISC scope line: second-order differential equations are excluded. Do not spend exam time modelling second-order equations; first-order separable, homogeneous and linear forms (including swapped) are the target."
+      },
+      {
+        "heading": "Substitution y = vx",
+        "paragraphs": [
+          "Put y=vx, so dy/dx = v + x dv/dx. Substituting into dy/dx=F(v) gives v + x dv/dx = F(v), hence x dv/dx = F(v)-v. This separates into dv/(F(v)-v) = dx/x, which integrates directly.",
+          "After integrating, substitute back v=y/x and simplify. A constant of integration may appear multiplied through by x or y during simplification; either equivalent form is acceptable if it satisfies the equation."
+        ],
+        "bullets": [
+          "y=vx, dy/dx = v + x(dv/dx)",
+          "Separate: dv/(F(v)-v) = dx/x",
+          "Integrate both sides, then put v=y/x back",
+          "Check by differentiating the final implicit relation when time permits"
+        ]
+      },
+      {
+        "heading": "Linear Equations and the Integrating Factor",
+        "paragraphs": [
+          "A first-order linear equation dy/dx + P(x)y = Q(x) is solved by multiplying by the integrating factor IF = e^{integral P(x) dx}. The left side collapses to the derivative of y times IF, giving y(IF) = integral of Q(IF) dx + C.",
+          "The hallmark is linearity in y: terms must be y to the first power with coefficients depending only on x. If y^2 or sin(y) appears as a coefficient-free nonlinear term, the integrating-factor method does not apply directly."
+        ],
+        "bullets": [
+          "Standard form: dy/dx + P(x)y = Q(x), P and Q functions of x only",
+          "IF = e^{integral P dx}; then y.IF = integral(Q.IF dx) + C",
+          "Constant multiples inside the exponential only change C, so a simple IF is fine",
+          "Always rewrite into standard form before computing the IF"
+        ],
+        "table": {
+          "caption": "Which first-order method applies?",
+          "headers": [
+            "Form recognised",
+            "Key move",
+            "Integrating / separating step"
+          ],
+          "rows": [
+            [
+              "dy/dx = f(x) g(y)",
+              "Separate variables",
+              "dy/g(y) = f(x) dx"
+            ],
+            [
+              "dy/dx = F(y/x)",
+              "Substitute y = vx",
+              "dv/(F(v)-v) = dx/x"
+            ],
+            [
+              "dy/dx + P(x)y = Q(x)",
+              "Integrating factor",
+              "IF = e^{integral P dx}"
+            ],
+            [
+              "dx/dy + P(y)x = Q(y)",
+              "Swap roles of x and y",
+              "IF in y, then x.IF = integral(Q.IF dy) + C"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The Swapped Linear Form dx/dy + P(y)x = Q(y)",
+        "paragraphs": [
+          "ISC explicitly includes the x/y-swapped variants: when an equation is linear in x as a function of y, rewrite it as dx/dy + P(y)x = Q(y) and apply the integrating factor with respect to y. The dependent variable is now x and the independent variable is y.",
+          "The commonest source of this form is an equation that looks nonlinear in y but is perfectly linear in x. Interchanging the roles is a legitimate move because dx/dy is simply the reciprocal relation, provided the rewriting is done carefully."
+        ],
+        "bullets": [
+          "Rewrite so the derivative is dx/dy and x appears linearly",
+          "IF = e^{integral P(y) dy}; result: x.IF = integral(Q.IF dy) + C",
+          "Do not mix an IF in x with an equation whose derivative is dx/dy",
+          "State clearly which variable is dependent in the final answer"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Homogeneous Substitution",
+        "formula": "$y = vx, \\quad \\frac{dy}{dx} = v + x\\frac{dv}{dx}, \\quad \\frac{dv}{F(v)-v} = \\frac{dx}{x}$",
+        "variablesAndUnits": "v=y/x; F(v) is the ratio function on the right-hand side.",
+        "trapOrCondition": "Only valid when dy/dx = F(y/x) exactly; check homogeneity first."
+      },
+      {
+        "name": "Linear Equation Solution",
+        "formula": "$\\frac{dy}{dx}+P(x)y=Q(x), \\quad IF=e^{\\int P(x)\\,dx}, \\quad y(IF)=\\int Q(IF)\\,dx+C$",
+        "variablesAndUnits": "P(x) and Q(x) depend only on x; y is the dependent variable.",
+        "trapOrCondition": "Must be in standard linear form; y^2 terms disqualify the direct method."
+      },
+      {
+        "name": "Swapped Linear Solution",
+        "formula": "$\\frac{dx}{dy}+P(y)x=Q(y), \\quad x(IF)=\\int Q(IF)\\,dy+C, \\quad IF=e^{\\int P(y)\\,dy}$",
+        "variablesAndUnits": "x is the dependent variable and y the independent variable here.",
+        "trapOrCondition": "Integrate with respect to y throughout; do not use an x-based IF."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Homogeneous: dy/dx = (x^2+y^2)/(2xy)",
+        "problem": "Solve dy/dx=(x^2+y^2)/(2xy).",
+        "solutionSteps": [
+          "Divide numerator and denominator by x^2: dy/dx=(1+v^2)/(2v) where v=y/x",
+          "With y=vx: v+x dv/dx=(1+v^2)/(2v), so x dv/dx=(1-v^2)/(2v)",
+          "Separate: 2v dv/(1-v^2)=dx/x; integrate: -ln|1-v^2|=ln|x|+C1",
+          "Hence x(1-v^2) is constant in magnitude; substituting v=y/x gives x^2-y^2=Cx for a constant C"
+        ],
+        "finalAnswer": "x^2 - y^2 = Cx, with C an arbitrary constant."
+      },
+      {
+        "title": "Swapped linear: dx/dy + x/y = y^2",
+        "problem": "Solve dx/dy + x/y = y^2 (take y>0).",
+        "solutionSteps": [
+          "This is linear in x with P(y)=1/y and Q(y)=y^2",
+          "IF=e^{integral dy/y}=y",
+          "Multiply through: d(xy)/dy = y^3, so xy=y^4/4+C",
+          "Therefore x=y^3/4+C/y"
+        ],
+        "finalAnswer": "x = y^3/4 + C/y."
+      }
+    ],
+    "rapidRevision": [
+      "Homogeneous test: dy/dx=F(y/x); then y=vx separates it",
+      "y=vx gives dy/dx=v+x dv/dx and dv/(F(v)-v)=dx/x",
+      "Linear standard form: dy/dx+P(x)y=Q(x), IF=e^{integral P dx}",
+      "Swapped linear: dx/dy+P(y)x=Q(y), integrate with respect to y",
+      "Second-order differential equations are excluded in ISC - do not model them",
+      "Rewrite into standard form before computing any integrating factor",
+      "Substitute v=y/x back at the end of a homogeneous solution",
+      "Check a solution by differentiating the final relation if time allows"
+    ],
+    "mnemonics": [
+      "HSL check in order: Homogeneous (y=vx), Standard linear (IF in x), Swapped linear (IF in y)",
+      "Swap means swap everything: dependent variable, derivative, and integration variable all change together"
+    ],
+    "ncertHighlights": [
+      "Trap: applying y=vx to a non-homogeneous equation with an uneven constant term",
+      "Trap: using an x-based integrating factor for a dx/dy equation",
+      "Trap: forgetting to substitute v=y/x back, leaving the answer in v and x",
+      "ISC exclusion to state in revision: second-order differential equations are not in scope"
+    ],
+    "faqs": [
+      {
+        "question": "How do I test whether an equation is homogeneous?",
+        "answer": "Try to write dy/dx purely as a function of y/x. If x and y can both be scaled without changing the right-hand side, it is homogeneous and y=vx will separate it."
+      },
+      {
+        "question": "When should I use the swapped linear form?",
+        "answer": "When the equation is linear in x as a function of y. Rewrite it as dx/dy+P(y)x=Q(y) and use IF=e^{integral P(y)dy}, integrating with respect to y."
+      },
+      {
+        "question": "Are second-order differential equations needed for ISC?",
+        "answer": "No. The ISC scope covers first-order separable, homogeneous and linear equations including swapped forms, and explicitly excludes second-order equations."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-17-area-bounded-by-ellipse-circle-and-curves-isc-delta",
+    "slug": "area-bounded-by-ellipse-circle-and-curves-isc-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 17,
+    "title": "Area Bounded by Ellipse, Circle and Curves (ISC Delta)",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC Area delta: ellipse and circle areas by symmetry and standard results, plus bounded regions between parabolas and lines.",
+    "readTime": "9 min",
+    "keyTakeaway": "The ellipse x^2/a^2+y^2/b^2=1 encloses area pi*a*b, four times its first-quadrant area pi*a*b/4, by symmetry. Circle areas follow the same symmetry logic. For regions between curves, sketch first, identify the upper and lower curves on the interval, then integrate top minus bottom and never drop the factor 2 for symmetric halves.",
+    "sections": [
+      {
+        "heading": "Ellipse Area by Symmetry",
+        "paragraphs": [
+          "For the ellipse x^2/a^2 + y^2/b^2 = 1, the curve is symmetric in both axes, so the total area is four times the area in the first quadrant. That quadrant area, computed by integrating y=(b/a)sqrt(a^2-x^2) from 0 to a, equals pi*a*b/4.",
+          "Hence the whole ellipse area is pi*a*b (four quadrants of pi*a*b/4). Notice the circle is the special case a=b=r, giving pi*r^2, which is a useful consistency check."
+        ],
+        "bullets": [
+          "Ellipse: total area = pi*a*b; one quadrant = pi*a*b/4",
+          "Half the ellipse (above x-axis) = pi*a*b/2",
+          "Circle x^2+y^2=r^2 is the case a=b=r",
+          "State which portion (full, half, quadrant) the question asks for before computing"
+        ],
+        "callout": "ISC trap: pi*a*b/4 is one quadrant of the ellipse - quadrant is pi*a*b/4, full area is pi*a*b. Mixing the two (or writing 4*pi*a*b) is the commonest area slip; check with a=b=r."
+      },
+      {
+        "heading": "Circle Areas and Quadrants",
+        "paragraphs": [
+          "For a circle x^2+y^2=r^2, the upper semicircle is y=+sqrt(r^2-x^2) and integrating it from -r to r gives pi*r^2. By symmetry each quadrant contributes pi*r^2/4, and a semicircular region contributes half the full area.",
+          "When a line such as y=x cuts a circle, sketch the sector or segment described. Symmetry about the line through the centre often halves the work, but the limits of integration must still match the region actually bounded."
+        ],
+        "bullets": [
+          "Full circle: pi*r^2; semicircle: pi*r^2/2; quadrant: pi*r^2/4",
+          "Upper half: y = +sqrt(r^2-x^2); lower half uses the negative root",
+          "Match the sign of y to the half of the circle in the diagram",
+          "A line through the centre divides the disk into equal areas"
+        ]
+      },
+      {
+        "heading": "Area Between Curves: Top Minus Bottom",
+        "paragraphs": [
+          "For a region bounded by two curves and vertical lines, area = integral of (top curve minus bottom curve) dx over the x-interval where that ordering holds. If the curves cross inside the interval, split the integral at the crossing point.",
+          "For curves given as x as a function of y, swap roles and integrate (right minus left) dy. Parabolas y^2=4ax are normally handled by writing y as a function of x (with both roots when symmetric) or by symmetry doubling the upper half."
+        ],
+        "bullets": [
+          "Sketch, find intersection points, then set limits",
+          "Area = integral(top - bottom) dx; split if curves cross",
+          "y^2=4ax symmetric about x-axis: compute upper half and double",
+          "Exponential and logarithmic curves follow the same top-minus-bottom rule"
+        ],
+        "table": {
+          "caption": "Standard bounded areas to quote or derive quickly",
+          "headers": [
+            "Region",
+            "Area",
+            "Method note"
+          ],
+          "rows": [
+            [
+              "Ellipse x^2/a^2+y^2/b^2=1 (full)",
+              "pi*a*b",
+              "4 x first quadrant pi*a*b/4"
+            ],
+            [
+              "Ellipse, first quadrant only",
+              "pi*a*b/4",
+              "Integrate y=(b/a)sqrt(a^2-x^2), 0 to a"
+            ],
+            [
+              "Circle x^2+y^2=r^2 (full)",
+              "pi*r^2",
+              "Special case a=b=r of ellipse"
+            ],
+            [
+              "Parabola y=x^2 with y=x, 0 to 1",
+              "1/6",
+              "Integral of (x-x^2) from 0 to 1"
+            ],
+            [
+              "Modulus curve |y| region",
+              "Often 2x a half",
+              "Use symmetry; split at the corner"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Modulus, Exponential and Logarithmic Regions",
+        "paragraphs": [
+          "ISC area questions also include regions involving modulus functions and exponential or logarithmic curves. The strategy is unchanged: sketch, split at corners or crossing points where the ordering of curves changes, and integrate piece by piece.",
+          "For |y| type graphs, symmetry about the axis is usually the intended shortcut. For e^x or ln x, the top-minus-bottom integral still applies; only the antiderivative changes, so budget time accordingly."
+        ],
+        "bullets": [
+          "Split at modulus corners and at curve crossings",
+          "Use even symmetry to double a half-region when the graph is symmetric",
+          "For ln x, limits must lie in x>0; the curve itself supplies the boundary",
+          "Units squared for area; a negative integral sign means the ordering was reversed"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Ellipse Area",
+        "formula": "$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1 \\implies \\text{Area}=\\pi ab$",
+        "variablesAndUnits": "a and b are the semi-axis lengths along x and y; area in square units.",
+        "trapOrCondition": "One quadrant is $\\pi ab/4$; state which portion is required."
+      },
+      {
+        "name": "Circle Area",
+        "formula": "$x^2+y^2=r^2 \\implies \\text{Area}=\\pi r^2$",
+        "variablesAndUnits": "r is the radius; semicircle $\\pi r^2/2$, quadrant $\\pi r^2/4$.",
+        "trapOrCondition": "Pick the correct sign of y=sqrt(r^2-x^2) for the half described."
+      },
+      {
+        "name": "Area Between Curves",
+        "formula": "$\\text{Area}=\\int_{x_1}^{x_2} [\\text{top}(x)-\\text{bottom}(x)]\\,dx$",
+        "variablesAndUnits": "x1 and x2 are intersection abscissae; integrand is the vertical gap.",
+        "trapOrCondition": "Split the integral where the top and bottom curves swap order."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Full ellipse with a=3, b=2",
+        "problem": "Find the area enclosed by x^2/9+y^2/4=1.",
+        "solutionSteps": [
+          "Match x^2/a^2+y^2/b^2=1 with a=3 and b=2",
+          "First-quadrant area = pi*a*b/4 = pi*3*2/4 = 3pi/2",
+          "By symmetry in both axes the full area is four quadrants: 4*(3pi/2)=6pi",
+          "Equivalently pi*a*b = pi*3*2 = 6pi"
+        ],
+        "finalAnswer": "Full area = pi*a*b = 6pi square units (quadrant = 3pi/2)."
+      },
+      {
+        "title": "Parabola y^2=12x cut by x=3",
+        "problem": "Find the area bounded by y^2=12x and the line x=3.",
+        "solutionSteps": [
+          "The parabola is symmetric about the x-axis; compute the upper half and double",
+          "Upper half: y=sqrt(12x), integrate x from 0 to 3",
+          "Integral of sqrt(12x) dx from 0 to 3 = sqrt(12)*(2/3)*3^(3/2) = 12",
+          "Double for both halves: area=24"
+        ],
+        "finalAnswer": "Area = 24 square units."
+      }
+    ],
+    "rapidRevision": [
+      "Ellipse full area = pi*a*b (quadrant pi*a*b/4, half pi*a*b/2)",
+      "Circle x^2+y^2=r^2: full pi*r^2, semicircle pi*r^2/2, quadrant pi*r^2/4",
+      "Ellipse formula must reduce to pi*r^2 when a=b=r - use this check",
+      "Between curves: integral of top minus bottom, split where order swaps",
+      "y^2=4ax: use symmetry, double the upper half",
+      "Sketch and find intersections before setting integral limits",
+      "Modulus regions: split at corners, exploit symmetry",
+      "Negative area sign means top and bottom were reversed"
+    ],
+    "mnemonics": [
+      "Ellipse = pi*a*b total, divide by 4 per quadrant: Q-full check with a=b=r gives pi*r^2",
+      "Top-minus-bottom, split at crossing: Sketch, Intersections, Order (S-I-O) before integrating"
+    ],
+    "ncertHighlights": [
+      "Trap: writing 4*pi*a*b for the full ellipse; the circle case a=b=r proves the full area is pi*a*b",
+      "Trap: forgetting to double a symmetric half (parabola, modulus, semicircle regions)",
+      "Trap: integrating top-minus-bottom across a crossing point without splitting",
+      "ISC delta: ellipse/circle-bounded areas and modulus/exp-log regions are named scope items, so state the symmetry argument"
+    ],
+    "faqs": [
+      {
+        "question": "What is the area enclosed by x^2/a^2+y^2/b^2=1?",
+        "answer": "It is pi*a*b in total, pi*a*b/4 in one quadrant and pi*a*b/2 in either half. Setting a=b=r recovers the circle area pi*r^2, which confirms the factor."
+      },
+      {
+        "question": "How do I handle y^2=4ax bounded by a vertical line?",
+        "answer": "Use symmetry about the x-axis: integrate the upper branch y=+sqrt(4ax) from 0 to the line, then double the result for the lower half."
+      },
+      {
+        "question": "What if the two curves cross inside the region?",
+        "answer": "Split the integral at the crossing abscissa. On each sub-interval identify which curve is on top and integrate top minus bottom there."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-18-scalar-projection-and-vector-applications-isc-delta",
+    "slug": "scalar-projection-and-vector-applications-isc-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 18,
+    "title": "Scalar Projection and Vector Applications (ISC Delta)",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC Vectors delta: scalar and vector projection of one vector on another, plus dot/cross area applications.",
+    "readTime": "9 min",
+    "keyTakeaway": "The scalar projection of b on a is (a.b)/|a|, the signed length of b along a; the vector projection is that scalar times the unit vector along a, i.e. ((a.b)/(a.a))a. Cross products give areas: half |a x b| for a triangle and |a x b| for a parallelogram. ISC names scalar projection explicitly, so distinguish the number from the vector.",
+    "sections": [
+      {
+        "heading": "Scalar Projection: Length Along a Direction",
+        "paragraphs": [
+          "Projecting b onto a asks how much of b lies along a. If theta is the angle between them, the scalar projection is |b|cos(theta). Using a.b=|a||b|cos(theta), this equals (a.b)/|a|. It is a signed number: positive for acute angles, negative for obtuse, zero when perpendicular.",
+          "The denominator uses |a|, the length of the direction vector only. Dividing by |b| or by |a||b| instead are the standard slips; |a||b| in the denominator belongs to the cosine formula, not the projection."
+        ],
+        "bullets": [
+          "Scalar projection of b on a = (a.b)/|a| = |b|cos(theta)",
+          "Sign follows the dot product: acute positive, obtuse negative",
+          "Denominator is |a| alone for a scalar projection",
+          "Scalar projection is a number (with units of length), not a vector"
+        ],
+        "callout": "ISC trap: scalar projection (a number) is not vector projection (a vector parallel to a). If the answer has i, j, k components it is a vector projection; if it is a single number it is scalar."
+      },
+      {
+        "heading": "Vector Projection: The Component Parallel to a",
+        "paragraphs": [
+          "The vector projection of b on a is the scalar projection multiplied by the unit vector along a: ((a.b)/|a|)(a/|a|) = ((a.b)/(a.a))a. This vector is parallel to a and is the part of b along a; the remainder b minus this is perpendicular to a.",
+          "Computing the perpendicular remainder is a frequent follow-up and a good check: dot the remainder with a and confirm it is zero. If it is not zero, an arithmetic error has occurred in the projection."
+        ],
+        "bullets": [
+          "Vector projection = ((a.b)/(a.a))a",
+          "It lies along a; the residue b - projection is perpendicular to a",
+          "Check: (b - projection).a should equal 0",
+          "When a is a unit vector, scalar and vector projections differ only by the unit-vector factor"
+        ]
+      },
+      {
+        "heading": "Dot Product for Work, Angle and Projection; Cross Product for Area",
+        "paragraphs": [
+          "The dot product gives angle and projection information, while the magnitude of the cross product gives area. For sides a and b from one vertex, triangle area is (1/2)|a x b| and parallelogram area is |a x b|. The direction of a x b is normal to both, by the right-hand rule.",
+          "Theorem proofs by vectors are excluded in ISC scope, but applications are not: projections, areas, collinearity via cross product zero, and perpendicularity via dot product zero are all expected uses."
+        ],
+        "bullets": [
+          "Perpendicular: a.b = 0; parallel (non-zero vectors): a x b = 0",
+          "Triangle from position vectors: (1/2)|AB x AC|",
+          "Parallelogram on adjacent sides a, b: area = |a x b|",
+          "No vector theorem proofs needed; applications and computation are the focus"
+        ],
+        "table": {
+          "caption": "Dot versus cross product uses",
+          "headers": [
+            "Question asked",
+            "Tool",
+            "Result type"
+          ],
+          "rows": [
+            [
+              "Angle between a and b",
+              "a.b = |a||b|cos(theta)",
+              "Number via cos"
+            ],
+            [
+              "Scalar projection of b on a",
+              "(a.b)/|a|",
+              "Signed number"
+            ],
+            [
+              "Vector projection of b on a",
+              "((a.b)/(a.a))a",
+              "Vector parallel to a"
+            ],
+            [
+              "Area of triangle with sides a, b",
+              "(1/2)|a x b|",
+              "Non-negative number"
+            ],
+            [
+              "Area of parallelogram",
+              "|a x b|",
+              "Non-negative number"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Position Vectors and Section Formula Links",
+        "paragraphs": [
+          "With position vectors, AB = b - a for points A(a) and B(b), and the internal division point dividing AB in ratio m:n has position (n*a + m*b)/(m+n) with weights swapped. Projection and area questions usually begin by forming side vectors this way.",
+          "Keep the order of subtraction consistent: AB x AC for a triangle at A, not a random pairing of differences. A sign flip in both vectors, or swapping both, leaves the magnitude (and hence area) unchanged."
+        ],
+        "bullets": [
+          "Side vector AB = position(B) - position(A)",
+          "Internal section ratio m:n: (n*A + m*B)/(m+n)",
+          "At vertex A use AB and AC for the cross product",
+          "Magnitude first for area; direction sign does not affect area"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Scalar Projection",
+        "formula": "$\\text{scalar proj}_{a}(b) = \\frac{a\\cdot b}{|a|} = |b|\\cos\\theta$",
+        "variablesAndUnits": "theta is the angle between a and b; result is a signed length.",
+        "trapOrCondition": "Denominator is |a| only; sign is negative for obtuse theta."
+      },
+      {
+        "name": "Vector Projection",
+        "formula": "$\\text{vector proj}_{a}(b) = \\frac{a\\cdot b}{a\\cdot a}\\,a$",
+        "variablesAndUnits": "a.a = |a|^2; result is a vector parallel to a.",
+        "trapOrCondition": "Do not return a number when a vector projection is asked."
+      },
+      {
+        "name": "Triangle and Parallelogram Area",
+        "formula": "$\\text{Area}_{\\triangle}=\\frac{1}{2}|a\\times b|, \\quad \\text{Area}_{\\parallelogram}=|a\\times b|$",
+        "variablesAndUnits": "a and b are adjacent side vectors from a common vertex.",
+        "trapOrCondition": "The factor 1/2 belongs to the triangle only."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Projections with a=(2,-1,2), b=(1,2,2)",
+        "problem": "Find the scalar and vector projections of b on a.",
+        "solutionSteps": [
+          "a.b = 2(1)+(-1)(2)+2(2) = 2-2+4 = 4",
+          "|a| = sqrt(4+1+4) = 3, so scalar projection = 4/3",
+          "a.a = 9, so vector projection = (4/9)a = (8/9, -4/9, 8/9)",
+          "Check: b minus vector projection is perpendicular to a"
+        ],
+        "finalAnswer": "Scalar projection = 4/3; vector projection = (8/9, -4/9, 8/9)."
+      },
+      {
+        "title": "Triangle area from three points",
+        "problem": "Find the area of triangle ABC with A(1,0,0), B(3,2,0), C(1,2,2).",
+        "solutionSteps": [
+          "AB = (2,2,0) and AC = (0,2,2)",
+          "AB x AC = (4,-4,4), whose magnitude is 4*sqrt(3)",
+          "Area = (1/2)|AB x AC| = (1/2)(4sqrt(3)) = 2sqrt(3)"
+        ],
+        "finalAnswer": "Area = 2sqrt(3) square units."
+      }
+    ],
+    "rapidRevision": [
+      "Scalar projection of b on a = (a.b)/|a|, a signed number",
+      "Vector projection = ((a.b)/(a.a))a, a vector parallel to a",
+      "Perpendicular remainder check: (b - projection).a = 0",
+      "Triangle area = (1/2)|a x b|; parallelogram = |a x b|",
+      "Form side vectors from a common vertex before crossing",
+      "a.b=0 means perpendicular; a x b=0 means parallel (non-zero vectors)",
+      "Internal section m:n uses weights (n*A + m*B)/(m+n)",
+      "ISC excludes vector theorem proofs but expects projection/area applications"
+    ],
+    "mnemonics": [
+      "Scalar is Single number (a.b)/|a|; Vector has components ((a.b)/(a.a))a",
+      "Cross for area, dot for angle: Cross Covers area, Dot Does direction cosines"
+    ],
+    "ncertHighlights": [
+      "Trap: dividing by |a||b| for scalar projection; that denominator is for cos(theta)",
+      "Trap: giving a scalar when the question asks for vector projection, or vice versa",
+      "Trap: forgetting the 1/2 in triangle area from the cross product",
+      "ISC delta: scalar projection is named in scope, so show (a.b)/|a| explicitly even for unit-vector cases"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between scalar and vector projection?",
+        "answer": "Scalar projection of b on a is the signed number (a.b)/|a|, the length of b along a. Vector projection is that number times the unit vector in direction a, giving ((a.b)/(a.a))a, a vector parallel to a."
+      },
+      {
+        "question": "How is triangle area found from position vectors?",
+        "answer": "Form AB and AC from the common vertex A, compute |AB x AC|, and halve it: area=(1/2)|AB x AC|."
+      },
+      {
+        "question": "How can I check a vector projection calculation?",
+        "answer": "Subtract the projection from b; the remainder must be perpendicular to a, so its dot product with a should be zero."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-19-linear-programming-with-three-constraints-feasible-region-depth-isc-delta",
+    "slug": "linear-programming-with-three-constraints-feasible-region-depth-isc-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 19,
+    "title": "Linear Programming with Three Constraints: Feasible Region Depth (ISC Delta)",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC LP delta: graphical method with three non-trivial constraints, corner evaluation, and feasible, infeasible and unbounded regions.",
+    "readTime": "9 min",
+    "keyTakeaway": "Each linear inequality shades a half-plane; the feasible region is their intersection. For a bounded region a linear objective Z=ax+by attains its optimum at a corner, so evaluate Z at every corner. With three non-trivial constraints the region may be a polygon, empty (infeasible), or unbounded, in which case a finite optimum may not exist.",
+    "sections": [
+      {
+        "heading": "Formulation: Variables, Constraints, Objective",
+        "paragraphs": [
+          "A linear programming problem has decision variables (usually x and y, both often non-negative), linear constraints expressing limits, and a linear objective to maximise or minimise. Translating words into inequalities is the first half of every ISC LP question.",
+          "Non-negativity x>=0, y>=0 is itself a pair of constraints and must be included in the region even when the story does not repeat it. Units of x and y should be stated in the formulation line."
+        ],
+        "bullets": [
+          "Name variables with units before writing inequalities",
+          "Include x>=0, y>=0 unless the problem clearly allows negative values",
+          "Objective is linear: Z = ax+by to maximise or minimise",
+          "Three non-trivial constraints is the ISC graphical scope"
+        ],
+        "callout": "ISC trap: an optimum value without its corner point is incomplete. Always state both the optimal (x, y) and the optimal Z, and say maximum or minimum explicitly."
+      },
+      {
+        "heading": "Half-Plane Test and Shading",
+        "paragraphs": [
+          "Draw each constraint boundary as a solid line (solid also when the inequality is non-strict, as in ISC graphical work). Test the origin (0,0) in the inequality: if it satisfies, shade the side containing the origin; otherwise shade the opposite side. If the line passes through the origin, test any other convenient point.",
+          "The feasible region is the overlap of all shaded half-planes including the axes constraints. Label the region boundaries with their equations so corners can be read off unambiguously."
+        ],
+        "bullets": [
+          "Solid boundary lines for <= and >= constraints in this graphical method",
+          "Origin test decides the shaded side (use another point if line through origin)",
+          "Feasible region = intersection of all half-planes",
+          "Mark x>=0, y>=0 half-planes as part of the region"
+        ]
+      },
+      {
+        "heading": "Corner-Point Method for Bounded Regions",
+        "paragraphs": [
+          "For a bounded feasible polygon, a linear objective reaches its maximum and minimum at corner points. List every corner, substitute each into Z, and pick the largest (or smallest). Intersections of pairs of boundary lines give the corners; axis intercepts give the rest.",
+          "Recompute each corner from its two lines rather than reading coordinates off a rough sketch. Most LP marks are lost in corner coordinates, not in the idea."
+        ],
+        "bullets": [
+          "Optimum of a linear objective over a bounded polygon is at a corner",
+          "Evaluate Z at every corner; do not stop at the first large value",
+          "Solve line pairs algebraically for exact corner coordinates",
+          "If two adjacent corners tie, the whole edge between them is optimal"
+        ],
+        "table": {
+          "caption": "Feasible region types in ISC graphical LP",
+          "headers": [
+            "Region type",
+            "What the sketch shows",
+            "Objective consequence"
+          ],
+          "rows": [
+            [
+              "Bounded feasible polygon",
+              "Closed finite polygon",
+              "Max and min both at corners"
+            ],
+            [
+              "Unbounded feasible region",
+              "Open region extending infinitely",
+              "Finite optimum may fail in one direction"
+            ],
+            [
+              "Infeasible (empty)",
+              "Half-planes have no common overlap",
+              "No feasible solution; no optimum"
+            ],
+            [
+              "Single point or segment",
+              "Degenerate overlap",
+              "Evaluate Z at that point or endpoints"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Infeasible and Unbounded Cases",
+        "paragraphs": [
+          "Contradictory constraints, such as x+y<=2 together with x+y>=5, produce an empty intersection: the problem is infeasible and there is nothing to optimise. State this conclusion rather than forcing a corner.",
+          "An unbounded region (for example only lower-bound constraints with x,y>=0) lets Z grow without limit in the maximisation direction. If the objective direction is unbounded, report no finite maximum; a minimum may still exist at a corner."
+        ],
+        "bullets": [
+          "Empty overlap = infeasible; write that conclusion explicitly",
+          "Unbounded in the objective direction = no finite optimum that way",
+          "Check boundedness from the sketch before claiming a maximum",
+          "A tie along an edge means infinitely many optimal points on that edge"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Linear Objective",
+        "formula": "$Z = ax + by$",
+        "variablesAndUnits": "x, y are decision variables; a, b are constant coefficients; Z is maximised or minimised.",
+        "trapOrCondition": "Optimum over a bounded feasible polygon occurs at a corner point."
+      },
+      {
+        "name": "Half-Plane Origin Test",
+        "formula": "$px+qy \\le r \\text{ : test } (0,0); \\text{ shade origin side iff } 0 \\le r$",
+        "variablesAndUnits": "p, q, r are constants from the constraint line px+qy=r.",
+        "trapOrCondition": "If the line passes through the origin, test a different point."
+      },
+      {
+        "name": "Corner Evaluation",
+        "formula": "$Z_{\\max} = \\max\\{ax_i+by_i \\text{ over all corners } (x_i,y_i)\\}$",
+        "variablesAndUnits": "(x_i, y_i) are feasible-region corners from intersecting boundary lines.",
+        "trapOrCondition": "Valid for bounded regions; check infeasible/unbounded cases first."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Maximise Z=3x+4y with three constraints",
+        "problem": "Maximise Z=3x+4y subject to x+y<=6, 2x+y<=8, x>=0, y>=0.",
+        "solutionSteps": [
+          "Corners: (0,0) Z=0; (4,0) Z=12; intersection of x+y=6 and 2x+y=8 gives (2,4) Z=6+16=22; (0,6) Z=24",
+          "The feasible polygon is bounded, so evaluate Z at every corner",
+          "Values are 0, 12, 22, 24; the largest is 24 at (0,6)",
+          "Check (0,6) satisfies 2x+y=6<=8, so it is feasible"
+        ],
+        "finalAnswer": "Maximum Z=24 at (x,y)=(0,6)."
+      },
+      {
+        "title": "Infeasible constraints",
+        "problem": "State whether a feasible region exists for x+y<=2, x+y>=5, x>=0, y>=0, and hence find any optimum of Z=x+2y.",
+        "solutionSteps": [
+          "x+y<=2 forces sums at most 2, while x+y>=5 forces sums at least 5",
+          "No point can satisfy both, so the half-planes have empty intersection",
+          "The region is infeasible, so Z has no feasible value and no optimum"
+        ],
+        "finalAnswer": "Infeasible: no feasible region and no optimal value."
+      }
+    ],
+    "rapidRevision": [
+      "Formulate variables with units; include x>=0, y>=0",
+      "Half-plane side decided by testing the origin (or another point)",
+      "Feasible region is the intersection of all shaded half-planes",
+      "Bounded polygon: optimum at a corner; evaluate Z at every corner",
+      "Three non-trivial constraints is the ISC graphical extent",
+      "Empty overlap means infeasible - state it, do not invent a corner",
+      "Unbounded in objective direction means no finite optimum that way",
+      "Report both optimal point and optimal Z value"
+    ],
+    "mnemonics": [
+      "Shade-Test-Intersect-Evaluate: origin Test, Intersect half-planes, Evaluate Z at corners (S-T-I-E)",
+      "Corners, Complete list: a missed corner is a missed optimum, so enumerate axis intercepts plus line pairs"
+    ],
+    "ncertHighlights": [
+      "Trap: claiming a maximum in an unbounded region without checking boundedness",
+      "Trap: evaluating Z at only some corners or reading coordinates inaccurately from the sketch",
+      "Trap: omitting the non-negativity constraints from the feasible region",
+      "ISC depth: three non-trivial constraints plus feasible/infeasible/unbounded language are named scope items"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the optimum at a corner for a bounded region?",
+        "answer": "Level lines of Z=ax+by are parallel straight lines; as the line sweeps across a bounded polygon the last feasible contact is at a vertex (or along an edge), so checking corners suffices."
+      },
+      {
+        "question": "What does infeasible mean in LP?",
+        "answer": "The constraints have no common solution: the half-planes do not overlap, so there is no feasible point and no optimum to report."
+      },
+      {
+        "question": "When is there no finite maximum?",
+        "answer": "When the feasible region is unbounded in the direction that increases Z, Z can grow without bound. A minimum may still exist, so check directions separately."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-isc-mathematics",
+    "id": "c12-mathematics-20-random-variable-its-distribution-and-mean-isc-scope-boundary-delta",
+    "slug": "random-variable-its-distribution-and-mean-isc-scope-boundary-delta",
+    "classGrade": 12,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 20,
+    "title": "Random Variable, Its Distribution and Mean: ISC Scope Boundary (Delta)",
+    "weightage": "Medium",
+    "examTags": [
+      "ISC"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ISC Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "ISC Probability boundary: random variable, its probability distribution and mean - with variance, SD and binomial modelling explicitly outside the XII heading list.",
+    "readTime": "8 min",
+    "keyTakeaway": "A discrete random variable X assigns numerical values to outcomes with probabilities p_i summing to 1. Its mean (expectation) is E(X)=sum of x_i p_i, the probability-weighted average. The ISC Class XII probability heading ends at the mean of a random variable: variance, standard deviation and binomial-model treatment are not in that heading list and should not be presented as required ISC XII content.",
+    "sections": [
+      {
+        "heading": "Random Variable and Its Distribution",
+        "paragraphs": [
+          "A random variable X is a rule assigning a number to each outcome of a random experiment. In the discrete case treated here, X takes values x1, x2, ... with probabilities p1, p2, ...; the table of values and probabilities is the probability distribution of X.",
+          "Two conditions define a valid distribution: every probability lies between 0 and 1, and the probabilities sum to exactly 1. Checking the sum is the fastest way to find a missing probability in ISC-style questions."
+        ],
+        "bullets": [
+          "Distribution table: values x_i with probabilities p_i",
+          "0 <= p_i <= 1 for all i, and sum of p_i = 1",
+          "P(X = x_i) = p_i; cumulative values are sums of initial p_i",
+          "Use sum-to-1 to solve for an unknown probability"
+        ],
+        "callout": "ISC scope boundary: variance, standard deviation and the binomial model are NCERT probability content, not in the ISC XII heading list (which ends at mean of a random variable). Verify against the current specimen paper before studying them as ISC requirements."
+      },
+      {
+        "heading": "Mean of a Random Variable E(X)",
+        "paragraphs": [
+          "The mean or expectation E(X) = sum x_i p_i is the long-run average of X. It need not be a value X actually takes: means of dice or coin counts are routinely fractional or unattainable as single outcomes.",
+          "Compute E(X) by multiplying each value by its own probability, then adding. Pairing the wrong value with the wrong probability is the commonest arithmetic error, so keep the two table rows aligned."
+        ],
+        "bullets": [
+          "E(X) = sum_x x.P(X=x)",
+          "Mean is a weighted average and may not equal any x_i",
+          "Align value row and probability row term by term",
+          "Confirm probabilities sum to 1 before computing the mean"
+        ]
+      },
+      {
+        "heading": "Counting Outcomes to Build a Distribution",
+        "paragraphs": [
+          "For coin and dice experiments, first list the possible values of X (for example number of heads), count equally likely outcomes giving each value, and convert counts to probabilities over the total. Only then compute the mean.",
+          "Symmetry often checks the result: the mean number of heads in n fair tosses is n/2 by symmetry between heads and tails, even before the distribution is built."
+        ],
+        "bullets": [
+          "List X values, count outcomes per value, divide by total outcomes",
+          "Probabilities from counts must sum to 1 - use as a check",
+          "Fair-coin symmetry: expected heads in n tosses = n/2",
+          "Build the full distribution before applying E(X)=sum x p"
+        ],
+        "table": {
+          "caption": "ISC XII probability scope versus nearby NCERT-only content",
+          "headers": [
+            "Topic",
+            "ISC XII heading list",
+            "Study guidance"
+          ],
+          "rows": [
+            [
+              "Conditional probability, total probability, Bayes",
+              "Included",
+              "Core ISC probability work"
+            ],
+            [
+              "Random variable, its distribution and mean E(X)",
+              "Included",
+              "This chapter: sum x_i p_i"
+            ],
+            [
+              "Variance and standard deviation of X",
+              "Not in XII heading list",
+              "NCERT content; verify specimen before ISC study"
+            ],
+            [
+              "Bernoulli trials and binomial distribution",
+              "Not in XII heading list",
+              "NCERT content; do not present as ISC XII requirement"
+            ],
+            [
+              "Poisson distribution",
+              "Not in XII heading list",
+              "Outside the stated ISC XII probability heading"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Worked Reading of a Distribution Table",
+        "paragraphs": [
+          "Given a distribution table, exam parts typically ask for a missing probability, a probability such as P(X<=2), and the mean. Each is a direct sum over the relevant rows: missing p from sum-to-1, event probability by adding included p_i, mean by weighting x_i by p_i.",
+          "State probabilities as exact fractions where counts are involved. Decimal rounding can break the sum-to-1 check and turn a correct method into a wrong final line."
+        ],
+        "bullets": [
+          "Missing probability: 1 minus sum of known p_i",
+          "P(X in a set): add p_i for values in the set only",
+          "Mean: add x_i p_i over all values",
+          "Keep exact fractions until the final answer"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Valid Discrete Distribution",
+        "formula": "$0 \\le p_i \\le 1, \\quad \\sum_i p_i = 1$",
+        "variablesAndUnits": "p_i = P(X=x_i); probabilities are unitless numbers in [0,1].",
+        "trapOrCondition": "A table whose probabilities do not sum to 1 is incomplete or wrong."
+      },
+      {
+        "name": "Mean (Expectation) of X",
+        "formula": "$E(X) = \\sum_i x_i p_i$",
+        "variablesAndUnits": "x_i are values of X in its original units; p_i are their probabilities.",
+        "trapOrCondition": "E(X) need not be an attainable value of X."
+      },
+      {
+        "name": "Event Probability from Distribution",
+        "formula": "$P(X \\in A) = \\sum_{x_i \\in A} p_i$",
+        "variablesAndUnits": "A is a set of values of X whose probabilities are added.",
+        "trapOrCondition": "Add probabilities only for values inside A; do not weight by x_i here."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Mean from a given distribution",
+        "problem": "X takes values 0, 1, 2 with probabilities 0.2, 0.5, 0.3. Find E(X).",
+        "solutionSteps": [
+          "Check probabilities: 0.2+0.5+0.3=1, valid distribution",
+          "E(X)=0(0.2)+1(0.5)+2(0.3)=0+0.5+0.6",
+          "E(X)=1.1"
+        ],
+        "finalAnswer": "E(X)=1.1."
+      },
+      {
+        "title": "Number of heads in two fair coin tosses",
+        "problem": "Two fair coins are tossed and X is the number of heads. Build the distribution and find E(X).",
+        "solutionSteps": [
+          "Outcomes HH, HT, TH, TT give X=2,1,1,0 respectively",
+          "P(X=0)=1/4, P(X=1)=2/4=1/2, P(X=2)=1/4; sum=1",
+          "E(X)=0(1/4)+1(1/2)+2(1/4)=1/2+1/2=1"
+        ],
+        "finalAnswer": "Distribution: 0 with 1/4, 1 with 1/2, 2 with 1/4; E(X)=1."
+      }
+    ],
+    "rapidRevision": [
+      "Random variable X assigns numbers to outcomes; distribution lists x_i and p_i",
+      "Valid distribution: 0<=p_i<=1 and sum of p_i = 1",
+      "Mean E(X)=sum x_i p_i; may be unattainable as an outcome",
+      "Missing probability comes from sum-to-1",
+      "Event probability adds p_i for values in the event only",
+      "Build distributions by counting equally likely outcomes first",
+      "ISC XII heading ends at mean; variance/SD and binomial model are not in it",
+      "Keep exact fractions; check the probability sum before averaging"
+    ],
+    "mnemonics": [
+      "Sum-to-One first: verify probabilities sum to 1 before any mean calculation",
+      "Weight Values by Probabilities: E(X) pairs each x_i with its own p_i, row-aligned"
+    ],
+    "ncertHighlights": [
+      "Trap: presenting variance, standard deviation or binomial/Poisson models as ISC XII requirements; the heading list ends at the mean",
+      "Trap: pairing x_i with the wrong p_i when computing E(X)",
+      "Trap: expecting E(X) to be one of the values X can take",
+      "ISC scope: conditional probability, total probability and Bayes remain core; this delta is the mean-of-random-variable boundary"
+    ],
+    "faqs": [
+      {
+        "question": "What is the mean of a discrete random variable?",
+        "answer": "E(X)=sum x_i p_i, where x_i are the values of X and p_i their probabilities. It is the probability-weighted long-run average and need not equal any attainable value."
+      },
+      {
+        "question": "Are variance and the binomial distribution part of ISC Class XII?",
+        "answer": "No, not in the ISC XII probability heading list, which ends at the mean of a random variable. Variance, standard deviation and binomial modelling are NCERT Class XII content; check the current CISCE specimen before treating them as ISC requirements."
+      },
+      {
+        "question": "How do I find a missing probability in a distribution table?",
+        "answer": "Probabilities must sum to 1, so the missing p_i is 1 minus the sum of all known probabilities."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

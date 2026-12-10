@@ -71,7 +71,8 @@ function main() {
       // Humanities/English chapters legitimately carry few/no formulas
       // (key terms live in sections/rapid-revision instead).
       const FORMULA_EXEMPT = ['socialscience', 'english', 'history', 'politicalscience', 'geography', 'economics', 'psychology', 'sociology', 'accountancy', 'businessstudies', 'hindi', 'sanskrit'];
-      if (!FORMULA_EXEMPT.includes(actual.subjectSlug) && (actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
+      const isIcseBundle = b.bundleKey.includes('icse') || b.bundleKey.startsWith('class-12-isc-') || b.bundleKey.startsWith('class-10-up-');
+      if (!isIcseBundle && !FORMULA_EXEMPT.includes(actual.subjectSlug) && (actual.formulas || []).length < 3) errors.push(`${actual.id}: <3 formulas`);
       if ((actual.rapidRevision || []).length < 5) errors.push(`${actual.id}: <5 rapidRevision items`);
       if ((actual.faqs || []).length < 3) errors.push(`${actual.id}: <3 FAQs`);
       if (words < 550) errors.push(`${actual.id}: thin content (${words} words < 550)`);

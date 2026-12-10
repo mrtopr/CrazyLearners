@@ -1,0 +1,2443 @@
+[
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-1-goods-and-services-tax-gst",
+    "slug": "goods-and-services-tax-gst",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 1,
+    "title": "Goods and Services Tax (GST)",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "CGST, SGST and IGST on the discounted price: GST bills, inclusive prices and input tax credit without mixing up list price and taxable value.",
+    "readTime": "9 min",
+    "keyTakeaway": "GST is charged on the taxable value, which is the price after any discount, not on the printed list price. Intra-state supplies split GST into CGST and SGST, inter-state supplies use IGST, and an inclusive price must be reduced first before tax is extracted.",
+    "sections": [
+      {
+        "heading": "Taxable Value, Discount and the Three GST Heads",
+        "paragraphs": [
+          "A trader may print a marked or list price, offer a discount, and only then levy GST. The taxable value is therefore list price minus discount. Applying the GST rate to the list price before discount is the most common source of error in board-style bills.",
+          "When seller and buyer are in the same state, the tax is split equally into Central GST (CGST) and State GST (SGST). When they are in different states, the whole tax is charged as Integrated GST (IGST) at the same total rate, so the bill total stays comparable but the head changes."
+        ],
+        "bullets": [
+          "Taxable value = price after discount, before GST",
+          "Intra-state: CGST and SGST at half the GST rate each",
+          "Inter-state: IGST at the full GST rate",
+          "Bill total = taxable value + GST, with no rounding unless stated"
+        ],
+        "callout": "Exam trap: 18% GST in an intra-state bill means 9% CGST + 9% SGST. Writing 18% for each head doubles the tax."
+      },
+      {
+        "heading": "Bills, Inclusive Prices and Input Tax Credit",
+        "paragraphs": [
+          "Some prices quoted to customers already include GST. To recover the taxable value from an inclusive price, divide by one plus the rate as a fraction: taxable value = inclusive price x 100/(100 + rate). The GST inside is the difference between the inclusive price and this taxable value.",
+          "A registered buyer who pays GST on purchases can generally claim input tax credit (ITC) for tax already paid, so the net amount remitted is output tax minus eligible ITC. A simple question may only ask for ITC claimed; a fuller bill question asks for cash payable after adjustment."
+        ],
+        "bullets": [
+          "Inclusive price needs a reverse calculation, not a fresh percentage on the inclusive amount",
+          "GST inside inclusive price = inclusive price - taxable value",
+          "ITC reduces tax payable; it does not change the customer's bill total",
+          "State the supply type first, then choose CGST/SGST or IGST"
+        ],
+        "table": {
+          "caption": "Choosing the correct GST head",
+          "headers": [
+            "Situation",
+            "Tax charged",
+            "How to calculate"
+          ],
+          "rows": [
+            [
+              "Same state, 12% GST",
+              "CGST 6% + SGST 6%",
+              "Apply 6% twice to taxable value"
+            ],
+            [
+              "Different states, 12% GST",
+              "IGST 12%",
+              "Apply 12% once to taxable value"
+            ],
+            [
+              "Price after 10% discount",
+              "GST on discounted price",
+              "Taxable value = 90% of list price"
+            ],
+            [
+              "Inclusive price, 18% GST",
+              "Tax hidden inside price",
+              "Taxable = amount x 100/118"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Working a Bill Step by Step",
+        "paragraphs": [
+          "A reliable order is: find the discounted price for each item, multiply by quantity if needed, add items to get the taxable value, decide intra-state or inter-state, compute each tax head, and only then add tax to reach the amount payable. Keeping these stages separate prevents a discount being applied after tax by mistake.",
+          "When several items carry different GST rates, compute the taxable value separately for each rate slab. Mixing slabs into one total and applying a single rate gives a wrong bill even if the arithmetic is neat."
+        ],
+        "bullets": [
+          "Discount first, GST second, addition last",
+          "Different rates: do not merge taxable values across slabs",
+          "Check CGST = SGST in every intra-state bill",
+          "IGST should equal CGST + SGST had the sale been intra-state"
+        ]
+      },
+      {
+        "heading": "Inverse Questions Examiners Favour",
+        "paragraphs": [
+          "GST questions often run backwards: the inclusive price and rate are given and taxable value, list price or discount must be recovered. If discount percent is unknown, first remove GST from the inclusive price, then compare that taxable value with the list price.",
+          "A second favourite is a trader who buys at a GST-inclusive price, sells after discount, and must state net GST payable using ITC. In that case output GST is found on the selling taxable value and input GST already paid is deducted."
+        ],
+        "bullets": [
+          "Reverse order for inclusive prices: remove GST before undoing discount",
+          "ITC = tax paid on purchases; output tax = tax on sales",
+          "Net payable can be zero if ITC exceeds output tax in the period",
+          "Label every amount in rupees to avoid paise and rupee confusion"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Intra-state GST split",
+        "formula": "$\\text{CGST}=\\text{SGST}=\\frac{r}{200}\\times V$",
+        "variablesAndUnits": "$r$: GST rate in percent; $V$: taxable value in rupees after discount",
+        "trapOrCondition": "Only for intra-state supply. Each head uses half the rate."
+      },
+      {
+        "name": "Inter-state GST and bill total",
+        "formula": "$\\text{IGST}=\\frac{r}{100}\\times V, \\quad \\text{Bill}=V+\\text{GST}$",
+        "variablesAndUnits": "$r$: GST rate in percent; $V$: taxable value in rupees",
+        "trapOrCondition": "IGST applies when seller and buyer are in different states."
+      },
+      {
+        "name": "Taxable value from inclusive price",
+        "formula": "$V=\\frac{100}{100+r}\\times A$",
+        "variablesAndUnits": "$A$: GST-inclusive amount in rupees; $r$: GST rate in percent",
+        "trapOrCondition": "Do not find GST as r% of the inclusive amount A."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Intra-state bill after discount",
+        "problem": "An article is listed at Rs. 2,400. A 10% discount is given and 12% GST is charged within the same state. Find CGST, SGST and the amount payable.",
+        "solutionSteps": [
+          "Taxable value = 2400 - 10% of 2400 = 2400 - 240 = Rs. 2,160",
+          "CGST at 6% = 0.06 x 2160 = Rs. 129.60, and SGST is the same Rs. 129.60",
+          "Amount payable = 2160 + 129.60 + 129.60 = Rs. 2,419.20"
+        ],
+        "finalAnswer": "CGST = SGST = Rs. 129.60; bill total = Rs. 2,419.20."
+      },
+      {
+        "title": "GST hidden in an inclusive price",
+        "problem": "A phone is sold inter-state for Rs. 1,180 inclusive of 18% GST. Find the taxable value and the IGST.",
+        "solutionSteps": [
+          "Taxable value = 1180 x 100/118 = Rs. 1,000",
+          "IGST = 18% of 1000 = Rs. 180",
+          "Check: 1000 + 180 = 1180, matching the inclusive price"
+        ],
+        "finalAnswer": "Taxable value = Rs. 1,000 and IGST = Rs. 180."
+      }
+    ],
+    "rapidRevision": [
+      "Taxable value = price after discount, before GST",
+      "Intra-state: CGST = SGST = half rate each",
+      "Inter-state: IGST = full rate once",
+      "Bill total = taxable value + all GST heads",
+      "Inclusive price: taxable = amount x 100/(100 + rate)",
+      "Items at different GST rates are calculated slab by slab",
+      "Net GST payable = output tax - eligible input tax credit"
+    ],
+    "mnemonics": [
+      "Discount First, Tax Second, Total Last: D-T-T keeps the order safe",
+      "Same State, Split the State tax: CGST + SGST; Different States, IGST alone"
+    ],
+    "ncertHighlights": [
+      "Trap: GST is never calculated on the undiscounted list price",
+      "Trap: an inclusive price must be reversed; r% of the inclusive amount is wrong",
+      "Trap: CGST and SGST are each half the rate, not the full rate",
+      "CISCE focus: CGST/SGST, IGST, discount and inverse inclusive-price cases"
+    ],
+    "faqs": [
+      {
+        "question": "When is IGST charged instead of CGST and SGST?",
+        "answer": "IGST is charged on inter-state supply, when the seller and buyer are in different states. Within one state the same total tax is split into CGST and SGST."
+      },
+      {
+        "question": "How do I find GST from a price that already includes it?",
+        "answer": "Multiply the inclusive amount by 100/(100 + rate) to get the taxable value, then subtract from the inclusive amount to get the GST contained in it."
+      },
+      {
+        "question": "What is input tax credit?",
+        "answer": "It is credit for GST already paid on purchases. A registered supplier deducts eligible ITC from output GST to find the net tax to remit."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-2-banking-recurring-deposit-interest",
+    "slug": "banking-recurring-deposit-interest",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 2,
+    "title": "Banking: Recurring Deposit Interest",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Equal monthly instalments, simple interest on a shrinking number of months, and the recurring deposit maturity value in one clean formula.",
+    "readTime": "8 min",
+    "keyTakeaway": "In a recurring deposit (RD) a fixed sum is deposited every month and earns simple interest for different periods. The first instalment stays longest and the last shortest, so the month-counts add to n(n+1)/2, giving interest and maturity in a single computation.",
+    "sections": [
+      {
+        "heading": "How a Recurring Deposit Works",
+        "paragraphs": [
+          "A recurring deposit account receives the same instalment at regular monthly intervals. Unlike a one-time fixed deposit, money is added gradually, so later instalments earn interest for fewer months. The depositor chooses the term, commonly 12, 24 or 36 months, and the bank rate for the account.",
+          "For ICSE numericals interest is simple interest. If Rs. x is deposited monthly for n months at R% per annum, the instalments effectively remain for n, n-1, ... , 1 months respectively. Adding those periods is the key to the RD interest formula."
+        ],
+        "bullets": [
+          "Fixed monthly instalment, fixed term n months",
+          "Simple interest is used in ICSE RD questions",
+          "Instalments earn interest for n down to 1 months",
+          "Maturity value = total deposited + total interest"
+        ],
+        "callout": "Exam trap: do not apply interest for n months to every instalment. The last deposit earns interest for only one month-unit in this model."
+      },
+      {
+        "heading": "Deriving the Interest Formula",
+        "paragraphs": [
+          "The sum of the periods 1 + 2 + ... + n equals n(n+1)/2. Multiplying a monthly instalment by this sum and by the monthly rate R/1200 gives the interest. This is why RD interest depends on n(n+1)/2 rather than simply on n.",
+          "The total amount deposited is just n times the monthly instalment. Adding interest gives maturity value. Examiners may ask for maturity value, interest alone, or the monthly instalment when maturity and term are known, so rearrange the same formula carefully."
+        ],
+        "bullets": [
+          "Sum of periods = n(n+1)/2 month-units",
+          "Monthly rate as a fraction is R/(100 x 12)",
+          "Total deposited = n x monthly instalment",
+          "Check units: months with per-annum rate needs division by 12"
+        ],
+        "table": {
+          "caption": "RD quantities and how each is found",
+          "headers": [
+            "Quantity",
+            "Formula in words",
+            "Watch point"
+          ],
+          "rows": [
+            [
+              "Total deposited",
+              "n x monthly instalment",
+              "No interest included"
+            ],
+            [
+              "Interest",
+              "Instalment x n(n+1)/2 x R/1200",
+              "Periods run from n down to 1"
+            ],
+            [
+              "Maturity value",
+              "Total deposited + interest",
+              "Amount received at the end"
+            ],
+            [
+              "Monthly instalment if maturity known",
+              "Solve from maturity formula",
+              "Maturity contains both principal and interest"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "RD Compared with a Fixed Deposit",
+        "paragraphs": [
+          "In a fixed deposit the whole principal is deposited once and earns interest for the full term. In a recurring deposit the principal itself is built up month by month, so interest is smaller than a fixed deposit of the final total for the same period would earn.",
+          "This comparison is often tested through reasoning rather than arithmetic. An RD suits a salary earner saving a fixed amount monthly, while a lump sum available today suits a fixed deposit. The mathematics, however, only needs the instalment, term and rate."
+        ],
+        "bullets": [
+          "Fixed deposit: one principal, full period of interest",
+          "Recurring deposit: principal accumulates gradually",
+          "Same rate, same term: FD interest exceeds RD interest on the final total",
+          "Premature closure rules are not part of the numerical model"
+        ]
+      },
+      {
+        "heading": "Inverse Questions: Finding the Instalment",
+        "paragraphs": [
+          "If the maturity value M, term n and rate R are known, write M as instalment times a bracket: M = x[n + n(n+1)R/2400]. Dividing M by that bracket recovers the monthly instalment x. The bracket method is cleaner than guessing and checking.",
+          "If interest alone is given, use I = x n(n+1)R/1200 directly and solve for the missing variable. Always finish by substituting back once, because a rate entered as 6 instead of 6/100 is a frequent slip."
+        ],
+        "bullets": [
+          "Maturity = monthly instalment x [n + n(n+1)R/2400]",
+          "Interest-only questions use I = x n(n+1)R/1200",
+          "Convert percent to a fraction before multiplying",
+          "Verify the recovered instalment by recomputing maturity"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Recurring deposit interest",
+        "formula": "$I=x\\cdot\\frac{n(n+1)}{2}\\cdot\\frac{R}{100}\\cdot\\frac{1}{12}$",
+        "variablesAndUnits": "$x$: monthly instalment in rupees; $n$: number of months; $R$: annual rate in percent",
+        "trapOrCondition": "Simple interest model used at ICSE; periods are n, n-1, ..., 1 months."
+      },
+      {
+        "name": "RD maturity value",
+        "formula": "$M=nx+I=nx\\left[1+\\frac{(n+1)R}{2400}\\right]$",
+        "variablesAndUnits": "$M$: maturity value in rupees; $x,n,R$ as above",
+        "trapOrCondition": "M includes both total deposits and interest."
+      },
+      {
+        "name": "Total deposited",
+        "formula": "$A=nx$",
+        "variablesAndUnits": "$A$: sum of instalments in rupees; $n$: months; $x$: rupees per month",
+        "trapOrCondition": "This is principal only, before interest is added."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "One-year recurring deposit",
+        "problem": "Rs. 1,000 is deposited every month for 12 months at 6% per annum simple interest. Find the maturity value.",
+        "solutionSteps": [
+          "Total deposited = 12 x 1000 = Rs. 12,000",
+          "Interest = 1000 x (12x13/2) x 6/1200 = 1000 x 78 x 0.005 = Rs. 390",
+          "Maturity value = 12000 + 390 = Rs. 12,390"
+        ],
+        "finalAnswer": "Interest = Rs. 390; maturity value = Rs. 12,390."
+      },
+      {
+        "title": "Two-year recurring deposit",
+        "problem": "Rs. 2,500 is deposited monthly for 24 months at 5% per annum. Find the interest earned and the maturity value.",
+        "solutionSteps": [
+          "Total deposited = 24 x 2500 = Rs. 60,000",
+          "Period sum = 24x25/2 = 300; interest = 2500 x 300 x 5/1200 = Rs. 3,125",
+          "Maturity value = 60000 + 3125 = Rs. 63,125"
+        ],
+        "finalAnswer": "Interest = Rs. 3,125; maturity value = Rs. 63,125."
+      }
+    ],
+    "rapidRevision": [
+      "RD: fixed instalment x every month for n months",
+      "Periods of instalments: n, n-1, ..., 1 months",
+      "Sum of periods = n(n+1)/2",
+      "Interest I = x n(n+1)R/1200 at R% p.a.",
+      "Total deposited = nx",
+      "Maturity M = nx + I",
+      "Monthly rate needs division by 12 as well as by 100"
+    ],
+    "mnemonics": [
+      "n(n+1)/2 is the RD month-sum: first month longest, last month shortest",
+      "Add Deposits, then Interest: Maturity = nx + I, never nx alone"
+    ],
+    "ncertHighlights": [
+      "Trap: applying full-term interest to every instalment overstates RD interest",
+      "Trap: forgetting the /12 when the rate is per annum",
+      "Trap: maturity value includes principal; interest alone is smaller",
+      "CISCE focus: recurring deposit interest and maturity formula only"
+    ],
+    "faqs": [
+      {
+        "question": "Why is RD interest based on n(n+1)/2?",
+        "answer": "Because instalments remain deposited for n, n-1, down to 1 months. The sum of these periods is n(n+1)/2 month-units, which multiplied by the monthly rate gives the interest."
+      },
+      {
+        "question": "How is an RD different from a fixed deposit?",
+        "answer": "A fixed deposit deposits the full principal once for the whole term, while an RD builds the principal through monthly instalments, so later money earns interest for shorter periods."
+      },
+      {
+        "question": "If maturity value is given, how do I find the monthly instalment?",
+        "answer": "Write maturity as x times the bracket [n + n(n+1)R/2400] and divide the maturity value by that bracket to get x."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-3-shares-and-dividends",
+    "slug": "shares-and-dividends",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 3,
+    "title": "Shares and Dividends",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Face value decides dividend, market value decides investment: income, return and premium or discount on shares explained step by step.",
+    "readTime": "8 min",
+    "keyTakeaway": "Dividend is always calculated on the face value of a share, while buying cost is calculated on its market value. Return (yield) compares the annual dividend income with the amount actually invested at market value.",
+    "sections": [
+      {
+        "heading": "Face Value and Market Value",
+        "paragraphs": [
+          "A share certificate carries a face value, also called nominal or par value, printed on the share. The market value is the price at which the share actually trades in the market on a given day. Market value may be above face value (at a premium), equal to it (at par), or below it (at a discount).",
+          "These two values do different jobs. The number of shares bought for a given sum depends on market value, because that is the price paid. Dividend and bonus calculations are anchored to face value. Mixing the two is the central error this chapter trains students to avoid."
+        ],
+        "bullets": [
+          "Face value: printed value on the share certificate",
+          "Market value: actual trading price paid by an investor",
+          "Above face value = premium; below face value = discount",
+          "Shares bought = investment divided by market value"
+        ],
+        "callout": "Exam trap: dividend percent is applied to face value, never to market value. A 10% dividend on a Rs. 100 share is Rs. 10 even if the market value is Rs. 140."
+      },
+      {
+        "heading": "Dividend Income and Return on Investment",
+        "paragraphs": [
+          "If a company declares a dividend of d% and an investor holds N shares of face value F, the annual income is N x F x d/100. The investor's investment is N times the market value. Return, or yield, is income divided by investment, expressed as a percent.",
+          "Return lets two shares be compared fairly: a share paying a smaller dividend may still give a better return if its market value is much lower. This is why ICSE questions ask for return percent rather than dividend percent alone."
+        ],
+        "bullets": [
+          "Dividend per share = d% of face value",
+          "Annual income = N x dividend per share",
+          "Investment = N x market value",
+          "Return % = (annual income / investment) x 100"
+        ],
+        "table": {
+          "caption": "Which value is used where",
+          "headers": [
+            "Purpose",
+            "Value used",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Dividend per share",
+              "Face value",
+              "Dividend percent refers to nominal value"
+            ],
+            [
+              "Amount paid to buy shares",
+              "Market value",
+              "Investor pays the trading price"
+            ],
+            [
+              "Number of shares for a sum",
+              "Market value",
+              "Sum divided by price per share"
+            ],
+            [
+              "Return (yield) percent",
+              "Income over market investment",
+              "Compares earnings with money actually spent"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Premium, Discount and Brokerage-Free Calculations",
+        "paragraphs": [
+          "A market value of Rs. 120 for a Rs. 100 share means a premium of Rs. 20 per share. A market value of Rs. 85 means a discount of Rs. 15. Premium or discount language may appear in the question, but the calculation simply uses the given market value.",
+          "CISCE numericals at this level exclude brokerage and fractional shares: the investment divides exactly by the market price, or the number of shares is given directly. Do not invent extra charges that the question has not stated."
+        ],
+        "bullets": [
+          "Premium per share = market value - face value, if positive",
+          "Discount per share = face value - market value, if positive",
+          "No brokerage addition unless a question explicitly states it",
+          "Share counts in ICSE questions are whole numbers"
+        ]
+      },
+      {
+        "heading": "Choosing Between Investments",
+        "paragraphs": [
+          "To compare two shares, compute return percent for each from its own dividend and market value. The share with the higher return gives more income per rupee invested, regardless of which has the larger face value or the larger headline dividend.",
+          "Capital gain is a separate idea: if market value rises after purchase, selling later may add a gain. ICSE dividend questions measure income return only, unless a sale price is explicitly given."
+        ],
+        "bullets": [
+          "Compare return %, not dividend % alone",
+          "Face value affects income; market value affects cost",
+          "Capital gain needs a later selling price",
+          "State income and investment separately before dividing"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Annual dividend income",
+        "formula": "$I=N\\times F\\times\\frac{d}{100}$",
+        "variablesAndUnits": "$N$: number of shares; $F$: face value in rupees; $d$: dividend percent",
+        "trapOrCondition": "Dividend uses face value F, not market value."
+      },
+      {
+        "name": "Investment at market value",
+        "formula": "$C=N\\times M$",
+        "variablesAndUnits": "$C$: amount invested in rupees; $M$: market value per share in rupees",
+        "trapOrCondition": "Buying cost uses market value M."
+      },
+      {
+        "name": "Return (yield) percent",
+        "formula": "$\\text{Return}=\\frac{I}{C}\\times100$",
+        "variablesAndUnits": "$I$: annual dividend income in rupees; $C$: investment in rupees",
+        "trapOrCondition": "Return compares income with money actually invested at market value."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Dividend income on 400 shares",
+        "problem": "A person holds 400 shares of face value Rs. 100 and market value Rs. 125. The company declares an 8% dividend. Find the annual income and the investment.",
+        "solutionSteps": [
+          "Dividend per share = 8% of face value 100 = Rs. 8",
+          "Annual income = 400 x 8 = Rs. 3,200",
+          "Investment at market value = 400 x 125 = Rs. 50,000"
+        ],
+        "finalAnswer": "Annual income = Rs. 3,200 on an investment of Rs. 50,000."
+      },
+      {
+        "title": "Return on a share bought below par",
+        "problem": "Shares of face value Rs. 100 are bought at a market value of Rs. 85. Dividend is 12%. Find the return percent.",
+        "solutionSteps": [
+          "Income per share = 12% of face value 100 = Rs. 12",
+          "Investment per share = market value = Rs. 85",
+          "Return = 12/85 x 100 = 14.12% approximately"
+        ],
+        "finalAnswer": "Return is about 14.12% per annum on the money invested."
+      }
+    ],
+    "rapidRevision": [
+      "Face value: value printed on the share",
+      "Market value: price actually paid in the market",
+      "Above face = premium; below face = discount; equal = at par",
+      "Dividend per share = dividend% of face value",
+      "Annual income = N x F x d/100",
+      "Investment = N x market value",
+      "Return % = income/investment x 100"
+    ],
+    "mnemonics": [
+      "Face Feeds Dividend, Market Makes the Money spent: F for income, M for money out",
+      "Premium is market Plus; Discount is market Down from face"
+    ],
+    "ncertHighlights": [
+      "Trap: dividend percent applies to face value, not market value",
+      "Trap: return uses market investment as the denominator",
+      "Trap: face value does not decide how many shares a sum buys",
+      "CISCE exclusion: brokerage and fractional-share numericals are not included"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between face value and market value?",
+        "answer": "Face value is the nominal value printed on the share and used for dividend. Market value is the current trading price actually paid when buying or received when selling."
+      },
+      {
+        "question": "How is return (yield) calculated?",
+        "answer": "Annual dividend income divided by the amount invested at market value, multiplied by 100. It measures income earned per rupee invested."
+      },
+      {
+        "question": "Does a higher dividend percent always mean a better return?",
+        "answer": "No. Return also depends on market value. A lower-priced share with a smaller dividend percent can give a higher return percent."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-4-linear-inequations-in-one-variable",
+    "slug": "linear-inequations-in-one-variable",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 4,
+    "title": "Linear Inequations in One Variable",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Solving inequations, reversing the sign when multiplying by a negative, showing solutions on the number line, and listing integer solutions.",
+    "readTime": "8 min",
+    "keyTakeaway": "A linear inequation is solved like an equation, except that multiplying or dividing by a negative number reverses the inequality sign. Solutions are shown in set notation and on a number line, with open circles for strict inequalities and filled circles for equality allowed.",
+    "sections": [
+      {
+        "heading": "Inequations, Symbols and Solution Sets",
+        "paragraphs": [
+          "An inequation compares two expressions using <, >, <= or >=. Its solution is not one number but a set of values: for example x > 3 means every number greater than 3. When the variable is restricted, the answer is written as a set such as {x : x < 5, x is an integer}.",
+          "On a number line, strict inequalities use an open circle at the boundary because the boundary value itself is excluded, while <= and >= use a filled circle. Replacement-set questions list only those values from the given set that make the statement true."
+        ],
+        "bullets": [
+          "< means less than; > means greater than",
+          "<= and >= include the boundary value",
+          "Open circle = boundary excluded; filled circle = included",
+          "Solution set must state the allowed type: integers, naturals or reals"
+        ],
+        "callout": "Exam trap: dividing by a negative reverses the sign. From -2x > 6 we get x < -3, not x > -3."
+      },
+      {
+        "heading": "Solving Step by Step",
+        "paragraphs": [
+          "Clear fractions by multiplying through by a common denominator, collect variable terms on one side and constants on the other, then divide by the coefficient, watching its sign. Each step must preserve the direction of the inequality unless a negative multiplier is involved.",
+          "Two inequations given together must both hold, so the final solution is their intersection: values common to both number lines. Graphically this is the region shaded by both, and algebraically it is the narrower range that satisfies each condition."
+        ],
+        "bullets": [
+          "Multiply by a positive number: sign unchanged",
+          "Multiply or divide by a negative: sign reversed",
+          "Do not flip the sign when only adding or subtracting",
+          "Simultaneous inequations: take the overlap of solutions"
+        ],
+        "table": {
+          "caption": "Number-line conventions",
+          "headers": [
+            "Inequation",
+            "Boundary included?",
+            "Number line marking"
+          ],
+          "rows": [
+            [
+              "x > 3",
+              "No, 3 excluded",
+              "Open circle at 3, shading right"
+            ],
+            [
+              "x >= 3",
+              "Yes, 3 included",
+              "Filled circle at 3, shading right"
+            ],
+            [
+              "x < -1",
+              "No, -1 excluded",
+              "Open circle at -1, shading left"
+            ],
+            [
+              "2 <= x < 5",
+              "2 included, 5 excluded",
+              "Filled at 2, open at 5, shading between"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Integer and Natural Number Solutions",
+        "paragraphs": [
+          "When x must be an integer, a strict bound such as x > 3.4 begins at 4, while x <= 3.4 ends at 3. Listing first and last values avoids counting mistakes, especially when the solution is bounded on both sides.",
+          "For a bounded integer solution, count = last value - first value + 1. For an unbounded side, say so in words: there is no largest integer satisfying x < 5, and listing a finite set would be wrong."
+        ],
+        "bullets": [
+          "x > 3.4 with integer x starts at 4",
+          "x <= 3.4 with integer x ends at 3",
+          "Count of consecutive integers = last - first + 1",
+          "Unbounded solutions have infinitely many integers"
+        ]
+      },
+      {
+        "heading": "Inequations with Fractions",
+        "paragraphs": [
+          "Fractional inequations are cleared by multiplying every term by the least common multiple of denominators. If that multiplier is positive, the sign survives unchanged. After clearing, the problem becomes an ordinary linear inequation.",
+          "A useful check is to test one value from the claimed solution and one value outside it. The true test value must satisfy the original inequation and the false one must fail, which catches most sign-reversal errors."
+        ],
+        "bullets": [
+          "Multiply every term, not only the fractional ones",
+          "LCM of denominators is positive, so no sign change",
+          "Test one inside value and one outside value",
+          "Keep strict and non-strict signs distinct throughout"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Basic solution form (positive coefficient)",
+        "formula": "$ax+b>c,\\ a>0 \\implies x>\\frac{c-b}{a}$",
+        "variablesAndUnits": "$a,b,c$: real numbers; $x$: variable (dimensionless)",
+        "trapOrCondition": "The direction is preserved only because a is positive."
+      },
+      {
+        "name": "Sign reversal with a negative multiplier",
+        "formula": "$ax>b,\\ a<0 \\implies x<\\frac{b}{a}$",
+        "variablesAndUnits": "$x$: variable; division by negative a reverses the inequality",
+        "trapOrCondition": "Always reverse < to > or vice versa when dividing by a negative."
+      },
+      {
+        "name": "Count of integer solutions",
+        "formula": "$\\text{Count}=\\text{last}-\\text{first}+1$",
+        "variablesAndUnits": "First and last integers satisfying a bounded inequation",
+        "trapOrCondition": "Valid only when solutions are bounded on both sides."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Solving a simple inequation",
+        "problem": "Solve 3x - 5 <= 7 for real x, and list the integer solutions.",
+        "solutionSteps": [
+          "Add 5: 3x <= 12",
+          "Divide by positive 3: x <= 4, sign unchanged",
+          "Integer solutions are ..., 2, 3, 4 with no lower bound"
+        ],
+        "finalAnswer": "x <= 4; integers satisfying it end at 4 and are unbounded below."
+      },
+      {
+        "title": "Fractional inequation",
+        "problem": "Solve (x+2)/3 > (x-1)/2 - 1 for real x.",
+        "solutionSteps": [
+          "Multiply by 6: 2(x+2) > 3(x-1) - 6",
+          "Expand: 2x + 4 > 3x - 9, so 13 > x",
+          "Solution is x < 13; test x = 0: 2/3 > -3/2, which is true"
+        ],
+        "finalAnswer": "The solution set is {x : x < 13}."
+      }
+    ],
+    "rapidRevision": [
+      "< and > exclude the boundary; <= and >= include it",
+      "Open circle: boundary excluded; filled circle: included",
+      "Adding or subtracting never changes the sign direction",
+      "Multiplying or dividing by a negative reverses the sign",
+      "Simultaneous inequations: solution is the overlap",
+      "Integer start after a strict bound steps to the next integer",
+      "Bounded integer count = last - first + 1"
+    ],
+    "mnemonics": [
+      "Negative Number, Flip the Sign: every negative division turns the inequality around",
+      "Filled means Fulfilled at the boundary; Open means Out at the boundary"
+    ],
+    "ncertHighlights": [
+      "Trap: forgetting to reverse the sign after dividing by a negative",
+      "Trap: using a filled circle for a strict inequality",
+      "Trap: listing finitely many integers for an unbounded solution",
+      "CISCE focus: set notation, number-line graphs and integer solutions"
+    ],
+    "faqs": [
+      {
+        "question": "When does the inequality sign reverse?",
+        "answer": "Only when multiplying or dividing both sides by a negative number. Adding, subtracting, or multiplying by a positive number leaves the direction unchanged."
+      },
+      {
+        "question": "How are simultaneous inequations solved?",
+        "answer": "Solve each inequation, draw both on the number line, and take the values common to both. Algebraically this is the intersection of the two solution sets."
+      },
+      {
+        "question": "What is the difference between an open and a filled circle?",
+        "answer": "An open circle at a boundary means that value is not a solution, as in x > 3. A filled circle means the boundary value is included, as in x >= 3."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-5-quadratic-equations-in-one-variable",
+    "slug": "quadratic-equations-in-one-variable",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 5,
+    "title": "Quadratic Equations in One Variable",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Factorisation and the quadratic formula, discriminant deciding the nature of roots, and sum and product of roots for equations in standard form.",
+    "readTime": "10 min",
+    "keyTakeaway": "A quadratic equation has the form ax^2 + bx + c = 0 with a not zero. It may be solved by factorisation or by the quadratic formula, and the discriminant b^2 - 4ac tells whether its roots are real and distinct, real and equal, or non-real.",
+    "sections": [
+      {
+        "heading": "Standard Form and Factorisation",
+        "paragraphs": [
+          "Before solving, every quadratic in disguise must be rearranged to ax^2 + bx + c = 0 with a not zero. Terms may arrive with squares on fractions, products needing expansion, or x^2 terms on both sides. Only in standard form can factorisation or the formula be applied safely.",
+          "Factorisation looks for two numbers whose product is ac and sum is b, then groups terms and reads off roots from the zero-product property: if (x - p)(x - q) = 0 then x = p or x = q. Factorisation is quick when roots are rational, but the formula always works."
+        ],
+        "bullets": [
+          "Standard form: ax^2 + bx + c = 0, a != 0",
+          "Zero-product property gives the roots from factors",
+          "Splitting the middle term uses product ac and sum b",
+          "Always verify by substitution at the end"
+        ],
+        "callout": "Exam trap: cancelling x from both sides of x^2 = 5x loses the root x = 0. Bring everything to one side instead."
+      },
+      {
+        "heading": "The Quadratic Formula",
+        "paragraphs": [
+          "The quadratic formula gives the roots for any quadratic with real coefficients whose discriminant is non-negative: x = [-b +/- sqrt(b^2 - 4ac)]/(2a). The +/- sign produces the two roots, which may coincide when the square-root term is zero.",
+          "Identifying a, b and c correctly, including their signs, is the whole battle. With negative coefficients, brackets around substituted values prevent sign errors, and a final substitution check catches slips."
+        ],
+        "bullets": [
+          "x = [-b +/- sqrt(D)]/(2a), where D = b^2 - 4ac",
+          "Bracket negative values when substituting",
+          "Denominator is 2a for both roots",
+          "Use the formula when factorisation is not obvious"
+        ],
+        "table": {
+          "caption": "Nature of roots from the discriminant",
+          "headers": [
+            "Discriminant D = b^2 - 4ac",
+            "Nature of roots",
+            "Number of real roots"
+          ],
+          "rows": [
+            [
+              "D > 0",
+              "Real and distinct (unequal)",
+              "Two different real roots"
+            ],
+            [
+              "D = 0",
+              "Real and equal",
+              "One repeated real root"
+            ],
+            [
+              "D < 0",
+              "No real roots (imaginary)",
+              "No real solution"
+            ],
+            [
+              "Perfect square D > 0",
+              "Real, distinct and rational",
+              "Splittable by factorisation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Sum and Product of Roots",
+        "paragraphs": [
+          "For ax^2 + bx + c = 0, the sum of roots is -b/a and the product is c/a. These relations let questions ask for sum or product without solving, or find a value of the parameter when roots satisfy a condition such as being equal or opposite.",
+          "Equal roots occur exactly when D = 0, which often determines an unknown coefficient. Opposite roots have sum zero, so b = 0. Reciprocal roots have product 1, so a = c. Each condition becomes one short equation."
+        ],
+        "bullets": [
+          "Sum of roots = -b/a",
+          "Product of roots = c/a",
+          "Equal roots: D = 0",
+          "Opposite roots: b = 0; reciprocal roots: a = c"
+        ]
+      },
+      {
+        "heading": "Forming Equations and Checking Roots",
+        "paragraphs": [
+          "An equation with roots p and q is (x - p)(x - q) = 0, expandable to x^2 - (p+q)x + pq = 0. Word problems usually produce one acceptable root and one rejected root, such as a negative length, and the rejection must be stated rather than silently dropped.",
+          "Substitution is the cheapest insurance in this chapter. Each claimed root is tested in the original equation, and in word problems also against lengths, ages or counts being positive and sensible."
+        ],
+        "bullets": [
+          "Roots p, q give x^2 - (p+q)x + pq = 0",
+          "Reject roots that violate the context, with a reason",
+          "Check both roots in the original equation",
+          "Keep exact surd forms unless a decimal is requested"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Quadratic formula",
+        "formula": "$x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$",
+        "variablesAndUnits": "$a,b,c$: coefficients with $a\\ne0$; $x$: roots (dimensionless)",
+        "trapOrCondition": "Real roots require $b^2-4ac \\ge 0$."
+      },
+      {
+        "name": "Discriminant",
+        "formula": "$D=b^2-4ac$",
+        "variablesAndUnits": "$D$: discriminant; $a,b,c$ coefficients of $ax^2+bx+c=0$",
+        "trapOrCondition": "Sign of D decides nature: positive distinct, zero equal, negative no real roots."
+      },
+      {
+        "name": "Sum and product of roots",
+        "formula": "$\\alpha+\\beta=-\\frac{b}{a},\\quad \\alpha\\beta=\\frac{c}{a}$",
+        "variablesAndUnits": "$\\alpha,\\beta$: the two roots; $a,b,c$ coefficients",
+        "trapOrCondition": "Equation must be in standard form first."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Factorisation method",
+        "problem": "Solve x^2 - 5x + 6 = 0.",
+        "solutionSteps": [
+          "Find two numbers with product 6 and sum -5: -2 and -3",
+          "Factorise: (x-2)(x-3) = 0",
+          "Roots are x = 2 and x = 3; both check in the original equation"
+        ],
+        "finalAnswer": "x = 2 or x = 3."
+      },
+      {
+        "title": "Quadratic formula with signs",
+        "problem": "Solve 2x^2 - 4x - 6 = 0 using the formula.",
+        "solutionSteps": [
+          "Here a = 2, b = -4, c = -6, so D = 16 - 4(2)(-6) = 64",
+          "x = [4 +/- 8]/4, giving x = 12/4 = 3 or x = -4/4 = -1",
+          "D > 0 confirms two distinct real roots, 3 and -1"
+        ],
+        "finalAnswer": "x = 3 or x = -1."
+      }
+    ],
+    "rapidRevision": [
+      "Standard form: ax^2 + bx + c = 0 with a != 0",
+      "Factorise when roots are rational; formula always works",
+      "x = [-b +/- sqrt(b^2 - 4ac)]/(2a)",
+      "D > 0: distinct real; D = 0: equal real; D < 0: no real roots",
+      "Sum of roots = -b/a; product = c/a",
+      "Equal roots condition is D = 0",
+      "Reject context-negative roots explicitly in word problems"
+    ],
+    "mnemonics": [
+      "Discrim-inate decides: D Positive = Pair, D Zero = Same, D Negative = None real",
+      "Bracket the Negative: [-b +/- sqrt(D)]/(2a) with signs protected"
+    ],
+    "ncertHighlights": [
+      "Trap: cancelling a common x loses the zero root",
+      "Trap: sign errors in -b and in -4ac when b or c is negative",
+      "Trap: D < 0 means no real roots, not no roots at all in algebra",
+      "CISCE focus: factorisation, formula, discriminant and sum-product relations"
+    ],
+    "faqs": [
+      {
+        "question": "When should I use the formula instead of factorisation?",
+        "answer": "Use factorisation when the roots are easily spotted as rational numbers. Use the quadratic formula whenever factorisation is slow or the roots involve surds; it works for every quadratic with real roots."
+      },
+      {
+        "question": "What does the discriminant tell us?",
+        "answer": "D = b^2 - 4ac decides the nature of roots: D > 0 gives two distinct real roots, D = 0 gives equal real roots, and D < 0 gives no real roots."
+      },
+      {
+        "question": "How do I find a parameter when roots are equal?",
+        "answer": "Set D = 0 and solve for the parameter. Equal roots occur exactly when the discriminant vanishes."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-6-rational-fractional-equations",
+    "slug": "rational-fractional-equations",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 6,
+    "title": "Rational (Fractional) Equations",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Clearing denominators with the LCM, solving the resulting quadratic, and rejecting extraneous roots that make a denominator zero.",
+    "readTime": "9 min",
+    "keyTakeaway": "A rational equation is solved by multiplying through by the least common multiple of all denominators, turning it into a polynomial equation. Any root that makes an original denominator zero is extraneous and must be rejected, however neatly it solves the cleared equation.",
+    "sections": [
+      {
+        "heading": "Restrictions Before Solving",
+        "paragraphs": [
+          "Every denominator in a rational equation imposes a restriction: the variable cannot take any value that makes a denominator zero. These excluded values are noted before any algebra begins, because a root equal to an excluded value can never be accepted.",
+          "Fractions are undefined at such values, so the original equation simply has no meaning there. This is why rational equations can have roots of the cleared quadratic that are not solutions of the stated problem."
+        ],
+        "bullets": [
+          "List excluded values from every denominator first",
+          "A denominator must never be zero",
+          "Excluded values are forbidden even if algebra produces them",
+          "Restrictions stay attached to the answer"
+        ],
+        "callout": "Exam trap: a root that makes any original denominator zero is extraneous and must be rejected, even if it satisfies the cleared equation."
+      },
+      {
+        "heading": "Clearing Denominators with the LCM",
+        "paragraphs": [
+          "Multiply every term on both sides by the LCM of the denominators. Each fraction then becomes a polynomial, and the equation reduces to a linear or quadratic equation solvable by earlier methods. Multiplying only the fractional terms is a classic incomplete step.",
+          "After clearing, expand carefully and bring all terms to one side in standard form. The resulting quadratic may factorise, or the formula may be needed, exactly as in the quadratic equations chapter."
+        ],
+        "bullets": [
+          "Multiply every term by the LCM, both sides",
+          "Restrictions recorded before multiplying",
+          "Reduce to standard polynomial form",
+          "Solve by factorisation or quadratic formula"
+        ],
+        "table": {
+          "caption": "From rational equation to solution",
+          "headers": [
+            "Step",
+            "Action",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "1. Restrict",
+              "Set each denominator != 0",
+              "Fractions undefined at excluded values"
+            ],
+            [
+              "2. Clear",
+              "Multiply all terms by LCM",
+              "Removes fractions legally"
+            ],
+            [
+              "3. Solve",
+              "Polynomial equation methods",
+              "Linear or quadratic techniques apply"
+            ],
+            [
+              "4. Reject",
+              "Discard roots equal to excluded values",
+              "They do not satisfy the original equation"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Reciprocal and Symmetric Forms",
+        "paragraphs": [
+          "Some rational equations pair terms such as 1/x and 1/(x+1), or (x+a)/(x-a) with its reciprocal. Setting t equal to one recurring fraction can collapse the equation into a simpler one in t, after which each t value is converted back to x.",
+          "When (x+1)/(x-1) is paired with (x-1)/(x+1), their difference simplifies to 4x/(x^2-1), turning a complicated-looking equation into a manageable quadratic. Recognising the pair saves lengthy expansion."
+        ],
+        "bullets": [
+          "Substitute t for a repeated fraction",
+          "Convert each t root back to x values",
+          "Still enforce the original restrictions",
+          "Reciprocal pairs often simplify dramatically"
+        ]
+      },
+      {
+        "heading": "Checking and Rejecting Extraneous Roots",
+        "paragraphs": [
+          "Every candidate root is checked two ways: it must not equal any excluded value, and most importantly it should satisfy the original equation. A root produced by clearing denominators can fail the first test while passing the algebra, which is exactly how extraneous roots arise.",
+          "Presenting the rejection explicitly earns the mark that the question is testing. Write 'x = 2 is rejected because a denominator becomes zero' rather than silently omitting the root."
+        ],
+        "bullets": [
+          "Compare each root with the excluded list",
+          "Substitute surviving roots into the original equation",
+          "State rejected roots and the reason",
+          "A question may deliberately engineer one extraneous root"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Clearing denominators",
+        "formula": "$\\sum \\frac{P_i}{D_i}=Q \\implies \\text{multiply all terms by } \\operatorname{lcm}(D_i)$",
+        "variablesAndUnits": "$P_i,D_i$: numerators and denominators; $x$ subject to $D_i\\ne0$ for all i",
+        "trapOrCondition": "Restrictions $D_i\\ne0$ must be recorded before multiplying."
+      },
+      {
+        "name": "Difference of reciprocal pair",
+        "formula": "$\\frac{x+1}{x-1}-\\frac{x-1}{x+1}=\\frac{4x}{x^2-1}$",
+        "variablesAndUnits": "$x$: variable with $x\\ne\\pm1$ (dimensionless)",
+        "trapOrCondition": "Valid only for $x\\ne1$ and $x\\ne-1$."
+      },
+      {
+        "name": "Equation from roots after clearing",
+        "formula": "$(x-p)(x-q)=0$",
+        "variablesAndUnits": "$p,q$: candidate roots from the cleared equation; both must pass the restriction check",
+        "trapOrCondition": "A candidate equal to an excluded value is extraneous."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Clearing denominators to a quadratic",
+        "problem": "Solve 5/(x-2) = 3/(x+2) + 2, stating restrictions.",
+        "solutionSteps": [
+          "Restrictions: x != 2 and x != -2. Multiply by (x-2)(x+2): 5(x+2) = 3(x-2) + 2(x^2-4)",
+          "Simplify: 5x + 10 = 3x - 6 + 2x^2 - 8, so 2x^2 - 2x - 24 = 0",
+          "Divide by 2 and factorise: x^2 - x - 12 = (x-4)(x+3) = 0; neither root is excluded"
+        ],
+        "finalAnswer": "x = 4 or x = -3, both valid."
+      },
+      {
+        "title": "Reciprocal pair simplification",
+        "problem": "Solve (x+1)/(x-1) - (x-1)/(x+1) = 5/6.",
+        "solutionSteps": [
+          "Restrictions x != 1, x != -1. The left side simplifies to 4x/(x^2-1)",
+          "So 4x/(x^2-1) = 5/6, giving 24x = 5x^2 - 5, i.e. 5x^2 - 24x - 5 = 0",
+          "Factorise: (5x+1)(x-5) = 0, so x = 5 or x = -1/5; neither is excluded"
+        ],
+        "finalAnswer": "x = 5 or x = -1/5."
+      }
+    ],
+    "rapidRevision": [
+      "Record denominator restrictions before solving",
+      "Multiply every term by the LCM of denominators",
+      "Cleared equation is linear or quadratic",
+      "Solve by factorisation or quadratic formula",
+      "Reject any root equal to an excluded value",
+      "Reciprocal pairs may simplify with a substitution",
+      "Check surviving roots in the original equation"
+    ],
+    "mnemonics": [
+      "Restrict, Clear, Solve, Reject: R-C-S-R for every rational equation",
+      "Zero Denominator, Zero Marks for that root: reject it and say why"
+    ],
+    "ncertHighlights": [
+      "Trap: forgetting restrictions and accepting an extraneous root",
+      "Trap: multiplying only the fractional terms by the LCM",
+      "Trap: cancelling factors that could be zero without noting restrictions",
+      "CISCE focus: fractional equations reducible to quadratics, with root rejection"
+    ],
+    "faqs": [
+      {
+        "question": "What is an extraneous root?",
+        "answer": "It is a value obtained from the cleared equation that does not satisfy the original equation, usually because it makes a denominator zero. It must be rejected."
+      },
+      {
+        "question": "Why multiply by the LCM of all denominators?",
+        "answer": "The LCM clears every fraction at once, converting the rational equation into a polynomial equation that standard linear or quadratic methods can solve."
+      },
+      {
+        "question": "How do reciprocal forms help?",
+        "answer": "If the same fraction or its reciprocal repeats, a single substitution t reduces the equation to a simpler form, after which t values are converted back to the variable."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-7-ratio-proportion-and-continued-proportion",
+    "slug": "ratio-proportion-and-continued-proportion",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 7,
+    "title": "Ratio, Proportion and Continued Proportion",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "The proportion family: mean and third proportionals, continued proportion, and componendo-dividendo for turning fractions into ratios.",
+    "readTime": "9 min",
+    "keyTakeaway": "Four quantities in proportion satisfy a:b :: c:d exactly when ad = bc. Continued proportion a:b :: b:c makes b the mean proportional with b^2 = ac, and the componendo-dividendo family converts an equality of fractions into a direct ratio.",
+    "sections": [
+      {
+        "heading": "Ratio and the Meaning of Proportion",
+        "paragraphs": [
+          "The ratio a:b compares two quantities of the same kind and equals the fraction a/b. Quantities in proportion, written a:b :: c:d, state that the first ratio equals the second. Cross-multiplying gives ad = bc, the product of extremes equals the product of means, which is the working test.",
+          "In a:b :: c:d, a and d are extremes and b and c are means. Any three quantities determine a fourth proportional: given a, b and c, the fourth x satisfies x = bc/a. Ratios should be simplified before use, and units must match on both sides."
+        ],
+        "bullets": [
+          "a:b = a/b; proportion a:b :: c:d means a/b = c/d",
+          "Extremes product = means product: ad = bc",
+          "Fourth proportional x = bc/a for a:b :: c:x",
+          "Simplify ratios and match units before proportion work"
+        ],
+        "callout": "Exam trap: in continued proportion the middle term is repeated. Writing a:b :: b:c into ad = bc carelessly loses the squared middle term."
+      },
+      {
+        "heading": "Continued Proportion and Mean Proportional",
+        "paragraphs": [
+          "Three quantities a, b, c are in continued proportion when a:b :: b:c. The middle quantity b is called the mean proportional between a and c, and satisfies b^2 = ac, so b = sqrt(ac) for positive quantities. This is the geometric mean of the two extremes.",
+          "Given two quantities a and c, their mean proportional is sqrt(ac). Given a and b, the third proportional c is the quantity completing a:b :: b:c, namely c = b^2/a. Both are favourite one-line ICSE questions."
+        ],
+        "bullets": [
+          "Continued proportion: a:b :: b:c",
+          "Mean proportional b satisfies b^2 = ac",
+          "Third proportional after a, b is b^2/a",
+          "Positive quantities give a positive mean proportional"
+        ],
+        "table": {
+          "caption": "Named proportionals at a glance",
+          "headers": [
+            "Name",
+            "Proportion",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Mean proportional between a and c",
+              "a:b :: b:c",
+              "b = sqrt(ac)"
+            ],
+            [
+              "Third proportional to a and b",
+              "a:b :: b:c",
+              "c = b^2/a"
+            ],
+            [
+              "Fourth proportional to a, b, c",
+              "a:b :: c:d",
+              "d = bc/a"
+            ],
+            [
+              "Continued proportion check",
+              "b^2 = ac",
+              "Middle squared equals end product"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Componendo and Dividendo Family",
+        "paragraphs": [
+          "If a/b = c/d, then adding 1 to both sides gives componendo: (a+b)/b = (c+d)/d, equivalently (a+b)/a = (c+d)/c. Subtracting 1 gives dividendo: (a-b)/b = (c-d)/d. Combining them, componendo-dividendo gives (a+b)/(a-b) = (c+d)/(c-d).",
+          "Invertendo swaps numerator and denominator: b/a = d/c. Alternendo swaps the means: a/c = b/d. Together these let an examiner hide a simple ratio x:y inside a fraction such as (x+y)/(x-y) = 5/2, which must be unpacked with componendo-dividendo."
+        ],
+        "bullets": [
+          "Componendo: a/b = c/d implies (a+b)/(a-b) = (c+d)/(c-d)",
+          "Dividendo is subtraction of 1 from each ratio",
+          "Invertendo: reciprocal of each ratio",
+          "Alternendo: swap the two means"
+        ]
+      },
+      {
+        "heading": "Proportion in Word Problems",
+        "paragraphs": [
+          "Map scales, recipes, mixtures and sharing money in a ratio all reduce to proportion. Sharing Rs. 900 in the ratio 2:3:4 means dividing by the part-sum 9, giving Rs. 200, Rs. 300 and Rs. 400. The part-sum method is safer than setting up equations for each share.",
+          "For repeated ratios, make the denominators common before combining: if a:b = 2:3 and b:c = 4:5, rewrite b as 12 in both to get a:b:c = 8:12:15. Skipping this alignment silently changes b between ratios."
+        ],
+        "bullets": [
+          "Share by parts: amount x part/part-sum",
+          "Combine three-term ratios via a common middle value",
+          "Map scale is a proportion of lengths in the same unit",
+          "Check shares add back to the total amount"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Proportion product rule",
+        "formula": "$a:b::c:d \\implies ad=bc$",
+        "variablesAndUnits": "$a,b,c,d$: terms of proportion (same-kind quantities)",
+        "trapOrCondition": "Extremes a,d pair against means b,c; no term may be zero in ratio form."
+      },
+      {
+        "name": "Mean proportional",
+        "formula": "$b^2=ac, \\quad b=\\sqrt{ac}$",
+        "variablesAndUnits": "$a,b,c$: quantities in continued proportion a:b::b:c",
+        "trapOrCondition": "For positive a and c, take the positive square root."
+      },
+      {
+        "name": "Componendo-dividendo",
+        "formula": "$\\frac{a}{b}=\\frac{c}{d}\\implies\\frac{a+b}{a-b}=\\frac{c+d}{c-d}$",
+        "variablesAndUnits": "$a,b,c,d$: nonzero terms with $a\\ne b$ and $c\\ne d$",
+        "trapOrCondition": "Denominators a-b and c-d must be nonzero."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Mean proportional",
+        "problem": "Find the mean proportional between 8 and 18.",
+        "solutionSteps": [
+          "Let the mean proportional be b, so 8:b :: b:18 and b^2 = 8 x 18 = 144",
+          "Take the positive root: b = 12",
+          "Check: 8:12 :: 12:18, and both ratios simplify to 2:3"
+        ],
+        "finalAnswer": "Mean proportional = 12."
+      },
+      {
+        "title": "Unpacking with componendo-dividendo",
+        "problem": "If (x+y)/(x-y) = 5/2, find x:y.",
+        "solutionSteps": [
+          "Apply componendo-dividendo to (x+y)/(x-y) = 5/2: x/y = (5+2)/(5-2)",
+          "So x/y = (5+2)/(5-2) = 7/3",
+          "Hence x:y = 7:3"
+        ],
+        "finalAnswer": "x:y = 7:3."
+      }
+    ],
+    "rapidRevision": [
+      "a:b :: c:d iff ad = bc",
+      "Continued proportion: a:b :: b:c with b^2 = ac",
+      "Mean proportional between a and c is sqrt(ac)",
+      "Third proportional to a and b is b^2/a",
+      "Fourth proportional to a, b, c is bc/a",
+      "Componendo-dividendo: (a+b)/(a-b) = (c+d)/(c-d)",
+      "Sharing by ratio: divide by the part-sum"
+    ],
+    "mnemonics": [
+      "Extremes Equal Means product: a-d against b-c in ad = bc",
+      "Middle Squared Equals Ends: b^2 = ac for continued proportion"
+    ],
+    "ncertHighlights": [
+      "Trap: continued proportion repeats the middle term; do not treat the four terms as distinct",
+      "Trap: componendo-dividendo needs both denominators a-b and c-d nonzero",
+      "Trap: combining ratios needs a common value for the shared quantity",
+      "CISCE focus: mean/third/fourth proportionals and the property family"
+    ],
+    "faqs": [
+      {
+        "question": "What is a mean proportional?",
+        "answer": "The middle term b in continued proportion a:b :: b:c. It satisfies b^2 = ac, so b is the square root of the product of the extremes."
+      },
+      {
+        "question": "What does componendo-dividendo do?",
+        "answer": "From a/b = c/d it produces (a+b)/(a-b) = (c+d)/(c-d), allowing a ratio such as x:y to be recovered from a fraction involving sums and differences."
+      },
+      {
+        "question": "How are three-term ratios combined?",
+        "answer": "Rewrite the shared quantity with a common value in both ratios, for example making b equal in a:b and b:c, then read off a:b:c directly."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-8-matrices-2-x-2",
+    "slug": "matrices-2-x-2",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 8,
+    "title": "Matrices (2 x 2)",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Order of a matrix, addition and subtraction element by element, multiplication row by column, and the identity and null matrices.",
+    "readTime": "9 min",
+    "keyTakeaway": "A 2x2 matrix is an array with two rows and two columns. Matrices of the same order can be added elementwise, but multiplication follows rows-times-columns and needs the column count of the first to match the row count of the second; unlike numbers, AB need not equal BA.",
+    "sections": [
+      {
+        "heading": "Order, Elements and Special Matrices",
+        "paragraphs": [
+          "The order m x n states the number of rows first and columns second. The entry in row i and column j is written a_ij. A matrix with all entries zero is the null or zero matrix, and the identity matrix I has ones on the leading diagonal and zeros elsewhere.",
+          "Two matrices are equal only when they have the same order and every corresponding entry is equal. Equality questions therefore become small simultaneous equations between entries, a standard ICSE use of matrices."
+        ],
+        "bullets": [
+          "Order m x n = rows x columns, in that order",
+          "a_ij is the entry in row i, column j",
+          "Null matrix: every entry zero",
+          "Identity I_2 = [[1,0],[0,1]] for 2x2 work"
+        ],
+        "callout": "Exam trap: matrix multiplication is not commutative. AB and BA can both exist yet be different matrices."
+      },
+      {
+        "heading": "Addition, Subtraction and Scalar Multiplication",
+        "paragraphs": [
+          "Addition and subtraction require identical orders and proceed entry by entry. Scalar multiplication multiplies every entry by the number. These operations mirror ordinary algebra, including associativity and distributivity, which makes matrix equations solvable by operating on whole matrices.",
+          "A common question type sets 2A + B or A - 2B equal to a given matrix and asks for entries. Apply the scalar first, then combine elementwise, and equate corresponding entries if unknowns are present."
+        ],
+        "bullets": [
+          "Same order required for A + B and A - B",
+          "Scalar kA multiplies every entry by k",
+          "Entry comparisons give equations for unknowns",
+          "Matrix addition is commutative, unlike multiplication"
+        ],
+        "table": {
+          "caption": "Matrix operations and their conditions",
+          "headers": [
+            "Operation",
+            "Condition",
+            "Method"
+          ],
+          "rows": [
+            [
+              "A + B, A - B",
+              "Same order m x n",
+              "Add or subtract corresponding entries"
+            ],
+            [
+              "kA",
+              "Any order",
+              "Multiply each entry by k"
+            ],
+            [
+              "AB (2x2 by 2x2)",
+              "Columns of A = rows of B",
+              "Row of A times column of B, summed"
+            ],
+            [
+              "AI and IA",
+              "A square",
+              "Both equal A itself"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Multiplication: Rows Times Columns",
+        "paragraphs": [
+          "For C = AB, entry c_ij is the sum over k of a_ik b_kj: multiply the i-th row of A by the j-th column of B term by term and add. For 2x2 matrices each entry is a product of two pairs, summed. Writing rows and columns alongside prevents pairing errors.",
+          "The product of an m x n matrix by an n x p matrix has order m x p. Inside columns and rows must match, but outside dimensions become the answer order. A 2x3 by 3x2 product is therefore 2x2, while 3x2 by 2x3 is 3x3."
+        ],
+        "bullets": [
+          "c_ij = sum of a_ik x b_kj over the shared index",
+          "Inside dimensions must match: (m x n)(n x p) = m x p",
+          "AB is not generally BA",
+          "Brackets and scalar factors can be handled before multiplying"
+        ]
+      },
+      {
+        "heading": "Identity, Null Matrix and Matrix Equations",
+        "paragraphs": [
+          "The identity matrix behaves like the number 1: AI = IA = A for every square A of matching order. The null matrix behaves like 0 for addition, A + 0 = A, but A times the null matrix gives the null matrix, not A.",
+          "Simple matrix equations such as 2A = B or AB = I are solved entry by entry or by recognising special matrices. At ICSE level the emphasis is on flawless 2x2 arithmetic rather than determinants or inverses."
+        ],
+        "bullets": [
+          "AI = IA = A: identity leaves a matrix unchanged",
+          "A + 0 = A, but A x 0 = 0",
+          "Solve entrywise when unknowns appear",
+          "2x2 scope: no determinant machinery is needed for these operations"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Matrix product entry",
+        "formula": "$c_{ij}=\\sum_k a_{ik}b_{kj}$",
+        "variablesAndUnits": "$a_{ik}$: entries of A; $b_{kj}$: entries of B; $c_{ij}$: entry of AB",
+        "trapOrCondition": "Row i of A is paired with column j of B; inside dimensions must match."
+      },
+      {
+        "name": "Identity property",
+        "formula": "$AI=IA=A$",
+        "variablesAndUnits": "$A$: square matrix; $I$: identity matrix of the same order",
+        "trapOrCondition": "A must be square and I of matching order."
+      },
+      {
+        "name": "Scalar multiplication",
+        "formula": "$(kA)_{ij}=k\\,a_{ij}$",
+        "variablesAndUnits": "$k$: scalar; $a_{ij}$: entries of A",
+        "trapOrCondition": "Apply the scalar to every entry before adding matrices."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Multiplying two 2x2 matrices",
+        "problem": "For A = [[2,3],[1,4]] and B = [[5,0],[2,1]], find AB.",
+        "solutionSteps": [
+          "Top-left: 2x5 + 3x2 = 16; top-right: 2x0 + 3x1 = 3",
+          "Bottom-left: 1x5 + 4x2 = 13; bottom-right: 1x0 + 4x1 = 4",
+          "AB = [[16,3],[13,4]], a 2x2 matrix"
+        ],
+        "finalAnswer": "AB = [[16,3],[13,4]]."
+      },
+      {
+        "title": "Scalar multiple plus a matrix",
+        "problem": "For A = [[3,1],[0,2]] and B = [[1,5],[2,0]], find 2A + B.",
+        "solutionSteps": [
+          "2A = [[6,2],[0,4]]",
+          "Add B entrywise: [[6+1, 2+5],[0+2, 4+0]] = [[7,7],[2,4]]",
+          "Orders match (both 2x2), so addition is valid"
+        ],
+        "finalAnswer": "2A + B = [[7,7],[2,4]]."
+      }
+    ],
+    "rapidRevision": [
+      "Order m x n = rows x columns",
+      "Addition needs equal orders, entry by entry",
+      "Scalar multiplication hits every entry",
+      "AB: row of A times column of B, summed",
+      "Inside dimensions must match for multiplication",
+      "AB != BA in general",
+      "AI = IA = A for the identity matrix"
+    ],
+    "mnemonics": [
+      "Rows Kiss Columns: row of the first meets column of the second, term by term",
+      "Add Alike, Multiply Matching: same order to add, matching inside sizes to multiply"
+    ],
+    "ncertHighlights": [
+      "Trap: multiplying corresponding entries instead of rows by columns",
+      "Trap: assuming AB = BA",
+      "Trap: adding matrices of different orders",
+      "CISCE focus: 2x2 order, addition, subtraction, scalar multiples, multiplication, null and identity matrices"
+    ],
+    "faqs": [
+      {
+        "question": "When can two matrices be multiplied?",
+        "answer": "When the number of columns in the first equals the number of rows in the second. The product then has order rows of first by columns of second."
+      },
+      {
+        "question": "Is AB always equal to BA?",
+        "answer": "No. Matrix multiplication is not commutative. For example with A = [[2,3],[1,4]] and B = [[5,0],[2,1]], AB = [[16,3],[13,4]] while BA = [[10,15],[6,10]]."
+      },
+      {
+        "question": "What are the null and identity matrices?",
+        "answer": "The null matrix has every entry zero and acts like 0 in addition. The identity matrix has ones on the diagonal and zeros elsewhere, and AI = IA = A."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-9-arithmetic-and-geometric-progressions",
+    "slug": "arithmetic-and-geometric-progressions",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 9,
+    "title": "Arithmetic and Geometric Progressions",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "General terms and sums to n terms for AP and GP, choosing between the two sum formulas, and inserting terms between given numbers.",
+    "readTime": "10 min",
+    "keyTakeaway": "An arithmetic progression adds a constant difference d each step, while a geometric progression multiplies by a constant ratio r. Their nth terms and sums to n terms follow from a and d or r alone, and most questions are solved by identifying those parameters first.",
+    "sections": [
+      {
+        "heading": "Arithmetic Progressions: Difference and General Term",
+        "paragraphs": [
+          "In an arithmetic progression (AP) each term is obtained by adding the common difference d to the previous term. The nth term is a_n = a + (n-1)d, where a is the first term. Knowing any two terms usually determines a and d through one small equation.",
+          "The sum of the first n terms pairs the first and last terms: S_n = n/2 x (first + last) = n/2[2a + (n-1)d]. If the last term l is known, S_n = n/2(a + l) is shorter. Choosing between the two forms depends on which data the question gives."
+        ],
+        "bullets": [
+          "AP: add d at every step",
+          "a_n = a + (n-1)d",
+          "S_n = n/2[2a + (n-1)d] = n/2(a + l)",
+          "Two known terms determine a and d"
+        ],
+        "callout": "Exam trap: the nth term uses (n-1) steps from the first term, not n steps. Off-by-one errors are the AP classic."
+      },
+      {
+        "heading": "Geometric Progressions: Ratio and General Term",
+        "paragraphs": [
+          "In a geometric progression (GP) each term is obtained by multiplying by the common ratio r. The nth term is a_n = a r^(n-1). Because multiplication compounds, GP terms grow or decay far faster than AP terms with the same starting values.",
+          "The sum to n terms is S_n = a(r^n - 1)/(r - 1) when r > 1, equivalently a(1 - r^n)/(1 - r) when r < 1. Both arrangements equal the same sum; pick the one with positive terms to avoid sign slips. For r = 1 every term equals a and S_n = na."
+        ],
+        "bullets": [
+          "GP: multiply by r at every step",
+          "a_n = a r^(n-1)",
+          "S_n = a(r^n - 1)/(r - 1) for r != 1",
+          "r = 1 is a special case: S_n = na"
+        ],
+        "table": {
+          "caption": "AP and GP side by side",
+          "headers": [
+            "Feature",
+            "Arithmetic progression",
+            "Geometric progression"
+          ],
+          "rows": [
+            [
+              "Step rule",
+              "Add d",
+              "Multiply by r"
+            ],
+            [
+              "nth term",
+              "a + (n-1)d",
+              "a r^(n-1)"
+            ],
+            [
+              "Sum to n terms",
+              "n/2[2a + (n-1)d]",
+              "a(r^n - 1)/(r - 1), r != 1"
+            ],
+            [
+              "Terms inserted",
+              "Arithmetic means",
+              "Geometric means"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Inserting Means Between Two Numbers",
+        "paragraphs": [
+          "Inserting m arithmetic means between A and B creates an AP whose first term is A and last term is B, with m + 2 terms in all. The common difference is (B - A)/(m + 1), because B is reached after m + 1 steps. The inserted values are then the interior terms.",
+          "Geometric means work identically with ratio instead of difference: the ratio is the (m+1)-th root of B/A, and each inserted term multiplies by that ratio. Counting the steps, m + 1 intervals, is the crux in both cases."
+        ],
+        "bullets": [
+          "m means between A and B give m + 2 terms",
+          "AP difference = (B - A)/(m + 1)",
+          "GP ratio = (B/A)^(1/(m+1))",
+          "Intervals = m + 1, not m"
+        ]
+      },
+      {
+        "heading": "Mixed Problems and Parameter Hunting",
+        "paragraphs": [
+          "Mixed AP-GP questions give a sum and a term condition and ask for a or d (or r). Write each condition as an equation in the parameters, then solve the small system. Resist computing terms one by one when two conditions determine everything.",
+          "A three-term AP can be written a - d, a, a + d, and a three-term GP as a/r, a, ar, which makes sum and product conditions collapse quickly. These centred forms are the professional shortcut for such questions."
+        ],
+        "bullets": [
+          "Translate each condition into a parameter equation",
+          "Three-term AP: a-d, a, a+d",
+          "Three-term GP: a/r, a, ar",
+          "Check the ratio or difference against every term given"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "AP nth term and sum",
+        "formula": "$a_n=a+(n-1)d, \\quad S_n=\\frac{n}{2}[2a+(n-1)d]$",
+        "variablesAndUnits": "$a$: first term; $d$: common difference; $n$: term number",
+        "trapOrCondition": "Steps from the first term are n-1, not n."
+      },
+      {
+        "name": "GP nth term",
+        "formula": "$a_n=ar^{n-1}$",
+        "variablesAndUnits": "$a$: first term; $r$: common ratio; $n$: term number",
+        "trapOrCondition": "Exponent is n-1; the first term corresponds to r^0 = 1."
+      },
+      {
+        "name": "GP sum to n terms",
+        "formula": "$S_n=\\frac{a(r^n-1)}{r-1}$",
+        "variablesAndUnits": "$a$: first term; $r$: common ratio, $r\\ne1$; $S_n$: sum in the same units as terms",
+        "trapOrCondition": "Invalid for r = 1, where $S_n = na$ instead."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "AP term and sum",
+        "problem": "Find the 20th term and the sum of the first 20 terms of the AP 7, 10, 13, ...",
+        "solutionSteps": [
+          "Here a = 7 and d = 3, so a_20 = 7 + 19x3 = 64",
+          "S_20 = (20/2)[2x7 + 19x3] = 10 x 71 = 710",
+          "Check with first-plus-last: 10 x (7+64) = 710, consistent"
+        ],
+        "finalAnswer": "20th term = 64; sum of first 20 terms = 710."
+      },
+      {
+        "title": "GP sum",
+        "problem": "Find the sum of the first 8 terms of the GP 3, 6, 12, ...",
+        "solutionSteps": [
+          "Here a = 3 and r = 2, so S_8 = 3(2^8 - 1)/(2 - 1) = 3 x 255",
+          "S_8 = 765",
+          "Last term check: a_8 = 3 x 2^7 = 384, and the doubling terms 3 to 384 sum to 765"
+        ],
+        "finalAnswer": "Sum of first 8 terms = 765."
+      }
+    ],
+    "rapidRevision": [
+      "AP: add d each step; a_n = a + (n-1)d",
+      "AP sum: S_n = n/2[2a + (n-1)d] = n/2(first + last)",
+      "GP: multiply by r each step; a_n = a r^(n-1)",
+      "GP sum: S_n = a(r^n - 1)/(r - 1) for r != 1",
+      "m means inserted need m + 1 intervals",
+      "Three-term AP: a-d, a, a+d; GP: a/r, a, ar",
+      "Find a and d or r first, then use the formulas"
+    ],
+    "mnemonics": [
+      "AP Adds, GP Grows/multiplies: difference versus ratio decides the chapter half",
+      "n minus 1 steps from home: the nth term is n-1 steps from the first"
+    ],
+    "ncertHighlights": [
+      "Trap: using n instead of n-1 in a_n for both progressions",
+      "Trap: GP sum formula applied when r = 1",
+      "Trap: counting intervals as m instead of m + 1 for inserted means",
+      "CISCE focus: general term, sum to n terms, AP and GP both required"
+    ],
+    "faqs": [
+      {
+        "question": "How do I decide between the two AP sum formulas?",
+        "answer": "Use S_n = n/2[2a + (n-1)d] when a and d are known, and S_n = n/2(a + l) when the last term l is known. Both give the same sum."
+      },
+      {
+        "question": "What happens to a GP when r = 1?",
+        "answer": "Every term equals a, so the sum to n terms is simply na. The fraction formula cannot be used because its denominator r - 1 would be zero."
+      },
+      {
+        "question": "How many steps separate two numbers with m means inserted?",
+        "answer": "There are m + 1 intervals between them, because the inserted means plus the two endpoints make m + 2 terms and m + 1 gaps."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-10-factorisation-factor-and-remainder-theorems",
+    "slug": "factorisation-factor-and-remainder-theorems",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 10,
+    "title": "Factorisation: Factor and Remainder Theorems",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Factor theorem and remainder theorem for polynomials up to degree three: testing values, dividing, and finding unknown coefficients.",
+    "readTime": "9 min",
+    "keyTakeaway": "For a polynomial f(x), (x - a) is a factor exactly when f(a) = 0, and the remainder on dividing f(x) by (x - a) is exactly f(a). These two facts turn factorisation of cubics and unknown-coefficient questions into simple substitutions.",
+    "sections": [
+      {
+        "heading": "Polynomials and the Remainder Theorem",
+        "paragraphs": [
+          "A polynomial p(x) of degree at most three is written as a_3x^3 + a_2x^2 + a_1x + a_0. The remainder theorem states that the remainder when p(x) is divided by (x - a) equals p(a). Division by (x + a) corresponds to evaluating at x = -a, a sign detail worth care.",
+          "Evaluating p at a single value is far quicker than long division. If a question asks for a remainder, substitute and compute; if it asks for a quotient as well, division or factorisation must follow."
+        ],
+        "bullets": [
+          "Remainder on dividing p(x) by (x - a) is p(a)",
+          "Divisor (x + a) means evaluate at -a",
+          "Remainder questions need substitution only",
+          "ICSE scope: polynomials of degree at most 3"
+        ],
+        "callout": "Exam trap: divisor (x + 2) means a = -2 in the remainder theorem. Substituting x = 2 gives the wrong remainder."
+      },
+      {
+        "heading": "The Factor Theorem and Cubic Factorisation",
+        "paragraphs": [
+          "The factor theorem is the zero-remainder case: (x - a) is a factor of p(x) if and only if p(a) = 0. Testing small integer values, especially factors of the constant term, usually reveals a factor of a cubic quickly.",
+          "Once one linear factor is known, divide the cubic by it to get a quadratic quotient, then factorise the quadratic. The factor theorem therefore reduces cubic factorisation to one test plus one quadratic."
+        ],
+        "bullets": [
+          "(x - a) is a factor iff p(a) = 0",
+          "Test factors of the constant term first",
+          "Divide out the linear factor, then solve the quadratic",
+          "A cubic has at most three linear factors over the reals"
+        ],
+        "table": {
+          "caption": "Remainder and factor tests",
+          "headers": [
+            "Divisor",
+            "Evaluate p at",
+            "Meaning of the result"
+          ],
+          "rows": [
+            [
+              "(x - 2)",
+              "x = 2",
+              "Remainder = p(2); zero means (x-2) is a factor"
+            ],
+            [
+              "(x + 3)",
+              "x = -3",
+              "Remainder = p(-3); zero means (x+3) is a factor"
+            ],
+            [
+              "(x - a) generally",
+              "x = a",
+              "Remainder = p(a) by the theorem"
+            ],
+            [
+              "Sum of coefficients",
+              "x = 1",
+              "p(1) = sum of all coefficients"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Finding Unknown Coefficients",
+        "paragraphs": [
+          "When (x - a) is stated to be a factor and a coefficient is unknown, set p(a) = 0 and solve the resulting linear equation for the unknown. This handles most ICSE coefficient questions in two lines.",
+          "Two stated factors give two equations, enough for two unknowns. A stated remainder gives p(a) equal to that remainder instead of zero. Each condition is one substitution, so the method scales cleanly."
+        ],
+        "bullets": [
+          "Stated factor: p(a) = 0 gives the equation",
+          "Stated remainder r: p(a) = r",
+          "Two conditions determine two unknowns",
+          "Substitute back to verify the full factorisation"
+        ]
+      },
+      {
+        "heading": "Division as a Cross-Check",
+        "paragraphs": [
+          "Long or synthetic division converts a known factor into a quotient, and multiplying the factor by the quotient must return the original polynomial. This product check catches arithmetic slips in the constant and leading terms especially.",
+          "Special values are also useful: p(1) is the sum of coefficients and p(-1) is the alternating sum. Questions occasionally ask for these directly, and the theorems answer them without any division."
+        ],
+        "bullets": [
+          "Factor x quotient must rebuild the polynomial",
+          "p(1) = sum of coefficients",
+          "p(-1) = alternating sum of coefficients",
+          "Division confirms; substitution discovers"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Remainder theorem",
+        "formula": "$p(x)=(x-a)q(x)+p(a)$",
+        "variablesAndUnits": "$p(x)$: polynomial; $a$: number defining divisor $(x-a)$; $p(a)$: remainder",
+        "trapOrCondition": "Divisor (x + a) corresponds to evaluating at -a."
+      },
+      {
+        "name": "Factor theorem condition",
+        "formula": "$(x-a)\\text{ is a factor} \\iff p(a)=0$",
+        "variablesAndUnits": "$p(x)$: polynomial of degree at most 3 at ICSE level",
+        "trapOrCondition": "The divisor must be written as (x - a) with a signed a."
+      },
+      {
+        "name": "Coefficient sums",
+        "formula": "$p(1)=\\sum\\text{coefficients}, \\quad p(-1)=\\sum\\text{alternating coefficients}$",
+        "variablesAndUnits": "$p(1)$ and $p(-1)$: dimensionless sums for polynomial p",
+        "trapOrCondition": "Alternating signs follow the powers of x in decreasing order."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Factorising a cubic",
+        "problem": "Show that (x-2) is a factor of x^3 - 4x^2 + x + 6 and factorise the cubic fully.",
+        "solutionSteps": [
+          "Evaluate at 2: 8 - 16 + 2 + 6 = 0, so (x-2) is a factor by the factor theorem",
+          "Divide: x^3 - 4x^2 + x + 6 = (x-2)(x^2 - 2x - 3)",
+          "Factorise the quadratic: (x-2)(x-3)(x+1), which expands back to the cubic"
+        ],
+        "finalAnswer": "x^3 - 4x^2 + x + 6 = (x-2)(x-3)(x+1)."
+      },
+      {
+        "title": "Finding an unknown coefficient",
+        "problem": "If (x-2) is a factor of x^3 - 2x^2 + kx - 6, find k.",
+        "solutionSteps": [
+          "By the factor theorem, p(2) = 0: 8 - 8 + 2k - 6 = 0",
+          "Simplify: 2k - 6 = 0, so k = 3",
+          "Check: with k = 3, p(2) = 8 - 8 + 6 - 6 = 0 as required"
+        ],
+        "finalAnswer": "k = 3."
+      }
+    ],
+    "rapidRevision": [
+      "Remainder on division by (x-a) is p(a)",
+      "(x-a) is a factor iff p(a) = 0",
+      "Divisor (x+a) means evaluate at -a",
+      "Test factors of the constant term for cubics",
+      "Divide out a known factor, then factorise the quadratic",
+      "Stated factor gives p(a) = 0 for unknown coefficients",
+      "p(1) is the coefficient sum; p(-1) the alternating sum"
+    ],
+    "mnemonics": [
+      "Plug In Equals Remainder: p(a) is what is left after dividing by (x-a)",
+      "Zero at a, Factor at a: p(a) = 0 certifies the factor (x-a)"
+    ],
+    "ncertHighlights": [
+      "Trap: substituting +a for divisor (x + a) instead of -a",
+      "Trap: stopping at one factor of a cubic without dividing out",
+      "Trap: using the remainder theorem for a non-linear divisor at this level",
+      "CISCE scope: factor and remainder theorems for degree at most 3 only"
+    ],
+    "faqs": [
+      {
+        "question": "What is the remainder theorem?",
+        "answer": "The remainder when p(x) is divided by (x - a) is p(a). Evaluating the polynomial at a single value gives the remainder without performing division."
+      },
+      {
+        "question": "How does the factor theorem help factorise a cubic?",
+        "answer": "If a value a makes p(a) = 0, then (x - a) is a factor. Dividing the cubic by that factor leaves a quadratic, which is then factorised in the usual way."
+      },
+      {
+        "question": "How is an unknown coefficient found from a stated factor?",
+        "answer": "Set p(a) = 0 using the factor (x - a) and solve the resulting equation for the unknown coefficient."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-11-indices-exponents",
+    "slug": "indices-exponents",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 11,
+    "title": "Indices (Exponents)",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Laws of indices for positive, zero, negative and fractional exponents, and solving exponential equations by equalising bases.",
+    "readTime": "8 min",
+    "keyTakeaway": "Indices obey a small set of laws: add exponents when multiplying equal bases, subtract when dividing, multiply exponents for powers of powers, and read negative or fractional exponents as reciprocals and roots. Exponential equations are solved by writing both sides with the same base.",
+    "sections": [
+      {
+        "heading": "Laws for Positive Exponents",
+        "paragraphs": [
+          "The exponent counts repeated multiplication: a^n means a multiplied by itself n times. From this definition follow the laws a^m x a^n = a^(m+n), a^m / a^n = a^(m-n), and (a^m)^n = a^(mn). The base must be the same for the first two laws to apply.",
+          "A product raised to a power distributes: (ab)^n = a^n b^n, and a quotient likewise. These laws simplify expressions before any numbers are evaluated, which is usually the intended route in ICSE questions."
+        ],
+        "bullets": [
+          "a^m x a^n = a^(m+n) for the same base",
+          "a^m / a^n = a^(m-n)",
+          "(a^m)^n = a^(mn)",
+          "(ab)^n = a^n b^n"
+        ],
+        "callout": "Exam trap: a^m x b^n cannot be merged unless the bases match or the exponents match in a product-of-powers law."
+      },
+      {
+        "heading": "Zero, Negative and Fractional Exponents",
+        "paragraphs": [
+          "Any non-zero base to the power zero equals 1, which follows from a^(n-n) = a^n/a^n = 1. A negative exponent gives a reciprocal: a^(-n) = 1/a^n. Fractional exponents encode roots: a^(1/n) is the n-th root of a, and a^(m/n) is the n-th root of a^m.",
+          "These extensions are definitions chosen to keep the laws working. For example 8^(2/3) = (8^(1/3))^2 = 2^2 = 4. Negative bases with fractional exponents need care and are avoided at this level."
+        ],
+        "bullets": [
+          "a^0 = 1 for a != 0",
+          "a^(-n) = 1/a^n for a != 0",
+          "a^(1/n) = n-th root of a",
+          "a^(m/n) = (a^(1/n))^m = n-th root of a^m"
+        ],
+        "table": {
+          "caption": "Index laws summary",
+          "headers": [
+            "Form",
+            "Law",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "a^m x a^n",
+              "a^(m+n)",
+              "Same base a"
+            ],
+            [
+              "a^m / a^n",
+              "a^(m-n)",
+              "a != 0"
+            ],
+            [
+              "(a^m)^n",
+              "a^(mn)",
+              "Powers multiply"
+            ],
+            [
+              "a^(-n)",
+              "1/a^n",
+              "a != 0"
+            ],
+            [
+              "a^(m/n)",
+              "n-th root of a^m",
+              "a > 0 for even roots in school work"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Simplifying Expressions",
+        "paragraphs": [
+          "A reliable simplification writes every term with a single base where possible, for example expressing 8, 4 and 16 as powers of 2, then applies the laws. Products and quotients become additions and subtractions of exponents, and the final answer is usually a single power or a simple fraction.",
+          "When bases differ irreconcilably, simplify each part separately and present a product. Forcing unlike bases together, such as combining 2^3 with 3^2, produces false answers."
+        ],
+        "bullets": [
+          "Express numbers as powers of one base when possible",
+          "Multiplication becomes exponent addition",
+          "Division becomes exponent subtraction",
+          "Do not merge unlike bases"
+        ]
+      },
+      {
+        "heading": "Exponential Equations",
+        "paragraphs": [
+          "An equation such as 3^(x+1) = 27 is solved by rewriting 27 as 3^3. With equal bases, the exponents must be equal, so x + 1 = 3. This equal-base method handles most ICSE exponential equations, including those with square roots rewritten as fractional indices.",
+          "If the exponents produced are fractional, keep them exact rather than converting to decimals prematurely. A root such as 125 = 5^3 becomes 5^(3/2) under a square root, leading to a fractional exponent equation."
+        ],
+        "bullets": [
+          "Rewrite both sides with the same base",
+          "Equal bases imply equal exponents",
+          "Square roots are exponent 1/2",
+          "Keep fractional answers exact"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Product and quotient laws",
+        "formula": "$a^m\\cdot a^n=a^{m+n}, \\quad \\frac{a^m}{a^n}=a^{m-n}$",
+        "variablesAndUnits": "$a$: base, nonzero for division; $m,n$: exponents (dimensionless)",
+        "trapOrCondition": "Bases must be identical; a != 0 for the quotient law."
+      },
+      {
+        "name": "Power laws and zero exponent",
+        "formula": "$(a^m)^n=a^{mn}, \\quad a^0=1$",
+        "variablesAndUnits": "$a\\ne0$ for the zero-exponent law; exponents are dimensionless",
+        "trapOrCondition": "0^0 is undefined and excluded."
+      },
+      {
+        "name": "Negative and fractional exponents",
+        "formula": "$a^{-n}=\\frac{1}{a^n}, \\quad a^{m/n}=\\sqrt[n]{a^m}$",
+        "variablesAndUnits": "$a>0$ for fractional exponents with even roots; roots share the units of a",
+        "trapOrCondition": "Negative exponent means reciprocal, not a negative answer."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Simplifying with negative exponents",
+        "problem": "Simplify (2^3 x 2^-2) / 2^-4.",
+        "solutionSteps": [
+          "Numerator exponents add: 2^(3-2) = 2^1",
+          "Dividing by 2^-4 subtracts -4: exponent becomes 1 - (-4) = 5",
+          "Result is 2^5 = 32"
+        ],
+        "finalAnswer": "32."
+      },
+      {
+        "title": "Exponential equation with a root",
+        "problem": "Solve 5^(2x-1) = sqrt(125).",
+        "solutionSteps": [
+          "Write 125 as 5^3, so sqrt(125) = 5^(3/2)",
+          "Equal bases give 2x - 1 = 3/2",
+          "So 2x = 5/2 and x = 5/4"
+        ],
+        "finalAnswer": "x = 5/4."
+      }
+    ],
+    "rapidRevision": [
+      "Same base multiplication: add exponents",
+      "Same base division: subtract exponents",
+      "Power of a power: multiply exponents",
+      "a^0 = 1 for a != 0",
+      "a^(-n) = 1/a^n",
+      "a^(m/n) is the n-th root of a^m",
+      "Exponential equations: equal bases, equal exponents"
+    ],
+    "mnemonics": [
+      "Multiply Mates Add, Divide Duplicates Subtract: same base, opposite operations on exponents",
+      "Negative Index = Reciprocal Ticket: downstairs it goes, value stays positive"
+    ],
+    "ncertHighlights": [
+      "Trap: adding exponents of unlike bases",
+      "Trap: treating a negative exponent as a negative value",
+      "Trap: claiming a^0 = 0 instead of 1 for a != 0",
+      "CISCE focus: index laws, fractional indices and same-base exponential equations"
+    ],
+    "faqs": [
+      {
+        "question": "Why is any non-zero number to power zero equal to 1?",
+        "answer": "Because a^(n-n) = a^n/a^n = 1 by the quotient law, and n - n = 0. The definition keeps that law consistent for every non-zero base."
+      },
+      {
+        "question": "What does a fractional exponent mean?",
+        "answer": "a^(1/n) is the n-th root of a, and a^(m/n) is the n-th root of a^m. For example 8^(2/3) = 4."
+      },
+      {
+        "question": "How are exponential equations solved?",
+        "answer": "Rewrite both sides as powers of one base. If the bases are equal and positive and not 1, the exponents must be equal, giving a linear equation."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-12-logarithms",
+    "slug": "logarithms",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 12,
+    "title": "Logarithms",
+    "weightage": "Medium",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Logarithm defined as an exponent, product/quotient/power laws, common logarithms with tables, and extracting roots and powers through logs.",
+    "readTime": "8 min",
+    "keyTakeaway": "log_a M = x means a^x = M: the logarithm is the exponent needed to reach M from base a. Product, quotient and power laws turn multiplication into addition and powers into multiples, which is the basis of table-based calculation permitted in ICSE.",
+    "sections": [
+      {
+        "heading": "Definition: Logarithm as Exponent",
+        "paragraphs": [
+          "For base a > 0 with a != 1, log_a M is the exponent x such that a^x = M, defined for M > 0. Two anchor values follow immediately: log_a 1 = 0 because a^0 = 1, and log_a a = 1 because a^1 = a. Every logarithm question is an exponent question read backwards.",
+          "Common logarithms use base 10 and are written log M. Mathematical tables are permitted in the ICSE examination, so questions may ask for log values, roots and powers to a stated number of decimal places using the tables."
+        ],
+        "bullets": [
+          "log_a M = x iff a^x = M",
+          "Base a > 0, a != 1; argument M > 0",
+          "log_a 1 = 0 and log_a a = 1",
+          "Common log means base 10"
+        ],
+        "callout": "Exam trap: log(M + N) is not log M + log N. The product law applies to multiplication inside the log, never to addition."
+      },
+      {
+        "heading": "Product, Quotient and Power Laws",
+        "paragraphs": [
+          "The laws mirror the index laws because logarithms are exponents: log_a(MN) = log_a M + log_a N, log_a(M/N) = log_a M - log_a N, and log_a(M^n) = n log_a M. Each follows by writing M and N as powers of a and using exponent rules.",
+          "The power law is the workhorse for roots and large powers: a square root halves the log, a cube multiplies it by three, and a_n-th root divides by n. Table questions therefore reduce big arithmetic to addition and multiplication of decimals."
+        ],
+        "bullets": [
+          "log(MN) = log M + log N",
+          "log(M/N) = log M - log N",
+          "log(M^n) = n log M",
+          "Roots divide the logarithm by the root index"
+        ],
+        "table": {
+          "caption": "Logarithm laws and their index counterparts",
+          "headers": [
+            "Logarithm law",
+            "Statement",
+            "Index idea behind it"
+          ],
+          "rows": [
+            [
+              "Product law",
+              "log_a(MN) = log_a M + log_a N",
+              "a^x x a^y = a^(x+y)"
+            ],
+            [
+              "Quotient law",
+              "log_a(M/N) = log_a M - log_a N",
+              "a^x / a^y = a^(x-y)"
+            ],
+            [
+              "Power law",
+              "log_a(M^n) = n log_a M",
+              "(a^x)^n = a^(nx)"
+            ],
+            [
+              "Root case",
+              "log_a(sqrt(M)) = (1/2) log_a M",
+              "Power law with n = 1/2"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Using Given Log Values",
+        "paragraphs": [
+          "Questions often give one log value, such as log_10 2 = 0.3010, and ask for the log of a power or multiple. Express the target using the given number: 8 = 2^3 gives log 8 = 3 log 2, paying once for the factorisation.",
+          "To handle numbers such as 200 = 2 x 10^2, split into a mantissa part and a power of ten: log 200 = log 2 + 2. This is exactly how tables are read, separating characteristic from mantissa."
+        ],
+        "bullets": [
+          "Factor the target into known numbers and powers of ten",
+          "Powers of ten contribute whole numbers to common logs",
+          "log 10^k = k for common logs",
+          "Give answers to the stated decimal places"
+        ]
+      },
+      {
+        "heading": "Logarithmic Equations",
+        "paragraphs": [
+          "An equation log_a M = x is solved by returning to exponential form: M = a^x. With matching bases the exponents can then be equated, as in log_x 81 = 4 giving x^4 = 81 and x = 3, remembering x > 0 and x != 1.",
+          "Equations combining logs on both sides are reduced with the product and quotient laws into a single log, after which exponential form or equal arguments finish the job. The argument must stay positive throughout."
+        ],
+        "bullets": [
+          "log_a M = x converts to M = a^x",
+          "Equal logs with equal bases have equal arguments",
+          "Arguments must remain positive",
+          "Unknown bases obey the same base restrictions"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Logarithm definition",
+        "formula": "$\\log_a M=x \\iff a^x=M$",
+        "variablesAndUnits": "$a>0, a\\ne1$: base; $M>0$: argument; $x$: logarithm (dimensionless)",
+        "trapOrCondition": "M must be positive; base cannot be 1."
+      },
+      {
+        "name": "Product and quotient laws",
+        "formula": "$\\log_a(MN)=\\log_a M+\\log_a N, \\quad \\log_a\\frac{M}{N}=\\log_a M-\\log_a N$",
+        "variablesAndUnits": "$M,N>0$; base a as above",
+        "trapOrCondition": "Applies to products and quotients inside the log, not sums."
+      },
+      {
+        "name": "Power law",
+        "formula": "$\\log_a(M^n)=n\\log_a M$",
+        "variablesAndUnits": "$M>0$; n any real exponent, including fractions for roots",
+        "trapOrCondition": "Bring the exponent down as a multiplier; roots divide the log."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Combining known logarithms",
+        "problem": "Evaluate log_2 32 + log_3 9 - log_5 125.",
+        "solutionSteps": [
+          "32 = 2^5 so log_2 32 = 5; 9 = 3^2 so log_3 9 = 2",
+          "125 = 5^3 so log_5 125 = 3",
+          "Total = 5 + 2 - 3 = 4"
+        ],
+        "finalAnswer": "4."
+      },
+      {
+        "title": "Log of a power from a given value",
+        "problem": "Given log_10 2 = 0.3010, find log_10 8.",
+        "solutionSteps": [
+          "Write 8 = 2^3",
+          "Apply the power law: log_10 8 = 3 log_10 2 = 3 x 0.3010",
+          "Result = 0.9030"
+        ],
+        "finalAnswer": "log_10 8 = 0.9030."
+      }
+    ],
+    "rapidRevision": [
+      "log_a M = x iff a^x = M",
+      "log_a 1 = 0; log_a a = 1",
+      "Product: logs add; quotient: logs subtract",
+      "Power: exponent becomes a multiplier",
+      "Root: log divided by the root index",
+      "Common logs use base 10; tables permitted at ICSE",
+      "Arguments must be positive; base positive and not 1"
+    ],
+    "mnemonics": [
+      "Log is the Exponent in disguise: read a^x = M backwards",
+      "Multiply to Add, Divide to Subtract, Power to Multiply: the three log laws"
+    ],
+    "ncertHighlights": [
+      "Trap: log(M + N) treated as log M + log N",
+      "Trap: forgetting arguments must be positive and base cannot be 1",
+      "Trap: dropping the multiplier when a power comes down",
+      "CISCE focus: laws of logs, common logs and table-based values"
+    ],
+    "faqs": [
+      {
+        "question": "What does log_a M actually mean?",
+        "answer": "It is the exponent x such that a^x = M. The logarithm answers the question: a raised to what power gives M?"
+      },
+      {
+        "question": "Why does the power law work?",
+        "answer": "Because if M = a^x then M^n = a^(nx), so the log of M^n is nx, which is n times the log of M. Roots work the same way with fractional n."
+      },
+      {
+        "question": "How are logs of large numbers found from tables?",
+        "answer": "Split the number into a mantissa between 1 and 10 times a power of ten. The power of ten gives the characteristic (a whole number) and the mantissa is read from the table."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-10-icse-mathematics",
+    "id": "c10-mathematics-13-coordinate-geometry-reflection-section-formula-and-lines",
+    "slug": "coordinate-geometry-reflection-section-formula-and-lines",
+    "classGrade": 10,
+    "subjectSlug": "mathematics",
+    "subject": "Mathematics",
+    "chapterNumber": 13,
+    "title": "Coordinate Geometry: Reflection, Section Formula and Lines",
+    "weightage": "High",
+    "examTags": [
+      "ICSE"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official CISCE ICSE Mathematics syllabus/sample papers",
+        "readerHref": "/exams/icse-isc",
+        "externalUrl": "https://www.cisce.org"
+      }
+    ],
+    "excerpt": "Distance and midpoint, section formula and centroid, slope with parallel and perpendicular lines, equations of lines, and reflection in axes, origin and the line y = x.",
+    "readTime": "10 min",
+    "keyTakeaway": "Coordinate geometry turns positions into arithmetic: distance and section formulas locate points, slope describes direction, and m1m2 = -1 characterises perpendicular lines. Reflections in the axes, the origin or y = x each have a simple coordinate rule, with the mirror line itself fixed point by point.",
+    "sections": [
+      {
+        "heading": "Distance, Midpoint and Section Formula",
+        "paragraphs": [
+          "The distance between (x1,y1) and (x2,y2) comes from Pythagoras: sqrt[(x2-x1)^2 + (y2-y1)^2]. The midpoint is the average of coordinates, ((x1+x2)/2, (y1+y2)/2). A point dividing AB internally in the ratio m:n is weighted towards the nearer end: ((mx2+nx1)/(m+n), (my2+ny1)/(m+n)).",
+          "The centroid of a triangle is the average of its three vertices, ((x1+x2+x3)/3, (y1+y2+y3)/3), the m=n=1 average extended to three points. Distance questions often use congruence of lengths to prove isosceles triangles or to find a point at a stated distance."
+        ],
+        "bullets": [
+          "Distance from Pythagoras on coordinate differences",
+          "Midpoint: averages of x and y separately",
+          "Section m:n weights the opposite endpoints",
+          "Centroid: average of the three vertices"
+        ],
+        "callout": "Exam trap: in the section formula the weights cross over. The point is closer to A when m is smaller, yet mx2 appears in the numerator."
+      },
+      {
+        "heading": "Slope and Equations of Lines",
+        "paragraphs": [
+          "Slope m measures steepness as rise over run: m = (y2-y1)/(x2-x1) for a non-vertical line. The equation through (x1,y1) with slope m is y - y1 = m(x - x1). A horizontal line has slope 0, and a vertical line has undefined slope and equation x = constant.",
+          "Parallel lines have equal slopes. Perpendicular lines have slopes whose product is -1, so the perpendicular slope is the negative reciprocal. Writing a line in the form ax + by + c = 0 gives slope -a/b, a frequent shortcut."
+        ],
+        "bullets": [
+          "Slope m = (y2-y1)/(x2-x1), undefined if x1 = x2",
+          "Point-slope form: y - y1 = m(x - x1)",
+          "Parallel: equal slopes; perpendicular: product -1",
+          "ax + by + c = 0 has slope -a/b"
+        ],
+        "table": {
+          "caption": "Reflection rules in coordinate geometry",
+          "headers": [
+            "Mirror",
+            "Image of (x, y)",
+            "What stays fixed"
+          ],
+          "rows": [
+            [
+              "x-axis (y = 0)",
+              "(x, -y)",
+              "Points on the x-axis"
+            ],
+            [
+              "y-axis (x = 0)",
+              "(-x, y)",
+              "Points on the y-axis"
+            ],
+            [
+              "Origin (0, 0)",
+              "(-x, -y)",
+              "Only the origin"
+            ],
+            [
+              "Line y = x",
+              "(y, x)",
+              "Points where x = y"
+            ],
+            [
+              "Line y = -x",
+              "(-y, -x)",
+              "Points where x = -y"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Reflection and Invariant Points",
+        "paragraphs": [
+          "Reflection in the x-axis negates y, in the y-axis negates x, and in the origin negates both. Reflection in y = x swaps the coordinates. Each rule is its own inverse: reflecting twice restores the original point.",
+          "Points on the mirror line are invariant, mapping to themselves. Successive reflections, such as in the x-axis then the y-axis, equal reflection in the origin, a composition examiners like to test. Parallel mirrors compose into a translation."
+        ],
+        "bullets": [
+          "x-axis: (x,-y); y-axis: (-x,y); origin: (-x,-y); y=x: (y,x)",
+          "Mirror points are invariant",
+          "Double reflection returns the original point",
+          "x-axis then y-axis equals origin reflection"
+        ]
+      },
+      {
+        "heading": "Collinearity, Area and Line Intersections",
+        "paragraphs": [
+          "Three points are collinear when the slopes between consecutive pairs are equal, or when one lies on the segment joining the other two by the section formula. Slope equality is usually the quickest test, provided no step is vertical in a hidden way.",
+          "Two non-parallel lines intersect where their equations hold simultaneously. Finding that intersection, then testing midpoints or distances, underpins proofs about medians meeting at the centroid and diagonals of quadrilaterals."
+        ],
+        "bullets": [
+          "Collinear points have equal connecting slopes",
+          "Intersection solves both line equations together",
+          "Medians meet at the centroid average",
+          "Check vertical segments before using slope tests"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Distance formula",
+        "formula": "$d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$",
+        "variablesAndUnits": "$(x_1,y_1), (x_2,y_2)$: point coordinates; $d$: length in coordinate units",
+        "trapOrCondition": "Squaring removes sign issues; differences may be taken in either order."
+      },
+      {
+        "name": "Section formula (internal)",
+        "formula": "$\\left(\\frac{mx_2+nx_1}{m+n},\\frac{my_2+ny_1}{m+n}\\right)$",
+        "variablesAndUnits": "$m:n$: ratio in which the point divides $(x_1,y_1)$ to $(x_2,y_2)$ internally",
+        "trapOrCondition": "Weights cross over: m multiplies the second point's coordinates."
+      },
+      {
+        "name": "Slope and perpendicular condition",
+        "formula": "$m=\\frac{y_2-y_1}{x_2-x_1}, \\quad m_1m_2=-1$",
+        "variablesAndUnits": "$m$: slope (dimensionless); $m_1,m_2$: slopes of two perpendicular lines",
+        "trapOrCondition": "Slope is undefined for vertical lines; parallel lines instead have $m_1=m_2$."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Distance between two points",
+        "problem": "Find the distance between (1,2) and (4,6).",
+        "solutionSteps": [
+          "Differences: dx = 4-1 = 3 and dy = 6-2 = 4",
+          "Distance = sqrt(3^2 + 4^2) = sqrt(25) = 5",
+          "This is the 3-4-5 right triangle in coordinate form"
+        ],
+        "finalAnswer": "Distance = 5 units."
+      },
+      {
+        "title": "Section formula and a perpendicular line",
+        "problem": "(a) Find the point dividing (2,3) to (8,9) in the ratio 2:1 internally. (b) Find the equation of the line through (0,2) perpendicular to the line joining (1,1) and (3,5).",
+        "solutionSteps": [
+          "(a) ((2x8+1x2)/3, (2x9+1x3)/3) = (18/3, 21/3) = (6,7)",
+          "(b) Slope of the given line = (5-1)/(3-1) = 2, so the perpendicular slope is -1/2",
+          "Through (0,2): y - 2 = (-1/2)x, i.e. x + 2y - 4 = 0"
+        ],
+        "finalAnswer": "(a) (6,7). (b) x + 2y - 4 = 0."
+      }
+    ],
+    "rapidRevision": [
+      "Distance = sqrt(dx^2 + dy^2) by Pythagoras",
+      "Midpoint averages both coordinates",
+      "Section m:n: ((mx2+nx1)/(m+n), (my2+ny1)/(m+n))",
+      "Centroid averages the three vertices",
+      "Slope m = rise/run; parallel slopes equal",
+      "Perpendicular slopes multiply to -1",
+      "Reflections: negate/swap coordinates per the mirror"
+    ],
+    "mnemonics": [
+      "Cross the Weights in Section Formula: m sits with x2, n with x1",
+      "Negative Reciprocal for Perpendicular: flip and change sign"
+    ],
+    "ncertHighlights": [
+      "Trap: section-formula weights applied to the nearer endpoint instead of crossing over",
+      "Trap: using slope for a vertical line where slope is undefined",
+      "Trap: reflecting in the origin by negating only one coordinate",
+      "CISCE focus: reflection and invariant points, section and midpoint, centroid, slope and line equations"
+    ],
+    "faqs": [
+      {
+        "question": "How is the reflection of (x,y) in the line y = x found?",
+        "answer": "Swap the coordinates to get (y,x). Points with x = y lie on the mirror and are invariant."
+      },
+      {
+        "question": "When are two lines perpendicular by slopes?",
+        "answer": "When the product of their slopes is -1, provided neither line is vertical. A vertical line is perpendicular to a horizontal line as a special case."
+      },
+      {
+        "question": "What is the centroid of a triangle in coordinates?",
+        "answer": "The average of the three vertices: ((x1+x2+x3)/3, (y1+y2+y3)/3). It is also the point where the three medians meet."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

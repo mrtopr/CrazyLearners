@@ -1,4 +1,992 @@
 {
+  "c10-biology-1-cells-and-tissues": [
+    {
+      "question": "Which statement correctly distinguishes the plant cell wall from the plasma membrane in osmosis?",
+      "options": [
+        "The cell wall is fully permeable, while the plasma membrane is selectively permeable",
+        "The cell wall is selectively permeable, while the plasma membrane is fully permeable",
+        "Both layers are fully permeable and neither controls entry of water",
+        "Both layers are selectively permeable and together stop all water movement"
+      ],
+      "correctIndex": 0,
+      "explanation": "The cellulose wall gives support but is fully permeable. Selectivity, osmosis and plasmolysis are controlled at the plasma membrane inside the wall, not by the wall itself.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Onion cells placed in concentrated salt solution shrink away from their walls mainly because of which process?",
+      "options": [
+        "Endosmosis into a hypotonic solution causing bursting",
+        "Active transport of salt into chloroplasts for photosynthesis",
+        "Exosmosis into a hypertonic solution causing plasmolysis",
+        "Diffusion of coloured sap out through the cell wall"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hypertonic outside solution draws water out by exosmosis. The plasma membrane pulls away from the wall in plasmolysis; distilled water would reverse it by endosmosis.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which pair correctly matches a tissue with its transport function in flowering plants?",
+      "options": [
+        "Sclerenchyma conducts water upward in dead hollow vessels",
+        "Phloem sieve tubes translocate food from leaves to storage",
+        "Xylem sieve tubes carry food downward with companion cells",
+        "Collenchyma dead lignified cells store starch in seeds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Xylem vessels are dead and conduct water; phloem sieve tubes are living with companion cells and translocate food. Collenchyma is living flexible support, not dead storage tissue.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-10-plant-physiology-absorption-transpiration-and-photosynthesis": [
+    {
+      "question": "What does a potometer with a cut leafy shoot directly measure during transpiration investigations?",
+      "options": [
+        "Water vapour lost from stomata directly in quantitative amount",
+        "Water uptake by shoot used as estimate of transpiration loss",
+        "Oxygen bubbles released during photosynthesis in sunlight conditions",
+        "Liquid guttation droplets exuded from hydathodes at night only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Potometer measures uptake via capillary bubble movement in a cut shoot. It approximates transpiration only if internal water stores are steady, not direct vapour loss.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "After destarching and half-leaf black paper cover, iodine shows starch only in exposed half. This proves which requirement?",
+      "options": [
+        "Carbon dioxide is necessary because covered half lacked gas",
+        "Chlorophyll is necessary because exposed half was greener",
+        "Light is necessary for photosynthesis in green leaf tissue",
+        "Oxygen is necessary because covered half evolved no bubbles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Only illuminated part photosynthesised and stored starch. Destarching removes old starch; variegated leaf proves chlorophyll and KOH flask proves carbon dioxide separately.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "How do guard cells open a stoma in light, and which drought hormone closes stomata?",
+      "options": [
+        "Potassium loss lowers turgor while ethylene opens pore widely",
+        "Abscisic acid entry opens stoma during prolonged drought stress",
+        "Water enters guard cells by osmosis after gibberellin accumulates",
+        "Potassium uptake raises turgor opening pore, ABA closes in drought"
+      ],
+      "correctIndex": 3,
+      "explanation": "Light-driven potassium/chloride/malate uptake draws water osmotically into guard cells, bending them apart. Potassium loss or ABA in drought closes stomata to conserve water.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-11-reproduction-in-flowering-plants-and-humans": [
+    {
+      "question": "In double fertilisation, what products arise from syngamy and triple fusion respectively?",
+      "options": [
+        "Triploid endosperm from egg fusion and diploid zygote from central cell",
+        "Diploid zygote from egg fusion and triploid endosperm from central cell",
+        "Haploid pollen tube from style fusion and diploid seed coat from ovary",
+        "Two diploid embryos from both male gametes fusing with polar nuclei"
+      ],
+      "correctIndex": 1,
+      "explanation": "One male gamete fuses egg forming diploid zygote embryo. Second fuses two polar nuclei forming triploid primary endosperm cell for nutritive tissue in seed.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Where does human fertilisation normally occur, and where does implantation of blastocyst follow later?",
+      "options": [
+        "Uterus fertilisation followed by implantation in fallopian tube",
+        "Ovary fertilisation followed by implantation in uterine cervix",
+        "Fallopian tube fertilisation followed by implantation in uterus endometrium",
+        "Vagina fertilisation followed by implantation in ovary follicle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ovum is collected by fallopian tube where sperm normally fertilises it. Cleaved blastocyst travels to uterus and implants in endometrium about six to seven days later.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Sharp LH surge around day 14 of menstrual cycle directly triggers which ovarian event?",
+      "options": [
+        "Menstrual shedding of endometrium due to low progesterone levels",
+        "Corpus luteum degeneration causing hormone levels to fall sharply",
+        "Follicle growth only, with ovulation occurring two weeks later",
+        "Ovulation releasing mature ovum from follicle into tube region"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mid-cycle LH surge causes ovulation. FSH/oestrogen earlier grow follicle and endometrium; progesterone from corpus luteum then prepares secretory endometrium in luteal phase.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-12-heredity-and-evolution": [
+    {
+      "question": "In Mendel monohybrid F2 from Tt selfing, what are genotype and phenotype ratios for tall and dwarf traits?",
+      "options": [
+        "Genotype 3:1 and phenotype 1:2:1, with tall appearing rarer",
+        "Genotype 1:2:1 and phenotype 3:1, with recessive dwarf reappearing",
+        "Genotype 9:3:3:1 and phenotype 1:1, showing independent assortment",
+        "Both ratios 1:1 because dominant allele always segregates alone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tt selfing gives TT:Tt:tt =1:2:1 genotypes. TT and Tt phenotypes both tall, so phenotype ratio is 3 tall:1 dwarf in F2 generation.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why does sperm determine genetic sex of human offspring rather than egg in normal XX/XY system?",
+      "options": [
+        "Eggs carry X or Y equally while sperm always carries X",
+        "Father contributes both X and Y sperm in unequal ratio",
+        "All eggs carry X, while sperm carry X or Y equally",
+        "Mother is heterogametic XY and father homogametic XX type"
+      ],
+      "correctIndex": 2,
+      "explanation": "Females XX are homogametic producing all X eggs. Males XY are heterogametic producing X and Y sperm equally; X sperm gives daughter, Y gives son.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "What distinguishes Darwin natural selection from Lamarck inheritance of acquired characters in giraffe example?",
+      "options": [
+        "Lamarck: variation selected; Darwin: stretching necks inherited directly",
+        "Both theories claim individual effort changes genes during lifetime",
+        "Darwin: strongest individuals survive longest regardless offspring",
+        "Lamarck: acquired stretching inherited; Darwin: heritable variants selected"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lamarck proposed use/disuse acquired traits inherited, now rejected. Darwinian selection acts on heritable variation; fittest means leaving more descendants in that environment.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-13-microorganisms-and-human-disease": [
+    {
+      "question": "Which pairing of malaria disease correctly identifies pathogen, vector and major prevention route?",
+      "options": [
+        "Plasmodium protozoa, female Anopheles vector, nets and drainage control",
+        "Vibrio bacteria, Anopheles mosquito vector, oral rehydration treatment",
+        "Salmonella bacteria, contaminated water source, BCG vaccination programme",
+        "Anopheles mosquito pathogen, Plasmodium vector, antibiotic spraying indoors"
+      ],
+      "correctIndex": 0,
+      "explanation": "Malaria pathogen is Plasmodium protozoan; mosquito is vector not pathogen. Nets, repellents, drainage, larvicides and antimalarials break transmission and treat infection.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why cannot antibiotics cure influenza caused by respiratory viruses in patients?",
+      "options": [
+        "Viruses are cells with bacterial walls resistant to all antibiotics",
+        "Antibiotics act on bacteria, while viruses replicate inside host cells",
+        "Influenza bacteria require prolonged combination antibiotics treatment",
+        "Antibiotics kill antibodies needed for active immunity formation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Influenza viruses are non-cellular and replicate in hosts; antibiotics target bacteria. Vaccination, ventilation and supportive/outbreak precautions address viral respiratory spread instead.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which statement correctly distinguishes active vaccine immunity from passive antiserum immunity?",
+      "options": [
+        "Passive immunity is immediate and brief from ready-made antibodies",
+        "Active immunity acts instantly but disappears within few hours",
+        "Both create memory cells giving lifelong secondary responses",
+        "Vaccines transfer antibodies while antiserum trains memory cells"
+      ],
+      "correctIndex": 0,
+      "explanation": "Active immunity from infection/vaccine uses own lymphocytes and memory, long-lasting. Passive antiserum gives ready antibodies immediately but briefly, without recipient memory formation.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-14-population-and-pollution": [
+    {
+      "question": "What demographic change mainly drives population explosion described in developing regions initially?",
+      "options": [
+        "Birth rate suddenly rising far above all previous historical levels",
+        "Death rate falling sharply while birth rate remains high initially",
+        "Migration alone increasing births without any deaths changing",
+        "Infant mortality rising causing larger families for security needs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Medicine, sanitation and nutrition cut death rates first; high fertility persists from early marriage and limited contraception. Natural increase therefore widens rapidly in population.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Fish die a week after fertiliser runoff and algal bloom in pond mainly due to which sequence?",
+      "options": [
+        "Bloom stops photosynthesis and directly poisons fish with nitrogen",
+        "Fertiliser blocks gills mechanically so fish suffocate in green water",
+        "Nutrient enrichment boosts algae, decomposition then depletes oxygen",
+        "Algae absorb all carbon dioxide causing fish respiratory failure"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eutrophication first boosts algal growth. Dead biomass decomposition consumes dissolved oxygen, so fish later suffocate despite water previously appearing green and plant-rich.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which statement correctly contrasts stratospheric ozone with ground-level ozone pollution effects?",
+      "options": [
+        "Both protect lungs from ultraviolet radiation at all atmospheric levels",
+        "Ground ozone absorbs UV while stratospheric ozone irritates lungs",
+        "Neither ozone form relates to chlorofluorocarbons or vehicle pollution",
+        "Stratospheric ozone absorbs UV; ground-level ozone irritates lungs"
+      ],
+      "correctIndex": 3,
+      "explanation": "Good ozone in stratosphere absorbs harmful UV but CFCs deplete it. Bad ground-level ozone from vehicle exhaust irritates respiratory system rather than protecting from UV.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-2-chromosomes-and-cell-division": [
+    {
+      "question": "After S phase in a human cell with 46 chromosomes, what are the chromosome and chromatid counts before anaphase?",
+      "options": [
+        "92 chromosomes and 46 chromatids, because DNA doubling doubles centromeres",
+        "46 chromosomes with 23 chromatids, because centromeres disappear in interphase",
+        "23 chromosomes and 92 chromatids, because replication halves chromosome number",
+        "46 chromosomes and 92 sister chromatids, because centromere count is unchanged"
+      ],
+      "correctIndex": 3,
+      "explanation": "S phase doubles DNA and chromatids, but chromosome number is counted by centromeres. Each chromosome has two sister chromatids until anaphase separation makes each a daughter chromosome.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which stage of mitosis is best for counting chromosomes and what happens to chromosomes at that stage?",
+      "options": [
+        "Metaphase, when maximally condensed chromosomes align at the equator",
+        "Anaphase, when chromatids have already separated to opposite poles",
+        "Telophase, when chromosomes loosen back into chromatin network",
+        "Prophase, when nucleolus disappears and spindle fibres first form"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metaphase chromosomes are most condensed and aligned at the equator, so each centromere is visible separately. Anaphase separation and telophase loosening make counting less reliable.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "How does meiosis differ from mitosis in the number and chromosome content of daughter cells produced?",
+      "options": [
+        "Meiosis gives two diploid identical cells after one division",
+        "Meiosis gives four haploid varied cells after one replication and two divisions",
+        "Mitosis gives four haploid cells while meiosis gives two diploid cells",
+        "Both give two diploid cells but meiosis occurs in body tissues only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Meiosis in gamete-forming cells replicates DNA once, divides twice and halves chromosome number to produce four varied haploid gametes. Mitosis gives two identical diploid daughters.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-3-skeleton-and-movement": [
+    {
+      "question": "Which connection is correctly described for tendons and ligaments at a movable skeletal joint?",
+      "options": [
+        "Tendons join bone to bone, while ligaments join muscle to bone",
+        "Both tendons and ligaments join cartilage discs between vertebrae",
+        "Tendons join muscle to bone, while ligaments join bone to bone",
+        "Tendons join muscle to muscle across a hinge joint only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tendons transmit muscle pull to bone; ligaments stabilise bone to bone around joints. Reversing them is a common one-mark trap, and a sprain damages ligaments, not tendons.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "During elbow flexion, which muscle action correctly describes the biceps and triceps pair?",
+      "options": [
+        "Biceps contracts and triceps relaxes, pulling forearm upward",
+        "Triceps contracts and biceps relaxes to bend the elbow",
+        "Both muscles contract equally to push forearm upward",
+        "Both muscles relax while ligaments pull forearm upward"
+      ],
+      "correctIndex": 0,
+      "explanation": "Muscles only pull by shortening. Biceps contraction through its tendon flexes the hinge elbow while triceps relaxes; extension reverses the antagonistic roles.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which joint type permits rotation of the head and is correctly located between atlas and axis?",
+      "options": [
+        "Hinge joint at elbow permitting one-plane back-and-forth movement",
+        "Ball-and-socket joint at shoulder permitting many-plane movement",
+        "Immovable suture joint in skull permitting no movement at all",
+        "Pivot joint between atlas and axis permitting head rotation"
+      ],
+      "correctIndex": 3,
+      "explanation": "Atlas-axis is a pivot synovial joint rotating the head side to side. Hinge is elbow/knee, ball-and-socket is shoulder/hip, and skull sutures are immovable.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-4-digestive-system-and-nutrition": [
+    {
+      "question": "What is the correct chemical role of bile in fat digestion inside the duodenum?",
+      "options": [
+        "Bile enzymes chemically split fats into fatty acids directly",
+        "Bile emulsifies fat into droplets increasing surface area for lipase",
+        "Bile stores fat in gall bladder until intestinal juice acts",
+        "Bile neutralises pepsin so protein digestion continues in intestine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bile has no enzyme. It emulsifies large fat globules into fine droplets; pancreatic lipase then chemically digests fat much faster over the enlarged surface area.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Where is bile manufactured and where is it stored before release into the duodenum?",
+      "options": [
+        "Manufactured by gall bladder and stored by the liver",
+        "Manufactured by pancreas and stored in small intestine villi",
+        "Manufactured in stomach and stored in hepatic portal vein",
+        "Manufactured by liver and stored and concentrated by gall bladder"
+      ],
+      "correctIndex": 3,
+      "explanation": "Liver produces bile; gall bladder only stores and concentrates it. Pancreatic juice is separate alkaline secretion, and hepatic portal vein carries absorbed nutrients to liver.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Absorbed glucose and amino acids from ileum first travel to liver through which vessel?",
+      "options": [
+        "Hepatic portal vein from intestine capillaries to liver capillaries",
+        "Hepatic vein directly from liver to inferior vena cava first",
+        "Lacteal lymph vessel from villi to neck veins first",
+        "Pulmonary vein from lungs to left atrium of heart"
+      ],
+      "correctIndex": 0,
+      "explanation": "Water-soluble nutrients enter villus capillaries and hepatic portal vein carries them first to liver for processing. Fats mainly enter lacteals and lymph before reaching blood.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-5-respiratory-system": [
+    {
+      "question": "During quiet inspiration, which sequence of diaphragm, thoracic volume and pressure is correct?",
+      "options": [
+        "Diaphragm domes, volume falls, pressure rises and air leaves",
+        "Diaphragm flattens, volume rises, pressure falls and air enters",
+        "Diaphragm relaxes, ribs fall, pressure falls and air enters",
+        "Diaphragm contracts upward, volume rises and air is expelled"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inspiration is active: diaphragm flattens and ribs lift, increasing thoracic volume and lowering pressure below atmospheric, drawing air in. Quiet expiration is largely passive recoil.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Where does actual exchange of oxygen and carbon dioxide occur in the respiratory pathway?",
+      "options": [
+        "Trachea, because cartilage rings maximise surface for diffusion there",
+        "Bronchi, because ciliated mucus directly exchanges gases with blood",
+        "Nostrils, because warm blood vessels load oxygen into haemoglobin",
+        "Alveoli, because thin moist walls and dense capillaries aid diffusion"
+      ],
+      "correctIndex": 3,
+      "explanation": "Trachea and bronchi only conduct air. Alveoli have one-cell walls, moist surface, huge area and dense capillaries, giving short diffusion distance for gas exchange.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "What mainly stimulates increased breathing rate when blood carbon dioxide rises at tissues?",
+      "options": [
+        "Respiratory centres in medulla sensing carbon dioxide and acidity",
+        "Stretch receptors in lungs sensing over-inflation of alveoli",
+        "Voluntary control from cerebrum overriding medulla permanently",
+        "Residual volume forcing extra air out of lungs forcibly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Medulla chemoreceptors respond mainly to carbon dioxide and pH. Rising carbon dioxide lowers pH and increases rate and depth; stretch receptors instead limit over-inflation.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-6-circulatory-system-blood-and-heart": [
+    {
+      "question": "Which vessel correctly carries deoxygenated blood away from the heart to the lungs?",
+      "options": [
+        "Pulmonary vein returning oxygenated blood to left atrium",
+        "Aorta carrying oxygenated blood to body tissues first",
+        "Pulmonary artery carrying deoxygenated blood from right ventricle",
+        "Hepatic portal vein carrying nutrient blood to liver capillaries"
+      ],
+      "correctIndex": 2,
+      "explanation": "Arteries carry blood away from heart regardless of oxygen. Pulmonary artery is the exception carrying deoxygenated blood to lungs; pulmonary veins return oxygenated blood.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "In ABO grouping, group O red cells are universal donors in school rule because they carry which antigens?",
+      "options": [
+        "Both A and B antigens that recipient plasma cannot attack",
+        "Neither A nor B antigens on red blood cells surface",
+        "Only anti-A and anti-B antibodies in donor plasma itself",
+        "Rh D antigen always present on every O red cell"
+      ],
+      "correctIndex": 1,
+      "explanation": "Group O cells lack A and B antigens, so recipient plasma antibodies cannot agglutinate them in red-cell transfusion. O plasma itself contains both anti-A and anti-B.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which sequence correctly begins each heartbeat impulse leading to ventricular contraction?",
+      "options": [
+        "AV node first, then SAN delaying ventricles indefinitely",
+        "Purkyne fibres start, then atria contract before SAN fires",
+        "Bundle of His pacemaker initiates beats in right atrium",
+        "SAN pacemaker, atrial spread, AV delay, then ventricular spread"
+      ],
+      "correctIndex": 3,
+      "explanation": "SAN in right atrium starts impulse, atria contract, AV node delays, then bundle of His and Purkyne fibres trigger ventricular systole slightly later in cycle.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-7-excretory-system": [
+    {
+      "question": "Which substances normally enter glomerular filtrate but are absent from normal final urine?",
+      "options": [
+        "Glucose and amino acids fully reabsorbed in proximal tubule",
+        "Red cells and plasma proteins retained by glomerular filter",
+        "Urea and creatinine secreted and excreted in urine normally",
+        "Hydrogen ions and drugs added by tubular secretion process"
+      ],
+      "correctIndex": 0,
+      "explanation": "Glucose and amino acids freely filter into Bowmans capsule but are completely reabsorbed proximally. Cells and proteins are too large to filter normally in healthy glomerulus.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Protein appearing in urine most directly suggests damage or leakage at which nephron structure?",
+      "options": [
+        "Collecting duct failing to reabsorb water under ADH action",
+        "Loop of Henle failing to concentrate urine in medulla region",
+        "Glomerular filter allowing large plasma proteins to pass through",
+        "Bladder sphincter failing during voluntary micturition emptying"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plasma proteins are normally retained by size at glomerulus. Proteinuria indicates glomerular damage or nephritis, unlike glucoseuria from saturated tubular reabsorption in diabetes.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "How does haemodialysis remove urea while retaining useful glucose at near-normal levels?",
+      "options": [
+        "Dialysate lacks urea so urea diffuses out across membrane gradient",
+        "Membrane actively pumps glucose into blood using ATP energy",
+        "Dialysis filters red cells out and returns only plasma proteins",
+        "Blood pressure forces all small molecules into dialysate equally"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dialysate contains salts/glucose near plasma levels but no urea. Concentration gradients drive waste diffusion out while useful substances show little net loss across membrane.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-8-nervous-system-and-sense-organs": [
+    {
+      "question": "How is signal transmission different along an axon compared with across a synapse?",
+      "options": [
+        "Axon conduction is chemical, synaptic transmission is electrical only",
+        "Both processes use neurotransmitter vesicles inside axon membrane",
+        "Axon conduction is electrical, synapse transmission is chemical via cleft",
+        "Synapse uses myelin nodes while axon uses acetylcholine vesicles"
+      ],
+      "correctIndex": 2,
+      "explanation": "Impulse propagates electrically along axon with myelin and nodes regenerating it. At synapse vesicles release neurotransmitter into cleft for one-way chemical signalling to next cell.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A student cannot see distant board clearly but reads nearby text. Which defect and lens correction match?",
+      "options": [
+        "Hypermetropia corrected by concave diverging lens spectacles",
+        "Myopia corrected by concave diverging lens spectacles fitted",
+        "Myopia corrected by convex converging lens spectacles fitted",
+        "Astigmatism corrected by replacing opaque lens surgically"
+      ],
+      "correctIndex": 1,
+      "explanation": "Myopia focuses distant images before retina due to long eyeball or strong lens. Concave lens diverges rays to shift focus onto retina; hypermetropia needs convex.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why can the optic disc region of retina not detect light forming an image there?",
+      "options": [
+        "Lens is absent over disc so no light enters eyeball at all",
+        "Blind spot lacks rods and cones where optic nerve fibres exit",
+        "Ciliary muscles paralyse accommodation only at optic disc area",
+        "Vitreous humour becomes opaque specifically above blind spot"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blind spot has optic nerve fibres but no photoreceptors. Lens focuses image across retina, but at disc there are no rods or cones to transduce light.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-biology-9-endocrine-system": [
+    {
+      "question": "Where are ADH and oxytocin synthesised, despite being released from posterior pituitary into blood?",
+      "options": [
+        "Anterior pituitary lobe, as its main stored releasing hormones",
+        "Adrenal cortex medulla region during emergency stress responses",
+        "Thyroid gland using dietary iodine in neck tissue",
+        "Hypothalamic neurons transported down axons to posterior lobe"
+      ],
+      "correctIndex": 3,
+      "explanation": "ADH and oxytocin are made in hypothalamus and stored/released by posterior pituitary. Anterior pituitary instead makes GH, TSH, ACTH, prolactin, FSH and LH.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Blood thyroxine falls in a healthy thyroid axis. What feedback change should occur in TSH secretion?",
+      "options": [
+        "TSH rises because reduced thyroxine removes inhibition upstream",
+        "TSH falls because thyroxine directly stimulates pituitary always",
+        "TRH and TSH both stop permanently without any feedback",
+        "Adrenaline replaces TSH in controlling thyroid hormone output"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negative feedback: low thyroxine disinhibits hypothalamus TRH and pituitary TSH. Raised TSH drives healthy thyroid until thyroxine normalises and inhibition returns.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which hormone pair correctly lowers and raises blood glucose in antagonistic control by pancreas?",
+      "options": [
+        "Glucagon lowers glucose while insulin raises glucose levels",
+        "Cortisol lowers glucose while adrenaline raises glucose levels",
+        "Insulin lowers glucose while glucagon raises glucose levels",
+        "Thyroxine lowers glucose while parathormone raises calcium only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Beta-cell insulin promotes uptake and glycogenesis lowering glucose. Alpha-cell glucagon promotes glycogenolysis and gluconeogenesis raising glucose, forming antagonistic homeostasis.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-1-periodic-properties-and-trends": [
+    {
+      "question": "Why does atomic size generally decrease from sodium to chlorine across Period 3 of the modern periodic table?",
+      "options": [
+        "Nuclear charge decreases in the same shell",
+        "New shells are removed at each step",
+        "Nuclear charge rises while shell stays same",
+        "Shielding increases sharply across the period"
+      ],
+      "correctIndex": 2,
+      "explanation": "Across a period electrons enter the same shell as nuclear charge rises, pulling outer electrons inward. Size falls because nuclear charge increases, not decreases.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which order correctly shows decreasing metallic character across Period 3 elements given here?",
+      "options": [
+        "$\\text{Cl} > \\text{Si} > \\text{Al} > \\text{Mg}$",
+        "$\\text{Mg} > \\text{Al} > \\text{Si} > \\text{Cl}$",
+        "$\\text{Si} > \\text{Mg} > \\text{Cl} > \\text{Al}$",
+        "$\\text{Al} > \\text{Mg} > \\text{Cl} > \\text{Si}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metallic character decreases across a period as non-metallic character rises. Magnesium and aluminium are metals, silicon is a metalloid and chlorine a non-metal.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which statement about group reactivity trends is correct according to ICSE periodic trends?",
+      "options": [
+        "Group 17 reactivity increases down group, fluorine weakest",
+        "Group 1 reactivity decreases down group, lithium strongest",
+        "Group 1 reactivity increases down group; halogen oxidising power falls down Group 17",
+        "Noble gases become highly reactive down Group 18"
+      ],
+      "correctIndex": 2,
+      "explanation": "Down Group 1 outer electrons are farther and removed more easily, so metal reactivity rises. Down halogens gaining an electron becomes less favourable, so fluorine is strongest oxidising agent.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-10-study-of-compounds-nitric-and-sulphuric-acids": [
+    {
+      "question": "Copper turnings are warmed with concentrated nitric acid. Which gas and colour are correctly observed?",
+      "options": [
+        "Colourless NO evolved",
+        "Brown $\\text{NO}_{2}$ fumes evolved",
+        "Hydrogen gas with pop sound",
+        "Ammonia turning red litmus blue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Concentrated nitric acid with copper gives brown nitrogen dioxide: $\\text{Cu} + 4\\text{HNO}_{3}(conc) \\rightarrow \\text{Cu(NO}_{3})_{2} + 2\\text{NO}_{2} + 2\\text{H}_{2}\\text{O}$. Dilute acid gives colourless NO instead.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Concentrated sulphuric acid added to white sugar turns the mass black. Which role of the acid is mainly responsible?",
+      "options": [
+        "Oxidising role producing hydrogen",
+        "Ordinary dilute acid reaction with metals",
+        "Dehydrating role removing water elements to leave carbon",
+        "Non-volatile displacement of HCl gas"
+      ],
+      "correctIndex": 2,
+      "explanation": "Concentrated sulphuric acid dehydrates sugar, removing hydrogen and oxygen as water and charring residue to black carbon. This is dehydration, not ordinary burning.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which catalyst and temperature condition pair is correct for the Contact process step?",
+      "options": [
+        "Pt-Rh gauze at $450^{\\circ}\\text{C}$ for $\\text{SO}_{2}$ oxidation",
+        "Iron catalyst at $200\\ \\text{atm}$ for sulphur trioxide",
+        "$\\text{V}_{2}\\text{O}_{5}$ at about $450^{\\circ}\\text{C}$ for $2\\text{SO}_{2} + \\text{O}_{2} \\rightleftharpoons 2\\text{SO}_{3}$",
+        "Quicklime drying at room temperature"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contact process uses vanadium pentoxide $\\text{V}_{2}\\text{O}_{5}$ at about $450^{\\circ}\\text{C}$. Pt-Rh gauze and $450^{\\circ}\\text{C}$ belong to Ostwald ammonia oxidation; iron/pressure belong to Haber.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-11-organic-chemistry-hydrocarbons-ethanol-and-acetic-acid": [
+    {
+      "question": "Which general formulae correctly match alkane, alkene and alkyne hydrocarbon families?",
+      "options": [
+        "Alkane $\\text{C}_{n}\\text{H}_{2n+2}$, alkene $\\text{C}_{n}\\text{H}_{2n}$, alkyne $\\text{C}_{n}\\text{H}_{2n-2}$",
+        "Alkane $\\text{C}_{n}\\text{H}_{2n}$, alkene $\\text{C}_{n}\\text{H}_{2n+2}$, alkyne $\\text{C}_{n}\\text{H}_{2n-2}$",
+        "Alkane $\\text{C}_{n}\\text{H}_{2n-2}$, alkene $\\text{C}_{n}\\text{H}_{2n+2}$, alkyne $\\text{C}_{n}\\text{H}_{2n}$",
+        "All families have formula $\\text{C}_{n}\\text{H}_{2n}$ only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Alkanes are saturated $\\text{C}_{n}\\text{H}_{2n+2}$ reacting by substitution. Alkenes $\\text{C}_{n}\\text{H}_{2n}$ and alkynes $\\text{C}_{n}\\text{H}_{2n-2}$ are unsaturated and react by addition.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Orange bromine water is decolourised rapidly by a gas. What does this test indicate about the gas molecule?",
+      "options": [
+        "It is an alkane reacting by substitution in UV light",
+        "It contains a multiple bond and undergoes addition",
+        "It is acidic and neutralises bromine",
+        "It is pure oxygen from electrolysis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alkenes and alkynes decolourise bromine water by addition across double or triple bonds, e.g. ethene to dibromoethane. Alkanes need UV light for substitution and do not give this rapid test.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Ethanol is heated with concentrated sulphuric acid at about $170^{\\circ}\\text{C}$. What is the major organic product?",
+      "options": [
+        "Ethanoic acid by oxidation",
+        "Methane by soda lime",
+        "Ethyne from calcium carbide",
+        "Ethene by dehydration"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\text{C}_{2}\\text{H}_{5}\\text{OH} \\xrightarrow{170^{\\circ}C} \\text{C}_{2}\\text{H}_{4} + \\text{H}_{2}\\text{O}$. Temperature must be stated; methane needs soda lime and ethyne needs calcium carbide with water.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-12-water-and-practical-chemistry": [
+    {
+      "question": "Boiling removes one type of hardness but fails for another. Which pairing of hardness salts and boiling effect is correct?",
+      "options": [
+        "Temporary sulphates removed; permanent hydrogencarbonates remain",
+        "Temporary hydrogencarbonates removed by boiling; permanent sulphates not removed",
+        "Both types removed completely by boiling",
+        "Boiling removes chlorides but not hydrogencarbonates"
+      ],
+      "correctIndex": 1,
+      "explanation": "Temporary hardness from $\\text{Ca(HCO}_{3})_{2}$ decomposes on boiling to $\\text{CaCO}_{3}$ precipitate. Permanent hardness from sulphates/chlorides is not removed by boiling.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A colourless gas turns limewater milky when passed through it. Which gas and confirmatory precipitate are indicated?",
+      "options": [
+        "Hydrogen, pop with burning splint",
+        "Oxygen, relights glowing splint",
+        "Carbon dioxide, white $\\text{CaCO}_{3}$ precipitate",
+        "Ammonia, damp red litmus blue"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\text{Ca(OH)}_{2} + \\text{CO}_{2} \\rightarrow \\text{CaCO}_{3}\\downarrow + \\text{H}_{2}\\text{O}$ gives milky limewater for carbon dioxide. Excess $\\text{CO}_{2}$ can clear it as soluble hydrogencarbonate forms.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Hard water wastes soap as scum instead of lathering. What dissolved ions cause this practical observation?",
+      "options": [
+        "Calcium and magnesium hardness ions forming insoluble scum",
+        "Hydrogen ions making water strongly acidic",
+        "Visible dirt particles suspended in water",
+        "Carbon dioxide bubbles escaping on standing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dissolved $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions react with soap to form insoluble scum. Soft water lathers readily; scum indicates hardness ions, not dirt disappearing.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-2-chemical-bonding-and-structure": [
+    {
+      "question": "Solid sodium chloride does not conduct electricity, but molten sodium chloride does. What particle feature explains this difference correctly?",
+      "options": [
+        "Ions are locked in solid but mobile when molten",
+        "Molecules break into atoms only when molten",
+        "Electrons flow freely in solid lattice",
+        "Chlorine gas forms in molten state"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ionic compounds conduct when ions can move. Solid lattice ions are fixed, but melting or dissolving makes sodium and chloride ions mobile to carry charge.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "In coordinate bond formation of ammonium ion, which atom donates both electrons of the shared pair?",
+      "options": [
+        "Hydrogen ion donates both electrons",
+        "Chloride ion donates both electrons",
+        "Nitrogen of ammonia donates lone pair",
+        "Oxygen of water donates lone pair"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\text{NH}_{3} + \\text{H}^{+} \\rightarrow \\text{NH}_{4}^{+}$: nitrogen supplies its lone pair to $\\text{H}^{+}$. In $\\text{H}_{3}\\text{O}^{+}$, oxygen is the donor instead.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which description correctly matches hydrogen chloride gas and its aqueous solution in bonding terms?",
+      "options": [
+        "Gas ionic; solution covalent molecules only",
+        "Gas polar covalent; solution ionises to mobile ions",
+        "Gas non-polar sharing equally; solution neutral water",
+        "Gas metallic lattice; solution conducts by electrons"
+      ],
+      "correctIndex": 1,
+      "explanation": "HCl gas shares electrons unequally because chlorine is more electronegative, making polar covalent molecules. In water it ionises to $\\text{H}_{3}\\text{O}^{+}$ and $\\text{Cl}^{-}$, so solution conducts.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-3-chemical-reactions-and-equations": [
+    {
+      "question": "Which action is correct when balancing an equation such as hydrogen burning in oxygen to form water?",
+      "options": [
+        "Change $\\text{H}_{2}\\text{O}$ subscript to balance oxygen",
+        "Place coefficients before formulae, never alter subscripts",
+        "Change $\\text{O}_{2}$ to $\\text{O}$ to simplify atoms",
+        "Remove atoms that do not balance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Balancing conserves atoms using coefficients only: $2\\text{H}_{2} + \\text{O}_{2} \\rightarrow 2\\text{H}_{2}\\text{O}$. Changing subscripts changes the substance itself.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Zinc is added to blue copper sulphate solution. Which equation and observation correctly describe the displacement reaction?",
+      "options": [
+        "$\\text{Cu} + \\text{ZnSO}_{4} \\rightarrow \\text{CuSO}_{4} + \\text{Zn}$; blue deepens",
+        "$\\text{Zn} + \\text{CuSO}_{4} \\rightarrow \\text{ZnSO}_{4} + \\text{Cu}$; blue fades, brown copper deposits",
+        "$\\text{Zn} + \\text{CuSO}_{4} \\rightarrow \\text{ZnO} + \\text{CuS}$; white precipitate forms",
+        "$\\text{ZnSO}_{4} \\rightarrow \\text{Zn} + \\text{SO}_{2}$ on heating"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zinc is more reactive than copper, so it displaces copper. Blue colour fades as colourless zinc sulphate forms and reddish-brown copper deposits.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Heating calcium carbonate to calcium oxide and carbon dioxide is which type of reaction?",
+      "options": [
+        "Combination, exothermic joining reaction",
+        "Displacement by a more reactive element",
+        "Decomposition, endothermic splitting reaction",
+        "Neutralisation forming salt and water"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\text{CaCO}_{3} \\xrightarrow{\\Delta} \\text{CaO} + \\text{CO}_{2}$ splits one reactant into two products and absorbs heat, so it is endothermic decomposition.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-4-mole-concept-and-stoichiometry": [
+    {
+      "question": "What mass of carbon dioxide contains $0.50\\ \\text{mol}$ of its molecules if molar mass is $44\\ \\text{g/mol}$?",
+      "options": [
+        "$22\\ \\text{g}$",
+        "$44\\ \\text{g}$",
+        "$88\\ \\text{g}$",
+        "$11\\ \\text{g}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$m = nM = 0.50 \\times 44 = 22\\ \\text{g}$. Moles are mass divided by molar mass, $n = m/M$, with the particle named.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Equal volumes of hydrogen and oxygen gases at same temperature and pressure contain equal numbers of what, according to Avogadro law?",
+      "options": [
+        "Equal masses of gas",
+        "Equal numbers of molecules",
+        "Equal numbers of atoms always",
+        "Equal volumes of liquid on cooling"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avogadro law says equal gas volumes at same conditions hold equal molecule numbers, not equal masses. This explains Gay-Lussac volume ratios matching equation coefficients.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A gas sample occupies $11.2\\ \\text{L}$ at ICSE STP. Using $22.4\\ \\text{L/mol}$, how many moles of gas molecules are present?",
+      "options": [
+        "$2.0\\ \\text{mol}$",
+        "$0.050\\ \\text{mol}$",
+        "$0.50\\ \\text{mol}$",
+        "$22.4\\ \\text{mol}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$n = V/22.4 = 11.2/22.4 = 0.50\\ \\text{mol}$. Molar volume $22.4\\ \\text{L/mol}$ applies to gases at $273\\ \\text{K}$ and $1\\ \\text{atm}$ only.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-5-acids-bases-and-salts": [
+    {
+      "question": "Which indicator colours correctly show phenolphthalein behaviour in acid and in alkali solutions?",
+      "options": [
+        "Pink in acid; colourless in alkali",
+        "Blue in acid; red in alkali",
+        "Colourless in acid; pink in alkali",
+        "Red in acid; yellow in alkali"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phenolphthalein is colourless in acid and pink in alkali. Methyl orange is red in acid and yellow in alkali; swapping indicator colours is a common trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why is sodium hydrogencarbonate classified as an acid salt rather than a normal salt?",
+      "options": [
+        "It contains no replaceable hydrogen at all",
+        "One replaceable hydrogen remains in $\\text{NaHCO}_{3}$",
+        "It is a soluble base only",
+        "It contains a complex ion in solution"
+      ],
+      "correctIndex": 1,
+      "explanation": "An acid salt retains at least one replaceable $\\text{H}^{+}$ from the acid. $\\text{NaHCO}_{3}$ and $\\text{NaHSO}_{4}$ keep one replaceable hydrogen, unlike normal salts $\\text{NaCl}$ or $\\text{Na}_{2}\\text{SO}_{4}$.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which distinction between strong and concentrated acids is correct for hydrochloric and ethanoic acids?",
+      "options": [
+        "Strong means concentrated; weak means dilute always",
+        "Strong refers to complete ionisation; concentrated means much solute per volume",
+        "Ethanoic acid is strong but dilute",
+        "Hydrochloric acid is weak because it is concentrated"
+      ],
+      "correctIndex": 1,
+      "explanation": "Strength is extent of ionisation; concentration is amount per unit volume. Hydrochloric acid ionises essentially completely, ethanoic acid only slightly, regardless of dilution.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-6-analytical-chemistry-cation-and-anion-tests": [
+    {
+      "question": "A solution gives a brown precipitate with NaOH insoluble in excess. Which cation is indicated by this hydroxide colour?",
+      "options": [
+        "$\\text{Fe}^{2+}$ iron(II)",
+        "$\\text{Cu}^{2+}$ copper(II)",
+        "$\\text{Ca}^{2+}$ calcium",
+        "$\\text{Fe}^{3+}$ iron(III)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Brown $\\text{Fe(OH)}_{3}$ precipitate indicates $\\text{Fe}^{3+}$. Green precipitate indicates $\\text{Fe}^{2+}$ and browns in air; swapping brown and green loses the mark.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A white precipitate dissolves in excess NaOH and also in excess $\\text{NH}_{4}\\text{OH}$. Which cation fits both excess behaviours?",
+      "options": [
+        "$\\text{Zn}^{2+}$",
+        "$\\text{Al}^{3+}$",
+        "$\\text{Mg}^{2+}$",
+        "$\\text{Ca}^{2+}$"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\text{Zn(OH)}_{2}$ is white and dissolves in excess of both alkalis. $\\text{Al(OH)}_{3}$ dissolves in excess NaOH but not excess $\\text{NH}_{4}\\text{OH}$, separating zinc from aluminium.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A cation gives no precipitate with $\\text{NH}_{4}\\text{OH}$ but a white precipitate with NaOH insoluble in excess alkali. Which ion is indicated?",
+      "options": [
+        "$\\text{Mg}^{2+}$",
+        "$\\text{Cu}^{2+}$",
+        "$\\text{Ca}^{2+}$",
+        "$\\text{Fe}^{3+}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\text{Ca}^{2+}$ gives white precipitate with NaOH but no precipitate with $\\text{NH}_{4}\\text{OH}$ under school conditions. $\\text{Mg}^{2+}$ precipitates with both alkalis.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-7-electrolysis": [
+    {
+      "question": "During electrolysis of aqueous copper sulphate with platinum electrodes, what forms at cathode and anode respectively?",
+      "options": [
+        "Oxygen at cathode; copper at anode",
+        "Hydrogen at cathode; bromine at anode",
+        "Copper deposited; oxygen evolved, blue colour fades",
+        "Lead deposited; bromine vapour formed"
+      ],
+      "correctIndex": 2,
+      "explanation": "With inert Pt electrodes, $\\text{Cu}^{2+}$ deposits as copper at cathode and oxygen evolves at anode. Blue colour fades as copper ions are removed from solution.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why is oxygen not obtained at the anode when copper electrodes are used in copper sulphate electrolysis?",
+      "options": [
+        "Copper anode dissolves instead of discharging hydroxide",
+        "Oxygen is soluble and escapes detection",
+        "Platinum coating prevents oxidation",
+        "Sulphate ions always discharge before copper"
+      ],
+      "correctIndex": 0,
+      "explanation": "Active copper anode is oxidised and dissolves, supplying $\\text{Cu}^{2+}$ ions. Oxygen at anode occurs with inert platinum electrodes, not in copper electrorefining.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Molten lead bromide is electrolysed with inert electrodes. What are the cathode and anode products?",
+      "options": [
+        "Hydrogen gas and oxygen gas in $2:1$ ratio",
+        "Lead metal and reddish-brown bromine",
+        "Copper metal and oxygen gas",
+        "Bromine at cathode and lead at anode"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\text{Pb}^{2+} + 2e^{-} \\rightarrow \\text{Pb}$ at cathode and $2\\text{Br}^{-} \\rightarrow \\text{Br}_{2} + 2e^{-}$ at anode. Molten salt has no $\\text{H}^{+}$ or $\\text{OH}^{-}$ competition.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-8-metallurgy": [
+    {
+      "question": "Which thermal treatment pair is correct for calcium carbonate ore and zinc blende ore?",
+      "options": [
+        "Calcination of carbonate in limited air; roasting sulphide in excess air",
+        "Roasting carbonate in excess air; calcination of sulphide",
+        "Both electrolysed without heating",
+        "Both calcined in excess oxygen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Calcination heats carbonate or hydroxide ores in limited air, expelling $\\text{CO}_{2}$ or water. Roasting heats sulphide ores in excess air, evolving $\\text{SO}_{2}$; reversing them loses marks.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "What is the role of limestone flux when silica gangue is present in an ore?",
+      "options": [
+        "It deposits aluminium at cathode",
+        "It reacts with gangue to form fluid calcium silicate slag",
+        "It roasts sulphide ore to sulphur dioxide",
+        "It purifies bauxite with hot sodium hydroxide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Flux reacts with gangue to form fusible slag. Limestone with silica gangue gives calcium silicate slag, lighter than metal, which separates and is removed.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which statement about German silver and amalgam naming is correct in alloy chemistry?",
+      "options": [
+        "German silver is mainly silver alloy; amalgam has no mercury",
+        "Both are pure silver compounds",
+        "Amalgam is copper plus tin only",
+        "German silver contains no silver; amalgam contains mercury"
+      ],
+      "correctIndex": 3,
+      "explanation": "German silver is copper, zinc and nickel with no silver despite its name. Amalgam specifically denotes an alloy containing mercury; brass is Cu/Zn and bronze Cu/Sn.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-chemistry-9-study-of-compounds-ammonia-and-hydrogen-chloride": [
+    {
+      "question": "Why is ammonia collected by downward displacement of air and never over water in the laboratory?",
+      "options": [
+        "It is highly soluble in water and lighter than air",
+        "It is denser than water and sinks",
+        "It reacts with air to form nitrogen",
+        "It is collected over water only when dry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ammonia is very soluble in water and less dense than air, so downward displacement of air is used and quicklime dries it. Collecting over water loses gas by dissolution.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Dry hydrogen chloride gas is passed over dry blue litmus paper. What observation is expected and why?",
+      "options": [
+        "Litmus turns red immediately",
+        "No change, because moisture is needed for ionisation",
+        "Litmus turns green due to chlorine",
+        "Litmus dissolves in the gas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dry HCl does not affect dry litmus. Moist litmus turns red because water enables ionisation to $\\text{H}^{+}$/$\\text{H}_{3}\\text{O}^{+}$ and chloride ions in aqueous solution.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "What mixture and ratio define aqua regia, and which metals does it dissolve?",
+      "options": [
+        "$1$ part HCl to $3$ parts $\\text{HNO}_{3}$; dissolves zinc only",
+        "Equal sulphuric and nitric acids; dissolves gold",
+        "Nitric acid alone; dissolves platinum instantly",
+        "$3$ parts conc. HCl to $1$ part conc. $\\text{HNO}_{3}$; dissolves gold and platinum"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aqua regia is $3:1$ concentrated HCl to concentrated $\\text{HNO}_{3}$ by volume. Unlike either acid alone, it dissolves noble metals gold and platinum.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-english-1-a-letter-to-god": [
     {
       "question": "A student says Lencho received the full amount he requested and was therefore fully satisfied. Which option corrects this best?",
@@ -1063,6 +2051,44 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-1-hindi-gadya-sahitya-ka-itihas": [
+    {
+      "question": "Who is the author paired with the prescribed gadya passage Mitrata in the UP list?",
+      "options": [
+        "Jaishankar Prasad",
+        "Rajendra Prasad",
+        "Jai Prakash Bharati",
+        "Ram Chandra Shukla"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mitrata is by Ram Chandra Shukla. Author-title pairs must be learned exactly, because theme without correct author loses the tag mark.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the correct structure of a Hindi prose history answer?",
+      "options": [
+        "Story summary first, then author biography",
+        "Period first, features second, example third",
+        "Theme line only, with no features",
+        "Passage extract copied word by word"
+      ],
+      "correctIndex": 1,
+      "explanation": "History answers move period, features and examples with importance. Passage answers instead use author-tag, theme, supporting points and message.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which forms helped modern Hindi prose grow with printing and newspapers?",
+      "options": [
+        "Only courtly metre rules",
+        "Narrative summary of one epic",
+        "Essay, story-like prose, description and science writing",
+        "Memorised shloka recitation only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Modern prose grew through nibandh essay, kahani-like prose, varnan description and vigyan lekhan, driven by print, schools and public discussion.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-1-surdas-ke-pad-poetry": [
     {
       "question": "Which ras is central to Surdas's pads on child Krishna at home?",
@@ -1139,6 +2165,82 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-10-mahadevi-verma-pant-aur-kedar-nath-singh": [
+    {
+      "question": "Which pair of works by Mahadevi Verma is named in the UP list?",
+      "options": [
+        "Cheenti and Chandralok Mein Pratham Baar",
+        "Himalaya Se and Varsha Sundari Ke Prati",
+        "Nadi and Pushp Ki Abhilasha",
+        "Jawani and Haldighati"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mahadevi Verma works are Himalaya Se and Varsha Sundari Ke Prati, developed through tender direct address to nature.",
+      "tag": "Board"
+    },
+    {
+      "question": "What human lesson is safely drawn from Pant Cheenti?",
+      "options": [
+        "Small disciplined labour deserves respect",
+        "Patriotic battle duty is supreme",
+        "Rain season should be feared",
+        "Moon travel needs no inquiry"
+      ],
+      "correctIndex": 0,
+      "explanation": "The tiny ant at work teaches dignity and discipline in small labour. Do not force patriotic meanings onto these lyric nature poems.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does the flowing river image in Kedar Nath Singh Nadi suggest?",
+      "options": [
+        "Static life without movement",
+        "Envy hidden inside mind",
+        "Continuity of life and shared human journey",
+        "Courtly rules of love poetry"
+      ],
+      "correctIndex": 2,
+      "explanation": "A river gathering life in continuous flow images human life moving onward together. Answer by image, feeling and value.",
+      "tag": "Board"
+    }
+  ],
+  "c10-hindi-11-khand-kavya": [
+    {
+      "question": "What is a khand-kavya in terms of story scope and structure?",
+      "options": [
+        "Whole epic covering many episodes",
+        "Lyric poem with no hero or conflict",
+        "Essay on prose history periods",
+        "Narrative poem on one main episode or arc"
+      ],
+      "correctIndex": 3,
+      "explanation": "Khand means one section or episode. A khand-kavya centres hero, crisis and value resolution in a single focused arc.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which list correctly names khand-kavya books from the scope transcription?",
+      "options": [
+        "Muktidoot, Jyoti Jawahar, Agra Pooja and more to Tumul",
+        "Mitrata, Mamta, Ajanta and Kya Likhun",
+        "Himalaya Se, Cheenti, Nadi and Jawani",
+        "Varanasi, Jeevan-Sutrani and Prabuddhograminah"
+      ],
+      "correctIndex": 0,
+      "explanation": "The nine district-wise titles run Muktidoot to Tumul. Students must prepare only the school-assigned district book, not guess from titles.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the safe hero-incident-value frame for a three-mark khand-kavya answer?",
+      "options": [
+        "Author biography, publication year, district map",
+        "Full epic background without incident",
+        "Book and hero, central incident and test, closing value",
+        "Two titles blended into one plot"
+      ],
+      "correctIndex": 2,
+      "explanation": "Book plus hero first, central incident and conflict next, and value proved last matches the marks and avoids blending districts.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-11-naubatkhane-mein-ibadat-prose": [
     {
       "question": "How does the prose present Bismillah Khan's riyaz as a form of ibadat?",
@@ -1174,6 +2276,44 @@
       ],
       "correctIndex": 2,
       "explanation": "Yatindra Mishra recalls Bismillah Khan's shehnai and riyaz within the memory of Varanasi, linking art, place and worship together.",
+      "tag": "Board"
+    }
+  ],
+  "c10-hindi-12-kavya-saundarya-ras-alankar-aur-chhand": [
+    {
+      "question": "A sentence says face is the moon with direct identification. Which alankar does it show?",
+      "options": [
+        "Upama",
+        "Hasya ras",
+        "Utpreksha",
+        "Rupak"
+      ],
+      "correctIndex": 3,
+      "explanation": "Direct identification one thing is another gives rupak. Like or as marker gives upama, and as-if fancy gives utpreksha.",
+      "tag": "Board"
+    },
+    {
+      "question": "How is soratha recognised correctly by matra counting in an examination?",
+      "options": [
+        "24 matras in every single pada",
+        "One sad word in the passage",
+        "Lines alternating 11 and 13 matras",
+        "Direct identification of two things"
+      ],
+      "correctIndex": 2,
+      "explanation": "Soratha alternates 11, 13, 11, 13 matra lines. Rola instead has 24 matras within each pada divided 11 plus 13.",
+      "tag": "Board"
+    },
+    {
+      "question": "What test decides between hasya ras and karun ras in a passage?",
+      "options": [
+        "Dominant comic feeling versus dominant sorrow feeling",
+        "Presence of one funny word only",
+        "Presence of one sad word only",
+        "Length of the longest line"
+      ],
+      "correctIndex": 0,
+      "explanation": "Judge the ruling emotion from whole situation and tone. A single sad or funny word alone does not fix the ras.",
       "tag": "Board"
     }
   ],
@@ -1253,6 +2393,44 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-13-sanskrit-khand": [
+    {
+      "question": "Which skill set is tested in the Sanskrit khand according to the scope notes?",
+      "options": [
+        "Only memorised recitation in paper",
+        "Meaning, Hindi saransh summary and translation",
+        "Poetry history and letter format",
+        "Ras counting and samas tests"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sanskrit khand rewards passage meaning, summary in own Hindi and translation in natural Hindi order, plus oral memorised shloka practice.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which title correctly matches the theme of a sacred Ganga city of learning?",
+      "options": [
+        "Varanasi",
+        "Kena Kim Vardhate",
+        "Jeevan-Sutrani",
+        "Anyoktivilasah"
+      ],
+      "correctIndex": 0,
+      "explanation": "Varanasi theme is sacred city, Ganga and learning tradition. Attach exact detail from the prescribed extract and do not invent episodes.",
+      "tag": "Board"
+    },
+    {
+      "question": "How should a word-for-word Sanskrit translation problem be avoided in an answer?",
+      "options": [
+        "Copy Sanskrit order into Hindi",
+        "Add personal opinion inside translation",
+        "Find subject and verb, then use natural Hindi order",
+        "Make summary longer than passage"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sanskrit order is flexible. Identify subject and verb and rearrange naturally, for example Ram pathati becomes Ram padhta hai.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-14-george-pancham-ki-naak-supplementary": [
     {
       "question": "Why does damage to the nose of George V's statue create an exaggerated official emergency?",
@@ -1288,6 +2466,44 @@
       ],
       "correctIndex": 2,
       "explanation": "The comic incident is a vehicle for criticism: fear of authority and inflated procedure reveal priorities that place images above people.",
+      "tag": "Board"
+    }
+  ],
+  "c10-hindi-14-vyakaran-patra-lekhan-aur-nibandh": [
+    {
+      "question": "In lambodar pointing to Ganesh, which samas type is shown and why?",
+      "options": [
+        "Dvandva; both parts separately important",
+        "Dvigu; numeral comes first",
+        "Bahuvrihi; compound points to a third referent",
+        "Karmadharay; first word describes second"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bahuvrihi points beyond its own parts to a third person, Ganesh. Dvandva is mata-pita, dvigu is trilok, karmadharay is neel-kamal.",
+      "tag": "Board"
+    },
+    {
+      "question": "What do Sanskrit sarvnam tad and yushmad mean, with correct basic forms?",
+      "options": [
+        "Tad means you, tvam; yushmad means he, sah",
+        "Tad means he she or that, sah; yushmad means you, tvam",
+        "Both mean water synonyms jal and pani",
+        "Both name samas compounds dvandva and dvigu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tad means he, she or that, with sah masculine nominative singular. Yushmad means you, with tvam singular nominative form.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which skeleton earns format marks in a formal patra lekhan answer?",
+      "options": [
+        "Greeting only, with no date or closing",
+        "Essay introduction, body points and conclusion",
+        "Authority, subject, date, greeting, body, respectful closing",
+        "Prefix test, samas label and synonym set"
+      ],
+      "correctIndex": 2,
+      "explanation": "Formal letters need addressed authority, subject as instructed, date, respectful greeting, organised brief body, closing and signature details.",
       "tag": "Board"
     }
   ],
@@ -1405,6 +2621,44 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-2-mitrata-ram-chandra-shukla": [
+    {
+      "question": "According to Mitrata, which set of qualities proves a person is a true mitra?",
+      "options": [
+        "Flattery, profit and sweet talk",
+        "Praise before asking for benefit",
+        "Casual company and amusement only",
+        "Equality, trust, goodwill and steadiness in difficulty"
+      ],
+      "correctIndex": 3,
+      "explanation": "A true mitra shows equality of respect, trustworthiness, selfless goodwill and support in hardship. Flattery for gain is the opposite look-alike.",
+      "tag": "Board"
+    },
+    {
+      "question": "How is a true friend different from a flatterer in Shukla essay Mitrata?",
+      "options": [
+        "True friend speaks with goodwill, flatterer uses sweet words for selfish gain",
+        "Flatterer is more trustworthy in trouble",
+        "Both remain steady in hardship equally",
+        "True friend always expects profit in return"
+      ],
+      "correctIndex": 0,
+      "explanation": "Goodwill against benefit-seeking flattery is the key contrast. A flatterer leaves when trouble comes, while a true friend stands steady.",
+      "tag": "Board"
+    },
+    {
+      "question": "What should a short answer on Mitrata avoid doing to score well?",
+      "options": [
+        "Giving qualities in points",
+        "Stating a one-line definition",
+        "Retelling an invented friend story",
+        "Closing with lesson on trust"
+      ],
+      "correctIndex": 2,
+      "explanation": "Do not retell an invented story. Marks come from explaining the essayist idea of a true mitra by definition, qualities, contrast and lesson.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-2-ram-lakshman-parshuram-samvad-poetry": [
     {
       "question": "What event triggers Parshuram's anger in the Janakpur dialogue?",
@@ -1481,6 +2735,82 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-3-mamta-jaishankar-prasad": [
+    {
+      "question": "What does mamta principally mean in Jaishankar Prasad passage at theme level?",
+      "options": [
+        "Cold duty done without warmth",
+        "Tender selfless affection given without bargain",
+        "Pity shown from a superior position",
+        "Affection displayed only to win praise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mamta is tender selfless affection protecting and comforting without demanding repayment. Cold duty, proud pity and showy affection are its look-alikes.",
+      "tag": "Board"
+    },
+    {
+      "question": "Who wrote the prescribed gadya passage Mamta in the UP list?",
+      "options": [
+        "Ram Chandra Shukla",
+        "Rajendra Prasad",
+        "Bhagwat Sharan Upadhyay",
+        "Jaishankar Prasad"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mamta by Jaishankar Prasad is paired in the UP gadya list. Exact extract detail must still be taken from the prescribed school book.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which action best shows mamta rather than show of affection?",
+      "options": [
+        "Quiet daily care given without telling anyone",
+        "Care announced publicly to win praise",
+        "Help given only when repayment is sure",
+        "Duty finished correctly but coldly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mamta is quiet, regular and selfless care without hope of return. Public display, bargain and cold correctness point to its contrasts.",
+      "tag": "Board"
+    }
+  ],
+  "c10-hindi-4-bharatiya-sanskriti-aur-ajanta": [
+    {
+      "question": "Who wrote Bharatiya Sanskriti and what is its central revision idea?",
+      "options": [
+        "Bhagwat Sharan Upadhyay; caves and murals",
+        "Jai Prakash Bharati; moon reflection",
+        "Ram Chandra Shukla; true friendship",
+        "Rajendra Prasad; unity in diversity and tolerance"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bharatiya Sanskriti by Rajendra Prasad stresses unity in diversity, tolerance, continuity and respect for learning, not monument description.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which passage and author correctly match rock-cut caves and ancient narrative paintings?",
+      "options": [
+        "Ajanta by Bhagwat Sharan Upadhyay",
+        "Bharatiya Sanskriti by Rajendra Prasad",
+        "Mitrata by Ram Chandra Shukla",
+        "Mamta by Jaishankar Prasad"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ajanta by Bhagwat Sharan Upadhyay focuses on caves, murals, artistry and preservation. Swapping the two authors is the stated exam trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "How do the two paired passages together create cultural pride?",
+      "options": [
+        "Both describe only battle heroes",
+        "Sanskriti through living values, Ajanta through visible art heritage",
+        "Both reject tolerance and continuity",
+        "Both are travel diaries without values"
+      ],
+      "correctIndex": 1,
+      "explanation": "Values give culture living soul and monuments such as Ajanta give visible form. Preservation of art and practice of tolerance belong together.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-4-utsah-aur-at-nahi-rahi-poetry": [
     {
       "question": "What combined message do Nirala's two poems teach through nature?",
@@ -1516,6 +2846,44 @@
       ],
       "correctIndex": 3,
       "explanation": "Nirala's free verse uses clouds, growth and streams as symbols. Separate meanings first, then combine energy with perseverance.",
+      "tag": "Board"
+    }
+  ],
+  "c10-hindi-5-kya-likhun-aur-irshya-tu-na-gayi-mere-man-se": [
+    {
+      "question": "Who wrote Kya Likhun and what is its safe theme at title level?",
+      "options": [
+        "Ramdhari Singh Dinkar; envy in mind",
+        "Padumlal Punna Lal Bakshi; writer hesitation and responsibility",
+        "Jaishankar Prasad; tender affection",
+        "Rajendra Prasad; Indian culture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kya Likhun by Padumlal Punna Lal Bakshi reflects on what to write, honesty and duty to readers. Do not invent a specific occasion for it.",
+      "tag": "Board"
+    },
+    {
+      "question": "What inner flaw is examined in Irshya Tu Na Gayi Mere Man Se?",
+      "options": [
+        "Jealousy or envy staying in the mind",
+        "Writer choice of subject",
+        "Love of homeland",
+        "Wonder at moon reflection"
+      ],
+      "correctIndex": 0,
+      "explanation": "Irshya means jealousy or envy. Dinkar passage needs honest self-scrutiny, because envy spoils peace and hides behind criticism of others.",
+      "tag": "Board"
+    },
+    {
+      "question": "A player feels pain at a teammate praise and finds faults in him. What flaw is shown?",
+      "options": [
+        "Mamta as selfless care",
+        "Khand-kavya single episode",
+        "Popular science curiosity",
+        "Irshya disguised as criticism"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pain at another success is irshya, and fault-finding disguises envy as criticism. The cure begins by recognising envy within oneself.",
       "tag": "Board"
     }
   ],
@@ -1557,6 +2925,44 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-6-paani-mein-chanda-aur-chand-par-aadmi": [
+    {
+      "question": "Who wrote Paani Mein Chanda Aur Chand Par Aadmi in the UP gadya list?",
+      "options": [
+        "Jai Prakash Bharati",
+        "Bhagwat Sharan Upadhyay",
+        "Ramdhari Singh Dinkar",
+        "Padumlal Punna Lal Bakshi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jai Prakash Bharati is paired with this title. It is popular science prose moving from a familiar reflection to larger wonder.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does the moon appear bright in still water during a bucket observation?",
+      "options": [
+        "Real moon has fallen into water",
+        "A lamp is hidden under water",
+        "Water creates light by itself",
+        "Moonlight reflects from water surface as an image"
+      ],
+      "correctIndex": 3,
+      "explanation": "The bright shape is a reflection, not the moon itself. Still water shows it clearly, and movement breaks the image.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the correct curiosity chain developed in this passage?",
+      "options": [
+        "Arrival, reflection, forgetting, silence",
+        "Travel diary, battle, pride, duty",
+        "Sight, distance question, travel wonder, achievement",
+        "Moon in water, lamp belief, darkness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Curiosity moves observation to question to achievement. The wider lesson is that careful observation of ordinary things fuels discovery.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-6-sangatkar-poetry": [
     {
       "question": "Who is a sangatkar in the poem, and what skill makes the role important?",
@@ -1592,6 +2998,44 @@
       ],
       "correctIndex": 2,
       "explanation": "Beyond music, the poem extends its message to daily cooperation, where steady background help makes collective achievement possible.",
+      "tag": "Board"
+    }
+  ],
+  "c10-hindi-7-hindi-kavita-ka-itihas-ritikal-aur-aadhunik-kaal": [
+    {
+      "question": "What does Ritikal principally indicate about poetry of that period?",
+      "options": [
+        "Free modern lyric experiment",
+        "Courtly craft, metre, alankar and shringar rules",
+        "Bhakti surrender in sung pads",
+        "Patriotic call to national service"
+      ],
+      "correctIndex": 1,
+      "explanation": "Riti means method or rule. Ritikal poetry valued courtly patronage, polished wording, metre, figures and classified love situations.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why should Surdas and Tulsidas not be forced into the Ritikal label?",
+      "options": [
+        "They are modern lyric poets",
+        "They wrote only science prose",
+        "They are earlier bhakti poets of devotion",
+        "They belong to Ajanta art description"
+      ],
+      "correctIndex": 2,
+      "explanation": "Surdas and Tulsidas are earlier bhakti voices. Ritikal is courtly craft, so labelling every old poem Ritikal is the exam trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which description belongs to the modern nationalist direction in poetry?",
+      "options": [
+        "Motherland service, sacrifice and unity",
+        "Navika-bheda love classification",
+        "Courtly polish and compact suggestion",
+        "Only alankar counting exercises"
+      ],
+      "correctIndex": 0,
+      "explanation": "Modern nationalist poetry stresses patriotism, sacrifice and motherland images. Modern lyric direction instead stresses nature, feeling and inner experience.",
       "tag": "Board"
     }
   ],
@@ -1671,6 +3115,44 @@
       "tag": "Board"
     }
   ],
+  "c10-hindi-8-surdas-tulsidas-raskhan-aur-bihari": [
+    {
+      "question": "Which poet-selection pairing is correct for tender Krishna devotion in sung pad form?",
+      "options": [
+        "Bihari Lal; Bhakti Niti",
+        "Tulsidas; Dhanush Bhang",
+        "Surdas; pad",
+        "Raskhan; savaiya only as prose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Surdas pads centre loving Krishna devotion and surrender. Krishna plus pad points to Surdas in the identification key.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which Tulsidas selections are named in the UP scope list?",
+      "options": [
+        "Dhanush Bhang and Van Path Par",
+        "Pushp Ki Abhilasha and Jawani",
+        "Himalaya Se and Nadi",
+        "Bhakti Niti and Cheenti"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dhanush Bhang and Van Path Par are Ramayana episodes of strength, humility and obedient forest journey. Naming the episode secures prescribed-text marks.",
+      "tag": "Board"
+    },
+    {
+      "question": "What does Bhakti Niti by Bihari Lal unite in its title meaning?",
+      "options": [
+        "Court craft with love classification",
+        "Devotion with wise conduct",
+        "Nature wonder with moon travel",
+        "Friendship with flattery contrast"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bhakti is loving devotion and niti is wise conduct. Bihari compact verse joins faith with practical wisdom in daily living.",
+      "tag": "Board"
+    }
+  ],
   "c10-hindi-9-lakhnavi-andaz-prose": [
     {
       "question": "What exactly does Yashpal satirise in Lakhnavi Andaz through the manner-proud traveller?",
@@ -1707,6 +3189,82 @@
       "correctIndex": 2,
       "explanation": "Genuine culture is lived through humble and respectful behaviour, whereas performed refinement turns manners into a claim of superiority.",
       "tag": "Board"
+    }
+  ],
+  "c10-hindi-9-rashtriya-kavita-swadesh-prem-aur-haldighati": [
+    {
+      "question": "What does the flower desire in Pushp Ki Abhilasha by Makhan Lal Chaturvedi?",
+      "options": [
+        "To shine proudly on a garland",
+        "To be offered humbly in a worthy cause",
+        "To avoid all service and rest",
+        "To win praise for decoration"
+      ],
+      "correctIndex": 1,
+      "explanation": "The flower stands for life offered humbly in service without vanity. Pride and display are the trap contrasts for this poem.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which poet-work pair honours Bharat Mata as a sacred temple of unity?",
+      "options": [
+        "Shyam Narayan Pandey, Haldighati",
+        "Subhadra Kumari Chauhan, Jhansi memorial",
+        "Ramnaresh Tripathi, Jawani",
+        "Maithili Sharan Gupt, Bharatmata Ka Mandir Yah"
+      ],
+      "correctIndex": 3,
+      "explanation": "Gupt temple image turns love of land into sacred unity and service. Tag poet and work, then convert image into value.",
+      "tag": "Board"
+    },
+    {
+      "question": "What are the two prescribed works by Makhan Lal Chaturvedi in this group?",
+      "options": [
+        "Pushp Ki Abhilasha and Jawani",
+        "Swadesh Prem and Haldighati",
+        "Himalaya Se and Varsha Sundari",
+        "Dhanush Bhang and Van Path Par"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pushp teaches humble self-offering and Jawani calls youth to courage and action. Keeping the two rows separate avoids comparison errors.",
+      "tag": "Board"
+    }
+  ],
+  "c10-mathematics-1-goods-and-services-tax-gst": [
+    {
+      "question": "List price Rs. 2400, discount 10%, intra-state GST 12%. What are CGST and bill payable respectively?",
+      "options": [
+        "CGST Rs. 129.60 and bill Rs. 2419.20 on discounted value",
+        "CGST Rs. 144 and bill Rs. 2688 using undiscounted list price",
+        "CGST Rs. 259.20 and bill Rs. 2678.40 applying full rate twice",
+        "IGST Rs. 259.20 on inter-state supply despite same-state sale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Discount first: taxable value =2400-240=2160. Intra-state CGST at 6% =129.60, SGST same, bill=2160+129.60+129.60=2419.20 rupees. GST never applies to undiscounted list price.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Inclusive inter-state price Rs. 1180 includes 18% GST. What taxable value and IGST are hidden inside?",
+      "options": [
+        "Taxable Rs. 1180 and IGST Rs. 212.40 from inclusive amount",
+        "Taxable Rs. 1000 and IGST Rs. 180 by reversing 100/118 factor",
+        "Taxable Rs. 967.60 and IGST Rs. 212.40 from 18% inclusive",
+        "Taxable Rs. 1000 and IGST Rs. 180 split CGST SGST equally intra"
+      ],
+      "correctIndex": 1,
+      "explanation": "Reverse inclusive price: taxable =1180 x 100/118=1000. IGST 18% of 1000 is 180. Taking 18% of inclusive amount directly overstates taxable reduction incorrectly.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "When seller and buyer are in different states at 12% GST, which tax head amount applies once?",
+      "options": [
+        "CGST 6% plus SGST 6% charged as two separate heads",
+        "No GST charged because inter-state trade is tax exempt",
+        "IGST 6% only because half rate applies inter-state sales",
+        "IGST 12% once on taxable value after discount applied"
+      ],
+      "correctIndex": 3,
+      "explanation": "Inter-state supply uses IGST at full rate once. Intra-state splits same total into CGST and SGST each at half rate on discounted taxable value.",
+      "tag": "ICSE"
     }
   ],
   "c10-mathematics-1-real-numbers": [
@@ -1785,6 +3343,44 @@
       "tag": "Mixed"
     }
   ],
+  "c10-mathematics-10-factorisation-factor-and-remainder-theorems": [
+    {
+      "question": "Cubic x^3-4x^2+x+6 factorised fully after testing x=2 gives which product of linear factors?",
+      "options": [
+        "(x-2)(x-3)(x+1) expanding back to original cubic polynomial",
+        "(x+2)(x-3)(x+1) by using -2 evaluation for divisor x-2",
+        "(x-2)(x+3)(x-1) by reversing signs of quadratic quotient factors",
+        "(x-2)(x^2-2x-3) stopping before factorising quadratic quotient fully"
+      ],
+      "correctIndex": 0,
+      "explanation": "p(2)=0 so (x-2) factor. Quotient x^2-2x-3=(x-3)(x+1). Product expands to cubic, confirming factorisation cross-check method.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "If (x+1) is factor of x^3+2x^2+kx-3, correct substitution for factor theorem is at which x value?",
+      "options": [
+        "x = 1 because divisor written x+1 uses positive one value",
+        "x = 2 because constant term in cubic is -3 value here",
+        "x = -1 because x+1 = x-(-1) and p(-1) must equal zero",
+        "x = 0 because factor theorem always evaluates polynomial at zero"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divisor (x+a) means evaluate at -a. Here p(-1)=0 gives -1+2-k-3=0 so k=-2. Substituting +1 tests wrong divisor (x-1).",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Remainder on dividing p(x)=2x^3-3x^2+4x-5 by (x-2) equals p(2), which value?",
+      "options": [
+        "Remainder -5 because constant term alone is remainder always",
+        "Remainder 7 from 16-12+8-5 by remainder theorem substitution",
+        "Remainder 0 because (x-2) is automatically factor of every cubic",
+        "Remainder -2 because p(1) sum coefficients is used instead"
+      ],
+      "correctIndex": 1,
+      "explanation": "Remainder theorem: divisor (x-2) evaluate p(2)=7. p(1)=-2 is coefficient sum, different evaluation. Zero only if (x-2) actually factor.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-mathematics-11-areas-related-to-circles": [
     {
       "question": "A sector has radius $21 \\text{ cm}$ and central angle $90^\\circ$. Using $\\pi = 22/7$, what is its area?",
@@ -1823,6 +3419,82 @@
       "tag": "Mixed"
     }
   ],
+  "c10-mathematics-11-indices-exponents": [
+    {
+      "question": "Simplify (2^3 x 2^-2)/2^-4 using same-base laws. Which single power result is correct?",
+      "options": [
+        "2^-5 because dividing by negative exponent adds negative incorrectly",
+        "2^5 = 32 because exponent becomes 1-(-4)=5 after numerator 1",
+        "2^1 = 2 because division by 2^-4 is ignored in simplification",
+        "2^-1 = 1/2 because negative exponents always give negative values"
+      ],
+      "correctIndex": 1,
+      "explanation": "Numerator exponent 3-2=1. Division subtracts -4: 1-(-4)=5, result 32. Negative exponent means reciprocal, not necessarily negative final value.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Value of 8^(2/3) as fractional exponent representing root operations is which integer result?",
+      "options": [
+        "4 because cube root of 8 is 2, squared gives 4 exactly",
+        "16 because exponent numerator 2 is applied before root first",
+        "2 because only cube root is taken ignoring numerator power 2",
+        "1/4 because negative exponent interpretation reverses root result"
+      ],
+      "correctIndex": 0,
+      "explanation": "a^(m/n) is nth root of a^m: 8^(2/3)=(2)^2=4. Fractional exponent encodes root, with denominator giving root index in definition.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Solve 5^(2x-1) = sqrt(125). Converting sqrt(125) to 5^(3/2) gives x equal to what?",
+      "options": [
+        "x = 3/2 by equating only coefficients ignoring -1 exponent shift",
+        "x = 5/4 from 2x-1=3/2 after same-base exponent equality step",
+        "x = 3 from treating sqrt(125) as 5^3 without half exponent",
+        "x = 1/4 from subtracting exponents instead of equating them"
+      ],
+      "correctIndex": 1,
+      "explanation": "125=5^3, square root exponent half gives 5^(3/2). Equal bases imply 2x-1=3/2, so x=5/4 exact fractional answer retained.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-mathematics-12-logarithms": [
+    {
+      "question": "Given log10 2 = 0.3010, log10 8 using power law 8=2^3 equals which decimal value?",
+      "options": [
+        "0.9030 from 3 x 0.3010 after bringing exponent down as multiplier",
+        "0.6020 from doubling log value for power three incorrectly applied",
+        "3.3010 from adding log 2 three times to characteristic one extra",
+        "0.3010 unchanged because power law does not affect logarithm value"
+      ],
+      "correctIndex": 0,
+      "explanation": "log(M^n)=n log M. 8=2^3 so log8=3log2=0.9030. Power becomes multiplier outside log, mirroring exponent law (a^x)^n.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Evaluate log2 32 + log3 9 - log5 125 by converting each argument to its base power.",
+      "options": [
+        "Total 4 from 5 + 2 - 3 exponents of respective bases powers",
+        "Total 0 because logs with different bases always cancel each other",
+        "Total 10 from adding arguments 32+9-125 exponents incorrectly",
+        "Total 4 only if product law splits sums inside logarithms first"
+      ],
+      "correctIndex": 0,
+      "explanation": "32=2^5 =>5, 9=3^2=>2, 125=5^3=>3. Total 5+2-3=4. Definition log_aM=x iff a^x=M anchors each conversion.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which statement about log(M+N) versus log(MN) is correct for positive M and N values?",
+      "options": [
+        "log(M+N) equals log M + log N by product law always valid",
+        "log(MN) equals (log M)(log N) by power law multiplication rule",
+        "Product law requires multiplication inside log, never addition inside",
+        "Both expressions equal only when M and N are powers of ten"
+      ],
+      "correctIndex": 2,
+      "explanation": "Product law: log(MN)=logM+logN mirrors a^x a^y=a^(x+y). Addition inside log cannot split; arguments must stay positive and base valid.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-mathematics-12-surface-areas-and-volumes": [
     {
       "question": "A solid sphere of radius $3 \\text{ cm}$ is melted and recast into a cylinder of radius $3 \\text{ cm}$. Find the height of the cylinder.",
@@ -1859,6 +3531,44 @@
       "correctIndex": 0,
       "explanation": "Total surface area of a closed cuboid is $2(lb + bh + hl) = 2[(5 \\times 4) + (4 \\times 3) + (3 \\times 5)] \\text{ cm}^2 = 2[20 + 12 + 15] = 2 \\times 47 = 94 \\text{ cm}^2$. The final result is $94 \\text{ cm}^2$; $60 \\text{ cm}^3$ is volume, a different unit.",
       "tag": "Mixed"
+    }
+  ],
+  "c10-mathematics-13-coordinate-geometry-reflection-section-formula-and-lines": [
+    {
+      "question": "Distance between (1,2) and (4,6) using coordinate differences dx=3, dy=4 equals which length?",
+      "options": [
+        "Distance 7 from adding dx and dy without squaring Pythagoras values",
+        "Distance 5 from sqrt(3^2+4^2)=sqrt25 in 3-4-5 triangle form",
+        "Distance 25 from forgetting square root after summing squares inside",
+        "Distance 1 from subtracting coordinates in wrong paired order only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Distance formula sqrt((x2-x1)^2+(y2-y1)^2)=sqrt(9+16)=5 units. Squaring removes signs; differences can be taken in either order safely.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Point dividing (2,3) to (8,9) internally in ratio 2:1 is found by section formula as which point?",
+      "options": [
+        "Point (4,5) midpoint average ignoring unequal ratio weights given",
+        "Point (6,7) from ((2x8+1x2)/3,(2x9+1x3)/3) with crossed weights",
+        "Point (5,6) by applying weights to nearer endpoints directly wrongly",
+        "Point (8,9) second endpoint because larger weight selects endpoint"
+      ],
+      "correctIndex": 1,
+      "explanation": "Section weights cross: m multiplies second point. ((16+2)/3,(18+3)/3)=(6,7), closer to (8,9). Applying weights uncrossed is classic trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Line through (1,1),(3,5) has slope 2. Perpendicular through (0,2) equation is what in standard form?",
+      "options": [
+        "y - 2 = 2x from parallel slope mistake copying given line slope",
+        "x - 2y + 4 = 0 from using slope 2 for perpendicular line itself",
+        "x + 2y - 4 = 0 from slope -1/2 point-slope rearranged correctly",
+        "Slope undefined because perpendicular line through origin point vertical"
+      ],
+      "correctIndex": 2,
+      "explanation": "Perpendicular slopes product -1: given slope2 gives -1/2. Through (0,2): y-2=-x/2 rearranged x+2y-4=0. Parallel would keep slope2.",
+      "tag": "ICSE"
     }
   ],
   "c10-mathematics-13-statistics": [
@@ -1937,6 +3647,44 @@
       "tag": "Mixed"
     }
   ],
+  "c10-mathematics-2-banking-recurring-deposit-interest": [
+    {
+      "question": "Rs. 1000 monthly for 12 months at 6% p.a. RD interest uses period sum 78. What interest is earned?",
+      "options": [
+        "Rs. 720 if every instalment earns full year interest",
+        "Rs. 3900 if division by 12 for annual rate is omitted",
+        "Rs. 390 from 1000 x 78 x 6/1200 month-units calculation",
+        "Rs. 65 if only last instalment period is counted singly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Periods run 12 down to 1 summing 78. Interest =1000x78x6/1200=390 rupees. Full-term on all instalments overstates; omitting /12 inflates tenfold in this trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Total deposited in RD is Rs. 60000 for 24 x Rs.2500 instalments. Maturity at Rs.3125 interest is what?",
+      "options": [
+        "Rs. 60000 because maturity means principal deposited only",
+        "Rs. 3125 because interest alone is called maturity value",
+        "Rs. 66250 if interest is added twice to deposits mistakenly",
+        "Rs. 63125 consisting principal plus RD interest earned"
+      ],
+      "correctIndex": 3,
+      "explanation": "Maturity value = total deposited nx plus interest I. Here 60000+3125=63125 rupees. Interest alone is smaller component, not amount received at end term.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why does RD formula contain n(n+1)/2 instead of simply n for interest period sum?",
+      "options": [
+        "Because compounding doubles periods after sixth monthly deposit",
+        "Because bank charges interest only on first n months fully",
+        "Because instalments remain for n, n-1 down to 1 months in sequence",
+        "Because maturity value excludes deposits made in final month"
+      ],
+      "correctIndex": 2,
+      "explanation": "First instalment stays longest, last shortest. Sum 1+...+n = n(n+1)/2 month-units multiplies monthly instalment and monthly rate R/1200 for I.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-mathematics-2-polynomials": [
     {
       "question": "For the quadratic polynomial $p(x) = 2x^2 - 8x + 6$, what are the sum and product of its zeroes?",
@@ -2011,6 +3759,82 @@
       "correctIndex": 3,
       "explanation": "Infinite solutions (coincident lines) require $a_1/a_2 = b_1/b_2 = c_1/c_2$. Here $2/4 = 3/6 = 1/2$, so $6/k = 1/2$, giving $k = 12$. The final result is $k=12$ (unitless).",
       "tag": "Mixed"
+    }
+  ],
+  "c10-mathematics-3-shares-and-dividends": [
+    {
+      "question": "400 shares, face Rs.100, market Rs.125, dividend 8%. What annual income and investment are correct?",
+      "options": [
+        "Income Rs.4000 on investment Rs.40000 using face for cost",
+        "Income Rs.3200 on investment Rs.50000 using respective values",
+        "Income Rs.5000 on investment Rs.3200 swapping face market roles",
+        "Income Rs.3200 on investment Rs.3200 ignoring market value entirely"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividend per share 8% of face 100 =8, income 3200. Investment at market 125 x400=50000. Face feeds dividend, market decides money spent trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Face Rs.100 share bought at Rs.85 with 12% dividend. Return percent on money invested is approximately?",
+      "options": [
+        "14.12% from Rs.12 income per Rs.85 invested per share",
+        "12% exactly because dividend percent always equals return percent",
+        "10.20% from 12% applied wrongly to market value income",
+        "8.50% from discount amount divided by face value rupees"
+      ],
+      "correctIndex": 0,
+      "explanation": "Income per share =12% of face =12 rupees. Return =12/85x100=14.12%. Discount lowers investment denominator, raising return above dividend percent.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Market value Rs.150 for face Rs.100 share describes which premium or discount position per share?",
+      "options": [
+        "Discount Rs.50 because market is below face value level",
+        "At par because trading price equals printed face value",
+        "Premium Rs.20 because face exceeds market by that amount",
+        "Premium Rs.50 because market exceeds face value by Rs.50"
+      ],
+      "correctIndex": 3,
+      "explanation": "Above face is premium: 150-100=50 premium per share. Below face is discount, equal is at par. Calculation still uses given market value for cost.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-mathematics-4-linear-inequations-in-one-variable": [
+    {
+      "question": "Solve -2x > 6 for real x. Which solution and boundary marking are correct on number line?",
+      "options": [
+        "x > -3 with filled circle at -3 shading rightwards",
+        "x < -3 with open circle at -3 shading leftwards correctly",
+        "x < -3 with filled circle at -3 shading rightwards wrongly",
+        "x > -3 with open circle at -3 shading leftwards direction"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dividing by -2 reverses sign: x<-3. Strict inequality excludes -3, so open circle and shading left. Forgetting reversal is classic trap in this chapter.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Integer solutions of 2 <= x < 5 are listed correctly as which bounded set with count three?",
+      "options": [
+        "{2,3,4,5} with four values including excluded upper boundary 5",
+        "{1,2,3,4} with four values including excluded lower value 1",
+        "{2,3,4} with first 2 last 4 count last-first+1 equals 3",
+        "{3,4,5} with three values shifting both boundaries incorrectly"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lower <= includes 2 filled circle, upper < excludes 5 open circle. Integers 2,3,4 count =4-2+1=3. Boundary inclusion decides listing before counting.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Solve 3x - 5 <= 7 for real x. Which final solution set is obtained after dividing by positive 3?",
+      "options": [
+        "x <= 4 with filled circle at 4 and shading left side",
+        "x >= 4 with filled circle at 4 and shading right side",
+        "x < 4 with open circle at 4 excluding boundary value",
+        "x <= 12 with no division step applied to coefficient 3"
+      ],
+      "correctIndex": 0,
+      "explanation": "Add 5 gives 3x<=12; positive division preserves <= giving x<=4. Filled circle includes 4. No sign reversal occurs for positive divisor here.",
+      "tag": "ICSE"
     }
   ],
   "c10-mathematics-4-quadratic-equations": [
@@ -2089,6 +3913,82 @@
       "tag": "Mixed"
     }
   ],
+  "c10-mathematics-5-quadratic-equations-in-one-variable": [
+    {
+      "question": "For 2x^2 - 4x - 6 = 0, discriminant D is 64. What roots does quadratic formula give correctly?",
+      "options": [
+        "x = -3 or x = 1 by reversing signs of b and c",
+        "x = 1 or x = -3 by using denominator a instead of 2a",
+        "x = 3 or x = -1 from [4 ± 8]/4 after bracketing negatives",
+        "No real roots because D is positive perfect square value"
+      ],
+      "correctIndex": 2,
+      "explanation": "a=2,b=-4,c=-6, D=16+48=64. Formula gives (4±8)/4 =3 or -1. Sign errors in -b or -4ac reverse roots incorrectly in trap options.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Equation x^2 + kx + 12 = 0 has equal roots. Which discriminant equation determines k values?",
+      "options": [
+        "k^2 - 48 = 0 giving k = ±4√3 from D = 0 condition",
+        "k^2 + 48 = 0 giving no real k for equal roots case",
+        "12k - 4 = 0 giving k = 1/3 from product relation alone",
+        "-k/1 = 12 giving k = -12 from sum of roots only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Equal roots iff D=b^2-4ac=0. Here k^2-48=0, so k=±4√3. Sum/product alone do not encode equality without discriminant condition.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Solving x^2 = 5x by cancelling x on both sides loses which valid root and why?",
+      "options": [
+        "x = 5 lost because factorisation requires dividing by 5 first",
+        "x = -5 lost because moving terms changes sign of root",
+        "Both roots lost because standard form requires a not zero",
+        "x = 0 lost because division by possible zero assumes x nonzero"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bring terms together: x(x-5)=0 gives x=0 or 5. Cancelling x divides by zero when x=0, silently deleting that root trap.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-mathematics-6-rational-fractional-equations": [
+    {
+      "question": "Solve 5/(x-2) = 3/(x+2) + 2. Which roots survive after restrictions x not equal ±2?",
+      "options": [
+        "x = 4 or x = -3, neither excluded by original denominators",
+        "x = 2 or x = -3, accepting value making denominator zero",
+        "x = -4 or x = 3 from sign reversal during LCM clearing",
+        "x = 2 only because cleared quadratic root must be extraneous"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiply all terms by (x-2)(x+2), get x^2-x-12=0, roots 4 and -3. Neither restriction ±2, so both satisfy original rational equation.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Reciprocal pair (x+1)/(x-1) - (x-1)/(x+1) simplifies to which expression for x not ±1?",
+      "options": [
+        "4/(x^2-1) with numerator independent of variable x value",
+        "4x/(x^2-1) after combining over common denominator correctly",
+        "(x^2-1)/(4x) as reciprocal of simplified difference expression",
+        "2x/(x-1) after cancelling denominators without restrictions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Difference over common denominator x^2-1 gives 4x/(x^2-1), valid only x≠±1. Recognising pair simplifies equation to manageable quadratic after cross-multiplication.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A cleared quadratic gives root equal to an excluded value. What must be done with that candidate root?",
+      "options": [
+        "Accept it because it satisfies the cleared polynomial equation",
+        "Keep it if numerator also becomes zero at same x value",
+        "Reject it explicitly because original denominator becomes zero there",
+        "Replace it with nearest integer that avoids denominator zero"
+      ],
+      "correctIndex": 2,
+      "explanation": "Extraneous roots arise from clearing denominators. Any candidate making an original denominator zero is undefined in original equation and must be explicitly rejected.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-mathematics-6-triangles": [
     {
       "question": "In $\\triangle ABC$, $D$ on $AB$ and $E$ on $AC$ satisfy $DE \\parallel BC$, with $AD = 2 \\text{ cm}$, $DB = 4 \\text{ cm}$ and $AE = 3 \\text{ cm}$. Find $EC$.",
@@ -2165,6 +4065,44 @@
       "tag": "Mixed"
     }
   ],
+  "c10-mathematics-7-ratio-proportion-and-continued-proportion": [
+    {
+      "question": "Mean proportional between 8 and 18 in continued proportion 8:b::b:18 is which positive value?",
+      "options": [
+        "b = 13 as arithmetic average of the two extreme values 8,18",
+        "b = 144 as product ac without taking required square root",
+        "b = 12 because b^2 = 8x18 = 144 and positive root taken",
+        "b = 9 as half of second extreme value 18 in proportion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Continued proportion gives b^2=ac=144, positive b=12. Check 8:12::12:18 both simplify 2:3. Losing squared middle term gives wrong product trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "If (x+y)/(x-y) = 5/2, componendo-dividendo gives x:y equal to which simplified ratio?",
+      "options": [
+        "x:y = 7:3 from (5+2):(5-2) applied in reverse correctly",
+        "x:y = 5:2 unchanged because fraction already is ratio x:y",
+        "x:y = 3:7 by inverting componendo-dividendo result incorrectly",
+        "x:y = 7:5 by adding numerator terms without subtracting denominators"
+      ],
+      "correctIndex": 0,
+      "explanation": "Apply componendo-dividendo reverse: x/y=(5+2)/(5-2)=7/3. Check (7+3)/(7-3)=5/2. Denominators a-b and c-d must be non-zero.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Fourth proportional d in 2:3::8:d satisfies ad = bc. What value of d is obtained correctly?",
+      "options": [
+        "d = 8/3 from inverting ratio without cross-multiplication step",
+        "d = 16 from adding extremes and means products together directly",
+        "d = 3 from setting d equal to second mean term in proportion",
+        "d = 12 from d = bc/a = 3x8/2 using extremes-means product"
+      ],
+      "correctIndex": 3,
+      "explanation": "Proportion means a/b=c/d, cross-multiply ad=bc. With a=2,b=3,c=8, d=24/2=12. Extremes a,d pair against means b,c in product rule.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-mathematics-8-introduction-to-trigonometry": [
     {
       "question": "For an acute angle $\\theta$ in a right triangle, $\\sin\\theta = 3/5$. What is $\\cos\\theta$?",
@@ -2203,6 +4141,82 @@
       "tag": "Mixed"
     }
   ],
+  "c10-mathematics-8-matrices-2-x-2": [
+    {
+      "question": "For A=[[2,3],[1,4]], B=[[5,0],[2,1]], what is AB by rows-times-columns method?",
+      "options": [
+        "AB = [[10,0],[2,4]] from multiplying corresponding entries only",
+        "AB = [[16,3],[13,4]] from row-column sums for each entry",
+        "AB = [[23,19],[5,13]] from adding entries before multiplying terms",
+        "AB = [[7,3],[3,5]] from adding matrices A and B entrywise"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top-left 2x5+3x2=16, top-right 3, bottom-left13, bottom-right4. Corresponding-entry multiplication is trap; AB need not equal BA even when both exist.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "For A=[[3,1],[0,2]], B=[[1,5],[2,0]], evaluating 2A+B entrywise gives which 2x2 matrix?",
+      "options": [
+        "2A+B = [[7,7],[2,4]] after scalar then entrywise addition",
+        "2A+B = [[4,6],[2,2]] by adding scalar only to first entry",
+        "2A+B = [[4,12],[2,2]] by multiplying B entries instead of A first",
+        "2A+B undefined because scalar multiplication requires square matrices"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scale every entry: 2A=[[6,2],[0,4]], add B gives [[7,7],[2,4]]. Same order required for addition; scalar applies before combining matrices.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Identity matrix I for 2x2 matrices satisfies AI = IA = A for square A. What is I correctly?",
+      "options": [
+        "I = [[0,0],[0,0]] null matrix with all entries zero values",
+        "I = [[1,1],[1,1]] with ones in every entry of matrix array",
+        "I = [[2,0],[0,2]] scalar multiple two acting like identity twice",
+        "I = [[1,0],[0,1]] with leading diagonal ones and off-diagonal zeros"
+      ],
+      "correctIndex": 3,
+      "explanation": "Identity has ones on leading diagonal, zeros elsewhere, leaving square A unchanged. Null matrix has all zeros and A times null gives null, not A.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-mathematics-9-arithmetic-and-geometric-progressions": [
+    {
+      "question": "AP 7,10,13,... has a=7,d=3. What are 20th term and sum of first 20 terms using n-1 steps?",
+      "options": [
+        "a20 = 67 and S20 = 740 using n steps instead of n-1",
+        "a20 = 64 and S20 = 710 from 7+19x3 and pair-sum formula",
+        "a20 = 61 and S20 = 680 using 18 steps from first term",
+        "a20 = 64 and S20 = 1280 doubling sum formula incorrectly"
+      ],
+      "correctIndex": 1,
+      "explanation": "nth term uses n-1 steps: 7+19(3)=64. Sum =10(2x7+19x3)=710, also 10(first+last). Off-by-one n trap changes term and sum values.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Two arithmetic means inserted between 5 and 20 create AP with common difference equal to what?",
+      "options": [
+        "d = 15/2 using number of means as divisor intervals count",
+        "d = 7.5 from dividing difference by two means only value",
+        "d = 3 from dividing total terms count by endpoint difference",
+        "d = 5 from (20-5)/(2+1) with three intervals between endpoints"
+      ],
+      "correctIndex": 3,
+      "explanation": "m means give m+2 terms and m+1 intervals. d=(20-5)/3=5, means 10 and15. Counting m intervals instead of m+1 is central trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "GP 3,6,12,... sum to 8 terms equals which value using S8 formula with r=2?",
+      "options": [
+        "S8 = 765 from 3(2^8-1)/(2-1) and doubling terms check",
+        "S8 = 384 because last term a8 is mistaken for total sum",
+        "S8 = 24 from na formula incorrectly applied when r equals 2",
+        "S8 = 255 from omitting first term factor a=3 in formula"
+      ],
+      "correctIndex": 0,
+      "explanation": "S8=3(256-1)=765. GP sum formula invalid for r=1 where S=na; here r=2 so use a(r^n-1)/(r-1) carefully.",
+      "tag": "ICSE"
+    }
+  ],
   "c10-mathematics-9-some-applications-of-trigonometry": [
     {
       "question": "From a point $20 \\text{ m}$ from the foot of a tower, the angle of elevation of the top is $45^\\circ$. What is the height of the tower?",
@@ -2239,6 +4253,462 @@
       "correctIndex": 0,
       "explanation": "Using $h = d\\tan\\theta$: $h = 60 \\text{ m} \\times \\tan 30^\\circ = 60 \\text{ m} \\times (1/\\sqrt{3}) = 20\\sqrt{3} \\text{ m}$. The final result is $20\\sqrt{3} \\text{ m}$ (approximately $34.64 \\text{ m}$).",
       "tag": "Mixed"
+    }
+  ],
+  "c10-physics-1-force-motion-and-turning-effect": [
+    {
+      "question": "A very large force acts on a pivoted door along a line passing exactly through the pivot. What is its turning moment about the pivot?",
+      "options": [
+        "Very large, because the force is large",
+        "Zero, because perpendicular distance is zero",
+        "Equal to force divided by distance",
+        "Maximum along the door edge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Moment is $M = F \\times d$ using perpendicular distance. When the line of action passes through the pivot, $d = 0$, so moment is zero however large the force is.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A $240\\ \\text{N}$ child sits $1.5\\ \\text{m}$ from a seesaw pivot. What weight at $1.0\\ \\text{m}$ on the other side balances the seesaw horizontally?",
+      "options": [
+        "$160\\ \\text{N}$",
+        "$240\\ \\text{N}$",
+        "$360\\ \\text{N}$",
+        "$900\\ \\text{N}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "For equilibrium $W \\times 1.0 = 240 \\times 1.5$, so $W = 360\\ \\text{N}$. Clockwise and anticlockwise moments must be equal about the same pivot.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "On a velocity-time graph for straight-line motion, which features give acceleration and displacement respectively?",
+      "options": [
+        "Area gives acceleration; gradient gives displacement",
+        "Gradient gives acceleration; area gives displacement",
+        "Intercept gives acceleration; gradient gives displacement",
+        "Both are given by the intercept on the time axis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gradient of a velocity-time graph is rate of change of velocity, i.e. acceleration. Area under the graph is velocity multiplied by time, i.e. displacement.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-10-domestic-electricity-power-bills-and-safety": [
+    {
+      "question": "In normal domestic use, through which wire does current return from an appliance to the supply?",
+      "options": [
+        "Earth wire",
+        "Live wire",
+        "Neutral wire",
+        "Fuse wire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Current flows out through live and returns through neutral. Earth is a safety path only and carries no normal load current.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Where should a fuse or MCB be connected for household overload protection, and why there?",
+      "options": [
+        "In earth wire, to carry load current",
+        "In neutral wire only, after appliance",
+        "In parallel with appliance",
+        "In series in live wire, before the circuit"
+      ],
+      "correctIndex": 3,
+      "explanation": "Protection sits in series in the live wire so excess current melts the fuse or trips the MCB and breaks supply to the appliance circuit.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A $500\\ \\text{W}$ appliance runs for $4$ hours. How many electrical units of energy does it consume?",
+      "options": [
+        "$2000$ units",
+        "$2$ units",
+        "$0.5$ units",
+        "$4000$ units"
+      ],
+      "correctIndex": 1,
+      "explanation": "Energy is $0.5\\ \\text{kW} \\times 4\\ \\text{h} = 2\\ \\text{kWh}$, i.e. $2$ units. One unit equals $1\\ \\text{kWh} = 3.6 \\times 10^{6}\\ \\text{J}$.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-11-magnetism-and-electromagnetic-induction": [
+    {
+      "question": "Which Fleming hand is used for motor effect force, and what does its thumb represent?",
+      "options": [
+        "Right hand; thumb is induced current",
+        "Left hand; thumb is force on conductor",
+        "Right hand; thumb is motion of conductor",
+        "Left hand; thumb is magnetic field"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fleming left hand is for motor effect: thumb Force, first finger Field, middle finger Current. Right hand is for generator-induced current.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A transformer designed for AC supply is connected to steady DC of same voltage. What secondary output is expected ideally?",
+      "options": [
+        "Same AC voltage as primary",
+        "Zero output, because flux does not change",
+        "Double voltage due to DC resistance",
+        "Output only if core is copper"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transformers work by mutual induction with changing flux on AC only. Steady DC gives constant flux after switching, so ideal secondary voltage is about zero.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A $0.20\\ \\text{m}$ conductor carries $5\\ \\text{A}$ perpendicular to a $0.30\\ \\text{T}$ field. What is motor force on it?",
+      "options": [
+        "$0.030\\ \\text{N}$",
+        "$1.5\\ \\text{N}$",
+        "$0.30\\ \\text{N}$",
+        "$3.0\\ \\text{N}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$F = BIL\\sin\\theta = 0.30 \\times 5 \\times 0.20 \\times 1 = 0.30\\ \\text{N}$, perpendicular to both field and current. Reversing one alone reverses force.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-12-radioactivity-and-modern-physics": [
+    {
+      "question": "In alpha decay, how do mass number $A$ and atomic number $Z$ of the daughter nucleus change?",
+      "options": [
+        "$A$ unchanged, $Z$ increases by $1$",
+        "$A$ falls by $4$, $Z$ falls by $2$",
+        "$A$ and $Z$ both unchanged",
+        "$A$ falls by $2$, $Z$ falls by $4$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alpha particle is $^{4}_{2}He$. Conservation gives daughter $A-4$ and $Z-2$, as in $^{238}_{92}U \\rightarrow {}^{234}_{90}Th + {}^{4}_{2}He$.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "What changes occur in a nucleus when only gamma emission takes place after alpha or beta decay?",
+      "options": [
+        "Only energy leaves; $A$ and $Z$ unchanged",
+        "$A$ decreases by $4$ and $Z$ by $2$",
+        "$Z$ increases by $1$ with electron emission",
+        "Proton number doubles due to photons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gamma rays are energetic photons carrying excess nuclear energy. They change neither proton number nor mass number, unlike alpha and betaMinus emissions.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A $800\\ \\text{g}$ isotope has half-life $6$ days. How much remains after $18$ days?",
+      "options": [
+        "$400\\ \\text{g}$",
+        "$200\\ \\text{g}$",
+        "$100\\ \\text{g}$",
+        "Zero, after two half-lives"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eighteen days is three half-lives. Remaining fraction is $(1/2)^{3} = 1/8$, so $800/8 = 100\\ \\text{g}$. Half-life means halving each period, not complete decay in two periods.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-2-work-energy-and-power": [
+    {
+      "question": "A moving trolley has its speed doubled while its mass remains unchanged. By what factor does its kinetic energy change?",
+      "options": [
+        "It doubles",
+        "It halves",
+        "It becomes four times",
+        "It remains unchanged"
+      ],
+      "correctIndex": 2,
+      "explanation": "$KE = \\frac{1}{2}mv^{2}$ depends on speed squared. Doubling $v$ makes $v^{2}$ four times larger, so kinetic energy becomes four times.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A worker carries a heavy bag horizontally at constant height without accelerating it. What work is done against gravity during this horizontal carrying?",
+      "options": [
+        "Zero work, because there is no vertical displacement",
+        "Weight multiplied by horizontal distance travelled",
+        "Maximum work, because the bag is heavy",
+        "Positive work equal to power multiplied by time"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gravity acts vertically, but displacement is horizontal. With no vertical displacement, work against gravity is zero; only vertical height gained matters for $mgh$.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "What are the SI units of work done and power, and which formula gives average power correctly?",
+      "options": [
+        "Work in joules; power in watts; $P = W/t$",
+        "Work in watts; power in joules; $P = Wt$",
+        "Work in joules; power in joules; $P = W \\times t$",
+        "Work in newtons; power in watts; $P = F/t$"
+      ],
+      "correctIndex": 0,
+      "explanation": "Work is measured in joules and power, the rate of doing work, in watts. Average power is $P = W/t = Fv$ for steady motion, not work multiplied by time.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-3-machines-levers-pulleys-and-efficiency": [
+    {
+      "question": "A machine lifts a $600\\ \\text{N}$ load with an effort of $150\\ \\text{N}$. What is its mechanical advantage?",
+      "options": [
+        "$0.25$",
+        "$4$",
+        "$6$",
+        "$450\\ \\text{N}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$MA = \\text{Load}/\\text{Effort} = 600/150 = 4$. MA is a ratio between forces and has no unit; swapping load and effort gives the trap value.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which lever arrangement correctly describes tweezers and their mechanical advantage tendency?",
+      "options": [
+        "Class II, load in middle, $MA > 1$",
+        "Class I, fulcrum in middle, $MA$ always $>1$",
+        "Class III, effort in middle, $MA < 1$",
+        "Class III, effort in middle, $MA > 1$ always"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tweezers have effort between fulcrum and load, so they are Class III. They sacrifice force for distance and speed, giving ideal $MA < 1$.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A pulley system has $MA = 3$ and $VR = 5$. What is its efficiency, and why is it below $100\\%$?",
+      "options": [
+        "$167\\%$, because $VR/MA$ exceeds one",
+        "$60\\%$, because real machines lose work to friction",
+        "$80\\%$, because $VR - MA = 2$",
+        "$100\\%$, because $MA$ and $VR$ are both ratios"
+      ],
+      "correctIndex": 1,
+      "explanation": "Efficiency is $\\eta = MA/VR \\times 100\\% = 3/5 \\times 100\\% = 60\\%$. Real machines lose input work to friction and moving their own parts.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-4-pressure-in-fluids-and-upthrust": [
+    {
+      "question": "A $300\\ \\text{N}$ box rests on $0.02\\ \\text{m}^{2}$ contact area. If the contact area is doubled, what happens to pressure on the floor?",
+      "options": [
+        "Pressure doubles to $30000\\ \\text{Pa}$",
+        "Pressure halves from $15000\\ \\text{Pa}$ to $7500\\ \\text{Pa}$",
+        "Pressure remains $15000\\ \\text{Pa}$",
+        "Pressure becomes four times larger"
+      ],
+      "correctIndex": 1,
+      "explanation": "Initially $P = 300/0.02 = 15000\\ \\text{Pa}$. Since $P = F/A$, doubling area at same force halves pressure to $7500\\ \\text{Pa}$.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Water is poured into containers of different shapes but the depth at a point is the same. How does liquid pressure at that depth compare?",
+      "options": [
+        "Greater in the widest container",
+        "Greater in the narrowest container",
+        "Same, because it depends on depth and density only",
+        "Zero if the container is narrow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gauge pressure is $P = \\rho gh$. It depends on liquid density and depth, not on container shape, width or total volume of liquid.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A fully immersed incompressible block is taken deeper in water without changing displaced volume. What happens to its upthrust?",
+      "options": [
+        "Upthrust increases in proportion to depth",
+        "Upthrust decreases to zero at large depth",
+        "Upthrust stays the same, equal to weight displaced",
+        "Upthrust becomes equal to atmospheric pressure"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Archimedes principle upthrust equals weight of fluid displaced. For a fully immersed incompressible body displaced volume is unchanged with depth, so upthrust is unchanged.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-5-heat-temperature-and-calorimetry": [
+    {
+      "question": "How much heat is needed to raise $0.30\\ \\text{kg}$ water by $20\\ \\text{K}$, taking $c = 4200\\ \\text{J/kg K}$?",
+      "options": [
+        "$2520\\ \\text{J}$",
+        "$25200\\ \\text{J}$",
+        "$126000\\ \\text{J}$",
+        "$4200\\ \\text{J}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "$Q = mc\\Delta\\theta = 0.30 \\times 4200 \\times 20 = 25200\\ \\text{J}$. Mass must be in kilograms when $c$ is per kilogram; decimal slips in mass or temperature rise are common traps.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "During melting of pure ice at $0^{\\circ}\\text{C}$, heat continues to be supplied. What happens to temperature and to the supplied energy?",
+      "options": [
+        "Temperature rises steadily and bonds strengthen",
+        "Temperature stays constant while latent heat breaks bonds",
+        "Temperature falls because ice absorbs all heat",
+        "Temperature rises only after all ice has melted"
+      ],
+      "correctIndex": 1,
+      "explanation": "Melting uses $Q = mL_{f}$ at constant temperature. Energy loosens the crystal structure instead of increasing average particle kinetic energy, giving a plateau on the heating curve.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which statement correctly distinguishes heat capacity from specific heat capacity of a substance?",
+      "options": [
+        "Heat capacity is per kilogram; specific heat is for whole body",
+        "Both are independent of mass taken",
+        "Heat capacity depends on mass; specific heat is a substance property",
+        "Specific heat depends on mass; heat capacity is per kilogram"
+      ],
+      "correctIndex": 2,
+      "explanation": "Heat capacity $C = mc$ is for the whole sample in $\\text{J/K}$ and grows with mass. Specific heat capacity $c$ in $\\text{J/kg K}$ is per kilogram and is a property of the substance.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-6-refraction-of-light-and-lenses": [
+    {
+      "question": "A ray goes from glass into air and bends away from the normal. Angles in this refraction are measured from which line?",
+      "options": [
+        "The glass-air surface",
+        "The normal at the point of incidence",
+        "The emergent ray direction",
+        "The tangent to the surface"
+      ],
+      "correctIndex": 1,
+      "explanation": "Angles of incidence and refraction are always measured from the normal. Denser to rarer travel bends away from the normal, rarer to denser towards it.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A convex lens has focal length $10\\ \\text{cm}$. What is its power in dioptres when focal length is correctly converted?",
+      "options": [
+        "$+0.1\\ \\text{D}$",
+        "$+100\\ \\text{D}$",
+        "$+10\\ \\text{D}$",
+        "$-10\\ \\text{D}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "Power is $P = 1/f$ with $f$ in metres. Here $f = 0.10\\ \\text{m}$, so $P = +10\\ \\text{D}$ for a convex lens; using centimetres directly is the trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Where should an object be placed for a convex lens to work as a magnifying glass giving an erect magnified virtual image?",
+      "options": [
+        "Within focal length, between lens and focus",
+        "Exactly at focus, giving image at infinity",
+        "Beyond $2F$, giving diminished real image",
+        "At twice focal length"
+      ],
+      "correctIndex": 0,
+      "explanation": "As a magnifier the object lies within $F$ of a convex lens. It forms an erect, magnified virtual image on the same side; at focus the image forms at infinity.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-7-total-internal-reflection-prism-and-the-spectrum": [
+    {
+      "question": "Light in air strikes a glass surface at a large angle. Can total internal reflection occur on entering glass from air?",
+      "options": [
+        "Yes, at any angle above $42^{\\circ}$",
+        "No, TIR needs travel from denser to rarer medium",
+        "Yes, if light is white",
+        "Only if the glass is a prism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Total internal reflection requires denser-to-rarer travel and incidence beyond critical angle. Air-to-glass is rarer to denser, so TIR is impossible regardless of angle.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A ray in a medium of $\\mu = 1.50$ hits the boundary with air at exactly critical angle. What does the refracted ray do?",
+      "options": [
+        "It returns into the denser medium",
+        "It is absorbed at the surface",
+        "It travels along the boundary surface",
+        "It bends towards the normal in air"
+      ],
+      "correctIndex": 2,
+      "explanation": "At critical angle $\\sin C = 1/\\mu$ and the refracted ray grazes along the interface at $90^{\\circ}$ to the normal. Beyond $C$, it reflects back inside.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "In prism dispersion of white light, which colour deviates most and which deviates least?",
+      "options": [
+        "Red most, violet least",
+        "Violet most, red least",
+        "Green most, yellow least",
+        "All colours deviate equally"
+      ],
+      "correctIndex": 1,
+      "explanation": "Refractive index varies with wavelength, so violet deviates most and red least, giving VIBGYOR. The prism separates colours already present in white light.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-8-sound-echo-and-resonance": [
+    {
+      "question": "An echo returns after $1.0\\ \\text{s}$ in air where sound speed is $340\\ \\text{m/s}$. What is the distance to the reflector?",
+      "options": [
+        "$340\\ \\text{m}$",
+        "$170\\ \\text{m}$",
+        "$17\\ \\text{m}$",
+        "$34\\ \\text{m}$"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sound travels out and back, so $d = vt/2 = 340 \\times 1.0/2 = 170\\ \\text{m}$. Forgetting the factor of two is the common SONAR and echo trap.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "When does resonance produce maximum amplitude in a forced vibration?",
+      "options": [
+        "When driving force is strongest, regardless of frequency",
+        "When damping is maximum",
+        "When driving frequency equals natural frequency",
+        "When amplitude becomes zero due to friction"
+      ],
+      "correctIndex": 2,
+      "explanation": "Resonance needs frequency matching: forced frequency equals natural frequency. Energy transfer is then most effective each cycle, giving maximum amplitude.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Which pair correctly links pitch and loudness to measurable wave properties?",
+      "options": [
+        "Pitch by amplitude; loudness by frequency",
+        "Pitch by frequency; loudness mainly by amplitude",
+        "Pitch by harmonics only; loudness by wavelength",
+        "Pitch by intensity; loudness by speed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frequency determines pitch, while amplitude mainly determines loudness as a sensation. Intensity in $\\text{W/m}^{2}$ is physical energy flux, and harmonics decide quality.",
+      "tag": "ICSE"
+    }
+  ],
+  "c10-physics-9-current-electricity-ohms-law-and-circuits": [
+    {
+      "question": "Resistors of $2\\ \\Omega$ and $3\\ \\Omega$ are in parallel. What can be said about equivalent resistance compared with $2\\ \\Omega$?",
+      "options": [
+        "It is $5\\ \\Omega$, larger than both",
+        "It is $1.2\\ \\Omega$, smaller than the smallest branch",
+        "It is exactly $2\\ \\Omega$",
+        "It is $6\\ \\Omega$, the product value"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1/R_{p} = 1/2 + 1/3 = 5/6$, so $R_{p} = 1.2\\ \\Omega$. Parallel equivalent is always less than the smallest branch resistance.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "A cell of emf $9\\ \\text{V}$ and internal resistance $1\\ \\Omega$ supplies $2\\ \\text{A}$. What is terminal potential difference while discharging?",
+      "options": [
+        "$11\\ \\text{V}$",
+        "$9\\ \\text{V}$",
+        "$7\\ \\text{V}$",
+        "$2\\ \\text{V}$"
+      ],
+      "correctIndex": 2,
+      "explanation": "$V = E - Ir = 9 - 2 \\times 1 = 7\\ \\text{V}$. Emf equals terminal voltage only on open circuit; $Ir$ is lost internally while current flows.",
+      "tag": "ICSE"
+    },
+    {
+      "question": "Why is the $V$-$I$ graph for a filament lamp curved rather than a straight line through origin?",
+      "options": [
+        "Ohm law never applies to any conductor",
+        "Heating increases resistance as current rises",
+        "Series resistance becomes parallel at high voltage",
+        "Potential difference is measured from the surface"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ohm law needs constant physical conditions. Filament heating raises temperature and resistance, so $V = IR$ has changing $R$ and the graph curves.",
+      "tag": "ICSE"
     }
   ],
   "c10-sanskrit-1-shuchih-paryavaranam": [
@@ -2809,6 +5279,120 @@
       "correctIndex": 0,
       "explanation": "Carrying capacity is the maximum sustainable population, $N \\le K$. When $N > K$, resources are overused and degradation follows. Energy still flows unidirectionally (Sun $\\rightarrow$ Producers $\\rightarrow$ Consumers) while matter cycles via decomposers.",
       "tag": "Mixed"
+    }
+  ],
+  "c10-science-14-washing-soda-and-everyday-chemistry": [
+    {
+      "question": "What is the correct chemical formula of washing soda crystals?",
+      "options": [
+        "$NaHCO_3$",
+        "$Na_2CO_3$",
+        "$Na_2CO_3.H_2O$",
+        "$Na_2CO_3.10H_2O$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Washing soda is sodium carbonate decahydrate $Na_2CO_3.10H_2O$. $NaHCO_3$ is baking soda and plain $Na_2CO_3$ is soda ash without water of crystallisation.",
+      "tag": "Board"
+    },
+    {
+      "question": "When baking soda is heated strongly, which products are formed along with sodium carbonate?",
+      "options": [
+        "Water and carbon dioxide",
+        "Oxygen and hydrogen only",
+        "Sodium chloride and water",
+        "Carbon monoxide and oxygen"
+      ],
+      "correctIndex": 0,
+      "explanation": "$2NaHCO_3$ heated gives $Na_2CO_3+H_2O+CO_2$. Two moles of bicarbonate give one mole of carbonate, so balancing is the trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why is washing soda suitable for laundry but never for cooking or as an antacid?",
+      "options": [
+        "It is acidic and dissolves food",
+        "It is a stronger alkali meant for cleaning and softening hard water",
+        "It contains no sodium at all",
+        "It turns into baking soda in water"
+      ],
+      "correctIndex": 1,
+      "explanation": "Washing soda is a stronger alkali for laundry, grease removal and industry. Only mild baking soda $NaHCO_3$ is used in food and as antacid in small amounts.",
+      "tag": "Board"
+    }
+  ],
+  "c10-science-15-domestic-electric-circuit-and-safety": [
+    {
+      "question": "In which wire must a fuse or MCB and the appliance switch be placed in a domestic circuit?",
+      "options": [
+        "Neutral wire only",
+        "Earth wire only",
+        "Live wire",
+        "Any wire, placement does not matter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fuse and switch belong in the live wire. If placed in neutral, a blown fuse would leave appliance wiring at live potential and dangerous to touch.",
+      "tag": "Board"
+    },
+    {
+      "question": "What current does a 1100 W appliance draw from a 220 V supply, using $I=P/V$?",
+      "options": [
+        "11 A",
+        "5 A",
+        "2.5 A",
+        "0.2 A"
+      ],
+      "correctIndex": 1,
+      "explanation": "$I=P/V=1100/220=5$ A. This calculation decides whether a load fits a 5 A light circuit or needs a 15 A power circuit.",
+      "tag": "Board"
+    },
+    {
+      "question": "What happens during a short circuit between live and neutral wires in a home?",
+      "options": [
+        "Resistance rises and current stops gradually",
+        "Voltage becomes zero in all appliances",
+        "Earth wire carries normal load current",
+        "Resistance falls near zero and current surges very large"
+      ],
+      "correctIndex": 3,
+      "explanation": "Short circuit means live touches neutral, resistance collapses almost to zero and current surges hugely, unlike steady overloading from too many appliances.",
+      "tag": "Board"
+    }
+  ],
+  "c10-science-16-reproductive-health": [
+    {
+      "question": "Which contraceptive method protects against both pregnancy and sexually transmitted infections including HIV?",
+      "options": [
+        "Contraceptive pill",
+        "Tubectomy",
+        "Copper-T IUCD",
+        "Condom"
+      ],
+      "correctIndex": 3,
+      "explanation": "Only condoms protect against both pregnancy and STIs including HIV. Pills and IUCDs prevent pregnancy only, which is a key exam trap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Through which route does HIV NOT spread in everyday social contact?",
+      "options": [
+        "Blood transfusion with infected blood",
+        "Sharing food, touching and using toilets",
+        "Sexual fluids",
+        "Mother to child during birth"
+      ],
+      "correctIndex": 1,
+      "explanation": "HIV spreads through blood, sexual fluids and mother to child. It does not spread by touch, sharing food or toilets, or mosquito bites.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pair correctly lists permanent surgical family planning methods?",
+      "options": [
+        "Pill and copper-T",
+        "Implant and injection",
+        "Vasectomy and tubectomy",
+        "Condom and pill"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vasectomy for men and tubectomy for women are permanent surgical methods. Condoms, pills, implants and IUCDs are temporary reversible methods.",
+      "tag": "Board"
     }
   ],
   "c10-science-2-acids-bases-and-salts": [
@@ -9689,6 +12273,234 @@
       "tag": "Mixed"
     }
   ],
+  "c12-biology-14-pedigree-analysis-and-advanced-inheritance-patterns": [
+    {
+      "question": "Unaffected son of two carrier parents has carrier probability:",
+      "options": [
+        "1/2",
+        "1/4 affected",
+        "2/3 conditioned normal",
+        "1/1 certain"
+      ],
+      "correctIndex": 2,
+      "explanation": "Normal offspring AA:Aa=1:2 excluding aa; conditioning is commonest pedigree error, state denominator clearly.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Father-to-son transmission in pedigree rules out X-linked inheritance because father gives son:",
+      "options": [
+        "X chromosome",
+        "Y chromosome not X",
+        "Both X chromosomes",
+        "Autosome only always"
+      ],
+      "correctIndex": 1,
+      "explanation": "Affected father to all daughters no sons suggests X-dominant; father-son proves autosomal possibility instead.",
+      "tag": "ISC"
+    },
+    {
+      "question": "AB blood group IAIB illustrates codominance because heterozygote expresses:",
+      "options": [
+        "Both A and B antigens fully",
+        "Blended pink intermediate",
+        "Only recessive i",
+        "Neither allele"
+      ],
+      "correctIndex": 0,
+      "explanation": "Incomplete dominance blends snapdragon pink 1:2:1; codominance both alleles visible, multiple alleles IA IB i in population.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-biology-15-sex-determination-linkage-and-chromosomal-disorders-in-depth": [
+    {
+      "question": "In birds heterogametic sex deciding sex by egg is:",
+      "options": [
+        "Female ZW egg Z or W decides",
+        "Male ZZ sperm decides",
+        "Male XY sperm decides",
+        "Fertilisation absence"
+      ],
+      "correctIndex": 0,
+      "explanation": "Birds reverse humans: hen ZW produces Z/W eggs, cock ZZ all Z sperm; sons ZZ daughters ZW equal.",
+      "tag": "ISC"
+    },
+    {
+      "question": "80 recombinants in 400 testcross offspring indicates genes about distance:",
+      "options": [
+        "80 cM unlinked",
+        "50 cM independent",
+        "8 cM",
+        "20 cM linked"
+      ],
+      "correctIndex": 3,
+      "explanation": "Frequency 80/400x100=20 percent approx 20 cM; parental predominance shows linkage, >50 treated independent.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Klinefelter XXY individuals are phenotypically male mainly because:",
+      "options": [
+        "Two X chromosomes",
+        "Single Y carries SRY",
+        "Absence of autosomes",
+        "XO constitution"
+      ],
+      "correctIndex": 1,
+      "explanation": "SRY triggers testis pathway overriding extra X; Turner XO female sterile, Down trisomy 21 from nondisjunction.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-biology-16-mutation-types-lac-operon-dna-fingerprinting-and-the-genome-project": [
+    {
+      "question": "In lac operon lactose present, actual inducer inactivating repressor is:",
+      "options": [
+        "Lactose itself directly",
+        "Glucose cAMP",
+        "Permease protein",
+        "Allolactose converted from lactose"
+      ],
+      "correctIndex": 3,
+      "explanation": "Allolactose binds repressor freeing operator for lacZ beta-galactosidase lacY permease lacA transcription; no lactose repressor blocks polymerase.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Insertion of exactly three bases in coding sequence will:",
+      "options": [
+        "Add one amino acid no frameshift",
+        "Frameshift all downstream",
+        "Create nonsense always",
+        "Delete gene"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only non-multiple-of-three indels frameshift; sickle Glu to Val is missense, GAA to GAG silent by degeneracy.",
+      "tag": "ISC"
+    },
+    {
+      "question": "DNA fingerprinting by VNTR works for parentage because child at each locus inherits:",
+      "options": [
+        "Both alleles from mother",
+        "One from mother one from father",
+        "Only paternal bands",
+        "Random new repeats"
+      ],
+      "correctIndex": 1,
+      "explanation": "Variable repeat numbers inherited Mendelian; non-maternal bands must be paternal across loci, twins identical.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-biology-17-human-health-diagnostics-immunity-in-depth-and-cancer": [
+    {
+      "question": "Positive HIV ELISA screening result next step is:",
+      "options": [
+        "Confirmatory supplemental testing counselling",
+        "Immediate AIDS diagnosis",
+        "Widal agglutination titre",
+        "Antibiotic treatment"
+      ],
+      "correctIndex": 0,
+      "explanation": "ELISA enzyme colour sensitive screening; false positives occur, confirmation required unlike Widal Salmonella typhi antibody agglutination.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Interferons protect neighbouring cells by inducing antiviral state and are:",
+      "options": [
+        "IgG antibodies crossing placenta",
+        "Signalling proteins not antibodies",
+        "B-cell receptors",
+        "Mast cell allergy mediators"
+      ],
+      "correctIndex": 1,
+      "explanation": "Released by infected cells innate defence; IgG placenta, IgM first pentamer, IgA secretions, IgE allergy distinct.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Loss of p53 tumour suppressor contributes to cancer by allowing:",
+      "options": [
+        "Benign localised growth only",
+        "Faster apoptosis always",
+        "Damaged cells keep dividing",
+        "No metastasis ever"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brake cut off plus proto-oncogene accelerator on; malignant invade metastasise blood/lymph unlike benign localised.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-biology-18-microbes-in-human-welfare-product-catalogue-sewage-biogas-and-biocontrol": [
+    {
+      "question": "High BOD of water indicates:",
+      "options": [
+        "Clean water low demand",
+        "High dissolved oxygen",
+        "High organic pollution oxygen demand",
+        "Sterile effluent"
+      ],
+      "correctIndex": 2,
+      "explanation": "BOD oxygen needed over 5 days at 20C to oxidise organics; secondary flocs consume organics lowering BOD.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Cyclosporin A from Trichoderma polysporum and statins from Monascus purpureus respectively:",
+      "options": [
+        "Suppress immunity transplant and inhibit HMG-CoA cholesterol",
+        "Lower cholesterol and dissolve clots",
+        "Kill insects and fix nitrogen",
+        "Make ethanol and penicillin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Swapped uses trap; streptokinase Streptococcus clot buster completes trio learn triple together.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Methanobacterium in biogas plants are strict anaerobes producing mainly:",
+      "options": [
+        "Oxygen aerobic decay",
+        "Methane about 65 percent biogas",
+        "Nitrogen fixation nodules",
+        "Bt toxin crystals"
+      ],
+      "correctIndex": 1,
+      "explanation": "Anaerobic cellulose digestion in rumen/digester methane+CO2; spent slurry N P manure, oxygen inhibits.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-biology-19-biotechnology-applications-depth-large-vectors-tissue-culture-gene-therapy-and-biosafety": [
+    {
+      "question": "For stable 180 kb genomic insert choice is BAC because plasmid capacity only about:",
+      "options": [
+        "300 kb",
+        "1 Mb yeast",
+        "100 bp",
+        "10 kb too small"
+      ],
+      "correctIndex": 3,
+      "explanation": "BAC bacterial 100-300 kb stable; YAC yeast toward 1 Mb harder purify. cDNA library lacks introns unlike genomic.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Virus-free micropropagated plants best obtained from explant:",
+      "options": [
+        "Mature leaf routinely",
+        "Meristem tip low virus titre",
+        "Callus from root only",
+        "Pollen grains"
+      ],
+      "correctIndex": 1,
+      "explanation": "Totipotency callus hormones rooting hardening clones; protoplast fusion PEG somatic hybrids bypass sexual incompatibility.",
+      "tag": "ISC"
+    },
+    {
+      "question": "ADA-SCID retroviral lymphocyte therapy needed repeats because mature lymphocytes:",
+      "options": [
+        "Turn over short-lived",
+        "Are permanent stem cells",
+        "Cannot carry cDNA",
+        "Reject retrovirus always"
+      ],
+      "correctIndex": 0,
+      "explanation": "Durable cure needs stem-cell targeting self-renewing; vaccine insulin diagnostics are other medical applications.",
+      "tag": "ISC"
+    }
+  ],
   "c12-biology-2-human-reproduction": [
     {
       "question": "Which statement correctly contrasts spermatogenesis and oogenesis?",
@@ -9725,6 +12537,44 @@
       "correctIndex": 2,
       "explanation": "Fertilization is at the ampullary-isthmic junction, not in the uterus or ovary. hCG prevents corpus luteum regression and implantation occurs about 6-10 days after fertilization.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-biology-20-ecology-extensions-population-growth-interactions-energy-flow-and-biodiversity-frameworks": [
+    {
+      "question": "Logistic equation dN/dt=rN(K-N)/K at N=K gives growth:",
+      "options": [
+        "Maximum rN",
+        "Zero net plateau",
+        "Negative infinite",
+        "Exponential J curve"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bracket zero as N approaches carrying capacity S-curve; births deaths continue balance unlike exponential rN unlimited.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Barnacle + on whale 0 interaction sign classification is:",
+      "options": [
+        "Mutualism +/+",
+        "Commensalism +/0",
+        "Competition -/-",
+        "Amensalism -/0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mutualism both benefit; Gause same niche competitors exclude unless partitioning enables coexistence.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Pyramid that is always upright even in pond is:",
+      "options": [
+        "Biomass pyramid",
+        "Numbers pyramid single tree",
+        "Energy pyramid unidirectional heat loss",
+        "Species area curve"
+      ],
+      "correctIndex": 2,
+      "explanation": "Energy loses heat ten percent law cannot invert; pond biomass inverts by rapid phytoplankton turnover cropping.",
+      "tag": "ISC"
     }
   ],
   "c12-biology-3-reproductive-health": [
@@ -10523,6 +13373,272 @@
       "correctIndex": 0,
       "explanation": "Reducing sugars test positive because a free aldehyde or hemiacetal group reduces $\\text{Cu}^{2+}$ in Benedict's reagent to brick-red $\\text{Cu}_2\\text{O}$. The violet $\\text{Cu}^{2+}$ complex is characteristic of the Biuret test for proteins.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-chemistry-11-electrochemistry-applications-nernst-equation-equilibrium-and-conductance": [
+    {
+      "question": "In a zinc concentration cell Zn 0.01 M || Zn 1.0 M, the anode is where oxidation occurs on:",
+      "options": [
+        "Dilute side",
+        "Concentrated side",
+        "Salt bridge",
+        "Both sides equally"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ecell=0 standard but (0.0591/2)log(Ccath/Canode) positive; dilute oxidises, concentrated reduces until equalise.",
+      "tag": "ISC"
+    },
+    {
+      "question": "At 298 K logK=nEcell/0.0591. For n=2, Ecell=0.50 V, logK is about:",
+      "options": [
+        "8.5",
+        "16.9",
+        "0.118",
+        "59.1"
+      ],
+      "correctIndex": 1,
+      "explanation": "logK=(2x0.50)/0.0591=16.9, K approx8x10^16 effectively complete; each 0.0591/n V is one decade.",
+      "tag": "ISC"
+    },
+    {
+      "question": "When adding half-reactions to find new E°, correct procedure is to add:",
+      "options": [
+        "E° values directly",
+        "n values only",
+        "K values",
+        "DeltaG°=-nFE° values"
+      ],
+      "correctIndex": 3,
+      "explanation": "E° intensive never multiplied by coefficients; add DeltaG° then convert back, commonest ISC trap.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-chemistry-12-coordination-compounds-isomerism-linkage-and-stability-constants": [
+    {
+      "question": "[Co(NH3)5SO4]Br with AgNO3 gives immediate precipitate because free ion present is:",
+      "options": [
+        "Br- outside sphere",
+        "SO4 2- bound",
+        "Co3+ free",
+        "NH3 free"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ionisation isomer: Br- counter-ion gives AgBr white ppt; sulfate bound gives no BaSO4 initially, reverse isomer opposite.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Linkage isomerism in nitro complexes differs by:",
+      "options": [
+        "Counter-ion exchange",
+        "Cis trans positions",
+        "Donor atom N-bound vs O-bound",
+        "Hydration water count"
+      ],
+      "correctIndex": 2,
+      "explanation": "-NO2 N-bound vs -ONO O-bound, SCN vs NCS; ionisation swaps ligand/counter-ion, examiners pair definitions.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Chelate effect making [Ni(en)3]2+ stabler than [Ni(NH3)6]2+ is mainly:",
+      "options": [
+        "Stronger Ni-N bonds",
+        "Entropic particle increase",
+        "Kinetic inertness",
+        "Larger crystal field only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Same Ni-N bonds but bidentate displaces more monodentate freeing particles, favourable entropy; 5/6 membered rings best, beta large.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-chemistry-13-kmno-and-kcro-extraction-equations-structures-and-medium-dependent-oxidation": [
+    {
+      "question": "KMnO4 in neutral alkaline solution reduces Mn(VII) to product with n-factor:",
+      "options": [
+        "5 to Mn2+",
+        "3 to MnO2 brown ppt",
+        "1 to manganate",
+        "7 to Mn metal"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acid n=5 to Mn2+, neutral/alkaline n=3 to MnO2; writing Mn2+ always loses medium marks.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Chromate to dichromate on acidification 2CrO4 2- +2H+ equilibrium involves:",
+      "options": [
+        "Cr reduction +VI to +III",
+        "Oxidation to Cr VII",
+        "No redox, Cr stays +VI",
+        "Precipitation only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yellow chromate to orange dichromate is acid-base equilibrium; dichromate oxidises only in acid to green Cr3+ n=6.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Purple colour of MnO4- despite Mn(VII) d0 arises from:",
+      "options": [
+        "d-d transitions",
+        "Ligand to metal charge transfer",
+        "Manganate green impurity",
+        "Iodine liberation"
+      ],
+      "correctIndex": 1,
+      "explanation": "No d-electrons so no d-d; intense LMCT from O lone pairs to empty Mn d gives purple, tetrahedral ion.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-chemistry-14-haloalkanes-and-alcohols-substitution-and-elimination-mechanisms-lucas-test-polyhydric-alcohols-and-environmental-cases": [
+    {
+      "question": "SN1 rate law and stereochemistry are respectively:",
+      "options": [
+        "k[RX][Nu-], inversion",
+        "k[RX], racemisation via planar cation",
+        "k[Nu-], retention only",
+        "k[RX]2, inversion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Two-step ionisation, 3>2>1 order, rearrangement; SN2 k[RX][Nu-] methyl>1>2>>3 with Walden inversion.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Alcohol giving immediate Lucas turbidity indicates class:",
+      "options": [
+        "Primary",
+        "Secondary delayed 5 min",
+        "Tertiary fastest SN1",
+        "Polyhydric only"
+      ],
+      "correctIndex": 2,
+      "explanation": "3 immediate, 2 about 5 min, 1 none at room temp; ranks carbocation stability directly.",
+      "tag": "ISC"
+    },
+    {
+      "question": "2-Bromobutane with alcoholic KOH heat gives mainly:",
+      "options": [
+        "Butan-2-ol substitution",
+        "But-2-ene Saytzeff elimination",
+        "Butane reduction",
+        "Ether Williamson major"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aqueous KOH substitutes; alcoholic strong base eliminates to more substituted alkene. Tertiary halides eliminate almost exclusively.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-chemistry-15-carbonyl-chemistry-hellvolhardzelinsky-haloform-reaction-and-ring-substitution-by-cooh": [
+    {
+      "question": "HVZ reaction RCH2COOH with Br2/red P catalysed puts Br at:",
+      "options": [
+        "Alpha carbon via acyl bromide enol",
+        "Ring carbon",
+        "Carbonyl oxygen",
+        "Terminal methyl far end"
+      ],
+      "correctIndex": 0,
+      "explanation": "Red P trace forms PBr3 propagating acyl bromide; fails without alpha-H e.g. benzoic acid. Distinct from peroxide HBr.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Positive iodoform test with yellow CHI3 occurs for CH3CO- and also for:",
+      "options": [
+        "CH3CH2- alkanes",
+        "Benzoic acid",
+        "Tertiary alcohols only",
+        "CH3CH(OH)- oxidised in situ"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ethanol and 2-alcohols oxidise to methyl ketone unit in I2/NaOH then cleave; test does not prove ketone alone.",
+      "tag": "ISC"
+    },
+    {
+      "question": "-COOH on benzene is in electrophilic substitution:",
+      "options": [
+        "Activating ortho directing",
+        "Deactivating meta directing",
+        "Activating meta directing",
+        "Deactivating ortho directing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Electron withdrawing, ortho/para sigma complexes unstable adjacent carbonyl; nitration slow gives m-nitrobenzoic acid.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-chemistry-16-cyanides-isocyanides-and-diazonium-salts-named-synthesis-and-coupling-reactions": [
+    {
+      "question": "RX with AgCN gives isocyanide by attack through nitrogen, whereas KCN gives nitrile by attack through:",
+      "options": [
+        "Nitrogen both",
+        "Carbon end ionic",
+        "Oxygen end",
+        "Silver atom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ionic KCN C-attack R-CN hydrolyses to acid +1C; covalent AgCN N-attack R-NC to amine+formic acid.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Diazotisation of aniline must be kept at 0-5 C mainly to prevent:",
+      "options": [
+        "Coupling to dyes",
+        "Hydrolysis to phenol+N2 on warming",
+        "Sandmeyer replacement",
+        "Nitro reduction"
+      ],
+      "correctIndex": 1,
+      "explanation": "Warm ArN2+ +H2O gives phenol+N2; cold salt used promptly for Sandmeyer, Balz-Schiemann or azo coupling.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Fluorobenzene from diazonium salt is made by Balz-Schiemann because:",
+      "options": [
+        "KI route gives ArCl",
+        "CuF unstable Sandmeyer fails",
+        "HBF4 salt heated gives ArF+N2+BF3 unavailable by CuF",
+        "Fluorine too reactive for cold"
+      ],
+      "correctIndex": 2,
+      "explanation": "ArN2+BF4- dried heated is practical ArF route; CuCl/CuBr/CuCN Sandmeyer for Cl/Br/CN, KI for ArI.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-chemistry-17-biomolecules-structure-proof-reactions-for-glucose-and-fructose-carbohydrate-linkages-proteins-and-vitamins": [
+    {
+      "question": "Glucose with bromine water giving gluconic acid proves presence of:",
+      "options": [
+        "Aldehyde group aldose",
+        "Ketone at C-2",
+        "Five OH groups",
+        "Straight chain only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mild oxidation -CHO to -COOH; HI to n-hexane proves straight chain, pentaacetate proves five OH, HNO3 saccharic proves CH2OH end.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Glucose fructose mannose give identical osazone so osazone test cannot:",
+      "options": [
+        "Prove carbonyl present",
+        "Show five OH groups",
+        "Detect reducing power",
+        "Distinguish these sugars"
+      ],
+      "correctIndex": 3,
+      "explanation": "Formation erases C-1/C-2 stereochemistry; distinguish by Br2 water and conc HNO3 cleavage to glycolic+tartaric for fructose.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Sucrose is non-reducing because its glycosidic linkage engages:",
+      "options": [
+        "One anomeric carbon only",
+        "Both anomeric carbons alpha1-beta2",
+        "Only OH groups",
+        "Peptide bonds"
+      ],
+      "correctIndex": 1,
+      "explanation": "Maltose/lactose retain free anomeric carbon reducing; sucrose both blocked until hydrolysis to invert sugar.",
+      "tag": "ISC"
     }
   ],
   "c12-chemistry-2-electrochemistry": [
@@ -12387,6 +15503,234 @@
       "tag": "Mixed"
     }
   ],
+  "c12-mathematics-14-removable-discontinuities-and-differentiability-of-x-and-x-isc-delta": [
+    {
+      "question": "For f(x)=(x^2-4)/(x-2), f(2)=5, discontinuity at 2 is:",
+      "options": [
+        "Jump",
+        "Infinite",
+        "Oscillatory no limit",
+        "Removable limit 4 redefine f(2)=4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cancel for limit x+2 approaches 4 differs value 5; one-point redefinition only repairs removable case.",
+      "tag": "ISC"
+    },
+    {
+      "question": "|x| at 0 LHD and RHD are respectively -1 and +1 therefore function is:",
+      "options": [
+        "Continuous not differentiable corner",
+        "Differentiable derivative 0",
+        "Discontinuous jump",
+        "Differentiable infinite"
+      ],
+      "correctIndex": 0,
+      "explanation": "Differentiability needs LHD=RHD finite; [x] at integers fails because discontinuous different reason.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Greatest integer [x] at integer n=3 left limit, value, right limit are:",
+      "options": [
+        "3,2,3",
+        "2,3,3 jump",
+        "2,2,3",
+        "3,3,2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Staircase jump left n-1 right/value n, right-continuous only; derivative 0 strictly between integers.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-mathematics-15-differentiation-with-respect-to-another-function-isc-delta": [
+    {
+      "question": "Correct parametric second derivative is:",
+      "options": [
+        "d/dt(dy/dx) divided by dx/dt",
+        "(d2y/dt2)/(d2x/dt2)",
+        "dy/dx squared",
+        "(dy/dt) times dx/dt"
+      ],
+      "correctIndex": 0,
+      "explanation": "Form p=dy/dx=(dy/dt)/(dx/dt), differentiate p wrt t then divide dx/dt again; ratio of seconds is biggest trap.",
+      "tag": "ISC"
+    },
+    {
+      "question": "x=2t y=t^2+3t at t=1 slope dy/dx equals:",
+      "options": [
+        "2",
+        "5",
+        "1/2",
+        "5/2"
+      ],
+      "correctIndex": 3,
+      "explanation": "dy/dt=2t+3 dx/dt=2 ratio at1 =5/2; second derivative (dp/dt)/(dx/dt)=1/2 distinct.",
+      "tag": "ISC"
+    },
+    {
+      "question": "If dx/dt=0 and dy/dt non-zero parametric tangent is:",
+      "options": [
+        "Horizontal slope zero",
+        "Vertical x constant",
+        "Undefined point discard",
+        "Slope one"
+      ],
+      "correctIndex": 1,
+      "explanation": "Never divide by zero; interpret geometrically. Both zero needs limit argument. State t with slope.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-mathematics-16-homogeneous-and-swapped-linear-differential-equations-isc-delta": [
+    {
+      "question": "Homogeneous test dy/dx=F(y/x) leads separation by substitution:",
+      "options": [
+        "y=vx dy/dx=v+x dv/dx",
+        "x=vy always",
+        "v=xy product",
+        "Shift constants c"
+      ],
+      "correctIndex": 0,
+      "explanation": "Then dv/(F(v)-v)=dx/x; uneven constant breaks homogeneity do not force y=vx.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Swapped linear dx/dy+x/y=y^2 IF in y is and solution pattern:",
+      "options": [
+        "IF=e^x, x=y^2+C",
+        "IF=y, xy=y^4/4+C",
+        "IF=1/y, no solution",
+        "Second order method"
+      ],
+      "correctIndex": 1,
+      "explanation": "Treat x dependent integrate wrt y: x=y^3/4+C/y; x-based IF trap. Second order excluded ISC.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Standard linear dy/dx+P(x)y=Q(x) solution uses IF:",
+      "options": [
+        "e^{integral P dx}",
+        "e^{integral Q dx}",
+        "P(x) itself",
+        "dx/x only"
+      ],
+      "correctIndex": 0,
+      "explanation": "y(IF)=integral Q(IF)dx+C after rewriting standard form; y^2 terms disqualify direct method.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-mathematics-17-area-bounded-by-ellipse-circle-and-curves-isc-delta": [
+    {
+      "question": "Full ellipse x^2/a^2+y^2/b^2=1 area with a=3 b=2 is:",
+      "options": [
+        "3pi/2 quadrant only",
+        "6pi full piab",
+        "24pi 4piab trap",
+        "pi(a+b)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quadrant piab/4=3pi/2 times4; circle a=b=r check pi r^2 proves full piab not 4piab.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Area between curves method when curves cross inside interval is:",
+      "options": [
+        "One integral top-bottom whole",
+        "Split at crossing integrate each ordering",
+        "Ignore crossing",
+        "Use negative area"
+      ],
+      "correctIndex": 1,
+      "explanation": "Top-minus-bottom per subinterval; sketch intersections order first. Symmetric halves must double.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Ellipse one quadrant area integrating 0 to a equals:",
+      "options": [
+        "piab",
+        "piab/2 half",
+        "piab/4 quadrant",
+        "2piab"
+      ],
+      "correctIndex": 2,
+      "explanation": "Four quadrants by symmetry both axes give piab full; state portion asked before computing.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-mathematics-18-scalar-projection-and-vector-applications-isc-delta": [
+    {
+      "question": "Scalar projection of b on a formula denominator is:",
+      "options": [
+        "|a| alone signed number",
+        "|a||b| cosine only",
+        "|b| alone",
+        "a.a vector result"
+      ],
+      "correctIndex": 0,
+      "explanation": "(a.b)/|a|=|b|cos theta signed; |a||b| belongs cos formula, common trap.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Vector projection of b on a equals:",
+      "options": [
+        "(a.b)/|a| number",
+        "a x b area vector",
+        "b-a remainder",
+        "((a.b)/(a.a))a parallel vector"
+      ],
+      "correctIndex": 3,
+      "explanation": "Scalar times unit a; remainder b-projection dot a zero check. Answer type components vs number distinguishes.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Triangle sides a b from vertex area by cross product is:",
+      "options": [
+        "|a x b| parallelogram",
+        "(1/2)|a x b| triangle",
+        "|a.b| dot area",
+        "a x b zero"
+      ],
+      "correctIndex": 1,
+      "explanation": "Half factor triangle only; form AB AC from common vertex magnitude gives area each quadrant-like.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-mathematics-19-linear-programming-with-three-constraints-feasible-region-depth-isc-delta": [
+    {
+      "question": "Maximise Z=3x+4y subject x+y<=6 2x+y<=8 x,y>=0 optimum corner is:",
+      "options": [
+        "(2,4) Z22",
+        "(0,6) Z24 maximum",
+        "(4,0) Z12",
+        "(0,0) Z0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evaluate all corners bounded polygon optimum at corner; report point and Z, solve intersections exactly not sketch.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Constraints x+y<=2 and x+y>=5 together feasible region is:",
+      "options": [
+        "Bounded polygon",
+        "Unbounded region",
+        "Infeasible empty no optimum",
+        "Single point"
+      ],
+      "correctIndex": 2,
+      "explanation": "Empty intersection state infeasible do not invent corner; unbounded direction separately may lack finite max.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Half-plane shading side chosen by testing:",
+      "options": [
+        "Corner with largest Z",
+        "Origin (0,0) unless line through it",
+        "Point (10,10) always",
+        "Axis intercept only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Origin test decides then intersect all half-planes including non-negativity; feasible region overlap labelled.",
+      "tag": "ISC"
+    }
+  ],
   "c12-mathematics-2-inverse-trigonometric-functions": [
     {
       "question": "The value of $\\sin(\\cos^{-1}(2/5))$ is:",
@@ -12423,6 +15767,44 @@
       "correctIndex": 3,
       "explanation": "Let $\\theta=\\sin^{-1}(x)$, so $\\sin\\theta=x$ and $\\theta \\in [-\\pi/2,\\pi/2]$, where $\\cos\\theta \\ge 0$. Hence $\\cos(\\sin^{-1}(x))=\\sqrt{1-x^2}$, always the non-negative root, even when $x$ is negative. Trap: attaching the sign of $x$ or forgetting the square root.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-mathematics-20-random-variable-its-distribution-and-mean-isc-scope-boundary-delta": [
+    {
+      "question": "Values 0,1,2 probabilities 0.2,0.5,0.3 mean E(X)=sum xp equals:",
+      "options": [
+        "0.3",
+        "1.1",
+        "1.0",
+        "3.0"
+      ],
+      "correctIndex": 1,
+      "explanation": "0+0.5+0.6=1.1; align rows, sum probs=1 valid, mean may be unattainable value.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Two fair coins X heads distribution and mean are:",
+      "options": [
+        "0:1/4 1:1/2 2:1/4 mean1",
+        "Uniform thirds mean1",
+        "0:1/2 2:1/2 mean1",
+        "No distribution possible"
+      ],
+      "correctIndex": 0,
+      "explanation": "Count HH HT TH TT; symmetry n/2=1 checks. Missing p from sum-to-one before weighting.",
+      "tag": "ISC"
+    },
+    {
+      "question": "ISC XII probability heading for random variable ends at mean; not listed are:",
+      "options": [
+        "E(X)=sum xp",
+        "Variance SD binomial as required",
+        "Distribution sum to1",
+        "Counting outcomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Variance SD binomial Poisson are NCERT not ISC heading list verify specimen; conditional Bayes core included.",
+      "tag": "ISC"
     }
   ],
   "c12-mathematics-3-matrices": [
@@ -12919,6 +16301,196 @@
       "tag": "Mixed"
     }
   ],
+  "c12-physics-15-potentiometer-wheatstone-bridge-and-meter-bridge-isc-numerical-emphasis": [
+    {
+      "question": "A cell balances at 75 cm unshunted and 60 cm with 5 ohm shunt. Its internal resistance is:",
+      "options": [
+        "0.25 ohm",
+        "1.25 ohm",
+        "6.25 ohm",
+        "5.00 ohm"
+      ],
+      "correctIndex": 1,
+      "explanation": "r=R(L/l-1)=5(75/60-1)=1.25 ohm. Reversing L and l gives negative value, an immediate trap check.",
+      "tag": "ISC"
+    },
+    {
+      "question": "In a meter bridge X=R(l2/l1), a balance near the wire end is avoided mainly because:",
+      "options": [
+        "Battery emf changes balance point",
+        "End corrections dominate near ends",
+        "Galvanometer resistance enters condition",
+        "Driver current must be zero"
+      ],
+      "correctIndex": 1,
+      "explanation": "Middle balances minimise end and reading errors; interchanging X and R and averaging cancels systematic end error.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Wheatstone bridge balance P/Q=R/S is independent of battery emf because at balance:",
+      "options": [
+        "Galvanometer carries maximum current",
+        "Battery is disconnected",
+        "Galvanometer current is zero and nodes equipotential",
+        "All currents are equal"
+      ],
+      "correctIndex": 2,
+      "explanation": "At exact balance galvanometer diagonal carries no current, so emf and galvanometer resistance drop out; labelling arms from circuit matters.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-physics-16-lens-maker-formula-lens-combinations-and-refraction-at-a-spherical-surface": [
+    {
+      "question": "For a biconvex lens in air in Cartesian convention, R1 and R2 signs are respectively:",
+      "options": [
+        "Both positive",
+        "R1 positive, R2 negative",
+        "Both negative",
+        "R1 negative, R2 positive"
+      ],
+      "correctIndex": 1,
+      "explanation": "R2 centre lies left of second surface, so negative; both curvature terms then add in 1/f=(mu-1)(1/R1-1/R2).",
+      "tag": "ISC"
+    },
+    {
+      "question": "A convex lens immersed in liquid denser than lens material will generally:",
+      "options": [
+        "Become stronger converging",
+        "Stay same focal length",
+        "Become diverging lens",
+        "Become mirror"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relative index mu_lens/mu_medium falls below 1, (mu_rel-1) negative, focal length changes sign.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Two thin lenses in contact of powers +3 D and -1 D combine to power:",
+      "options": [
+        "+2 D",
+        "+4 D",
+        "-3 D",
+        "+1 D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Powers add for thin lenses in contact: P=+3-1=+2 D, 1/F=1/f1+1/f2 only when separation negligible.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-physics-17-optical-instruments-magnifying-power-and-resolving-power": [
+    {
+      "question": "Compound microscope magnifying power is the product of objective and eyepiece magnifications because:",
+      "options": [
+        "Eyepiece forms real image",
+        "Objective reduces image",
+        "Objective forms real image eyepiece then magnifies",
+        "Both lenses form virtual images"
+      ],
+      "correctIndex": 2,
+      "explanation": "Objective m_o approx -L/f_o forms real inverted intermediate; eyepiece acts as simple magnifier, total is product with inversion sign.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Increasing eyepiece power alone cannot improve microscope resolution beyond:",
+      "options": [
+        "Near point distance",
+        "Tube length limit",
+        "Objective diffraction numerical aperture",
+        "Eye focal length"
+      ],
+      "correctIndex": 2,
+      "explanation": "RP=2 mu sin theta/lambda set by NA; empty magnification only enlarges blurred image without finer detail.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Telescope angular resolution theta_min=1.22 lambda/D improves mainly by:",
+      "options": [
+        "Larger objective diameter D",
+        "Shorter eyepiece focal length",
+        "Longer tube",
+        "Higher magnification alone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resolving power D/(1.22 lambda) rises with diameter; magnification -f_o/f_e does not itself resolve closer stars.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-physics-18-bar-magnet-as-solenoid-magnetic-materials-and-electromagnets": [
+    {
+      "question": "Bar magnet as solenoid equivalence is external because:",
+      "options": [
+        "Poles can be isolated easily",
+        "Bound surface currents replace free poles",
+        "Magnet has no magnetic moment",
+        "Cutting creates monopoles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Outside field matches solenoid of same moment via bound currents; cutting gives two dipoles, never isolated poles.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Above Curie temperature a ferromagnetic material becomes:",
+      "options": [
+        "Diamagnetic",
+        "Superconducting",
+        "Paramagnetic",
+        "Non-magnetic air"
+      ],
+      "correctIndex": 2,
+      "explanation": "Domains lose spontaneous order above Curie point, leaving small positive paramagnetic susceptibility falling with temperature.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Short bar magnet axial field at distance r compared with equatorial at same r is:",
+      "options": [
+        "Equal",
+        "Half",
+        "One-fourth",
+        "Twice"
+      ],
+      "correctIndex": 3,
+      "explanation": "B_axial=(mu0/4pi)(2M/r^3) is twice B_eq=(mu0/4pi)(M/r^3), dipole 1/r^3 signature.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-physics-19-electronic-devices-zener-regulator-led-photodiode-and-solar-cell": [
+    {
+      "question": "Zener voltage regulation works in reverse breakdown because there voltage:",
+      "options": [
+        "Rises linearly with current",
+        "Stays nearly constant while current varies",
+        "Falls to zero",
+        "Equals forward drop"
+      ],
+      "correctIndex": 1,
+      "explanation": "Near-vertical I-V in breakdown: series resistor absorbs voltage changes, Zener absorbs current variations via I_s=I_L+I_Z.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Red, green and blue LEDs differ principally by:",
+      "options": [
+        "Applied voltage only",
+        "Different band gap materials",
+        "Different load resistors",
+        "Different depletion widths"
+      ],
+      "correctIndex": 1,
+      "explanation": "Photon energy approx Eg, lambda(nm) approx1240/Eg(eV); colour set by material Eg, direct-gap chosen.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Photodiode photocurrent for sensing is obtained under bias:",
+      "options": [
+        "Forward bias",
+        "Zero bias always",
+        "Reverse bias",
+        "Breakdown bias"
+      ],
+      "correctIndex": 2,
+      "explanation": "Reverse bias sweeps above-gap photon pairs out proportional to intensity; forward injection would swamp signal.",
+      "tag": "ISC"
+    }
+  ],
   "c12-physics-2-electrostatic-potential-and-capacitance": [
     {
       "question": "Two capacitors of $4\\ \\mu\\text{F}$ each are connected in series. Their equivalent capacitance is:",
@@ -12955,6 +16527,82 @@
       "correctIndex": 0,
       "explanation": "Potential is a scalar and is added algebraically. Each contribution has magnitude $V=\\frac{1}{4\\pi\\epsilon_0}\\frac{1\\times10^{-6}}{0.25}=36000\\ \\text{V}$, with opposite signs, so $V_{total}=36000-36000=0\\ \\text{V}$.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-physics-20-davisson-germer-experiment-and-applications-of-dual-nature": [
+    {
+      "question": "Davisson-Germer peak at 54 V gave wavelength about 1.65 angstrom matching:",
+      "options": [
+        "Photon Compton shift",
+        "De Broglie h/p for electrons",
+        "Photoelectric threshold",
+        "Bragg for X-rays only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Electrons diffracted from Ni crystal; peak angle via Bragg gave lambda=h/p approx1.65 A, proving matter waves.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Doubling electron accelerating voltage changes de Broglie wavelength by factor:",
+      "options": [
+        "2 times larger",
+        "Half",
+        "1/sqrt(2) times",
+        "No change"
+      ],
+      "correctIndex": 2,
+      "explanation": "lambda(nm) approx1.227/sqrt(V); quadrupling V halves lambda, doubling V divides by sqrt(2), not half.",
+      "tag": "ISC"
+    },
+    {
+      "question": "In photoelectric effect increasing light intensity at fixed frequency changes:",
+      "options": [
+        "Maximum electron energy",
+        "Number of electrons emitted",
+        "Work function",
+        "Threshold frequency"
+      ],
+      "correctIndex": 1,
+      "explanation": "K_max=h nu-phi0=eV0 set by frequency; intensity changes count only. No emission below threshold however bright.",
+      "tag": "ISC"
+    }
+  ],
+  "c12-physics-21-nuclear-fission-chain-reaction-reactor-and-fusion": [
+    {
+      "question": "A reactor operating steadily at k=1 is called:",
+      "options": [
+        "Subcritical",
+        "Supercritical bomb",
+        "Critical steady state",
+        "Shutdown always"
+      ],
+      "correctIndex": 2,
+      "explanation": "Critical k=1 means one neutron per fission causes next, normal reactor state; explosions need prompt supercritical k well above 1.",
+      "tag": "ISC"
+    },
+    {
+      "question": "Binding energy per nucleon indicates stability and peaks near:",
+      "options": [
+        "Hydrogen-1",
+        "Iron-56 region",
+        "Uranium-235",
+        "Helium-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "B/A peaks near A=56; fission and fusion move products toward peak releasing energy, about 200 MeV per U-235 fission.",
+      "tag": "ISC"
+    },
+    {
+      "question": "D-T fusion releases 17.6 MeV and needs temperature of order:",
+      "options": [
+        "10^3 K",
+        "10^5 K",
+        "10^8 K",
+        "Room temperature"
+      ],
+      "correctIndex": 2,
+      "explanation": "Coulomb barrier demands about 10^8 K or inertial confinement for useful rates despite abundant deuterium fuel.",
+      "tag": "ISC"
     }
   ],
   "c12-physics-3-current-electricity": [
