@@ -1,0 +1,1212 @@
+[
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-1-what-is-psychology",
+    "slug": "what-is-psychology",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 1,
+    "title": "What is Psychology?",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=1&title=Class%2011%20Psychology%20%E2%80%94%20What%20is%20Psychology%3F",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy101.pdf"
+      }
+    ],
+    "excerpt": "Psychology as the scientific study of mind and behaviour: its roots, schools, branches and everyday value.",
+    "readTime": "8 min",
+    "keyTakeaway": "Psychology studies both observable behaviour and inferred mental processes using scientific methods. It is a natural science in its methods and a social science in its subject matter, and it grew from philosophy and physiology through structuralism, functionalism, behaviourism, psychoanalysis, Gestalt and humanistic and cognitive perspectives.",
+    "sections": [
+      {
+        "heading": "Meaning, Mind and Behaviour",
+        "paragraphs": [
+          "The word psychology combines psyche, meaning mind or soul, with logos, meaning study or discourse. In modern use, psychology is the scientific study of mind and behaviour. Behaviour includes actions that can be observed, while mind includes thoughts, feelings, perceptions, memories and motives that must be inferred from behaviour and reports.",
+          "A psychologist does not merely rely on common sense. Claims are checked through observation, experiments and measurement, with openness to revision when evidence changes. This makes psychology a science, even though human behaviour is more complex and probabilistic than many physical events."
+        ],
+        "bullets": [
+          "Behaviour: overt actions such as speaking, walking, studying or reacting",
+          "Mental processes: cognition, emotion, perception and memory, inferred rather than directly seen",
+          "Scientific attitude: systematic observation, evidence, replication and falsifiability",
+          "Popular notions such as mind reading or instant personality judgement are not psychology"
+        ],
+        "callout": "Exam trap: psychology is not only the study of observable behaviour. Behaviourism stressed observable behaviour, but modern psychology also studies mental processes scientifically."
+      },
+      {
+        "heading": "Schools and Perspectives",
+        "paragraphs": [
+          "Wilhelm Wundt established the first experimental psychology laboratory at Leipzig, Germany, in 1879, an event often treated as psychology becoming an independent experimental science. Structuralism, associated with Wundt and Titchener, analysed consciousness into basic elements through introspection. Functionalism, influenced by William James, asked why mental processes exist and how they help adaptation.",
+          "Behaviourism, announced by John Watson in 1913, rejected introspection and focused on stimulus-response relations. Psychoanalysis, developed by Sigmund Freud, emphasised unconscious drives and early experience. Gestalt psychologists such as Max Wertheimer stressed that the whole is organised differently from the sum of parts, while humanistic psychology, linked to Abraham Maslow and Carl Rogers, emphasised growth, choice and self-actualisation."
+        ],
+        "bullets": [
+          "Structuralism: elements of consciousness; introspection",
+          "Functionalism: purpose of mental processes; adaptation",
+          "Behaviourism: learnable stimulus-response relations; observable behaviour",
+          "Gestalt: organised wholes in perception and problem solving"
+        ],
+        "table": {
+          "caption": "Major schools: central question and key figure",
+          "headers": [
+            "Perspective",
+            "Main focus",
+            "Key name"
+          ],
+          "rows": [
+            [
+              "Structuralism",
+              "Basic elements of conscious experience",
+              "Wundt and Titchener"
+            ],
+            [
+              "Functionalism",
+              "Functions of mental processes for adaptation",
+              "William James"
+            ],
+            [
+              "Psychoanalysis",
+              "Unconscious motives and childhood experience",
+              "Sigmund Freud"
+            ],
+            [
+              "Behaviourism",
+              "Observable behaviour and conditioning",
+              "John Watson and B. F. Skinner"
+            ],
+            [
+              "Humanistic",
+              "Free will, growth and self-actualisation",
+              "Maslow and Rogers"
+            ],
+            [
+              "Cognitive",
+              "Mental processes such as attention and memory",
+              "Ulric Neisser is often cited as a founder figure"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Growth in India and Branches of Psychology",
+        "paragraphs": [
+          "Modern psychology in India developed in universities in the early twentieth century. A laboratory was established at Calcutta University in 1915 under Girindrasekhar Bose, who also founded the Indian Psychoanalytical Society in 1922. Indian psychologists later worked across education, industry, defence, health and community settings.",
+          "Branches arise because behaviour appears in many settings. Clinical psychology deals with assessment and treatment of psychological difficulties, counselling psychology supports everyday personal and educational problems, and educational psychology studies learning and teaching. Developmental psychology studies change across life, social psychology studies behaviour in social contexts, and organisational psychology studies workplaces."
+        ],
+        "bullets": [
+          "Clinical: diagnosis and intervention for mental health problems",
+          "Developmental: change from conception to old age",
+          "Cognitive: attention, memory, language and thinking",
+          "Organisational or industrial: work, motivation and leadership"
+        ]
+      },
+      {
+        "heading": "Psychology, Other Sciences and Daily Life",
+        "paragraphs": [
+          "Psychology uses methods from natural sciences when it measures reaction time, brain activity or physiological responses, so biological psychology links mind with body and brain. It is also a social science because behaviour is shaped by culture, relationships, institutions and history. It borrows from sociology, anthropology, education, medicine and physiology, and contributes back to them.",
+          "In everyday life, psychology improves self-understanding, study habits, communication, parenting decisions and evaluation of claims in media. Advertisements, stereotypes and viral personality quizzes use psychological principles, so knowing the discipline helps a person distinguish evidence-based guidance from oversimplified popular advice."
+        ],
+        "bullets": [
+          "Psychiatrist: a medical doctor who can prescribe medicine; psychologist is not automatically a medical doctor",
+          "Interdisciplinary field: biology, sociology, education and medicine are closely related",
+          "Applications: health, education, sport, work, law and community welfare",
+          "Value lies in testing ideas rather than accepting catchy claims"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Common sense or psychology?",
+        "problem": "A friend says a newspaper horoscope can predict a student's exam anxiety next week. State two reasons a psychologist would not accept this as evidence.",
+        "solutionSteps": [
+          "The claim is vague and makes no precise, testable prediction about who will be anxious or by how much",
+          "It gives no systematic observation, comparison group or way to check failure cases",
+          "A psychological study would define anxiety, measure it with a valid tool and test the prediction on a sample"
+        ],
+        "finalAnswer": "Psychology requires precise concepts, measurable variables and evidence that can be checked, unlike a general verbal prediction."
+      },
+      {
+        "title": "Case: Choose the branch",
+        "problem": "A school asks for help with examination stress, study habits and career guidance for ordinary students. Which branch is most relevant, and which branch would be needed for severe psychological disorder?",
+        "solutionSteps": [
+          "Educational and counselling psychology deal with learning, adjustment and guidance in normal educational settings",
+          "Clinical psychology would be needed if a student showed severe, persistent symptoms requiring assessment and therapy",
+          "The first case therefore points mainly to counselling and educational psychology"
+        ],
+        "finalAnswer": "Use counselling or educational psychology for examination stress and guidance; use clinical psychology for serious mental health problems."
+      }
+    ],
+    "rapidRevision": [
+      "Psychology: scientific study of mind and behaviour; psyche plus logos",
+      "1879: Wundt's experimental laboratory at Leipzig, Germany",
+      "Structuralism by Wundt and Titchener; functionalism by William James",
+      "Watson 1913: behaviourist manifesto; focus on observable behaviour",
+      "Freud: psychoanalysis and unconscious processes; Wertheimer: Gestalt whole-part",
+      "Calcutta University laboratory 1915; Indian Psychoanalytical Society 1922 by G. S. Bose",
+      "Modern psychology includes cognitive, biological, social and developmental perspectives",
+      "Psychiatrist is a medical doctor; psychologist studies and helps through non-medical expertise"
+    ],
+    "mnemonics": [
+      "SFB-GHC order: Structuralism, Functionalism, Behaviourism, then Gestalt, Humanistic and Cognitive perspectives",
+      "Wundt 1879 Leipzig: remember 1879 as first lab year and Germany as its place"
+    ],
+    "ncertHighlights": [
+      "Trap: psychology studies mental processes as well as behaviour, not behaviour alone",
+      "Trap: mind reading and horoscope personality claims are popular notions, not scientific psychology",
+      "Trap: functionalism asked why consciousness works, while structuralism asked what it consists of",
+      "Trap: a psychologist and a psychiatrist are not interchangeable professions"
+    ],
+    "faqs": [
+      {
+        "question": "Why is psychology called both a natural science and a social science?",
+        "answer": "It uses systematic observation, experiments and measurement like a natural science, but its subject matter, human behaviour, is shaped by culture and social relationships like the social sciences."
+      },
+      {
+        "question": "What did behaviourism get wrong according to later psychologists?",
+        "answer": "Its strong version ignored mental processes. Later cognitive psychology showed that memory, expectation and interpretation must be studied to explain behaviour."
+      },
+      {
+        "question": "How is psychology useful in daily life?",
+        "answer": "It helps with learning, stress management, communication, decision making and judging whether claims about people are supported by evidence."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-2-methods-of-enquiry-in-psychology",
+    "slug": "methods-of-enquiry-in-psychology",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 2,
+    "title": "Methods of Enquiry in Psychology",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=2&title=Class%2011%20Psychology%20%E2%80%94%20Methods%20of%20Enquiry%20in%20Psychology",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy102.pdf"
+      }
+    ],
+    "excerpt": "How psychologists describe, explain and predict behaviour: observation, experiment, correlation, surveys, cases and tests.",
+    "readTime": "9 min",
+    "keyTakeaway": "Psychological enquiry aims to describe, explain, predict and influence behaviour on the basis of data. Experiments are strongest for cause and effect, correlation shows association without proving cause, and every method must respect validity, reliability and ethics such as consent and confidentiality.",
+    "sections": [
+      {
+        "heading": "Goals and Nature of Enquiry",
+        "paragraphs": [
+          "Description records what people do, feel or think in a defined situation. Explanation asks why a pattern occurs, prediction forecasts behaviour under stated conditions, and control or influence means using understood principles to modify behaviour beneficially. These goals move from careful recording toward causal understanding.",
+          "Data can be quantitative, expressed in numbers, or qualitative, expressed in words, descriptions and narratives. Primary data are collected first-hand for a study, while secondary data already exist in records, archives or earlier research. A good enquiry defines its concepts, uses an appropriate sample and states limits rather than claiming universal truth from one study."
+        ],
+        "bullets": [
+          "Describe: what is happening and how often",
+          "Explain: relationship between variables or reasons for behaviour",
+          "Predict: expected outcome under specified conditions",
+          "Primary data are freshly collected; secondary data are pre-existing"
+        ],
+        "callout": "Exam trap: correlation does not prove causation. A high correlation can reflect cause, reverse cause, or a third variable influencing both."
+      },
+      {
+        "heading": "Observation, Experiment and Correlation",
+        "paragraphs": [
+          "Observation means watching and recording behaviour systematically. Naturalistic observation records behaviour in everyday settings with low interference, participant observation involves the observer taking part, and laboratory observation controls conditions to focus attention. Observers need clear categories and checks against bias because expectation can alter recording.",
+          "An experiment manipulates an independent variable, measures a dependent variable and controls extraneous variables. Random assignment helps equalise participant differences between groups. Correlation examines how two variables change together, usually summarised by a coefficient from -1 for a perfect negative relation through 0 for no linear relation to +1 for a perfect positive relation, without manipulating variables."
+        ],
+        "bullets": [
+          "Independent variable is manipulated; dependent variable is measured",
+          "Control group is compared with experimental group in a typical experiment",
+          "Confounding variable distracts inference if it varies with the independent variable",
+          "Correlation coefficient ranges from -1 to +1"
+        ],
+        "table": {
+          "caption": "Methods at a glance: use, strength and limitation",
+          "headers": [
+            "Method",
+            "Best use",
+            "Main limitation"
+          ],
+          "rows": [
+            [
+              "Observation",
+              "Behaviour in natural or controlled settings",
+              "Observer bias and reactivity"
+            ],
+            [
+              "Experiment",
+              "Testing cause and effect",
+              "Artificial setting may reduce realism"
+            ],
+            [
+              "Correlation",
+              "Association between variables without manipulation",
+              "Cannot prove causation"
+            ],
+            [
+              "Survey or interview",
+              "Opinions, attitudes and self-report from many people",
+              "People may answer inaccurately or socially desirably"
+            ],
+            [
+              "Case study",
+              "Deep understanding of one person or rare condition",
+              "Weak generalisation to others"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Surveys, Case Studies and Psychological Tests",
+        "paragraphs": [
+          "Surveys collect information from a sample through questionnaires or interviews. A good survey uses clear questions and a representative sample; a biased sample or leading question can distort results. Interviews can probe reasons in depth, but answers may be shaped by the interviewer and by the wish to appear favourable.",
+          "A case study studies one person, group or event in depth using history, records, interviews and observation. It is valuable for rare cases and for forming hypotheses, but findings may not generalise. Psychological tests are standardised measures of abilities, attitudes or personality. A test must be reliable, giving consistent results, and valid, measuring what it claims to measure."
+        ],
+        "bullets": [
+          "Sampling: representativeness matters more than sheer size",
+          "Case study gives rich detail but limited generalisation",
+          "Reliability means consistency; validity means measuring the intended construct",
+          "Standardisation provides norms for comparing scores"
+        ]
+      },
+      {
+        "heading": "Analysis, Hypotheses and Ethics",
+        "paragraphs": [
+          "After data collection, psychologists organise and analyse them. Descriptive statistics such as mean, median and mode summarise central tendency, and variability measures such as range and standard deviation show spread. Inferential analysis tests whether an observed difference or relationship is unlikely to be due only to chance, often expressed through a hypothesis and a significance level.",
+          "Ethical enquiry protects participants. Informed consent, confidentiality, freedom to withdraw, minimising harm and debriefing after deception are central requirements. Research with children and vulnerable groups needs extra care, and results should be reported honestly, including findings that do not support the researcher's expectation."
+        ],
+        "bullets": [
+          "Mean is arithmetic average; median is middle value; mode is most frequent",
+          "Standard deviation shows spread around the mean",
+          "Hypothesis is a testable prediction, not a loose guess",
+          "Ethics: consent, confidentiality, debriefing and no avoidable harm"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Design: Does background music affect recall?",
+        "problem": "Design a simple experiment to test whether studying with instrumental music improves recall of a word list compared with silence.",
+        "solutionSteps": [
+          "Independent variable: studying with music versus silence; dependent variable: number of words recalled",
+          "Randomly assign students to music and silence groups and keep word list, time and test identical",
+          "Control extraneous factors such as prior familiarity, loudness and time of day, then compare group scores"
+        ],
+        "finalAnswer": "A randomised two-group experiment with controlled conditions can support a causal conclusion about music and recall for that task."
+      },
+      {
+        "title": "Interpret: Study time and marks correlate",
+        "problem": "Students who study longer tend to score higher, with r = +0.60. A newspaper concludes longer study certainly causes higher marks in every case. Evaluate this.",
+        "solutionSteps": [
+          "A positive coefficient shows the variables move together, not that one must cause the other",
+          "Prior ability, motivation or teaching quality could influence both study time and marks",
+          "An experiment manipulating study time would be needed for a causal claim"
+        ],
+        "finalAnswer": "The correlation supports association and prediction to a degree, but it does not by itself prove causation."
+      }
+    ],
+    "rapidRevision": [
+      "Goals of enquiry: describe, predict, explain and influence or control behaviour",
+      "Experiment: manipulate independent variable, measure dependent variable, control extraneous variables",
+      "Random assignment reduces systematic participant differences between groups",
+      "Correlation ranges from -1 to +1; correlation alone does not prove cause",
+      "Observation can be naturalistic, participant or laboratory based",
+      "Case study is deep but poorly generalisable; survey depends on sample and honesty",
+      "Reliability is consistency; validity is measuring the intended attribute",
+      "Ethics: informed consent, confidentiality, right to withdraw and debriefing"
+    ],
+    "mnemonics": [
+      "DPEC goals: Describe, Predict, Explain, Control or influence behaviour",
+      "RIV-C for experiments: manipulate Independent Variable, measure Dependent Variable, control extraneous Variables"
+    ],
+    "ncertHighlights": [
+      "Trap: a large sample is useless if it systematically excludes the population being studied",
+      "Trap: reliability does not guarantee validity; a test can consistently measure the wrong thing",
+      "Trap: in correlation, direction of causation may run either way or through a third variable",
+      "Trap: deception in research, if used at all, requires careful justification and debriefing"
+    ],
+    "faqs": [
+      {
+        "question": "Why is an experiment stronger than observation for causal claims?",
+        "answer": "Because the researcher manipulates one variable and controls others, making it more likely that the measured change is due to that manipulation."
+      },
+      {
+        "question": "What is the difference between reliability and validity?",
+        "answer": "Reliability is consistency of scores across time or items, while validity is evidence that the test measures the concept it claims to measure."
+      },
+      {
+        "question": "When is a case study useful despite weak generalisation?",
+        "answer": "For rare conditions, detailed clinical understanding and generating hypotheses that later studies can test on larger samples."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-3-human-development",
+    "slug": "human-development",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 3,
+    "title": "Human Development",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=3&title=Class%2011%20Psychology%20%E2%80%94%20Human%20Development",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy103.pdf"
+      }
+    ],
+    "excerpt": "Prenatal growth to adolescence and adulthood: Piaget, Erikson, attachment,puberty and the interplay of maturation and learning.",
+    "readTime": "8 min",
+    "keyTakeaway": "Development is a systematic change in organisation and competence across life, shaped by maturation and learning together. Piaget described cognitive stages, Erikson described psychosocial crises, and adolescence combines rapid physical change with identity formation.",
+    "sections": [
+      {
+        "heading": "Nature and Principles of Development",
+        "paragraphs": [
+          "Growth refers mainly to increase in size, weight or number of cells, while development refers to qualitative reorganisation and increasing competence. Development occurs in physical, cognitive, emotional and social domains, and change in one domain affects the others. It is generally sequential and orderly, but its rate differs among individuals and domains.",
+          "Common principles include development proceeding from general to specific responses, from head to toe in cephalocaudal sequence, and from centre of the body outward in proximodistal sequence. Maturation is unfolding largely guided by biological readiness, whereas learning comes from experience; most skills need both, as with language or walking."
+        ],
+        "bullets": [
+          "Growth is quantitative; development is qualitative and organisational",
+          "Cephalocaudal: head-to-tail direction of motor control",
+          "Proximodistal: centre-to-outward direction of control",
+          "Development is continuous but can appear stage-like"
+        ],
+        "callout": "Exam trap: do not equate development with growth or with learning alone. Development reflects maturation interacting with experience."
+      },
+      {
+        "heading": "Prenatal Period, Infancy and Early Childhood",
+        "paragraphs": [
+          "The prenatal period begins with a zygote. In the germinal stage, roughly the first two weeks, cells multiply and implant in the uterus. In the embryonic stage, about weeks three to eight, major organs begin forming, making the embryo highly sensitive to harmful influences. In the foetal stage, from about week nine to birth, structures grow, refine and become functional.",
+          "After birth, infancy is marked by rapid physical growth, emerging perception and attachment to caregivers. Early childhood brings locomotion, language explosion, symbolic play and beginning self-control. Harmful prenatal influences such as infections, alcohol, drugs, poor nutrition and severe stress are teratogenic because they can disturb development."
+        ],
+        "bullets": [
+          "Germinal: first two weeks, cell division and implantation",
+          "Embryonic: weeks 3 to 8, organ formation",
+          "Foetal: week 9 to birth, growth and maturation",
+          "Attachment in infancy supports later social and emotional development"
+        ],
+        "table": {
+          "caption": "Piaget's cognitive stages: ages and hallmarks",
+          "headers": [
+            "Stage",
+            "Approximate age",
+            "Characteristic feature"
+          ],
+          "rows": [
+            [
+              "Sensorimotor",
+              "Birth to about 2 years",
+              "Learning through senses and action; object permanence develops"
+            ],
+            [
+              "Preoperational",
+              "About 2 to 7 years",
+              "Language and symbols; egocentrism and lack of conservation"
+            ],
+            [
+              "Concrete operational",
+              "About 7 to 11 years",
+              "Conservation and logical operations on concrete objects"
+            ],
+            [
+              "Formal operational",
+              "About 11 years onward",
+              "Abstract, hypothetical and systematic reasoning"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Childhood, Piaget and Social Understanding",
+        "paragraphs": [
+          "Middle childhood shows steadier physical growth, stronger memory and attention strategies, and comparison with peers that shapes self-esteem. Children increasingly understand rules, fairness and other people's viewpoints. Play, schooling and language support cognitive development, while neglect or harsh environments can restrict opportunities to practise skills.",
+          "Piaget proposed that children actively construct knowledge through assimilation and accommodation. In the sensorimotor stage object permanence appears; in the preoperational stage children use symbols but judge by appearance and may lack conservation. Concrete operational children can conserve quantity and classify, and formal operational thinkers can reason about abstract and hypothetical problems."
+        ],
+        "bullets": [
+          "Assimilation fits new experience into existing schemas; accommodation revises schemas",
+          "Object permanence: knowing objects exist when hidden",
+          "Conservation: quantity stays same despite appearance change",
+          "Egocentrism in early childhood is difficulty taking another viewpoint"
+        ]
+      },
+      {
+        "heading": "Adolescence, Erikson and Later Life",
+        "paragraphs": [
+          "Adolescence begins with puberty, involving hormonal changes, growth spurt and sexual maturation at varying ages. Cognitive change includes abstract reasoning and thinking about the future, while peer approval, autonomy from parents and identity questions become prominent. Adolescents may test roles, seek belonging and become sensitive to evaluation.",
+          "Erikson's psychosocial theory describes eight stages across life, each centred on a crisis such as trust versus mistrust in infancy, industry versus inferiority in middle childhood, and identity versus role confusion in adolescence. Later adulthood involves intimacy, generativity and integrity versus despair. Unfavourable resolution does not make later development impossible, but it can leave vulnerabilities."
+        ],
+        "bullets": [
+          "Identity versus role confusion is Erikson's adolescent crisis",
+          "Industry versus inferiority belongs to middle childhood",
+          "Trust versus mistrust is the infancy crisis",
+          "Puberty is biological; adolescence is the broader developmental period"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Piaget: Conservation or appearance?",
+        "problem": "A five-year-old says a taller narrow glass has more water than a short wide glass after water is poured from one to the other. Identify the stage and reasoning.",
+        "solutionSteps": [
+          "The child is using height as the salient cue and ignoring width compensation",
+          "This is typical of the preoperational stage, where conservation is not yet stable",
+          "Reversibility and simultaneous consideration of dimensions develop later"
+        ],
+        "finalAnswer": "Preoperational, centred thought: the child judges by appearance rather than conserved quantity."
+      },
+      {
+        "title": "Erikson: Adolescent identity",
+        "problem": "A 15-year-old tries different styles, questions family values and asks what career fits her. Which Eriksonian crisis is central?",
+        "solutionSteps": [
+          "The behaviour involves exploring roles, values and future direction",
+          "Erikson's adolescent crisis is identity versus role confusion",
+          "Successful resolution supports fidelity and a coherent sense of self"
+        ],
+        "finalAnswer": "Identity versus role confusion."
+      }
+    ],
+    "rapidRevision": [
+      "Development is organised, sequential change due to maturation plus learning",
+      "Prenatal stages: germinal, embryonic (weeks 3-8) and foetal (week 9 to birth)",
+      "Teratogens harm prenatal development; embryonic stage is especially sensitive",
+      "Piaget sensorimotor: object permanence; preoperational: egocentrism, no conservation",
+      "Concrete operational: conservation; formal operational: abstract hypothetical thought",
+      "Erikson infancy: trust vs mistrust; childhood industry vs inferiority",
+      "Adolescence: puberty plus identity vs role confusion",
+      "Later stages: intimacy, generativity and integrity vs despair"
+    ],
+    "mnemonics": [
+      "Piaget order: S-P-C-F - Sensorimotor, Preoperational, Concrete, Formal",
+      "Erikson life line: Trust Trusts, Industry Works, Identity Asks Who am I"
+    ],
+    "ncertHighlights": [
+      "Trap: growth means increase in size; development means improved organisation and competence",
+      "Trap: Piaget's concrete stage begins around 7 years, not at adolescence",
+      "Trap: Erikson's identity crisis is adolescent, not infancy or middle childhood",
+      "Trap: puberty is biological maturation; adolescence includes psychological and social change"
+    ],
+    "faqs": [
+      {
+        "question": "How do maturation and learning differ?",
+        "answer": "Maturation is biologically guided readiness, while learning depends on experience. Most skills require both, such as readiness plus practice for walking or reading."
+      },
+      {
+        "question": "What is object permanence?",
+        "answer": "The understanding that objects continue to exist when they are out of sight, emerging during Piaget's sensorimotor stage."
+      },
+      {
+        "question": "Why is adolescence more than puberty?",
+        "answer": "Puberty is bodily sexual maturation, while adolescence also includes abstract thinking, identity exploration, peer relations and increasing autonomy."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-4-sensation-attention-and-perception",
+    "slug": "sensation-attention-and-perception",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 4,
+    "title": "Sensation, Attention and Perception",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=4&title=Class%2011%20Psychology%20%E2%80%94%20Sensation%2C%20Attention%20and%20Perception",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy104.pdf"
+      }
+    ],
+    "excerpt": "From receptors and thresholds to selective attention, Gestalt organisation, constancy and illusions.",
+    "readTime": "9 min",
+    "keyTakeaway": "Sensation registers physical energy through receptors, attention selects part of that input, and perception organises it into meaningful experience. Absolute and difference thresholds, Gestalt principles, constancies and illusions show that perception is active construction, not a copy of stimulation.",
+    "sections": [
+      {
+        "heading": "Sensation and Sensory Thresholds",
+        "paragraphs": [
+          "Sensation begins when a stimulus activates specialised receptors, which transduce physical or chemical energy into neural signals. Vision depends on light-sensitive cells in the retina; rods support low-light vision and cones support colour and detail. Hearing depends on vibration of the eardrum and cochlea, while other senses include taste, smell, touch, position and balance.",
+          "The absolute threshold is the minimum intensity detected in half the trials under specified conditions. The differential threshold, or just noticeable difference, is the smallest change that can be detected. Weber's law states that the just noticeable difference is roughly a constant proportion of the original stimulus intensity, so larger stimuli need larger absolute changes to be noticed."
+        ],
+        "bullets": [
+          "Transduction converts stimulus energy into neural signals",
+          "Absolute threshold: minimum detected about half the time",
+          "Just noticeable difference: smallest detectable change",
+          "Sensory adaptation reduces response to constant stimulation"
+        ],
+        "callout": "Exam trap: sensation is raw registration of stimulus energy; perception is organisation and interpretation. A retinal image is not yet a perceived object."
+      },
+      {
+        "heading": "Attention: Selection and Its Limits",
+        "paragraphs": [
+          "Attention is concentration of awareness on some aspects of the environment while others are filtered out. Focused attention selects a target, selective attention favours relevant information, divided attention attempts more than one task, and sustained attention maintains vigilance over time. Attention is needed because sensory systems receive more information than can be fully processed.",
+          "Selection is influenced by stimulus properties such as intensity, movement, novelty and contrast, and by person factors such as interest, expectation, motive and knowledge. Even when people divide attention, performance usually falls because response selection and monitoring have limits. Vigilance declines over time and is disrupted by fatigue and distraction."
+        ],
+        "bullets": [
+          "Focused, selective, divided and sustained attention are distinct demands",
+          "Salience: bright, moving or novel stimuli attract attention",
+          "Expectation and perceptual set prepare a person to notice certain input",
+          "Divided attention usually reduces accuracy or speed"
+        ],
+        "table": {
+          "caption": "Gestalt and perceptual principles often asked",
+          "headers": [
+            "Principle",
+            "Meaning",
+            "Example cue"
+          ],
+          "rows": [
+            [
+              "Figure-ground",
+              "Part stands out as object against background",
+              "Face versus vase ambiguity"
+            ],
+            [
+              "Proximity",
+              "Nearby elements grouped together",
+              "Rows in a classroom seating chart"
+            ],
+            [
+              "Similarity",
+              "Similar elements grouped",
+              "Dots of same colour perceived as a set"
+            ],
+            [
+              "Closure",
+              "Mind completes incomplete contours",
+              "Recognising a broken circle as a circle"
+            ],
+            [
+              "Continuity",
+              "Good lines are followed rather than sharp turns",
+              "Perceived path crossing another line"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Perceptual Organisation and Depth",
+        "paragraphs": [
+          "Perception organises sensory input using Gestalt principles such as figure-ground segregation, proximity, similarity, continuity and closure. Size, shape and brightness constancy keep perceived properties relatively stable despite changes in retinal image produced by distance or viewpoint. These constancies make objects recognisable across changing conditions.",
+          "Depth perception uses monocular cues such as relative size, linear perspective, texture gradient and overlap, and binocular cues such as retinal disparity from two eyes. The visual system integrates these cues with prior experience. Cultural and contextual factors can modify interpretation, but basic organisation also appears early and across cultures in many tasks."
+        ],
+        "bullets": [
+          "Constancy explains stable size, shape and colour despite image change",
+          "Retinal disparity is a binocular depth cue",
+          "Linear perspective and texture gradient are monocular cues",
+          "Perception integrates cues rather than using one cue alone"
+        ]
+      },
+      {
+        "heading": "Illusions and Perceptual Errors",
+        "paragraphs": [
+          "An illusion is a perception that differs systematically from the physical stimulus. In the Muller-Lyer illusion two equal lines appear different because arrow-like fins suggest depth or overall configuration. In the Ponzo illusion converging lines affect size judgement. Illusions reveal the assumptions the perceptual system normally uses.",
+          "Perceptual set is the tendency to interpret ambiguous input according to expectation, context or prior learning. It helps rapid recognition but can produce errors, as when a person hears what is expected rather than what was said. Knowledge of illusions therefore matters for design, driving, eyewitness judgement and tests of perception."
+        ],
+        "bullets": [
+          "Muller-Lyer: equal lines look unequal due to fins and configuration",
+          "Ponzo: converging lines influence perceived size",
+          "Perceptual set biases ambiguous perception toward expectation",
+          "Illusion does not mean sense organ failure; interpretation is misled"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Weber's law in practice",
+        "problem": "A 100 gram weight needs an added 5 grams to be just noticeably heavier. Predict approximately how much must be added to a 200 gram weight for the same just noticeable difference.",
+        "solutionSteps": [
+          "For 100 grams, 5 grams is 5 percent of the base intensity",
+          "Weber's law implies the just noticeable difference grows in proportion to base intensity",
+          "For 200 grams, 5 percent is 10 grams"
+        ],
+        "finalAnswer": "About 10 grams, illustrating the constant-proportion rule."
+      },
+      {
+        "title": "Selective attention in class",
+        "problem": "While corridor noise continues, a student follows a quiet teacher's explanation and later recalls it. Name the attentional process and two factors aiding it.",
+        "solutionSteps": [
+          "The student selectively focuses on relevant speech and filters background noise",
+          "Interest in the topic and expectation that relevant information will come from the teacher support selection",
+          "Movement or a sudden loud sound could break sustained focus"
+        ],
+        "finalAnswer": "Selective and sustained attention, aided by interest and expectancy."
+      }
+    ],
+    "rapidRevision": [
+      "Sensation detects stimulus energy; perception interprets it",
+      "Rods: low light; cones: colour and detail in retina",
+      "Absolute threshold is minimum detected about half the time",
+      "Just noticeable difference follows Weber constant proportion rule",
+      "Attention types: focused, selective, divided and sustained",
+      "Gestalt principles: figure-ground, proximity, similarity, closure, continuity",
+      "Depth cues: retinal disparity binocular; perspective and texture monocular",
+      "Illusions such as Muller-Lyer reveal normal perceptual assumptions"
+    ],
+    "mnemonics": [
+      "SATP chain: Sensation Registers, Attention Selects, Perception Interprets",
+      "Weber rule: Bigger Base, Bigger Difference needed for just noticeable change"
+    ],
+    "ncertHighlights": [
+      "Trap: a threshold is statistical, defined by detection in about half of trials",
+      "Trap: divided attention is possible but usually with performance cost",
+      "Trap: retinal disparity needs two eyes; linear perspective can be used with one eye",
+      "Trap: illusion is systematic misperception produced by organisation, not simply poor eyesight"
+    ],
+    "faqs": [
+      {
+        "question": "What is sensory adaptation?",
+        "answer": "Decreased sensitivity to a constant stimulus over time, such as no longer noticing a steady odour or pressure after initial detection."
+      },
+      {
+        "question": "How does perceptual constancy help daily life?",
+        "answer": "It keeps objects recognisable as same size, shape or colour despite distance, angle and lighting changes that alter the retinal image."
+      },
+      {
+        "question": "Why do illusions occur if perception is normally accurate?",
+        "answer": "Because perception uses useful cues and assumptions. In illusion figures those cues point to a misleading conclusion."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-5-learning",
+    "slug": "learning",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 5,
+    "title": "Learning",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=5&title=Class%2011%20Psychology%20%E2%80%94%20Learning",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy105.pdf"
+      }
+    ],
+    "excerpt": "Pavlovian and operant conditioning, observational and cognitive learning, insight, and factors that strengthen learning.",
+    "readTime": "9 min",
+    "keyTakeaway": "Learning is a relatively enduring change in behaviour or potential due to experience. Classical conditioning forms associations between stimuli, operant conditioning shapes behaviour by consequences, and observational, insight and latent learning show that experience need not be direct reward to be learned.",
+    "sections": [
+      {
+        "heading": "Meaning of Learning",
+        "paragraphs": [
+          "Learning is a relatively permanent change in behaviour, knowledge or capability resulting from experience or practice. Temporary changes due to fatigue, drugs, maturation alone or momentary adaptation are not counted as learning by themselves. Performance may reveal learning, but learning can also occur without immediate performance, as in latent learning.",
+          "Learning is adaptive because organisms discover which actions bring benefit or avoid harm. Its course depends on readiness, motivation, practice, feedback and the nature of the task. Poor learning environments, learned helplessness and specific learning disabilities can interfere, while organised practice and meaningful feedback support it."
+        ],
+        "bullets": [
+          "Learning is relatively enduring and experience-based",
+          "Maturation alone is not learning",
+          "Performance is evidence of learning, but learning may be latent",
+          "Feedback and motivation influence learning strongly"
+        ],
+        "callout": "Exam trap: negative reinforcement removes an unpleasant stimulus to increase behaviour. Punishment decreases behaviour; they are not the same."
+      },
+      {
+        "heading": "Classical Conditioning: Pavlov",
+        "paragraphs": [
+          "Ivan Pavlov conditioned dogs to salivate to a bell. Food is the unconditioned stimulus and salivation to food is the unconditioned response. After repeated pairing, the bell becomes a conditioned stimulus and salivation to the bell becomes a conditioned response. Acquisition grows with repeated pairing, especially when the conditioned stimulus reliably predicts the unconditioned stimulus.",
+          "Extinction occurs when the conditioned stimulus is repeatedly presented without the unconditioned stimulus and responding declines. Spontaneous recovery is return of the weakened response after rest. Generalisation is responding to stimuli similar to the conditioned stimulus, while discrimination is responding mainly to the specific conditioned stimulus."
+        ],
+        "bullets": [
+          "UCS food produces UCR salivation in Pavlov's setup",
+          "CS bell produces CR salivation after conditioning",
+          "Extinction: CS without UCS reduces responding",
+          "Generalisation spreads response to similar stimuli"
+        ],
+        "table": {
+          "caption": "Classical versus operant conditioning",
+          "headers": [
+            "Feature",
+            "Classical conditioning",
+            "Operant conditioning"
+          ],
+          "rows": [
+            [
+              "Learner condition depends on",
+              "Association between stimuli",
+              "Association between response and consequence"
+            ],
+            [
+              "Response type",
+              "Mostly elicited or reflexive",
+              "Voluntary emitted behaviour"
+            ],
+            [
+              "Key figure",
+              "Ivan Pavlov",
+              "B. F. Skinner"
+            ],
+            [
+              "Typical example",
+              "Bell-salivation in dogs",
+              "Rat pressing lever for food"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Operant Conditioning: Skinner",
+        "paragraphs": [
+          "B. F. Skinner showed that behaviour followed by satisfying consequences increases in frequency. Positive reinforcement adds a rewarding stimulus after a response, while negative reinforcement removes an aversive stimulus and also increases behaviour. Punishment, positive or negative, is intended to decrease behaviour, but it may create fear or avoidance without teaching the desired alternative.",
+          "Shaping reinforces successive approximations toward a target behaviour that the organism does not yet perform fully. Schedules matter: continuous reinforcement supports fast acquisition, while intermittent schedules, especially variable-ratio schedules, can produce high and persistent responding. Extinction in operant conditioning means the reinforcer is omitted and the behaviour gradually declines."
+        ],
+        "bullets": [
+          "Reinforcement increases behaviour; punishment decreases it",
+          "Negative reinforcement is not punishment",
+          "Shaping uses successive approximations",
+          "Intermittent reinforcement often makes behaviour resistant to extinction"
+        ]
+      },
+      {
+        "heading": "Observational, Cognitive, Verbal and Skill Learning",
+        "paragraphs": [
+          "Albert Bandura's observational learning shows that people learn by watching models without direct reward. Its processes are attention to the model, retention, reproduction and motivation to perform. The Bobo doll studies demonstrated imitation of aggressive acts, though interpretation must consider context and ethics of such research.",
+          "Cognitive learning includes latent learning in Edward Tolman's rats, who formed maze knowledge without obvious reward until reward made it useful, and insight learning in Wolfgang Kohler's chimpanzee Sultan, who suddenly used tools to solve a problem. Verbal learning involves words and symbols, skill learning involves coordinated motor sequences, and both improve with practice, spacing and feedback."
+        ],
+        "bullets": [
+          "Observational learning: attention, retention, reproduction, motivation",
+          "Latent learning: learning not immediately shown in performance",
+          "Insight learning: sudden restructuring of a problem situation",
+          "Skill learning benefits from practice and corrective feedback"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Pavlov: Label the terms",
+        "problem": "A dog salivates when a bell rings after bell-food pairings. A similar tone also causes salivation. Identify UCS, UCR, CS, CR and the second phenomenon.",
+        "solutionSteps": [
+          "Food is the unconditioned stimulus and salivation to food is the unconditioned response",
+          "Bell is the conditioned stimulus and salivation to bell is the conditioned response",
+          "Salivation to a similar tone is stimulus generalisation"
+        ],
+        "finalAnswer": "Food-UCS, food salivation-UCR, bell-CS, bell salivation-CR, and generalisation to the similar tone."
+      },
+      {
+        "title": "Operant: Reinforcement or punishment?",
+        "problem": "A student stops talking in class when the teacher removes a noisy drill after the class becomes quiet. A parent removes pocket money after poor marks to reduce mobile use. Classify the teacher's effect and explain the difference.",
+        "solutionSteps": [
+          "Removing an aversive drill after quiet behaviour increases quiet behaviour, so it is negative reinforcement",
+          "Removing pocket money to reduce behaviour is negative punishment",
+          "Reinforcement increases behaviour; punishment decreases behaviour"
+        ],
+        "finalAnswer": "Teacher: negative reinforcement. Parent: negative punishment, because one increases and the other decreases the target behaviour."
+      }
+    ],
+    "rapidRevision": [
+      "Learning: relatively enduring experience-based change, not maturation alone",
+      "Pavlov classical: UCS food, UCR salivation, CS bell, CR salivation",
+      "Extinction, spontaneous recovery, generalisation and discrimination follow conditioning",
+      "Skinner operant: reinforcement increases, punishment decreases behaviour",
+      "Shaping: successive approximations; intermittent schedules resist extinction",
+      "Bandura observational: attention, retention, reproduction, motivation",
+      "Tolman latent learning; Kohler insight learning with Sultan",
+      "Verbal and skill learning improve with practice, spacing and feedback"
+    ],
+    "mnemonics": [
+      "Pavlov sequence F-B: Food paired with Bell, then Bell alone works",
+      "Bandura four steps: ARRM - Attention, Retention, Reproduction, Motivation"
+    ],
+    "ncertHighlights": [
+      "Trap: negative reinforcement increases behaviour by removing something aversive",
+      "Trap: extinction is gradual decline, not instant forgetting or unlearning",
+      "Trap: latent learning can remain unexpressed until incentive appears",
+      "Trap: classical conditioning is stimulus-stimulus; operant conditioning is response-consequence"
+    ],
+    "faqs": [
+      {
+        "question": "What is stimulus generalisation?",
+        "answer": "Responding to stimuli similar to the conditioned stimulus, as when a tone like the conditioned bell also causes salivation."
+      },
+      {
+        "question": "Why can intermittent reinforcement be powerful?",
+        "answer": "Because reward is unpredictable, the learner keeps responding longer during extinction, as in variable-ratio schedules."
+      },
+      {
+        "question": "How does insight differ from trial and error?",
+        "answer": "Insight is a sudden reorganisation of the problem elements leading to solution, while trial and error proceeds through gradual attempts."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-6-human-memory",
+    "slug": "human-memory",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 6,
+    "title": "Human Memory",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=6&title=Class%2011%20Psychology%20%E2%80%94%20Human%20Memory",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy106.pdf"
+      }
+    ],
+    "excerpt": "Sensory, short-term and long-term stores, working memory, levels of processing, forgetting and ways to remember better.",
+    "readTime": "8 min",
+    "keyTakeaway": "Human memory encodes, stores and retrieves information through sensory, short-term and long-term systems. Capacity is expanded by chunking and organisation, durability improves with deep elaborative processing, and forgetting mainly reflects decay, interference or retrieval failure rather than simple erasure.",
+    "sections": [
+      {
+        "heading": "Memory and the Stage Model",
+        "paragraphs": [
+          "Memory is the retention of information over time. Encoding converts experience into a form that can be stored, storage maintains it, and retrieval brings it back for use. The Atkinson-Shiffrin stage model distinguishes sensory memory, short-term memory and long-term memory. Information that receives attention and rehearsal can move from sensory to short-term and then to long-term storage.",
+          "Sensory memory holds incoming impressions very briefly, as iconic memory for vision and echoic memory for sound. Short-term memory is limited in duration and capacity. Long-term memory has a very large, possibly unlimited capacity and can retain information for years, although access depends on cues and interference."
+        ],
+        "bullets": [
+          "Encoding, storage and retrieval are sequential memory functions",
+          "Iconic memory is visual; echoic memory is auditory",
+          "Sensory memory is brief and large for incoming input",
+          "Long-term memory is vast and enduring"
+        ],
+        "callout": "Exam trap: short-term memory capacity is about seven plus or minus two chunks, but its duration without rehearsal is roughly tens of seconds, not years."
+      },
+      {
+        "heading": "Short-Term and Working Memory",
+        "paragraphs": [
+          "George Miller described short-term memory capacity as seven plus or minus two chunks. A chunk is a meaningful unit, so regrouping digits can greatly increase how much information is held. Maintenance rehearsal repeats information to keep it active, but repetition alone may not create a durable long-term trace.",
+          "Baddeley and Hitch proposed working memory as an active system rather than a passive store. Its phonological loop handles speech-based information, the visuospatial sketchpad handles images and spatial layout, and the central executive controls attention and coordinates the subsystems. The episodic buffer was later added to integrate information across codes."
+        ],
+        "bullets": [
+          "Miller: 7 plus or minus 2 chunks in short-term memory",
+          "Chunking uses meaningful grouping to expand effective capacity",
+          "Working memory: phonological loop, visuospatial sketchpad, central executive",
+          "Maintenance rehearsal sustains but may not elaborate"
+        ],
+        "table": {
+          "caption": "Memory systems compared",
+          "headers": [
+            "System",
+            "Duration and capacity",
+            "Main code or feature"
+          ],
+          "rows": [
+            [
+              "Sensory memory",
+              "Very brief, under a few seconds",
+              "Iconic visual and echoic auditory traces"
+            ],
+            [
+              "Short-term memory",
+              "About tens of seconds; 7 plus or minus 2 chunks",
+              "Often verbal coding; rehearsal maintains"
+            ],
+            [
+              "Working memory",
+              "Active manipulation for ongoing tasks",
+              "Executive control plus loop and sketchpad"
+            ],
+            [
+              "Long-term memory",
+              "Years or lifetime; very large capacity",
+              "Meaning-based organisation and semantic coding"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Levels of Processing and Types of Long-Term Memory",
+        "paragraphs": [
+          "Craik and Lockhart's levels-of-processing view argues that memory depends mainly on depth of processing, not on moving mechanically through stores. Shallow structural or phonemic processing produces weaker retention, while deep semantic processing, linking meaning and relating new material to prior knowledge, produces stronger memory. Elaborative rehearsal is therefore superior to mere repetition for long-term retention.",
+          "Long-term memory includes declarative or explicit memory, which can be consciously recalled, and procedural or implicit memory, expressed through skills and habits. Declarative memory divides into episodic memory for personal events and semantic memory for facts and concepts. Implicit memory also includes classical conditioning effects and priming shown in performance."
+        ],
+        "bullets": [
+          "Deep semantic processing improves retention more than rote repetition",
+          "Episodic: personal events; semantic: facts and concepts",
+          "Procedural memory: skills such as cycling",
+          "Explicit memory is conscious; implicit memory is shown in performance"
+        ]
+      },
+      {
+        "heading": "Forgetting and Improving Memory",
+        "paragraphs": [
+          "Forgetting can result from trace decay when a memory fades with time without rehearsal, interference when similar memories compete, or retrieval failure when cues are absent or inadequate. Proactive interference is when old learning blocks new learning, and retroactive interference is when new learning blocks recall of old material. The tip-of-the-tongue state shows that information may be stored but temporarily inaccessible.",
+          "Memory is constructive, so eyewitness reports can be altered by misleading questions and false memories can develop. Enhancement strategies include spaced practice, retrieval practice, elaboration, organisation, visual imagery, mnemonics such as method of loci and peg-word systems, and reducing interference by learning similar material apart. Sleep, attention and meaningful cues also support encoding and retrieval."
+        ],
+        "bullets": [
+          "Decay, interference and retrieval failure explain most forgetting",
+          "Proactive: old blocks new; retroactive: new blocks old",
+          "Memory is reconstructive and can be biased by suggestion",
+          "Mnemonics, spacing, elaboration and testing improve retention"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Chunking a number",
+        "problem": "A student must remember 0821947635 briefly. How can chunking help, and what limit does it address?",
+        "solutionSteps": [
+          "Regroup digits as 0821, 9476, 35 or as familiar date-like chunks",
+          "The number of chunks falls even though digits stay the same",
+          "This respects the seven plus or minus two chunk limit of short-term memory"
+        ],
+        "finalAnswer": "Chunking reduces the number of units to hold, extending effective short-term capacity."
+      },
+      {
+        "title": "Interference in revision",
+        "problem": "After learning answers in Hindi, a student confuses them while revising the English version of the same list an hour later. Which forgetting mechanism is most relevant and how can it be reduced?",
+        "solutionSteps": [
+          "Similar material competes at retrieval, so interference is central",
+          "Learning later material can retroactively interfere with earlier material",
+          "Spacing the versions, using distinctive cues and practising retrieval separately reduces confusion"
+        ],
+        "finalAnswer": "Interference between similar sets; separate cues and spaced retrieval practice help."
+      }
+    ],
+    "rapidRevision": [
+      "Memory functions: encoding, storage and retrieval",
+      "Sensory memory: iconic visual, echoic auditory, very brief",
+      "Short-term capacity: 7 plus or minus 2 chunks, Miller",
+      "Working memory: central executive, phonological loop, visuospatial sketchpad",
+      "Levels of processing: deep semantic beats shallow maintenance rehearsal",
+      "LTM types: episodic, semantic, procedural and implicit",
+      "Forgetting: decay, proactive and retroactive interference, retrieval failure",
+      "Improve memory: spacing, elaboration, organisation, imagery and mnemonics"
+    ],
+    "mnemonics": [
+      "Working memory parts: Please Sing Calmly - Phonological loop, Sketchpad, Central executive",
+      "Memory improvement: Space, Elaborate, Organise, Retrieve - SEO-R"
+    ],
+    "ncertHighlights": [
+      "Trap: capacity 7 plus or minus 2 refers to chunks, not necessarily individual digits or letters",
+      "Trap: rehearsal alone is not enough; depth and meaning matter for long-term retention",
+      "Trap: forgetting is often retrieval failure or interference, not total erasure",
+      "Trap: episodic memory concerns personal events; semantic memory concerns general facts"
+    ],
+    "faqs": [
+      {
+        "question": "Why does deep processing improve memory?",
+        "answer": "Linking new information to meaning and prior knowledge creates richer, more distinctive traces with more retrieval cues."
+      },
+      {
+        "question": "What is the tip-of-the-tongue phenomenon?",
+        "answer": "A state in which stored information feels accessible but cannot be retrieved at that moment, indicating retrieval failure rather than complete absence."
+      },
+      {
+        "question": "How can false memories form?",
+        "answer": "Memory is reconstructive, so misleading questions, suggestion and imagination can be incorporated into a person's reported recollection."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-psychology",
+    "id": "c11-psychology-7-thinking",
+    "slug": "thinking",
+    "classGrade": 11,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 7,
+    "title": "Thinking",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kepy1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (kepy1)",
+        "readerHref": "/reader?book=kepy1&ch=7&title=Class%2011%20Psychology%20%E2%80%94%20Thinking",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kepy107.pdf"
+      }
+    ],
+    "excerpt": "Concepts and reasoning, problem solving and insight, decision heuristics, creativity and the language-thought relationship.",
+    "readTime": "8 min",
+    "keyTakeaway": "Thinking manipulates symbols, concepts, images and rules to solve problems and make decisions. Deductive and inductive reasoning, heuristics, insight, mental set and creative processes explain both effective thought and systematic errors, while language both expresses and shapes thought.",
+    "sections": [
+      {
+        "heading": "Nature and Building Blocks of Thinking",
+        "paragraphs": [
+          "Thinking is a mental activity involving manipulation and transformation of information in memory. Its building blocks include concepts, which are categories with shared attributes, images or mental representations, and language, which provides symbols. Concepts can be natural, formed from everyday experience, or artificial, defined by explicit rules in experiments.",
+          "Thought is influenced by culture, prior knowledge and available tools. Human thinking goes beyond immediate perception because a person can imagine absent objects, plan future actions and evaluate possibilities symbolically. However, stored representations can also mislead when old categories are applied rigidly to new problems."
+        ],
+        "bullets": [
+          "Concepts organise objects and events into categories",
+          "Images and symbols allow thought about absent things",
+          "Language supplies labels that stabilise concepts",
+          "Culture and experience shape thinking patterns"
+        ],
+        "callout": "Exam trap: thinking is not only problem solving. It also includes reasoning, imagining, judging, deciding and creating."
+      },
+      {
+        "heading": "Reasoning and Decision Making",
+        "paragraphs": [
+          "Deductive reasoning draws a conclusion that must follow if premises are true, as in a valid syllogism. Inductive reasoning moves from observations to a general conclusion whose truth is probable but not guaranteed. Both are valuable, but conclusions are only as secure as premises and evidence.",
+          "Decision making under uncertainty often uses heuristics, mental shortcuts such as availability, representativeness, anchoring and framing. Heuristics save effort and are often useful, but they can produce biases. Availability makes easily recalled events seem more frequent, and anchoring gives excessive weight to an initial number."
+        ],
+        "bullets": [
+          "Deduction: conclusion necessarily follows from true premises",
+          "Induction: general conclusion from evidence, probabilistic",
+          "Availability heuristic: ease of recall judged as frequency",
+          "Anchoring: initial value unduly influences estimates"
+        ],
+        "table": {
+          "caption": "Problem solving obstacles and creative processes",
+          "headers": [
+            "Term",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Mental set or Einstellung",
+              "Tendency to use a familiar solution approach",
+              "Repeating an old method when a simpler one exists"
+            ],
+            [
+              "Functional fixedness",
+              "Seeing an object only in its usual function",
+              "Failing to use a box as a candle holder"
+            ],
+            [
+              "Insight",
+              "Sudden restructuring of problem elements",
+              "Seeing how two strings can be tied using a swinging tool"
+            ],
+            [
+              "Divergent thinking",
+              "Many possible responses to an open prompt",
+              "Listing many uses of a brick"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Problem Solving and Creative Thinking",
+        "paragraphs": [
+          "Problem solving may proceed by trial and error, algorithms that guarantee a solution, heuristics that are efficient but fallible, or insight. Mental set and functional fixedness can block progress, while redefining the problem often helps. Kohler's work with Sultan the chimpanzee is a classic illustration of insight after a period of apparent impasse.",
+          "Creative thinking produces novel and useful responses. J. P. Guilford distinguished convergent thinking, moving toward one correct answer, from divergent thinking, generating multiple possibilities. Wallas described preparation, incubation, illumination and verification. Edward de Bono's lateral thinking emphasises breaking habitual patterns and looking at problems from fresh angles."
+        ],
+        "bullets": [
+          "Algorithm guarantees solution but may be slow",
+          "Heuristic is efficient but can err",
+          "Wallas stages: preparation, incubation, illumination, verification",
+          "Divergent thinking supports fluency, flexibility and originality"
+        ]
+      },
+      {
+        "heading": "Thought, Language and Language Development",
+        "paragraphs": [
+          "Language and thought are interrelated: words label concepts, support reasoning and enable communication, while thought gives meaning to words. Benjamin Whorf's linguistic relativity proposes that language influences thought; the strong version claiming language determines thought is not accepted, but weaker effects of labels and categories are recognised. Bilingualism shows that concepts can be accessed through more than one code.",
+          "Development moves from babbling and first words to two-word combinations, longer sentences and increasingly complex grammar and vocabulary. Behavioural views linked to Skinner stress imitation and reinforcement, Chomsky proposed an innate language acquisition device, and Vygotsky stressed social interaction through which children internalise speech as private and inner speech."
+        ],
+        "bullets": [
+          "Weak linguistic relativity: language can influence thought",
+          "Chomsky: innate language acquisition device",
+          "Skinner: imitation, reinforcement and learning",
+          "Vygotsky: social interaction and internalisation of speech"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Functional fixedness: Duncker candle problem",
+        "problem": "A person must attach a candle to a wall using a box of tacks. Most initially use the box only as a container. Identify the obstacle and a useful reframing.",
+        "solutionSteps": [
+          "The box is seen only in its usual function as a container, showing functional fixedness",
+          "Emptying the box and seeing it as a platform changes its function",
+          "Tacking the box to the wall and placing the candle in it then solves the problem"
+        ],
+        "finalAnswer": "Functional fixedness blocked the solution; redefining the box as a supporter enabled insight."
+      },
+      {
+        "title": "Heuristic: Availability in judgement",
+        "problem": "After watching many news reports of plane crashes, a traveller judges air travel far more dangerous than road travel for a short trip. Which heuristic may be operating?",
+        "solutionSteps": [
+          "Vivid crash reports are easily recalled and emotionally salient",
+          "Ease of recall is mistaken for actual frequency, the availability heuristic",
+          "Base-rate data on accident rates per kilometre should be checked"
+        ],
+        "finalAnswer": "Availability heuristic, corrected by statistical base rates rather than memorable examples."
+      }
+    ],
+    "rapidRevision": [
+      "Thinking manipulates concepts, images, symbols and language",
+      "Deduction follows necessarily; induction is probabilistic",
+      "Heuristics: availability, representativeness, anchoring and framing",
+      "Obstacles: mental set, Einstellung and functional fixedness",
+      "Insight: sudden restructuring; Kohler's Sultan illustration",
+      "Creative thinking: divergent versus convergent, Guilford",
+      "Wallas: preparation, incubation, illumination, verification",
+      "Language theories: Skinner learning, Chomsky LAD, Vygotsky social interaction"
+    ],
+    "mnemonics": [
+      "Wallas creative order: P-IV - Prepare, Incubate, Illuminate, Verify",
+      "Heuristic traps: Available-when-remembered, Anchored-to-first, Representative-looks-like"
+    ],
+    "ncertHighlights": [
+      "Trap: heuristics are shortcuts, useful often but not guaranteed correct",
+      "Trap: divergent thinking is not wrong thinking; it generates multiple possibilities",
+      "Trap: strong linguistic determinism is rejected, while weaker language influence is accepted",
+      "Trap: insight may follow incubation and is different from blind trial and error"
+    ],
+    "faqs": [
+      {
+        "question": "What is a concept?",
+        "answer": "A mental category representing a class of objects, events or ideas with shared attributes, allowing generalisation beyond single instances."
+      },
+      {
+        "question": "How does creative thinking differ from problem solving?",
+        "answer": "Problem solving seeks a solution to a defined problem, while creative thinking emphasises generating novel and useful possibilities, often through divergent thought."
+      },
+      {
+        "question": "What did Vygotsky contribute to thought and language?",
+        "answer": "He argued that speech develops socially, is internalised as private and inner speech, and thereby becomes a tool for self-regulation and thinking."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

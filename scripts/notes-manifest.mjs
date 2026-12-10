@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (328 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (360 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -23,14 +23,14 @@ export const TRACK_CONFIG = [
     title: 'Class 11 (Boards + JEE / NEET Core)',
     shortTitle: 'Class 11',
     description: 'Full NCERT Class 11 Physics, Chemistry, Mathematics, and Biology readable chapter notes with derivations, KaTeX formula sheets, and exam traps.',
-    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'geography', 'politicalscience', 'history'],
+    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'geography', 'politicalscience', 'history', 'psychology', 'sociology'],
   },
   {
     slug: 'class-12',
     title: 'Class 12 (Boards + Entrance Mastery)',
     shortTitle: 'Class 12',
     description: 'Complete NCERT Class 12 Physics, Chemistry, Mathematics, and Biology readable notes, formulas, named reactions, and rapid revision cards.',
-    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'history', 'economics', 'geography', 'politicalscience'],
+    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'history', 'economics', 'geography', 'politicalscience', 'psychology', 'sociology'],
   },
   {
     slug: 'jee',
@@ -60,6 +60,8 @@ export const SUBJECT_LABELS = {
   politicalscience: 'Political Science',
   geography: 'Geography',
   economics: 'Economics',
+  psychology: 'Psychology',
+  sociology: 'Sociology',
 };
 
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -474,6 +476,34 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-11-history', 11, 'history', 8, "Confrontation of Cultures", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 11 Themes in World History Books (kehs1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?kehs1=0-7"}]),
     ],
   },
+  {
+    bundleKey: 'class-11-psychology',
+    classGrade: 11,
+    subjectSlug: 'psychology',
+    chapters: [
+      chEntry('class-11-psychology', 11, 'psychology', 1, "What is Psychology?", 'kepy1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-psychology', 11, 'psychology', 2, "Methods of Enquiry in Psychology", 'kepy1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-psychology', 11, 'psychology', 3, "Human Development", 'kepy1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-psychology', 11, 'psychology', 4, "Sensation, Attention and Perception", 'kepy1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-psychology', 11, 'psychology', 5, "Learning", 'kepy1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-psychology', 11, 'psychology', 6, "Human Memory", 'kepy1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-psychology', 11, 'psychology', 7, "Thinking", 'kepy1', 7, 'Medium', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-11-sociology',
+    classGrade: 11,
+    subjectSlug: 'sociology',
+    chapters: [
+      chEntry('class-11-sociology', 11, 'sociology', 1, "Sociology and Society", 'kesy1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-sociology', 11, 'sociology', 2, "Terms, Concepts and Their Use in Sociology", 'kesy1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-sociology', 11, 'sociology', 3, "Understanding Social Institutions", 'kesy1', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-sociology', 11, 'sociology', 4, "Culture and Socialisation", 'kesy1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-sociology', 11, 'sociology', 5, "Research Methods in Sociology", 'kesy1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-sociology', 11, 'sociology', 6, "Social Stratification", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Source Section: Introducing Sociology Ch.2 PDF (kesy1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook/pdf/kesy102.pdf"}]),
+      chEntry('class-11-sociology', 11, 'sociology', 7, "The Challenge of Cultural Diversity", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Bridge Source: Indian Society Ch.6 PDF (lesy1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook/pdf/lesy106.pdf"}]),
+    ],
+  },
   // ── CLASS 12 ──
   {
     bundleKey: 'class-12-physics',
@@ -630,6 +660,38 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-12-politicalscience', 12, 'politicalscience', 13, "Democratic Upsurge", 'leps2', 6, 'High', ['CBSE', 'CUET UG']),
       chEntry('class-12-politicalscience', 12, 'politicalscience', 14, "Regional Aspirations", 'leps2', 7, 'Medium', ['CBSE', 'CUET UG']),
       chEntry('class-12-politicalscience', 12, 'politicalscience', 15, "Recent Developments in Indian Politics", 'leps2', 8, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-12-psychology',
+    classGrade: 12,
+    subjectSlug: 'psychology',
+    chapters: [
+      chEntry('class-12-psychology', 12, 'psychology', 1, "Variations in Psychological Attributes", 'lepy1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-psychology', 12, 'psychology', 2, "Self and Personality", 'lepy1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-psychology', 12, 'psychology', 3, "Meeting Life Challenges", 'lepy1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-12-psychology', 12, 'psychology', 4, "Psychological Disorders", 'lepy1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-psychology', 12, 'psychology', 5, "Therapeutic Approaches", 'lepy1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-psychology', 12, 'psychology', 6, "Attitude and Social Cognition", 'lepy1', 6, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-12-psychology', 12, 'psychology', 7, "Social Influence and Group Processes", 'lepy1', 7, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-12-sociology',
+    classGrade: 12,
+    subjectSlug: 'sociology',
+    chapters: [
+      chEntry('class-12-sociology', 12, 'sociology', 1, "Introducing Indian Society", 'lesy1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 2, "The Demographic Structure of the Indian Society", 'lesy1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 3, "Social Structure", 'lesy1', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 4, "Cultural Change", 'lesy1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 5, "The Story of Indian Democracy", 'lesy1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 6, "Changing Economic Organisation", 'lesy1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 7, "Challenges of Unity in Diversity", 'lesy1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 8, "Social Change and Social Order in Rural and Agrarian Society", 'lesy2', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 9, "Social Change and Social Order in Urban Society", 'lesy2', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 10, "Social Movements", 'lesy2', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-sociology', 12, 'sociology', 11, "Challenges of Social Fragmentation", 'lesy2', 4, 'High', ['CBSE', 'CUET UG']),
     ],
   },
 ];

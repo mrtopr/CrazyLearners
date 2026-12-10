@@ -1,0 +1,1261 @@
+[
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-1-variations-in-psychological-attributes",
+    "slug": "variations-in-psychological-attributes",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 1,
+    "title": "Variations in Psychological Attributes",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=1&title=Class%2012%20Psychology%20%E2%80%94%20Variations%20in%20Psychological%20Attributes",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy101.pdf"
+      }
+    ],
+    "excerpt": "Intelligence tests, multiple theories of intelligence, emotional intelligence, aptitude and creativity: why people differ and how psychologists measure those differences.",
+    "readTime": "8 min",
+    "keyTakeaway": "Individuals vary in intelligence, aptitude, personality and creativity. Intelligence is not one agreed single score: theorists from Spearman to Gardner and Sternberg explain it differently, tests must be judged for standardisation, reliability, validity and cultural bias, and emotional intelligence, aptitude and creativity are related but distinct attributes.",
+    "sections": [
+      {
+        "heading": "Individual Differences and Assessment of Psychological Attributes",
+        "paragraphs": [
+          "People differ in the ease with which they learn, solve problems, remember, lead, create and manage emotions. Such relatively enduring characteristics are psychological attributes. Variation is normal and expected; it does not by itself prove that one person is overall superior to another, because an attribute is measured in a specific domain and context.",
+          "Psychologists assess attributes through standardised tests, observation, interviews and self-reports. A sound test uses uniform instructions and scoring, gives consistent results, measures the attribute it claims to measure, and provides norms: reference scores from a representative group against which an individual score can be interpreted by age or group."
+        ],
+        "bullets": [
+          "Reliability means consistency of measurement; validity means measuring the intended attribute",
+          "Norms are essential: the same raw score can mean different things at different ages",
+          "Tests may be individual or group, and verbal, performance or non-verbal",
+          "A test score is evidence about performance on that test, not a fixed label for the whole person"
+        ],
+        "callout": "Exam trap: do not equate intelligence, aptitude and creativity. Intelligence concerns general cognitive problem-solving, aptitude predicts learning in a specific domain, and creativity concerns producing ideas or products that are novel and useful."
+      },
+      {
+        "heading": "Theories of Intelligence",
+        "paragraphs": [
+          "Binet and Simon made the first successful formal attempt to measure intelligence in 1905 and introduced mental age in 1908: the age level at which a child typically performs. William Stern proposed the intelligence quotient, IQ = (MA / CA) x 100, later popularised by Terman. Spearman proposed a general factor g plus specific factors s, while Thurstone argued for several Primary Mental Abilities and Guilford's Structure of Intellect model combined operations, contents and products into many abilities.",
+          "Cattell distinguished fluid intelligence, based on innate capacity and reasoning with new material, from crystallised intelligence, built through culture and education. Gardner proposed multiple intelligences, including linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal and naturalistic. Sternberg's triarchic theory stresses analytical, creative and practical abilities, and Das's PASS model emphasises Planning, Attention-Arousal and Simultaneous-Successive processing."
+        ],
+        "bullets": [
+          "Spearman: one general factor g plus specific abilities",
+          "Gardner: eight intelligences, not one single ability",
+          "Sternberg: analytical, creative and practical intelligence",
+          "PASS is a processing model, not a sorting of children into fixed types"
+        ],
+        "table": {
+          "caption": "Major theories of intelligence in NCERT",
+          "headers": [
+            "Theory",
+            "Core idea",
+            "Exam cue"
+          ],
+          "rows": [
+            [
+              "Two-factor theory",
+              "Spearman: general factor g plus specific factors s",
+              "Opposite of Gardner's many-abilities view"
+            ],
+            [
+              "Primary Mental Abilities",
+              "Thurstone: abilities such as verbal, numerical, spatial and reasoning",
+              "Several primary abilities, not only g"
+            ],
+            [
+              "Structure of Intellect",
+              "Guilford: operations x contents x products",
+              "A three-dimensional cube of abilities"
+            ],
+            [
+              "Fluid and crystallised intelligence",
+              "Cattell: innate reasoning versus learned knowledge",
+              "Fluid is culture-reduced; crystallised depends on learning"
+            ],
+            [
+              "Multiple intelligences",
+              "Gardner: eight relatively distinct intelligences",
+              "Includes interpersonal and intrapersonal abilities"
+            ],
+            [
+              "Triarchic theory",
+              "Sternberg: analytical, creative, practical",
+              "Componential, experiential and contextual aspects"
+            ],
+            [
+              "PASS model",
+              "Das: Planning, Attention-Arousal, Simultaneous-Successive",
+              "How information is processed, not only how much"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Variations, Culture and Emotional Intelligence",
+        "paragraphs": [
+          "IQ scores ordinarily form a distribution clustered around the average, with fewer people at the extremes. NCERT notes that about 2 per cent of people score above 130 and are described as intellectually gifted, while a similar proportion score below 70 and are described as intellectually disabled. These extreme groups differ considerably in cognitive, emotional and motivational characteristics, so scores must be interpreted with educational and social context.",
+          "Intelligence tests can be misused when a score is treated as permanent, when low expectations follow a label, or when verbal and culturally familiar items advantage some groups. Emotional intelligence, a term associated with Salovey and Mayer and popularised by Goleman, is the ability to perceive, understand and manage emotions in oneself and others. Emotionally intelligent persons typically show self-awareness, empathy, emotional regulation and socially skilled behaviour."
+        ],
+        "bullets": [
+          "Mental age is compared with chronological age to derive the traditional IQ ratio",
+          "Non-verbal and performance tests can reduce, but not remove, cultural loading",
+          "Culture shapes language, schooling and familiarity with test formats",
+          "Emotional intelligence is an ability involving emotions, not merely being cheerful"
+        ]
+      },
+      {
+        "heading": "Aptitude and Creativity",
+        "paragraphs": [
+          "Aptitude is a specific potential to learn or perform in a particular domain after training, such as scholastic, mechanical, clerical or musical aptitude. Unlike a broad intelligence test, an aptitude test predicts future performance in a narrower area and must be read together with interest, opportunity and prior learning.",
+          "Creativity is the ability to produce work or ideas that are both novel and useful. Convergent thinking searches for one correct answer, whereas divergent thinking generates many possibilities. NCERT discusses creative thinking through fluency, flexibility, originality and elaboration, and notes that some intelligence is needed for creativity although beyond a level the two are only weakly related."
+        ],
+        "bullets": [
+          "Aptitude answers: what is this person ready to learn with training?",
+          "Creativity needs originality plus usefulness, not novelty alone",
+          "Divergent thinking is central to many measures of creativity",
+          "High IQ does not guarantee creative achievement, and creativity is not confined to art"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Calculating IQ from mental age",
+        "problem": "A child's mental age is 12 years and chronological age is 10 years. Calculate IQ using the traditional ratio formula and interpret it cautiously.",
+        "solutionSteps": [
+          "Use IQ = (Mental Age / Chronological Age) x 100",
+          "Substitute the values: (12 / 10) x 100 = 120",
+          "Interpret 120 against the test norms and the wider distribution, rather than treating it as a complete description of the child"
+        ],
+        "finalAnswer": "IQ = 120 on the traditional ratio calculation; interpretation still requires norms, test quality and context."
+      },
+      {
+        "title": "Case: Many uses for a brick",
+        "problem": "A student lists twenty unusual uses for a brick, groups them under building, weight, art and play, and adds details to an idea for a drip-irrigation device. Identify the creativity components shown.",
+        "solutionSteps": [
+          "Twenty different uses show fluency: quantity of ideas",
+          "Grouping uses into unlike categories shows flexibility",
+          "Rare uses show originality, and added working details show elaboration",
+          "The answers are divergent because many responses are acceptable if they are novel and useful"
+        ],
+        "finalAnswer": "Fluency, flexibility, originality and elaboration are all visible; this is creative divergent thinking, not a single-answer convergent task."
+      }
+    ],
+    "rapidRevision": [
+      "1905 Binet-Simon first successful intelligence test; 1908 mental age; Stern ratio IQ = MA/CA x 100",
+      "Spearman g + s; Thurstone Primary Mental Abilities; Guilford operations-contents-products",
+      "Cattell: fluid (innate reasoning) vs crystallised (learned); Gardner: eight multiple intelligences",
+      "Sternberg triarchic: analytical, creative, practical; Das PASS: Planning, Attention-Arousal, Simultaneous-Successive",
+      "About 2% above IQ 130 (gifted) and about 2% below 70 (intellectually disabled) in NCERT's description",
+      "Emotional intelligence: perceive, understand and manage emotions in self and others",
+      "Aptitude is domain-specific potential; creativity = novel + useful, shown by fluency, flexibility, originality, elaboration"
+    ],
+    "mnemonics": [
+      "S-T-G-C-G-S-D for theorists: Spearman, Thurstone, Guilford, Cattell, Gardner, Sternberg, Das",
+      "F-F-O-E for creativity: Fluency, Flexibility, Originality, Elaboration"
+    ],
+    "ncertHighlights": [
+      "Trap: a verbal IQ test can be culturally loaded; familiarity with language and schooling affects scores",
+      "Trap: Gardner's intelligences are abilities, not merely preferred learning styles",
+      "Trap: intelligence and creativity overlap only up to a point; after a threshold the relation is weak",
+      "Trap: IQ 100 is the average reference point from the ratio formula, not a guarantee of success in life"
+    ],
+    "faqs": [
+      {
+        "question": "How is IQ calculated in the traditional formula?",
+        "answer": "IQ = (Mental Age / Chronological Age) x 100. Mental age is the age level at which the person typically performs; chronological age is actual age."
+      },
+      {
+        "question": "What is the difference between intelligence and aptitude?",
+        "answer": "Intelligence refers to broader cognitive problem-solving ability, while aptitude is potential to learn a specific domain well after training, such as mechanical or musical aptitude."
+      },
+      {
+        "question": "Why does culture matter in intelligence testing?",
+        "answer": "Items often depend on language, schooling and everyday experiences familiar to one culture. Non-verbal or performance items can reduce this bias but cannot make a test completely culture-free."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-2-self-and-personality",
+    "slug": "self-and-personality",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 2,
+    "title": "Self and Personality",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=2&title=Class%2012%20Psychology%20%E2%80%94%20Self%20and%20Personality",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy102.pdf"
+      }
+    ],
+    "excerpt": "Self-concept, self-esteem and self-efficacy; trait, psychodynamic, behavioural, humanistic and cultural theories of personality; and how personality is assessed.",
+    "readTime": "8 min",
+    "keyTakeaway": "The self is an organised understanding of oneself built through interaction, while personality is a relatively stable yet dynamic pattern of thoughts, feelings and behaviour. Theories explain personality through types, traits, unconscious forces, learning, culture or growth, and assessment combines self-reports, observation and projective techniques.",
+    "sections": [
+      {
+        "heading": "Concept of Self: Self-Concept, Esteem, Efficacy and Regulation",
+        "paragraphs": [
+          "The self refers to the totality of a person's conscious experiences, thoughts and feelings about herself or himself, understood both as subject (I) and object (Me). A newborn has no developed self-concept; it grows through interaction with the physical and social environment and feedback from others. Self-concept is the organised set of descriptions a person holds about physical, academic, social and emotional qualities and relationships.",
+          "Self-esteem is the evaluation of one's worth, self-efficacy is belief in one's capability to organise and execute action for a task (Bandura), and self-regulation is the capacity to monitor and control thoughts, feelings and behaviour in pursuit of goals, including delay of gratification. NCERT contrasts a Western view with relatively rigid self-group boundaries and individualism with an Indian view in which boundaries are more shifting, relationships are central and self and group coexist harmoniously."
+        ],
+        "bullets": [
+          "Self-concept: what I know/describe about myself",
+          "Self-esteem: how worthy I judge myself to be",
+          "Self-efficacy: whether I believe I can perform a particular task",
+          "Indian notion: interdependent self with shifting boundaries, not rigid dichotomies"
+        ],
+        "callout": "Exam trap: self-esteem and self-efficacy are different. A learner may have high efficacy for mathematics yet low general self-esteem, or the reverse."
+      },
+      {
+        "heading": "Personality: Type and Trait Approaches",
+        "paragraphs": [
+          "Personality is the relatively stable and enduring pattern of behaviour, thoughts and feelings that distinguishes one person from another, yet it remains dynamic and can adapt to internal and external demands. Type approaches place people into broad categories, such as extrovert-introvert or traditional temperaments; types are clusters of traits and are treated as largely exclusive categories.",
+          "Trait approaches instead locate individuals on dimensions of specific characteristics. Allport distinguished cardinal, central and secondary traits; Cattell identified source traits underlying the Sixteen Personality Factor test; and Eysenck worked with dimensions including extraversion, neuroticism and psychoticism. Costa and McCrae's Five-Factor or Big Five model summarises personality as Openness, Conscientiousness, Extraversion, Agreeableness and Neuroticism."
+        ],
+        "bullets": [
+          "Type: broad category; trait: degree on a dimension",
+          "Traits are enduring tendencies, but situations influence how they are expressed",
+          "Big Five memory aid is OCEAN",
+          "A trait score describes tendencies, not an unchangeable destiny"
+        ],
+        "table": {
+          "caption": "Approaches to studying personality",
+          "headers": [
+            "Approach",
+            "Central idea",
+            "Exam cue"
+          ],
+          "rows": [
+            [
+              "Type approach",
+              "People belong to broad personality categories",
+              "Categories are clusters of traits"
+            ],
+            [
+              "Trait approach",
+              "People differ in degree on specific traits",
+              "Allport, Cattell, Eysenck, Big Five"
+            ],
+            [
+              "Psychodynamic approach",
+              "Unconscious forces and early experience shape personality",
+              "Freud's id, ego and superego"
+            ],
+            [
+              "Behavioural approach",
+              "Personality consists of learned responses to situations",
+              "Reinforcement and observation build habits"
+            ],
+            [
+              "Humanistic approach",
+              "People strive toward growth and self-actualisation",
+              "Rogers: congruence and positive regard"
+            ],
+            [
+              "Cultural approach",
+              "Culture shapes self-construal and expression of personality",
+              "Individualistic vs collectivist emphases"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Psychodynamic, Behavioural, Humanistic and Cultural Approaches",
+        "paragraphs": [
+          "Freud's psychodynamic theory proposes unconscious mind, preconscious and conscious levels, and personality structures id (instinctual drives seeking gratification), ego (reality-oriented mediator) and superego (conscience and ideals). psychosexual stages and fixation in early experience were used to explain adult tendencies. Later thinkers developed different emphases: Jung stressed the collective unconscious and archetypes, Adler stressed inferiority, striving and social interest, and Horney stressed basic anxiety and interpersonal relations.",
+          "Behavioural approaches, following Watson and Skinner, treat personality as learned habits formed through reinforcement, punishment and observation, with situations powerfully shaping behaviour. Humanistic approaches emphasise subjective experience and growth: Rogers described the self-actualising tendency and the value of unconditional positive regard and congruence, while Maslow's growth ideas are linked to a healthy, accepting, problem-centred person. Cultural approaches argue that values, norms and the meaning of independence or interdependence shape both self and personality expression."
+        ],
+        "bullets": [
+          "Id seeks pleasure, ego manages reality, superego holds moral standards",
+          "Behavioural view: habits are learned and situation-specific",
+          "Rogers: unconditional positive regard, empathy and genuineness",
+          "Culture influences what traits are noticed, valued and expressed"
+        ]
+      },
+      {
+        "heading": "Assessment of Personality",
+        "paragraphs": [
+          "Self-report measures ask people structured questions about their own behaviour, feelings and beliefs. Examples in NCERT include the Minnesota Multiphasic Personality Inventory (MMPI), Cattell's 16 PF, Eysenck's Personality Questionnaire and Five-Factor inventories such as NEO measures. They can be scored against norms, but answers may be shaped by insight, honesty, social desirability or deliberate faking.",
+          "Projective techniques use relatively unstructured stimuli to assess unconscious motives and feelings indirectly: the Rorschach inkblot test, Murray and Morgan's Thematic Apperception Test, word association, sentence completion and drawing-based methods. Behavioural analysis uses interviews, observation, ratings, nomination and situational tests. For projective methods the person is generally not told the scoring purpose and there are no right or wrong responses, so interpretation is expert-led and more subjective."
+        ],
+        "bullets": [
+          "Self-report: structured, norm-based, but vulnerable to faking good or bad",
+          "Rorschach: inkblots; TAT: stories about ambiguous pictures",
+          "Projective stimuli are unstructured and responses are interpreted qualitatively",
+          "Observation and interviews record behaviour in real situations"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Confident in maths, low in worth",
+        "problem": "A student says, 'I can solve quadratic equations if I practise,' but also says, 'I am not a worthwhile person.' Distinguish the two self-related beliefs.",
+        "solutionSteps": [
+          "The first statement is task-specific belief in capability, which is self-efficacy for mathematics",
+          "The second is a global evaluation of personal worth, which is self-esteem",
+          "Self-regulation would appear if the student set a practice goal, monitors progress and delays distraction to meet it"
+        ],
+        "finalAnswer": "High self-efficacy for maths can coexist with low self-esteem; they are related but distinct aspects of the self."
+      },
+      {
+        "title": "Case: Story about an ambiguous picture",
+        "problem": "A psychologist shows ambiguous pictures, does not state the scoring purpose, and asks for stories. Later the stories are interpreted for motives and conflicts. Identify the assessment family and two features.",
+        "solutionSteps": [
+          "Ambiguous pictures with story-telling indicate the Thematic Apperception Test, a projective technique",
+          "The stimulus is unstructured and there are no right or wrong stories",
+          "Responses are taken as projections of feelings, needs and conflicts and require expert interpretation"
+        ],
+        "finalAnswer": "This is projective assessment: indirect, unstructured and interpretive, unlike a structured self-report inventory."
+      }
+    ],
+    "rapidRevision": [
+      "Self = totality of conscious thoughts/feelings about oneself; self-concept is its organised description",
+      "Self-esteem = worth evaluation; self-efficacy = task capability belief; self-regulation includes delay of gratification",
+      "Indian self: shifting boundaries, interdependence and harmony with group; Western self: firmer individual boundaries",
+      "Type = category; trait = dimension (Allport, Cattell 16 PF, Eysenck PEN, Costa-McCrae Big Five OCEAN)",
+      "Freud: id-ego-superego and conscious-preconscious-unconscious; Jung collective unconscious; Adler social interest",
+      "Assessment: self-reports (MMPI, 16 PF, EPQ), projective (Rorschach, TAT), behavioural analysis/observation",
+      "Rogers humanistic: unconditional positive regard, empathy, congruence and self-actualisation"
+    ],
+    "mnemonics": [
+      "OCEAN for Big Five: Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
+      "E-E-R for self aspects: Esteem (worth), Efficacy (can-do), Regulation (control toward goals)"
+    ],
+    "ncertHighlights": [
+      "Trap: personality is stable but not static; it can adapt to situations across life",
+      "Trap: type approaches use exclusive categories, trait approaches use degrees on dimensions",
+      "Trap: Rorschach and TAT scores are not objective in the same way as a normed inventory score",
+      "Trap: the Indian self is not described as rigidly separated from the group; boundaries are shifting and relational"
+    ],
+    "faqs": [
+      {
+        "question": "How does the Indian notion of self differ from the Western notion?",
+        "answer": "The Indian notion emphasises shifting boundaries and harmonious co-existence with the group in a collectivistic context, whereas the Western notion emphasises firmer boundaries between self and group and individual distinctiveness."
+      },
+      {
+        "question": "What is the difference between type and trait approaches?",
+        "answer": "Type approaches classify people into broad categories such as introvert or extrovert. Trait approaches describe people in terms of degree on specific dimensions, such as sociability or emotional stability."
+      },
+      {
+        "question": "What are the common features of projective techniques?",
+        "answer": "Stimuli are relatively unstructured, the person is usually not told how responses will be scored, there are no right or wrong answers, and responses are interpreted as projections of motives and feelings."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-3-meeting-life-challenges",
+    "slug": "meeting-life-challenges",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 3,
+    "title": "Meeting Life Challenges",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=3&title=Class%2012%20Psychology%20%E2%80%94%20Meeting%20Life%20Challenges",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy103.pdf"
+      }
+    ],
+    "excerpt": "Stress appraisal, the General Adaptation Syndrome, health effects, coping and stress-management techniques, life skills, positive health and resilience.",
+    "readTime": "8 min",
+    "keyTakeaway": "Stress arises when demands are appraised as threatening or challenging resources. Its effects depend on the stressor, appraisal, duration and coping resources; chronic stress can harm psychological functioning, health and immunity, while task-, emotion- and avoidance-oriented coping, relaxation techniques, life skills and resilience support adaptation.",
+    "sections": [
+      {
+        "heading": "Nature, Types and Sources of Stress",
+        "paragraphs": [
+          "Stress is a pattern of responses to a stressor, an event or condition that disturbs a person's physical or psychological equilibrium. Stressors may be physical, psychological or social, and may be acute, episodic or chronic. Major life events, measured in studies such as the Holmes-Rahe Social Readjustment Rating Scale, daily hassles and traumatic events can all be sources, with hassles often accumulating quietly over time.",
+          "Lazarus emphasised appraisal: in primary appraisal the person judges whether an event is irrelevant, benign, a threat, harm/loss or a challenge; in secondary appraisal the person judges coping resources and options. This explains why the same event strains one person more than another. Selye's General Adaptation Syndrome describes alarm, resistance and exhaustion when adaptation is prolonged."
+        ],
+        "bullets": [
+          "Stressor = event/condition; stress = response pattern",
+          "Primary appraisal judges significance; secondary appraisal judges resources",
+          "Daily hassles can have cumulative effects even when each seems minor",
+          "Traumatic events are extreme stressors that overwhelm usual coping"
+        ],
+        "callout": "Exam trap: stress is not defined by the event alone. Appraisal matters, so two people facing the same examination may experience very different levels of stress."
+      },
+      {
+        "heading": "Effects of Stress on Functioning and Health",
+        "paragraphs": [
+          "Psychologically, serious or prolonged stress can disturb attention, memory, decision-making, sleep and mood, and is linked with anxiety and a lowered ability to concentrate and perform. In examinations, worry about evaluation can itself become a stressor. Behaviour may change toward irritability, withdrawal, overeating, reduced study or increased use of substances in some contexts described academically.",
+          "Physiologically, stress activates bodily systems preparing for action. In the short term this is adaptive; maintained over time it can contribute to psychosomatic problems and suppress immune functioning, as studied in psychoneuroimmunology. Lifestyle factors such as poor sleep, inactivity, smoking or alcohol use can compound the strain, while Selye's exhaustion stage represents depleted adaptation resources."
+        ],
+        "bullets": [
+          "Stress affects cognition, emotion, behaviour and physical health together",
+          "Chronic stress is more damaging to health than brief activation",
+          "Immune suppression is one pathway linking stress and illness vulnerability",
+          "Examination anxiety illustrates appraisal of evaluation as threat"
+        ],
+        "table": {
+          "caption": "Stress concepts often confused in answers",
+          "headers": [
+            "Term",
+            "Meaning",
+            "Exam cue"
+          ],
+          "rows": [
+            [
+              "Stressor",
+              "Event or condition producing stress",
+              "Exam, bereavement, noise, conflict"
+            ],
+            [
+              "Appraisal",
+              "Judging threat/challenge and coping resources",
+              "Lazarus: primary and secondary appraisal"
+            ],
+            [
+              "Daily hassle",
+              "Minor recurring irritation",
+              "Traffic, queues, repeated interruptions; effects accumulate"
+            ],
+            [
+              "General Adaptation Syndrome",
+              "Alarm, resistance, exhaustion",
+              "Selye's three-stage response"
+            ],
+            [
+              "Life event",
+              "Major change requiring readjustment",
+              "Measured by social readjustment scales"
+            ],
+            [
+              "Resilience",
+              "Positive adaptation despite adversity",
+              "Not absence of stress; recovery and growth"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Coping and Stress Management",
+        "paragraphs": [
+          "Coping consists of behavioural and cognitive efforts to manage demands appraised as taxing resources. NCERT, following Endler and Parker, distinguishes task-oriented coping (problem-solving, information-seeking, planning), emotion-oriented coping (seeking support, expressing feelings, regulating distress) and avoidance-oriented coping (avoiding the problem through distraction or denial). Internal resources include self-esteem, self-efficacy and optimism; external resources include social support, time and money.",
+          "Stress-management techniques described academically include relaxation procedures such as Jacobson's progressive muscular relaxation, breathing and meditation-based methods; regular exercise; positive and realistic thinking; cognitive restructuring of stressful appraisals; time management; and communication and social support. Meichenbaum's Stress Inoculation Training proceeds through conceptualisation, skills acquisition and rehearsal, and application with follow-through."
+        ],
+        "bullets": [
+          "Task-oriented coping targets the problem; emotion-oriented targets distress",
+          "Avoidance can give short relief but may leave the stressor unchanged",
+          "Relaxation, exercise and restructuring thoughts are standard relaxation/management families",
+          "Social support is an external coping resource, not a weakness"
+        ]
+      },
+      {
+        "heading": "Positive Health, Life Skills and Resilience",
+        "paragraphs": [
+          "The World Health Organization defines health as a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity. Positive health therefore includes a positive outlook, acceptance of self and others, purpose, satisfying relationships and the ability to cope with change and stress. Well-being is broader than symptom absence.",
+          "Life skills are adaptive and positive abilities for effective behaviour, commonly listed as decision-making, problem-solving, creative and critical thinking, effective communication, interpersonal relationships, self-awareness, empathy, and coping with emotions and stress. Resilience is the capacity to adapt and recover positively after adversity; supportive relationships, competence, optimism, meaning and learned coping skills act as protective factors."
+        ],
+        "bullets": [
+          "WHO health = physical + mental + social well-being, not only no disease",
+          "Life skills are learnable abilities for everyday challenges",
+          "Resilience means adapting despite stress, not never feeling stress",
+          "Self-awareness and empathy are core interpersonal life skills"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Appraising an examination invitation",
+        "problem": "Two students receive the same examination date. One appraises it as a challenge and plans revision; the other appraises it as a threat and ruminates about failure. Analyse the difference using Lazarus.",
+        "solutionSteps": [
+          "Primary appraisal differs: challenge in one case, threat/harm in the other",
+          "Secondary appraisal also differs: available preparation time and resources feel sufficient to one and insufficient to the other",
+          "The first pattern favours task-oriented coping; the second may produce anxiety and avoidance-oriented responses"
+        ],
+        "finalAnswer": "The stressor is the same examination, but appraisal of significance and resources explains the different stress responses and coping choices."
+      },
+      {
+        "title": "Case: Daily hassles or a major life event?",
+        "problem": "A commuter faces one hour of unpredictable traffic every day in addition to a family relocation last month. Classify the stressors and the likely time course.",
+        "solutionSteps": [
+          "The relocation is a major life event requiring readjustment",
+          "Daily traffic is a recurring hassle, minor singly but cumulative over many days",
+          "Both can sustain stress and deplete resistance if coping resources and recovery time are limited"
+        ],
+        "finalAnswer": "Relocation is a life event and traffic is a daily hassle; chronic accumulation of hassles plus a major change fits prolonged stress better than a single brief alarm response."
+      }
+    ],
+    "rapidRevision": [
+      "Stressor triggers stress; Lazarus primary appraisal (threat/challenge) and secondary appraisal (resources)",
+      "Selye GAS: Alarm Resistance Exhaustion",
+      "Sources: physical, psychological, social; life events, daily hassles and traumatic events",
+      "Effects: attention, memory, mood, sleep, performance; chronic stress strains health and immunity",
+      "Coping: task-oriented, emotion-oriented, avoidance-oriented (Endler and Parker)",
+      "Management families: relaxation, exercise, positive/realistic thinking, cognitive restructuring, time management, social support; SIT by Meichenbaum",
+      "Positive health (WHO) and life skills support well-being; resilience is adaptation despite adversity"
+    ],
+    "mnemonics": [
+      "A-R-E for GAS: Alarm, Resistance, Exhaustion",
+      "T-E-A for coping: Task-oriented, Emotion-oriented, Avoidance-oriented"
+    ],
+    "ncertHighlights": [
+      "Trap: hassle does not mean harmless; repeated minor stressors accumulate",
+      "Trap: resilience does not mean immunity to stress; it means positive adaptation after adversity",
+      "Trap: emotion-oriented coping regulates distress, it does not necessarily solve the problem",
+      "Trap: positive health is complete well-being, not merely absence of illness"
+    ],
+    "faqs": [
+      {
+        "question": "What are the three stages of the General Adaptation Syndrome?",
+        "answer": "Alarm, in which the body mobilises; resistance, in which adaptation is maintained while coping; and exhaustion, in which resources are depleted after prolonged stress."
+      },
+      {
+        "question": "What is the difference between primary and secondary appraisal?",
+        "answer": "Primary appraisal judges whether an event is a threat, harm or challenge. Secondary appraisal judges what coping resources and options are available."
+      },
+      {
+        "question": "Name any four life skills emphasised by NCERT/WHO.",
+        "answer": "Decision-making, problem-solving, critical thinking, effective communication, interpersonal relationships, self-awareness, empathy, and coping with emotions and stress are core life skills."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-4-psychological-disorders",
+    "slug": "psychological-disorders",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 4,
+    "title": "Psychological Disorders",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=4&title=Class%2012%20Psychology%20%E2%80%94%20Psychological%20Disorders",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy104.pdf"
+      }
+    ],
+    "excerpt": "Concepts of abnormality, DSM-5 and ICD classification, bio-psycho-social factors, and the major disorder groups from anxiety and mood disorders to substance-related disorders.",
+    "readTime": "8 min",
+    "keyTakeaway": "Psychological disorders are classified by patterns of symptoms, distress and dysfunction, not by a single odd behaviour. NCERT follows DSM-5 categories, explains abnormal behaviour through interacting biological, psychological and social factors, and distinguishes anxiety, mood, psychotic, neurodevelopmental, eating, impulse-control and substance-related groups by their core features.",
+    "sections": [
+      {
+        "heading": "Concepts of Abnormality and Classification",
+        "paragraphs": [
+          "Normality and abnormality lie along a continuum and are judged through criteria such as deviation from social norms, distress, dysfunction and danger to self or others, often recalled as the four Ds. No single criterion is sufficient: behaviour must be understood in cultural context, duration, intensity and impairment of everyday functioning. A disorder is a syndrome involving clinically significant disturbance in cognition, emotion regulation or behaviour.",
+          "Classification organises disorders into categories sharing characteristics so psychologists, psychiatrists and social workers can communicate, research causes and plan interventions. NCERT refers to the American Psychiatric Association's DSM-5 and the World Health Organization's ICD. Explanations favour an interactional bio-psycho-social model and the diathesis-stress idea: a predisposition may be expressed under stress, so biological vulnerability, psychological processes and social conditions interact."
+        ],
+        "bullets": [
+          "Four criteria: deviation, distress, dysfunction, danger",
+          "Classification aids communication and research; it does not define a person",
+          "DSM-5 (APA) and ICD (WHO) are the two systems named in NCERT",
+          "Bio-psycho-social and diathesis-stress models are interactional"
+        ],
+        "callout": "Academic note: the categories in this chapter are for study and examination classification only. They are not tools for diagnosing oneself or others, and labels must never be used to stigmatise people."
+      },
+      {
+        "heading": "Anxiety, Obsessive-Compulsive, Trauma, Somatic and Dissociative Disorders",
+        "paragraphs": [
+          "Anxiety disorders involve excessive fear and anxiety, including generalised anxiety, panic attacks, specific phobias, social anxiety and agoraphobia. In obsessive-compulsive and related disorders, obsessions are unwanted recurrent thoughts or urges and compulsions are repetitive acts performed to neutralise anxiety. Trauma- and stressor-related disorders follow exposure to traumatic events and may include re-experiencing, avoidance and heightened arousal, as in post-traumatic stress disorder.",
+          "Somatic symptom and related disorders centre on physical symptoms accompanied by excessive thoughts, feelings or behaviours, including illness anxiety and functional neurological (conversion) symptoms. Dissociative disorders involve disruption of identity, memory, consciousness or perception, such as dissociative amnesia, depersonalisation/derealisation and dissociative identity disorder. The groups can co-occur, so classification focuses on the predominant pattern."
+        ],
+        "bullets": [
+          "Panic is an abrupt surge of fear; phobia is marked fear of a specific object/situation",
+          "Obsessions are thoughts; compulsions are acts that neutralise them",
+          "Trauma disorders require a qualifying traumatic exposure in DSM framing",
+          "Somatic symptoms are real experiences even when medical explanation is limited"
+        ],
+        "table": {
+          "caption": "Major disorder groups at a glance (DSM-5 framing in NCERT)",
+          "headers": [
+            "Group",
+            "Core classifying feature",
+            "Do not confuse with"
+          ],
+          "rows": [
+            [
+              "Anxiety disorders",
+              "Excessive fear/anxiety, panic, phobias",
+              "Ordinary worry before an exam"
+            ],
+            [
+              "Obsessive-compulsive related",
+              "Obsessions and compulsions",
+              "Delusions in psychosis"
+            ],
+            [
+              "Trauma/stressor related",
+              "Symptoms after traumatic exposure",
+              "General stress without trauma criteria"
+            ],
+            [
+              "Somatic symptom related",
+              "Physical symptoms plus excessive health-related responses",
+              "Fabricated symptoms"
+            ],
+            [
+              "Dissociative disorders",
+              "Disrupted identity, memory or perception",
+              "Ordinary forgetting"
+            ],
+            [
+              "Depressive disorders",
+              "Persistent low mood and loss of interest",
+              "Brief sadness after disappointment"
+            ],
+            [
+              "Bipolar disorders",
+              "Alternating manic/hypomanic and depressive episodes",
+              "Mood swings within a day alone"
+            ],
+            [
+              "Schizophrenia spectrum",
+              "Delusions, hallucinations, disorganised speech/thought, negative symptoms",
+              "Split personality (a popular myth)"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Depressive, Bipolar, Schizophrenia Spectrum and Neurodevelopmental Disorders",
+        "paragraphs": [
+          "Depressive disorders, including major depressive disorder and persistent depressive disorder, involve depressed mood or loss of pleasure with changes in sleep, appetite, energy, concentration and self-worth over a sustained period. Bipolar and related disorders involve episodes at the manic pole, such as elevated or irritable mood, increased energy and decreased need for sleep, alongside depressive episodes; hypomania is a milder form of elevated mood episode.",
+          "Schizophrenia spectrum and other psychotic disorders are described through positive symptoms such as delusions and hallucinations, disorganised speech and behaviour, and negative symptoms such as diminished emotional expression, avolition, anhedonia and alogia, together with cognitive difficulties. Neurodevelopmental disorders begin in the developmental period and include autism spectrum disorder (social communication differences and restricted repetitive patterns), attention-deficit/hyperactivity disorder and intellectual disability involving intellectual and adaptive functioning."
+        ],
+        "bullets": [
+          "Major depression: sustained low mood/anhedonia plus functional change",
+          "Mania is an episode pattern, not merely feeling happy",
+          "Positive symptoms add experiences; negative symptoms reduce functioning",
+          "Neurodevelopmental disorders have developmental-period onset"
+        ]
+      },
+      {
+        "heading": "Impulse-Control, Eating and Substance-Related Disorders",
+        "paragraphs": [
+          "Disruptive, impulse-control and conduct disorders involve problems with emotional and behavioural self-control that violate rights of others or norms, including oppositional defiant patterns, conduct disorder, intermittent explosive disorder, pyromania and kleptomania. Feeding and eating disorders include anorexia nervosa with significantly low weight and intense fear of gain, bulimia nervosa with recurrent binge eating and inappropriate compensatory behaviour, and binge-eating disorder with recurrent binges without regular compensation.",
+          "Substance-related and addictive disorders involve maladaptive patterns of use leading to impairment, with tolerance (needing more for effect), withdrawal after stopping, craving and loss of control in dependence-related descriptions. NCERT lists commonly abused substances in academic terms, including depressants, stimulants, opioids and cannabis-related substances, and notes alcohol effects on coordination, judgement and health. Causes are multifactorial, involving genetic vulnerability, learning, peers, stress and availability."
+        ],
+        "bullets": [
+          "Anorexia, bulimia and binge-eating differ in weight pattern and compensation",
+          "Tolerance and withdrawal are features of physiological adaptation, not moral weakness",
+          "Conduct problems centre on violation of rights and age-appropriate norms",
+          "Addiction is classified by impaired control and continued use despite harm"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Unwanted thoughts and washing",
+        "problem": "A vignette describes recurrent unwanted thoughts about contamination and repeated washing for hours, carried out to reduce anxiety although the person knows the routine is excessive. Identify the most fitting NCERT category.",
+        "solutionSteps": [
+          "Unwanted recurrent thoughts are obsessions",
+          "Repetitive washing performed to neutralise anxiety is a compulsion",
+          "Time consumed and distress/dysfunction distinguish this pattern from ordinary cleanliness"
+        ],
+        "finalAnswer": "The pattern fits obsessive-compulsive and related disorders as an academic classification exercise, not a self-diagnosis."
+      },
+      {
+        "title": "Case: Alternating episodes",
+        "problem": "A case history describes a period of elevated mood, greatly increased energy, little need for sleep and inflated confidence, followed later by sustained low mood, loss of interest and fatigue. Identify the episode pattern.",
+        "solutionSteps": [
+          "Elevated mood with high energy and reduced need for sleep resembles a manic episode pattern",
+          "The later sustained low mood and anhedonia resemble a depressive episode pattern",
+          "Alternation between poles is the classifying feature of bipolar disorders"
+        ],
+        "finalAnswer": "Alternating manic and depressive episode patterns point to bipolar and related disorders in the DSM-5 framing used by NCERT."
+      }
+    ],
+    "rapidRevision": [
+      "Abnormality criteria: deviation, distress, dysfunction, danger; judge duration, intensity, culture and impairment",
+      "Classification: DSM-5 (APA) and ICD (WHO); bio-psycho-social interaction and diathesis-stress models",
+      "Anxiety: generalised anxiety, panic, specific phobia, social anxiety, agoraphobia",
+      "OCD: obsessions (thoughts) + compulsions (acts); trauma disorders follow traumatic exposure",
+      "Somatic symptom and dissociative groups centre on physical symptoms/health responses and disrupted identity-memory-perception",
+      "Depressive = low mood pole; bipolar = manic/hypomanic plus depressive episodes; schizophrenia = positive + negative + cognitive symptoms",
+      "Eating: anorexia (low weight), bulimia (binge + compensate), binge-eating (binge without regular compensation); substance disorders involve tolerance, withdrawal, craving, impaired control"
+    ],
+    "mnemonics": [
+      "4 Ds of abnormality: Deviation, Distress, Dysfunction, Danger",
+      "Bipolar switches poles, Schizophrenia is not split personality: remember Mood-pole alternation versus psychotic positive/negative symptoms"
+    ],
+    "ncertHighlights": [
+      "Trap: schizophrenia is not split personality; it is a psychotic disorder spectrum",
+      "Trap: sadness is not automatically a depressive disorder; duration, symptoms and impairment matter",
+      "Trap: obsessions are thoughts/urges, while delusions are fixed false beliefs in psychotic disorders",
+      "Trap: disorders have interacting biological, psychological and social factors; they are not simply character weakness"
+    ],
+    "faqs": [
+      {
+        "question": "What criteria help define abnormality?",
+        "answer": "Deviation from norms, distress, dysfunction and danger are the four commonly cited criteria, interpreted with culture, duration, intensity and impairment."
+      },
+      {
+        "question": "What is the diathesis-stress model?",
+        "answer": "It proposes that a predisposition (diathesis) may remain unexpressed until stress triggers a disorder, combining biological vulnerability with psychological and social stressors."
+      },
+      {
+        "question": "What are positive and negative symptoms in schizophrenia?",
+        "answer": "Positive symptoms are added experiences such as delusions and hallucinations. Negative symptoms are reductions such as avolition, anhedonia, flat affect and alogia."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-5-therapeutic-approaches",
+    "slug": "therapeutic-approaches",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 5,
+    "title": "Therapeutic Approaches",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=5&title=Class%2012%20Psychology%20%E2%80%94%20Therapeutic%20Approaches",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy105.pdf"
+      }
+    ],
+    "excerpt": "Psychotherapy and the therapeutic relationship; psychodynamic, behaviour, cognitive, humanistic-existential, biomedical and alternative approaches; and rehabilitation.",
+    "readTime": "8 min",
+    "keyTakeaway": "Therapies differ in what they assume causes distress and in how structured the therapist-client relationship is. Psychodynamic therapies seek insight into unconscious conflict, behaviour therapies re-learn responses, cognitive therapies restructure faulty beliefs, humanistic therapies foster growth, biomedical approaches treat brain-body processes, and rehabilitation restores functioning and quality of life.",
+    "sections": [
+      {
+        "heading": "Nature and Process of Psychotherapy",
+        "paragraphs": [
+          "Psychotherapy is a voluntary, confidential and professional helping relationship between a trained therapist and a client, based on systematic theory and aimed at reducing distress, changing maladaptive behaviour and improving adjustment and functioning. The therapeutic alliance, built on trust, empathy, acceptance and clear goals, is central. Healing factors discussed in NCERT include the relationship itself, catharsis or emotional unburdening, and non-specific factors such as hope, client motivation and therapist competence.",
+          "Formulation identifies areas to be targeted, problem behaviour and maintaining factors, goals and techniques, then evaluates progress. Therapies are classified by underlying theory, therapist role, duration and setting. Modes include individual, group and family therapy. This chapter describes approaches academically for examination purposes and is not guidance for any person's care."
+        ],
+        "bullets": [
+          "Psychotherapy = trained relationship, theory-based, goal-directed",
+          "Therapeutic alliance rests on trust, empathy and confidentiality",
+          "Formulation links assessment, goals, technique and evaluation",
+          "Setting may be individual, group, family or milieu-based"
+        ],
+        "callout": "Academic boundary: descriptions here classify therapies as taught in NCERT. Medication and biomedical procedures belong to qualified medical professionals and require supervision; this note offers no personal medical advice."
+      },
+      {
+        "heading": "Psychodynamic and Behaviour Therapies",
+        "paragraphs": [
+          "Psychodynamic therapy, rooted in Freud, assumes unconscious conflict and early experience shape present problems. Classical psychoanalysis uses free association, dream analysis and interpretation, working with resistance and transference to gain insight. Briefer psychodynamic therapies focus more on present relationships, defences and ego functioning.",
+          "Behaviour therapy assumes problems are faulty learned responses and directly relearns behaviour. Systematic desensitisation (Wolpe) pairs relaxation with gradual exposure up a fear hierarchy on the principle of reciprocal inhibition. Other techniques include exposure/flooding, aversion conditioning, operant methods such as token economy and contingency reinforcement, and modelling based on Bandura's observational learning, including participant modelling and social skills training."
+        ],
+        "bullets": [
+          "Free association and dream interpretation signal psychodynamic therapy",
+          "Desensitisation hierarchy is built from least to most feared",
+          "Token economy uses tokens exchangeable for reinforcers",
+          "Modelling teaches by observed demonstration"
+        ],
+        "table": {
+          "caption": "Therapy families and their identifying techniques",
+          "headers": [
+            "Family",
+            "Assumption about the problem",
+            "Technique cue"
+          ],
+          "rows": [
+            [
+              "Psychodynamic",
+              "Unconscious conflict and past experience",
+              "Free association, dreams, transference, insight"
+            ],
+            [
+              "Behaviour therapy",
+              "Faulty conditioning and learned responses",
+              "Desensitisation, exposure, token economy, modelling"
+            ],
+            [
+              "Cognitive therapy",
+              "Irrational beliefs and distorted schemas",
+              "Disputing beliefs, testing automatic thoughts"
+            ],
+            [
+              "Cognitive behaviour therapy",
+              "Thoughts and behaviour maintain distress together",
+              "Combined cognitive restructuring + behavioural techniques"
+            ],
+            [
+              "Humanistic-existential",
+              "Blocked growth, incongruence, loss of meaning",
+              "Unconditional positive regard, reflection, meaning"
+            ],
+            [
+              "Biomedical",
+              "Brain-body processes contribute to symptoms",
+              "Medication and ECT under medical supervision"
+            ],
+            [
+              "Alternative therapies",
+              "Mind-body practices complement formal therapy",
+              "Yoga, meditation, acupuncture, herbal remedies in NCERT list"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Cognitive and Humanistic-Existential Therapies",
+        "paragraphs": [
+          "Cognitive therapies treat thoughts, beliefs and schemas as maintaining distress. Ellis's Rational Emotive Behaviour Therapy uses the A-B-C sequence: Activating event, Beliefs about it, Consequences; irrational beliefs are disputed and replaced. Beck's cognitive therapy identifies automatic thoughts and cognitive distortions linked to dysfunctional schemas and tests them collaboratively. Cognitive Behaviour Therapy combines these cognitive methods with behavioural techniques and is among the most widely researched short-term therapies for several disorders.",
+          "Humanistic therapy, especially Rogers's client-centred therapy, is non-directive: the therapist offers unconditional positive regard, empathy and congruence, using reflective listening so the client can move toward congruence and self-actualisation. Existential therapy, associated with Frankl, emphasises freedom, responsibility and the search for meaning. Gestalt therapy emphasises awareness of experience in the here and now."
+        ],
+        "bullets": [
+          "Ellis A-B-C: event, belief, consequence; dispute the belief",
+          "Beck: automatic thoughts, distortions, schemas, negative triad",
+          "Rogers: empathy, unconditional positive regard, congruence",
+          "Existential focus: meaning, freedom and responsibility"
+        ]
+      },
+      {
+        "heading": "Biomedical, Alternative Therapies and Rehabilitation",
+        "paragraphs": [
+          "Biomedical therapy uses medicines prescribed by psychiatrists, chosen by disorder type, such as anti-anxiety, antidepressant, antipsychotic or mood-stabilising drugs, and may include electro-convulsive therapy (ECT) in specialised settings for selected severe conditions. NCERT stresses side-effects and the need for proper medical supervision and monitoring. This summary names classes only and gives no doses or recommendations.",
+          "Alternative therapies in NCERT include yoga, meditation such as Vipassana and Sudarshan Kriya, Kundalini practices combining breathing and chanting, acupuncture and herbal remedies, presented as complements that support relaxation and well-being. Rehabilitation has two goals: symptom reduction and improved functioning or quality of life. Its components are occupational therapy (work discipline and skills), social skills training (role play, modelling, instruction), cognitive retraining (attention, memory, executive functions) and vocational training toward productive employment."
+        ],
+        "bullets": [
+          "Psychiatrists are the qualified medical professionals for medication",
+          "Side-effects require monitoring; biomedical care is specialist-led",
+          "Rehabilitation aims at self-sufficiency and community functioning",
+          "Vocational training follows basic skill and social-functioning work"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Hierarchy plus relaxation",
+        "problem": "A therapist and client list feared situations from mild to intense, learn relaxation, and gradually face each step while relaxed. Identify the therapy and principle.",
+        "solutionSteps": [
+          "A graded fear hierarchy is constructed collaboratively",
+          "Relaxation incompatible with anxiety is paired with each step, using reciprocal inhibition",
+          "Gradual exposure replaces fear responses with relaxed responses"
+        ],
+        "finalAnswer": "This is systematic desensitisation, a behaviour therapy technique associated with Wolpe."
+      },
+      {
+        "title": "Case: Reflecting feelings without direction",
+        "problem": "A therapist repeatedly reflects the client's feelings, accepts the client without conditions of worth, and avoids giving direct solutions so the client can clarify her own experience. Identify the approach.",
+        "solutionSteps": [
+          "Reflective listening and non-directive stance are hallmarks of client-centred therapy",
+          "Unconditional positive regard, empathy and congruence create safety for self-exploration",
+          "The goal is congruence and self-actualisation, not interpretation of the unconscious"
+        ],
+        "finalAnswer": "This is Rogers's humanistic client-centred therapy."
+      }
+    ],
+    "rapidRevision": [
+      "Psychotherapy: voluntary, confidential, theory-based; therapeutic alliance, catharsis and non-specific healing factors",
+      "Psychodynamic: unconscious conflict, free association, dreams, resistance, transference, insight",
+      "Behaviour: systematic desensitisation, exposure/flooding, aversion, token economy, modelling, social skills training",
+      "Cognitive: Ellis A-B-C disputing irrational beliefs; Beck automatic thoughts, distortions, schemas; CBT combines both",
+      "Humanistic: Rogers unconditional positive regard, empathy, congruence; existential meaning (Frankl); Gestalt here-and-now awareness",
+      "Biomedical: psychiatric medication classes and ECT under medical supervision, with side-effect monitoring",
+      "Rehabilitation: occupational therapy, social skills training, cognitive retraining, vocational training"
+    ],
+    "mnemonics": [
+      "B-C-H for main talk therapies: Behaviour (learn new responses), Cognitive (change thoughts), Humanistic (grow the person)",
+      "Rogers three conditions: Reflect feelings, Regard unconditionally, be Real/genuine (congruence)"
+    ],
+    "ncertHighlights": [
+      "Trap: psychodynamic therapy seeks insight into unconscious conflict; behaviour therapy changes learned responses directly",
+      "Trap: cognitive therapy targets beliefs and schemas, while CBT also uses behavioural techniques",
+      "Trap: client-centred therapy is non-directive; the therapist does not mainly interpret dreams or give instructions",
+      "Trap: symptom reduction is not the whole goal in severe disorders; rehabilitation targets functioning and quality of life"
+    ],
+    "faqs": [
+      {
+        "question": "Why is the therapeutic relationship important?",
+        "answer": "Trust, empathy, acceptance and confidentiality create a safe alliance in which the client can explore problems, practise new responses and work toward agreed goals."
+      },
+      {
+        "question": "What are the steps in systematic desensitisation?",
+        "answer": "Build a hierarchy from least to most feared, learn relaxation, then face each step gradually while relaxed so anxiety is replaced through reciprocal inhibition."
+      },
+      {
+        "question": "What does rehabilitation of the mentally ill include?",
+        "answer": "Occupational therapy, social skills training, cognitive retraining and vocational training, aimed at self-sufficiency, productive functioning and improved quality of life."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-6-attitude-and-social-cognition",
+    "slug": "attitude-and-social-cognition",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 6,
+    "title": "Attitude and Social Cognition",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=6&title=Class%2012%20Psychology%20%E2%80%94%20Attitude%20and%20Social%20Cognition",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy106.pdf"
+      }
+    ],
+    "excerpt": "Attitude components and features, formation through learning, change through balance, cognitive dissonance and a two-step process, the attitude-behaviour gap, and prejudice and discrimination.",
+    "readTime": "8 min",
+    "keyTakeaway": "An attitude is a learned evaluative tendency toward an object with affective, behavioural and cognitive components. Attitudes form through association, reward, modelling, norms and information; they change through balance, cognitive dissonance and identification-internalisation, but behaviour does not always follow attitude, and prejudice (attitude) must be distinguished from discrimination (behaviour).",
+    "sections": [
+      {
+        "heading": "Nature and Components of Attitudes",
+        "paragraphs": [
+          "An attitude is a relatively enduring state of mind or set of views about a person, object, idea or issue, with an evaluative feature: it tends to be positive, negative or neutral. The object toward which it is held is the attitude object. An attitude is a tendency to react, not the action itself, and it is largely learned through interaction with others and the social environment.",
+          "NCERT presents the A-B-C components: Affective (feelings toward the object), Behavioural or conative (readiness or tendency to act) and Cognitive (beliefs, ideas and information, whether accurate or not). Attitudes also vary in valence (direction), extremeness (intensity), simplicity or complexity/multiplexity (how many elements), and centrality (how important or core it is in the attitude system)."
+        ],
+        "bullets": [
+          "A = Affect (feel), B = Behavioural/conative (tend to act), C = Cognitive (believe)",
+          "Valence: positive, negative or neutral direction",
+          "Central attitudes influence many other attitudes and resist change",
+          "Components usually align but can be inconsistent"
+        ],
+        "callout": "Exam trap: an attitude is not behaviour. A person may hold a positive attitude yet not act on it when situational pressures, norms or weak components intervene."
+      },
+      {
+        "heading": "Attitude Formation and Change",
+        "paragraphs": [
+          "Attitudes form through several learning routes: classical association of the object with something already liked or disliked; reward and punishment that strengthen approved views; modelling of parents, peers, leaders or media figures; group and cultural norms absorbed from family, school and reference groups; and exposure to information through books and media. Personal experience also matters. Attitudes still at the opinion stage change more easily than those absorbed into values.",
+          "Change is explained by consistency processes. Heider's balance theory uses a P-O-X triangle (Person, Other, attitude object X): imbalance such as two positive and one negative relations presses one relation to change. Festinger's cognitive dissonance theory says dissonant cognitions create discomfort, resolved by changing a belief or behaviour; the low-payment lying paradigm showed attitude shifting toward consonance. Mohsin's two-step concept involves identification with a source followed by internalisation of the new attitude."
+        ],
+        "bullets": [
+          "Formation routes: association, reward/punishment, modelling, norms, information",
+          "Balance restored by three positives or two negatives and one positive in P-O-X",
+          "Dissonance is discomfort from inconsistent cognitions",
+          "Mohsin: identification first, internalisation second"
+        ],
+        "table": {
+          "caption": "Three processes of attitude change in NCERT",
+          "headers": [
+            "Process",
+            "Proposer",
+            "Core mechanism"
+          ],
+          "rows": [
+            [
+              "Balance concept",
+              "Fritz Heider",
+              "P-O-X relations press toward consistency; change one relation to restore balance"
+            ],
+            [
+              "Cognitive dissonance",
+              "Leon Festinger",
+              "Dissonant cognitions create discomfort; change a cognition or action toward consonance"
+            ],
+            [
+              "Two-step concept",
+              "S. M. Mohsin",
+              "Target identifies with source, then internalises the attitude"
+            ],
+            [
+              "Cognitive consistency (umbrella)",
+              "Heider and Festinger traditions",
+              "Elements of an attitude system must logically fall in line"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Factors in Change and the Attitude-Behaviour Relationship",
+        "paragraphs": [
+          "Change depends on the existing attitude, the source, the message and the target. Positive attitudes generally change more easily than negative ones; extreme, central and complex attitudes resist more than simple peripheral ones. Credible, expert and attractive sources persuade more. Messages work best with a just-enough amount of information and a suitable rational or emotional appeal. Persuasible, open targets change more readily, while strong prejudice, high self-esteem or greater intelligence can increase resistance in some conditions.",
+          "Behaviour does not always reflect attitude. LaPiere travelled in the United States with a Chinese couple in the 1930s and found hotels and restaurants served them, although later letters from establishments said they would not accept Chinese guests; verbal attitude and actual behaviour diverged. Consistency is stronger when the attitude is specific, directly experienced, accessible and measured at the same level of specificity as the behaviour, and when social norms and situational pressures support action."
+        ],
+        "bullets": [
+          "Source credibility and attractiveness affect persuasion",
+          "Extreme and central attitudes are hardest to change",
+          "LaPiere (1934): served in person, refused on paper later",
+          "Specific attitudes predict specific behaviours better than general ones"
+        ]
+      },
+      {
+        "heading": "Prejudice, Discrimination and Handling Prejudice",
+        "paragraphs": [
+          "Social cognition concerns how people perceive, remember and judge others, using schemas or mental frameworks that make social information manageable but can also bias judgement. A stereotype is a generalised belief about a group (cognitive component), prejudice is a negative evaluative predisposition toward group members (affective component), and discrimination is unfair behaviour or denial of rights and opportunities (behavioural component). The three need not coincide perfectly.",
+          "Prejudice is promoted by learning and socialisation, conformity to group norms, in-group favouritism, competition and perceived threat, frustration displaced onto scapegoats, and rigid authoritarian patterns studied by Adorno and colleagues. Handling strategies emphasised in NCERT include correcting information and changing perceptions through education, cooperative intergroup contact under equal-status conditions with common goals, perspective-taking and empathy, counter-stereotypical media representation, and legislation that enforces equal rights."
+        ],
+        "bullets": [
+          "Stereotype = belief, prejudice = feeling/evaluation, discrimination = act",
+          "Schemas organise social information efficiently but can distort it",
+          "In-group bias and competition feed intergroup prejudice",
+          "Equal-status cooperative contact and common goals reduce prejudice"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Planting trees in a locality",
+        "problem": "A resident believes trees cool streets and clean air, feels pleased in a green neighbourhood, and joins a weekend plantation drive. Identify the attitude object and A-B-C components.",
+        "solutionSteps": [
+          "The attitude object is tree plantation or a green environment",
+          "Belief that trees help the environment is the cognitive component",
+          "Pleasure in green areas is affective; joining the drive is the behavioural/conative tendency in action"
+        ],
+        "finalAnswer": "Cognitive (belief), affective (feeling) and behavioural (readiness to act) components together form the ABC of this attitude."
+      },
+      {
+        "title": "Case: Imbalance in a P-O-X triangle",
+        "problem": "P likes O, O likes the custom X, but P dislikes X. Using Heider's balance concept, state one way balance can be restored.",
+        "solutionSteps": [
+          "Relations are P-O positive, O-X positive and P-X negative: two positives and one negative, an imbalance",
+          "One relation must change: P may come to like X, O may come to dislike X, or P may come to dislike O",
+          "Any single change creates three positives or two negatives and one positive"
+        ],
+        "finalAnswer": "Balance is restored when exactly one relation in the P-O-X triangle changes toward consistency."
+      }
+    ],
+    "rapidRevision": [
+      "Attitude: learned evaluative tendency toward an attitude object; A-B-C = Affective, Behavioural/conative, Cognitive",
+      "Features: valence, extremeness, simplicity/complexity, centrality",
+      "Formation: association, reward-punishment, modelling, group/cultural norms, exposure to information; family, school, peers, experience, media shape it",
+      "Change processes: Heider balance (P-O-X), Festinger cognitive dissonance, Mohsin two-step (identification then internalisation)",
+      "Change factors: existing attitude, source credibility/attractiveness, message amount and appeal, target persuasibility",
+      "LaPiere: actual behaviour differed from later verbal attitude toward Chinese guests",
+      "Stereotype (belief) vs prejudice (evaluation) vs discrimination (behaviour); reduce prejudice by education, cooperative contact, laws"
+    ],
+    "mnemonics": [
+      "A-B-C: Affect (feel), Behaviour (act tendency), Cognition (think) - 'Attitudes Begin with Cognition'",
+      "V-E-S-C attitude features: Valence, Extremeness, Simplicity, Centrality"
+    ],
+    "ncertHighlights": [
+      "Trap: Heider is balance, Festinger is dissonance, Mohsin is two-step; do not interchange theorists",
+      "Trap: prejudice is an attitude, discrimination is behaviour; a stereotype is the belief component",
+      "Trap: central, extreme and negative attitudes generally resist change more than peripheral, mild and positive ones",
+      "Trap: LaPiere showed verbal attitudes may not predict actual behaviour in a specific situation"
+    ],
+    "faqs": [
+      {
+        "question": "What are the three components of an attitude?",
+        "answer": "Affective (feelings), behavioural/conative (tendency to act) and cognitive (beliefs and information) toward the attitude object."
+      },
+      {
+        "question": "What did LaPiere's study show?",
+        "answer": "A Chinese couple was served by hotels and restaurants in person, yet later enquiries suggested unwillingness to accept Chinese guests, showing that stated attitudes do not always match behaviour."
+      },
+      {
+        "question": "How is prejudice different from discrimination?",
+        "answer": "Prejudice is a negative evaluative predisposition toward a group, while discrimination is unfair behaviour such as denial of rights, services or opportunities."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-psychology",
+    "id": "c12-psychology-7-social-influence-and-group-processes",
+    "slug": "social-influence-and-group-processes",
+    "classGrade": 12,
+    "subjectSlug": "psychology",
+    "subject": "Psychology",
+    "chapterNumber": 7,
+    "title": "Social Influence and Group Processes",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lepy1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (lepy1)",
+        "readerHref": "/reader?book=lepy1&ch=7&title=Class%2012%20Psychology%20%E2%80%94%20Social%20Influence%20and%20Group%20Processes",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lepy107.pdf"
+      }
+    ],
+    "excerpt": "Nature and types of groups, conformity, compliance and obedience, social loafing and polarisation, cooperation and competition, social identity, and intergroup conflict and its resolution.",
+    "readTime": "8 min",
+    "keyTakeaway": "A group is more than people in one place: members are interdependent and share norms, roles and status. Groups influence individuals through conformity, social loafing and polarisation, build identity through membership, and can produce cooperation or conflict depending on goals, competition and superordinate goals.",
+    "sections": [
+      {
+        "heading": "Nature, Formation and Types of Groups",
+        "paragraphs": [
+          "A group is two or more people who interact, are interdependent, share goals and expectations, and have defined roles, statuses and norms. A mere collection such as spectators at a cricket match is not a group in this sense because members lack interdependence and role expectations. Groups form through proximity and repeated interaction, similarity, common goals, mutual attraction and rewarding activities.",
+          "Primary groups are small, close and enduring, such as family and intimate friends; secondary groups are larger, formal and impersonal, organised around a task or interest, such as a school or workplace. Formal groups follow official rules while informal groups emerge spontaneously. An in-group is the group one belongs to ('we') and an out-group is the other group ('they'); a reference group is one whose norms a person uses for comparison or aspiration. Tajfel's minimal group experiments showed in-group favouritism even after arbitrary categorisation."
+        ],
+        "bullets": [
+          "Group = interdependence + roles + norms + status + goals",
+          "Crowd/audience is an aggregate, not automatically a group",
+          "Primary = intimate; secondary = larger and task-focused",
+          "Minimal group paradigm: trivial labels can trigger in-group bias"
+        ],
+        "callout": "Exam trap: people sitting in the same hall are not necessarily a group. Without mutual influence, interdependence and shared expectations, it is only an aggregate of individuals."
+      },
+      {
+        "heading": "Influence of the Group on Individual Behaviour",
+        "paragraphs": [
+          "Conformity is changing behaviour or beliefs to match group norms, compliance is acceding to a direct request, and obedience is following orders from authority. Sherif's autokinetic experiments showed norms emerging around an ambiguous moving light. Asch's line-judgement studies showed public conformity to a unanimous majority even when the correct answer was obvious; conformity falls when a dissenter breaks unanimity or responses are private.",
+          "Social loafing is reduced individual effort on a group task when personal contribution is less identifiable and responsibility is diffused. Group polarisation is the strengthening of the group's initial leaning after discussion: cautious groups become more cautious and risky groups more risky. Groupthink, described by Janis, is a cohesive group's concurrence-seeking that suppresses dissent, creating illusions of unanimity and vulnerability, illustrated by the Bay of Pigs decision."
+        ],
+        "bullets": [
+          "Conformity = peers/norms; obedience = authority; compliance = request",
+          "Asch: unanimous majority maximises conformity pressure",
+          "Social loafing rises when individual effort is not identifiable",
+          "Polarisation strengthens the initial inclination, it is not always riskier"
+        ],
+        "table": {
+          "caption": "Group influence phenomena in NCERT",
+          "headers": [
+            "Phenomenon",
+            "What happens",
+            "Classic cue"
+          ],
+          "rows": [
+            [
+              "Conformity",
+              "Behaviour/belief shifts toward group norm",
+              "Asch line judgement; Sherif autokinetic effect"
+            ],
+            [
+              "Compliance / obedience",
+              "Acceding to request / following authority orders",
+              "Direct request vs legitimate authority"
+            ],
+            [
+              "Social loafing",
+              "Individual effort drops in group work",
+              "Diffused responsibility, low identifiability"
+            ],
+            [
+              "Group polarisation",
+              "Discussion strengthens initial leaning",
+              "Risky shift or cautious shift"
+            ],
+            [
+              "Groupthink",
+              "Cohesion and unanimity pressure suppress dissent",
+              "Janis; Bay of Pigs fiasco"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Cooperation, Competition and Social Identity",
+        "paragraphs": [
+          "Cooperation is working together for mutual benefit and shared goals, while competition is striving for relative advantage when goals or rewards are incompatible. Outcomes depend on goal structure, resources, trust, communication, leadership and norms. In Sherif's summer-camp (Robbers Cave) experiments, competition between groups produced hostility, which declined when superordinate goals requiring joint effort were introduced.",
+          "Social identity is the part of self-concept derived from group memberships, with its emotional significance. Tajfel's social identity theory explains categorisation into groups, identification with the in-group, and social comparison seeking positive distinctiveness. In minimal group studies, even arbitrary division into groups produced in-group favouritism in allocations, showing how readily identity and bias can form."
+        ],
+        "bullets": [
+          "Superordinate goals reduced conflict in Sherif's camp studies",
+          "Competition over scarce resources intensifies intergroup hostility",
+          "Social identity = self derived from valued group memberships",
+          "Positive distinctiveness drives favourable in-group comparison"
+        ]
+      },
+      {
+        "heading": "Intergroup Conflict and Its Resolution",
+        "paragraphs": [
+          "Intergroup conflict arises from perceived incompatibility of goals, needs, values or resources between groups. Causes emphasised in NCERT include competition for scarce resources, perceived injustice and discrimination, mistrust and stereotypes, ethnocentrism, frustration, and failures of communication, sometimes mobilised by leaders. Prolonged conflict damages relations, productivity, safety and well-being.",
+          "Resolution strategies include creating superordinate goals that both groups value and can achieve only together, negotiation that seeks mutual interests and compromise, mediation by a third party who facilitates settlement, and arbitration or legislation that establishes enforceable fair rules. Cooperative contact under equal-status conditions, accurate communication and equitable distribution of resources support these strategies."
+        ],
+        "bullets": [
+          "Conflict begins with perceived incompatibility, not only actual scarcity",
+          "Ethnocentrism judges others by one's own group standards",
+          "Superordinate goals, negotiation, mediation and legislation are key strategies",
+          "Fair rules and communication prevent renewed escalation"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Agreeing with the wrong line",
+        "problem": "In a classroom task, students publicly state a line length matching the unanimous majority although the correct line is visually obvious; one student privately writes the correct answer. Identify the phenomenon and two conditions that produced it.",
+        "solutionSteps": [
+          "Publicly matching an incorrect majority answer is conformity under group pressure",
+          "Unanimous majority and public responding, as in Asch's experiment, maximise pressure",
+          "A single dissenter or private responding would be expected to reduce conformity"
+        ],
+        "finalAnswer": "This is Asch-type conformity: public compliance with a unanimous majority despite knowing the correct judgement."
+      },
+      {
+        "title": "Case: Two teams and a joint task",
+        "problem": "Two camp teams blame each other after a competitive tournament. Organisers then introduce a broken water supply that neither team can repair alone. Predict the effect using Sherif's findings.",
+        "solutionSteps": [
+          "Competition had created incompatible goals, frustration and intergroup hostility",
+          "Repairing the supply is a superordinate goal valued by both and achievable only jointly",
+          "Cooperation toward that goal should reduce hostility and improve intergroup relations"
+        ],
+        "finalAnswer": "A superordinate goal is expected to reduce conflict, as demonstrated in Sherif's summer-camp experiments."
+      }
+    ],
+    "rapidRevision": [
+      "Group: interdependence, shared goals, roles, status, norms and cohesion; mere aggregate is not a group",
+      "Types: primary (intimate) vs secondary (formal/task), in-group/out-group, reference group; minimal group paradigm shows arbitrary-label bias",
+      "Influence: conformity (norms), compliance (request), obedience (authority); Asch lines and Sherif autokinetic effect",
+      "Social loafing = effort drops when contribution is unidentifiable; polarisation = initial leaning strengthens; groupthink = suppressed dissent (Janis)",
+      "Sherif Robbers Cave: competition bred hostility; superordinate goals restored cooperation",
+      "Social identity (Tajfel): categorisation, identification, comparison for positive distinctiveness",
+      "Conflict resolution: superordinate goals, negotiation, mediation, arbitration/legislation, equitable resources and communication"
+    ],
+    "mnemonics": [
+      "I-R-N-S for a group: Interdependence, Roles, Norms, Status",
+      "C-C-O influence trio: Conformity to peers, Compliance to requests, Obedience to authority"
+    ],
+    "ncertHighlights": [
+      "Trap: obedience is to authority, conformity is to group norms or peers; do not interchange them",
+      "Trap: group polarisation does not always mean riskier decisions; it strengthens the pre-discussion leaning",
+      "Trap: social loafing is about reduced effort and diffused responsibility, not laziness as a trait",
+      "Trap: minimal group bias shows discrimination can arise even from arbitrary categorisation, without real competition"
+    ],
+    "faqs": [
+      {
+        "question": "How is a group different from a crowd?",
+        "answer": "Group members are interdependent and share norms, roles, status and expectations. A crowd or audience shares physical presence without those structured mutual relations."
+      },
+      {
+        "question": "What was the main finding of the Asch conformity experiment?",
+        "answer": "Participants often gave a publicly wrong line judgement to match a unanimous majority, showing strong normative pressure; one dissenter sharply reduced conformity."
+      },
+      {
+        "question": "How do superordinate goals help resolve intergroup conflict?",
+        "answer": "A superordinate goal is valued by both groups and achievable only through joint effort. Cooperation toward it redirects attention from competition and, as in Sherif's studies, reduces hostility."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

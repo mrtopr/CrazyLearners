@@ -1,0 +1,1912 @@
+[
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-1-introducing-indian-society",
+    "slug": "introducing-indian-society",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 1,
+    "title": "Introducing Indian Society",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=1&title=Class%2012%20Sociology%20%E2%80%94%20Introducing%20Indian%20Society",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy101.pdf"
+      }
+    ],
+    "excerpt": "What makes Indian society a sociological subject: diversity, colonial knowledge, constitutional values and key Indian thinkers.",
+    "readTime": "8 min",
+    "keyTakeaway": "Indian society is studied sociologically through caste, tribe, class, family, religion, region and gender, not as a single culture. Colonial census and anthropology shaped early knowledge, while thinkers such as G. S. Ghurye, M. N. Srinivas, B. R. Ambedkar and Andre Beteille built distinctive perspectives within a constitutional commitment to equality, justice, liberty, fraternity, democracy and secularism.",
+    "sections": [
+      {
+        "heading": "Why Indian Society Needs a Sociological Lens",
+        "paragraphs": [
+          "Sociology asks how institutions, rules and identities organise everyday life. In India a single village or city contains caste and class hierarchies, kin networks, religious practices, languages, migration streams and state institutions, so description must be linked to explanation of power, inequality and change.",
+          "Knowledge about India was strongly shaped under colonial rule. Census classification, gazetteers, missionary writings and anthropological surveys recorded communities, but often froze fluid identities into rigid categories and treated customs as timeless. Modern Indian sociology re-examines such sources critically rather than accepting them at face value."
+        ],
+        "bullets": [
+          "Sociological questions: who has power, resources and recognition, and how is this reproduced or challenged",
+          "Colonial census made caste and religion administratively visible on an all-India scale",
+          "Village studies after independence showed the village as linked to markets, state and caste networks, not isolated",
+          "Indian sociology combines fieldwork, history, statistics and comparison"
+        ],
+        "callout": "Exam trap: The sociology of India and Indian sociology are not identical. The first studies Indian society using general concepts; the second also highlights concepts and questions generated from Indian experience, such as Sanskritisation and dominant caste."
+      },
+      {
+        "heading": "Constitutional Values as a Social Compass",
+        "paragraphs": [
+          "The Constitution of 1950 declares India a sovereign, socialist, secular and democratic republic and promises justice, liberty, equality and fraternity. These values are not merely legal slogans; they give criteria for judging practices such as untouchability, gender discrimination and communal exclusion.",
+          "Adult franchise, fundamental rights, reservations for Scheduled Castes and Scheduled Tribes, protection of minorities and federalism recognised diversity while creating common citizenship. Sociologists therefore study the gap between constitutional promise and lived social reality."
+        ],
+        "bullets": [
+          "Fraternity is central because caste hierarchy denies equal dignity",
+          "Secularism in India permits principled state engagement with all religions",
+          "Reservations are a constitutional remedy for historical disadvantage, not charity",
+          "Democracy must be studied beyond elections: in family, workplace, caste and gender relations"
+        ]
+      },
+      {
+        "heading": "Pioneers and Major Perspectives",
+        "paragraphs": [
+          "G. S. Ghurye, often regarded as a founding figure of Indian sociology, explained caste through endogamy, hierarchy, purity and pollution, and argued that tribes were assimilated into Hindu society. His work was influential but has been criticised for understating tribal distinctiveness and conflict.",
+          "M. N. Srinivas developed field-based concepts such as Sanskritisation, Westernisation and dominant caste from village research. B. R. Ambedkar analysed caste as a graded system requiring annihilation, while Beteille showed how caste, class and power in a village could change at different rates."
+        ],
+        "bullets": [
+          "Ghurye: Caste and Race in India (1932) is a frequently tested work",
+          "Srinivas: Religion and Society among the Coorgs of South India (1952)",
+          "Ambedkar: Annihilation of Caste (1936), a critique of hierarchy and scriptural authority",
+          "Beteille: Caste, Class and Power (1965), based on Sripuram village in Tamil Nadu"
+        ]
+      },
+      {
+        "heading": "Perspectives Compared",
+        "paragraphs": [
+          "Structural-functional perspectives stress interdependence among institutions, whereas conflict and Marxist perspectives foreground exploitation, land, capital and state power. Feminist scholarship exposes how unpaid care work and patriarchy structure institutions that appear gender neutral.",
+          "Dalit and subaltern perspectives centre experience of oppression and resistance. For CUET questions, matching a thinker to a concept and example is more valuable than memorising long biographies."
+        ],
+        "bullets": [
+          "Functionalist lens: order, interdependence and stability",
+          "Conflict lens: inequality, exploitation and contestation",
+          "Feminist lens: patriarchy, unpaid work and representation",
+          "Dalit lens: dignity, graded inequality and annihilation of caste"
+        ],
+        "table": {
+          "caption": "Thinkers, concepts and typical CUET matching",
+          "headers": [
+            "Thinker",
+            "Key concept or work",
+            "What it explains"
+          ],
+          "rows": [
+            [
+              "G. S. Ghurye",
+              "Caste features; tribes as backward Hindus",
+              "Integration of tribes and caste as a system"
+            ],
+            [
+              "M. N. Srinivas",
+              "Sanskritisation, dominant caste",
+              "Status mobility and village power"
+            ],
+            [
+              "B. R. Ambedkar",
+              "Graded inequality; Annihilation of Caste",
+              "Caste as hierarchy requiring abolition"
+            ],
+            [
+              "Andre Beteille",
+              "Caste, class and power changing unevenly",
+              "Why ritual rank and economic power may diverge"
+            ],
+            [
+              "Louis Dumont",
+              "Homo Hierarchicus; purity-pollution opposition",
+              "Ideological hierarchy in caste thought"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Matching: Srinivas concept from a case",
+        "problem": "A relatively disadvantaged caste adopts vegetarianism, teetotalism and rituals of a higher caste and claims higher status. Identify the concept and thinker.",
+        "solutionSteps": [
+          "Emulation of a higher, often twice-born caste to claim status is Sanskritisation",
+          "The concept was developed by M. N. Srinivas from fieldwork in south India",
+          "It usually changes positional rank claims, not automatically the whole hierarchy"
+        ],
+        "finalAnswer": "Sanskritisation by M. N. Srinivas."
+      },
+      {
+        "title": "Case: Promise and reality",
+        "problem": "Untouchability was abolished by Article 17, yet manual scavenging and caste violence persist. What sociological point does this show?",
+        "solutionSteps": [
+          "Constitutional law changed formal status and rights",
+          "Social practices, occupation, land and power can lag behind law",
+          "Sociology studies implementation, enforcement and everyday resistance"
+        ],
+        "finalAnswer": "Legal equality does not by itself end social hierarchy; institutions must be studied in practice."
+      }
+    ],
+    "rapidRevision": [
+      "Constitution values: justice, liberty, equality, fraternity; sovereign, socialist, secular, democratic republic",
+      "Colonial census and anthropology classified communities and sometimes rigidified identities",
+      "Ghurye: endogamy, hierarchy, purity-pollution; tribes as assimilated backward Hindus",
+      "Srinivas: Sanskritisation, Westernisation, dominant caste",
+      "Ambedkar: graded inequality and annihilation of caste (1936)",
+      "Beteille: caste, class and power do not always change together (Sripuram study)",
+      "Dumont: Homo Hierarchicus and purity-pollution as organising opposition",
+      "Perspectives: functionalist, conflict, Marxist, feminist, Dalit and subaltern"
+    ],
+    "mnemonics": [
+      "G-S-A-B-D set: Ghurye-Srinivas-Ambedkar-Beteille-Dumont for thinker-concept matching",
+      "JLEF values: Justice, Liberty, Equality, Fraternity from the Preamble"
+    ],
+    "ncertHighlights": [
+      "Trap: Sanskritisation is a process claimed by a caste or group, not individual conversion by one ritual",
+      "Trap: Ghurye viewed tribes as integrated into Hindu society; Verrier Elwin stressed protection of tribal distinctiveness",
+      "Trap: The village is not isolated; it is linked to state, market and wider caste networks",
+      "Trap: Indian secularism is not hostility to religion; it aims at equal respect and freedom"
+    ],
+    "faqs": [
+      {
+        "question": "Who is regarded as a founding figure of Indian sociology?",
+        "answer": "G. S. Ghurye taught sociology at Bombay University, trained many scholars and wrote Caste and Race in India in 1932."
+      },
+      {
+        "question": "Why did colonial knowledge matter for sociology?",
+        "answer": "Censuses, surveys and ethnographies produced data on caste, tribe and religion, but also categorised society through colonial administrative needs and assumptions."
+      },
+      {
+        "question": "What is the difference between caste as ritual rank and caste as power?",
+        "answer": "Ritual rank rests on purity-pollution beliefs, while power includes land, numbers, education and political influence; the two may not coincide."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-2-the-demographic-structure-of-the-indian-society",
+    "slug": "the-demographic-structure-of-the-indian-society",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 2,
+    "title": "The Demographic Structure of the Indian Society",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=2&title=Class%2012%20Sociology%20%E2%80%94%20The%20Demographic%20Structure%20of%20the%20Indian%20Society",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy102.pdf"
+      }
+    ],
+    "excerpt": "Population size, sex ratio, fertility, ageing, migration and the demographic dividend, anchored in Census 2011 and NFHS data.",
+    "readTime": "10 min",
+    "keyTakeaway": "India had about 1.21 billion people in Census 2011, with density 382 persons per sq km, sex ratio 943 and literacy about 74 percent. Fertility has fallen to around the replacement level nationally in NFHS-5, but wide state differences, a declining child sex ratio in 2011, ageing and large internal migration make demography central to employment, health, gender and welfare policy.",
+    "sections": [
+      {
+        "heading": "Basic Indicators and Census 2011",
+        "paragraphs": [
+          "Demography studies population size, composition and change through fertility, mortality and migration. Census 2011 counted about 1.21 billion people, of whom about 68.8 percent lived in rural areas and 31.1 percent in urban areas. Population density was 382 per sq km, much higher than the world average.",
+          "The overall sex ratio in 2011 was 943 females per 1000 males, while the child sex ratio for ages 0-6 was 919. Literacy was about 74 percent overall, with a large gender gap. Scheduled Castes were about 16.6 percent and Scheduled Tribes about 8.6 percent of the population."
+        ],
+        "bullets": [
+          "Children 0-6 were about 13 percent of population in 2011",
+          "Hindu share about 79.8 percent and Muslim share about 14.2 percent in 2011",
+          "Christian about 2.3 percent, Sikh about 1.7 percent, Buddhist 0.7 percent, Jain 0.4 percent",
+          "Highest density states included Bihar; lowest included Arunachal Pradesh"
+        ],
+        "callout": "Exam trap: Sex ratio 943 is for the whole population. Child sex ratio 919 is only for ages 0-6 and signals son preference and sex selection, despite the overall ratio improving slightly from 933 in 2001."
+      },
+      {
+        "heading": "Demographic Transition and Fertility Decline",
+        "paragraphs": [
+          "Demographic transition describes a shift from high birth and death rates to low birth and death rates. Death rates usually fall first because of food security, sanitation, medicine and public health; birth rates fall later with education, urbanisation, later marriage, contraception and changed family aspirations.",
+          "India moved from rapid growth after independence to slower growth as fertility declined. NFHS-5 (2019-21) estimated total fertility at about 2.0 children per woman, near or below replacement level nationally, while states such as Bihar and Uttar Pradesh remained above replacement and Kerala and Tamil Nadu far below."
+        ],
+        "bullets": [
+          "Stage trap: population still grows while fertility falls because of momentum from a young age structure",
+          "TFR about 2.1 is called replacement level allowing for mortality",
+          "Female education and child survival are strongly linked to lower fertility",
+          "National Population Policy was adopted in 2000 with stabilisation as a long-term aim"
+        ]
+      },
+      {
+        "heading": "Ageing, Dividend and Migration",
+        "paragraphs": [
+          "India has a young population, but the share of older persons is rising as fertility and mortality fall. Persons aged 60 and above were about 10.5 percent in 2011 and are projected to rise substantially by mid-century, creating needs for pensions, health care and care work often performed by women.",
+          "The demographic dividend exists when the working-age share rises relative to dependents. It is not automatic: it requires education, skills, health, jobs and women being able to participate in paid work. Internal migration for work, marriage, education and distress also redistributes population and remittances."
+        ],
+        "bullets": [
+          "Age pyramid narrows at the base when fertility falls",
+          "Feminisation of ageing: women live longer but may face widowhood and poverty",
+          "Major migration is rural to rural and rural to urban, much of it short-term",
+          "Marriage migration dominates women migration counts in census definitions"
+        ]
+      },
+      {
+        "heading": "Reading Indicators Correctly",
+        "paragraphs": [
+          "Population data must be read with its definition, date and source. Census, Sample Registration System and National Family Health Survey measure linked but different indicators, so mixing a 2011 census sex ratio with a recent NFHS fertility figure without noting the source is a common error.",
+          "State variation is sociologically important: southern states completed fertility transition earlier, while northern states still have higher fertility and younger populations. Policy must therefore differ by region while protecting rights and avoiding coercion."
+        ],
+        "bullets": [
+          "Always note year: Census 2011 versus NFHS-5 (2019-21)",
+          "Density alone does not show crowding or amenities; distribution matters",
+          "Urban share rises but many people remain dependent on agriculture",
+          "Migration can relieve origin pressure yet create insecure urban housing and work"
+        ],
+        "table": {
+          "caption": "Key demographic indicators to quote accurately",
+          "headers": [
+            "Indicator",
+            "Value",
+            "Source or meaning"
+          ],
+          "rows": [
+            [
+              "Total population",
+              "About 1.21 billion",
+              "Census 2011"
+            ],
+            [
+              "Sex ratio",
+              "943 females per 1000 males",
+              "Census 2011, whole population"
+            ],
+            [
+              "Child sex ratio (0-6)",
+              "919",
+              "Census 2011"
+            ],
+            [
+              "Literacy rate",
+              "About 74 percent",
+              "Census 2011, age 7 and above"
+            ],
+            [
+              "Total fertility rate",
+              "About 2.0 children per woman",
+              "NFHS-5, 2019-21"
+            ],
+            [
+              "Urban population",
+              "31.1 percent",
+              "Census 2011"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Interpretation: Low fertility but growing population",
+        "problem": "TFR is near 2.0 yet population still increases. Explain in demographic transition terms.",
+        "solutionSteps": [
+          "Many people are in reproductive ages because earlier birth rates were high",
+          "Even two children per woman can add population when the base is large",
+          "Growth slows later as the age structure stabilises"
+        ],
+        "finalAnswer": "This is population momentum during the late transition, not necessarily uncontrolled fertility."
+      },
+      {
+        "title": "Case: Child sex ratio",
+        "problem": "Overall sex ratio improved but child sex ratio fell to 919 in 2011. Why is this alarming?",
+        "solutionSteps": [
+          "Overall ratio can rise due to adult female survival and migration enumeration",
+          "Child ratio reflects births and early childhood survival",
+          "A fall suggests son preference, sex-selective abortion or neglect of girls"
+        ],
+        "finalAnswer": "The child ratio is a gender and rights indicator, distinct from the overall sex ratio."
+      }
+    ],
+    "rapidRevision": [
+      "Census 2011 population: about 1.21 billion; density 382 per sq km",
+      "Sex ratio 943; child sex ratio (0-6) 919; literacy about 74 percent",
+      "Urban 31.1 percent; rural 68.8 percent in 2011",
+      "SC about 16.6 percent; ST about 8.6 percent (2011)",
+      "TFR about 2.0 in NFHS-5 (2019-21), near replacement nationally",
+      "Replacement level roughly 2.1 children per woman",
+      "Demographic transition: mortality falls before fertility",
+      "Dividend needs jobs, skills, health and female workforce participation"
+    ],
+    "mnemonics": [
+      "943-919 pair: whole population 943, children 0-6 only 919 in Census 2011",
+      "Transition order: Death falls D-first, then Birth falls; momentum keeps numbers rising briefly"
+    ],
+    "ncertHighlights": [
+      "Trap: Replacement fertility does not mean population stops growing immediately",
+      "Trap: High density Bihar and low density Arunachal Pradesh also reflect terrain and settlement, not only fertility",
+      "Trap: Census migration by place of birth or last residence can miss short-term circular work migration",
+      "Highlight: Southern states led fertility decline; do not present India as demographically uniform"
+    ],
+    "faqs": [
+      {
+        "question": "What is total fertility rate?",
+        "answer": "It is the average number of children a woman would have over her reproductive life if current age-specific fertility rates continued."
+      },
+      {
+        "question": "What is the demographic dividend?",
+        "answer": "The potential growth advantage when the working-age population share rises relative to dependents, provided education, health and employment opportunities exist."
+      },
+      {
+        "question": "Why is the child sex ratio watched closely?",
+        "answer": "It reveals discrimination against girls through sex selection, neglect or unequal care, and predicts future marriage and population imbalances."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-3-social-structure",
+    "slug": "social-structure",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 3,
+    "title": "Social Structure",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=3&title=Class%2012%20Sociology%20%E2%80%94%20Social%20Structure",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy103.pdf"
+      }
+    ],
+    "excerpt": "Caste, tribe, class, kinship and family: the institutions that organise hierarchy, mobility and everyday belonging in India.",
+    "readTime": "10 min",
+    "keyTakeaway": "Social structure refers to enduring patterns of relations among groups and institutions. Caste organises hierarchy through birth, endogamy and notions of purity-pollution; tribes have distinctive cultures and histories of exclusion and assimilation; class is based on ownership and market position. Kinship and family patterns vary regionally and are changing with education, migration and women work, without caste or kinship disappearing.",
+    "sections": [
+      {
+        "heading": "Caste: Hierarchy, Custom and Law",
+        "paragraphs": [
+          "Varna is the scriptural fourfold model of Brahmin, Kshatriya, Vaishya and Shudra, while jati is the actual birth-based community into which most people are born. Jatis traditionally practised endogamy, hereditary occupation and commensal restrictions, and were ranked through ideas of purity and pollution.",
+          "Untouchability was abolished by Article 17 of the Constitution. The Protection of Civil Rights Act, 1955 penalises practices enforcing untouchability, and the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989 addresses caste violence and humiliation. Yet discrimination persists in access to land, water, temples, housing and safety."
+        ],
+        "bullets": [
+          "Varna: theoretical model; jati: lived birth community",
+          "Endogamy preserves group boundaries even when occupation changes",
+          "Purity-pollution is Dumont key to ritual hierarchy, but power and economics also matter",
+          "Caste associations, reservations politics and matrimonial networks show caste adapts to modern democracy"
+        ],
+        "callout": "Exam trap: Caste is not only ritual rank. A caste may be low ritually but politically powerful through numbers, land or education, as Srinivas dominant caste concept explains."
+      },
+      {
+        "heading": "Tribes: Distinctiveness, Integration and Rights",
+        "paragraphs": [
+          "Tribal communities, constitutionally recognised as Scheduled Tribes when notified, often have distinct languages, kinship systems, deities and relation to forests and land. Criteria commonly discussed include distinctive culture, geographical isolation, shyness of contact and backwardness, though these are contested.",
+          "Ghurye argued tribes were assimilated into Hindu caste society as backward Hindus. Verrier Elwin emphasised protection and preserving tribal identity, warning against forced assimilation. Contemporary policy combines integration with rights such as the Forest Rights Act, 2006 and Fifth and Sixth Schedule protections."
+        ],
+        "bullets": [
+          "ST share about 8.6 percent in Census 2011",
+          "Tribes are internally diverse; there is no single tribal culture",
+          "Displacement by dams, mines and wildlife parks threatens land and forest rights",
+          "Integration must not mean disappearance of tribal identity"
+        ]
+      },
+      {
+        "heading": "Class, Kinship, Family and Household",
+        "paragraphs": [
+          "Class is based on ownership of property and means of production, occupation and market capacity. Unlike caste, class position is theoretically achieved and open, but in India caste, education, region and family capital strongly influence class chances, so the systems overlap.",
+          "Irawati Karve showed regional kinship patterns: northern systems often emphasise exogamy and patrilineal joint family ideals, while southern systems may permit cross-cousin marriage and different residence norms. Nuclear households are increasing in cities, yet jointness can persist through property, care and emotional ties."
+        ],
+        "bullets": [
+          "Family is based on kinship and marriage; household is co-residence and common kitchen",
+          "Karve: Kinship Organisation in India (1953) is a key reference",
+          "Women perform most unpaid domestic and care work, undercounted in economic statistics",
+          "Migration creates transnational and split households"
+        ]
+      },
+      {
+        "heading": "Dominant Caste and Changing Hierarchy",
+        "paragraphs": [
+          "Srinivas dominant caste is a caste that dominates a village through numerical strength, land ownership, economic and political power, and sometimes ritual position. Dominance can be secular even if ritual rank is not highest, showing why hierarchy has multiple dimensions.",
+          "Education, urban jobs, reservations, democratic mobilisation and markets weaken some caste restrictions on occupation, food and commensality, especially in cities. But caste identities remain salient in marriage, politics, networks and violence, so change is uneven rather than disappearance."
+        ],
+        "bullets": [
+          "Ask separately: ritual rank, economic power and political power",
+          "Horizontal caste associations operate across villages for education and politics",
+          "Urban anonymity relaxes some public rules but matrimony websites revive caste search",
+          "Inter-caste marriage remains relatively uncommon despite legal freedom"
+        ],
+        "table": {
+          "caption": "Caste, tribe and class compared",
+          "headers": [
+            "Basis",
+            "Membership",
+            "Main inequality mechanism"
+          ],
+          "rows": [
+            [
+              "Caste",
+              "Birth into jati; endogamy",
+              "Ritual rank, social exclusion, hereditary stigma"
+            ],
+            [
+              "Tribe",
+              "Community belonging and territory or culture",
+              "Exclusion, land alienation, forced assimilation"
+            ],
+            [
+              "Class",
+              "Ownership, occupation and income",
+              "Property, education and market advantage"
+            ],
+            [
+              "Dominant caste",
+              "Local numerical and economic strength",
+              "Land and political control in a locality"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Identify dominant caste from a village case",
+        "problem": "A middle-ranking caste owns most land, is numerically largest and controls the panchayat, though Brahmins rank higher ritually. Explain using Srinivas.",
+        "solutionSteps": [
+          "Dominance rests on numbers, land, wealth and political power",
+          "Ritual rank is only one dimension and need not be highest",
+          "This is precisely Srinivas dominant caste in the village"
+        ],
+        "finalAnswer": "It is a dominant caste because secular power can outweigh ritual rank locally."
+      },
+      {
+        "title": "Case: Family versus household",
+        "problem": "Sons living in different cities send money and join rituals with parents. Are they joint family? Explain.",
+        "solutionSteps": [
+          "Household requires common residence, so they are separate households",
+          "Family ties, property claims and obligations may remain joint",
+          "Sociologists distinguish residence from kinship sentiment and functions"
+        ],
+        "finalAnswer": "They may form a joint family in obligations while living in nuclear households."
+      }
+    ],
+    "rapidRevision": [
+      "Varna is the fourfold scriptural model; jati is the real birth group",
+      "Article 17 abolishes untouchability; PCR Act 1955; SC/ST Atrocities Act 1989",
+      "Ghurye: tribes assimilated as backward Hindus; Elwin: protect tribal distinctiveness",
+      "Forest Rights Act 2006 recognises forest-dwelling communities rights",
+      "Srinivas dominant caste: numbers, land, economic and political dominance",
+      "Karve (1953): regional variation in Indian kinship systems",
+      "Class is open in principle but caste and family capital shape access",
+      "Household differs from family: residence and kitchen versus kin ties"
+    ],
+    "mnemonics": [
+      "Caste checklist: Birth, Endogamy, Occupation, Hierarchy, Purity-pollution (BEHOP)",
+      "Ghurye assimilates, Elwin protects: G-A, E-P for the tribe debate"
+    ],
+    "ncertHighlights": [
+      "Trap: Jati and varna are not synonyms; thousands of jatis exist within the varna model",
+      "Trap: Tribe does not automatically mean isolated or primitive; many tribes are integrated and stratified",
+      "Trap: Urbanisation weakens public caste restrictions but does not end caste in marriage or politics",
+      "Highlight: Beteille found caste, class and power changing at different speeds in Sripuram"
+    ],
+    "faqs": [
+      {
+        "question": "What is a dominant caste?",
+        "answer": "A caste that dominates a locality through numerical strength, land ownership, economic resources and political power, not necessarily highest ritual rank."
+      },
+      {
+        "question": "How do Ghurye and Elwin differ on tribes?",
+        "answer": "Ghurye saw tribes as largely assimilated into Hindu society, while Elwin emphasised safeguarding tribal culture and autonomy from exploitative contact."
+      },
+      {
+        "question": "What did Karve show about kinship?",
+        "answer": "She demonstrated regional kinship systems in India, with different marriage, descent and residence patterns, especially between north and south."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-4-cultural-change",
+    "slug": "cultural-change",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 4,
+    "title": "Cultural Change",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=4&title=Class%2012%20Sociology%20%E2%80%94%20Cultural%20Change",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy104.pdf"
+      }
+    ],
+    "excerpt": "Sanskritisation, Westernisation, secularisation, modernisation and globalisation: how Indian culture changes and resists change.",
+    "readTime": "9 min",
+    "keyTakeaway": "Srinivas Sanskritisation explains lower castes emulating higher castes to claim status, while Westernisation captures changes through English education, law, technology and individualistic values. Secularisation has proceeded unevenly, modernisation does not simply erase tradition, and globalisation produces both homogenisation and local adaptation or glocalisation through media, markets and migration.",
+    "sections": [
+      {
+        "heading": "Sanskritisation: Status Claims from Within Hierarchy",
+        "paragraphs": [
+          "M. N. Srinivas coined Sanskritisation for the process by which a Hindu caste or tribal group adopts customs, rituals, diet and lifestyle of a higher, usually twice-born caste and claims higher status. Vegetarianism, teetotalism, Sanskritic rituals and changed marriage practices are common examples.",
+          "The claim is usually made over a generation and may be accepted or contested by higher castes. Sanskritisation typically improves positional rank within hierarchy rather than abolishing hierarchy itself, and it often accompanies economic or political gains."
+        ],
+        "bullets": [
+          "Coined by Srinivas in his work on religion and society among Coorgs (1952)",
+          "Emulation may target Brahmin, Kshatriya or Vaishya models",
+          "Positional change: rank claim rises, system remains hierarchical",
+          "Not mere imitation: it is linked to power, education and wealth"
+        ],
+        "callout": "Exam trap: Sanskritisation is not Hinduisation of an individual and not necessarily becoming Brahmin. A group emulates a higher caste model to claim status, often over generations."
+      },
+      {
+        "heading": "Westernisation and Secularisation",
+        "paragraphs": [
+          "Westernisation refers to changes introduced through British rule and later Western contact: English education, railways, print, legal equality, individualism and new perceptions of time, dress and food. Srinivas noted it did not automatically Westernise beliefs deeply; outer practices could change while caste and religion persisted.",
+          "Secularisation means decline in religious authority over social institutions, or separation of religious and secular spheres. India complicates textbook definitions because public religion remains vibrant, the state is not strictly separationist, and multiple religions coexist under constitutional secularism."
+        ],
+        "bullets": [
+          "Westernisation: colonial institutions, English, law, science and technology",
+          "Secularisation has intellectual, institutional and consciousness dimensions",
+          "Indian secularisation is uneven across class, region and community",
+          "Religious revival can coexist with rational decline in some domains"
+        ]
+      },
+      {
+        "heading": "Modernisation, Tradition and Globalisation",
+        "paragraphs": [
+          "Yogendra Singh argued modernisation in India often occurs through tradition, with values such as universalism and rationality being adapted by families, castes and religions rather than simply replacing them. Caste associations, religious trusts and joint families can use modern organisation for traditional ends.",
+          "Globalisation links India through trade, media, migration and digital platforms. Cultural effects include global brands and formats, but also localisation: dubbed media, regional fusion food, Indian festivals marketed globally, and hybrid youth cultures. Homogenisation is therefore only one tendency."
+        ],
+        "bullets": [
+          "Modernisation: rationality, universalism, achievement and future orientation",
+          "Tradition is not static; it is reinterpreted and invented for present needs",
+          "Glocalisation: global product adapted to local taste and language",
+          "Media can nationalise culture and also fragment it by language and caste"
+        ]
+      },
+      {
+        "heading": "Comparing Processes of Cultural Change",
+        "paragraphs": [
+          "For objective questions, identify the source of model, direction and outcome. Sanskritisation moves upward within caste hierarchy using an indigenous higher-caste model; Westernisation introduces colonial and western institutional models; globalisation operates through transnational markets and media.",
+          "These processes overlap in real life. A caste association may Sanskritise rituals, run English-medium schools and use social media, showing change as combination rather than stages replacing each other."
+        ],
+        "bullets": [
+          "Ask: model from where, adopted by whom, for what claim",
+          "Resistance and revival are also cultural change",
+          "Consumer culture links status to brands as earlier linked to ritual purity",
+          "Education may weaken superstition in some areas and strengthen identity assertion in others"
+        ],
+        "table": {
+          "caption": "Sanskritisation, Westernisation and globalisation compared",
+          "headers": [
+            "Process",
+            "Model or source",
+            "Typical outcome or limit"
+          ],
+          "rows": [
+            [
+              "Sanskritisation",
+              "Higher twice-born caste customs",
+              "Positional status claim within hierarchy"
+            ],
+            [
+              "Westernisation",
+              "British colonial and western institutions",
+              "Individualism, equality law, new education; uneven depth"
+            ],
+            [
+              "Secularisation",
+              "Reduced religious authority in institutions",
+              "Uneven; public religion can remain strong"
+            ],
+            [
+              "Globalisation",
+              "Transnational media, markets, migration",
+              "Homogenisation and glocal adaptation both occur"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Claim through lifestyle change",
+        "problem": "A caste group gives up meat and liquor, employs Brahmin priests and claims Kshatriya status. Identify process and its limit.",
+        "solutionSteps": [
+          "Adoption of higher-caste ritual and diet is Sanskritisation",
+          "Srinivas stressed the group claims higher position over time",
+          "Acceptance depends on power and recognition by higher castes"
+        ],
+        "finalAnswer": "Sanskritisation; it seeks positional mobility within hierarchy, not its abolition."
+      },
+      {
+        "title": "Case: Global format, local version",
+        "problem": "A global food chain sells region-specific vegetarian menus and local-language advertisements in India. Which concept fits?",
+        "solutionSteps": [
+          "The format and brand are global",
+          "Menu and language are adapted to local preferences",
+          "This mixing is glocalisation"
+        ],
+        "finalAnswer": "Glocalisation, showing globalisation adapts rather than simply homogenises."
+      }
+    ],
+    "rapidRevision": [
+      "Srinivas coined Sanskritisation (1952); emulation of twice-born model",
+      "Sanskritisation changes position, usually not the hierarchy itself",
+      "Westernisation: English, law, railways, print, individualism under colonial rule",
+      "Secularisation: declining religious control over institutions; uneven in India",
+      "Yogendra Singh: modernisation of tradition is possible",
+      "Globalisation: media, markets, migration and digital links",
+      "Glocalisation combines global form with local content",
+      "Processes overlap: caste bodies can be ritual, modern and digital at once"
+    ],
+    "mnemonics": [
+      "S-W-G sources: Sanskrit model, Western model, Global model for the three change processes",
+      "Sanskritisation = Status Surname claim through Sanskritic habits over generations"
+    ],
+    "ncertHighlights": [
+      "Trap: Westernisation can be superficial in dress and food while caste beliefs persist",
+      "Trap: Secularisation in India does not mean disappearance of religion",
+      "Trap: Modernity and tradition are not a simple opposite pair; Singh showed their interpenetration",
+      "Highlight: Sanskritisation needs an economic or political base; ritual copying alone rarely succeeds"
+    ],
+    "faqs": [
+      {
+        "question": "Who coined Sanskritisation and when?",
+        "answer": "M. N. Srinivas developed the concept in work published in 1952 on religion and society among the Coorgs of south India."
+      },
+      {
+        "question": "How is Sanskritisation different from Westernisation?",
+        "answer": "Sanskritisation emulates higher indigenous castes to claim status within hierarchy, whereas Westernisation adopts institutions and values introduced through colonial and western contact."
+      },
+      {
+        "question": "What is glocalisation?",
+        "answer": "The adaptation of global products, media or practices to local languages, tastes and customs, producing hybrid cultural forms."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-5-the-story-of-indian-democracy",
+    "slug": "the-story-of-indian-democracy",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 5,
+    "title": "The Story of Indian Democracy",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=5&title=Class%2012%20Sociology%20%E2%80%94%20The%20Story%20of%20Indian%20Democracy",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy105.pdf"
+      }
+    ],
+    "excerpt": "Universal franchise, party eras, reservations, federalisation and deepening democracy from 1950 through Emergency, Mandal and coalitions.",
+    "readTime": "10 min",
+    "keyTakeaway": "India adopted universal adult franchise in 1950 despite low literacy and poverty, making democracy a social as well as political experiment. Congress dominance, opposition assertion, the Emergency of 1975-77, implementation of Mandal reservations in 1990, coalition politics and panchayati raj gradually federalised power and widened participation of OBCs, Dalits, Adivasis and women, though representation gaps persist.",
+    "sections": [
+      {
+        "heading": "A Bold Constitutional Beginning",
+        "paragraphs": [
+          "The Constitution effective 26 January 1950 gave voting rights to all citizens aged 21 and above, later lowered to 18 by the 61st Amendment in 1988. One person, one vote, one value challenged caste, gender and property hierarchies in a society where many western democracies had expanded suffrage gradually.",
+          "India chose a parliamentary system, federal division of powers, fundamental rights and directive principles. Reservations for Scheduled Castes and Scheduled Tribes in legislatures and public employment recognised that formal equality alone would not undo historical disadvantage."
+        ],
+        "bullets": [
+          "Universal adult franchise at founding: first general election 1951-52",
+          "Article 326 provides adult suffrage; voting age lowered to 18 in 1988",
+          "Seats reserved for SCs and STs in Lok Sabha and state assemblies",
+          "Independent Election Commission conducted elections from the start"
+        ],
+        "callout": "Exam trap: India did not wait for literacy or development before franchise. Universal suffrage was adopted at the founding, unlike gradual expansion in many older democracies."
+      },
+      {
+        "heading": "Party System: Dominance, Crisis and Competition",
+        "paragraphs": [
+          "Rajni Kothari described a Congress system in the first decades: Congress dominated nationally while opposition parties operated partly within and partly outside it, and dissent was accommodated through factions. First-past-the-post elections magnified victories but opposition grew in states from the 1960s.",
+          "The Emergency of June 1975 to March 1977 suspended civil liberties and is a key warning about concentration of power. After its lifting, competitive politics expanded, and from 1989 coalition governments and strong regional parties became normal, federalising national policy."
+        ],
+        "bullets": [
+          "Kothari: Congress system concept for one-party dominance with opposition",
+          "Emergency imposed 1975-77 under Article 352; elections restored in 1977",
+          "Post-1989 coalition era increased regional party bargaining power",
+          "Anti-defection law 1985 aimed to curb party switching by legislators"
+        ]
+      },
+      {
+        "heading": "Deepening Democracy and Social Groups",
+        "paragraphs": [
+          "Yogendra Yadav third democratic upsurge thesis highlights rising participation and assertion by backward classes, Dalits and Adivasis after the Mandal moment. Implementation of OBC reservations in central services in 1990 changed representation and party agendas.",
+          "The 73rd and 74th Amendments of 1992 constitutionally recognised panchayats and municipalities with reservations, including one-third, later one-half in many states, for women. Rights movements, RTI Act 2005, free media debates and public interest litigation expanded accountability beyond voting."
+        ],
+        "bullets": [
+          "Mandal Commission report 1980; OBC reservation implemented in 1990",
+          "73rd Amendment: panchayati raj; 74th: urban local bodies (1992)",
+          "Women reservation in Parliament and assemblies enacted in 2023, to be effective after census and delimitation",
+          "Turnout among marginalised groups has often matched or exceeded elite turnout"
+        ]
+      },
+      {
+        "heading": "Achievements and Continuing Challenges",
+        "paragraphs": [
+          "Democracy has survived war, poverty, linguistic reorganisation and insurgencies, and regular elections and peaceful transfers of power have become routine. It has forced parties to address caste, language, region and welfare, so social identities are mobilised democratically even when they also divide.",
+          "Challenges include money power, criminalisation of politics, low women representation in legislatures, communal mobilisation, media concentration and unequal access to justice. Sociologists therefore judge democracy by participation, representation, accountability and dignity, not elections alone."
+        ],
+        "bullets": [
+          "Representation must be examined by caste, gender, religion and region",
+          "Federalism allows regional cultures to govern while remaining in Union",
+          "Civil society and courts can protect rights but can also be unequal in access",
+          "Democratic deepening is process, not final achievement"
+        ],
+        "table": {
+          "caption": "Phases of democratic politics",
+          "headers": [
+            "Phase",
+            "Feature",
+            "Sociological significance"
+          ],
+          "rows": [
+            [
+              "1950-1960s",
+              "Congress dominance",
+              "Nation-building and opposition within system"
+            ],
+            [
+              "1975-77",
+              "Emergency",
+              "Liberties suspended; democratic caution"
+            ],
+            [
+              "1990 onward",
+              "Mandal and coalitions",
+              "OBC assertion and regional parties"
+            ],
+            [
+              "1992 onward",
+              "73rd and 74th Amendments",
+              "Local democracy and women reservation"
+            ],
+            [
+              "2005 onward",
+              "RTI and rights movements",
+              "Accountability beyond elections"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Concept: Congress system",
+        "problem": "In the 1950s opposition existed but Congress dominated and absorbed dissent. Which scholar and concept explain this?",
+        "solutionSteps": [
+          "Rajni Kothari analysed the early party system",
+          "He called it the Congress system",
+          "Opposition grew partly inside Congress factions and partly outside"
+        ],
+        "finalAnswer": "Kothari Congress system: dominance with accommodated opposition."
+      },
+      {
+        "title": "Case: Mandal as democratic deepening",
+        "problem": "Why did OBC reservation in 1990 alter politics beyond jobs?",
+        "solutionSteps": [
+          "It recognised intermediate castes as politically significant backward groups",
+          "Parties had to court OBC voters and leaders",
+          "Representation and agendas of state shifted toward social justice"
+        ],
+        "finalAnswer": "Mandal expanded who could claim power and reshaped party competition."
+      }
+    ],
+    "rapidRevision": [
+      "Constitution in force 26 January 1950; first general election 1951-52",
+      "Universal franchise initially at 21; lowered to 18 by 61st Amendment (1988)",
+      "Kothari: Congress system of dominance plus opposition",
+      "Emergency: June 1975-March 1977",
+      "Mandal OBC reservation implemented in central services in 1990",
+      "73rd and 74th Amendments 1992: panchayats and municipalities",
+      "Coalition era from 1989 federalised politics",
+      "RTI Act 2005 widened citizen accountability"
+    ],
+    "mnemonics": [
+      "Democracy timeline: 1950 franchise, 1975 Emergency, 1990 Mandal, 1992 local bodies",
+      "Kothari = Congress system; Yadav = third upsurge of backward and marginalised participation"
+    ],
+    "ncertHighlights": [
+      "Trap: Voting age was 21 at founding, 18 only after 1988 amendment",
+      "Trap: Women reservation in Parliament enacted in 2023 is linked to census and delimitation for implementation",
+      "Trap: Coalition politics did not begin in 2014; it is normal from 1989 onward",
+      "Highlight: Democracy deepened socially through caste and regional assertion, not only through parties"
+    ],
+    "faqs": [
+      {
+        "question": "What was distinctive about Indian franchise in 1950?",
+        "answer": "All adults received voting rights at the founding despite low literacy and poverty, with each vote formally equal, challenging entrenched social hierarchies."
+      },
+      {
+        "question": "What is the Congress system?",
+        "answer": "Rajni Kothari term for the early decades when Congress dominated national politics while opposition parties and dissent were partly accommodated within the system."
+      },
+      {
+        "question": "Why was the Emergency important sociologically?",
+        "answer": "It showed that democratic institutions could be suspended and citizens rights curtailed, shaping later concern for civil liberties and limits on executive power."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-6-changing-economic-organisation",
+    "slug": "changing-economic-organisation",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 6,
+    "title": "Changing Economic Organisation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=6&title=Class%2012%20Sociology%20%E2%80%94%20Changing%20Economic%20Organisation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy106.pdf"
+      }
+    ],
+    "excerpt": "From colonial land revenue and artisan decline to planning, Green Revolution, liberalisation, informal work and the new middle class.",
+    "readTime": "10 min",
+    "keyTakeaway": "Colonial rule commercialised agriculture, imposed heavy land revenue and weakened many traditional crafts while creating plantations, mines and rail-linked markets. Independent India pursued land reforms, planning and a mixed economy, then Green Revolution technology and finally liberalisation from 1991. Services and informal, contract and platform work now dominate livelihoods, while agriculture still employs roughly two-fifths of workers but produces a much smaller share of output.",
+    "sections": [
+      {
+        "heading": "Colonial Transformation of the Economy",
+        "paragraphs": [
+          "British land revenue systems differed by region: zamindari collected through intermediaries, ryotwari directly from cultivators in much of the south, and mahalwari through village bodies in parts of the north and west. High and inflexible demands, commercial crops and debt integrated peasants into markets on adverse terms.",
+          "Traditional textile and artisan production faced competition from machine-made imports, while railways, plantations, mines and ports created a colonial economy oriented to raw material exports. Historians debate full deindustrialisation, but many craft regions suffered severe decline and livelihood insecurity."
+        ],
+        "bullets": [
+          "Zamindari: Permanent Settlement in Bengal from 1793 is the classic case",
+          "Ryotwari associated with Madras and Bombay presidencies",
+          "Indigo, cotton, tea and opium illustrate commercialisation and coercion",
+          "Railways integrated markets and also facilitated grain movement during famines"
+        ],
+        "callout": "Exam trap: Commercialisation of agriculture does not mean prosperity for cultivators. Cash crops could rise while food security, tenancy security and artisan livelihoods fell."
+      },
+      {
+        "heading": "Planning, Land Reform and Green Revolution",
+        "paragraphs": [
+          "After 1947 India adopted a mixed economy with Five-Year Plans, public sector heavy industry, import substitution and self-reliance. Land reforms abolished intermediaries, sought tenancy security and imposed ceilings, with outcomes varying greatly by state, notably stronger implementation in Kerala and West Bengal.",
+          "The Green Revolution from the mid-1960s introduced high-yielding varieties, fertilisers, irrigation and pesticides, first in Punjab, Haryana and western Uttar Pradesh. Foodgrain output rose and India reduced dependence on food imports, but regional gaps, groundwater stress, soil damage and debt risks increased."
+        ],
+        "bullets": [
+          "Planning Commission created in 1950; five-year plans began 1951",
+          "Land ceiling laws limited maximum holding but evasion was common",
+          "HYV technology was developed and adapted at institutions including IARI",
+          "MSP and procurement supported wheat and rice in surplus regions"
+        ]
+      },
+      {
+        "heading": "Liberalisation, Informal Work and New Middle Class",
+        "paragraphs": [
+          "The 1991 reforms moved toward liberalisation, privatisation and globalisation: industrial delicensing, trade openness, foreign investment and financial reform. Information technology, business services and exports grew rapidly, creating an aspirational new middle class in metropolitan and smaller cities.",
+          "Most workers remain in informal employment without written contracts, social security or stable wages, including construction, domestic work, street vending, home-based production and platform gig work. Agriculture still employs about 46 percent of workforce in recent labour surveys while its share in gross value added is under one-fifth, indicating low productivity and disguised unemployment."
+        ],
+        "bullets": [
+          "LPG 1991: liberalisation, privatisation, globalisation",
+          "Informal sector is the bulk of employment, not a small residual",
+          "Contract and agency labour expanded in organised industry too",
+          "Platform work offers flexibility but weak security and algorithmic control"
+        ]
+      },
+      {
+        "heading": "Work, Caste and Gender in the New Economy",
+        "paragraphs": [
+          "Markets do not operate in a social vacuum. Education, English proficiency, caste networks, family capital and region shape access to formal jobs, credit and urban housing, while women face care burdens, safety constraints and occupational segregation despite rising education.",
+          "Sociologists therefore link economic organisation to consumption and status: consumer durables, branded goods and credit can express middle-class identity, but debt and precarious work show that consumption is not the same as security."
+        ],
+        "bullets": [
+          "New middle class is diverse: professionals, traders, salaried and self-employed",
+          "Women labour force participation has risen in recent PLFS data but much work remains informal or unpaid family work",
+          "Migration connects villages to urban construction and service jobs",
+          "Social security remains a central policy gap for informal workers"
+        ],
+        "table": {
+          "caption": "Periods of economic organisation",
+          "headers": [
+            "Period",
+            "Key change",
+            "Social consequence"
+          ],
+          "rows": [
+            [
+              "Colonial",
+              "Land revenue, cash crops, imports",
+              "Artisan decline, peasant debt"
+            ],
+            [
+              "1951-1991",
+              "Planning and mixed economy",
+              "Public sector, land reforms uneven"
+            ],
+            [
+              "Mid-1960s onward",
+              "Green Revolution",
+              "Higher food output, regional and ecological costs"
+            ],
+            [
+              "1991 onward",
+              "Liberalisation and global services",
+              "IT growth, informal and gig work expansion"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Commercial crop and food insecurity",
+        "problem": "A tenant shifts from foodgrains to indigo for a trader yet borrows heavily each season. What processes are visible?",
+        "solutionSteps": [
+          "Market demand and advances commercialised production",
+          "Colonially styled contracts transferred risk to cultivators",
+          "Debt and dependence could reduce food security"
+        ],
+        "finalAnswer": "Adverse commercialisation: cash crop integration with debt and insecurity."
+      },
+      {
+        "title": "Data case: Agriculture jobs versus output",
+        "problem": "Agriculture employs around 46 percent of workers but under one-fifth of GVA. What does this indicate?",
+        "solutionSteps": [
+          "Output per worker in agriculture is low",
+          "Many workers share scarce land and seasonal work",
+          "Structural change toward industry and services remains incomplete"
+        ],
+        "finalAnswer": "Underemployment and low productivity in agriculture, with workers waiting for non-farm jobs."
+      }
+    ],
+    "rapidRevision": [
+      "Zamindari, ryotwari and mahalwari were colonial revenue systems",
+      "Commercialisation often increased peasant debt and artisan decline",
+      "Planning from 1951; mixed economy and public sector industry",
+      "Green Revolution mid-1960s: HYV, irrigation, fertiliser; Punjab-Haryana-west UP lead",
+      "1991 LPG reforms opened trade, investment and services",
+      "Informal work covers most employment: no contract or social security",
+      "Agriculture about 46 percent of employment, under one-fifth of GVA (recent surveys)",
+      "Platform gig work: flexible income, algorithmic control, weak protection"
+    ],
+    "mnemonics": [
+      "Revenue trio: Zamindari-Zamindar middleman, Ryotwari-Ryot pays state, Mahalwari-Mahal village group",
+      "Reform timeline: Planning 1951, Green Revolution 1960s, LPG 1991"
+    ],
+    "ncertHighlights": [
+      "Trap: Ryotwari still left cultivators vulnerable to revenue demand and debt; direct does not mean secure",
+      "Trap: Green Revolution raised food output but must be judged with ecological and regional costs",
+      "Trap: Liberalisation did not formalise most work; informal employment persisted and changed form",
+      "Highlight: New middle class consumption is not proof of secure employment"
+    ],
+    "faqs": [
+      {
+        "question": "What was deindustrialisation under colonial rule?",
+        "answer": "The decline of many traditional Indian crafts such as handloom textiles due to machine imports, loss of patronage and colonial trade policies, though its extent is debated by historians."
+      },
+      {
+        "question": "What is informal work?",
+        "answer": "Work without written contract, regular wages, paid leave or social security benefits, common in agriculture, construction, domestic work, vending and platform gig work."
+      },
+      {
+        "question": "Why is agriculture share of workers important?",
+        "answer": "It is much larger than agriculture share of output, indicating low productivity per worker and many people depending on farming despite limited income."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-7-challenges-of-unity-in-diversity",
+    "slug": "challenges-of-unity-in-diversity",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 7,
+    "title": "Challenges of Unity in Diversity",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (lesy1)",
+        "readerHref": "/reader?book=lesy1&ch=7&title=Class%2012%20Sociology%20%E2%80%94%20Challenges%20of%20Unity%20in%20Diversity",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy107.pdf"
+      }
+    ],
+    "excerpt": "Nation-building, linguistic states, secularism, communalism, casteism and regionalism: holding diversity together without enforcing uniformity.",
+    "readTime": "9 min",
+    "keyTakeaway": "Indian unity rests on a federal Constitution, common citizenship and secular equal respect, not on one language, religion or culture. Linguistic states, reservations and democratic politics have accommodated diversity, while communalism, caste discrimination, regional chauvinism, gender inequality and economic deprivation threaten integration when identities are mobilised for exclusion.",
+    "sections": [
+      {
+        "heading": "Nation-Building in a Deeply Diverse Society",
+        "paragraphs": [
+          "At independence India contained hundreds of princely states, many languages, all major religions and deep caste and tribal diversity. Integration of princely states, a common Constitution and national institutions created a shared political framework while federalism allowed states to govern subjects closer to people.",
+          "The States Reorganisation Commission led to linguistic states from 1956. Far from breaking unity, recognising language within the Union reduced separatist pressures in many cases, though demands for new states on language, ethnicity, development or convenience continue."
+        ],
+        "bullets": [
+          "Sardar Patel is associated with integration of princely states",
+          "States Reorganisation Act 1956 created linguistic states",
+          "Federalism balances unity with state autonomy",
+          "Common citizenship links rights across region, religion and caste"
+        ],
+        "callout": "Exam trap: Unity in diversity does not mean uniformity. Indian secularism and federalism permit religious and linguistic difference under a common Constitution."
+      },
+      {
+        "heading": "Communalism, Casteism and Regionalism",
+        "paragraphs": [
+          "Communalism is the belief that religious communities have separate political interests and that one community can gain only at another expense, often mobilised through rumours, processions, hate speech and electoral polarisation. It differs from ordinary religious identity or private devotion.",
+          "Casteism treats caste loyalty as supreme over wider citizenship and can produce discrimination and violence. Regionalism can mean legitimate pride and demand for development, or chauvinism against migrants and other language groups in jobs, water and boundaries."
+        ],
+        "bullets": [
+          "Communalism: politicised religious antagonism, not religion itself",
+          "Casteism: caste loyalty overriding civic equality",
+          "Regionalism ranges from cultural pride to sons-of-soil exclusion",
+          "Violence often concentrates in specific cities and local political economies"
+        ]
+      },
+      {
+        "heading": "Inequality as a Challenge to Integration",
+        "paragraphs": [
+          "Poverty, caste humiliation, gender violence, tribal displacement and regional underdevelopment make formal citizenship unequal in lived experience. When people feel the state protects only dominant groups, trust in common institutions weakens.",
+          "Constitutional remedies include reservations, fundamental rights, minority educational and cultural rights under Articles 29 and 30, positive discrimination and anti-discrimination laws. Their success depends on implementation, representation and social attitudes."
+        ],
+        "bullets": [
+          "Articles 29-30 protect minorities language, script, culture and institutions",
+          "Article 15 prohibits discrimination; Article 16 addresses public employment",
+          "Developmental disparity between regions fuels migration and resentment",
+          "Inclusion is necessary for durable national integration"
+        ]
+      },
+      {
+        "heading": "Secularism and the Federal Balance",
+        "paragraphs": [
+          "Indian secularism is often described as equal respect for all religions and principled distance by the state, rather than a strict wall of separation. The state may reform harmful social practices while protecting freedom of conscience.",
+          "Integration therefore requires both common institutions and recognised difference. Courts, Election Commission, education, media ethics, inter-community contact and non-discriminatory policing are everyday mechanisms through which unity is made or damaged."
+        ],
+        "bullets": [
+          "Principled distance: state can engage or disengage depending on equality",
+          "Intergroup contact under equal-status conditions can reduce prejudice",
+          "Textbooks and media shape national identity and stereotypes",
+          "Democratic negotiation is preferable to suppression of regional demands"
+        ],
+        "table": {
+          "caption": "Challenges to integration and institutional responses",
+          "headers": [
+            "Challenge",
+            "Manifestation",
+            "Response in principle"
+          ],
+          "rows": [
+            [
+              "Communalism",
+              "Polarisation and riots",
+              "Secular Constitution, impartial policing, hate-speech law"
+            ],
+            [
+              "Caste discrimination",
+              "Exclusion and atrocities",
+              "Article 17, reservations, atrocities Act"
+            ],
+            [
+              "Regional chauvinism",
+              "Anti-migrant campaigns",
+              "Federalism, common citizenship, development balance"
+            ],
+            [
+              "Gender inequality",
+              "Violence and low representation",
+              "Rights, laws, education and political reservation"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Concept: Communalism versus religious identity",
+        "problem": "A person celebrates a festival publicly. Another campaign claims one religion must dominate politics. Distinguish them.",
+        "solutionSteps": [
+          "Festival celebration is religious identity and practice",
+          "Claiming political dominance of one community over others is communalism",
+          "The second turns religion into exclusionary political mobilisation"
+        ],
+        "finalAnswer": "Religious identity is not communalism; communalism is antagonistic political use of religion."
+      },
+      {
+        "title": "Case: Linguistic state demand",
+        "problem": "Why did creating linguistic states strengthen rather than weaken India after 1956?",
+        "solutionSteps": [
+          "It recognised language identities within the Union",
+          "People could participate in politics and education in their language",
+          "Federal accommodation reduced fear of cultural domination"
+        ],
+        "finalAnswer": "Accommodating diversity through federalism can strengthen national integration."
+      }
+    ],
+    "rapidRevision": [
+      "Unity rests on Constitution, federalism and common citizenship, not uniformity",
+      "Linguistic states from 1956 after States Reorganisation Commission",
+      "Communalism: religion politicised for dominance and antagonism",
+      "Casteism and regional chauvinism override citizenship equality",
+      "Articles 29-30 protect minority culture and institutions",
+      "Indian secularism: equal respect and principled distance",
+      "Inequality undermines trust in common institutions",
+      "Integration needs representation, justice and impartial administration"
+    ],
+    "mnemonics": [
+      "U-D formula: Unity through Diversity, not Uniformity; federal states with common citizenship",
+      "Three -isms to oppose: Communalism, Casteism, chauvinist Regionalism when they exclude others"
+    ],
+    "ncertHighlights": [
+      "Trap: Regional pride is not automatically anti-national; chauvinism against migrants is the problem",
+      "Trap: Secular India does not require citizens to abandon religion",
+      "Trap: Linguistic reorganisation is dated 1956, not at independence in 1947",
+      "Highlight: Integration of princely states and common citizenship preceded linguistic reorganisation"
+    ],
+    "faqs": [
+      {
+        "question": "What is communalism?",
+        "answer": "An ideology and mobilisation claiming religious communities have opposed political interests and that one community must dominate or defend itself against others."
+      },
+      {
+        "question": "How does Indian secularism differ from strict separation?",
+        "answer": "The Indian state maintains principled distance, engaging with religions to protect equality and freedom rather than imposing a rigid wall of separation."
+      },
+      {
+        "question": "Why are linguistic states important?",
+        "answer": "Created mainly from 1956, they accommodated language identities within a federal Union, combining cultural recognition with political unity."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-8-social-change-and-social-order-in-rural-and-agrarian-society",
+    "slug": "social-change-and-social-order-in-rural-and-agrarian-society",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 8,
+    "title": "Social Change and Social Order in Rural and Agrarian Society",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lesy2)",
+        "readerHref": "/reader?book=lesy2&ch=1&title=Class%2012%20Sociology%20%E2%80%94%20Social%20Change%20and%20Social%20Order%20in%20Rural%20and%20Agrarian%20Society",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy201.pdf"
+      }
+    ],
+    "excerpt": "Land systems, land reforms, Green Revolution, panchayats, agrarian distress and migration reshaping rural India.",
+    "readTime": "10 min",
+    "keyTakeaway": "Rural order was historically organised around land control, caste, kinship and jajmani-type service relations. Zamindari abolition, tenancy and ceiling laws, Green Revolution technology, panchayati raj and non-farm work weakened some old ties but created new inequalities based on irrigation, credit, region and market access, alongside farmer distress and large-scale migration.",
+    "sections": [
+      {
+        "heading": "Land, Caste and Village Order",
+        "paragraphs": [
+          "Traditional rural society was stratified by control over land. Zamindars, inamdars and dominant castes controlled resources, while tenants, sharecroppers, agricultural labourers and artisans depended on them for work, credit and protection. Jajmani relations exchanged caste services for grain and status obligations.",
+          "Colonial revenue pushed many regions toward commercial crops, landlordism and indebtedness. After independence the state sought to abolish intermediaries so that tillers could gain security and the state could collect revenue directly, but implementation depended on state politics and records."
+        ],
+        "bullets": [
+          "Dominant landowning castes shaped village power",
+          "Tenants and sharecroppers often lacked written security",
+          "Jajmani system linked service castes to patron families",
+          "Land records and titles remain central to rural conflict"
+        ],
+        "callout": "Exam trap: Abolition of zamindari removed intermediaries between state and cultivator, but did not by itself redistribute all land or end caste-based land inequality."
+      },
+      {
+        "heading": "Land Reforms and Their Uneven Record",
+        "paragraphs": [
+          "Land reforms generally included abolition of intermediaries, tenancy reform, ceilings on holdings and consolidation of fragmented plots. West Bengal Operation Barga recorded sharecroppers and Kerala reforms gave stronger rights to tenants and hutment dwellers, often cited as relatively effective cases.",
+          "Elsewhere ceiling laws were evaded through benami transfers, exemptions and poor records; tenants were evicted before laws took effect. Land reform therefore changed legal categories more successfully than it equalised ownership, and agricultural labour remained heavily Dalit and Adivasi in many regions."
+        ],
+        "bullets": [
+          "Three aims: abolish intermediaries, fix tenancy, impose ceilings",
+          "Operation Barga in West Bengal from 1978 recorded sharecroppers",
+          "Benami transfer means holding land in another person name to evade ceiling",
+          "Consolidation reduces fragmentation but can hurt common grazing access"
+        ]
+      },
+      {
+        "heading": "Green Revolution and Agrarian Change",
+        "paragraphs": [
+          "From the mid-1960s, HYV seeds, chemical fertilisers, pesticides, tube-wells and credit raised yields of wheat and rice, especially in Punjab, Haryana and western Uttar Pradesh. India achieved foodgrain self-sufficiency and buffer stocks, reducing famine vulnerability.",
+          "The same package favoured irrigated landowners who could buy inputs and sell surplus at support prices. It widened regional and class gaps, displaced tenants in some areas, intensified groundwater depletion and soil salinity, and tied farming more to markets, loans and purchased inputs."
+        ],
+        "bullets": [
+          "HYV programme launched in 1966-67 in intensive districts",
+          "Punjab became a leading wheat-rice surplus state",
+          "Mechanisation reduced demand for some labour tasks and increased others",
+          "Input dependence can turn crop failure into debt crisis"
+        ]
+      },
+      {
+        "heading": "Panchayats, Work Diversification and Distress",
+        "paragraphs": [
+          "The 73rd Amendment gave panchayats constitutional status, elections and reservations for SCs, STs and women. Rural decision-making widened, though sarpanch dominance, caste councils and bureaucratic control still matter. MGNREGA, enacted 2005, guarantees up to 100 days of wage employment per rural household per year on demand.",
+          "Many rural households now combine farming with construction, factories, transport, shops, migration and remittances. Indebtedness, fragmented holdings, price volatility and climate stress contribute to agrarian distress and farmer movements, while non-farm work is a survival and mobility strategy."
+        ],
+        "bullets": [
+          "73rd Amendment 1992; at least one-third seats and offices for women, higher in many states",
+          "MGNREGA 2005: right to work, demand-driven, wage employment",
+          "Circular migration supplies urban construction and services",
+          "Diversification does not mean farming has disappeared"
+        ],
+        "table": {
+          "caption": "Key rural changes and consequences",
+          "headers": [
+            "Change",
+            "Benefit",
+            "Limit or cost"
+          ],
+          "rows": [
+            [
+              "Zamindari abolition",
+              "Removed intermediaries",
+              "Ceiling redistribution limited"
+            ],
+            [
+              "Operation Barga",
+              "Recorded sharecroppers",
+              "State-specific model"
+            ],
+            [
+              "Green Revolution",
+              "Food output rose",
+              "Regional, ecological and debt costs"
+            ],
+            [
+              "73rd Amendment",
+              "Elected panchayats, women reservation",
+              "Local power often contested"
+            ],
+            [
+              "MGNREGA 2005",
+              "Wage floor and work right",
+              "Implementation and payment delays occur"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Why ceiling laws underperformed",
+        "problem": "A landlord transfers surplus land to relatives and fictitious names before ceiling deadline. Identify the issue.",
+        "solutionSteps": [
+          "Ceiling law set a maximum size of holding",
+          "Benami transfers disguised ownership to evade it",
+          "Weak records and enforcement limited redistribution"
+        ],
+        "finalAnswer": "Evasion through benami holdings meant ceilings often failed to redistribute much land."
+      },
+      {
+        "title": "Case: Green Revolution gains and costs",
+        "problem": "A Punjab farmer achieves high wheat-rice yields but groundwater falls and debt rises after input costs and price drops. Interpret sociologically.",
+        "solutionSteps": [
+          "HYV and irrigation raised productivity",
+          "Purchased inputs and market prices increase risk",
+          "Regional specialisation can strain water and soils"
+        ],
+        "finalAnswer": "The Green Revolution increased output while creating ecological and market vulnerabilities."
+      }
+    ],
+    "rapidRevision": [
+      "Colonial systems: zamindari, ryotwari, mahalwari; tenant insecurity common",
+      "Land reforms: abolish intermediaries, tenancy security, ceilings, consolidation",
+      "Operation Barga (West Bengal, 1978) recorded sharecroppers",
+      "Benami transfers evaded ceiling laws in many states",
+      "Green Revolution HYV from 1966-67; Punjab-Haryana-west UP benefited most",
+      "73rd Amendment 1992: panchayats, SC/ST and women reservations",
+      "MGNREGA Act 2005: up to 100 days wage work per rural household yearly",
+      "Rural households diversify into non-farm work and migration"
+    ],
+    "mnemonics": [
+      "Land reform trio: Intermediate abolished, Tenancy secured, Ceiling imposed (ITC)",
+      "Green Revolution package: HYV-Seed, Fertiliser, Water, Credit (SFWC cost risk)"
+    ],
+    "ncertHighlights": [
+      "Trap: Land reform success varied by state; Kerala and West Bengal are often cited as stronger cases",
+      "Trap: Green Revolution first concentrated in irrigated north-west, not evenly across India",
+      "Trap: Panchayat reservation for women does not eliminate proxy rule in all cases",
+      "Highlight: Agricultural labourers are disproportionately from SC and ST communities in many regions"
+    ],
+    "faqs": [
+      {
+        "question": "What were the main aims of land reforms?",
+        "answer": "To abolish intermediaries, secure tenants, impose ceilings on large holdings and consolidate fragmented plots, thereby making the agrarian order more equitable."
+      },
+      {
+        "question": "What is Operation Barga?",
+        "answer": "A West Bengal programme from 1978 that recorded sharecroppers (bargadars) to protect them from arbitrary eviction and secure their rights."
+      },
+      {
+        "question": "What is MGNREGA?",
+        "answer": "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005 guarantees up to 100 days of wage employment per year to rural households that demand such work."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-9-social-change-and-social-order-in-urban-society",
+    "slug": "social-change-and-social-order-in-urban-society",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 9,
+    "title": "Social Change and Social Order in Urban Society",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lesy2)",
+        "readerHref": "/reader?book=lesy2&ch=2&title=Class%2012%20Sociology%20%E2%80%94%20Social%20Change%20and%20Social%20Order%20in%20Urban%20Society",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy202.pdf"
+      }
+    ],
+    "excerpt": "Census towns, megacities, slums and informal work, gated enclaves, municipal governance and global cities in India.",
+    "readTime": "10 min",
+    "keyTakeaway": "Urban India was about 31.1 percent of population in Census 2011, yet cities drive disproportionate output, services and aspirations. Colonial port cities, industrialisation and post-1991 services produced megacities with sharp contrasts: gated prosperity, precarious informal work, slum settlements, commuting pressures and communal or caste segregation, governed through municipalities created by the 74th Amendment but constrained by state control and finance.",
+    "sections": [
+      {
+        "heading": "What Counts as Urban and Why Cities Grow",
+        "paragraphs": [
+          "The Census defines a town through statutory towns notified by governments and census towns satisfying population at least 5,000, density at least 400 persons per sq km, and at least 75 percent of male main workers in non-agricultural activities. Many census towns lack urban local bodies, creating a governance gap.",
+          "Colonial port cities such as Bombay, Calcutta and Madras grew as administrative and trade centres. After independence, industry, government jobs, universities, transport hubs and later IT and business services concentrated in metropolitan regions, attracting rural migrants seeking wages, education and services."
+        ],
+        "bullets": [
+          "Census town criteria: 5,000 population, 400 density, 75 percent male main workers non-farm",
+          "Urban 31.1 percent in 2011, but growth also occurs through reclassification",
+          "Presidency towns were early colonial urban centres",
+          "Everyday urbanisation includes settlements functionally urban but legally rural"
+        ],
+        "callout": "Exam trap: A large settlement is not automatically a statutory town. Census towns meet demographic criteria but may lack a municipality, affecting services and representation."
+      },
+      {
+        "heading": "Megacities, Slums and Informal Economy",
+        "paragraphs": [
+          "Metropolises concentrate headquarters, finance, media, universities and specialised services, while also generating high rents, long commutes and pressure on water, transport and sanitation. Delhi, Mumbai, Kolkata and Chennai are among India's largest urban agglomerations, with Bengaluru and Hyderabad expanded through technology services.",
+          "Slums and informal settlements house workers whom planned housing markets exclude. Residents often provide essential labour in construction, domestic work, transport, waste recycling and street commerce, yet face insecure tenure, eviction risk and poor services despite contributing to city economies."
+        ],
+        "bullets": [
+          "Informal work is central to urban production, not outside it",
+          "Slum is a housing and tenure condition, not a cultural trait of residents",
+          "Circular migrants may live in shared rooms near work sites",
+          "Basic services access often varies by neighbourhood income and caste"
+        ]
+      },
+      {
+        "heading": "Segregation, Gated Communities and Globalisation",
+        "paragraphs": [
+          "Cities are segregated by income, caste, religion and occupation, sometimes through housing markets, landlord preferences and violence. Gated communities and malls express global consumption and security concerns, while contract labour, call centres and gig platforms insert workers into global production locally.",
+          "Global city functions link Indian metros to finance, software, outsourcing and media networks. This can raise incomes and aspirations, but also widens gaps between globally connected professionals and informal workers, and between metros and smaller towns."
+        ],
+        "bullets": [
+          "Segregation can be economic, caste-based and communal",
+          "Gated living privatises security and amenities",
+          "BPO and IT made language and night-shift work socially significant",
+          "Urban poor are integrated into global supply chains precariously"
+        ]
+      },
+      {
+        "heading": "Governing the City",
+        "paragraphs": [
+          "The 74th Amendment, 1992 gave constitutional status to municipalities with elections and reservations. Yet state governments control many functions, municipal finance is weak, and parastatal agencies often run water, transport and development, fragmenting accountability.",
+          "Urban policy debates include slum regularisation and housing, public transport, sanitation, air quality, climate resilience and smart city projects. Sociologists ask who benefits, who is displaced, and whether technology improves services or mainly surveillance and branding."
+        ],
+        "bullets": [
+          "74th Amendment: municipalities and nagar panchayats",
+          "Own-source municipal revenue is limited, increasing state dependence",
+          "Ward committees are meant to deepen participation but function unevenly",
+          "Transport access shapes women safety and job reach"
+        ],
+        "table": {
+          "caption": "Urban indicators and issues",
+          "headers": [
+            "Item",
+            "Fact or criterion",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Urban share 2011",
+              "31.1 percent",
+              "Rural majority but urban economic weight high"
+            ],
+            [
+              "Census town population",
+              "At least 5,000",
+              "Demographic definition separate from municipality"
+            ],
+            [
+              "Density criterion",
+              "At least 400 per sq km",
+              "Shows concentration of settlement"
+            ],
+            [
+              "Male non-farm workers",
+              "At least 75 percent of main workers",
+              "Distinguishes town from village economy"
+            ],
+            [
+              "74th Amendment",
+              "1992 municipal bodies",
+              "Elected urban local governance"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Census town without municipality",
+        "problem": "A settlement has 12,000 people, high density and mostly non-farm male workers but no municipality. How is it classified?",
+        "solutionSteps": [
+          "It meets census town demographic and occupational criteria",
+          "It is counted urban for census purposes",
+          "But it may lack statutory urban local government"
+        ],
+        "finalAnswer": "A census town: urban demographically, rural or transitional in governance."
+      },
+      {
+        "title": "Case: Informal worker in a global city",
+        "problem": "A domestic worker in a high-rise serves IT professionals but has no contract or paid leave. What does this show?",
+        "solutionSteps": [
+          "Global services depend on informal care and domestic labour",
+          "Linked prosperity does not ensure equal security",
+          "Gender and class structure urban work"
+        ],
+        "finalAnswer": "The global city integrates informal workers precariously into its economy."
+      }
+    ],
+    "rapidRevision": [
+      "Census 2011 urban share 31.1 percent; rural 68.8 percent",
+      "Census town: 5,000 people, 400 density, 75 percent male main workers non-farm",
+      "Colonial presidency towns: Bombay, Calcutta, Madras",
+      "Megacities concentrate services but also rents, congestion and pollution",
+      "Slums house essential informal workers with insecure tenure",
+      "Gated communities express privatised security and consumption",
+      "74th Amendment 1992: municipalities, elections and reservations",
+      "Segregation by income, caste and religion shapes access to city"
+    ],
+    "mnemonics": [
+      "Town test 5-4-75: 5,000 people, 400 density, 75 percent male non-farm main workers",
+      "City contrasts: Gated globals above, informal workers below, same supply chain"
+    ],
+    "ncertHighlights": [
+      "Trap: Urban percentage in 2011 was 31.1, not a majority; urban economic importance exceeds population share",
+      "Trap: Census town is not same as statutory town with municipality",
+      "Trap: Slum residents are not necessarily recent migrants; many are long-term urban workers",
+      "Highlight: 74th Amendment empowered municipalities legally but finance and functions remain limited"
+    ],
+    "faqs": [
+      {
+        "question": "What is a census town?",
+        "answer": "A settlement counted as a town by the Census because it has at least 5,000 population, density of at least 400 per sq km and at least 75 percent of male main workers in non-agricultural activities."
+      },
+      {
+        "question": "What did the 74th Amendment do?",
+        "answer": "It gave constitutional status to urban local bodies such as municipalities, with elections and reservations, as the 73rd Amendment did for panchayats."
+      },
+      {
+        "question": "Why are informal workers important to cities?",
+        "answer": "They provide construction, domestic work, transport, vending, waste collection and care services on which formal urban life depends, often without security."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-10-social-movements",
+    "slug": "social-movements",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 10,
+    "title": "Social Movements",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lesy2)",
+        "readerHref": "/reader?book=lesy2&ch=3&title=Class%2012%20Sociology%20%E2%80%94%20Social%20Movements",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy203.pdf"
+      }
+    ],
+    "excerpt": "Peasant, Dalit, women, tribal and environmental movements: how collective action claims rights, dignity and ecological justice.",
+    "readTime": "10 min",
+    "keyTakeaway": "A social movement is sustained collective action seeking social or political change, distinct from a one-off crowd or riot. Indian movements include peasant and tribal resistance to land and forest control, Dalit struggles against caste under Ambedkar and later organisations, women movements from anti-price rise and Chipko to SEWA, and environmental movements such as Chipko and Narmada Bachao Andolan, shifting over time from material grievances to rights, identity and quality of life.",
+    "sections": [
+      {
+        "heading": "Meaning and Types of Social Movements",
+        "paragraphs": [
+          "Social movements involve collective mobilisation, shared grievances, organisation and claims on authorities or society over a period of time. They may be reformist seeking change within a system, revolutionary seeking transformation of structure, or restorative seeking return to an imagined past, though real movements mix motives.",
+          "Analysts distinguish old movements centred on class and material distribution from new social movements emphasising identity, environment, gender, peace and quality of life. In India both overlap: a tribal movement may demand land, cultural recognition and forest rights simultaneously."
+        ],
+        "bullets": [
+          "Sustained organisation distinguishes a movement from a spontaneous crowd",
+          "Reformist: change within system; revolutionary: transform system",
+          "New movements stress identity, rights and ecology along with material needs",
+          "Movements can win laws, shift awareness and also be co-opted or fragmented"
+        ],
+        "callout": "Exam trap: A riot is usually short, local and violent; a social movement has duration, leadership, programmes and aims to change social arrangements."
+      },
+      {
+        "heading": "Peasant, Tribal and Dalit Movements",
+        "paragraphs": [
+          "Peasant movements resisted high revenue, eviction, debt and landlordism, from revolts against colonial policies to later farmer organisations demanding prices, inputs and loan relief. Tribal movements defended land, forests and autonomy against outsiders, officials and commercial exploitation, with examples such as Birsa Munda rebellion in colonial period and later forest-rights struggles.",
+          "Dalit movements under B. R. Ambedkar challenged untouchability through temple-entry and water satyagrahas, education, political organisation and conversion to Buddhism in 1956 with followers. Mahad Satyagraha in 1927 asserted the right to use Chavadar tank water, linking dignity to public resources."
+        ],
+        "bullets": [
+          "Birsa Munda led a tribal revolt in Chotanagpur in 1899-1900",
+          "Mahad Satyagraha 1927: Ambedkar and Dalits assert right to public tank water",
+          "Dalit Panthers formed in Maharashtra in 1972 inspired by Black Panther ideas",
+          "Farmer movements combine caste, region and crop-based interests"
+        ]
+      },
+      {
+        "heading": "Women and Environmental Movements",
+        "paragraphs": [
+          "Women movements in the 1970s addressed price rise, dowry violence, rape laws, sex selection and representation. Shahada movement in Maharashtra mobilised tribal women against exploitation and alcohol. Ela Bhatt founded Self-Employed Women Association SEWA in Ahmedabad in 1972 to organise women informal workers.",
+          "Chipko began in Garhwal in 1973 when villagers, notably women, embraced trees to prevent felling; leaders included Chandi Prasad Bhatt and Sundarlal Bahuguna. Narmada Bachao Andolan from the late 1980s opposed large dams on Narmada river over displacement of Adivasis and farmers, linking development with rights and ecology."
+        ],
+        "bullets": [
+          "SEWA founded 1972 by Ela Bhatt for self-employed women workers",
+          "Chipko: 1973, Garhwal Himalaya, protect forests by hugging trees",
+          "Narmada Bachao Andolan: anti-dam, displacement and rehabilitation rights",
+          "Women movements connect household violence with public policy"
+        ]
+      },
+      {
+        "heading": "Outcomes, Limits and New Forms",
+        "paragraphs": [
+          "Movements contribute to constitutional rights, laws, reservations, environmental policy and public language of dignity. Forest Rights Act 2006, protection against caste atrocities, women organisations and environmental litigation reflect movement pressure, though implementation is contested.",
+          "Digital campaigns, student, LGBTQ+, disability and climate movements use networks and courts alongside streets. Success depends on organisation, alliances, state response and ability to represent diverse constituents without new hierarchies inside the movement."
+        ],
+        "bullets": [
+          "Movements institutionalise when they form parties, unions or NGOs",
+          "Media visibility can amplify or distort demands",
+          "Internal caste, gender and region divisions must be addressed",
+          "Awareness and rights consciousness may be success even without immediate law"
+        ],
+        "table": {
+          "caption": "Major movements at a glance",
+          "headers": [
+            "Movement",
+            "Period and leader or base",
+            "Central claim"
+          ],
+          "rows": [
+            [
+              "Mahad Satyagraha",
+              "1927, Ambedkar",
+              "Dalit access to public water and dignity"
+            ],
+            [
+              "Chipko",
+              "1973, Garhwal villagers",
+              "Protect Himalayan forests from commercial felling"
+            ],
+            [
+              "SEWA",
+              "1972, Ela Bhatt",
+              "Rights and organisation for women informal workers"
+            ],
+            [
+              "Narmada Bachao Andolan",
+              "Late 1980s onward",
+              "Stop unjust displacement by large dams"
+            ],
+            [
+              "Dalit Panthers",
+              "1972, Maharashtra",
+              "Assertive Dalit political and cultural identity"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Identify movement type",
+        "problem": "Villagers hug trees to stop contractors, form committees and campaign for forest rights over decades. Classify the action.",
+        "solutionSteps": [
+          "Sustained collective action with shared claim is a social movement",
+          "It is environmental and also about livelihood and forest rights",
+          "Chipko in Garhwal is the classic example"
+        ],
+        "finalAnswer": "An environmental social movement, specifically Chipko-type action."
+      },
+      {
+        "title": "Case: SEWA objective",
+        "problem": "Women vendors and home workers unionise for credit, wages and social security. Why is SEWA significant?",
+        "solutionSteps": [
+          "It organised women usually counted as unorganised",
+          "It combined union action with cooperatives and services",
+          "It showed informal women workers as economic citizens"
+        ],
+        "finalAnswer": "SEWA made informal women workers visible as organised rights holders."
+      }
+    ],
+    "rapidRevision": [
+      "Social movement: sustained collective claim for change; not a one-off crowd",
+      "Types: reformist, revolutionary, restorative; old versus new movements",
+      "Mahad Satyagraha 1927: Ambedkar, Dalit right to Chavadar tank water",
+      "Birsa Munda tribal revolt 1899-1900 in Chotanagpur",
+      "SEWA founded 1972 by Ela Bhatt in Ahmedabad",
+      "Chipko 1973 Garhwal: hug trees to protect forests",
+      "Narmada Bachao Andolan: against large dams and displacement",
+      "Dalit Panthers formed in Maharashtra in 1972"
+    ],
+    "mnemonics": [
+      "Movement years: Mahad 1927, SEWA 1972, Chipko 1973, Panthers 1972",
+      "Claim sequence: Grievance, Organisation, Sustained action, Rights outcome"
+    ],
+    "ncertHighlights": [
+      "Trap: Chipko was not only about trees; it linked ecology, women livelihoods and control over resources",
+      "Trap: Ambedkar conversion to Buddhism was in 1956 at Nagpur with followers",
+      "Trap: New social movements do not abandon material issues; land and identity often combine",
+      "Highlight: SEWA is both a trade union and a movement of self-employed women"
+    ],
+    "faqs": [
+      {
+        "question": "What is a social movement?",
+        "answer": "It is sustained collective action by an organised group or network seeking to bring about or resist social or political change."
+      },
+      {
+        "question": "What was Chipko?",
+        "answer": "A forest-protection movement beginning in Garhwal in 1973 in which villagers, especially women, embraced trees to prevent commercial felling."
+      },
+      {
+        "question": "What is SEWA?",
+        "answer": "The Self-Employed Women Association founded by Ela Bhatt in Ahmedabad in 1972 to organise and represent women in informal work."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-sociology",
+    "id": "c12-sociology-11-challenges-of-social-fragmentation",
+    "slug": "challenges-of-social-fragmentation",
+    "classGrade": 12,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 11,
+    "title": "Challenges of Social Fragmentation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lesy2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lesy2)",
+        "readerHref": "/reader?book=lesy2&ch=4&title=Class%2012%20Sociology%20%E2%80%94%20Challenges%20of%20Social%20Fragmentation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy204.pdf"
+      }
+    ],
+    "excerpt": "When diversity hardens into exclusion: inequality, communal polarisation, caste violence, hate politics and institutional safeguards.",
+    "readTime": "9 min",
+    "keyTakeaway": "Social fragmentation occurs when caste, religious, regional, gender and economic divisions harden into unequal citizenship and antagonism. Diversity itself is not fragmentation; exclusion, discrimination, unequal development, polarising politics and impunity for violence fragment society. Constitutional rights, impartial institutions, inclusive development, education and sustained intergroup contact are the principal safeguards in the rationalised closing chapter.",
+    "sections": [
+      {
+        "heading": "What Fragmentation Means",
+        "paragraphs": [
+          "Fragmentation means social groups cease to share common norms of equal citizenship and instead treat others as threats or inferiors. It can appear as segregated neighbourhoods, partisan media ecosystems, caste atrocities, communal riots or regional exclusion, weakening trust in shared institutions.",
+          "India diversity is not itself the problem. Hindu, Muslim, Christian, Sikh, Buddhist, Jain, tribal and other traditions, hundreds of languages and thousands of castes have coexisted for centuries. Fragmentation rises when political and economic competition rewards hardened boundaries over shared welfare."
+        ],
+        "bullets": [
+          "Diversity is social plurality; fragmentation is antagonistic hardening",
+          "Segregation in housing, schooling and marriage can sustain mistrust",
+          "Intersection: caste, religion, class, gender and region overlap",
+          "Common citizenship is the normative counter-principle"
+        ],
+        "callout": "Exam trap: Do not blame diversity for fragmentation. The causes are discrimination, unequal power, polarising mobilisation and failure of institutions, not the mere existence of different communities."
+      },
+      {
+        "heading": "Axes of Fragmentation",
+        "paragraphs": [
+          "Caste fragmentation appears in untouchability practices, landlessness, atrocities and demands for dignity and representation. Communal fragmentation appears when religious identities are mobilised against minorities or majorities through rumours, processions, targeted boycotts and violence.",
+          "Regional and linguistic chauvinism targets migrants and border disputes, while gender fragmentation sustains violence, son preference and exclusion from property and politics. Economic inequality cuts across all axes, making some groups bear displacement, polluted environments and precarious work."
+        ],
+        "bullets": [
+          "Caste atrocities are often triggered by assertion of rights, land and wages",
+          "Communal violence needs local organisation and impunity, not only prejudice",
+          "Sons-of-soil politics excludes internal migrants from jobs and housing",
+          "Women marginalisation persists across religion and caste"
+        ]
+      },
+      {
+        "heading": "Politics, Media and Fragmentation",
+        "paragraphs": [
+          "Elections can integrate by forcing parties to appeal across groups, but they can also polarise by rewarding majoritarian or caste bloc mobilisation. Criminal records of candidates, opaque money, hate speech and selective enforcement deepen distrust in equal political citizenship.",
+          "New media spreads rumours rapidly and creates separate information worlds, while mainstream media can stereotype communities. Algorithms may amplify outrage because it holds attention, so democratic communication itself becomes a site of fragmentation and counter-mobilisation."
+        ],
+        "bullets": [
+          "Polarisation is often strategically produced, not spontaneous alone",
+          "Rumour plus procession routes and local tension can spark violence",
+          "Social media lowers organisation cost for both hate and harmony campaigns",
+          "Impartial police, quick prosecution and compensation affect impunity"
+        ]
+      },
+      {
+        "heading": "Safeguards and the Way Forward",
+        "paragraphs": [
+          "Constitutional safeguards include equality before law, prohibition of discrimination, freedom of religion, minority rights, reservations and universal franchise. Their effectiveness depends on independent courts, Election Commission, human rights bodies, local administration and civil society documentation.",
+          "Inclusive education, mixed neighbourhoods, intergroup contact under equal status, unions and associations across identities, and equitable development reduce fragmentation. The aim is not forced sameness but equal dignity, where difference does not decide rights."
+        ],
+        "bullets": [
+          "Contact hypothesis: equal-status cooperative contact can reduce prejudice",
+          "Education should teach constitutional values and critical media literacy",
+          "Development must reduce regional and group deprivation",
+          "Peace committees work best when they have authority and follow-up"
+        ],
+        "table": {
+          "caption": "Fragmentation axes and safeguards",
+          "headers": [
+            "Axis",
+            "Fragmenting practice",
+            "Safeguard"
+          ],
+          "rows": [
+            [
+              "Caste",
+              "Atrocities and exclusion",
+              "Article 17, atrocities law, land and representation"
+            ],
+            [
+              "Religion",
+              "Communal polarisation",
+              "Secular Constitution, impartial policing"
+            ],
+            [
+              "Region and language",
+              "Anti-migrant chauvinism",
+              "Federalism and common citizenship"
+            ],
+            [
+              "Gender",
+              "Violence and exclusion",
+              "Equality laws, property and political rights"
+            ],
+            [
+              "Class",
+              "Informal insecurity",
+              "Inclusive development and social security"
+            ]
+          ]
+        }
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Rumour to violence",
+        "problem": "A morphed video circulates before a procession and a clash follows; police delay action. Analyse fragmentation rather than blaming diversity.",
+        "solutionSteps": [
+          "Diverse communities coexisted before the provocation",
+          "Digital rumour, mobilisation and biased or delayed policing escalated tension",
+          "Impunity and polarisation turned difference into violence"
+        ],
+        "finalAnswer": "Fragmentation came from mobilisation and institutional failure, not diversity itself."
+      },
+      {
+        "title": "Case: Contact reducing prejudice",
+        "problem": "Students from different caste and religious backgrounds work equally in a school cooperative for a term. What principle applies?",
+        "solutionSteps": [
+          "They cooperate on common goals with equal status",
+          "Institutional support legitimises participation",
+          "Contact theory predicts prejudice can decline under such conditions"
+        ],
+        "finalAnswer": "Equal-status cooperative contact can reduce intergroup prejudice."
+      }
+    ],
+    "rapidRevision": [
+      "Fragmentation is hardening of identities into unequal, antagonistic citizenship",
+      "Diversity alone is not the cause; discrimination and polarisation are",
+      "Axes: caste, religion, region, language, gender, class and disability",
+      "Communal violence requires mobilisation, rumour and often impunity",
+      "Caste assertion can trigger atrocities where land and power are contested",
+      "Media algorithms can amplify outrage and separate information worlds",
+      "Safeguards: Constitution, courts, impartial administration, education",
+      "Equal dignity with recognised difference is the goal, not uniformity"
+    ],
+    "mnemonics": [
+      "Fragmentation formula: Hard boundaries plus Unequal rights plus Polarising politics equals F-HUP",
+      "Safeguard set: Rights, Representation, Impartial institutions, Contact (RRIC)"
+    ],
+    "ncertHighlights": [
+      "Trap: Religious diversity predates modern politics; communalism is a modern political mobilisation",
+      "Trap: Harmony cannot be achieved by suppressing minority rights in the name of unity",
+      "Trap: Regional development gaps and migrant exclusion are linked to fragmentation",
+      "Highlight: Women and informal workers often bear invisible costs of social division"
+    ],
+    "faqs": [
+      {
+        "question": "What is social fragmentation?",
+        "answer": "It is the hardening of social divisions so that groups lose trust in common citizenship and treat others as inferiors or threats, producing segregation and conflict."
+      },
+      {
+        "question": "Is diversity the cause of fragmentation in India?",
+        "answer": "No. Diversity is plurality of religions, languages, castes and cultures. Fragmentation results from discrimination, unequal power, polarising mobilisation and institutional failure."
+      },
+      {
+        "question": "How can contact reduce prejudice?",
+        "answer": "When groups cooperate on common goals as equals with institutional support, sustained contact can reduce stereotypes and mistrust."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

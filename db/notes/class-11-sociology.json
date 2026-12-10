@@ -1,0 +1,1207 @@
+[
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-1-sociology-and-society",
+    "slug": "sociology-and-society",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 1,
+    "title": "Sociology and Society",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kesy1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kesy1)",
+        "readerHref": "/reader?book=kesy1&ch=1&title=Class%2011%20Sociology%20%E2%80%94%20Sociology%20and%20Society",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kesy101.pdf"
+      }
+    ],
+    "excerpt": "Why personal troubles are often public issues, how sociology emerged with modernity, and how Mills, Comte, Durkheim, Weber and Marx frame society.",
+    "readTime": "8 min",
+    "keyTakeaway": "Sociology studies society as patterns of relationships, institutions and meanings that both shape individuals and are made by them. C. Wright Mills called its core move the sociological imagination: linking a person's biography to the wider history and structure of society, so a private trouble can be recognised as a public issue.",
+    "sections": [
+      {
+        "heading": "Sociological Imagination: Personal Troubles and Public Issues",
+        "paragraphs": [
+          "Everyone already knows something about society from living in it, yet sociology asks students to move from common sense to a disciplined, evidence-based view. Common sense is often ethnocentric, taken for granted and shaped by one's own group. Sociology instead questions familiar arrangements and asks how institutions, groups and inequalities produce actions that look purely individual.",
+          "C. Wright Mills argued that unemployment experienced by one worker is a personal trouble, but mass unemployment in an economy is a public issue requiring structural explanation. The sociological imagination connects biography and history: family background, caste, class, gender and education meet economic cycles, laws and political change inside a single life story."
+        ],
+        "bullets": [
+          "Personal trouble involves one person and limited settings; a public issue affects many and institutions",
+          "Sociology makes the familiar strange instead of simply endorsing everyday common sense",
+          "Individuals act within collectivities - family, caste, class, clan, nation, peer group",
+          "Societies are plural and unequal, not identical blocks with one shared experience"
+        ],
+        "callout": "Exam trap: do not swap Mills's terms. A personal trouble is private and confined; a public issue transcends local milieux and points to contradictions in social structure."
+      },
+      {
+        "heading": "Emergence of Sociology in Modern Europe",
+        "paragraphs": [
+          "Modern sociology developed in nineteenth-century Europe under three vast changes: the Enlightenment and age of reason, the French Revolution's quest for political sovereignty and equality, and the Industrial Revolution's mass manufacture, urbanisation and new class divisions. Thinkers asked what held society together when tradition, religion and kingship were weakening.",
+          "Auguste Comte coined the word sociology and proposed positivism - applying scientific observation to social facts. Emile Durkheim sought objective laws of social cohesion and studied suicide rates sociologically. Karl Marx explained modern society through class conflict and production, while Max Weber stressed meaning, values and rationalisation. Sociology was therefore born debating order, change and inequality."
+        ],
+        "bullets": [
+          "Comte: father/coiner of sociology; positivism and scientific study of society",
+          "Durkheim: social facts, solidarity, division of labour and anomie in later work",
+          "Marx: historical materialism, capitalism and class struggle as engines of change",
+          "Weber: interpretive sociology, social action with subjective meaning, bureaucracy"
+        ],
+        "table": {
+          "caption": "Founders frequently paired in CUET statements",
+          "headers": [
+            "Thinker",
+            "Central idea",
+            "Exam cue"
+          ],
+          "rows": [
+            [
+              "Auguste Comte",
+              "Positivism; apply scientific method to society",
+              "Coined sociology; order and progress"
+            ],
+            [
+              "Emile Durkheim",
+              "Social facts constrain individuals; solidarity holds society together",
+              "Functionalist roots; study suicide as a social rate"
+            ],
+            [
+              "Karl Marx",
+              "Production relations and class conflict drive history",
+              "Conflict perspective; bourgeoisie versus proletariat"
+            ],
+            [
+              "Max Weber",
+              "Understandable social action, values and rationalisation",
+              "Verstehen; authority and bureaucracy"
+            ],
+            [
+              "C. Wright Mills",
+              "Link biography with history",
+              "Sociological imagination; troubles versus issues"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What Is Society? Individuals, Collectivities and Plurality",
+        "paragraphs": [
+          "In sociology society is not merely a crowd or a place. It is a web of enduring relationships, institutions, norms and shared meanings through which people cooperate, compete and conflict. A person lives simultaneously in many collectivities - kin group, caste or community, class, religious group and nation - so identity is layered and sometimes contradictory.",
+          "Societies differ in size, technology, kinship, stratification and political organisation, and they are internally divided by inequality. Sociologists therefore study both integration - what binds people - and division - how power and resources are distributed. Neither unity nor conflict alone explains a society; the balance changes historically."
+        ],
+        "bullets": [
+          "Society = patterned relationships and institutions, not just population in a territory",
+          "A person occupies several groups at once; overlapping memberships create varied roles",
+          "Plurality means coexisting cultures and groups; inequality means unequal access within them",
+          "Integration and conflict are both real features to be investigated, not slogans"
+        ]
+      },
+      {
+        "heading": "Nature, Scope and Relation to Other Social Sciences",
+        "paragraphs": [
+          "Sociology is a science in the broad sense that it uses systematic observation, concepts and evidence, but its subject matter is meaningful human action, so it cannot copy physics exactly. It uses quantitative data such as surveys and statistics and qualitative data such as interviews and field observation. Its scope ranges from micro interactions in a classroom to macro processes such as globalisation and the state.",
+          "Sociology borrows from and contributes to history, economics, political science, psychology and anthropology. History reconstructs past particulars and sociology seeks general patterns; economics studies production and exchange; political science studies power and the state; psychology studies individual minds; anthropology traditionally studies cultures. Boundaries are debated, and interdisciplinary work is normal rather than exceptional."
+        ],
+        "bullets": [
+          "Micro sociology: face-to-face interaction; macro sociology: institutions and large structures",
+          "Quantitative methods count and compare; qualitative methods interpret meanings in context",
+          "Sociology versus history: patterns and concepts versus detailed past events, though they overlap",
+          "Values can influence choice of topic, but findings must be checked against evidence"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Unemployment as trouble and issue",
+        "problem": "One graduate cannot find work, and newspaper data show youth unemployment has doubled after factory closures. Apply Mills in three steps.",
+        "solutionSteps": [
+          "The graduate's anxiety and debt are initially a personal trouble located in biography",
+          "Factory closures, recruitment freezes and rising rates turn it into a public issue of economic structure",
+          "Sociology links the life story to history and policy instead of blaming only individual effort"
+        ],
+        "finalAnswer": "Mills's imagination moves the explanation from private failure to social structure while still keeping the person's experience visible."
+      },
+      {
+        "title": "Statement test: Comte, Weber and Marx",
+        "problem": "Choose the correct pairing: (a) Comte - verstehen, (b) Weber - interpretive understanding of action, (c) Marx - positivist consensus only. Justify briefly.",
+        "solutionSteps": [
+          "Comte founded positivism, so pairing him with verstehen is wrong",
+          "Weber defined sociology as interpretive understanding of social action, making (b) correct",
+          "Marx is a conflict theorist of production and class, not a consensus positivist in this pairing"
+        ],
+        "finalAnswer": "Only (b) is correct. Comte = positivism, Weber = verstehen, Marx = class conflict and production."
+      }
+    ],
+    "rapidRevision": [
+      "Mills: sociological imagination links biography and history",
+      "Personal trouble = private; public issue = structural and widespread",
+      "Emergence context: Enlightenment, French Revolution, Industrial Revolution",
+      "Comte coined sociology and proposed positivism",
+      "Durkheim: social facts and solidarity; Weber: meaning and verstehen",
+      "Marx: production relations and class conflict drive change",
+      "Society is patterned relationships and institutions, internally plural and unequal",
+      "Sociology is interdisciplinary: history, economics, politics, psychology, anthropology"
+    ],
+    "mnemonics": [
+      "Mills B-H: Biography meets History - that link is the sociological imagination",
+      "E-F-I emergence: Enlightenment, French Revolution, Industrial Revolution created modern sociology"
+    ],
+    "ncertHighlights": [
+      "Trap: sociology is not just common sense; it tests taken-for-granted beliefs with evidence",
+      "Trap: Durkheim is not a conflict theorist like Marx; he is linked with functionalism and social facts",
+      "Trap: Weber's verstehen means understanding meaning actors give to action, not mere empathy",
+      "Highlight: societies combine cooperation, competition and conflict in varying proportions"
+    ],
+    "faqs": [
+      {
+        "question": "What is the sociological imagination?",
+        "answer": "It is Mills's capacity to see the connection between personal biography and wider history and social structure, turning private troubles into analysable public issues."
+      },
+      {
+        "question": "Why did sociology emerge in Europe?",
+        "answer": "Enlightenment reason, revolutionary politics and industrial urbanisation disrupted tradition and created new inequalities, prompting systematic theorising about order and change."
+      },
+      {
+        "question": "How does sociology differ from psychology?",
+        "answer": "Psychology centres on individual mental processes, while sociology centres on groups, institutions, relationships and structures that shape individuals."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-2-terms-concepts-and-their-use-in-sociology",
+    "slug": "terms-concepts-and-their-use-in-sociology",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 2,
+    "title": "Terms, Concepts and Their Use in Sociology",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kesy1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kesy1)",
+        "readerHref": "/reader?book=kesy1&ch=2&title=Class%2011%20Sociology%20%E2%80%94%20Terms%2C%20Concepts%20and%20Their%20Use%20in%20Sociology",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kesy102.pdf"
+      }
+    ],
+    "excerpt": "Groups, community and society, status and role, stratification and social control - the working vocabulary every CUET sociology answer needs.",
+    "readTime": "8 min",
+    "keyTakeaway": "Sociology uses precise concepts instead of loose everyday words. Social groups range from primary face-to-face groups to large secondary organisations; status is a position with rights and duties, role is its enacted behaviour; stratification describes structured inequality, and social control keeps conduct within accepted norms.",
+    "sections": [
+      {
+        "heading": "Why Concepts Matter and Kinds of Groups",
+        "paragraphs": [
+          "A concept is a shorthand idea that lets sociologists compare situations without rewriting everything each time. Words such as group, society or institution have special meanings that differ from daily speech, so using them carefully prevents vague answers. Concepts also make generalisation possible: many different gatherings can be classified by size, intimacy, purpose and duration.",
+          "An aggregate is a mere collection, such as people at a bus stop, and a category or quasi-group shares a trait without organising together, such as all teenagers. A social group proper involves interaction, shared identity and recognised norms. Primary groups, a term associated with C. H. Cooley, are small, intimate and face-to-face, like family or close friends; secondary groups are larger, formal and goal-oriented, like a school, firm or bureaucracy."
+        ],
+        "bullets": [
+          "Aggregate: temporary crowd with little interaction; category: shared trait, no organisation",
+          "Primary group: intimate, expressive, face-to-face - family, close friends, play group",
+          "Secondary group: large, impersonal, instrumental - office, university, political party",
+          "A group needs interaction, mutual awareness and shared norms, not mere proximity"
+        ],
+        "callout": "Exam trap: a category (all tall students) is not a primary group. Primary requires sustained intimate interaction and emotional bonds, not just a common trait."
+      },
+      {
+        "heading": "Community, Society, Association, In-group and Out-group",
+        "paragraphs": [
+          "A community is a group living in a shared locality with common life - a village, town or neighbourhood - bound by belonging and often by birth. Ferdinand Tonnies contrasted Gemeinschaft, intimate community based on kinship and locality, with Gesellschaft, large-scale association based on contract, interest and formal organisation. Modern life contains both, often inside the same city or family firm.",
+          "An association is deliberately formed for a specific purpose, such as a trade union or club, and may be dissolved when the purpose ends. William Sumner's in-group is the group to which a person feels loyal belonging, while the out-group is contrasted as different or inferior. In-group loyalty can support solidarity internally yet produce ethnocentrism and prejudice toward outsiders."
+        ],
+        "bullets": [
+          "Community: locality plus shared life and belonging",
+          "Association: consciously organised for a stated objective",
+          "Tonnies: Gemeinschaft (community/intimacy) versus Gesellschaft (association/contract)",
+          "In-group/out-group separation can create solidarity inside and hostility outside"
+        ],
+        "table": {
+          "caption": "Paired concepts most often confused",
+          "headers": [
+            "Pair",
+            "Identifying feature",
+            "Exam example"
+          ],
+          "rows": [
+            [
+              "Primary vs secondary group",
+              "Intimacy and size versus formality and goal",
+              "Family versus a university department"
+            ],
+            [
+              "Community vs association",
+              "Shared locality and life versus deliberate specific purpose",
+              "Village versus a registered sports club"
+            ],
+            [
+              "Ascribed vs achieved status",
+              "Assigned at birth versus earned by effort",
+              "Caste at birth versus a doctor's degree-based status"
+            ],
+            [
+              "Formal vs informal control",
+              "Codified law and agencies versus norms, gossip and custom",
+              "Court punishment versus peer disapproval"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Status, Role and Their Links",
+        "paragraphs": [
+          "Status is a social position carrying recognised rights and duties, such as student, nurse, widow, citizen or Scheduled Caste member in a legal-political sense. Ralph Linton distinguished ascribed status, assigned at birth or by birth-like criteria such as caste, sex and kinship, from achieved status, attained through effort, talent or choice such as teacher, athlete or entrepreneur. Most persons hold a status set of many statuses at once.",
+          "Role is the behaviour expected of the holder of a status - a teacher explains, evaluates and guides; a student is expected to learn and participate. Roles may conflict, as when a doctor is also a parent during an emergency, or a student leader faces conflicting loyalties. Role learning through socialisation explains why conduct feels natural even though it is socially prescribed."
+        ],
+        "bullets": [
+          "Status = position; role = expected behaviour attached to that position",
+          "Ascribed status is given; achieved status is earned - many statuses mix both",
+          "Status set: the collection of statuses one person occupies simultaneously",
+          "Role conflict arises when expectations from two roles clash"
+        ]
+      },
+      {
+        "heading": "Social Stratification and Social Control",
+        "paragraphs": [
+          "Social stratification is structured inequality between groups in access to material and symbolic rewards - income, property, prestige, education and power. It resembles geological layering because groups form strata, yet boundaries are social and can change. Stratification is found in all known societies but its basis varies: caste, class, gender, race or estate may dominate in different settings.",
+          "Social control is the mechanism by which society encourages conformity and discourages deviance. Informal control works through norms, customs, jokes, gossip, praise and stigma; formal control works through codified laws, police, courts and administrative sanctions. Functionalists emphasise order, conflict theorists stress that control can also protect dominant interests, so the same law may be examined from both angles."
+        ],
+        "bullets": [
+          "Stratification is about groups and structures, not isolated rich or poor individuals",
+          "Informal control: socialisation, custom, ridicule, ostracism",
+          "Formal control: written law, courts, fines and imprisonment",
+          "Control maintains norms but can legitimise inequality - always check whose norms prevail"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Classify: bus stop, family, category of readers",
+        "problem": "Classify three cases - commuters waiting silently, a joint family, and all Hindi newspaper readers in a city - using NCERT group terms.",
+        "solutionSteps": [
+          "Commuters are an aggregate: co-present but with minimal interaction or shared norms",
+          "The joint family is a primary group: small, intimate, face-to-face and expressive",
+          "All Hindi readers form a category or quasi-group: they share a trait but do not interact as a group"
+        ],
+        "finalAnswer": "Aggregate, primary group and category respectively; only the family meets the full sociological idea of a group."
+      },
+      {
+        "title": "Case: status set and role conflict",
+        "problem": "A young woman is simultaneously a daughter, a nurse on night duty and a union representative. Identify statuses, roles and a possible conflict.",
+        "solutionSteps": [
+          "Daughter is largely ascribed through kinship; nurse and union representative are achieved statuses",
+          "Roles include care at home, clinical care on duty and advocacy for workers",
+          "Conflict occurs if night duty and a union meeting clash with family expectations at the same time"
+        ],
+        "finalAnswer": "One person holds a status set; role conflict appears when expectations attached to different statuses demand incompatible action."
+      }
+    ],
+    "rapidRevision": [
+      "Cooley: primary groups are small, intimate and face-to-face",
+      "Aggregate = crowd; category/quasi-group = shared trait without organisation",
+      "Secondary groups are large, formal and purpose-oriented",
+      "Tonnies: Gemeinschaft versus Gesellschaft",
+      "Sumner: in-group loyalty can breed ethnocentrism toward out-groups",
+      "Linton: ascribed status versus achieved status; role is enacted status",
+      "Stratification = structured group inequality in rewards and power",
+      "Control ranges from informal norms and stigma to formal law and courts"
+    ],
+    "mnemonics": [
+      "P-I-F primary: Primary = Intimate and Face-to-face; Secondary = largest and formal",
+      "S-R pair: Status is the Seat, Role is the Routine expected on that seat"
+    ],
+    "ncertHighlights": [
+      "Trap: being in the same place does not make a crowd a primary group",
+      "Trap: status is not prestige alone; it bundles rights, duties and expectations",
+      "Trap: informal control is not weak - gossip and stigma can be powerful",
+      "Highlight: stratification concerns structured inequalities between groups, not personal talent alone"
+    ],
+    "faqs": [
+      {
+        "question": "What distinguishes a social group from a mere aggregate?",
+        "answer": "A social group involves interaction, mutual awareness, shared identity and norms; an aggregate is only a collection of people temporarily together."
+      },
+      {
+        "question": "Give one ascribed and one achieved status.",
+        "answer": "Caste or sex assigned at birth is ascribed, while a qualification-based position such as doctor earned through training is achieved."
+      },
+      {
+        "question": "How is social control exercised informally?",
+        "answer": "Through socialisation, customs, approval, ridicule, gossip and stigma that guide behaviour without formal legal agencies."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-3-understanding-social-institutions",
+    "slug": "understanding-social-institutions",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 3,
+    "title": "Understanding Social Institutions",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kesy1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kesy1)",
+        "readerHref": "/reader?book=kesy1&ch=3&title=Class%2011%20Sociology%20%E2%80%94%20Understanding%20Social%20Institutions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kesy103.pdf"
+      }
+    ],
+    "excerpt": "Family, kinship and marriage, work and the economy, the state, religion and education as enduring patterns that organise social life.",
+    "readTime": "8 min",
+    "keyTakeaway": "A social institution is an established pattern of norms and roles organised around a fundamental human need. Family and kinship organise reproduction and care, the economy organises production, the polity organises power, religion organises sacred meaning and education organises learning and selection - each can integrate society and also reproduce inequality.",
+    "sections": [
+      {
+        "heading": "What an Institution Is: Patterns, Not Single Organisations",
+        "paragraphs": [
+          "Students often confuse an institution with a single organisation or building. In sociology an institution is a durable system of norms, values, statuses and roles - marriage, market exchange, the state or schooling - that persists beyond any one participant. A school is an organisation that carries out the institution of education; a court carries out political-legal institutions.",
+          "Institutions answer recurring problems: who cares for children, how goods are produced and distributed, how decisions bind everyone, what the sacred means and how skills are transmitted. Functionalists ask how institutions contribute to order and stability. Conflict theorists ask whose interests they serve and how they legitimise domination, so a complete answer usually keeps both questions open."
+        ],
+        "bullets": [
+          "Institution = pattern of norms and roles; organisation = concrete group carrying it out",
+          "Family, economy, polity, religion and education are textbook institution clusters",
+          "Institutions persist across generations because they are learned and sanctioned",
+          "Ask both: what function does it perform, and whose power does it protect?"
+        ],
+        "callout": "Exam trap: marriage is an institution; a particular wedding ceremony or marriage hall is not. Always separate the enduring pattern from one event or office."
+      },
+      {
+        "heading": "Family, Kinship and Marriage",
+        "paragraphs": [
+          "Kinship is the web of socially recognised relationships based on descent and marriage. Descent may be patrilineal, traced through fathers as in most north Indian caste groups, or matrilineal, traced through mothers, famously among the Khasi of Meghalaya. Residence after marriage may be patrilocal, matrilocal or neolocal, and kin obligations regulate property, care and succession.",
+          "Marriage is a culturally approved alliance that usually creates rights of cohabitation, sexuality, children and property. Forms include monogamy - one spouse at a time - polygyny and polyandry, while rules of endogamy require marriage within a group such as caste and exogamy forbids it within a clan or gotra. The joint family ideal stresses co-residence and common property, though nuclear households are common in practice and jointness varies by region and class."
+        ],
+        "bullets": [
+          "Descent: patrilineal versus matrilineal (Khasi example in NCERT)",
+          "Endogamy = marry inside the group; exogamy = marry outside a prohibited circle",
+          "Monogamy, polygyny, polyandry describe number of spouses",
+          "Family form varies: jointness is not only co-residence but also obligation and property"
+        ],
+        "table": {
+          "caption": "Major institutions and their central tensions",
+          "headers": [
+            "Institution",
+            "Core work",
+            "Key tension"
+          ],
+          "rows": [
+            [
+              "Family and kinship",
+              "Reproduction, care, socialisation, property succession",
+              "Gender hierarchy versus care and solidarity"
+            ],
+            [
+              "Economy and work",
+              "Production, exchange and distribution of goods",
+              "Efficiency and livelihood versus exploitation and informal insecurity"
+            ],
+            [
+              "Polity and state",
+              "Authority, law and binding collective decisions",
+              "Order and representation versus domination"
+            ],
+            [
+              "Religion",
+              "Sacred meanings, rituals and moral community",
+              "Cohesion versus exclusion and fundamentalism"
+            ],
+            [
+              "Education",
+              "Learning, certification and allocation to occupations",
+              "Mobility versus reproduction of class advantage"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Work, Economic Life and Political Institutions",
+        "paragraphs": [
+          "Work is organised through a division of labour that assigns tasks according to skill, gender, caste and market position. Modern capitalism separates workers from ownership of the means of production, creates wage labour, and rationalises production for profit; much work in India remains informal, home-based or casual without social security. Marxism examines alienation and exploitation, while Weberian analysis stresses rationalisation and bureaucracy in offices and firms.",
+          "Political institutions organise power. Weber distinguished traditional authority resting on custom, charismatic authority resting on exceptional personal qualities, and rational-legal authority resting on impersonal rules and offices. The modern state claims a monopoly of legitimate force in a territory, makes law through representative institutions and distributes rights. Parties, courts, bureaucracy and elections are organisations within this institutional order."
+        ],
+        "bullets": [
+          "Division of labour allocates tasks and can rank workers unequally",
+          "Informal work lacks contracts and protection though it sustains households and markets",
+          "Weber's authorities: traditional, charismatic, rational-legal",
+          "State power is wider than government of the day - it includes law, bureaucracy and legitimacy"
+        ]
+      },
+      {
+        "heading": "Religion and Education as Social Institutions",
+        "paragraphs": [
+          "Durkheim defined religion through sacred things set apart and forbidden, rituals that assemble believers, and a moral community - the church or sangha in a broad sense. Religion supplies identity, meaning in suffering and moral regulation, but it can also sanctify hierarchy. Sociology studies religion as a social institution without settling theological truth, examining sects, denominations, secularisation and fundamentalism empirically.",
+          "Education socialises children, transmits culture, certifies merit and sorts people into occupations. Functionalists praise talent selection for complex societies; conflict theorists argue schools reproduce class, caste and gender advantages through language, networks and hidden curricula, and labelling can shape self-image. Equal opportunity in schooling is therefore a sociological question, not only an administrative one."
+        ],
+        "bullets": [
+          "Durkheim: sacred versus profane, ritual and moral community",
+          "Secularisation debates how religious authority changes in modern institutions",
+          "Hidden curriculum: norms of obedience, punctuality and competition learned at school",
+          "Labelling: expectations attached to a student can become self-fulfilling"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Khasi matrilineal succession",
+        "problem": "In a Khasi family property passes through the mother and the youngest daughter is custodian of ancestral property. What institutional features does this illustrate?",
+        "solutionSteps": [
+          "Descent and succession are matrilineal, traced through the female line",
+          "Kinship norms decide inheritance, residence and obligations beyond individual choice",
+          "The case shows family is an institution with rules, not merely personal affection"
+        ],
+        "finalAnswer": "Matrilineal descent organises property and authority differently from patrilineal systems, proving kinship rules vary socially."
+      },
+      {
+        "title": "Analysis: school and reproduction",
+        "problem": "Two students score alike, but one receives coaching, fluent English support and confident teacher attention. Explain the sociological issue in two perspectives.",
+        "solutionSteps": [
+          "Functional view: school selects talent and rewards achievement",
+          "Conflict view: unequal resources and cultural capital convert family advantage into school advantage",
+          "Hidden curriculum and labelling may reinforce differences in confidence and placement"
+        ],
+        "finalAnswer": "Education can allocate by merit in principle while reproducing inequality in practice through unequal support."
+      }
+    ],
+    "rapidRevision": [
+      "Institution = enduring norms/roles; organisation = concrete carrier such as a school",
+      "Kinship organises descent, residence, property and care",
+      "Khasi: matrilineal descent and female-line succession",
+      "Endogamy within group; exogamy outside prohibited kin circle",
+      "Work divided by caste, gender and market; informal work is insecure",
+      "Weber: traditional, charismatic and rational-legal authority",
+      "Durkheim on religion: sacred/profane, ritual, moral community",
+      "Education socialises, certifies and sorts - and can reproduce advantage"
+    ],
+    "mnemonics": [
+      "F-E-P-R-E institutions: Family, Economy, Polity, Religion, Education",
+      "Weber T-C-R authorities: Tradition, Charisma, Rules (rational-legal)"
+    ],
+    "ncertHighlights": [
+      "Trap: joint family is not disproved by separate kitchens alone; obligation and property matter",
+      "Trap: matrilineal does not simply mean matriarchal rule by women in every sphere",
+      "Trap: the state is not identical with the ruling party or government ministry",
+      "Highlight: every institution integrates and stratifies at once - examine both effects"
+    ],
+    "faqs": [
+      {
+        "question": "Why is marriage called a social institution?",
+        "answer": "Because it is a culturally recognised pattern of rights, duties and rituals governing alliance, sexuality, children and property across generations."
+      },
+      {
+        "question": "How does Weber classify authority?",
+        "answer": "As traditional, based on custom; charismatic, based on extraordinary personal appeal; and rational-legal, based on impersonal rules and office."
+      },
+      {
+        "question": "Can education reduce inequality?",
+        "answer": "It can widen access and mobility, but unequal resources, language advantages and labelling may also reproduce caste and class differences."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-4-culture-and-socialisation",
+    "slug": "culture-and-socialisation",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 4,
+    "title": "Culture and Socialisation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kesy1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kesy1)",
+        "readerHref": "/reader?book=kesy1&ch=4&title=Class%2011%20Sociology%20%E2%80%94%20Culture%20and%20Socialisation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kesy104.pdf"
+      }
+    ],
+    "excerpt": "Culture as learned, shared and symbolic; its cognitive, normative and material dimensions; ethnocentrism, culture lag and lifelong socialisation.",
+    "readTime": "8 min",
+    "keyTakeaway": "Culture is the learned common understanding of a society - knowledge, beliefs, values, norms, language and material objects acquired by members rather than inherited biologically. Socialisation is the lifelong process through which agencies such as family, peers, school, media and work teach that culture, shaping identity without making people passive copies.",
+    "sections": [
+      {
+        "heading": "Defining Culture: Learned, Shared and Symbolic",
+        "paragraphs": [
+          "Edward Tylor's classical 1871 definition described culture as that complex whole including knowledge, belief, art, morals, law, custom and other capabilities and habits acquired by man as a member of society. Later definitions by Kroeber and Kluckhohn collected many emphases: patterns, symbols, learned behaviour and shared meanings. In NCERT's working sense, culture is a learnt, shared and symbolic common understanding.",
+          "Culture is not genetic instinct, although humans need food, sleep and reproduction. What counts as food, how it is cooked, whom one may eat with and what it means are cultural. Language is central because symbols carry meanings that can be combined, remembered and transmitted, allowing culture to change faster than biology."
+        ],
+        "bullets": [
+          "Tylor 1871: complex whole acquired as member of society",
+          "Culture is learned and shared, not instinctive or racially inherited",
+          "Symbols and language make meanings portable across time and place",
+          "Subcultures exist within larger cultures - youth, occupational or regional variants"
+        ],
+        "callout": "Exam trap: culture is not cultivation of fine arts alone. It includes everyday habits, beliefs, technology, law and manners; do not restrict it to music or literature."
+      },
+      {
+        "heading": "Dimensions of Culture and Culture Lag",
+        "paragraphs": [
+          "NCERT distinguishes three dimensions that always interlock. The cognitive dimension covers ideas, knowledge and beliefs about the world; the normative dimension covers values, norms and rules of conduct; the material dimension covers objects, tools, machines and built environments. A smartphone is material, beliefs about privacy are cognitive, and rules about forwarding messages are normative.",
+          "William Ogburn's culture lag describes material culture changing faster than non-material culture. Machines and medicines may arrive before laws, family practices or moral norms adapt, creating friction over work, dating, care of elders or online speech. Lag is a tendency to examine, not a claim that values never lead change, since movements for rights can reshape technology and institutions."
+        ],
+        "bullets": [
+          "Cognitive: what people know and believe",
+          "Normative: what people value and are expected to do",
+          "Material: objects and technology people make and use",
+          "Culture lag: non-material adaptation trails material change - verify with examples"
+        ],
+        "table": {
+          "caption": "Three dimensions illustrated by one object",
+          "headers": [
+            "Dimension",
+            "Includes",
+            "Smartphone example"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "Knowledge, beliefs and ideas",
+              "Belief that instant contact improves safety"
+            ],
+            [
+              "Normative",
+              "Values, norms and rules",
+              "Expectation not to record others without consent"
+            ],
+            [
+              "Material",
+              "Tools, objects and infrastructure",
+              "Handset, towers, apps and chargers"
+            ],
+            [
+              "Culture lag",
+              "Mismatch when parts change unevenly",
+              "Devices spread faster than etiquette and law"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Ethnocentrism, Relativism and Cultural Change",
+        "paragraphs": [
+          "Ethnocentrism, a term from William Graham Sumner, judges other cultures by the standards of one's own and treats one's group as superior. NCERT uses Macaulay's 1835 Minute on Education to show colonial ethnocentrism: English education was promoted while Indian learning was disparaged as inferior. Ethnocentrism can defend group pride, yet it blocks understanding and legitimises domination in colonial and everyday settings.",
+          "Cultural relativism asks students to understand a practice in its own context before judging it, while cosmopolitanism values openness across cultures. Relativism does not require approving every practice - harmful customs can still be criticised - but it demands separating explanation from hasty condemnation. Cultural change occurs through invention, diffusion, borrowing, migration and global media, often producing hybrid forms rather than simple replacement."
+        ],
+        "bullets": [
+          "Ethnocentrism: own group as centre and standard",
+          "Macaulay Minute (1835): colonial schooling and cultural superiority claim",
+          "Cultural relativism: judge practices within their context first",
+          "Hybridity: borrowing reshapes both donor and receiving cultures"
+        ]
+      },
+      {
+        "heading": "Socialisation: Agencies, Stages and Freedom",
+        "paragraphs": [
+          "Socialisation is the process by which individuals learn the norms, values, skills and roles of their society and develop a social self. Primary socialisation in early childhood, chiefly through family, teaches language, manners and basic trust; secondary socialisation through school, peers, workplace, religion and media teaches specialised roles. It is lifelong because migration, marriage, employment and ageing demand new learning, including resocialisation in total institutions or new occupations.",
+          "Agencies can conflict: family may teach deference, peers reward risk, school rewards questioning, and media glamourises consumption. Sociology rejects the image of the person as a blank slate or a robot, because people interpret, resist and remake culture. Gender socialisation shapes toys, dress, emotions and occupations early, yet feminist movements and changing families show that learned patterns can be challenged."
+        ],
+        "bullets": [
+          "Primary socialisation: family and early childhood foundations",
+          "Secondary socialisation: school, peers, work, media, religion",
+          "Socialisation is lifelong and can involve resocialisation",
+          "Agency: people learn culture actively and may resist or change it"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Source: Macaulay and ethnocentrism",
+        "problem": "A passage claims one language's literature is worthless compared with another civilisation's classics and proposes schooling to create intermediaries. Analyse sociologically.",
+        "solutionSteps": [
+          "The claim ranks cultures by the coloniser's standards, a textbook case of ethnocentrism",
+          "Policy converts prejudice into curriculum, jobs and prestige, linking culture to power",
+          "A relativistic sociologist would first explain effects on Indian learning, identity and access"
+        ],
+        "finalAnswer": "This is ethnocentrism institutionalised through colonial education, not a neutral judgement of knowledge."
+      },
+      {
+        "title": "Case: culture lag with remote work",
+        "problem": "Laptops and video calls spread quickly, while families still expect physical presence for care and office attendance rules remain unclear. Explain using Ogburn.",
+        "solutionSteps": [
+          "Material culture - devices, platforms and networks - changed rapidly",
+          "Normative expectations about supervision, care and availability lagged behind",
+          "Conflict over availability and presence shows uneven cultural adaptation"
+        ],
+        "finalAnswer": "Culture lag describes the mismatch between fast material change and slower normative adjustment."
+      }
+    ],
+    "rapidRevision": [
+      "Tylor 1871: culture as complex whole acquired in society",
+      "Culture is learned, shared, symbolic and changing",
+      "Dimensions: cognitive, normative, material",
+      "Ogburn: culture lag when material change outruns norms",
+      "Sumner: ethnocentrism judges others by own standards",
+      "Macaulay Minute 1835 used to illustrate colonial ethnocentrism",
+      "Primary socialisation in childhood; secondary through school, peers, media, work",
+      "Socialisation is lifelong and leaves room for agency and resistance"
+    ],
+    "mnemonics": [
+      "C-N-M culture: Cognitive beliefs, Normative rules, Material objects",
+      "Etha-Mac: Ethnocentrism remembers Macaulay judging Indian learning inferior"
+    ],
+    "ncertHighlights": [
+      "Trap: culture is learned, not biologically inherited with family or race",
+      "Trap: ethnocentrism is not patriotism alone; it is judging others inferior by own standards",
+      "Trap: relativism is a method of understanding, not automatic approval of every custom",
+      "Highlight: socialisation shapes freedom but does not abolish choice and resistance"
+    ],
+    "faqs": [
+      {
+        "question": "What are the three dimensions of culture?",
+        "answer": "Cognitive ideas and beliefs, normative values and rules, and material objects and technology."
+      },
+      {
+        "question": "What is culture lag?",
+        "answer": "Ogburn's term for friction when material culture changes faster than non-material norms and values adapt."
+      },
+      {
+        "question": "Who are the main agencies of socialisation?",
+        "answer": "Family, peer group, school, mass media, workplace and religion, operating across the life course."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-5-research-methods-in-sociology",
+    "slug": "research-methods-in-sociology",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 5,
+    "title": "Research Methods in Sociology",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kesy1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kesy1)",
+        "readerHref": "/reader?book=kesy1&ch=5&title=Class%2011%20Sociology%20%E2%80%94%20Research%20Methods%20in%20Sociology",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kesy105.pdf"
+      }
+    ],
+    "excerpt": "Doing Sociology: surveys, fieldwork, interviews and comparison - how sociologists gather evidence, stay reflexive and work ethically.",
+    "readTime": "8 min",
+    "keyTakeaway": "Sociology claims must be checked with evidence gathered through methods suited to the question. Surveys and statistics reveal patterns across large populations, while interviews, life histories and participant observation reveal meanings in context; good research links description and explanation, acknowledges the researcher's position and protects participants.",
+    "sections": [
+      {
+        "heading": "Why Method Matters: Evidence, Values and Reflexivity",
+        "paragraphs": [
+          "A sociological claim is stronger when another researcher can see how data were collected and interpreted. Methods discipline curiosity: a research question defines concepts, a sample or field site is chosen deliberately, and evidence is recorded systematically. Without method, vivid personal experience can be mistaken for a general pattern.",
+          "Objectivity does not mean pretending to have no values or social position. Reflexivity means examining how gender, caste, class, language and institutional access shape questions, rapport and interpretation. Feminist and other standpoint approaches argue that marginalised perspectives can reveal taken-for-granted power relations, while value-neutrality debates remind students to separate evidence from advocacy even when research has social purposes."
+        ],
+        "bullets": [
+          "Method = transparent, systematic evidence gathering and analysis",
+          "Reflexivity: researcher examines own position and its effects",
+          "Facts and values interact, but evidence must be independently checkable",
+          "Multiple perspectives can improve validity rather than weaken it"
+        ],
+        "callout": "Exam trap: objectivity is not neutrality of personality. In NCERT's discussion reflexivity strengthens research by making influence visible and accountable."
+      },
+      {
+        "heading": "Quantitative Research: Surveys, Samples and Statistics",
+        "paragraphs": [
+          "Surveys collect standardised information from many respondents through questionnaires or structured interviews. A sample must represent the population of interest: a random sample gives known chances of selection, whereas a convenience sample of classmates cannot support claims about a whole city. Question wording, order and social desirability can bias answers, so pilot testing matters.",
+          "Statistics summarise distributions and associations, such as the relationship between years of schooling and income. Correlation shows that variables move together; it does not by itself prove causation because a third factor may explain both. Durkheim's Suicide study is the classic sociological example of comparing rates across groups rather than explaining single deaths psychologically."
+        ],
+        "bullets": [
+          "Survey strength: breadth and comparability across many respondents",
+          "Representative sampling is essential before generalising",
+          "Correlation is not causation - check third variables and time order",
+          "Durkheim used suicide rates as social facts, not only individual motives"
+        ],
+        "table": {
+          "caption": "Choosing a method by research purpose",
+          "headers": [
+            "Method",
+            "Best for",
+            "Limit or ethics point"
+          ],
+          "rows": [
+            [
+              "Survey/questionnaire",
+              "Patterns in large populations",
+              "Shallow answers; sampling and wording bias"
+            ],
+            [
+              "Participant observation",
+              "Everyday practices and meanings in natural settings",
+              "Time-consuming; researcher presence can alter behaviour"
+            ],
+            [
+              "Interview and life history",
+              "Motives, narratives and experiences in depth",
+              "Rapport, confidentiality and recall problems"
+            ],
+            [
+              "Comparative/historical",
+              "Change over time and across societies",
+              "Missing or non-comparable records"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Qualitative Research: Fieldwork, Interviews and Life Histories",
+        "paragraphs": [
+          "Fieldwork and ethnography involve prolonged presence in a setting - a village, classroom, workers' colony or online community - observing routines and joining activities to understand meanings from inside. Participant observation ranges from complete participation to observation with disclosed researcher identity. Field notes, conversations and documents are triangulated so one impression is not treated as the whole reality.",
+          "Open-ended interviews and life histories let people narrate turning points, relationships and self-understanding in their own sequence. This is indispensable for studying stigma, migration, family conflict or work identities that questionnaires flatten. The cost is limited generalisability and heavy demands on trust, language competence and ethical care with sensitive disclosures."
+        ],
+        "bullets": [
+          "Ethnography: prolonged immersion and detailed field notes",
+          "Participant observation balances closeness with analytical distance",
+          "Life histories reveal sequence and meaning, not just variables",
+          "Qualitative depth complements survey breadth - often combined"
+        ]
+      },
+      {
+        "heading": "Explanation, Comparison and Ethics",
+        "paragraphs": [
+          "Description answers what is happening; explanation asks why and through what mechanisms. Positivist approaches favour measurable variables and causal models, Weberian interpretive sociology seeks adequate understanding of actors' meanings, and comparative-historical work explains long-term change by contrasting cases. A strong design states which logic it follows instead of mixing causal language with purely descriptive data.",
+          "Ethics require informed consent where feasible, confidentiality, minimising harm and avoiding deception or exploitative exposure, especially with children, patients, workers or stigmatised groups. Researchers publishing vivid cases must anonymise identities and consider how findings may affect communities. Methodological choices are therefore scientific and moral at once, and limitations should be reported honestly."
+        ],
+        "bullets": [
+          "Description, interpretation and causal explanation are different aims",
+          "Compare like with like across time, place or group",
+          "Consent, confidentiality and do-no-harm are core ethical duties",
+          "State limitations: sample, access, bias and generalisability"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Design: studying access to coaching",
+        "problem": "A researcher wants to know whether coaching access differs by family income and how it feels to be excluded. Choose methods and justify.",
+        "solutionSteps": [
+          "A representative survey of students can measure enrolment, fees and distance by income group",
+          "Interviews with students who cannot afford coaching reveal stigma, aspiration and family negotiation",
+          "Combining both links pattern with meaning and avoids claiming causation from correlation alone"
+        ],
+        "finalAnswer": "Survey for distribution plus interviews for lived experience gives a defensible mixed-method design."
+      },
+      {
+        "title": "Critique: classmates as a sample",
+        "problem": "A student surveys friends in one elite school and concludes working teenagers across India have no leisure. Identify two flaws.",
+        "solutionSteps": [
+          "The convenience sample is biased by school, income and locality and is not representative",
+          "Leisure is not defined or measured consistently across work situations",
+          "A national claim would need a designed sample and comparison across groups"
+        ],
+        "finalAnswer": "Sampling bias and weak operationalisation invalidate the generalisation."
+      }
+    ],
+    "rapidRevision": [
+      "Research question decides method: breadth, meaning or comparison",
+      "Surveys need representative samples and careful question wording",
+      "Correlation does not prove causation",
+      "Durkheim: suicide rates as social facts",
+      "Ethnography: prolonged participant observation and field notes",
+      "Interviews/life histories capture narratives and motives in depth",
+      "Reflexivity makes researcher position and bias accountable",
+      "Ethics: consent, confidentiality, minimising harm, honest limits"
+    ],
+    "mnemonics": [
+      "S-F-I methods: Survey breadth, Fieldwork depth, Interview narratives",
+      "R-C-C ethics: Respect consent, Confidentiality, Careful limits"
+    ],
+    "ncertHighlights": [
+      "Trap: a large convenience sample is still biased; size does not cure bad sampling",
+      "Trap: participant observation does not eliminate researcher effect automatically",
+      "Trap: statistical association alone does not establish cause",
+      "Highlight: reflexivity and ethics are part of method, not optional extras"
+    ],
+    "faqs": [
+      {
+        "question": "When is a survey better than fieldwork?",
+        "answer": "When the question needs comparable data from many people across a population; fieldwork is better for meanings and practices in context."
+      },
+      {
+        "question": "What is reflexivity?",
+        "answer": "The researcher's systematic examination of how social position, values and presence shape access, data and interpretation."
+      },
+      {
+        "question": "Why is correlation not causation?",
+        "answer": "Two variables can move together because one causes the other, the reverse occurs, or a third factor affects both."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-6-social-stratification",
+    "slug": "social-stratification",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 6,
+    "title": "Social Stratification",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Source Section: Introducing Sociology Ch.2 PDF (kesy1)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kesy102.pdf"
+      }
+    ],
+    "excerpt": "Structured inequality in rewards and power: caste, class, slavery and estate compared through Marx, Weber and functionalist arguments.",
+    "readTime": "8 min",
+    "keyTakeaway": "Social stratification is the structured inequality between groups in access to material and symbolic rewards. In rationalised Introducing Sociology this is treated inside Chapter 2 and developed in Understanding Society, so this entry expands that subunit for CUET revision: caste and slavery rest largely on ascription, class is more open and achieved, and Marx, Weber and functionalists explain stratification differently.",
+    "sections": [
+      {
+        "heading": "Meaning and Universal Features of Stratification",
+        "paragraphs": [
+          "Sociologists compare stratification to geological layering because populations are arranged in strata with unequal life chances. The key point is structure: positions carry bundles of income, property, education, prestige and power that groups inherit or contest across generations. Explaining a poor person's situation by effort alone misses how schools, labour markets, caste networks and gender rules distribute opportunities before choices are made.",
+          "Stratification appears in every complex society, but its ranking principles vary. It is supported by beliefs that make inequality seem natural, divine, meritorious or inevitable, and those legitimising beliefs are part of the system. Durable stratification therefore combines resources, prestige, power and ideology, not money alone."
+        ],
+        "bullets": [
+          "Structured group inequality, not random individual differences",
+          "Universal in complex societies but variable in basis and severity",
+          "Legitimised by ideologies: karma, merit, divine order or natural talent",
+          "Rewards include wealth, prestige, education and power"
+        ],
+        "callout": "Placement note: stratification is a subunit of Introducing Sociology Ch.2 in the rationalised book, expanded next in Understanding Society Ch.1. This separate entry is a CUET revision unit, not a separate NCERT chapter number."
+      },
+      {
+        "heading": "Systems: Slavery, Estate, Caste and Class",
+        "paragraphs": [
+          "Slavery treats persons as property with extreme closure and coercion; the feudal estate system ranked legally defined orders such as nobility, clergy and peasantry with fixed privileges. Caste, historically central in India, combines hereditary occupation, endogamy, commensality restrictions and ideas of purity and pollution arranged in varna ideology and countless jatis. Membership is ascribed at birth and mobility within the system is severely limited.",
+          "Class under capitalism is principally economic and more open: people can move by education, occupation and property, though family wealth strongly shapes chances. Classes are defined differently by Marx and Weber, occupation and market position matter, and modern societies contain overlapping caste, class, gender and region inequalities. Intergenerational mobility exists but openness should not be exaggerated."
+        ],
+        "bullets": [
+          "Slavery: ownership of persons; estate: legally ranked orders",
+          "Caste: birth-ascribed, endogamous, purity-pollution linked",
+          "Class: chiefly economic, comparatively open but still unequal",
+          "India combines caste, class, tribe, gender and region effects"
+        ],
+        "table": {
+          "caption": "Four stratification systems compared",
+          "headers": [
+            "System",
+            "Basis of rank",
+            "Mobility"
+          ],
+          "rows": [
+            [
+              "Slavery",
+              "Legal ownership of persons",
+              "Almost none; status imposed by force"
+            ],
+            [
+              "Estate",
+              "Birth into legally privileged orders",
+              "Very limited and regulated"
+            ],
+            [
+              "Caste",
+              "Birth, endogamy, hereditary occupation, purity ideas",
+              "Ascribed; ritual rank changes slowly and contested"
+            ],
+            [
+              "Class",
+              "Property, occupation and market rewards",
+              "Comparatively open through education and work"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Marx and Weber: Two Classic Explanations",
+        "paragraphs": [
+          "For Marx, classes are defined by relation to the means of production. Bourgeoisie own factories, land or capital and purchase labour power; proletariat must sell labour to live, creating exploitation and class conflict. Inequality is therefore rooted in ownership and production, not merely unequal incomes after production. Lifestyles differ because economic position structures them.",
+          "Weber widened analysis into class, status and party. Class concerns market life chances, status concerns honour and lifestyle, and party concerns organised power. A low-income group may enjoy high ritual prestige, while a wealthy stigmatised group may lack status - showing these dimensions do not always align. Weber thus explains why economic reduction alone is insufficient."
+        ],
+        "bullets": [
+          "Marx: ownership of means of production defines class",
+          "Exploitation: surplus produced by workers appropriated by owners",
+          "Weber: class (market), status (honour), party (power)",
+          "Dimensions can cross-cut: wealth, prestige and power need not coincide"
+        ]
+      },
+      {
+        "heading": "Functionalism, Critique and Indian Mobility",
+        "paragraphs": [
+          "Functionalists such as Kingsley Davis and Wilbert Moore argued stratification is necessary because society must reward functionally important positions and motivate talented people to train for them. Critics reply that importance is socially defined, rewards are inflated by power, and systems waste talent by closing opportunities to birth groups. Merit is real in selection, but measuring merit is itself influenced by resources and cultural capital.",
+          "In India constitutional equality, reservations, education and urbanisation enable some caste and class mobility, while endogamy, networks and discrimination persist. M. N. Srinivas's Sanskritisation describes lower castes adopting dominant-caste practices to claim higher ritual status - positional change within hierarchy rather than abolition of hierarchy. Gender stratification intersects all systems through property, care work, safety and political representation."
+        ],
+        "bullets": [
+          "Davis-Moore: rewards motivate talent for important roles",
+          "Critique: power defines importance and rewards; closure wastes ability",
+          "Srinivas: Sanskritisation seeks higher ritual rank within caste order",
+          "Legal equality and reservations contest, but do not erase, inherited disadvantage"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: same salary, different status",
+        "problem": "A sanitation worker and a clerk earn similar monthly wages, but the clerk receives greater social honour and marriage prospects. Use Weber to explain.",
+        "solutionSteps": [
+          "Class position by market income is similar in this snapshot",
+          "Status honour differs because occupation is evaluated through caste, purity and respectability ideas",
+          "Party or organisational power may also differ through unions and workplace authority"
+        ],
+        "finalAnswer": "Weber's class-status-party separation explains why equal income does not guarantee equal prestige or power."
+      },
+      {
+        "title": "Compare Marx and Davis-Moore on a manager",
+        "problem": "A highly paid manager trains rarely but controls hiring. How would Marxist and functionalist accounts differ?",
+        "solutionSteps": [
+          "Functionalism stresses scarce skill, responsibility and incentives for demanding roles",
+          "Marxism asks whether managerial pay reflects control over workers and ownership interests rather than production alone",
+          "Evidence on ownership, discretion and replaceability helps adjudicate the claims"
+        ],
+        "finalAnswer": "Functionalism emphasises necessary rewards; Marxism emphasises ownership and control relations behind rewards."
+      }
+    ],
+    "rapidRevision": [
+      "Stratification = structured group inequality in rewards and power",
+      "Universal but variable; legitimised by beliefs and ideologies",
+      "Slavery and estate are closed legal systems",
+      "Caste: ascribed, endogamous, hereditary, purity-pollution",
+      "Class: economic and more open, shaped by property and occupation",
+      "Marx: relation to means of production and exploitation",
+      "Weber: class, status and party as separate dimensions",
+      "Srinivas: Sanskritisation claims ritual rank without ending hierarchy"
+    ],
+    "mnemonics": [
+      "M-W-S theories: Marx ownership, Weber three dimensions, Davis-Moore functional rewards",
+      "Caste closed, Class comparatively open - C-C contrast for statements"
+    ],
+    "ncertHighlights": [
+      "Trap: caste is not a class system because membership is birth-ascribed and endogamous",
+      "Trap: open class does not mean equal opportunity in practice",
+      "Trap: Davis-Moore is functionalist, not a Marxist exploitation theory",
+      "Note: NCERT places stratification inside Ch.2; do not cite a separate Ch.6 in Introducing Sociology"
+    ],
+    "faqs": [
+      {
+        "question": "How does Weber differ from Marx on class?",
+        "answer": "Marx centres ownership of production, while Weber adds market life chances and separates class from status honour and party power."
+      },
+      {
+        "question": "What is Sanskritisation?",
+        "answer": "M. N. Srinivas's concept for a lower caste adopting practices of a dominant caste to claim higher ritual status, usually without abolishing hierarchy."
+      },
+      {
+        "question": "Why is stratification called structural?",
+        "answer": "Because institutions distribute resources and prestige to categories of people over time, beyond isolated individual choices."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-sociology",
+    "id": "c11-sociology-7-the-challenge-of-cultural-diversity",
+    "slug": "the-challenge-of-cultural-diversity",
+    "classGrade": 11,
+    "subjectSlug": "sociology",
+    "subject": "Sociology",
+    "chapterNumber": 7,
+    "title": "The Challenge of Cultural Diversity",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Bridge Source: Indian Society Ch.6 PDF (lesy1)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lesy106.pdf"
+      }
+    ],
+    "excerpt": "Nation-state, minorities, regionalism, communalism, secularism and civil society - how diverse cultural communities live within one political order.",
+    "readTime": "8 min",
+    "keyTakeaway": "Cultural diversity emphasises differences of language, religion, caste, sect and region; it becomes a challenge when competition for resources, recognition or state power turns difference into conflict. This entry is a bridge unit: in NCERT this theme is Class XII Indian Society Chapter 6, included here as requested for CUET foundations on nation-state, minorities, regionalism, secularism and civil society.",
+    "sections": [
+      {
+        "heading": "Diversity, Community Identity and the Nation-State",
+        "paragraphs": [
+          "Where stratification stresses vertical inequality, diversity stresses horizontal differences among communities defined by language, religion, sect, race or caste. Community identity is usually ascribed through birth and belonging rather than chosen membership, giving it emotional force; people may sacrifice for community, language or faith. Cooperation and syncretism are common, but competition can intensify when identity markers attach to jobs, territory or political representation.",
+          "Max Weber defined the state as a body successfully claiming a monopoly of legitimate force in a territory. A nation, by contrast, is a community imagined through shared history, culture or political will, yet no single criterion - language, religion or ethnicity - defines all nations. Most states contain multiple nations or cultural communities, while many nations span several states, creating tensions between cultural belonging and legal citizenship."
+        ],
+        "bullets": [
+          "Diversity = differences; stratification = ranked inequalities",
+          "Community identity is belonging-based and emotionally powerful",
+          "Weber: state claims monopoly of legitimate force",
+          "Nation has no single necessary marker - examples always have exceptions"
+        ],
+        "callout": "Placement note: rationalised Class XI Introducing Sociology has no chapter by this title; NCERT source is Class XII Indian Society Ch.6 (lesy106). Treat this as a labelled bridge entry, not Class XI Ch.7 of kesy1."
+      },
+      {
+        "heading": "State-Nation, Minorities and Regionalism",
+        "paragraphs": [
+          "A nation-state ideally territorially coincides nation and state, but India is better described as a state-nation: a federal polity that accommodates multiple cultural nations and linguistic communities within one constitutional framework. Recognition often reduces secessionist pressure, though implementation gaps, majoritarian politics and unequal development can reopen demands. Federalism, official-language policies and cultural rights are institutional mechanisms for managing diversity.",
+          "A minority is not merely a smaller number; it usually implies relative disadvantage or vulnerability in power and resources, so a wealthy privileged minority is qualified differently. Regionalism can express legitimate linguistic-cultural aspiration, sub-regional deprivation, or sons-of-the-soil competition for jobs. Reorganisation of states on linguistic lines after independence both recognised identity and showed that accommodation need not destroy national unity."
+        ],
+        "bullets": [
+          "India as state-nation: unity through accommodation, not uniformity",
+          "Minority involves disadvantage and power, not numbers alone",
+          "Regionalism may be cultural, developmental or exclusionary",
+          "Linguistic states illustrate recognition as conflict management"
+        ],
+        "table": {
+          "caption": "Core concepts in diversity debates",
+          "headers": [
+            "Concept",
+            "Meaning",
+            "Indian exam cue"
+          ],
+          "rows": [
+            [
+              "Nation-state",
+              "State identified with one nation",
+              "Ideal type; rarely pure in practice"
+            ],
+            [
+              "State-nation",
+              "One state containing multiple national cultures",
+              "India's federal accommodation model"
+            ],
+            [
+              "Minority",
+              "Relatively disadvantaged cultural group",
+              "Not defined by numbers alone"
+            ],
+            [
+              "Communalism",
+              "Political mobilisation of religious hostility",
+              "Identity turned into antagonism for power"
+            ],
+            [
+              "Civil society",
+              "Voluntary associations outside state and market",
+              "Rights advocacy, welfare and public debate"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Religion, Communalism and Indian Secularism",
+        "paragraphs": [
+          "Communalism is not ordinary religious belief; it is the aggressive political use of religious identity to portray communities as antagonistic blocs. Riots and discrimination arise when religious markers combine with electoral competition, rumour, historical grievances and impunity. Sociology distinguishes personal faith and community worship from communal ideology and organised violence.",
+          "Indian secularism constitutionally protects freedom of religion and equal citizenship while allowing state intervention for reform and social justice. Rajeev Bhargava describes this as principled distance rather than a strict wall: the state may engage or disengage with religions depending on rights and equality. This differs from a uniform model of separation, and implementation - policing, justice and representation - is where principles are most tested."
+        ],
+        "bullets": [
+          "Communalism = politicised religious antagonism, not faith itself",
+          "Indian secularism protects freedom plus equality and reform",
+          "Bhargava: principled distance, not absolute separation",
+          "Law on paper must be judged with enforcement in practice"
+        ]
+      },
+      {
+        "heading": "Civil Society and Managing Diversity",
+        "paragraphs": [
+          "Civil society comprises voluntary associations - unions, student groups, religious charities, professional bodies, NGOs and social movements - located between family, market and state. Such organisations articulate interests, provide services, monitor power and create cross-community solidarity, although some can also be exclusionary or communal. A strong civil society can mediate diversity without suppressing it.",
+          "Assimilation demands minorities abandon difference to fit a dominant culture; integration seeks common citizenship while protecting plural identities. NCERT's examples of syncretism, shared festivals, language borrowing and constitutional protections show accommodation is historically normal in India. Challenges persist where jobs, security or recognition are scarce, so policies must combine rights, representation, development and accountable law enforcement."
+        ],
+        "bullets": [
+          "Civil society mediates between citizen and state/market",
+          "Assimilation suppresses difference; integration protects plurality",
+          "Syncretism and everyday mixing are empirical counterweights to conflict-only views",
+          "Managing diversity needs rights, resources and impartial institutions together"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: linguistic state demand",
+        "problem": "A region demands a separate state because its language community feels underrepresented in administration and education. Analyse two readings.",
+        "solutionSteps": [
+          "Cultural-diversity reading: language identity seeks recognition inside a state-nation framework",
+          "Regionalism reading: jobs, funds and political representation may be at stake alongside language",
+          "Evaluation asks whether accommodation through federal reorganisation reduces grievance or creates new minorities"
+        ],
+        "finalAnswer": "Linguistic demands combine identity, resources and representation; neither pure culture nor pure economics suffices."
+      },
+      {
+        "title": "Concept test: minority and secularism",
+        "problem": "Why is a tiny wealthy enclave not usually called a minority in NCERT's sense, and how does Indian secularism respond to a discriminatory custom?",
+        "solutionSteps": [
+          "Minority implies relative disadvantage, not small numbers or privilege alone",
+          "Indian secularism protects religious freedom while permitting reform for equality and rights",
+          "Principled distance lets the state intervene selectively rather than treat all practices identically"
+        ],
+        "finalAnswer": "Minority means disadvantaged vulnerability; Indian secularism balances freedom with justice through principled distance."
+      }
+    ],
+    "rapidRevision": [
+      "Diversity stresses differences; stratification stresses ranked inequality",
+      "Community identity is birth/belonging based and emotionally strong",
+      "Weber: state = monopoly of legitimate force in a territory",
+      "India is a state-nation accommodating many cultural communities",
+      "Minority = relative disadvantage, not numerical smallness alone",
+      "Regionalism mixes language, development and sons-of-soil claims",
+      "Communalism politicises religion into antagonism",
+      "Bhargava: Indian secularism as principled distance; civil society mediates diversity"
+    ],
+    "mnemonics": [
+      "N-S-S diversity: Nation, State, State-nation - India fits the third",
+      "P-D secularism: Principled Distance - freedom with equality-based intervention"
+    ],
+    "ncertHighlights": [
+      "Placement trap: this is Class XII Indian Society Ch.6 in NCERT, not a rationalised Class XI Introducing Sociology chapter",
+      "Trap: minority is not a mere numerical category; disadvantage matters",
+      "Trap: secularism in India is not complete state indifference to religion",
+      "Highlight: accommodation through federalism and rights can strengthen rather than weaken unity"
+    ],
+    "faqs": [
+      {
+        "question": "What is a state-nation?",
+        "answer": "A single state that constitutionally accommodates several cultural nations or communities, as India does through federalism and plural rights."
+      },
+      {
+        "question": "How does communalism differ from religion?",
+        "answer": "Religion is faith and practice; communalism is political mobilisation that casts religious communities as hostile antagonists."
+      },
+      {
+        "question": "What role does civil society play in diversity?",
+        "answer": "Voluntary associations voice interests, provide welfare, build cross-group ties and hold state and market accountable."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

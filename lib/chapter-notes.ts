@@ -18,7 +18,9 @@ export type SubjectSlug =
   | 'history'
   | 'politicalscience'
   | 'geography'
-  | 'economics';
+  | 'economics'
+  | 'psychology'
+  | 'sociology';
 
 export interface ChapterTable {
   caption?: string;

@@ -4081,6 +4081,370 @@
       "tag": "Board"
     }
   ],
+  "c11-psychology-1-what-is-psychology": [
+    {
+      "question": "Explain why psychology is defined as the scientific study of both mind and behaviour, and why it is described as both a natural science and a social science.",
+      "answer": "Modern psychology treats overt actions and inferred processes such as thinking, feeling, perceiving and remembering as its subject matter, because behaviour alone cannot explain why people act. It follows a scientific attitude through defined concepts, observation, measurement and revision in light of evidence. Its methods resemble natural sciences when it measures reaction time or physiological responses, yet behaviour is also shaped by culture, relationships and institutions, making it a social science as well.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish structuralism, functionalism and behaviourism with reference to their central questions and key figures.",
+      "answer": "Structuralism, linked to Wundt and Titchener, tried to break consciousness into basic elements through introspection. Functionalism, associated with William James, instead asked how mental processes help organisms adapt. Behaviourism, announced by Watson in 1913, rejected introspection and examined observable stimulus-response links and conditioning. The three therefore differ in what they study, the method they accept, and whether mental life is broken down, explained by purpose, or set aside.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is Wundt's 1879 Leipzig laboratory treated as a landmark in the growth of psychology?",
+      "answer": "Wundt's Leipzig laboratory in 1879 is treated as a landmark because experimental work on mental processes then had an institutional home, marking psychology as an independent experimental science. Earlier ideas came mainly from philosophy and physiology, whereas this step centred systematic experimental study of mind and behaviour in a dedicated setting.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How does the role of a psychiatrist differ from that of a psychologist?",
+      "answer": "A psychiatrist is a medical doctor who can prescribe medicine for mental health problems, while a psychologist studies mind and behaviour and helps through assessment and non-medical expertise. The two professions overlap in concern for wellbeing but differ in training, legal role and interventions, so the titles are not interchangeable in examinations or daily life.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-2-methods-of-enquiry-in-psychology": [
+    {
+      "question": "Compare experiment, observation, correlation, survey and case study as methods of enquiry, showing the strength and limitation of each.",
+      "answer": "Experiments manipulate an independent variable, measure a dependent variable and control extraneous factors, so they give the strongest basis for causal claims, although laboratory settings can reduce realism. Observation records behaviour systematically in natural or controlled settings but faces observer bias. Correlation studies association without manipulation and cannot prove causation. Surveys gather self-reports from samples, risking inaccurate answers, while case studies provide depth on rare instances with weak generalisation to wider groups.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the difference between reliability and validity of a psychological test, with an example of a test that is reliable but invalid.",
+      "answer": "Reliability means a test gives consistent results across time or items, whereas validity means it measures the attribute it claims to measure. A test can consistently measure the wrong attribute, for example by always recording reading habits while claiming to measure intelligence. Both qualities, supported by standardisation and appropriate norms, are needed before scores are trusted. Reliability alone therefore never guarantees that an interpretation is correct.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Students who study longer tend to score higher, with r = +0.60. Evaluate a newspaper claim that this proves longer study certainly causes higher marks.",
+      "answer": "A coefficient of plus 0.60 shows study time and marks move together positively, supporting association and some prediction. It does not prove that longer study causes higher marks in every case, because prior ability, motivation or teaching quality could influence both variables, or causation could run through a third variable. A controlled experiment manipulating study time would be needed for a stronger causal conclusion.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State the ethical safeguards that protect participants in psychological enquiry.",
+      "answer": "Ethical enquiry requires informed consent, confidentiality, freedom to withdraw, minimising harm and honest reporting. Children and vulnerable participants need extra care, and any deception requires justification and debriefing afterwards. These safeguards protect participants while also supporting trustworthy data, because coerced or distressed responders may withdraw, hide information or behave unnaturally during observation, interviews and survey tasks in a study.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-3-human-development": [
+    {
+      "question": "Distinguish growth from development, and explain how maturation and learning jointly shape development using its directional principles.",
+      "answer": "Growth is mainly quantitative increase in size or cells, while development is qualitative reorganisation and growing competence across physical, cognitive, emotional and social domains. Development is generally sequential, moving from general to specific responses, from head to toe, and from body centre outward, although rates vary. Maturation supplies biological readiness and learning supplies experience; abilities such as walking and language normally need both processes interacting, so development cannot be reduced to growth or learning alone.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "A five-year-old says a taller narrow glass has more water after pouring from a shorter wider glass. Identify the Piaget stage and explain the reasoning.",
+      "answer": "At about five years, the child judging by height alone fits Piaget's preoperational stage, where language and symbols grow but conservation is unstable and egocentrism limits viewpoint taking. Earlier, in the sensorimotor stage, object permanence develops through action. Later, concrete operational children conserve quantity and classify, and formal operational thinkers reason abstractly and hypothetically. The glass case therefore shows centred, appearance-based judgement rather than mature logical operations on quantity.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Match Erikson's crises of trust, industry and identity to their periods of life and give the central concern of each.",
+      "answer": "Erikson placed trust versus mistrust in infancy, industry versus inferiority in middle childhood, and identity versus role confusion in adolescence. The adolescent phase involves exploring roles, values and future direction, especially during peer-oriented change after puberty. Trust concerns dependable care, industry concerns competence gained through effort and schooling, so each crisis belongs to a distinct period rather than being interchangeable labels for childhood problems.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Outline the timing and features of the germinal, embryonic and foetal prenatal stages, noting teratogenic risk.",
+      "answer": "The germinal stage covers roughly the first two weeks of cell division and implantation, the embryonic stage from weeks three to eight forms major organs and is highly sensitive to harmful influences, and the foetal stage from about week nine to birth shows growth and refinement. Infections, alcohol, drugs, poor nutrition and severe stress can act as teratogens during vulnerable prenatal development.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-4-sensation-attention-and-perception": [
+    {
+      "question": "Explain the chain from sensation through attention to perception, including thresholds, Weber's law and Gestalt organisation.",
+      "answer": "Sensation registers stimulus energy through receptors that transduce it into neural signals, attention selects relevant input from excess stimulation, and perception organises the result into meaningful experience. Absolute threshold is detection in about half the trials, while the just noticeable difference grows proportionally with base intensity under Weber's law. Gestalt grouping, constancies and perceptual set then shape interpretation, showing perception is active construction rather than a direct copy of retinal stimulation at any moment.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "A 100 gram weight needs 5 grams added to be just noticeably heavier. Predict the addition needed for a 200 gram weight using Weber's law.",
+      "answer": "If a 100 gram weight needs 5 grams added to feel just noticeably heavier, that difference is five percent of the base stimulus. Weber's law keeps the proportion roughly constant, so a 200 gram weight should need about ten grams for the same just noticeable difference. Larger starting stimuli therefore require larger absolute increments, even though the proportional change needed for detection remains broadly similar under comparable conditions in this simple laboratory illustration.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish monocular from binocular depth cues with examples of each.",
+      "answer": "Monocular cues available with one eye include relative size, linear perspective, texture gradient and overlap. Binocular depth mainly uses retinal disparity, the slightly different images received by the two eyes. The visual system integrates several cues with experience instead of relying on one signal. Remembering this distinction prevents the common error of treating linear perspective as binocular, because perspective information remains usable when only one eye is open during viewing.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What does the Muller-Lyer illusion reveal about perceptual organisation?",
+      "answer": "The Muller-Lyer illusion presents two equal lines that look unequal because arrow-like fins and overall configuration mislead size judgement. It is not simply poor eyesight; the receptors register the lines, but perceptual organisation applies depth and configuration assumptions incorrectly. Such systematic errors reveal normal rules the visual system uses, including in the Ponzo illusion where converging lines similarly influence how large an object appears to the observer.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-5-learning": [
+    {
+      "question": "Compare classical and operant conditioning, explaining reinforcement, punishment, shaping and the effect of intermittent schedules.",
+      "answer": "Classical conditioning links stimuli, as when Pavlov paired a bell with food until the bell elicited salivation. Operant conditioning links responses with consequences, as Skinner showed behaviour increasing after satisfying outcomes. Positive reinforcement adds reward and negative reinforcement removes aversion, and both increase behaviour, whereas punishment aims to decrease it. Shaping builds new behaviour through successive approximations, and intermittent schedules often make responding persist longer during extinction than continuous reinforcement does overall.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Describe Bandura's observational learning processes, and contrast latent learning and insight learning with examples from the chapter.",
+      "answer": "Bandura proposed observational learning through attention to a model, retention of what was seen, reproduction of the act and motivation to perform it. This explains learning without direct reward, illustrated by imitation in Bobo doll studies. Tolman's latent learning shows maze knowledge can form without obvious reward until it becomes useful. Kohler's insight learning, by contrast, involves sudden restructuring, as Sultan suddenly used tools rather than progressing only by gradual trial and error.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Label UCS, UCR, CS and CR in Pavlov's dog study, and explain generalisation, discrimination and extinction.",
+      "answer": "Food is the unconditioned stimulus and salivation to food is the unconditioned response. After pairing, the bell becomes the conditioned stimulus and salivation to the bell becomes the conditioned response. Salivation to a similar tone shows stimulus generalisation, whereas responding mainly to that specific bell shows discrimination. If the bell is repeatedly presented alone, extinction gradually reduces responding, although spontaneous recovery may briefly return after a rest period.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is negative reinforcement not punishment? Distinguish the two using the direction of behaviour change.",
+      "answer": "Negative reinforcement removes an unpleasant stimulus after a response and increases that response, for example when quiet behaviour follows removal of a noisy drill. Positive punishment instead adds an aversive consequence and negative punishment removes a valued item, both aiming to decrease behaviour. The word negative describes removal, not failure. Examiners therefore judge the direction of behaviour change first before classifying any consequence as reinforcement or punishment in applied examples.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-6-human-memory": [
+    {
+      "question": "Explain the stage model of memory, Baddeley's working memory and levels of processing, and account for forgetting as decay, interference or retrieval failure.",
+      "answer": "Atkinson and Shiffrin separated brief sensory memory, limited short-term memory and expansive long-term memory, linked by encoding, storage and retrieval. Baddeley and Hitch treated working memory as active processing, with a phonological loop, visuospatial sketchpad and central executive. Craik and Lockhart added that depth of processing matters most, so semantic elaboration beats shallow repetition. Forgetting may reflect decay, interference between similar traces or retrieval failure when cues are inadequate for access.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain Miller's chunk limit and how chunking helps, and describe the main components of working memory.",
+      "answer": "Miller estimated short-term capacity at seven plus or minus two chunks, where a chunk is a meaningful unit rather than a single digit. Grouping a long number into familiar clusters therefore extends effective capacity without changing the information itself. Working memory goes beyond passive storage: the phonological loop handles speech-based material, the visuospatial sketchpad handles images and layout, and the central executive directs attention across these subsystems during ongoing tasks.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish proactive from retroactive interference, and separate both from decay and retrieval failure.",
+      "answer": "Proactive interference occurs when earlier learning blocks recall of newer material, while retroactive interference occurs when later learning blocks recall of earlier material. Both differ from trace decay, where a memory fades with time without rehearsal, and from retrieval failure, where stored information is temporarily inaccessible without suitable cues. Tip-of-the-tongue experiences illustrate retrieval failure because the answer feels present yet cannot be produced at that moment reliably.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Differentiate episodic, semantic and procedural memory within long-term memory.",
+      "answer": "Episodic memory stores personal events from one's own life, whereas semantic memory stores general facts and concepts independent of a particular occasion. Procedural memory is implicit and expressed through skills and habits such as cycling. Declarative or explicit memory can be consciously recalled and includes both episodic and semantic forms. Classifying an example therefore depends on whether the remembered content is a lived episode, general knowledge or a performed skill habitually.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-7-thinking": [
+    {
+      "question": "Explain deductive and inductive reasoning, heuristics and problem-solving obstacles, and outline Wallas's creative process.",
+      "answer": "Thinking manipulates concepts, images, symbols and language to reason, imagine, judge and solve problems. Deduction necessarily follows from true premises, whereas induction generalises probabilistically from evidence. Algorithms guarantee solutions but may be slow; heuristics are efficient shortcuts that can bias judgements. Mental set and functional fixedness obstruct progress, insight restructures a problem suddenly, and Wallas described creative work through preparation, incubation, illumination and verification after divergent generation of possibilities.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish mental set from functional fixedness using Duncker's candle problem.",
+      "answer": "Mental set, or Einstellung, is repeatedly applying a familiar solution method even when a simpler approach exists. Functional fixedness is narrower: an object is seen only in its usual function. In Duncker's candle problem, the box is initially treated only as a container for tacks, blocking its use as a platform tacked to the wall. Redefining the box changes its perceived function and allows the candle problem to be solved successfully.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the availability and anchoring heuristics and give an everyday illustration of each.",
+      "answer": "Availability judges probability or frequency by how easily examples come to mind, so vivid reports inflate estimates. Anchoring gives excessive weight to an initial number when making later estimates. Representativeness judges by resemblance to a prototype, and framing depends on how options are presented. These heuristics save effort and often work, but base rates and careful checking are needed because memorable or first-presented information can systematically distort decisions under uncertainty in everyday judgements.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Compare Skinner's, Chomsky's and Vygotsky's accounts of language development, and state Whorf's weaker claim.",
+      "answer": "Skinner emphasised imitation and reinforcement in language learning, Chomsky proposed an innate language acquisition device, and Vygotsky stressed social interaction through which speech is internalised as private and inner speech. Development proceeds from babbling and first words to two-word combinations and complex grammar. Whorf's weaker linguistic relativity allows language to influence thought, but the strong claim that language completely determines thought is not accepted in the chapter account presented.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-sociology-1-sociology-and-society": [
+    {
+      "question": "Explain Mills' sociological imagination with an example of unemployment as a personal trouble and a public issue. (5 marks)",
+      "answer": "Mills asked people to connect their personal life story with wider history and social structure. Losing one job and facing debt may first appear as a private trouble linked to family, education and personal effort. When factory closures, recession or recruitment freezes leave many young people jobless together, the problem becomes a public issue. It then needs explanation through economic structure, policy and institutions rather than blame on individual failure alone. Sociology keeps the person's experience visible while locating it in collective forces.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "How did Enlightenment, French Revolution and Industrial Revolution contribute to the emergence of sociology in Europe? (3 marks)",
+      "answer": "These three changes weakened inherited authority and created new questions about order and inequality. Enlightenment promoted reason and scientific inquiry, the French Revolution raised ideas of equality and sovereignty, and industrialisation produced cities, factories and class divisions. Thinkers therefore asked what holds society together when religion, kingship and tradition lose unquestioned authority. Sociology emerged as a systematic attempt to study these rapid transformations.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish Comte, Durkheim, Marx and Weber by their central focus. (2 marks)",
+      "answer": "Comte coined sociology and advocated positivism, applying scientific observation to society. Durkheim studied social facts and solidarity, including patterns such as suicide rates. Marx explained change through production relations and class conflict. Weber stressed subjective meaning, values and rationalisation in social action. Their differences show sociology began as debate over order, meaning and inequality.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What does sociology mean by society as patterned relationships? (1 mark)",
+      "answer": "Society is not just a crowd living in a place; it is an enduring web of relationships, institutions, norms and shared meanings. People cooperate, compete and conflict within families, classes, castes, communities and states, and these patterns shape identities and opportunities.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-2-terms-concepts-and-their-use-in-sociology": [
+    {
+      "question": "Explain primary and secondary groups and distinguish them from an aggregate and a category with examples. (5 marks)",
+      "answer": "A social group needs interaction, mutual awareness and shared norms. Primary groups, identified by Cooley, are small, intimate and face-to-face, such as a family or close circle of friends, where emotional bonds matter. Secondary groups are larger, formal and goal oriented, such as a school, firm or political party. An aggregate is a temporary collection like passengers at a bus stop, while a category shares a trait without organising, such as all teenagers or all newspaper readers.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish status from role and ascribed status from achieved status. (3 marks)",
+      "answer": "Status is a social position carrying recognised rights and duties, whereas role is the expected behaviour attached to that position. Ralph Linton distinguished ascribed status, assigned at birth or by birth-like criteria such as caste, sex and kinship, from achieved status earned through effort or choice, such as doctor or entrepreneur. One person holds many statuses together as a status set.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "How do community and association differ in Tonniess terms? (2 marks)",
+      "answer": "A community involves shared locality and common life bound by belonging, as in a village or neighbourhood. An association is deliberately formed for a specific purpose, such as a trade union or sports club, and may end when that purpose ends. Tonniess called the first Gemeinschaft and the second Gesellschaft.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is social control and how is it exercised informally? (1 mark)",
+      "answer": "Social control means mechanisms that encourage conformity and discourage deviance. Informal control works without law through norms, customs, socialisation, praise, gossip, ridicule and stigma. These everyday pressures can be powerful even though courts and police are absent. They show internalised expectations guiding daily conduct in families, schools and workplaces.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-3-understanding-social-institutions": [
+    {
+      "question": "Explain any five major social institutions and state the tension associated with each. (5 marks)",
+      "answer": "Institutions are enduring patterns of norms and roles around basic needs, unlike single organisations that carry them out. Family and kinship organise reproduction, care, property and succession, but may reflect gender hierarchy. The economy organises production and distribution, yet can create exploitation and informal insecurity. Polity organises power and law, balancing order against domination. Religion provides sacred meaning and cohesion but can exclude, while education socialises and sorts people, promoting mobility yet reproducing class advantage.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "How do descent, endogamy and exogamy organise kinship and marriage? Explain with the Khasi example. (3 marks)",
+      "answer": "Kinship is the socially recognised web based on descent and marriage. Patrilineal descent traces lineage through fathers, while matrilineal descent, famously among the Khasi of Meghalaya, traces it through mothers and succession of ancestral property through the female line. Endogamy requires marriage within a group such as caste, whereas exogamy forbids marriage within a prohibited clan or gotra circle. These rules regulate property, residence and obligations.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish Weber's three types of authority with brief examples. (2 marks)",
+      "answer": "Traditional authority rests on custom and inherited position, such as respect for a hereditary chief. Charismatic authority rests on exceptional personal qualities attributed to a leader. Rational-legal authority rests on impersonal rules and offices, so obedience is owed to the post and law rather than personally to the holder.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is marriage called a social institution rather than a single event? (1 mark)",
+      "answer": "Marriage is a culturally approved pattern of rights, duties and rituals governing alliance, cohabitation, sexuality, children and property across generations. A particular wedding ceremony is only one event, whereas the institution persists beyond individual participants and is learned and sanctioned socially.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-4-culture-and-socialisation": [
+    {
+      "question": "Define culture and explain its cognitive, normative and material dimensions with a smartphone example. (5 marks)",
+      "answer": "Culture is the learned, shared and symbolic understanding acquired as a member of society, covering knowledge, beliefs, values, norms, language and made objects. Its cognitive dimension includes ideas and beliefs, for example believing instant contact improves safety. The normative dimension includes values and rules, such as not recording others without consent. The material dimension includes objects and infrastructure, such as handsets, apps, towers and chargers. These dimensions interlock in everyday life and change at different speeds.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain culture lag and ethnocentrism using Ogburn, Sumner and Macaulay. (3 marks)",
+      "answer": "Ogburn's culture lag describes friction when material culture changes faster than non-material norms adapt, for example devices spreading before etiquette and law catch up. Ethnocentrism, associated with Sumner, judges other cultures by one's own standards and treats one's group as superior. Macaulay's 1835 Minute illustrates colonial ethnocentrism, disparaging Indian learning while promoting English education.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish primary and secondary socialisation. (2 marks)",
+      "answer": "Primary socialisation occurs mainly in early childhood through family and teaches language, manners and basic trust. Secondary socialisation occurs later through school, peers, workplace, religion and media and teaches specialised roles. Socialisation continues across life as people enter new occupations, migrate or form families.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is culture described as learned rather than biologically inherited? (1 mark)",
+      "answer": "Humans share biological needs, but what counts as food, how it is cooked, whom one eats with and what actions mean are acquired through social learning. Language and symbols allow these meanings to be shared, remembered and transmitted across generations. They can therefore be questioned and changed by later learners.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-5-research-methods-in-sociology": [
+    {
+      "question": "Compare survey, participant observation and interview methods and state when each is most suitable. (5 marks)",
+      "answer": "Surveys collect standardised information from many respondents and are best for patterns across large populations, provided sampling and question wording are sound. Participant observation involves prolonged presence in a setting and reveals everyday practices and meanings in context, though it is time consuming and presence may affect behaviour. Interviews and life histories capture motives, narratives and turning points in depth, but generalisation is limited and confidentiality matters. Strong studies often combine breadth with depth.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain why correlation is not causation and why sampling matters in survey research. (3 marks)",
+      "answer": "Correlation shows that variables move together, but a third factor may explain both, or the direction of influence may be reversed. Causation needs stronger design and evidence. Sampling matters because findings can generalise only if respondents represent the population studied. A convenience sample of classmates cannot support claims about a whole city, however large it appears.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "What is reflexivity in sociological research? (2 marks)",
+      "answer": "Reflexivity means the researcher systematically examines how gender, caste, class, language, values and institutional access shape questions, rapport and interpretation. Objectivity does not mean pretending to have no position; making influence visible and accountable strengthens the research. Researchers should record decisions, limits and field interactions transparently so readers can assess credibility.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State any two ethical duties of a sociologist during fieldwork. (1 mark)",
+      "answer": "Researchers should obtain informed consent where feasible and protect confidentiality by anonymising participants. They must also minimise harm, avoid deception and consider how publication could affect vulnerable people or communities studied, without exposing participants to retaliation, stigma or distress during or after publication in any reporting.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-6-social-stratification": [
+    {
+      "question": "Compare slavery, estate, caste and class as systems of stratification. (5 marks)",
+      "answer": "Stratification is structured inequality between groups in income, property, prestige, education and power. Slavery treats persons as owned property with extreme closure. The estate system ranks legally defined orders such as nobility, clergy and peasantry with fixed privileges. Caste is birth-ascribed, endogamous and linked to hereditary occupation and purity-pollution ideas. Class under capitalism is mainly economic, based on property, occupation and market position, and is comparatively open through education and work, although family wealth still shapes chances.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "How do Marx and Weber differ in explaining class and inequality? (3 marks)",
+      "answer": "For Marx, class is defined by relation to the means of production: owners buy labour power and appropriate surplus, creating exploitation and conflict. Weber widened the idea into class, status and party. Class concerns market life chances, status concerns honour and lifestyle, and party concerns organised power. Because these dimensions can cross-cut, a wealthy group may lack prestige, while a poor group may enjoy ritual honour.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "State the Davis-Moore functionalist argument and one major criticism. (2 marks)",
+      "answer": "Davis and Moore argued that stratification is necessary because society must reward functionally important positions and motivate talented people to undergo training for them. Critics reply that importance and rewards are defined by power, and birth-based closure wastes talent by denying opportunities to whole groups.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is stratification called structural rather than merely individual? (1 mark)",
+      "answer": "Institutions such as schools, labour markets, caste networks and gender rules distribute resources and prestige to categories of people over generations. A person's chances are therefore shaped before individual choices are made, not by effort alone, rather than depending mainly on personal talent, motivation or isolated lifestyle choices alone.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-7-the-challenge-of-cultural-diversity": [
+    {
+      "question": "Explain India as a state-nation and analyse how linguistic regionalism can both express identity and create conflict. (5 marks)",
+      "answer": "A nation-state ideally coincides one nation with one state, but India is better described as a state-nation containing many cultural and linguistic communities within one constitutional framework. Community identity based on language or faith carries emotional force. Linguistic demands may seek recognition, representation, jobs and development, and federal accommodation can reduce separatist pressure. Conflict grows when regionalism turns into sons-of-the-soil exclusion, unequal development persists, or majoritarian politics denies recognition to other groups.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish communalism from religion and explain Indian secularism through principled distance. (3 marks)",
+      "answer": "Religion refers to faith, worship and community practice, whereas communalism is the political mobilisation of religious identity into antagonistic blocs competing for power. Riots arise when electoral rivalry, rumour, grievances and impunity combine. Indian secularism protects freedom of religion and equal citizenship while allowing selective state intervention for reform. Bhargava calls this principled distance rather than a strict wall of separation.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "How does civil society help manage cultural diversity? (2 marks)",
+      "answer": "Civil society consists of voluntary associations outside state and market, such as unions, student groups, charities, NGOs and movements. They voice interests, provide services, monitor power and build cross-community solidarity, mediating between citizens and the state without suppressing difference. Such mediation makes accommodation possible without forcing uniformity on diverse communities.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is a minority not defined by numbers alone? (1 mark)",
+      "answer": "In sociology a minority usually implies relative disadvantage or vulnerability in power and resources, not merely being numerically smaller. A small but privileged wealthy enclave therefore does not fit the usual meaning without disadvantage. Power, resources and recognition therefore matter as much as headcounts in sociological analysis.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
   "c12-biology-1-sexual-reproduction-in-flowering-plants": [
     {
       "question": "Trace development from megaspore mother cell to double fertilization in a labelled ovule diagram: megasporogenesis, megagametogenesis, pollen-tube entry at micropyle, and ploidy of products.",
@@ -6703,6 +7067,474 @@
     {
       "question": "Name the founders of the Swatantra and Jana Sangh parties and state when the dominance era ended.",
       "answer": "The Jana Sangh was founded in 1951 by Syama Prasad Mookerjee as a Hindu nationalist party, while the Swatantra Party was founded in 1959 by C. Rajagopalachari defending free enterprise. Socialists split during the 1950s and communists operated under restrictions and later splits, keeping opposition divided. One-party dominance is periodised as 1952 to 1967 because Congress majority shrank sharply in the 1967 elections, losing several states. Economic stress, the 1962 war legacy and leadership deaths ended the long Nehru-era pattern of repeated central mandates.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-psychology-1-variations-in-psychological-attributes": [
+    {
+      "question": "Compare the theories of intelligence of Spearman, Thurstone, Guilford, Cattell, Gardner, Sternberg and Das in tabular points.",
+      "answer": "Spearman proposed general factor g plus specific abilities, while Thurstone argued for several primary mental abilities and Guilford modelled operations, contents and products. Cattell separated fluid innate reasoning from crystallised learned knowledge. Gardner proposed eight intelligences, Sternberg stressed analytical, creative and practical abilities, and Das's PASS focused on planning, attention-arousal and simultaneous-successive processing. These views range from one general capacity to processing profiles and multiple domains.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "A child's mental age is 12 years and chronological age is 10 years. Calculate IQ and explain why norms and culture matter in interpreting it.",
+      "answer": "Traditional IQ is calculated as mental age divided by chronological age, multiplied by 100, so mental age twelve and chronological age ten gives 120. Scores must be interpreted against norms from a representative group, because the same raw performance has different meaning at different ages. Verbal and culturally familiar items can advantage some groups through language and schooling, so non-verbal tests may reduce but cannot remove cultural loading from interpretation.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish intelligence, aptitude, creativity and emotional intelligence as psychological attributes.",
+      "answer": "Intelligence concerns broader cognitive problem solving, aptitude is domain-specific potential to learn after training such as mechanical or musical aptitude, and creativity produces ideas that are both novel and useful. Emotional intelligence is related but distinct, meaning ability to perceive, understand and manage emotions in oneself and others. Equating these attributes creates errors because a high score in one domain does not automatically predict performance in another specific domain or creative achievement.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Identify fluency, flexibility, originality and elaboration in creative thinking, contrasting divergent and convergent thought.",
+      "answer": "Creativity is shown through fluency in quantity of ideas, flexibility in shifting categories, originality in rarity of responses and elaboration in adding detail. Divergent thinking generates many acceptable possibilities, whereas convergent thinking searches for one correct answer. Some intelligence may support creativity, but beyond a level the relationship becomes weak, so high intelligence alone neither guarantees creative output nor explains why a person produces unusual yet useful ideas.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-2-self-and-personality": [
+    {
+      "question": "Explain self-concept, self-esteem, self-efficacy and self-regulation, and contrast the Indian and Western notions of self.",
+      "answer": "Self-concept is the organised description a person builds about physical, academic, social and emotional qualities through interaction and feedback. Self-esteem evaluates personal worth, self-efficacy is belief in capability for a particular task, as Bandura emphasised, and self-regulation monitors and controls action toward goals, including delay of gratification. The Western account stresses firmer self-group boundaries and individualism, while the Indian account allows shifting boundaries, interdependence and harmonious coexistence with the group in relationships.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Compare type and trait approaches to personality, naming Allport, Cattell, Eysenck and the Big Five.",
+      "answer": "Type approaches place people into broad, largely exclusive categories that cluster traits, such as introvert or extrovert. Trait approaches instead locate people by degree on specific dimensions, from Allport's cardinal, central and secondary traits to Cattell's source traits, Eysenck's extraversion, neuroticism and psychoticism, and Costa and McCrae's Big Five. OCEAN summarises these five as openness, conscientiousness, extraversion, agreeableness and neuroticism, describing tendencies rather than fixed destinies.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Describe Freud's id, ego and superego correctly, distinguishing them from later psychodynamic emphases.",
+      "answer": "In Freud's psychodynamic account, the id seeks gratification of instinctual drives, the ego mediates with reality, and the superego represents conscience and ideals. Unconscious, preconscious and conscious levels are distinguished, and early psychosexual experience with fixation was used to explain later tendencies. Jung later stressed collective unconscious and archetypes, Adler inferiority and social interest, and Horney basic anxiety and interpersonal relations, so Freud's three structures should not be interchanged with these later emphases in answers.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Contrast self-report inventories with projective techniques for assessing personality.",
+      "answer": "Self-report inventories such as MMPI, Cattell's 16 PF and Eysenck's questionnaire use structured questions scored against norms, but responses can reflect insight, honesty or social desirability. Projective techniques present unstructured stimuli, as in Rorschach inkblots or TAT stories, usually without stating the scoring purpose and without right or wrong answers. Responses are interpreted qualitatively as projections of motives and feelings, requiring expert judgement rather than simple norm-based scoring alone.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-3-meeting-life-challenges": [
+    {
+      "question": "Explain Lazarus's appraisal processes and Selye's General Adaptation Syndrome, and describe effects of chronic stress on functioning and health.",
+      "answer": "Lazarus distinguished primary appraisal, judging an event irrelevant, benign, threatening, harmful or challenging, from secondary appraisal of coping resources and options. This explains differing responses to the same examination. Selye's General Adaptation Syndrome then describes alarm, resistance and exhaustion under prolonged demand. Short activation can be adaptive, but chronic stress disturbs attention, memory, mood and sleep, strains health and may suppress immunity through pathways studied in psychoneuroimmunology over time.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Describe task-oriented, emotion-oriented and avoidance-oriented coping, with internal and external resources and Stress Inoculation Training.",
+      "answer": "Endler and Parker distinguished task-oriented coping through problem solving and planning, emotion-oriented coping through support seeking and regulating distress, and avoidance-oriented coping through distraction or denial. Internal resources include self-esteem, self-efficacy and optimism; external resources include social support, time and money. Avoidance may bring short relief while leaving stressors unchanged, whereas Meichenbaum's Stress Inoculation Training builds skills through conceptualisation, rehearsal and application with follow-through in structured practice.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish a stressor, a major life event, a daily hassle and a traumatic event as sources of stress.",
+      "answer": "A stressor is any event or condition disturbing equilibrium; stress is the response pattern. Major life events require readjustment and were measured in Holmes-Rahe Social Readjustment Rating Scale studies. Daily hassles are minor recurring irritations such as traffic or interruptions whose effects accumulate, while traumatic events are extreme experiences that can overwhelm usual coping. Classify by scale and duration, not by inconvenience alone, though repeated small stressors sustain prolonged strain over weeks.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Define positive health, life skills and resilience in the sense used in this chapter.",
+      "answer": "Positive health, following WHO, means complete physical, mental and social well-being rather than merely absence of disease. Life skills such as decision making, problem solving, communication, empathy, self-awareness and coping with emotions support everyday adaptation. Resilience is positive adaptation and recovery despite adversity, aided by supportive relationships, competence, optimism, meaning and learned coping skills. It does not mean a person never experiences stress or remains unaffected by serious challenges encountered.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-4-psychological-disorders": [
+    {
+      "question": "Explain the four criteria of abnormality, the purpose of DSM-5 and ICD classification, and the bio-psycho-social and diathesis-stress explanations.",
+      "answer": "Abnormality is judged through deviation, distress, dysfunction and danger, interpreted with culture, duration, intensity and impairment rather than any single odd behaviour. Classification systems such as APA's DSM-5 and WHO's ICD organise syndromes to support communication, research and intervention planning. Explanations favour interaction: bio-psycho-social factors combine, and diathesis-stress theory proposes predisposition may be expressed under stress. Categories describe recurring patterns for academic study and must not be used to label or stigmatise individuals casually.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "For examination classification, distinguish anxiety, obsessive-compulsive, depressive, bipolar and schizophrenia spectrum patterns by their core features.",
+      "answer": "Examination classification distinguishes patterns by core features. Anxiety disorders centre on excessive fear, panic or phobias; obsessive-compulsive patterns involve unwanted obsessions and neutralising compulsions. Depressive disorders involve sustained low mood and loss of interest, bipolar disorders alternate manic or hypomanic episodes with depressive episodes, and schizophrenia spectrum involves delusions, hallucinations, disorganised speech or behaviour plus negative symptoms such as avolition and diminished expression. Schizophrenia is not split personality.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish anorexia nervosa, bulimia nervosa and binge-eating disorder in academic classification terms.",
+      "answer": "For academic classification, anorexia nervosa involves significantly low weight with intense fear of weight gain. Bulimia nervosa involves recurrent binge eating followed by inappropriate compensatory behaviour. Binge-eating disorder involves recurrent binges without the regular compensatory pattern seen in bulimia. Weight alone does not separate all three because binge frequency, compensation and weight pattern together define the group distinctions presented in NCERT. These descriptions support examination understanding and are not criteria for judging any individual personally here.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is the difference between positive and negative symptoms in schizophrenia spectrum descriptions?",
+      "answer": "In schizophrenia spectrum descriptions, positive symptoms add experiences such as delusions and hallucinations, whereas negative symptoms reduce functioning through diminished emotional expression, avolition, anhedonia and alogia. Disorganised speech, behaviour and cognitive difficulties may also appear. This polarity matters because positive does not mean favourable and negative does not mean merely sad; the terms indicate presence versus absence of expected functions during assessment in the DSM-5 framing used.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-5-therapeutic-approaches": [
+    {
+      "question": "Compare psychodynamic, behaviour, cognitive and humanistic approaches by their assumptions about problems and their identifying techniques.",
+      "answer": "Psychodynamic therapy assumes unconscious conflict and early experience maintain problems and uses free association, dream analysis and interpretation of resistance and transference for insight. Behaviour therapy treats problems as learned responses and relearns them through desensitisation, exposure, token economy or modelling. Cognitive therapy disputes irrational beliefs and automatic thoughts, while CBT combines restructuring with behavioural methods. Humanistic therapy is non-directive, offering empathy, unconditional positive regard and congruence to support growth and self-actualisation.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Describe the steps and principle of Wolpe's systematic desensitisation.",
+      "answer": "Systematic desensitisation, associated with Wolpe, first builds a hierarchy from least to most feared situations. The client learns relaxation and then gradually faces each step while relaxed, applying reciprocal inhibition so incompatible relaxation replaces anxiety. Progress continues only as each level becomes manageable. This graded procedure is a behaviour therapy because it directly relearns fear responses through exposure paired with relaxation, rather than interpreting unconscious conflict or disputing beliefs as in cognitive approaches described here.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish Ellis's Rational Emotive Behaviour Therapy from Beck's cognitive therapy and from combined CBT.",
+      "answer": "Ellis's Rational Emotive Behaviour Therapy uses A-B-C: activating event, beliefs about it and consequences, then disputes irrational beliefs. Beck's cognitive therapy identifies automatic thoughts, cognitive distortions and dysfunctional schemas, including negative patterns, and tests them collaboratively. CBT combines such belief work with behavioural techniques. Thus Ellis emphasises disputing irrational beliefs after an event, Beck structured testing of thoughts and schemas, and CBT broader integration of cognitive restructuring plus action-oriented methods for distress maintained together.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "List the components of rehabilitation and state its goal beyond symptom reduction.",
+      "answer": "Rehabilitation aims beyond symptom reduction toward improved functioning, self-sufficiency and quality of life. Its components include occupational therapy building work discipline and skills, social skills training through modelling, role play and instruction, cognitive retraining for attention, memory and executive functions, and vocational training toward productive employment. Rehabilitation thus restores everyday community functioning and productive participation, complementing specialist-led approaches described academically in this chapter without offering personalised guidance or recommendations.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-6-attitude-and-social-cognition": [
+    {
+      "question": "Explain the A-B-C components of attitude, its formation routes, and change through balance, dissonance and Mohsin's two-step concept.",
+      "answer": "Attitudes contain affective feelings, behavioural readiness and cognitive beliefs toward an attitude object, described as ABC components. They form through association, reward and punishment, modelling, group norms, information and personal experience. Change may follow Heider's balance pressure in a P-O-X triangle, Festinger's cognitive dissonance after inconsistent cognitions, or Mohsin's two-step identification followed by internalisation. Central, extreme and negative attitudes generally resist change more than peripheral, mild or positive ones in persuasion contexts studied.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "What did LaPiere's study show about the attitude-behaviour relationship, and when is consistency stronger?",
+      "answer": "LaPiere travelled with a Chinese couple in the 1930s and found hotels and restaurants served them, although later letters indicated establishments would not accept Chinese guests. Verbal attitude and actual behaviour therefore diverged in that specific situation. Consistency improves when attitudes are specific, directly experienced and accessible, measured at the same level as behaviour, and supported by social norms. General verbal statements alone are weaker predictors of a particular act than matched specific attitudes predict behaviour.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish stereotype, prejudice and discrimination, and name strategies for handling prejudice.",
+      "answer": "Stereotype is a generalised cognitive belief about a group, prejudice is a negative affective evaluation or predisposition toward its members, and discrimination is unfair behavioural denial of rights, services or opportunities. They need not coincide perfectly. Prejudice is supported by learning, conformity, in-group favouritism, competition, threat and scapegoating. Reduction strategies include correcting information, equal-status cooperative contact with common goals, perspective taking, counter-stereotypical representation and legislation enforcing equal rights for all groups consistently.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Using Heider's P-O-X triangle, show how balance can be restored when P likes O, O likes X, but P dislikes X.",
+      "answer": "If P likes O, O likes custom X, but P dislikes X, Heider's P-O-X triangle contains two positive and one negative relation, creating imbalance. Balance can be restored when exactly one relation changes: P may like X, O may dislike X, or P may dislike O. The result is either three positives or two negatives with one positive. This consistency pressure explains change without invoking Festinger's dissonance discomfort or Mohsin's identification and internalisation sequence described separately.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-7-social-influence-and-group-processes": [
+    {
+      "question": "Define a group, distinguish primary, secondary and reference groups, and differentiate conformity, compliance and obedience with Asch and Sherif cues.",
+      "answer": "A group requires interdependence, shared goals, roles, status and norms, unlike a mere aggregate of spectators. Primary groups are small and intimate, secondary groups larger and task-focused, while reference groups guide comparison or aspiration. Conformity shifts behaviour toward group norms, compliance accedes to a direct request and obedience follows authority. Asch showed public conformity to a unanimous majority, Sherif showed emerging norms, and dissent or private responses sharply reduce conformity pressure overall.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish social loafing, group polarisation and groupthink with their defining conditions.",
+      "answer": "Social loafing is reduced effort when individual contribution is unidentifiable and responsibility is diffused. Group polarisation strengthens the group's initial leaning after discussion, so cautious groups become more cautious and risky groups more risky rather than always becoming riskier. Groupthink, described by Janis, occurs when cohesion and unanimity pressure suppress dissent, creating illusions of agreement as illustrated by the Bay of Pigs decision. Identifiability, dissent and critical leadership counter these distinct group risks.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain Sherif's superordinate goals finding and name wider strategies for resolving intergroup conflict.",
+      "answer": "In Sherif's summer camp experiments, competition between teams produced hostility, which declined when superordinate goals requiring joint effort were introduced, such as fixing a shared water supply neither team could repair alone. Such goals are valued by both groups and achievable only together. Wider resolution also uses negotiation, mediation by a third party, arbitration or legislation for fair enforceable rules, plus equitable resources, accurate communication and equal-status cooperative contact to prevent renewed escalation between groups.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How does Tajfel's social identity theory use categorisation, identification and comparison, as shown in minimal group studies?",
+      "answer": "Tajfel's social identity theory describes categorisation into groups, identification with the in-group and social comparison seeking positive distinctiveness. In minimal group experiments, even arbitrary labels produced in-group favouritism in allocations. Social identity is the part of self-concept derived from valued group memberships, with emotional significance. This shows bias can arise from categorisation itself, without real competition over scarce resources, prior hostility or meaningful differences between the newly created groups being compared initially by participants.",
+      "marks": 1,
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-sociology-1-introducing-indian-society": [
+    {
+      "question": "Explain how colonial census shaped knowledge of Indian society and why modern sociologists read such sources critically. (5 marks)",
+      "answer": "Under colonial rule, census classifications, gazetteers, missionary writings and anthropological surveys made communities administratively visible across India. They supplied data on caste, tribe and religion, but often froze fluid identities into rigid categories and portrayed customs as timeless. These records served administrative needs and colonial assumptions. Modern Indian sociology therefore uses them critically, combining fieldwork, history and statistics to study how identities, power and institutions are actually lived and changed.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Match Ghurye, Srinivas, Ambedkar and Beteille with their key contributions to Indian sociology. (3 marks)",
+      "answer": "Ghurye explained caste through endogamy, hierarchy and purity-pollution and viewed tribes as assimilated backward Hindus. Srinivas developed Sanskritisation, Westernisation and dominant caste from village fieldwork. Ambedkar analysed caste as graded inequality requiring annihilation. Beteille showed in Sripuram that caste, class and power can change at different rates, so ritual rank and economic power may diverge.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "How do constitutional values help sociologists judge Indian social practices? (2 marks)",
+      "answer": "The Constitution promises justice, liberty, equality and fraternity and declares India sovereign, socialist, secular and democratic. These values provide criteria for judging untouchability, gender discrimination and communal exclusion. Sociologists study the gap between this promise and lived reality in family, caste, workplace and politics.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish sociology of India from Indian sociology. (1 mark)",
+      "answer": "The sociology of India studies Indian society using general concepts, whereas Indian sociology also highlights concepts generated from Indian experience, such as Sanskritisation and dominant caste. The distinction concerns where questions and concepts originate. It also reveals how thinkers working with Indian material can contribute concepts to sociology generally.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-10-social-movements": [
+    {
+      "question": "Describe peasant, tribal and Dalit movements in India with examples and their central claims. (5 marks)",
+      "answer": "Peasant movements resisted high revenue, eviction, debt and landlordism, later demanding remunerative prices, inputs and loan relief. Tribal movements defended land, forests and autonomy against outsiders and commercial exploitation, exemplified by Birsa Munda's revolt in Chotanagpur in 1899-1900. Dalit movements under Ambedkar challenged untouchability through education, political organisation, temple-entry and water satyagrahas; Mahad Satyagraha in 1927 asserted the right to use Chavadar tank water. These movements linked material resources with dignity and rights.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain women's and environmental movements through SEWA, Chipko and Narmada Bachao Andolan. (3 marks)",
+      "answer": "Ela Bhatt founded SEWA in Ahmedabad in 1972 to organise self-employed women workers for rights, credit and social security. Chipko began in Garhwal in 1973, when villagers, notably women, embraced trees to prevent commercial felling, linking ecology with livelihood. Narmada Bachao Andolan from the late 1980s opposed large dams over displacement of Adivasis and farmers, connecting development with rights and rehabilitation.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "How is a social movement different from a riot or crowd? (2 marks)",
+      "answer": "A social movement involves sustained collective mobilisation, shared grievances, organisation and claims on authorities over time. A riot is usually short, local and violent, without durable leadership or a programme to change social arrangements. Movements may seek reform within a system or structural transformation.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is the difference between old and new social movements? (1 mark)",
+      "answer": "Old movements centred mainly on class and material distribution, while new social movements emphasise identity, gender, environment, peace and quality of life. In India both overlap, as tribal movements may demand land, recognition and forest rights together. Material grievances and identity claims therefore often appear within the same sustained struggle.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-11-challenges-of-social-fragmentation": [
+    {
+      "question": "Explain social fragmentation and analyse its axes in caste, religion, region, gender and class. (5 marks)",
+      "answer": "Fragmentation occurs when social groups cease to share norms of equal citizenship and treat others as threats or inferiors, producing segregation and mistrust. Caste fragmentation appears through untouchability, landlessness and atrocities often triggered by rights assertion. Communal polarisation mobilises religion through rumour and violence. Regional chauvinism excludes migrants, gender inequality sustains violence and son preference, and economic insecurity marginalises informal workers. Diversity itself is not the cause; discrimination, unequal power, polarising politics and institutional failure harden boundaries.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "How do politics and media contribute to fragmentation in contemporary India? (3 marks)",
+      "answer": "Elections can integrate by forcing parties to appeal across groups, but they can also polarise when majoritarian or caste-bloc mobilisation is rewarded. Opaque money, candidates with criminal records and hate speech deepen distrust. New media spreads rumours rapidly and algorithms may amplify outrage because it holds attention, creating separate information worlds. Impartial policing, quick prosecution and compensation affect whether violence enjoys impunity.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "How can equal-status intergroup contact reduce prejudice? (2 marks)",
+      "answer": "Contact theory holds that prejudice can decline when groups cooperate on common goals as equals with institutional support. Students from different backgrounds working equally in a school cooperative, for example, may develop trust. Unequal or competitive contact does not produce the same result reliably.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Is diversity itself the cause of fragmentation? Give the sociological answer. (1 mark)",
+      "answer": "No. Diversity means plurality of religions, languages, castes and cultures that have coexisted for centuries. Fragmentation results from exclusion, discrimination, unequal development, polarising mobilisation and failure of impartial institutions. The remedy is equal dignity with recognised difference, not forced uniformity among communities.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-2-the-demographic-structure-of-the-indian-society": [
+    {
+      "question": "Describe India's demographic structure using Census 2011 and NFHS-5 and explain regional variation. (5 marks)",
+      "answer": "Census 2011 counted about 1.21 billion people, with density 382 persons per square kilometre, sex ratio 943 and literacy about 74 percent. About 68.8 percent lived in rural areas and 31.1 percent in urban areas; Scheduled Castes were about 16.6 percent and Scheduled Tribes about 8.6 percent. NFHS-5 estimated fertility near 2.0 children per woman nationally. Southern states completed transition earlier, while Bihar and Uttar Pradesh remained above replacement, so India is not demographically uniform.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain demographic transition and why population may grow even when fertility falls. (3 marks)",
+      "answer": "Demographic transition is the shift from high birth and death rates to low rates. Death rates usually fall first through food security, sanitation and medicine, while birth rates fall later with education, urbanisation, later marriage and contraception. Population still grows because many people are in reproductive ages due to earlier high fertility. This momentum adds numbers even when average family size approaches replacement level.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is the child sex ratio of 919 in Census 2011 a matter of concern? (2 marks)",
+      "answer": "The overall sex ratio was 943 females per 1000 males, but the child sex ratio for ages 0-6 was only 919 and had fallen. This suggests son preference expressed through sex selection, neglect or unequal care of girls. It is therefore a gender and rights indicator, distinct from adult survival reflected in the overall ratio.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What conditions are needed for a demographic dividend to benefit India? (1 mark)",
+      "answer": "A dividend arises when the working-age share rises relative to dependents, but it is not automatic. It requires education, skills, good health, adequate jobs and the ability of women to participate in paid work. Without these supports, a larger workforce may face unemployment and informal insecurity instead.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-3-social-structure": [
+    {
+      "question": "Compare caste, tribe and class as bases of social structure in India. (5 marks)",
+      "answer": "Caste membership is by birth into jati, preserved through endogamy and historically linked to hereditary occupation and purity-pollution ranking. Tribe refers to communities with distinctive cultures, languages and relations to land and forests, internally diverse and facing exclusion or forced assimilation. Class is based on ownership of property, occupation and market capacity and is theoretically open. In practice caste, education, region and family capital shape class chances, so the systems overlap and interact.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain Srinivas' dominant caste and the Ghurye-Elwin debate on tribes. (3 marks)",
+      "answer": "A dominant caste dominates a village through numerical strength, land ownership, economic resources and political power, even if its ritual rank is not highest. Ghurye argued tribes were assimilated into Hindu society as backward Hindus. Verrier Elwin emphasised protection of tribal distinctiveness and autonomy against exploitation. Contemporary policy combines integration with rights such as the Forest Rights Act, 2006.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish varna from jati and state two laws against untouchability. (2 marks)",
+      "answer": "Varna is the scriptural fourfold model of Brahmin, Kshatriya, Vaishya and Shudra, whereas jati is the actual birth community into which most people are born. Article 17 abolishes untouchability. The Protection of Civil Rights Act, 1955 and the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989 penalise related practices and caste violence.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How does household differ from family in Karve's discussion of kinship? (1 mark)",
+      "answer": "Household refers to co-residence and often a common kitchen, while family and kinship involve recognised ties of descent, marriage, obligation and care. Separate households in different cities may therefore remain a joint family in property and obligations. Residence alone is therefore an insufficient test of kinship jointness in Indian sociology.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-4-cultural-change": [
+    {
+      "question": "Compare Sanskritisation, Westernisation, secularisation and globalisation as processes of cultural change in India. (5 marks)",
+      "answer": "Sanskritisation, coined by Srinivas, is a caste or tribal group adopting higher twice-born customs such as vegetarianism and Sanskritic rituals to claim higher positional status within hierarchy. Westernisation refers to changes through British rule and western contact, including English education, law, railways and individualism, often uneven in depth. Secularisation means declining religious authority over institutions, uneven in India where public religion remains strong. Globalisation works through transnational media, markets and migration, producing both homogenisation and glocal adaptation.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain Yogendra Singh's view on modernisation and tradition in India. (3 marks)",
+      "answer": "Yogendra Singh argued that modernisation in India often occurs through tradition rather than simply replacing it. Values such as rationality, universalism and achievement are adapted by families, castes and religious bodies. A caste association may preserve ritual identity while running English-medium schools or using digital media, showing that tradition is reinterpreted for present needs.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "What is glocalisation? Give one suitable example. (2 marks)",
+      "answer": "Glocalisation is the adaptation of a global product, format or practice to local language, taste and custom. For example, a global food chain may sell region-specific vegetarian menus and local-language advertisements in India. The form remains global, while content becomes locally meaningful.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State one limit of Sanskritisation as a route to mobility. (1 mark)",
+      "answer": "Sanskritisation usually improves a group's claimed position within hierarchy rather than abolishing hierarchy itself. Success also depends on economic or political gains and recognition by higher castes, not ritual copying alone. The process may also be contested by established higher groups defending their established privileges.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-5-the-story-of-indian-democracy": [
+    {
+      "question": "Describe the phases of Indian democracy from 1950 to the coalition and Mandal era. (5 marks)",
+      "answer": "India adopted universal adult franchise in 1950, initially at age 21, despite low literacy and poverty, with one person, one vote and one value. The first general election followed in 1951-52. Rajni Kothari described the early Congress system of dominance with opposition partly accommodated inside factions. After the Emergency of 1975-77, competitive politics widened. OBC reservation was implemented in 1990 following the Mandal moment, and from 1989 coalition governments and regional parties federalised national politics.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "How did the 73rd and 74th Amendments deepen democracy beyond national elections? (3 marks)",
+      "answer": "The 73rd and 74th Amendments of 1992 constitutionally recognised panchayats and municipalities with regular elections and reservations, including provision for women in many states. This brought representation closer to villages and cities and widened participation of Scheduled Castes, Scheduled Tribes and women. Democracy thereby extended into local governance, although money power, criminalisation and unequal access remain challenges.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "What was distinctive about India's adoption of universal franchise in 1950? (2 marks)",
+      "answer": "All adult citizens received voting rights at the founding itself, without waiting for literacy or development, unlike gradual expansion in many older democracies. Article 326 provided adult suffrage, and the voting age was later lowered to 18 by the 61st Amendment in 1988.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Who described the Congress system and what did it mean? (1 mark)",
+      "answer": "Rajni Kothari used Congress system for the early decades when Congress dominated national politics while opposition parties and dissent were partly accommodated within Congress factions and partly operated outside it. The term therefore describes dominance with managed opposition, not single-party rule without competition.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-6-changing-economic-organisation": [
+    {
+      "question": "Trace India's economic organisation from colonial land revenue through planning and Green Revolution to liberalisation. (5 marks)",
+      "answer": "Colonial systems such as zamindari through intermediaries, ryotwari directly from cultivators and mahalwari through village bodies imposed heavy revenue demands and promoted commercial crops, often increasing peasant debt and weakening artisan production. After independence, planning from 1951 created a mixed economy with public sector industry, land reforms and import substitution. The Green Revolution from the mid-1960s raised food output through HYV seeds, irrigation and fertilisers, mainly in Punjab, Haryana and western Uttar Pradesh. Liberalisation from 1991 opened trade, investment and services.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Analyse informal work in India and explain the agriculture employment-output contrast. (3 marks)",
+      "answer": "Most workers remain in informal employment without written contracts, regular wages or social security, including construction, domestic work, vending, home-based production and platform gig work. Agriculture employs roughly two-fifths to 46 percent of workers in recent surveys but produces under one-fifth of gross value added. This indicates low output per worker, disguised unemployment and incomplete movement into industry and services.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish zamindari, ryotwari and mahalwari revenue systems briefly. (2 marks)",
+      "answer": "Zamindari collected revenue through intermediary zamindars, classically under Permanent Settlement in Bengal from 1793. Ryotwari collected directly from cultivators in much of Madras and Bombay presidencies. Mahalwari collected through village bodies or mahals in parts of the north and west. Direct settlement did not necessarily mean security from demand and debt.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What does LPG stand for in India's 1991 reforms? (1 mark)",
+      "answer": "LPG stands for liberalisation, privatisation and globalisation. The 1991 package included industrial delicensing, trade openness, foreign investment and financial reform, encouraging rapid growth of information technology and business services. It nevertheless did not formalise most employment in India, where informal and contract work remained widespread.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-7-challenges-of-unity-in-diversity": [
+    {
+      "question": "Explain how linguistic states, federalism and common citizenship strengthened unity in diversity in India. (5 marks)",
+      "answer": "At independence India integrated hundreds of princely states under a common Constitution while federalism allowed states to govern subjects closer to people. The States Reorganisation Act of 1956 created linguistic states, recognising language identities within the Union rather than abolishing them. This reduced fear of cultural domination and allowed participation in education and politics through one's language. Common citizenship linked rights across region, religion and caste, showing that unity rests on constitutional accommodation, not uniformity of language, religion or culture.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish communalism, casteism and exclusionary regionalism as threats to integration. (3 marks)",
+      "answer": "Communalism treats religious communities as separate political blocs where one can gain only at another's expense, mobilised through rumour and polarisation. Casteism makes caste loyalty supreme over citizenship, producing discrimination and violence. Regionalism becomes chauvinism when pride turns into sons-of-the-soil campaigns against migrants. Ordinary religious practice, cultural pride or developmental demands are distinct from these exclusionary forms.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "How does Indian secularism support unity without demanding uniformity? (2 marks)",
+      "answer": "Indian secularism means equal respect for all religions and principled distance by the state, rather than a strict wall of separation or abandonment of religion. The state may engage with religion to protect freedom, equality and reform, while federalism and minority rights under Articles 29 and 30 protect difference.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "When were linguistic states created in India? (1 mark)",
+      "answer": "Linguistic states were mainly created from 1956 following the States Reorganisation Commission and Act. This reorganisation occurred after independence and after integration of princely states, and it recognised language within a federal Union. It showed that recognition could strengthen unity rather than weaken national integration overall.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-8-social-change-and-social-order-in-rural-and-agrarian-society": [
+    {
+      "question": "Explain land reforms in India, their aims and why their record was uneven across states. (5 marks)",
+      "answer": "Land reforms sought to abolish intermediaries, secure tenants, impose ceilings on large holdings and consolidate fragmented plots. Zamindari abolition removed intermediaries between state and cultivator but did not by itself redistribute all land. West Bengal Operation Barga from 1978 recorded sharecroppers and Kerala reforms are often cited as comparatively stronger. Elsewhere landlords evaded ceilings through benami transfers to relatives or fictitious names, exemptions and poor records, while tenants were evicted before laws took effect. Legal categories therefore changed more than ownership equality.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Assess the Green Revolution's gains and social-ecological costs in rural India. (3 marks)",
+      "answer": "From the mid-1966-67 programme, HYV seeds, chemical fertilisers, pesticides, tube-wells and credit raised wheat and rice yields, especially in Punjab, Haryana and western Uttar Pradesh, achieving foodgrain self-sufficiency and buffer stocks. However, the package favoured irrigated landowners who could buy inputs, widened regional and class gaps, displaced some tenants, depleted groundwater and increased debt risk when crops or prices failed.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "What is Operation Barga and why is it significant? (2 marks)",
+      "answer": "Operation Barga was a West Bengal programme from 1978 that recorded sharecroppers, or bargadars, to protect them from arbitrary eviction and secure their rights. It is cited as a relatively effective state-level tenancy reform because recording tenant status was essential for enforcement.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State the employment guarantee provided by MGNREGA, 2005. (1 mark)",
+      "answer": "The Mahatma Gandhi National Rural Employment Guarantee Act guarantees up to 100 days of wage employment per rural household per year to households that demand such work. It is a demand-driven right to work, intended to provide a wage floor and reduce distress migration locally.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-9-social-change-and-social-order-in-urban-society": [
+    {
+      "question": "Define a census town and explain the governance gap it creates in urban India. (5 marks)",
+      "answer": "The Census counts statutory towns notified by governments and also census towns meeting demographic criteria: population at least 5,000, density at least 400 persons per square kilometre, and at least 75 percent of male main workers in non-agricultural activities. Many census towns satisfy these conditions and are counted urban, yet lack an elected municipality. Residents therefore face urban densities and non-farm economies without statutory urban local government, affecting water, sanitation, representation and services. Urban growth also occurs through reclassification, not only migration.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Describe megacities, slums and informal work and explain their interconnection. (3 marks)",
+      "answer": "Metropolises concentrate headquarters, finance, media, universities and specialised services, including technology services in Bengaluru and Hyderabad, but also generate high rents, congestion and service pressure. Slums and informal settlements provide housing for workers excluded from planned housing markets. These residents supply construction, domestic work, transport, waste recycling and street commerce on which formal city life depends, despite insecure tenure and poor services.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "What did the 74th Amendment do for urban governance? (2 marks)",
+      "answer": "The 74th Amendment of 1992 gave constitutional status to municipalities and nagar panchayats, with elections and reservations. In practice state governments control many functions, municipal finance is weak, and parastatal agencies often run water, transport and development, fragmenting accountability. Own-source revenue remains limited, increasing dependence on higher governments.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What was India's urban share in Census 2011? (1 mark)",
+      "answer": "Urban population was 31.1 percent in Census 2011, while 68.8 percent lived in rural areas. Cities nevertheless carry disproportionate economic weight, output, services and aspirations despite being a population minority. Their economic importance therefore exceeds their numerical population share nationally.",
       "marks": 1,
       "tag": "Board"
     }

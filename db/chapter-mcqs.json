@@ -4939,6 +4939,538 @@
       "tag": "Board"
     }
   ],
+  "c11-psychology-1-what-is-psychology": [
+    {
+      "question": "Which pairing correctly links a school of psychology to its central question and method?",
+      "options": [
+        "Functionalism breaks consciousness into elements through introspection",
+        "Structuralism asks how mental processes help adaptation",
+        "Behaviourism studies observable stimulus-response relations and conditioning",
+        "Gestalt says a whole is only the sum of its separate parts"
+      ],
+      "correctIndex": 2,
+      "explanation": "Behaviourism focused on observable, learnable stimulus-response relations. The first two options swap structuralism and functionalism, while Gestalt stressed organised wholes rather than mere sums of parts.",
+      "tag": "Board"
+    },
+    {
+      "question": "In 1879 Wundt's experimental laboratory was established at which place, marking a landmark year?",
+      "options": [
+        "Leipzig, Germany",
+        "Calcutta, India",
+        "Vienna, Austria",
+        "New York, United States"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wundt founded the first experimental psychology laboratory at Leipzig in 1879. Calcutta University laboratory followed in 1915 under Girindrasekhar Bose, so the place-year pairing must not be swapped.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly distinguishes a psychologist from a psychiatrist as professions?",
+      "options": [
+        "A psychologist is automatically a medical doctor who prescribes medicine",
+        "A psychiatrist only studies observable behaviour and rejects all mental processes",
+        "Both titles are interchangeable names for the same training and legal role",
+        "A psychiatrist is a medical doctor who can prescribe medicine, unlike a psychologist"
+      ],
+      "correctIndex": 3,
+      "explanation": "The profession titles differ in training and role. A psychiatrist is a medical doctor who can prescribe medicine, whereas a psychologist is not automatically a medical doctor.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-2-methods-of-enquiry-in-psychology": [
+    {
+      "question": "What does a correlation coefficient of minus one indicate about the relation between two variables?",
+      "options": [
+        "No linear relation exists between the variables",
+        "A perfect negative relation, where increases in one accompany decreases in the other",
+        "A perfect positive relation between the two variables",
+        "Proof that the first variable directly causes the second"
+      ],
+      "correctIndex": 1,
+      "explanation": "Coefficients run from minus one for a perfect negative relation through zero for no linear relation to plus one for perfect positive. Correlation shows association and never by itself proves causation.",
+      "tag": "Board"
+    },
+    {
+      "question": "A test gives the same score every time but measures reading habit, not intelligence. How is it best described?",
+      "options": [
+        "Reliable in consistency but lacking validity for intelligence",
+        "Valid but unreliable for its claimed purpose",
+        "Both reliable and valid for intelligence",
+        "Neither reliable nor valid in any sense"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reliability is consistency, while validity is measuring the intended attribute. A consistently wrong measure can be reliable yet invalid, a frequent swap in test questions.",
+      "tag": "Board"
+    },
+    {
+      "question": "In a well-designed experiment on music and recall, which variable arrangement is correct?",
+      "options": [
+        "The dependent variable is manipulated and the independent variable is measured",
+        "Correlation alone is manipulated to prove causation",
+        "A case study of one student generalises causation best",
+        "The independent variable is manipulated, the dependent variable measured, and extraneous factors controlled"
+      ],
+      "correctIndex": 3,
+      "explanation": "Experiments manipulate the independent variable, measure the dependent variable and control extraneous variables, often with random assignment. Correlation and single case studies do not give the same causal strength.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-3-human-development": [
+    {
+      "question": "A child grasps that quantity remains the same despite appearance changing from a short wide glass to a tall narrow glass. Which Piaget stage is shown?",
+      "options": [
+        "Sensorimotor stage with object permanence",
+        "Preoperational stage with egocentrism and no conservation",
+        "Concrete operational stage with conservation",
+        "Formal operational stage with abstract hypothetical reasoning"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conservation of quantity and logical operations on concrete objects characterise the concrete operational stage from about seven to eleven years. Object permanence belongs earlier and abstract hypothetical thought later.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which Erikson crisis belongs to adolescence rather than infancy or middle childhood?",
+      "options": [
+        "Identity versus role confusion",
+        "Trust versus mistrust",
+        "Industry versus inferiority",
+        "Integrity versus despair"
+      ],
+      "correctIndex": 0,
+      "explanation": "Identity versus role confusion is Erikson's adolescent crisis. Trust versus mistrust is infancy, industry versus inferiority is middle childhood, and integrity versus despair belongs to later adulthood.",
+      "tag": "Board"
+    },
+    {
+      "question": "During which prenatal stage are major organs forming and harmful influences especially risky?",
+      "options": [
+        "Germinal stage in the first two weeks only",
+        "Foetal stage from week nine to birth",
+        "Sensorimotor stage after birth",
+        "Embryonic stage, about weeks three to eight"
+      ],
+      "correctIndex": 3,
+      "explanation": "The embryonic stage from about weeks three to eight involves organ formation and high sensitivity to teratogens. The germinal stage is implantation and the foetal stage is later growth and refinement.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-4-sensation-attention-and-perception": [
+    {
+      "question": "Under specified conditions, the minimum intensity detected in about half the trials is called what?",
+      "options": [
+        "Just noticeable difference or differential threshold",
+        "Absolute threshold",
+        "Sensory adaptation effect",
+        "Perceptual constancy limit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Absolute threshold is the minimum detected about half the time. The just noticeable difference is the smallest detectable change, and Weber's law relates that change proportionally to base intensity.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which retinal cell pairing correctly matches rod and cone functions in vision?",
+      "options": [
+        "Rods support colour and detail, cones support low-light vision",
+        "Both rods and cones only register sound vibrations",
+        "Rods support low-light vision, cones support colour and detail",
+        "Cones transduce chemical taste signals in the retina"
+      ],
+      "correctIndex": 2,
+      "explanation": "In the retina, rods handle low-light vision and cones handle colour and detail. Swapping these functions is a common trap, while hearing and taste depend on other receptors.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which depth cue requires two eyes and is therefore classified as binocular?",
+      "options": [
+        "Linear perspective",
+        "Texture gradient",
+        "Relative size",
+        "Retinal disparity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Retinal disparity comes from the two eyes receiving slightly different images and is binocular. Linear perspective, texture gradient and relative size are monocular cues usable with one eye.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-5-learning": [
+    {
+      "question": "In Pavlov's conditioning of dogs, which pairing of stimulus and response terms is correct?",
+      "options": [
+        "Bell is UCS and food is CS",
+        "Salivation to food is CR and salivation to bell is UCR",
+        "Food is UCS, salivation to food is UCR, bell becomes CS, salivation to bell is CR",
+        "Bell salivation before pairing is the conditioned response"
+      ],
+      "correctIndex": 2,
+      "explanation": "Food naturally elicits salivation as UCS and UCR. After pairing, the bell becomes the conditioned stimulus eliciting the conditioned response of salivation.",
+      "tag": "Board"
+    },
+    {
+      "question": "Removing a noisy drill after a class becomes quiet, so quiet behaviour increases, is an example of what?",
+      "options": [
+        "Negative reinforcement",
+        "Positive punishment",
+        "Negative punishment",
+        "Positive reinforcement only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negative reinforcement removes an aversive stimulus and increases behaviour. Punishment aims to decrease behaviour, so the direction of change separates reinforcement from punishment in every example.",
+      "tag": "Board"
+    },
+    {
+      "question": "Sultan the chimpanzee suddenly used tools to solve a problem after a period of impasse. Which learning is illustrated?",
+      "options": [
+        "Latent learning formed without reward in a maze",
+        "Observational learning through attention, retention, reproduction and motivation",
+        "Classical conditioning of salivation to a bell",
+        "Insight learning through sudden restructuring of the problem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kohler described Sultan's sudden tool use as insight learning. Latent learning was Tolman's maze work, observational learning was Bandura's modelling, and bell salivation was Pavlov's classical conditioning.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-6-human-memory": [
+    {
+      "question": "Miller's estimate of short-term memory capacity refers to seven plus or minus two what?",
+      "options": [
+        "Individual digits regardless of grouping",
+        "Years of retention in long-term memory",
+        "Chunks or meaningful units of information",
+        "Seconds of sensory iconic duration"
+      ],
+      "correctIndex": 2,
+      "explanation": "Miller's limit is seven plus or minus two chunks, not raw digits. Chunking regroups information into meaningful units, extending effective capacity while duration without rehearsal remains only tens of seconds.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which set correctly assigns functions in Baddeley and Hitch's working memory model?",
+      "options": [
+        "Central executive stores only visual images permanently",
+        "Phonological loop handles speech-based information under executive control",
+        "Visuospatial sketchpad is responsible for moral evaluation",
+        "Short-term store is passive and cannot manipulate information"
+      ],
+      "correctIndex": 1,
+      "explanation": "Working memory is active: the phonological loop handles speech-based material, the visuospatial sketchpad handles images and layout, and the central executive controls attention across subsystems.",
+      "tag": "Board"
+    },
+    {
+      "question": "Learning the English version of a list disrupts recall of the Hindi version learned earlier. Which interference is this?",
+      "options": [
+        "Retroactive interference, where new learning blocks old",
+        "Proactive interference, where old learning blocks new",
+        "Trace decay from lack of rehearsal alone",
+        "Retrieval failure from absent sensory traces"
+      ],
+      "correctIndex": 0,
+      "explanation": "Later learning blocking earlier recall is retroactive interference. The reverse direction, old blocking new, is proactive interference, and both differ from decay or cue-based retrieval failure.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-psychology-7-thinking": [
+    {
+      "question": "Which statement correctly distinguishes deductive from inductive reasoning?",
+      "options": [
+        "Deduction is probabilistic, induction must follow necessarily",
+        "Deduction necessarily follows from true premises, induction generalises probably",
+        "Both forms guarantee conclusions regardless of premises",
+        "Induction moves from a general rule to a forced conclusion only"
+      ],
+      "correctIndex": 1,
+      "explanation": "A valid deduction must follow if premises are true, like a syllogism. Induction moves from observations to a general conclusion whose truth is probable but not guaranteed.",
+      "tag": "Board"
+    },
+    {
+      "question": "Failing to use a tack box as a candle platform because it is seen only as a container shows which obstacle?",
+      "options": [
+        "Functional fixedness",
+        "Availability heuristic",
+        "Anchoring effect",
+        "Latent inhibition process"
+      ],
+      "correctIndex": 0,
+      "explanation": "Functional fixedness is seeing an object only in its usual function, as in Duncker's candle problem. Mental set is repeating a familiar method, while availability and anchoring are judgement heuristics.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which language theory pairing correctly matches thinker to central proposal?",
+      "options": [
+        "Skinner proposed an innate language acquisition device",
+        "Chomsky stressed only imitation and reinforcement",
+        "Vygotsky stressed social interaction and internalisation of speech",
+        "Whorf's strong determinism that language wholly determines thought is accepted"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vygotsky emphasised social interaction becoming inner speech. Skinner stressed imitation and reinforcement, Chomsky proposed the innate device, and strong linguistic determinism is rejected while weaker influence is accepted.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-sociology-1-sociology-and-society": [
+    {
+      "question": "According to C. Wright Mills, when many workers lose jobs after factory closures, this is best classified as:",
+      "options": [
+        "A personal trouble located only in individual biography",
+        "A public issue linked to economic structure and history",
+        "A result of common sense and ethnocentrism alone",
+        "A micro interaction with no institutional dimension"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mills distinguished private trouble affecting one person in a limited setting from a public issue affecting many and rooted in social structure. Mass unemployment requires structural explanation.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing of thinker and central idea is correctly matched for CUET UG?",
+      "options": [
+        "Auguste Comte - verstehen and subjective meaning",
+        "Karl Marx - positivist consensus and social facts",
+        "Max Weber - interpretive understanding of social action",
+        "Emile Durkheim - class conflict and historical materialism"
+      ],
+      "correctIndex": 2,
+      "explanation": "Weber stressed interpretive understanding, or verstehen, of action. Comte is positivism, Durkheim social facts and solidarity, and Marx production and class conflict.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which set correctly lists the three vast changes linked to the emergence of modern sociology in Europe?",
+      "options": [
+        "Enlightenment, French Revolution and Industrial Revolution",
+        "Colonial census, Green Revolution and liberalisation",
+        "Sanskritisation, Westernisation and globalisation",
+        "Survey method, fieldwork and life history research"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nineteenth-century sociology emerged amid Enlightenment reason, revolutionary politics for sovereignty and equality, and industrial urbanisation with new class divisions.",
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-2-terms-concepts-and-their-use-in-sociology": [
+    {
+      "question": "Which of the following is correctly classified as a primary group in Cooley's sense?",
+      "options": [
+        "All Hindi newspaper readers in a city sharing a trait",
+        "Commuters waiting silently at a bus stop",
+        "A large university department with formal rules",
+        "A small joint family with face-to-face intimate interaction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Primary groups are small, intimate and face-to-face, such as family or close friends. Readers form a category, commuters an aggregate, and a university department a secondary group.",
+      "tag": "Board"
+    },
+    {
+      "question": "A nurse earns her position through training while daughter status comes through kinship. This illustrates:",
+      "options": [
+        "Ascribed status and achieved status within one status set",
+        "Formal control and informal control in the workplace",
+        "Gemeinschaft and Gesellschaft in a hospital setting",
+        "Stratification and socialisation as identical processes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Linton distinguished ascribed status assigned by birth-like criteria from achieved status earned by effort. A person holds many such statuses together.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Peer disapproval and gossip guiding behaviour without any court action is an example of:",
+      "options": [
+        "Formal social control through codified law",
+        "Informal social control through norms and sanctions",
+        "Ascribed status attached to a formal office",
+        "Role conflict between two achieved statuses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Informal control works through custom, praise, ridicule, gossip and stigma. Formal control uses written law, police, courts and administrative sanctions.",
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-3-understanding-social-institutions": [
+    {
+      "question": "Which distinction is correct between an institution and an organisation in sociology?",
+      "options": [
+        "A school building is the institution and education is the organisation",
+        "Marriage is an organisation and a wedding hall is an institution",
+        "An institution is an enduring pattern of norms and roles; a school carrying out education is an organisation",
+        "Institutions exist only when a formal office sanctions them"
+      ],
+      "correctIndex": 2,
+      "explanation": "Institutions such as marriage, schooling or the state are durable patterns. Organisations like a particular school or court carry out those patterns.",
+      "tag": "Board"
+    },
+    {
+      "question": "Among the Khasi, property passes through the female line and the youngest daughter is custodian of ancestral property. This indicates:",
+      "options": [
+        "Patrilineal descent with patrilocal residence",
+        "Matrilineal descent organising succession through mothers",
+        "Endogamy forbidding marriage outside the gotra",
+        "Polyandry as the defining form of Khasi marriage"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Khasi example illustrates matrilineal descent. It does not by itself mean that every sphere is ruled by women, nor does it define spouse number.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Weber's rational-legal authority differs from traditional authority because it rests on:",
+      "options": [
+        "Exceptional personal qualities of a charismatic leader",
+        "Sacred customs inherited over generations",
+        "Impersonal rules and legally constituted offices",
+        "Kinship descent and hereditary occupation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Traditional authority rests on custom, charismatic on exceptional personal appeal, and rational-legal on impersonal rules and office. Obedience is owed to the post, not the person.",
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-4-culture-and-socialisation": [
+    {
+      "question": "A handset and mobile towers illustrate the material dimension, beliefs about privacy illustrate the cognitive dimension, and rules about forwarding messages illustrate:",
+      "options": [
+        "The normative dimension of culture",
+        "Primary socialisation in early childhood",
+        "Ethnocentrism as defined by Sumner",
+        "Biological inheritance of acquired habits"
+      ],
+      "correctIndex": 0,
+      "explanation": "The normative dimension covers values, norms and rules of conduct. Cognitive covers ideas and beliefs, while material covers objects and technology.",
+      "tag": "Board"
+    },
+    {
+      "question": "Ogburn's culture lag is best illustrated by which situation described here?",
+      "options": [
+        "Values leading technology to invent new machines",
+        "Devices spreading faster than etiquette and law adapt",
+        "A group judging others by its own standards",
+        "Children learning language through family interaction"
+      ],
+      "correctIndex": 1,
+      "explanation": "Culture lag occurs when material culture changes faster than non-material norms and values, creating friction such as unclear rules for new devices.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Macaulay's 1835 Minute on Education is used in NCERT to illustrate which concept?",
+      "options": [
+        "Cultural relativism toward all customs",
+        "Culture lag caused by industrial machines",
+        "Value-neutral ethnography in Indian villages",
+        "Colonial ethnocentrism ranking Indian learning as inferior"
+      ],
+      "correctIndex": 3,
+      "explanation": "Macaulay disparaged Indian learning by English standards and used schooling to create intermediaries. This is ethnocentrism institutionalised through colonial education, not relativism.",
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-5-research-methods-in-sociology": [
+    {
+      "question": "A researcher surveys only friends in one elite school and generalises about working teenagers across India. The main flaws are:",
+      "options": [
+        "Participant observation and excessive reflexivity",
+        "Representative sampling and perfect question wording",
+        "Convenience sampling bias and weak operationalisation",
+        "Confidentiality and informed consent violations only"
+      ],
+      "correctIndex": 2,
+      "explanation": "A biased convenience sample cannot support national claims, however vivid the experience. Size does not cure bad sampling, and concepts like leisure must be defined consistently.",
+      "tag": "Board"
+    },
+    {
+      "question": "If years of schooling and income move together in statistics, sociologists would correctly state that this shows:",
+      "options": [
+        "Causation proved by correlation alone",
+        "A third factor may explain both variables",
+        "Participant observation is unnecessary",
+        "Interviews are always superior to surveys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Correlation shows variables move together but does not by itself prove causation. A third factor, reverse influence, time order and measurement must be examined.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which method is most suitable for understanding everyday meanings through prolonged immersion in a setting?",
+      "options": [
+        "Structured questionnaire sent to a national sample",
+        "Ethnography using participant observation and field notes",
+        "Comparing suicide rates as social facts only",
+        "A pilot survey of classmates by convenience"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ethnography involves prolonged presence, observation and detailed field notes to understand practices from inside, balancing closeness with analytical distance.",
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-6-social-stratification": [
+    {
+      "question": "For Marx, class position is primarily defined by a person's relation to:",
+      "options": [
+        "Ritual purity and hereditary occupation",
+        "Means of production and ownership of capital",
+        "Status honour and lifestyle alone",
+        "Party organisation and political office"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marx defined bourgeoisie and proletariat by ownership versus selling labour power. Exploitation arises when owners appropriate surplus produced by workers.",
+      "tag": "Board"
+    },
+    {
+      "question": "A wealthy group lacks prestige while a poorer group enjoys ritual honour. Weber explains this divergence through:",
+      "options": [
+        "Class, status and party as separate dimensions",
+        "Sanskritisation as abolition of hierarchy",
+        "Davis-Moore rewards for functional importance",
+        "Slavery as ownership of persons in law"
+      ],
+      "correctIndex": 0,
+      "explanation": "Weber separated market class, status honour and organised party power. These dimensions need not align, unlike a purely economic reduction.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which statement correctly distinguishes caste from class as stratification systems?",
+      "options": [
+        "Caste is open and class is birth-ascribed and endogamous",
+        "Both are identical because both involve income",
+        "Class is comparatively open while caste membership is ascribed at birth",
+        "Estate and slavery are more open than both systems"
+      ],
+      "correctIndex": 2,
+      "explanation": "Caste combines birth ascription, endogamy, hereditary occupation and purity ideas. Class is chiefly economic and more open, though openness must not be exaggerated.",
+      "tag": "Board"
+    }
+  ],
+  "c11-sociology-7-the-challenge-of-cultural-diversity": [
+    {
+      "question": "India is described as a state-nation rather than a pure nation-state because:",
+      "options": [
+        "One language defines all citizens of the state",
+        "Multiple cultural nations coexist within one constitutional state",
+        "The state claims force without any territory",
+        "Minorities are defined only by numerical size"
+      ],
+      "correctIndex": 1,
+      "explanation": "A state-nation accommodates several cultural communities within one polity through federalism and rights. A nation-state ideally matches one nation with one state.",
+      "tag": "Board"
+    },
+    {
+      "question": "Rajeev Bhargava's principled distance in Indian secularism means the state may:",
+      "options": [
+        "Strictly separate from all religions in every matter",
+        "Support only the majority religion's practices",
+        "Engage or disengage selectively to protect equality and freedom",
+        "Treat harmful customs as immune from reform"
+      ],
+      "correctIndex": 2,
+      "explanation": "Indian secularism protects religious freedom while permitting intervention for rights and justice. Principled distance is not a rigid wall or indifference.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which case best illustrates communalism rather than ordinary religious identity?",
+      "options": [
+        "A person celebrating a festival with family",
+        "Shared participation in a local festival by neighbours",
+        "Worship in a place of prayer according to faith",
+        "Political mobilisation claiming one religion must dominate others"
+      ],
+      "correctIndex": 3,
+      "explanation": "Communalism politicises religion into antagonistic blocs for power. Faith and community worship alone are not communalism.",
+      "tag": "Board"
+    }
+  ],
   "c12-biology-1-sexual-reproduction-in-flowering-plants": [
     {
       "question": "In double fertilization in angiosperms, the fusion of one sperm with the egg and the other sperm with the polar nuclei respectively produces:",
@@ -8774,6 +9306,690 @@
       ],
       "correctIndex": 0,
       "explanation": "Kamaraj used resignations to strengthen Congress organisation, marginalise rivals like Morarji Desai ambitions and position himself as kingmaker. It revealed factional bargaining inside the dominant party. The plan year 1963 must not be confused with election years 1952, 1957 or 1962.",
+      "tag": "Board"
+    }
+  ],
+  "c12-psychology-1-variations-in-psychological-attributes": [
+    {
+      "question": "Which theory correctly pairs Spearman's view with Gardner's contrasting view of intelligence?",
+      "options": [
+        "Spearman proposed g plus specific factors, Gardner proposed eight intelligences",
+        "Spearman proposed eight intelligences, Gardner proposed g plus s factors",
+        "Both theorists divided intelligence only into fluid and crystallised types",
+        "Both theorists reduced intelligence to a single processing score"
+      ],
+      "correctIndex": 0,
+      "explanation": "Spearman's two-factor view used general factor g plus specific factors s. Gardner opposed a single ability view with eight relatively distinct intelligences, including interpersonal and intrapersonal abilities.",
+      "tag": "Board"
+    },
+    {
+      "question": "A child's mental age is 12 years and chronological age is 10 years. What is IQ by the traditional ratio formula?",
+      "options": [
+        "83",
+        "100",
+        "120",
+        "12"
+      ],
+      "correctIndex": 2,
+      "explanation": "IQ equals mental age divided by chronological age, multiplied by 100. Substituting twelve divided by ten times one hundred gives 120, interpreted against test norms and context.",
+      "tag": "Board"
+    },
+    {
+      "question": "In Cattell's distinction, fluid intelligence differs from crystallised intelligence in which way?",
+      "options": [
+        "Fluid is learned through culture, crystallised is innate reasoning",
+        "Fluid is only mechanical aptitude, crystallised is musical creativity",
+        "Both are names for Sternberg's analytical and practical abilities",
+        "Fluid intelligence is innate reasoning with new material, crystallised is learned knowledge"
+      ],
+      "correctIndex": 3,
+      "explanation": "Cattell separated fluid intelligence based on innate capacity for reasoning with new material from crystallised intelligence built through culture and education. This must not be swapped with Sternberg's triarchic terms.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-2-self-and-personality": [
+    {
+      "question": "A student believes she can solve algebra with practice but judges herself generally unworthy. Which two self aspects are involved?",
+      "options": [
+        "Low self-efficacy for algebra and high self-esteem overall",
+        "High self-efficacy for algebra and low self-esteem overall",
+        "Self-regulation alone explains both statements",
+        "Self-concept is identical to both beliefs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Self-efficacy is task-specific belief in capability, while self-esteem is global evaluation of worth. High efficacy for one task can coexist with low general self-esteem, so the terms must not be swapped.",
+      "tag": "Board"
+    },
+    {
+      "question": "Costa and McCrae's Big Five model, remembered as OCEAN, expands to which set of factors?",
+      "options": [
+        "Openness, Conscientiousness, Extraversion, Agreeableness, Neuroticism",
+        "Optimism, Control, Empathy, Anxiety, Novelty-seeking",
+        "Obedience, Conformity, Energy, Altruism, Nervousness",
+        "Openness, Creativity, Energy, Assertiveness, Neuroticism"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Big Five are openness, conscientiousness, extraversion, agreeableness and neuroticism. Eysenck's separate dimensions were extraversion, neuroticism and psychoticism, so model names and factor lists should not be interchanged.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which assignment of Freud's personality structures to functions is correct?",
+      "options": [
+        "Id holds conscience, superego seeks pleasure, ego dreams unconsciously",
+        "Ego seeks pleasure, id holds ideals, superego mediates reality",
+        "Id is reality mediator, ego is conscience, superego is instinct",
+        "Id seeks gratification, ego mediates reality, superego holds conscience and ideals"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Freud's account the id seeks instinctual gratification, the ego manages reality, and the superego represents conscience and ideals. Swapping these functions reverses the psychodynamic model taught in the chapter.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-3-meeting-life-challenges": [
+    {
+      "question": "In Lazarus's model, judging what coping resources and options are available is called what?",
+      "options": [
+        "Primary appraisal of threat or challenge",
+        "Secondary appraisal",
+        "Exhaustion stage of adaptation",
+        "Daily hassle accumulation process"
+      ],
+      "correctIndex": 1,
+      "explanation": "Primary appraisal judges significance such as threat, harm or challenge. Secondary appraisal judges coping resources and options, explaining why the same event affects people differently.",
+      "tag": "Board"
+    },
+    {
+      "question": "What is the correct order of stages in Selye's General Adaptation Syndrome under prolonged stress?",
+      "options": [
+        "Resistance, alarm, exhaustion",
+        "Exhaustion, resistance, alarm",
+        "Alarm, exhaustion, resistance",
+        "Alarm, resistance, exhaustion"
+      ],
+      "correctIndex": 3,
+      "explanation": "Selye described alarm mobilisation, resistance maintaining adaptation, and exhaustion when resources are depleted after prolonged stress. Reordering these stages misstates the syndrome examined in the chapter.",
+      "tag": "Board"
+    },
+    {
+      "question": "Seeking information and planning a revision timetable to deal with an examination is which coping type?",
+      "options": [
+        "Avoidance-oriented coping through denial",
+        "Emotion-oriented coping through expressing feelings",
+        "Task-oriented coping through problem solving",
+        "No coping because planning is a stressor itself"
+      ],
+      "correctIndex": 2,
+      "explanation": "Task-oriented coping targets the problem through planning, information seeking and problem solving. Emotion-oriented coping regulates distress, and avoidance tries to escape the problem through distraction or denial.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-4-psychological-disorders": [
+    {
+      "question": "For academic classification, unwanted recurrent thoughts neutralised by repetitive washing best illustrate which pair?",
+      "options": [
+        "Delusions and hallucinations in psychosis",
+        "Obsessions and compulsions in OCD-related patterns",
+        "Manic episode and depressive episode alternation",
+        "Somatic symptoms and dissociative amnesia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Obsessions are unwanted recurrent thoughts or urges, while compulsions are repetitive acts performed to neutralise anxiety. Delusions are fixed beliefs in psychotic disorders and must not be swapped with obsessions.",
+      "tag": "Board"
+    },
+    {
+      "question": "Alternating elevated-energy episodes with reduced need for sleep and later sustained low mood points exam-wise to which pattern?",
+      "options": [
+        "Schizophrenia as split personality",
+        "Specific phobia of examinations",
+        "Bipolar pattern alternating manic or hypomanic and depressive episodes",
+        "Binge-eating without compensatory behaviour"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bipolar and related disorders are classified by alternation between manic or hypomanic poles and depressive episodes. Schizophrenia is a psychotic spectrum disorder, not split personality, a popular myth to avoid.",
+      "tag": "Board"
+    },
+    {
+      "question": "Recurrent binge eating followed by inappropriate compensatory behaviour best fits which eating disorder pattern?",
+      "options": [
+        "Bulimia nervosa",
+        "Anorexia nervosa with significantly low weight",
+        "Binge-eating disorder without regular compensation",
+        "Conduct disorder violating others' rights"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bulimia nervosa involves recurrent binges plus compensatory behaviour. Anorexia centres on significantly low weight and fear of gain, while binge-eating disorder lacks regular compensation.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-5-therapeutic-approaches": [
+    {
+      "question": "Gradually facing feared situations from least to most intense while relaxed is the core of which technique?",
+      "options": [
+        "Free association and dream interpretation",
+        "Systematic desensitisation using reciprocal inhibition",
+        "Aversion conditioning with punishment",
+        "Unconditional positive regard and reflection"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wolpe's systematic desensitisation pairs relaxation with gradual exposure up a hierarchy, using reciprocal inhibition. Free association signals psychodynamic work, while reflection and regard signal Rogers's client-centred therapy.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which theorist-technique pairing is correctly matched to its therapy family?",
+      "options": [
+        "Ellis developed client-centred reflection therapy",
+        "Rogers developed A-B-C disputing of irrational beliefs",
+        "Beck used free association to interpret transference",
+        "Ellis used A-B-C disputing, Beck tested automatic thoughts and schemas"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ellis's Rational Emotive Behaviour Therapy disputes irrational beliefs in A-B-C, while Beck's cognitive therapy tests automatic thoughts, distortions and schemas. Rogers is associated with empathy, unconditional positive regard and congruence.",
+      "tag": "Board"
+    },
+    {
+      "question": "Free association, dream analysis and interpretation of resistance and transference identify which therapy approach?",
+      "options": [
+        "Behaviour therapy through token economy and modelling",
+        "Humanistic client-centred therapy through reflection",
+        "Psychodynamic therapy seeking insight into unconscious conflict",
+        "Biomedical therapy through prescribed medication classes"
+      ],
+      "correctIndex": 2,
+      "explanation": "These techniques belong to psychodynamic therapy rooted in Freud, aimed at insight into unconscious conflict and early experience. Token economy is behavioural and reflection with regard is humanistic.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-6-attitude-and-social-cognition": [
+    {
+      "question": "Believing trees cool streets, feeling pleased in greenery, and joining a plantation drive show which attitude components?",
+      "options": [
+        "Only affective feelings toward the object",
+        "Cognitive belief, affective feeling and behavioural readiness in ABC",
+        "Stereotype, prejudice and discrimination together",
+        "Valence, extremeness and centrality without components"
+      ],
+      "correctIndex": 1,
+      "explanation": "The ABC model combines cognitive beliefs, affective feelings and behavioural or conative readiness toward an attitude object. Valence and centrality describe features of attitudes, not substitutes for these components.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which theorist correctly matches each process of attitude change in NCERT?",
+      "options": [
+        "Heider balance, Festinger dissonance, Mohsin two-step",
+        "Festinger balance, Heider dissonance, Mohsin identification only",
+        "Heider dissonance, Festinger balance, LaPiere two-step",
+        "Mohsin balance, Heider identification, Festinger internalisation only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heider proposed P-O-X balance, Festinger proposed cognitive dissonance, and Mohsin proposed identification followed by internalisation. Swapping theorists and mechanisms is the main trap in this chapter.",
+      "tag": "Board"
+    },
+    {
+      "question": "Denying services or rights to a group member because of group membership is classified as which concept?",
+      "options": [
+        "Stereotype as a generalised belief",
+        "Prejudice as a negative evaluation",
+        "Attitude object valence direction",
+        "Discrimination as unfair behaviour"
+      ],
+      "correctIndex": 3,
+      "explanation": "Discrimination is behavioural denial of rights, services or opportunities. Stereotype is the cognitive belief component and prejudice is the affective evaluative predisposition, so attitude and act must be separated.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-psychology-7-social-influence-and-group-processes": [
+    {
+      "question": "Publicly giving a wrong line judgement to match a unanimous majority, as in Asch's study, illustrates which influence?",
+      "options": [
+        "Obedience to a legitimate authority's orders",
+        "Compliance with a direct personal request",
+        "Conformity to group norms and peer pressure",
+        "Social loafing through diffused responsibility"
+      ],
+      "correctIndex": 2,
+      "explanation": "Asch showed conformity to a unanimous majority on line judgements, reduced by one dissenter or private responding. Obedience follows authority and compliance follows a request, so the source of influence differs.",
+      "tag": "Board"
+    },
+    {
+      "question": "Reduced individual effort when personal contribution is unidentifiable in a group task is called what?",
+      "options": [
+        "Social loafing from diffused responsibility",
+        "Group polarisation strengthening the initial leaning",
+        "Groupthink suppressing dissent for unanimity",
+        "Superordinate goal cooperation between rivals"
+      ],
+      "correctIndex": 0,
+      "explanation": "Social loafing rises when effort is not identifiable and responsibility is diffused. Polarisation strengthens the existing leaning, while groupthink suppresses dissent in cohesive groups seeking concurrence.",
+      "tag": "Board"
+    },
+    {
+      "question": "In Sherif's camp findings, hostility declined most clearly when which condition was introduced?",
+      "options": [
+        "Arbitrary minimal group labels only",
+        "A superordinate goal valued by both groups and achievable only jointly",
+        "More intense competition for scarce prizes between teams",
+        "Private responding without any group discussion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Competition produced hostility in Robbers Cave studies, which declined with superordinate goals requiring joint effort. Minimal group labels instead show that arbitrary categorisation alone can create in-group favouritism.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-sociology-1-introducing-indian-society": [
+    {
+      "question": "A disadvantaged caste adopts vegetarianism, teetotalism and higher-caste rituals to claim higher status. The concept and thinker are:",
+      "options": [
+        "Dominant caste by Andre Beteille",
+        "Westernisation by Louis Dumont",
+        "Sanskritisation by M. N. Srinivas",
+        "Graded inequality by G. S. Ghurye"
+      ],
+      "correctIndex": 2,
+      "explanation": "Srinivas developed Sanskritisation from fieldwork. It is a group status claim over generations, usually changing position within hierarchy rather than abolishing it.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which pairing of scholar, work and argument is correctly matched for CUET UG?",
+      "options": [
+        "Ambedkar - Annihilation of Caste - graded inequality requiring abolition",
+        "Ghurye - Caste, Class and Power - Sripuram village evidence",
+        "Beteille - Homo Hierarchicus - protection of tribal distinctiveness",
+        "Elwin - tribes as backward Hindus - assimilation into caste"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ambedkar wrote Annihilation of Caste in 1936. Beteille wrote Caste, Class and Power on Sripuram, Dumont wrote Homo Hierarchicus, and assimilation was Ghurye's view.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Why are colonial census records treated critically by modern Indian sociologists?",
+      "options": [
+        "They counted population for the first time in history",
+        "They froze fluid identities into rigid administrative categories",
+        "They abolished caste through Article 17 provisions",
+        "They proved villages were completely isolated units"
+      ],
+      "correctIndex": 1,
+      "explanation": "Censuses made communities visible but served colonial administration and often rigidified identities and portrayed customs as timeless. Sources must be re-examined critically.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-10-social-movements": [
+    {
+      "question": "Mahad Satyagraha in 1927 under Ambedkar asserted Dalits' right to:",
+      "options": [
+        "Use public Chavadar tank water with dignity",
+        "Hug trees to stop commercial felling in Garhwal",
+        "Organise self-employed women workers in Ahmedabad",
+        "Stop large dams on the Narmada river"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mahad linked public resources with dignity and challenged untouchability. Chipko, SEWA and Narmada are distinct movements.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which movement-leader pairing is correctly matched for CUET UG?",
+      "options": [
+        "Chipko - Ela Bhatt in Ahmedabad, 1972",
+        "SEWA - Birsa Munda in Chotanagpur, 1899",
+        "Dalit Panthers - Maharashtra, 1972 assertive identity",
+        "Narmada Bachao - Ambedkar at Mahad, 1927"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dalit Panthers formed in Maharashtra in 1972. SEWA was founded by Ela Bhatt, Chipko began in Garhwal in 1973, and Birsa Munda led a tribal revolt.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Villagers form committees and campaign for decades by embracing trees against contractors. This is best classified as:",
+      "options": [
+        "A one-off spontaneous riot in a local crowd",
+        "An environmental social movement such as Chipko",
+        "A purely reformist election campaign for office",
+        "Formal social control through courts and police"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sustained organisation, shared grievance and claims over time define a movement. Chipko linked forest protection with women, livelihoods and resource control.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-11-challenges-of-social-fragmentation": [
+    {
+      "question": "A morphed video circulates before a procession, rumours spread and delayed policing allows a clash. The sociological lesson is that fragmentation:",
+      "options": [
+        "Is caused merely by the existence of diversity",
+        "Requires mobilisation, rumour and institutional failure, not diversity alone",
+        "Can be solved by suppressing minority rights",
+        "Occurs only where communities never coexisted"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diverse communities coexisted before provocation. Polarising mobilisation, digital rumour and impunity turned difference into violence.",
+      "tag": "Board"
+    },
+    {
+      "question": "Students from different caste and religious backgrounds cooperate equally on common goals with institutional support. This illustrates:",
+      "options": [
+        "Assimilation demanding abandonment of identity",
+        "Communalism as antagonistic political mobilisation",
+        "Equal-status contact reducing prejudice between groups",
+        "Benami transfer evading land ceiling laws"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contact theory predicts prejudice can decline under equal status, common goals and institutional support. It does not require forced sameness.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which safeguard set best counters fragmentation while protecting difference in India?",
+      "options": [
+        "Uniformity of language, religion and culture for all",
+        "Strict separation with no state reform of customs",
+        "Majoritarian dominance in politics and policing",
+        "Rights, representation, impartial institutions and inclusive contact"
+      ],
+      "correctIndex": 3,
+      "explanation": "Safeguards include constitutional equality, minority rights, reservations, independent institutions, inclusive development and equal dignity with recognised difference.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-2-the-demographic-structure-of-the-indian-society": [
+    {
+      "question": "Which pair of Census 2011 indicators is correctly matched with its meaning?",
+      "options": [
+        "Sex ratio 943 for ages 0-6 and child ratio 919 overall",
+        "Sex ratio 943 overall and child sex ratio 919 for ages 0-6",
+        "Literacy 74 percent for NFHS-5 and TFR for Census",
+        "Urban share 68.8 percent and rural share 31.1 percent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Census 2011 overall sex ratio was 943 females per 1000 males, while child ratio 0-6 was 919. Urban share was 31.1 percent, not the reverse.",
+      "tag": "Board"
+    },
+    {
+      "question": "Fertility is near 2.0 in NFHS-5 yet population still grows. This is explained sociologically by:",
+      "options": [
+        "Replacement fertility stopping growth immediately",
+        "Mortality falling after fertility in transition",
+        "Population momentum from a large young age structure",
+        "Density alone determining fertility rates"
+      ],
+      "correctIndex": 2,
+      "explanation": "Many people remain in reproductive ages because earlier births were high. Even around replacement fertility adds population when the base is large.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A demographic dividend will automatically occur in India whenever the working-age share rises. This statement is:",
+      "options": [
+        "Correct because age structure alone creates jobs",
+        "Correct because fertility decline removes dependency",
+        "Incorrect without education, health, jobs and women's work participation",
+        "Incorrect only because Census 2011 has ended"
+      ],
+      "correctIndex": 2,
+      "explanation": "The dividend is potential, not automatic. It requires skills, health, employment opportunities and enabling conditions for women to do paid work.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-3-social-structure": [
+    {
+      "question": "A middle-ranking caste owns most land, is numerically largest and controls the panchayat though Brahmins rank higher ritually. This is Srinivas':",
+      "options": [
+        "Varna model of four scriptural categories",
+        "Dominant caste based on secular local power",
+        "Tribal assimilation into Hindu society",
+        "Household distinguished from kinship family"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dominant caste rests on numbers, land, wealth and political power. Ritual rank is only one dimension and need not be highest locally.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which contrast between Ghurye and Verrier Elwin on tribes is correct for CUET UG?",
+      "options": [
+        "Ghurye protected distinctiveness; Elwin sought assimilation",
+        "Both opposed all contact with tribal communities equally",
+        "Ghurye saw tribes as assimilated backward Hindus; Elwin stressed protection",
+        "Elwin wrote Karve's kinship regions; Ghurye opposed Forest Rights"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ghurye argued tribes were largely assimilated into Hindu caste society. Elwin emphasised safeguarding tribal identity and autonomy from exploitative contact.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Sons living in different cities send money to parents and retain property claims. Sociologically they are best described as:",
+      "options": [
+        "Separate households but possibly a joint family in obligations",
+        "A category and quasi-group without kinship ties",
+        "A varna rather than a lived jati community",
+        "An achieved status group without ascribed ties"
+      ],
+      "correctIndex": 0,
+      "explanation": "Household means co-residence and common kitchen. Family jointness can persist through property, care and obligations despite separate residences.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-4-cultural-change": [
+    {
+      "question": "A group gives up meat and liquor, employs priests and claims Kshatriya status over a generation. This process is:",
+      "options": [
+        "Westernisation through English education and law",
+        "Secularisation through decline of religious authority",
+        "Glocalisation through global food businesses",
+        "Sanskritisation claiming positional rank within hierarchy"
+      ],
+      "correctIndex": 3,
+      "explanation": "Srinivas' Sanskritisation involves adopting higher twice-born customs to claim status. It usually changes position within hierarchy, not hierarchy itself.",
+      "tag": "Board"
+    },
+    {
+      "question": "A global chain sells region-specific vegetarian menus and local-language advertisements in India. The concept is:",
+      "options": [
+        "Homogenisation without any local adaptation",
+        "Glocalisation combining global form with local content",
+        "Sanskritisation by a twice-born caste model",
+        "Culture lag caused only by slow technology"
+      ],
+      "correctIndex": 1,
+      "explanation": "Glocalisation adapts global products to local tastes and languages. Globalisation therefore produces hybrid forms alongside homogenising tendencies.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Yogendra Singh's argument on modernisation in India correctly states that modernity:",
+      "options": [
+        "Simply erases all tradition and caste organisation",
+        "Occurs only through western dress and food habits",
+        "Can occur through tradition reinterpreted for present needs",
+        "Means disappearance of religion from public life"
+      ],
+      "correctIndex": 2,
+      "explanation": "Singh showed caste associations, religious trusts and families can use modern organisation for traditional ends. Modernity and tradition interpenetrate.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-5-the-story-of-indian-democracy": [
+    {
+      "question": "Rajni Kothari's Congress system referred to the early decades when Congress dominated while:",
+      "options": [
+        "Opposition was completely banned from elections",
+        "Voting age was lowered to 18 in 1950 itself",
+        "Coalition governments led every state government",
+        "Opposition and dissent were partly accommodated within the system"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kothari described dominance with opposition partly inside Congress factions and partly outside. It was not a no-opposition system.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which chronological sequence of democratic milestones is placed in correct order?",
+      "options": [
+        "Emergency 1975-77, franchise 1950, Mandal implementation 1990",
+        "Franchise 1950, Emergency 1975-77, Mandal implementation 1990",
+        "Mandal 1990, franchise 1950, Emergency 1975-77",
+        "73rd Amendment 1992, franchise 1950, Emergency 1988"
+      ],
+      "correctIndex": 1,
+      "explanation": "Universal franchise began in 1950, the Emergency suspended liberties in 1975-77, and OBC reservations were implemented in 1990. Voting age was lowered to 18 in 1988.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The 73rd and 74th Amendments of 1992 primarily deepened Indian democracy by:",
+      "options": [
+        "Abolishing elections to local bodies entirely",
+        "Recognising panchayats and municipalities with reservations",
+        "Creating coalition governments at the Centre",
+        "Implementing OBC reservations in central services"
+      ],
+      "correctIndex": 1,
+      "explanation": "The amendments gave constitutional status to rural panchayats and urban municipalities, with elections and representation including women and marginalised groups.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-6-changing-economic-organisation": [
+    {
+      "question": "Under ryotwari, revenue was collected directly from cultivators, unlike zamindari where collection was through:",
+      "options": [
+        "Village mahals in every northern region",
+        "Intermediary zamindars, classically in Bengal from 1793",
+        "Foreign trading companies in port cities",
+        "Panchayats created by the 73rd Amendment"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zamindari worked through intermediaries, ryotwari directly from ryots, and mahalwari through village bodies. Direct settlement did not guarantee security from debt.",
+      "tag": "Board"
+    },
+    {
+      "question": "Agriculture employs about 46 percent of workers but produces under one-fifth of GVA in recent surveys. This indicates:",
+      "options": [
+        "High labour productivity in Indian agriculture",
+        "Complete structural transformation to services",
+        "No informal work outside agriculture at all",
+        "Low output per worker and disguised unemployment"
+      ],
+      "correctIndex": 3,
+      "explanation": "A large workforce sharing limited output signals low productivity, seasonal underemployment and incomplete movement into non-farm jobs.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "The Green Revolution package that raised food output from the mid-1960s mainly combined:",
+      "options": [
+        "HYV seeds, fertilisers, irrigation and credit in Punjab-Haryana-west UP",
+        "Land ceilings, benami transfers and tenancy eviction",
+        "Industrial delicensing, foreign investment and IT exports",
+        "Zamindari abolition and Permanent Settlement revenue"
+      ],
+      "correctIndex": 0,
+      "explanation": "HYV technology with inputs and irrigation first benefited irrigated north-western regions, raising output while creating regional, ecological and debt costs.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-7-challenges-of-unity-in-diversity": [
+    {
+      "question": "Creating linguistic states from 1956 strengthened Indian unity mainly because it:",
+      "options": [
+        "Imposed one language over all other identities",
+        "Abolished federalism and common citizenship",
+        "Recognised language identities within the Union",
+        "Ended all demands for regional development"
+      ],
+      "correctIndex": 2,
+      "explanation": "Linguistic reorganisation after the States Reorganisation Commission accommodated identity within a federal Union, reducing fear of cultural domination.",
+      "tag": "Board"
+    },
+    {
+      "question": "A campaign claims one religious community must politically dominate others. This is communalism, distinct from:",
+      "options": [
+        "Private devotion and public festival celebration",
+        "Minority rights under Articles 29 and 30",
+        "Principled distance by the Indian state",
+        "Equal respect for all religions under secularism"
+      ],
+      "correctIndex": 0,
+      "explanation": "Religious identity and practice are not communalism. Communalism turns religion into exclusionary political mobilisation for dominance.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which constitutional provision set is correctly linked to protecting minority culture and institutions?",
+      "options": [
+        "Articles 29-30 on language, script, culture and educational institutions",
+        "Article 326 alone for voting age at founding",
+        "Article 352 for suspending liberties in Emergency",
+        "Article 17 for abolishing untouchability only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Articles 29 and 30 protect minority language, script, culture and institutions. Article 17 concerns untouchability, a different safeguard.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-8-social-change-and-social-order-in-rural-and-agrarian-society": [
+    {
+      "question": "A landlord transfers surplus land to relatives and fictitious names to evade a ceiling law. This practice is called:",
+      "options": [
+        "Operation Barga recording of sharecroppers",
+        "Consolidation of fragmented village plots",
+        "Benami transfer used to disguise ownership",
+        "Zamindari abolition through state legislation"
+      ],
+      "correctIndex": 2,
+      "explanation": "Benami transfers in another person's name evaded ceilings and limited redistribution. Weak records and enforcement were central reasons reforms underperformed.",
+      "tag": "Board"
+    },
+    {
+      "question": "Operation Barga, launched in West Bengal in 1978, was significant because it:",
+      "options": [
+        "Introduced HYV seeds in Punjab districts",
+        "Recorded sharecroppers to secure tenancy rights",
+        "Guaranteed 100 days of rural wage work",
+        "Abolished panchayat elections in villages"
+      ],
+      "correctIndex": 1,
+      "explanation": "Operation Barga recorded bargadars, protecting them from arbitrary eviction. It is cited as a comparatively effective state tenancy reform.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "MGNREGA, enacted in 2005, guarantees to rural households that demand work:",
+      "options": [
+        "Up to 100 days of wage employment per household yearly",
+        "Permanent government jobs for one family member",
+        "Free crop insurance against all market losses",
+        "Land ceilings and redistribution of surplus holdings"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Act provides a demand-driven right to wage work for up to 100 days per rural household per year, though implementation delays can occur.",
+      "tag": "Board"
+    }
+  ],
+  "c12-sociology-9-social-change-and-social-order-in-urban-society": [
+    {
+      "question": "A settlement of 12,000 people has high density and mostly non-farm male main workers but no municipality. For Census it is:",
+      "options": [
+        "A statutory town with an elected municipality",
+        "A village because it lacks urban governance",
+        "A census town urban demographically but without local body",
+        "A megacity because population exceeds 5,000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Census towns meet population, density and occupation criteria but may lack statutory urban government, creating a governance gap.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which set correctly gives the Census town criteria used in India?",
+      "options": [
+        "10,000 population, 200 density and 50 percent female workers in farms",
+        "5,000 population, 400 density and 75 percent male main workers non-farm",
+        "1,000 population, 800 density and all workers in agriculture",
+        "31.1 percent urban share, 382 density and sex ratio 943"
+      ],
+      "correctIndex": 1,
+      "explanation": "The town test is at least 5,000 people, at least 400 per square kilometre, and at least 75 percent of male main workers outside agriculture.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A domestic worker without contract serves IT professionals in a high-rise. Sociologically this shows that the global city:",
+      "options": [
+        "Integrates informal workers precariously into its economy",
+        "Has eliminated informal work through liberalisation",
+        "Depends only on formal factory employment",
+        "Treats slums residents as outside urban production"
+      ],
+      "correctIndex": 0,
+      "explanation": "Global services depend on informal care, construction, transport and domestic labour. Linked prosperity does not ensure equal security.",
       "tag": "Board"
     }
   ],
