@@ -1949,6 +1949,214 @@
       "tag": "Board"
     }
   ],
+  "c11-accountancy-1-introduction-to-accounting": [
+    {
+      "question": "Sana starts a boutique with cash Rs 72,000, buys garments on credit for Rs 28,000 and later pays Rs 10,000 to the supplier in cash. Show the accounting equation after these transactions.",
+      "answer": "Initially cash and capital are Rs 72,000 each. Credit purchase of garments increases stock, an asset, and supplier liability by Rs 28,000. Paying the supplier reduces cash and liability by Rs 10,000, leaving cash Rs 62,000 and stock Rs 28,000, so assets are Rs 90,000. Liabilities Rs 18,000 plus capital Rs 72,000 also equals Rs 90,000, so $Assets = Liabilities + Capital$ remains balanced.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish book-keeping from accounting and identify two internal and two external users of accounting information.",
+      "answer": "Book-keeping is only the systematic recording of monetary transactions in books of original entry and ledger. Accounting is wider: it also classifies, summarises, analyses, interprets and communicates information for decisions. Owners and managers are internal users because they work inside the enterprise, while banks, investors, suppliers and tax authorities are external users. Hence a balanced trial balance alone is book-keeping, whereas financial statements prepared for a bank are accounting output.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Opening capital is Rs 85,000, additional capital introduced is Rs 20,000, revenue is Rs 66,000, expenses are Rs 44,000 and drawings are Rs 12,000. Calculate closing capital.",
+      "answer": "Profit for the period is $Rs\\ 66,000 - Rs\\ 44,000 = Rs\\ 22,000$. Closing capital is opening capital plus additional capital and profit, less drawings: $85,000 + 20,000 + 22,000 - 12,000 = Rs\\ 1,15,000$. Only one result, profit or loss, is added or deducted. Drawings reduce the owner's claim although they are not a business expense, and additional capital increases it.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why are staff skill, customer loyalty and a strike not recorded as accounting transactions?",
+      "answer": "Accounting records only events that can be measured reliably in money. Skill and loyalty may affect future earnings, but they have no dependable monetary amount at origination, while a strike is an event, not itself a monetary transaction. Such information may be discussed narratively, but it is excluded from journal entries because measurement in rupees is required for double-entry recording.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-2-theory-base-of-accounting": [
+    {
+      "question": "A firm pays Rs 18,000 on 1 November for a 12-month insurance policy. Its year ends on 31 March. It also earns Rs 16,000 commission in March but receives Rs 11,000 by year-end. State the accrual-basis treatment.",
+      "answer": "Monthly insurance is $18,000/12 = Rs\\ 1,500$. Five months to 31 March expire, so insurance expense is $5 \\times 1,500 = Rs\\ 7,500$ and prepaid insurance asset is $18,000 - 7,500 = Rs\\ 10,500$. Commission earned is Rs 16,000, not only cash received, so accrued income is $16,000 - 11,000 = Rs\\ 5,000$, shown as a receivable. This follows accrual and matching concepts.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the business entity, going concern and prudence concepts with one practical effect of each.",
+      "answer": "Business entity treats the firm as separate from its owner for accounting, so the owner's household expenses are excluded while capital and drawings are recorded. Going concern assumes operations will continue, so machinery is carried at cost less depreciation rather than forced-sale value. Prudence requires caution under uncertainty: provide for probable losses such as doubtful debts, but do not anticipate merely possible future profits.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Rent paid during a year is Rs 12,000, of which Rs 9,000 has expired by year-end. Interest earned is Rs 20,000 but Rs 14,000 is received. Calculate prepaid rent and accrued interest.",
+      "answer": "Prepaid expense equals expense paid less expense incurred: $12,000 - 9,000 = Rs\\ 3,000$, shown as an asset. Accrued income equals income earned less income received: $20,000 - 14,000 = Rs\\ 6,000$, shown as a receivable. Under the accrual basis, Rs 9,000 rent and Rs 20,000 interest belong to the current period even though their cash timing differs.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State the matching concept in relation to prepaid insurance.",
+      "answer": "Matching requires the cost of benefits used to earn a period's revenue to be charged in that same period. If insurance premium is paid in advance, only the expired portion is expense of the current year. The unexpired portion is carried forward as prepaid insurance, an asset, until the related future period arrives.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-3-recording-of-business-transactions": [
+    {
+      "question": "Journalise: business started with cash Rs 60,000; goods purchased on credit at list price Rs 20,000 less 5 percent trade discount; rent paid Rs 2,000; a creditor of Rs 8,000 is paid Rs 7,600 in full settlement.",
+      "answer": "Cash A/c Dr. Rs 60,000 To Capital A/c Rs 60,000. Trade discount is $5\\% \\times 20,000 = Rs\\ 1,000$, so Purchases A/c Dr. Rs 19,000 To Supplier A/c Rs 19,000, with no entry for trade discount. Rent A/c Dr. Rs 2,000 To Cash A/c Rs 2,000. Settlement entry is Creditor A/c Dr. Rs 8,000 To Cash A/c Rs 7,600 To Discount Received A/c Rs 400, satisfying $TotalDebits = TotalCredits$.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Apply the golden rules to salary paid, machinery purchased for cash and a payment to a supplier, naming the type of each account.",
+      "answer": "Salary paid is a nominal expense, so Salary A/c is debited under debit expenses and losses. Machinery is a real asset coming in, so Machinery A/c is debited under debit what comes in. Payment to a supplier makes the supplier the receiver, so Supplier A/c is debited under debit the receiver, while Cash A/c is credited because cash, a real asset, goes out.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "List price of goods is Rs 15,000 less 10 percent trade discount. The net amount is later paid at Rs 13,100 within the cash-discount period. State the amounts recorded.",
+      "answer": "Trade discount is $10\\% \\times 15,000 = Rs\\ 1,500$. Purchases and the supplier are recorded at the net invoice price $15,000 - 1,500 = Rs\\ 13,500$, and trade discount itself gets no journal entry. On payment, cash paid is $13,500 - 400 = Rs\\ 13,100$ if cash discount received is Rs 400. Cash discount is recorded only at payment because it is an incentive for prompt payment, unlike trade discount.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why must a transaction be supported by a source document before journalising?",
+      "answer": "An invoice, receipt or cash memo fixes the date, amount, parties and nature of the transaction and provides evidence against error or fraud. The accountant uses it to decide the correct debit and credit accounts. Without a source document, an entry may be unauthorised, duplicated or based on a misunderstood amount, so recording should not proceed merely on memory.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-4-bank-reconciliation-statement": [
+    {
+      "question": "Cash book shows a favourable balance of Rs 18,600. Bank charges Rs 400, a direct customer deposit Rs 7,000 and interest received Rs 300 appear only in the pass book. Cheques issued but not presented are Rs 3,200 and deposits not cleared are Rs 5,100. Find the pass book balance using the adjusted cash book method.",
+      "answer": "First adjust the cash book for bank-only items: $18,600 - 400 + 7,000 + 300 = Rs\\ 25,500$ favourable. Bank charges and direct deposit are not repeated as timing differences. Then reconcile timing items only: add unpresented cheques Rs 3,200 and deduct uncleared deposits Rs 5,100. Pass book balance is $25,500 + 3,200 - 5,100 = Rs\\ 23,600$ favourable, a credit balance in the pass book.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Cash book shows an overdraft of Rs 9,000. Unpresented cheques are Rs 2,500, uncleared deposits are Rs 4,000 and bank charges of Rs 500 are only in the pass book. Find the pass book balance, explaining the signs.",
+      "answer": "Treat overdraft as a negative favourable balance, $-9,000$. Bank charges are a bank-only item, so credit the cash book and adjusted balance becomes $-9,000 - 500 = -9,500$. Add unpresented cheques because the bank has not yet paid them: $-9,500 + 2,500 = -7,000$. Deduct uncleared deposits not yet credited by the bank: $-7,000 - 4,000 = -11,000$. The pass book therefore shows an overdraft of Rs 11,000.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "A favourable pass book balance is Rs 27,000. Cheques issued but not presented are Rs 6,000 and deposits not cleared are Rs 2,000. Find the cash book balance before bank-only adjustments.",
+      "answer": "Moving from a favourable pass book balance to the cash book reverses the timing signs used from cash book to pass book. Deduct unpresented cheques of Rs 6,000 because the firm has already recorded their payment but the bank has not. Add uncleared deposits of Rs 2,000 because the firm has recorded receipt but the bank has not credited them. Cash book balance is $27,000 - 6,000 + 2,000 = Rs\\ 23,000$ favourable.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How is a deposited cheque dishonoured by the bank treated in the adjusted cash book?",
+      "answer": "When the cheque was deposited, the cash book was debited. On dishonour, the bank debits the customer's account back, so the firm credits the bank column of its cash book to reverse the earlier debit. The debtor is debited again because the amount remains recoverable from the debtor. After this correction it is not shown again as a timing difference in the reconciliation statement.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-5-trial-balance-and-rectification-of-errors": [
+    {
+      "question": "Rectify two errors: (a) repairs wages Rs 3,400 were debited to Machinery Account and the trial balance agreed; (b) cash sales Rs 4,250 were correctly debited to Cash but Sales Account was credited Rs 4,520. Give entries and state whether suspense is used.",
+      "answer": "(a) This is an error of principle because revenue expenditure was treated as capital expenditure. The trial balance agreed, so rectify directly: Wages A/c Dr. Rs 3,400 To Machinery A/c Rs 3,400; no suspense is used. (b) Sales is over-credited by $4,520 - 4,250 = Rs\\ 270$, a one-sided error that disturbed the trial balance. Rectify through suspense: Sales A/c Dr. Rs 270 To Suspense A/c Rs 270. The cash account needs no correction.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Why does agreement of a trial balance not prove that the books are correct? Name three errors it may miss.",
+      "answer": "A trial balance only checks that listed debit balances equal credit balances, so $TotalDebits = TotalCredits$ proves arithmetical balance for recorded balances, not correct classification or completeness. It can miss a complete omission of a transaction, an error of principle such as repairs debited to machinery, and compensating errors that cancel in totals. Entering the wrong amount equally on both sides also leaves totals agreeing despite wrong accounts.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Subscription received Rs 1,500 was wrongly debited to Subscription Account instead of credited. Calculate the suspense difference and rectification entry.",
+      "answer": "The correct side is credit Rs 1,500, but a debit of Rs 1,500 was posted. The trial balance difference is therefore $2 \\times 1,500 = Rs\\ 3,000$, because the debit side is higher by the wrong debit and the credit side is lower by the omitted correct credit. Rectify with Suspense A/c Dr. Rs 3,000 To Subscription A/c Rs 3,000. This cancels the wrong debit and creates the correct credit.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is the purpose of a suspense account when a trial balance disagrees?",
+      "answer": "The difference is temporarily placed in a suspense account so that final accounts can proceed while the cause is investigated. If debit total exceeds credit total, suspense is credited with the difference, and vice versa. As each one-sided error is found and rectified, suspense is used on the opposite side until its balance is closed.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-6-depreciation-provisions-and-reserves": [
+    {
+      "question": "A machine costs Rs 2,10,000 with residual value Rs 30,000 and useful life 6 years. Calculate annual SLM depreciation and book value after 3 years. Separately, trade receivables after writing off bad debts are Rs 62,000 and a 5 percent provision for doubtful debts is required.",
+      "answer": "Depreciable amount is $210,000 - 30,000 = Rs\\ 1,80,000$. Annual SLM depreciation is $1,80,000/6 = Rs\\ 30,000$. After 3 years accumulated depreciation is Rs 90,000, so book value is $210,000 - 90,000 = Rs\\ 1,20,000$. Provision for doubtful debts is $5\\% \\times 62,000 = Rs\\ 3,100$, charged to Profit and Loss Account. Creating the provision recognises a probable loss and does not itself create cash.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish a provision from a reserve in terms of charge against profit, certainty and purpose.",
+      "answer": "A provision is a charge against profit for a known liability or probable loss whose exact amount is estimated, such as doubtful debts, and it is created before net profit is determined. A reserve is an appropriation of profit after net profit is known, retained to strengthen the business or meet a chosen purpose. Thus provisions are necessary charges, whereas reserves are voluntary or planned retentions of profit.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Equipment with opening book value Rs 1,20,000 is depreciated at 10 percent under the written down value method. Calculate depreciation for two years and the closing book value.",
+      "answer": "First-year depreciation is $10\\% \\times 120,000 = Rs\\ 12,000$, leaving book value $120,000 - 12,000 = Rs\\ 1,08,000$. Second-year depreciation is $10\\% \\times 108,000 = Rs\\ 10,800$, leaving $108,000 - 10,800 = Rs\\ 97,200$. Under WDV the rate stays constant but the charge declines because it is applied to a falling opening book value each year.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is depreciation called a non-cash expense although it is charged to Profit and Loss Account?",
+      "answer": "Depreciation allocates the depreciable amount of an asset over its useful life by $AnnualDepreciation = (Cost - ResidualValue)/UsefulLifeYears$ under SLM. The charge recognises expired service potential, but no cash is paid in the year of charge. Cash outflow occurred when the asset was purchased, so depreciation reduces profit without reducing current cash balance.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-7-bills-of-exchange-and-promissory-notes": [
+    {
+      "question": "A bill of face value Rs 36,000 is discounted with a bank at 12 percent per annum for the remaining 3 months. Find the discount and bank credit. The bill is later dishonoured and noting charges are Rs 600. State the drawer's entry effect on the acceptor.",
+      "answer": "Discount is $36,000 \\times 12\\% \\times 3/12 = Rs\\ 1,080$. Bank credit is $36,000 - 1,080 = Rs\\ 34,920$, because the bank deducts interest for the unexpired period. On dishonour, the acceptor is debited with face value plus noting charges: $36,000 + 600 = Rs\\ 36,600$. The drawer credits the bank or holder account to reinstate the claim against the acceptor who failed to pay at maturity.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "A bill dated 20 August is payable 2 months after date in a non-leap year. Find its maturity date.",
+      "answer": "Two months after 20 August expires on 20 October. For a usance bill, add three days of grace after the due date. Maturity date is therefore 23 October. The three grace days are added after completing the stated term; they are not counted inside the two-month period, so $MaturityDate = BillDate + TermPeriod + 3GraceDays$ gives 23 October.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish a bill of exchange from a promissory note regarding acceptance and the person who undertakes payment.",
+      "answer": "A bill of exchange is an unconditional written order by the drawer to the drawee to pay a definite sum to a payee; the drawee becomes liable only after acceptance. A promissory note is an unconditional written promise by its maker to pay the payee, so no acceptance is required. In a bill the payer is the drawee-acceptor, while in a note the payer is the maker himself.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State two essentials common to a bill of exchange and a promissory note.",
+      "answer": "Both must be unconditional and in writing for a definite sum of money. The instruments must identify the payer and payee clearly, and a promissory note must contain an express promise to pay while a bill must contain an order to pay. Conditional or uncertain promises do not qualify as negotiable instruments of these types.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-8-financial-statements-of-sole-proprietorship": [
+    {
+      "question": "From opening stock Rs 15,000, purchases Rs 92,000 less returns outward Rs 7,000, direct wages Rs 9,000, freight inward Rs 4,000, closing stock Rs 22,000, net sales Rs 1,50,000, commission received Rs 5,000, salaries Rs 20,000 with Rs 2,000 outstanding, rent Rs 7,000 and depreciation Rs 4,000, find gross profit, net profit and the balance sheet treatment of adjustments.",
+      "answer": "Net purchases are Rs 85,000. Cost of goods sold is $15,000 + 85,000 + 9,000 + 4,000 - 22,000 = Rs\\ 91,000$, so gross profit is $150,000 - 91,000 = Rs\\ 59,000$. Indirect incomes are Rs 5,000. Indirect expenses are salaries including outstanding $(20,000 + 2,000)$ plus rent Rs 7,000 and depreciation Rs 4,000, totalling Rs 33,000. Net profit is $59,000 + 5,000 - 33,000 = Rs\\ 31,000$. Closing stock is credited in Trading Account and shown as an asset; outstanding salaries are charged in Profit and Loss Account and shown as a liability.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the dual effect of closing stock, outstanding expenses and prepaid expenses when they appear as adjustments outside the trial balance.",
+      "answer": "Closing stock is credited to Trading Account to reduce cost of goods sold and shown as an asset in the Balance Sheet. Outstanding expenses are added to the expense in Profit and Loss Account and shown as a liability because they are incurred but unpaid. Prepaid expenses are deducted from the expense and shown as an asset because cash was paid for a future benefit not yet expired.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Gross profit is Rs 42,000 and commission received is Rs 3,000. Indirect expenses are rent Rs 6,000, salaries Rs 14,000 and depreciation Rs 5,000. Calculate net profit.",
+      "answer": "Total indirect incomes are Rs 3,000. Total indirect expenses are $6,000 + 14,000 + 5,000 = Rs\\ 25,000$. Net profit equals gross profit plus indirect incomes minus indirect expenses: $42,000 + 3,000 - 25,000 = Rs\\ 20,000$. This net profit increases closing capital in the Balance Sheet after adding any additional capital introduced and deducting drawings of the proprietor.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How are goods withdrawn by the owner for personal use treated in final accounts?",
+      "answer": "Goods withdrawn by the proprietor are drawings at cost, not sales, because no sale to an outsider occurs. They are deducted from purchases in the Trading Account to arrive at cost of goods sold and deducted from capital in the Balance Sheet. Charging them as sales would wrongly increase revenue and gross profit and would overstate the owner's capital.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
   "c11-biology-1-the-living-world": [
     {
       "question": "Explain why metabolism, and not growth or reproduction alone, is regarded as the defining characteristic of life, referring to crystal growth and sterile organisms. (5 marks)",
@@ -2439,6 +2647,292 @@
     {
       "question": "Distinguish dehydration synthesis from hydrolysis in polymer formation and breakdown. (1 mark)",
       "answer": "Polymerisation is anabolic dehydration synthesis or condensation: monomers join with loss of a water molecule, $M_1+M_2 \\rightarrow P+H_2O$, as when glycosidic bonds form between monosaccharides or peptide bonds form between amino acids. Breakdown is catabolic hydrolysis, in which water is added to split the bond and recover monomers, as in digestion. Formation therefore removes water, whereas breakdown consumes water, and both processes are governed by the specific bonds linking the monomers of each biomolecule.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-1-business-trade-and-commerce": [
+    {
+      "question": "Case: A firm mines iron ore, another makes steel from it, and a third transports and insures the steel for buyers. Identify the activity of each firm and explain how commerce removes hindrances in this chain.",
+      "answer": "Mining iron ore is primary extractive industry, steel making is secondary manufacturing industry, and transport and insurance are auxiliaries to trade forming part of commerce. Commerce removes place hindrance through transport, risk hindrance through insurance, finance hindrance through banking and time hindrance through warehousing. Together industry, trade and commerce are interdependent because production without distribution cannot reach consumers.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain business objectives other than profit, giving classification into economic, social and human objectives.",
+      "answer": "Profit is necessary for survival and growth, but business also pursues social and human goals. Economic objectives include earning profit, gaining market standing, innovation and productivity. Social objectives include producing quality goods, generating employment, fair dealing and community welfare. Human objectives include fair wages, workplace safety, training and self-respect for employees. Balancing these objectives protects reputation and long-term continuity.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between trade and commerce with suitable examples.",
+      "answer": "Trade is only buying and selling of goods and services for money or money value, such as a wholesaler selling goods to a retailer. Commerce is wider and includes trade plus auxiliaries that aid exchange. Transport removes place hindrance, warehousing removes time hindrance, banking removes finance hindrance, insurance covers risk, and advertising supplies information to buyers and sellers.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is entrepot trade and how does it differ from import for home consumption?",
+      "answer": "Entrepot trade means importing goods from one country and re-exporting them to another country, often after storage or minor handling, without selling them for home consumption. Ordinary import brings foreign goods into the domestic market for use or sale within the country. Entrepot trade therefore links two foreign markets and earns margins from trade facilitation rather than domestic consumption.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-10-internal-trade": [
+    {
+      "question": "Case: A trader buys 500 cartons of soap from a manufacturer, stores and grades them, extends credit, and sells 20-carton lots to Kirana shops which then sell single bars to households. Identify trade levels and functions performed at each stage.",
+      "answer": "The trader buying in bulk and selling smaller lots to retailers performs wholesale trade, breaking bulk and providing warehousing, transport link, assortment, market information and credit. Kirana shops perform retail trade as the final link selling small quantities to ultimate consumers, holding assortment and bearing local demand risk. Wholesalers normally do not sell mainly to final consumers; that direct household sale would be retailing.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain functions of a wholesaler in internal trade.",
+      "answer": "A wholesaler buys goods in bulk from producers or manufacturers and sells them in smaller lots to retailers, bulk consumers or other wholesalers. Functions include breaking bulk, gathering products from many producers, grading and packing, warehousing and transport linkage, holding stocks for steady supply, providing assortment and market information, and extending credit to retailers. These absorb risks small retailers cannot efficiently bear.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between departmental stores and multiple or chain shops.",
+      "answer": "A departmental store is one large store with many separately managed departments under one roof and common ownership, offering wide variety and services at high overhead. Multiple or chain shops are many branches of the same organisation selling a similar line with central buying, uniform prices and standardised control. Departmental stores diversify departments, whereas chain shops replicate identical specialised outlets across towns.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State any two functions of chambers of commerce in internal trade.",
+      "answer": "Chambers of commerce are voluntary associations of traders and businesses that represent member interests before authorities and advise government on trade policy. They collect and circulate trade information, arrange exhibitions and promotions, help settle disputes through arbitration and may issue certificates or promote standard practices. By improving information and coordination, they support efficient internal distribution, reasonable prices and reduced regional scarcity across the country.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-11-international-business": [
+    {
+      "question": "Case: A software firm wants foreign royalty income without building factories abroad, while a car maker builds a wholly owned plant overseas instead of only exporting. Compare entry modes, risks and control involved.",
+      "answer": "Software licensing grants intellectual property use to a foreign firm for royalty, requiring low investment and limited operations, but needs quality and IP protection. A wholly owned subsidiary gives maximum ownership and control over production and marketing abroad, yet demands high capital and carries political risk. Exporting is lower commitment but faces tariffs and logistics, franchising sells format and brand, contract manufacturing hires foreign producers, and joint ventures share ownership, risk and local knowledge.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain why countries engage in international business despite barriers.",
+      "answer": "Countries trade because resources, climate, technology and production costs differ, creating comparative advantage and scope for specialisation according to relative efficiency. Firms seek larger markets, growth beyond domestic demand, scarce inputs, better technology, lower costs through global sourcing and diversification of risk. Foreign exchange earnings help pay for essential imports. International business is wider than trade because it also moves capital, technology, licensing rights and production abroad.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between WTO and IMF functions.",
+      "answer": "WTO, established in 1995 at Geneva as successor to GATT, sets rules for trade in goods, services and intellectual property, negotiates reductions and provides dispute settlement through GATT, GATS and TRIPS. IMF, created at Bretton Woods, monitors exchange rates and provides short-term balance-of-payments support with policy conditions. WTO deals mainly with trade rules, whereas IMF deals mainly with monetary stability and external payments assistance.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between favourable trade balance and favourable balance of payments.",
+      "answer": "Trade balance covers only merchandise exports and imports of goods; it is favourable or surplus when goods exports exceed goods imports in a period. Balance of payments is the comprehensive record of receipts and payments with abroad, including services, income, transfers and capital flows. A goods surplus can therefore coexist with an overall payments deficit if other current or capital items move adversely.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-2-forms-of-business-organisation": [
+    {
+      "question": "Case: Two consultants want to pool skill and share decisions but fear personal loss if a client sues them. Which form suits them and why? Also compare it with an ordinary partnership and a company.",
+      "answer": "An LLP suits the consultants because it gives limited liability and separate legal entity while allowing flexible profit sharing and management through agreement. An ordinary partnership under the Partnership Act, 1932 exposes partners to unlimited liability and implied authority risks. A company also gives limited liability and perpetual succession, but requires heavier registration, audit and compliance formalities than an LLP.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain any three advantages of sole proprietorship and state limitations that restrict its growth.",
+      "answer": "Sole proprietorship is easy and inexpensive to form, allows quick decisions, preserves secrecy and lets the owner keep all profit without sharing. Its limitations are limited capital, unlimited liability personally borne by the owner, lack of specialised skills, and absence of separate legal existence and continuity. It therefore suits small, local and low-risk trades more than capital-intensive ventures.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between a partnership firm and a company on the basis of legal personality and liability.",
+      "answer": "A partnership firm has no separate legal personality apart from its partners and ordinary partners bear unlimited liability, risking personal assets for firm debts. A company is an artificial legal person created by registration, can own property and sue in its own name, and gives members limited liability normally up to unpaid amounts on shares. A company also enjoys perpetual succession.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Who is a karta in a Hindu Undivided Family business and who are coparceners?",
+      "answer": "In an HUF business, family members called coparceners jointly own the business property with defined shares. The eldest member, called the karta, manages the business and is liable without limit for its obligations. Coparceners hold joint rights in family property and do not manage individually as sole proprietors. This form reflects joint family ownership rather than separate single ownership.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-3-private-public-and-global-enterprises": [
+    {
+      "question": "Case: Government holds 60 percent shares in a firm registered under the Companies Act, while another enterprise department is financed from the budget and run by a ministry. Identify both forms and explain their creation and control.",
+      "answer": "The firm with 60 percent government holding is a government company because at least 51 percent paid-up capital held by government is the test, and it is registered under the Companies Act. The budget-financed unit is a departmental undertaking, controlled directly by a ministry like Railways or Posts. A statutory corporation differs from both because it is created by a special Act defining its powers.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain objectives and problems of public enterprises.",
+      "answer": "Public enterprises aim at social welfare rather than profit alone, including fair-price supplies, strategic security, infrastructure, regional development and employment. They can check monopolies and provide services private firms avoid due to low or slow returns. Problems include political interference, overstaffing, weak accountability and inability to price commercially. Reforms therefore stress professional boards, performance targets, autonomy and transparent audit.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between a public limited company and a public sector enterprise.",
+      "answer": "A public limited company is a company form that can invite the public to subscribe shares, but its shares may be owned mainly by private investors. A public sector enterprise means government ownership and control, whether through a departmental undertaking, statutory corporation or government company. Thus public company describes share invitation, while public sector describes government ownership and control.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State two benefits and one concern for a host country when a global enterprise sets up a subsidiary there.",
+      "answer": "A local subsidiary can save transport costs, adapt products to local rules and tastes, and create jobs, supplier networks and technology spillovers in the host country. It also brings foreign investment and expands exports. A concern is that strategic decisions and profits may remain controlled from the home country, creating dependence, cultural concerns and profit repatriation for the host economy.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-4-business-services": [
+    {
+      "question": "Case: A company hides material facts in a prospectus for a share issue, while a claimant argues his life policy should pay exactly the proved financial loss after death. Identify the regulator concerned and decide the insurance claim with reasons.",
+      "answer": "SEBI regulates securities markets under the SEBI Act, 1992, protects investors, enforces disclosure and acts against fraud in share issues, unlike RBI which regulates banks. In insurance, life cover is assurance, not indemnity, so the agreed sum assured is payable on death or maturity. Indemnity applies to fire and marine insurance where actual loss is measured and compensated.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the principles of utmost good faith, insurable interest and indemnity in insurance, noting where indemnity does not apply.",
+      "answer": "Utmost good faith requires the insured to disclose all material facts honestly to the insurer. Insurable interest means the insured must stand to lose financially from damage or death, required at inception for life insurance, preventing wagering contracts. Indemnity restores the insured to the prior financial position after loss in fire and marine contracts, but it does not apply to life insurance.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between banking services and securities services on the basis of regulator and core function.",
+      "answer": "Banking services accept deposits, advance loans and provide payments and credit, regulated principally by the RBI as central bank. Securities services help companies raise funds through shares and debentures and help investors trade them through brokers, exchanges and depositories. SEBI regulates securities markets, protects investors and supervises issuers and intermediaries against fraud and unfair practices.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How do transport and warehousing remove different hindrances to trade?",
+      "answer": "Transport removes place hindrance by physically moving goods from places of production to markets where they are demanded, creating place utility and affecting delivered cost, speed and reliability. Warehousing removes time hindrance by storing goods from production until demand arises, allowing bulk buying, grading, packing and timely supply. Cold storage and bonded warehousing are specialised forms supporting this time utility.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-5-emerging-modes-of-business": [
+    {
+      "question": "Case: A garment manufacturer sells export cartons to a European department store through a portal, while also managing internal inventory and supplier orders online. Classify the e-business scopes and explain why this is wider than e-commerce.",
+      "answer": "Selling cartons to a foreign department store through a portal is B2B e-business because both parties are firms. Managing inventory and supplier orders inside the firm is intra-B activity. E-commerce is only buying and selling over the internet, whereas e-business also includes marketing, payments, customer support, supplier coordination and internal processes conducted through computer networks and information systems.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "State benefits and limitations of e-business for firms and consumers.",
+      "answer": "E-business reduces search and transaction costs, widens market reach beyond shop hours and city limits, speeds ordering and payment, and lets consumers compare prices and track orders conveniently. Firms can use customer data for personalised offers and retention. Limitations include payment security risks, privacy concerns, fraud, delivery delays, connectivity problems, product examination difficulty and legal uncertainty across jurisdictions.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between BPO, KPO and LPO as modes of outsourcing.",
+      "answer": "BPO means outsourcing routine business processes such as call centres, payroll and claims processing to an external provider. KPO involves higher knowledge and research-intensive work such as market analytics and engineering services. LPO specifically contracts legal support processes such as legal research and document review. All three outsource non-core activities, but differ in skill, judgement and knowledge intensity involved.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why do firms outsource non-core activities and what risk must contracts control?",
+      "answer": "Firms outsource non-core functions to specialists to cut cost, access skill, focus on core strengths and handle fluctuations without building permanent capacity. Skilled manpower, language ability, information technology infrastructure and time-zone advantages can make external providers attractive. Contracts must control confidentiality, data security, quality, service levels and provider dependence. Outsourcing does not remove the firm accountability to customers.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-6-social-responsibilities-of-business-and-business-ethics": [
+    {
+      "question": "Case: A manager can save cost by using a component likely to overheat and shipping the product, while villagers complain that factory effluents harm fields. Apply social responsibilities to decide the actions required.",
+      "answer": "Consumer safety is a core responsibility, so the firm must not ship unsafe products merely to save cost; it should redesign, test and disclose any risk through recall if needed. Effluent discharge harms community and environment stakeholders, so the firm must stop unlawful discharge, install treatment, cooperate with authorities and arrange remedy and monitoring. Short-term profit cannot justify foreseeable harm or deception.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain responsibilities of business towards shareholders, employees and consumers.",
+      "answer": "Towards shareholders, business owes fair return and honest disclosure through true accounts and investor protection. Towards employees it owes fair and timely wages, safe workplace, training, grievance handling and respectful conditions for growth. Towards consumers it owes quality, safety, fair price, true information, clear labels and after-sales service without deceptive advertising. These duties prevent exploitation and build trust, reputation and continuity.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between business ethics and law, and state why ethics goes beyond legal compliance.",
+      "answer": "Law is the enforceable minimum conduct set by the state, while business ethics are moral principles of honesty, fairness, respect for law, human dignity and avoidance of harm. Ethics guide behaviour where law is silent, weak or difficult to enforce, such as bribery, privacy, advertising and workplace decisions. Legal action alone cannot create trust, so ethical conduct supports legitimacy and long-term value.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is social responsibility not merely charity or donation?",
+      "answer": "Social responsibility concerns how core business is conducted, not occasional donations alone. Paying fair wages, making safe products, honest advertising, paying taxes, controlling pollution and conserving resources are everyday responsibilities to stakeholders. Charity may help community welfare, but it does not excuse unsafe operations, tax evasion or environmental damage. Firms must balance shareholder, employee, consumer, government, community and environmental interests.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-7-formation-of-a-company": [
+    {
+      "question": "Case: Directors of a textile company whose Memorandum allows only textile manufacturing start a hotel business without altering objects, and a newly incorporated public company wants to trade before meeting subscription commencement conditions. Advise on both issues in sequence of formation stages.",
+      "answer": "MOA defines external scope and objects, so hotel activity beyond stated objects is ultra vires unless objects are lawfully altered first. AOA provides internal rules subject to MOA. Incorporation gives legal personality through the Registrar certificate, but a public company must still complete capital subscription, minimum subscription and commencement requirements before lawful trading. Prospectus and SEBI-regulated issue protect investors during capital raising.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the first two stages of company formation: promotion and incorporation, with roles of promoters and Registrar.",
+      "answer": "Promotion involves conceiving a business opportunity, testing feasibility, selecting a non-misleading name, arranging land, capital, technology and people, and planning finance. Promoters take initiative and initial risk before the company legally exists. Incorporation means filing MOA, AOA, directors consent and documents with the Registrar of Companies. On registration, the certificate of incorporation is conclusive proof and the company becomes a separate legal person.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between Memorandum of Association and Articles of Association.",
+      "answer": "Memorandum of Association is the external constitution or charter defining name, registered office state, objects, liability, capital and scope of powers; acts beyond it may be ultra vires. Articles of Association contain internal rules for shares, meetings, directors and management, subject to the Companies Act and MOA. Both documents are filed with the Registrar, but MOA limits external powers while AOA governs internal conduct.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why can a company not contract before incorporation, and who acts in preliminary contracts?",
+      "answer": "Before registration a company does not legally exist, so it cannot itself contract, sue or be bound as a legal person. Promoters act personally in preliminary arrangements such as exploring land, finance or suppliers, and later seek adoption or ratification as law permits. Incorporation creates separate personality, after which the company can own property and enter contracts in its own name through authorised representatives.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-8-sources-of-business-finance": [
+    {
+      "question": "Case: A firm buys ten-year machinery using a one-year low-interest loan, and another company wants funds without voting dilution but accepts fixed interest. Identify the finance errors and suitable sources, explaining matching of maturity.",
+      "answer": "Machinery is a long-term asset, so funding it with a one-year loan creates repayment and refinancing risk before the asset earns enough; long-term equity, debentures or term loans should match asset life. For funds without voting dilution, debentures suit because holders are creditors with fixed interest and redemption, usually no voting rights. Equity gives residual voting ownership, while retained earnings are internal owners funds without flotation cost.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain owners funds with reference to equity shares, preference shares and retained earnings.",
+      "answer": "Equity shareholders are residual owners who vote, bear risk, receive dividend after preference holders and lenders, and share elevated profits; equity is permanent capital. Preference shareholders get priority in dividend and capital repayment, usually fixed dividend and limited voting rights. Retained earnings or ploughing back reinvests profits internally for expansion, avoiding flotation cost and interest, though shareholders may expect dividends and managers must use funds productively.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between equity shares and debentures on return, control and obligation.",
+      "answer": "Equity shares represent ownership with voting rights, residual claim on profits and assets, and uncertain dividend that is not a fixed legal obligation. Debentures represent borrowed funds; holders are creditors usually without voting rights, entitled to contractual fixed interest and redemption on maturity. Debt therefore avoids control dilution but creates compulsory repayment burden even when profits fall, whereas equity flexibly bears business risk.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is factoring and how does it help short-term finance needs?",
+      "answer": "Factoring is selling book debts or receivables to a factor for immediate finance at a discount and fee. It converts credit sales awaiting payment into quicker cash, easing working-capital pressure without waiting for debtors to pay. The firm sacrifices some margin and must still manage customer relationships and credit quality. It serves short-term needs alongside commercial paper and certificates of deposit in money markets.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-9-small-business": [
+    {
+      "question": "Case: A parts maker supplies a big buyer who pays after 120 days, while wages and loans are due monthly and technology is outdated. Explain the small-business problems involved and suggest remedies beyond loans alone.",
+      "answer": "Delayed receivables create working-capital shortage, the classic finance problem of small business, worsened by limited collateral and high borrowing cost. Outdated technology, raw-material uncertainty, weak marketing and competition from large firms reduce competitiveness and may cause industrial sickness when losses erode net worth. Remedies include enforcing invoice terms, discounting receivables or factoring, diversifying buyers, plus credit guarantees, technology upgradation, training and market linkage through SIDBI, NSIC and district centres.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the role of small business in employment, regional balance and support to large industry.",
+      "answer": "Small businesses generate employment at relatively low capital cost, absorb rural and educated workforce and reduce migration pressures. They use local raw materials, skills and traditional crafts and locate in dispersed areas, promoting regional balance and income distribution. Many act as ancillaries supplying components and services to large industries, support exporters and earn foreign exchange through handicrafts, food products and specialised manufactures for external markets.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between micro, small and medium enterprises conceptually without quoting changing monetary ceilings.",
+      "answer": "Micro enterprises are very small owner-run units with low capital and local flexibility but limited finance. Small enterprises are somewhat larger factories or service firms using local labour and materials, often with modest technology. Medium enterprises are larger MSMEs with formal systems, greater capacity and exports, but more compliance. Government notifies investment and turnover criteria from time to time, so the concept is relative scale, not fixed obsolete limits.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is industrial sickness in a small unit?",
+      "answer": "Industrial sickness means accumulated losses have eroded net worth so the unit can no longer sustain viable operations, meet obligations and compete effectively. It is more serious than a temporary low-sales month. Sickness usually combines internal weaknesses such as poor finance, outdated technology and weak management with external shocks like delayed payments, raw-material price rises and competition from large or imported goods.",
       "marks": 1,
       "tag": "Board"
     }
@@ -4445,6 +4939,292 @@
       "tag": "Board"
     }
   ],
+  "c12-accountancy-1-partnership-fundamentals-accounting-for-partnership-firms": [
+    {
+      "question": "Aisha and Vikram share profits 3:2 with capitals Rs 2,40,000 and Rs 1,80,000. Interest on capital is 10 percent, Aisha's salary is Rs 18,000, net profit is Rs 1,10,000 and Aisha withdrew Rs 24,000 on 1 October bearing interest at 10 percent. Find divisible profit and each partner's net appropriation credit.",
+      "answer": "Interest on capital is Aisha $24,000$ and Vikram $18,000$. Interest on Aisha's drawings for 6 months is $24,000 \\times 10\\% \\times 6/12 = Rs\\ 1,200$, credited to the appropriation account. Divisible profit is $110,000 - 24,000 - 18,000 - 18,000 + 1,200 = Rs\\ 51,200$, shared 3:2 as Rs 30,720 and Rs 20,480. Net credits are Aisha $24,000 + 18,000 + 30,720 - 1,200 = Rs\\ 71,520$ and Vikram $18,000 + 20,480 = Rs\\ 38,480$, totalling Rs 1,10,000.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "If a partnership deed is silent, state the default rules for profit sharing, interest on capital, partner salary, interest on drawings and a partner's loan.",
+      "answer": "In the absence of a deed or a specific agreement, profits are shared equally, no interest is allowed on capital, no salary is paid to a partner for working in the firm, and no interest is charged on drawings. A partner's loan or advance beyond capital is different: if no rate is agreed, interest is payable at 6 percent per annum. Capital interest and salary require deed provision because they are appropriations, not automatic charges.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "A partner withdrew Rs 36,000 on 1 January. Interest on drawings is 12 percent per annum and books close on 31 March. Calculate interest and state where it is recorded.",
+      "answer": "Period from 1 January to 31 March is 3 months. Interest on drawings is $36,000 \\times 12\\% \\times 3/12 = Rs\\ 1,080$. It is debited to the partner's current account under fixed capital method, or capital account under fluctuating capital method, and credited to the Profit and Loss Appropriation Account as income of the firm available for division among partners.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is rent paid to a partner treated differently from partner salary?",
+      "answer": "Rent paid to a partner for premises used by the firm is payment for an asset, like rent paid to an outsider, so it is a charge debited in the Profit and Loss Account before net profit is found. Partner salary is remuneration for working in the firm and, when allowed by the deed, is an appropriation of profit in the Profit and Loss Appropriation Account.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-10-accounting-ratios": [
+    {
+      "question": "Current assets are Rs 2,60,000 including inventory Rs 70,000 and prepaid expenses Rs 10,000. Current liabilities are Rs 1,30,000. Long-term borrowings are Rs 1,80,000, debentures Rs 1,20,000 and long-term provisions Rs 40,000. Share capital is Rs 4,00,000, reserves Rs 1,60,000 and fictitious assets Rs 20,000. EBIT is Rs 1,08,000 and interest is Rs 36,000. Calculate current ratio, quick ratio, working capital, debt-equity ratio and interest coverage.",
+      "answer": "Current ratio is $260,000/130,000 = 2:1$ and working capital is $260,000 - 130,000 = Rs\\ 1,30,000$. Quick assets are $260,000 - 70,000 - 10,000 = Rs\\ 1,80,000$, so quick ratio is $180,000/130,000 = 1.38:1$. Debt is $180,000 + 120,000 + 40,000 = Rs\\ 3,40,000$. Equity is $400,000 + 160,000 - 20,000 = Rs\\ 5,40,000$, so debt-equity is $340,000/540,000 = 0.63:1$. Interest coverage is $108,000/36,000 = 3$ times.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Cost of goods sold is Rs 4,80,000 and average inventory is Rs 1,20,000. Credit revenue from operations is Rs 7,20,000 and average trade receivables are Rs 1,20,000. Calculate inventory turnover and receivables turnover.",
+      "answer": "Inventory turnover is $COGS/Average\\ Inventory = 480,000/120,000 = 4$ times, showing inventory moved four times during the year. Receivables turnover is $Credit\\ Revenue/Average\\ Receivables = 720,000/120,000 = 6$ times, showing receivables were collected six times. Both are activity ratios and should use credit revenue or cost-based numerators consistently, not total cash sales mixed with unrelated balances.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Current assets are Rs 2,40,000 including inventory Rs 48,000 and prepaid expenses Rs 12,000. Current liabilities are Rs 1,20,000. Calculate current ratio and quick ratio.",
+      "answer": "Current ratio is $240,000/120,000 = 2:1$. Quick assets exclude inventory and prepaid expenses: $240,000 - 48,000 - 12,000 = Rs\\ 1,80,000$. Quick ratio is $180,000/120,000 = 1.5:1$. The lower quick ratio shows that part of current assets is locked in inventory and prepaid items, which are not quickly convertible into cash for meeting current liabilities.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Which assets are excluded from quick assets and why?",
+      "answer": "Inventory and prepaid expenses are excluded from quick or liquid assets. Inventory must first be sold and may not convert quickly into cash, while prepaid expenses represent services already paid for and cannot be used to pay creditors. Quick assets therefore measure resources more immediately available for short-term obligations, giving a stricter liquidity test than the current ratio.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-11-cash-flow-statement": [
+    {
+      "question": "Net profit before tax is Rs 2,60,000. Depreciation is Rs 45,000 and profit on sale of assets is Rs 15,000. Trade receivables increase Rs 20,000, trade payables increase Rs 12,000 and inventory decreases Rs 8,000. Tax paid is Rs 35,000. Machinery is bought for Rs 80,000, debentures are issued for Rs 1,00,000, a bank loan of Rs 40,000 is repaid and dividend of Rs 12,000 is paid. Opening cash is Rs 50,000. Find net cash from operating, investing and financing activities and closing cash.",
+      "answer": "Operating profit before working-capital changes is $260,000 + 45,000 - 15,000 = Rs\\ 2,90,000$. Adjust working capital: less receivables increase Rs 20,000, plus payables increase Rs 12,000 and plus inventory decrease Rs 8,000 gives Rs 2,90,000 before tax. Less tax paid Rs 35,000, net operating cash is Rs 2,55,000. Investing outflow for machinery is Rs 80,000. Financing cash is $100,000 - 40,000 - 12,000 = Rs\\ 48,000$ inflow. Net change is $255,000 - 80,000 + 48,000 = Rs\\ 2,23,000$, so closing cash is $50,000 + 223,000 = Rs\\ 2,73,000$.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Classify interest received, dividend received, interest paid, dividend paid, purchase of machinery and issue of debentures for a non-financial firm.",
+      "answer": "For a non-financial enterprise, interest received and dividend received are investing activities because they are returns on investments. Purchase of machinery is an investing outflow. Interest paid and dividend paid are financing activities because they are costs or distributions of obtaining and servicing capital. Issue of debentures is a financing inflow. Operating activities are the principal revenue-producing activities after these investing and financing items are separated.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Net profit before tax is Rs 1,80,000, depreciation is Rs 20,000, profit on sale of assets is Rs 10,000, trade receivables increase by Rs 15,000, trade payables decrease by Rs 8,000 and tax paid is Rs 20,000. Find net cash from operating activities.",
+      "answer": "Profit before working-capital changes is $180,000 + 20,000 - 10,000 = Rs\\ 1,90,000$, adding back non-cash depreciation and deducting non-operating profit on sale. Increase in trade receivables uses cash, so deduct Rs 15,000. Decrease in trade payables also uses cash, so deduct Rs 8,000. Cash generated is $190,000 - 15,000 - 8,000 = Rs\\ 1,67,000$. Less tax paid Rs 20,000 gives net cash from operating activities of Rs 1,47,000.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What are cash and cash equivalents in a cash flow statement?",
+      "answer": "Cash includes cash on hand and demand deposits. Cash equivalents are short-term, highly liquid investments that are readily convertible into known amounts of cash and carry insignificant risk of value change, usually with maturity up to three months. The statement explains movement in this total from opening balance to closing balance through operating, investing and financing activities.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-2-goodwill-nature-and-valuation": [
+    {
+      "question": "Profits for three years are Rs 84,000 including an abnormal gain on sale of assets of Rs 12,000, Rs 96,000, and Rs 78,000 after charging an abnormal loss of Rs 6,000. Capital employed is Rs 5,00,000, normal rate is 12 percent and goodwill is 3 years purchase of super profit. Find goodwill.",
+      "answer": "Remove the abnormal gain from year 1: $84,000 - 12,000 = Rs\\ 72,000$. Add back the abnormal loss in year 3: $78,000 + 6,000 = Rs\\ 84,000$. Average profit is $(72,000 + 96,000 + 84,000)/3 = Rs\\ 84,000$. Normal profit is $5,00,000 \\times 12\\% = Rs\\ 60,000$. Super profit is $84,000 - 60,000 = Rs\\ 24,000$. Goodwill is $24,000 \\times 3 = Rs\\ 72,000$.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the average profit, super profit and capitalisation of average profit methods of valuing goodwill, with formulas.",
+      "answer": "Average profit method uses maintainable past profit multiplied by years purchase. Super profit method first deducts normal profit, $SP = AP - (CE \\times r_n)$, and values only excess earnings by multiplying by years purchase or dividing by the normal rate. Capitalisation of average profit capitalises average profit at the normal rate and deducts capital employed. Negative super profit means no goodwill under the super profit method.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Average profit is Rs 1,20,000, capital employed is Rs 9,00,000 and the normal rate is 10 percent. Value goodwill by capitalisation of average profit.",
+      "answer": "Capitalised value of average profit is $1,20,000/10\\% = Rs\\ 12,00,000$. Goodwill is capitalised average profit minus capital employed: $12,00,000 - 9,00,000 = Rs\\ 3,00,000$. This method values the whole maintainable earnings stream and then deducts the tangible capital base, so the remainder represents superior earning capacity attributable to goodwill rather than normal return on capital.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is self-generated goodwill not recorded in the balance sheet of an existing firm?",
+      "answer": "Self-generated goodwill arises from reputation, loyal customers and efficient management, but it has not been purchased and cannot be measured reliably through a transaction. Recording it would require an arbitrary valuation and could mislead users. Purchased goodwill, by contrast, is recorded when consideration is paid on acquiring a business or a share in it because a measurable premium exists.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-3-admission-of-a-partner": [
+    {
+      "question": "X and Y share profits 5:3. Z is admitted for a 1/4 share, the balance remaining in the old ratio. Z brings Rs 64,000 premium for goodwill. Before admission machinery rises Rs 16,000, stock falls Rs 4,000, a creditor claim falls Rs 6,000 and revaluation expenses are Rs 2,000. General reserve is Rs 32,000. Find the sacrificing ratio, premium credits, revaluation profit per old partner and reserve share.",
+      "answer": "New shares are X $5/8 \\times 3/4 = 15/32$, Y $9/32$ and Z $8/32$. Sacrifices are X $5/8 - 15/32 = 5/32$ and Y $3/8 - 9/32 = 3/32$, so sacrificing ratio is 5:3. Premium Rs 64,000 is credited X Rs 40,000 and Y Rs 24,000. Revaluation profit is $16,000 + 6,000 - 4,000 - 2,000 = Rs\\ 16,000$, shared in old ratio 5:3 as Rs 10,000 and Rs 6,000. General reserve Rs 32,000 also belongs to old partners 5:3, namely Rs 20,000 and Rs 12,000.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Existing net assets are Rs 4,20,000. A new partner brings Rs 1,80,000 for a 1/4 share. Explain and calculate hidden goodwill and the new partner's share of it.",
+      "answer": "Capital brought for a stated share implies total firm value: $1,80,000/(1/4) = Rs\\ 7,20,000$. Actual net assets after bringing in the new capital are $4,20,000 + 1,80,000 = Rs\\ 6,00,000$. Hidden goodwill is implied value minus actual net assets: $7,20,000 - 6,00,000 = Rs\\ 1,20,000$. The new partner's share is $1,20,000 \\times 1/4 = Rs\\ 30,000$, adjusted through sacrificing partners' accounts in the sacrificing ratio.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "A and B share profits 2:1. C is admitted for a 1/3 share and the balance stays in the old ratio. Calculate new shares and the sacrificing ratio.",
+      "answer": "Remaining share after C is $1 - 1/3 = 2/3$, shared by A and B in 2:1. A's new share is $2/3 \\times 2/3 = 4/9$ and B's is $2/3 \\times 1/3 = 2/9$, while C gets $3/9$. Sacrifice of A is $2/3 - 4/9 = 2/9$ and of B is $1/3 - 2/9 = 1/9$. Therefore the sacrificing ratio is 2:1.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is the general reserve existing at admission credited only to old partners?",
+      "answer": "General reserve and accumulated profits arose before admission while only the old partners owned the firm. Crediting any part to the incoming partner would give him a share of past profits he did not earn. Hence reserves, accumulated profits and fictitious assets existing at admission are settled among old partners in their old profit-sharing ratio before the new ratio applies.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-4-retirement-and-death-of-a-partner": [
+    {
+      "question": "A, B and C share profits 4:3:2. B retires and A and C will share 5:3. Firm goodwill is Rs 1,44,000, revaluation profit is Rs 36,000 and general reserve is Rs 27,000. B's capital is Rs 2,00,000 and drawings to debit are Rs 15,000. Find the gaining ratio, goodwill borne by each continuing partner, B's amounts for revaluation and reserve, and the amount transferred to B's loan account.",
+      "answer": "B's goodwill share is $1,44,000 \\times 3/9 = Rs\\ 48,000$. Gains are A $5/8 - 4/9 = 13/72$ and C $3/8 - 2/9 = 11/72$, so gaining ratio is 13:11. A bears $48,000 \\times 13/24 = Rs\\ 26,000$ and C bears Rs 22,000. Revaluation profit Rs 36,000 and reserve Rs 27,000 are shared in old ratio 4:3:2, so B gets Rs 12,000 and Rs 9,000 respectively. Amount due is $200,000 + 48,000 + 12,000 + 9,000 - 15,000 = Rs\\ 2,54,000$, transferred to B's loan account.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "A partner with a 1/5 share died four months into the accounting year. Average annual profit is Rs 1,50,000. Calculate his profit share to the date of death and state the account used.",
+      "answer": "Annual share of estimated profit is $1,50,000 \\times 1/5 = Rs\\ 30,000$. For four completed months survived, profit to date of death is $30,000 \\times 4/12 = Rs\\ 10,000$. Credit the deceased partner's capital account Rs 10,000 through the Profit and Loss Suspense Account, not directly as a full-year appropriation. The final balance is then transferred to the executor's account after salary, interest and drawings adjustments.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "M, N and O share profits 3:2:1. N retires and the new ratio of M and O is 2:1. Calculate the gaining ratio.",
+      "answer": "Old shares are M $3/6$, N $2/6$ and O $1/6$. New shares are M $2/3$ and O $1/3$. Gain of M is $2/3 - 3/6 = 1/6$. Gain of O is $1/3 - 1/6 = 1/6$. Therefore gaining ratio is 1:1. N's goodwill share, if any, is borne equally by M and O in this gaining ratio because each continuing partner gained the same fraction of total profit.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State why settlement on death is made with the executor rather than the deceased partner.",
+      "answer": "On death the partner ceases to exist as a contracting individual, and his legal representative, the executor, becomes entitled to amounts due from the firm. The deceased partner's capital account is therefore closed by transferring its adjusted balance to the executor's account. That account is settled in cash, instalments or as a loan, after adding goodwill, profit to death and reserves and deducting drawings.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-5-dissolution-of-partnership-firm": [
+    {
+      "question": "On dissolution, assets with book value Rs 2,40,000 are transferred to Realisation Account. Outside liabilities are creditors Rs 70,000 and a spouse loan Rs 20,000. Assets realise Rs 1,95,000, creditors are paid Rs 62,000 after discount and dissolution expenses are Rs 5,000. Partners share profits 3:2. Find the realisation result and its sharing.",
+      "answer": "Realisation Account is credited with outside liabilities Rs 90,000 and assets realised Rs 1,95,000, total credits Rs 2,85,000. It is debited with assets transferred Rs 2,40,000, creditors paid Rs 62,000 and expenses Rs 5,000, total debits Rs 3,07,000. Realisation loss is $307,000 - 285,000 = Rs\\ 22,000$, debited to partners' capital accounts in profit-sharing ratio 3:2, namely Rs 13,200 and Rs 8,800. The spouse loan is an outside liability paid through Realisation Account.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "State the order in which cash is applied on dissolution after realising assets, and distinguish a partner's loan from a spouse's loan.",
+      "answer": "Cash is applied first to outside liabilities and dissolution expenses through the Realisation Account, then to partners' loans or advances beyond capital, and only thereafter to partners' capital balances. A partner's loan is an amount due to a partner as lender and ranks before capital. A spouse's loan to the firm is treated as an outside liability because the spouse is not a partner, so it is paid with creditor claims.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "An insolvent partner's capital deficiency is Rs 30,000. Solvent partners' capitals are Rs 1,80,000 and Rs 1,20,000. State how the deficiency is borne under Garner versus Murray.",
+      "answer": "Under Garner versus Murray, an insolvent partner's deficiency is borne by solvent partners in the ratio of their capitals, not necessarily their profit-sharing ratio. Capitals ratio is $180,000:120,000 = 3:2$. Therefore the first solvent partner bears $30,000 \\times 3/5 = Rs\\ 18,000$ and the second bears $30,000 \\times 2/5 = Rs\\ 12,000$. This rule applies after realisation loss and available assets have been taken into account.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "How does dissolution of a firm differ from retirement of a partner?",
+      "answer": "Retirement reconstitutes the firm: one partner leaves, dues are settled, and the remaining partners continue business in a new ratio. Dissolution ends the firm itself, assets are sold, liabilities are paid through the Realisation Account and capitals are finally settled. Thus retirement changes partners, whereas dissolution closes the business relationship among all partners.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-6-issue-of-shares-share-capital": [
+    {
+      "question": "A company issues 12,000 equity shares of Rs 10 at a premium of Rs 3. Amounts payable per share are application Rs 4, allotment Rs 5 including premium, first call Rs 3 and second call Rs 1. All money is received. State total credits to Share Capital and Securities Premium Reserve and total cash received.",
+      "answer": "Share Capital is credited at face value only: $12,000 \\times Rs\\ 10 = Rs\\ 1,20,000$. Securities Premium Reserve is credited with premium on allotment: $12,000 \\times Rs\\ 3 = Rs\\ 36,000$. Total issue price per share is Rs 13, consisting of application Rs 4, allotment Rs 5, first call Rs 3 and second call Rs 1. Total cash received is $12,000 \\times 13 = Rs\\ 1,56,000$, split as Share Capital Rs 1,20,000 plus Securities Premium Reserve Rs 36,000.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "A company offers 15,000 shares and receives valid applications for 24,000 shares. Application money is Rs 3 per share. An applicant applied for 8,000 shares, allotment is Rs 5 per share on allotted shares and his excess application money is adjusted. Find shares allotted, excess adjusted and cash payable by him on allotment.",
+      "answer": "Shares allotted to the applicant are $8,000 \\times 15,000/24,000 = 5,000$ shares. Excess shares applied for are $8,000 - 5,000 = 3,000$, so excess application money is $3,000 \\times Rs\\ 3 = Rs\\ 9,000$, adjusted toward allotment. Allotment due on allotted shares is $5,000 \\times Rs\\ 5 = Rs\\ 25,000$. Cash payable on allotment is $25,000 - 9,000 = Rs\\ 16,000$, assuming no refund is due after adjustment.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "On 10,000 shares of Rs 10, first call of Rs 3 is unpaid on 500 shares. State the calls-in-arrears amount and its presentation.",
+      "answer": "Calls in arrears are unpaid called amounts: $500 \\times Rs\\ 3 = Rs\\ 1,500$. They are debited to Calls in Arrears Account and deducted from called-up share capital when showing subscribed capital. Calls in arrears differ from calls in advance, which are prepaid amounts and are shown as a liability. The unpaid Rs 1,500 does not reduce cash received on application or allotment stages already paid.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State one permitted use and one prohibited use of Securities Premium Reserve.",
+      "answer": "Securities Premium Reserve is a capital reserve created when shares are issued above face value. It may be used for capital purposes stated in law, such as issuing fully paid bonus shares or writing off certain capital expenses. It cannot be used to pay dividend because dividend is paid from profits, not from share premium collected as capital at issue.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-7-forfeiture-and-reissue-of-shares": [
+    {
+      "question": "200 shares of Rs 10 were forfeited after the holder paid application Rs 3 and allotment Rs 4 per share but defaulted on the first call. Of these, 150 shares are reissued at Rs 8 per share as fully paid. Find the amount forfeited, discount on reissue, Capital Reserve and the balance left for unreissued shares.",
+      "answer": "Amount actually paid on capital per share is $3 + 4 = Rs\\ 7$, so total amount forfeited is $200 \\times 7 = Rs\\ 1,400$. Reissue discount is $10 - 8 = Rs\\ 2$ per share on 150 shares, totalling Rs 300. Capital Reserve is forfeited amount on reissued shares minus discount: $(150 \\times 7) - 300 = Rs\\ 750$. Balance left in Forfeited Shares Account for 50 unreissued shares is $50 \\times 7 = Rs\\ 350$.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the limit on discount at reissue and the treatment of any premium received on reissue.",
+      "answer": "Shares forfeited for non-payment are reissued at a discount not exceeding the amount forfeited per share, because the discount must be met from money already received and forfeited. If reissued above face value or at a premium, the excess over face value is credited to Securities Premium Reserve. The discount on reissued shares is debited to the Forfeited Shares Account, and only the surplus on shares actually reissued becomes Capital Reserve.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "100 shares of Rs 10 were forfeited with Rs 4 per share paid. All are reissued at Rs 9 per share as fully paid. Calculate Capital Reserve.",
+      "answer": "Amount forfeited per share is Rs 4, so forfeited amount on shares reissued is $100 \\times 4 = Rs\\ 400$. Discount on reissue is $10 - 9 = Rs\\ 1$ per share, totalling Rs 100. Capital Reserve is $400 - 100 = Rs\\ 300$. The remaining discount is met from the forfeited amount, and no balance remains in the Forfeited Shares Account because all forfeited shares have been reissued.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is Capital Reserve calculated only on shares actually reissued when reissue is partial?",
+      "answer": "The gain on forfeiture becomes available only when forfeited shares are reissued, because until then the company still holds those shares for disposal. On partial reissue, proportionate forfeited amount relating to reissued shares minus their discount is transferred to Capital Reserve. The forfeited amount for unreissued shares remains in the Forfeited Shares Account and is shown appropriately with subscribed capital.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-8-issue-and-redemption-of-debentures": [
+    {
+      "question": "800 debentures of Rs 100 are issued at a 6 percent discount and are redeemable at a 10 percent premium. Annual interest is 9 percent. Find cash received on issue, annual interest and loss on issue.",
+      "answer": "Cash received per debenture is $100 - 6 = Rs\\ 94$, so total cash is $800 \\times 94 = Rs\\ 75,200$. Debentures Account is credited at face value $800 \\times 100 = Rs\\ 80,000$. Annual interest is calculated on face value: $80,000 \\times 9\\% = Rs\\ 7,200$. Loss on issue is discount on issue plus premium on redemption: $800 \\times 6 + 800 \\times 10 = Rs\\ 12,800$. Amount payable on redemption will be Rs 88,000 including Rs 8,000 premium.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain the treatment of debenture interest, TDS on interest and Debenture Redemption Reserve on redemption.",
+      "answer": "Interest on debentures is a charge against profits, calculated on face value for the period, whether or not the company earns profit. Any tax deducted at source is credited to the relevant payable account and debited as part of interest so that the liability is settled. Redemption from profits requires building Debenture Redemption Reserve; after redemption, that reserve is transferred to General Reserve as required.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "600 debentures of Rs 100 are redeemed at a premium of 5 percent. How much is payable and how much is premium?",
+      "answer": "Face value payable is $600 \\times Rs\\ 100 = Rs\\ 60,000$. Premium on redemption is $5\\% \\times 60,000 = Rs\\ 3,000$. Total amount payable to debenture holders is $60,000 + 3,000 = Rs\\ 63,000$. The Debentures Account is debited with face value, while premium on redemption is adjusted through Loss on Issue of Debentures created at the time of issue or as applicable under the stated terms.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State two features that distinguish debenture holders from shareholders.",
+      "answer": "Debenture holders are creditors of the company entitled to fixed interest whether profits are earned or not, and their claim is repayable according to debenture terms. They ordinarily have no voting rights in general meetings. Shareholders are owners who receive dividend only when declared from profits and bear residual risk after creditor claims are settled.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-9-analysis-of-financial-statements-comparative-and-common-size-statements": [
+    {
+      "question": "Revenue from operations rises from Rs 6,00,000 to Rs 7,80,000 and cost of materials rises from Rs 3,00,000 to Rs 4,29,000. Calculate absolute and percentage changes and interpret the effect on margin in a common-size view.",
+      "answer": "Revenue change is $780,000 - 600,000 = Rs\\ 1,80,000$, or $30\\%$ on the previous year. Material cost change is $429,000 - 300,000 = Rs\\ 1,29,000$, or $43\\%$. In common-size terms with revenue as 100, material cost rises from $300,000/600,000 = 50\\%$ to $429,000/780,000 = 55\\%$. Although revenue grew, its cost percentage increased by 5 points, indicating margin pressure that absolute profit figures alone might conceal.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish comparative statements from common-size statements by direction of comparison, base used and main use.",
+      "answer": "Comparative statements are horizontal: the same item is placed across two or more years to show absolute and percentage change, with the previous year as base for percentage change. Common-size statements are vertical: within one year every item is expressed as a percentage of a base, revenue for Profit and Loss Account and balance-sheet total for Balance Sheet. Comparative statements reveal trends, while common-size statements reveal composition and permit size comparison.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "In a common-size balance sheet, total equity and liabilities are Rs 12,00,000, inventories are Rs 3,60,000 and shareholders funds are Rs 7,20,000. Find their common-size percentages.",
+      "answer": "The base is total equity and liabilities, taken as 100. Inventories percentage is $360,000/1,200,000 \\times 100 = 30\\%$. Shareholders funds percentage is $720,000/1,200,000 \\times 100 = 60\\%$. The remaining 10 percent represents other liabilities and provisions. Percentages should be read with absolute amounts because a stable percentage can hide growth or decline in the underlying rupee figures.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What base is used for percentage change in a comparative statement?",
+      "answer": "Percentage change for an item uses the previous year figure for that same item as the base: $\\%\\Delta X = (X_{current} - X_{previous})/X_{previous} \\times 100$. Using the current year as denominator would understate growth and distort comparisons. The separate absolute change is current year minus previous year for that item.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
   "c12-biology-1-sexual-reproduction-in-flowering-plants": [
     {
       "question": "Trace development from megaspore mother cell to double fertilization in a labelled ovule diagram: megasporogenesis, megagametogenesis, pollen-tube entry at micropyle, and ploidy of products.",
@@ -4779,6 +5559,318 @@
     {
       "question": "Why do sticky ends help recombinant DNA formation?",
       "answer": "Restriction enzymes cut palindromic sites leaving complementary sticky ends. These ends facilitate alignment and ligation of foreign DNA fragment into plasmid vector by DNA ligase, enabling directional cloning and formation of recombinant DNA. Restriction enzymes recognize specific palindromic sequences such as EcoRI site, cut both vector and insert leaving complementary ends, and ligase seals phosphodiester backbone joints.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-1-nature-and-significance-of-management": [
+    {
+      "question": "Case: A bakery works hard and produces cheaply, but bread arrives late and stale while employees blame each other and sales promised by the counter cannot be met by baking schedules. Diagnose management problems using effectiveness, efficiency and coordination.",
+      "answer": "The bakery is efficient in effort but not effective because customers value freshness and timely delivery, so the right task is not being achieved. Weak coordination between baking, delivery and sales promises shows missing synchronisation of activities and timing. Planning batches, organising duties, staffing a delivery helper and controlling quality and timing would align work, people and operations with organisational goals.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain organisational, social and personal objectives of management and why a manager must balance them.",
+      "answer": "Organisational objectives aim at survival, profit and growth of the enterprise. Social objectives include quality products, employment generation and protection of the environment for society. Personal objectives of employees include fair pay, good working conditions, growth and social recognition. These objectives often pull in different directions, such as profit versus wages or low price versus environmental cost, so managers must balance them rather than maximise one alone.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between effectiveness and efficiency with an example.",
+      "answer": "Effectiveness means doing the right task and achieving the intended goal, while efficiency means doing the task in the right way with minimum cost, time and resource wastage. A firm can efficiently produce an unwanted product cheaply, but it is not effective because customers do not want it. Conversely, achieving a wanted goal at very high cost may be effective but wasteful. Good management needs both together.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is management described as intangible yet pervasive and continuous?",
+      "answer": "Management is intangible because it cannot be touched like a machine; observers see activities such as meetings, instructions and decisions and the results they produce. It is pervasive because it is needed in business, hospitals, schools, government and non-profit organisations wherever people cooperate for goals. It is continuous because planning, guiding and controlling never really finish in an organisation facing changing goals and environments.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-10-marketing-mix": [
+    {
+      "question": "Case: A firm launches a mixer grinder above rivals price, sells through kitchen stores, demonstrates it in homes and gives three-year service warranty, while a shampoo firm sells low-price rural sachets through village stores and local radio. Identify the four Ps in both cases.",
+      "answer": "For the grinder, product includes features, brand and augmented warranty and after-sale service; premium price signals quality for buyers valuing durability; place is selective kitchen stores enabling demonstration; promotion is personal selling supported by advertising. For shampoo, sachet packaging lowers cash outlay while retaining core benefit, village kirana stores and mobile sellers create place utility, and local radio advertising informs first-time users. All four Ps must be consistent for the target market.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain price and place decisions in marketing mix.",
+      "answer": "Price decisions consider cost of production, utility and demand, competition, government rules, pricing objectives and product image, balancing cost coverage and profit with buyers perceived fair value, including discounts and credit terms. Place decisions select channels and physical distribution so goods are available at right place, time and quantity. Intermediaries reduce producer contact burden but add cost, while direct selling and e-commerce cut levels yet need logistics capability.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between advertising, personal selling, sales promotion and public relations.",
+      "answer": "Advertising is impersonal mass communication through media building awareness but cannot answer individual queries. Personal selling is two-way interpersonal communication clarifying doubts and closing sales at higher cost per contact. Sales promotion uses short-term incentives such as discounts, coupons, free samples and contests to speed purchase. Public relations builds favourable image and goodwill through press releases, events and activities without direct selling pressure or paid advertising format.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is augmented product and give an example?",
+      "answer": "Augmented product is the additional services and benefits attached to the actual product, beyond its quality, features, design, brand and packaging. Examples include warranty, after-sale service, home repair, delivery and installation. A washing machine offered with extended warranty and quick home service strengthens its augmented element. Such services can outweigh a rivals small price advantage because they increase total customer value, trust and satisfaction.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-11-consumer-protection": [
+    {
+      "question": "Case: A refrigerator bought for Rs 48,000 repeatedly fails, the dealer refuses repair and replacement, and an advertisement claims a health drink cures illness and doubles height in a week without evidence. Identify rights violated, forum for the refrigerator claim, reliefs and consumer remedies.",
+      "answer": "Defective refrigerator supply violates rights to safety, information and redressal; claim up to Rs 1 crore belongs to District Commission under CPA 2019, with reliefs including removal of defect, replacement or refund and compensation. Misleading health claims violate right to be informed and possibly safety, requiring truthful disclosure. Parents should keep advertisement proof and bill, complain promptly with evidence, check standard marks and use consumer organisations or forums for redressal.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain any four rights of consumers under the Consumer Protection Act, 2019.",
+      "answer": "Right to safety protects against goods and services hazardous to life and property. Right to be informed requires disclosure of quality, quantity, potency, purity, standard and price for wise choice. Right to choose ensures variety at competitive prices without forced purchase. Right to be heard gives grievances attention, right to seek redressal provides compensation against unfair practices, and right to consumer education builds knowledge of rights and remedies.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between District, State and National Commissions under CPA 2019 on pecuniary jurisdiction.",
+      "answer": "District Commission handles claims up to Rs 1 crore based on value of goods or services and compensation claimed. State Commission handles claims above Rs 1 crore and up to Rs 10 crore. National Commission handles claims above Rs 10 crore. These 2019 limits replace old 1986 limits and should not be quoted in fresh NCERT-aligned answers. Complaints may be filed by consumers, registered associations, government or legal representatives in specified situations.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State consumer responsibilities and identify standard marks ISI, Agmark and Hallmark.",
+      "answer": "Consumers should inform themselves about products and standard marks, be alert against unfair offers, ask questions, read labels and manuals, use products properly, insist on cash memo or bill, respect environment and file complaints promptly with evidence. ISI mark assures industrial products, Agmark covers agricultural commodities, and Hallmark certifies precious metal jewellery. These marks are quality standards, not brand names, and help buyers compare safely.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-12-entrepreneurship-development": [
+    {
+      "question": "Case: A bicycle mechanic notices many e-cycle batteries fail locally with no authorised repair unit, saves money, trains in diagnostics, registers a workshop and hires two technicians; meanwhile a logistics employee pilots a route app inside her firm. Explain entrepreneurship process and classify the employee.",
+      "answer": "The mechanic identifies an unmet opportunity from technology change, assesses feasibility on demand, technical skill, finance, spare supply and pricing, acquires resources including premises, tools and labour, sets up and launches the workshop, then adapts from feedback. This converts skill into a venture bearing residual risk. The logistics employee innovates within an existing organisation without founding it, so she is an intrapreneur showing entrepreneurial initiative inside a firm.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain qualities or characteristics of a successful entrepreneur.",
+      "answer": "Entrepreneurs typically show self-confidence, persistence, result orientation, creativity, initiative and leadership. They take calculated, moderate risks after feasibility assessment rather than gambling recklessly, because profit is residual and uncertain unlike contractual salary or interest. They marshal resources, judge demand, arrange finance and technology, hire people and adapt strategies when markets change. Innovation in products, methods, markets, sources or organisation is their central characteristic distinguishing them from mere traders or routine managers.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between entrepreneur and manager on role, risk and orientation.",
+      "answer": "Entrepreneur creates a new venture or new combination, bears residual risk of profit or loss, introduces innovations and seeks opportunities and growth. Manager administers an existing organisation efficiently within an established framework, usually receives salary, and focuses on goal achievement with given systems. Managers may innovate, but their primary orientation is efficient administration, whereas entrepreneurs organise resources and innovation to exploit identified opportunities and accept uncertainty personally.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State factors influencing entrepreneurship development and two contributions to economic development.",
+      "answer": "Entrepreneurship is influenced by economic factors such as capital, infrastructure, demand and finance; social factors such as attitudes to risk, mobility and family support; political factors such as stability and incentives; technological factors such as research and know-how; and psychological factors such as achievement motivation. Entrepreneurs create jobs, increase income and output, use local resources, spread industry regionally, encourage innovation and exports, and improve living standards through new ventures.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-2-principles-of-management": [
+    {
+      "question": "Case: A warehouse picker receives contradictory instructions from sales and logistics managers, delays work and is blamed by both, while peers at the same level need urgent cooperation. Name principles violated and remedy respecting authority lines.",
+      "answer": "Unity of command is violated because the picker receives orders from two superiors, causing confusion and delay. Senior managers should clarify who alone directs warehouse tasks. If same-level managers must cooperate urgently, they may use a gang plank to contact each other directly with superiors informed, avoiding delay without silently bypassing the scalar chain. Unity of direction, one plan for similar activities, should guide the unified warehouse plan.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Case: A garment unit pays everyone the same daily wage though output differs and workers repeat needless bending and reaching. Suggest two Taylor techniques to improve efficiency fairly.",
+      "answer": "Motion study can eliminate unnecessary movements and method study can find the one best way to stitch the garment. Time study can set a fair standard time and output for the job, while fatigue study can provide rest pauses to maintain efficiency. Differential piece wage should then pay a higher rate to workers meeting or exceeding standard and a lower rate below standard, rewarding efficiency scientifically.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between Fayol and Taylor on focus and origin of ideas.",
+      "answer": "Fayol, father of modern management, focused on administration of the whole enterprise from top management experience and gave 14 flexible principles to be adapted with judgement. Taylor, father of scientific management, focused on shop-floor production efficiency through experiments, work study, standardisation and measured tasks. Fayol principles guide general managerial decisions, whereas Taylor techniques scientifically study work, time, motion and methods for optimum performance.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "What is the gang plank and why does it not abolish the scalar chain?",
+      "answer": "The scalar chain is the formal line of authority from top to bottom in an organisation. The gang plank is a permitted shortcut allowing people at the same level to deal directly with each other to avoid delay. It does not abolish the chain because superiors must be kept informed and formal authority remains intact. It is an exception for urgent cooperation, not silent bypassing of authority.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-3-business-environment": [
+    {
+      "question": "Case: A hotel chain planned a new property with a bank loan, but interest rates rise sharply and a new competitor opens nearby; meanwhile battery prices fall, state gives EV subsidies and young buyers prefer quiet scooters in another market. Classify forces and suggest scanning response.",
+      "answer": "Higher interest rate is economic dimension of general environment affecting financing cost, while the new competitor is specific environment directly affecting this hotel bookings. Falling battery cost is technological change, state subsidy is political support with economic effect, and youth preference for quiet pollution-free scooters is social change. Dimensions are interrelated, so the firm should scan continuously, rephase expansion, differentiate service and adapt products early to gain first-mover opportunity.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain features of business environment: complex, dynamic, uncertain, interrelated and relative.",
+      "answer": "Business environment is complex because many forces interact at once, dynamic because forces change continuously, and uncertain because future policy, technology and demand cannot be predicted exactly. It is interrelated because a change in one dimension, such as political tax policy, affects economic prices and profits. It is relative because the same change affects firms differently depending on size, place, industry and resources available.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between specific environment and general environment with examples.",
+      "answer": "Specific environment affects an individual firm directly and includes suppliers, customers, competitors, investors and creditors who deal closely with that firm. General environment affects all firms indirectly and includes economic conditions such as inflation, social customs, political stability, technology trends and legal rules. Thus a rival opening nearby is specific, while national inflation or a new technology trend is general environment.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State the three components of Indias New Economic Policy of 1991.",
+      "answer": "Liberalisation removed many controls, licences and restrictions on business, freeing firms to decide production and investment more market-orientatedly. Privatisation reduced government ownership and control by transferring ownership or management in many areas to private hands. Globalisation integrated the Indian economy with world markets through trade, investment and technology flows, increasing competition, foreign investment and consumer choice while exposing firms to global rivals.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-4-planning": [
+    {
+      "question": "Case: A trader needs a warehouse and considers a costly central site, a cheap distant site and a leased highway site. Show planning steps from objectives to follow-up for this decision.",
+      "answer": "First set objective to deliver within one day at reasonable cost, then develop premises on fuel prices, rents, demand and sales growth. Identify the three site alternatives and evaluate rent, transport time, expansion space, risk and feasibility before selecting the balanced highway lease. Implement through budget and schedule, then follow up actual delivery time and cost, revising premises if needed. This bridges present position and desired goal.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain importance of planning for an organisation.",
+      "answer": "Planning focuses attention on objectives, reduces uncertainty by anticipating change, ensures better use of resources and improves coordination by preventing overlapping and wasteful activities. It provides standards against which controlling later compares performance, supporting correction and accountability. It also encourages creativity at lower levels when people help design programmes. Because it is forward-looking and goal-oriented, planning gives direction before work begins, though it remains a guide.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between policy, procedure, method and rule as types of plans.",
+      "answer": "A policy is a general guideline for decisions leaving room for judgement. A procedure is a chronological sequence of steps for handling routine work. A method is a prescribed way of performing a particular task. A rule clearly states what must or must not be done and allows no discretion. Policies guide thinking, procedures sequence action, methods prescribe tasks, and rules compel specific conduct.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why does planning not eliminate uncertainty despite reducing risk?",
+      "answer": "Planning anticipates future conditions through premises, forecasts demand, prices, policies and technology, and prepares alternatives before action begins. This systematises handling of uncertainty and prevents wasteful overlap. However external events, human wrongdoing, accidents and sudden environmental change can upset assumptions, and rigid or over-detailed plans may create false security, delay action and cost time. Managers must keep plans flexible and combine planning with judgement and control.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-5-organising": [
+    {
+      "question": "Case: A biscuits-only food company diversifies into chocolates, noodles, juices and ready meals, overloading one production head, while its store manager delegates discount authority to a clerk but blames the clerk entirely for stock loss. Suggest structural and delegation remedies.",
+      "answer": "A divisional structure by product would give each line its own production, marketing and finance teams and a profit-responsible head, unlike functional structure by function which worked for one product but hides product profitability. Common services can be centralised to control duplication cost. In delegation, authority, responsibility and accountability must be matched and defined; accountability cannot be delegated away, so the manager remains answerable upward despite entrusting tasks.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain steps in the organising process.",
+      "answer": "Organising begins by identifying and dividing work into jobs needed to achieve objectives. Similar jobs are then departmentalised into departments or units. Duties are assigned to employees matched with authority to perform them. Reporting relationships are established to fix who is accountable to whom, creating organisation structure and chart. This process arranges physical, financial and human resources so planned work can be performed without duplication or waiting for instructions.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between authority, responsibility and accountability in delegation.",
+      "answer": "Authority is the right to take decisions and issue orders within limits. Responsibility is the obligation of a subordinate to perform assigned duties properly. Accountability is answerability for the outcome and obligation to report performance. A manager can delegate authority and responsibility to another person, but accountability cannot be fully delegated because the manager remains answerable upward. Effective delegation therefore needs clear goals, matching authority, communication and follow-up.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is informal organisation said to emerge automatically and what is the grapevine?",
+      "answer": "Informal organisation arises when people interact socially beyond formal rules, forming friendships, groups and communication networks. No manager creates it by official order; it emerges spontaneously from social relations at work. The grapevine is this informal communication network, which is fast and can fill gaps and give quick feedback, but is often inaccurate and may spread rumours or resist change. Wise managers keep formal communication clear.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-6-staffing": [
+    {
+      "question": "Case: A clinic needs six nurses quickly, advertises in medical journals, screens applications, conducts practical tests and interviews, verifies references, then completes medical check, job offer and contract. New stitching operators jam machines in live production. Explain staffing steps and suitable training remedy.",
+      "answer": "Advertising is external recruitment inviting applications, which is a positive process. Screening, tests, interview and reference checks are selection, a negative process rejecting unsuitable candidates, followed by medical examination, job offer and contract. For operators, vestibule training on duplicate machines in a training room is off-the-job training protecting production while building skill, followed by supervised on-the-job apprenticeship under experienced workers before independent live work.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Compare internal and external sources of recruitment with merits and demerits.",
+      "answer": "Internal recruitment fills posts from within through transfer, which shifts employees laterally between jobs, and promotion to higher posts with more pay and status. It is economical, quick and motivates employees with loyalty. External recruitment invites outside candidates through advertisements, employment exchange, campus recruitment, agencies, direct hiring and walk-ins, bringing fresh skills and wider choice, but it is costlier, slower and new employees need longer adjustment.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between training and development, giving on-the-job and off-the-job methods.",
+      "answer": "Training is a learning process improving skills for the present job, while development prepares employees for future responsibilities and broader managerial roles. On-the-job methods include apprenticeship, internship, job rotation and coaching at the workplace under supervision. Off-the-job methods include vestibule training on dummy equipment, lectures, conferences, films and case learning away from the shop floor. Both support performance, but their purpose and timing differ.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Why is recruitment called a positive process while selection is called negative?",
+      "answer": "Recruitment searches for prospective employees and stimulates as many suitable persons as possible to apply, so it positively expands the applicant pool. Selection then chooses the right person by screening, tests, interviews and checks, rejecting unsuitable candidates at each stage, so it works negatively by elimination. The sequence converts a large applicant field into one contracted appointment with defined duties, terms and conditions of work.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-7-directing": [
+    {
+      "question": "Case: Canteen workers say wages do not cover basic needs and safety gear is absent, while the owner offers only a praise certificate; elsewhere workers obey a strict autocratic foreman but hide accidents and never suggest improvements. Use directing concepts including Maslow to suggest remedies.",
+      "answer": "Unpaid basic needs are physiological needs and missing safety gear concerns safety needs, the lower levels in Maslow hierarchy, which come before esteem recognition. A praise certificate relates to esteem and cannot motivate well while lower needs remain unsatisfied, so fair wages, breaks and safe equipment must come first. The autocratic foreman suppresses initiative and creates fear barriers; supervision should guide and solve problems, leadership should become more democratic with consultation, participation and feedback.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain elements of directing with reference to supervision and leadership styles.",
+      "answer": "Directing instructs, guides, counsels and leads people while work proceeds through supervision, motivation, leadership and communication. Supervision oversees subordinates, maintains discipline, ensures quality and solves day-to-day problems, linking top management with workers. Leadership influences people to willingly strive for group goals. Autocratic leaders centralise decisions, democratic leaders consult and encourage participation, and laissez-faire leaders give followers maximum freedom with minimal interference depending on situation.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain any two categories of communication barriers and their remedies.",
+      "answer": "Semantic barriers arise from badly expressed messages, ambiguous symbols and differing perceptions between sender and receiver. Psychological barriers include prejudice, distrust, premature evaluation and inattention. Organisational barriers such as complex hierarchy and rigid rules and personal barriers such as fear of authority also block flow. Remedies include clarifying ideas, simplifying language, listening carefully, using feedback to confirm decoding and remaining consistent so meaning is shared accurately.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Arrange Maslow needs in ascending order and link a suitable incentive to each level.",
+      "answer": "From bottom to top, Maslow needs are physiological needs for food, clothing and shelter met by sufficient wages; safety needs for job security and safe workplace; social or belongingness needs for acceptance and friendship; esteem needs for self-respect, recognition and prestige; and self-actualisation for realising full potential and creativity. Incentives should match the unsatisfied level, because higher recognition cannot substitute for basic pay or safety.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-8-controlling": [
+    {
+      "question": "Case: A footwear firm sets 5,000 pairs monthly target for east region but actual sales are 3,800 while other regions meet targets, and the manager stops all national advertising. Evaluate the controlling response using process steps.",
+      "answer": "The target is the standard and 3,800 measured sales show a deviation requiring comparison and cause analysis, such as stock shortage, weak dealer network or local competitor offers in the east. Corrective action should focus on that cause through retraining, revised methods or focused support, not blanket national punishment of performing regions. Controlling is forward-looking correction for future performance, and planning without controlling would be blind because no conformity check occurs.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain relationship between planning and controlling.",
+      "answer": "Planning lays down standards, objectives and future courses of action, while controlling measures performance, compares it with standards, analyses deviations and corrects them. Planning without controlling is blind because there is no assurance plans are followed, and controlling without planning is aimless because there are no standards to compare against. They are interdependent and forward-looking: planning begins first, controlling is last, yet control information improves the next round of planning.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between management by exception and critical point control with examples.",
+      "answer": "Management by exception means a manager intervenes only when deviation exceeds a set tolerance limit, saving time for important matters and avoiding attention to every minor variation. Critical point control focuses close monitoring on key result areas whose success determines overall performance, such as quality of a key component, packet weight or delivery of a major order. Together they ensure control is economical, accurate and timely without ignoring significant failures.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "State any two techniques of controlling and their use.",
+      "answer": "Budgets turn plans into measurable financial standards and limits for income, expenditure and production, allowing comparison of actual results with permitted amounts. Ratio analysis of financial statements helps judge liquidity, profitability and efficiency trends, while break-even analysis links cost, volume and profit to identify a safe activity level. Personal observation and audits also check performance impartially, but each technique trades detail against cost and speed.",
+      "marks": 1,
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-9-marketing": [
+    {
+      "question": "Case: A soap maker has excess harsh soap, offers discounts and door-to-door persuasion though customers ask for mild skin-friendly soap, while a dairy must deliver perishable paneer to neighbourhood stores by morning. Identify marketing philosophies and suggest appropriate marketing actions.",
+      "answer": "The soap firm follows selling concept, pushing existing stock through aggressive persuasion while ignoring customer needs, leading to low satisfaction and repeat purchase. Under marketing concept it should research needs, reformulate or launch a mild variant and promote real benefits profitably. Societal marketing would also consider welfare and environment. For paneer, a short direct channel with fast transport, minimal cold storage warehousing, packaging and labelling showing weight, expiry and storage instructions creates place and time utility safely.",
+      "marks": 5,
+      "tag": "Board"
+    },
+    {
+      "question": "Explain functions of marketing classified as exchange, physical supply and facilitating functions.",
+      "answer": "Exchange functions of buying and selling transfer ownership between producer and consumer. Physical supply functions of transportation and warehousing move goods to the right place and time and store them near customers, creating place and time utility. Facilitating functions include financing through credit, bearing market risks of price change and damage, gathering market information, and standardisation and grading to set trusted quality benchmarks bridging producer and consumer.",
+      "marks": 3,
+      "tag": "Board"
+    },
+    {
+      "question": "Distinguish between production concept, product concept and selling concept.",
+      "answer": "Production concept assumes buyers favour widely available low-cost products, so firm focuses on efficient production and distribution and may ignore quality changes. Product concept assumes buyers favour superior quality and features, so firm improves product even if it overlooks actual needs and affordability. Selling concept assumes buyers will not buy enough unless persuaded, so firm pushes existing goods through aggressive selling rather than identifying customer needs first.",
+      "marks": 2,
+      "tag": "Board"
+    },
+    {
+      "question": "Differentiate branding, packaging and labelling.",
+      "answer": "Branding is a name, term, sign or design identifying a sellers product and distinguishing it from rivals, helping recall, quality assurance and advertising, though it can increase cost. Packaging protects goods, aids handling and promotes the product at the shelf. Labelling describes contents, price, manufacturer, expiry and usage information, helping buyers compare and protecting health and safety through truthful statutory disclosure.",
       "marks": 1,
       "tag": "Board"
     }

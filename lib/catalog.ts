@@ -392,7 +392,9 @@ export interface SyllabusChapter {
     | 'Geography'
     | 'Economics'
     | 'Psychology'
-    | 'Sociology';
+    | 'Sociology'
+    | 'Accountancy'
+    | 'Business Studies';
   classGrade: 9 | 10 | 11 | 12;
   title: string;
   weightage: 'High' | 'Medium' | 'Foundation';
@@ -421,6 +423,8 @@ const SYLLABUS_SUBJECT_LABEL: Record<string, SyllabusChapter['subject']> = {
   Economics: 'Economics',
   Psychology: 'Psychology',
   Sociology: 'Sociology',
+  Accountancy: 'Accountancy',
+  'Business Studies': 'Business Studies',
 };
 
 const SYLLABUS_EST_HOURS: Record<SyllabusChapter['weightage'], number> = {

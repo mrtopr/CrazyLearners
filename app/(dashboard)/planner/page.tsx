@@ -70,6 +70,8 @@ const SUBJECT_TABS = [
   'Economics',
   'Psychology',
   'Sociology',
+  'Accountancy',
+  'Business Studies',
 ] as const;
 
 export default function PlannerPage() {

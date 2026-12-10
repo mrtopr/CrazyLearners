@@ -1,5 +1,5 @@
 /**
- * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (360 Chapters)
+ * Official Verified Rationalized NCERT Class 9-12 Syllabus Manifest (402 Chapters)
  * Used by both runtime UI (`lib/chapter-notes.ts`) and batch generator/validator scripts.
  */
 
@@ -23,14 +23,14 @@ export const TRACK_CONFIG = [
     title: 'Class 11 (Boards + JEE / NEET Core)',
     shortTitle: 'Class 11',
     description: 'Full NCERT Class 11 Physics, Chemistry, Mathematics, and Biology readable chapter notes with derivations, KaTeX formula sheets, and exam traps.',
-    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'geography', 'politicalscience', 'history', 'psychology', 'sociology'],
+    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'geography', 'politicalscience', 'history', 'psychology', 'sociology', 'accountancy', 'businessstudies'],
   },
   {
     slug: 'class-12',
     title: 'Class 12 (Boards + Entrance Mastery)',
     shortTitle: 'Class 12',
     description: 'Complete NCERT Class 12 Physics, Chemistry, Mathematics, and Biology readable notes, formulas, named reactions, and rapid revision cards.',
-    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'history', 'economics', 'geography', 'politicalscience', 'psychology', 'sociology'],
+    subjects: ['physics', 'chemistry', 'mathematics', 'biology', 'history', 'economics', 'geography', 'politicalscience', 'psychology', 'sociology', 'accountancy', 'businessstudies'],
   },
   {
     slug: 'jee',
@@ -62,6 +62,8 @@ export const SUBJECT_LABELS = {
   economics: 'Economics',
   psychology: 'Psychology',
   sociology: 'Sociology',
+  accountancy: 'Accountancy',
+  businessstudies: 'Business Studies',
 };
 
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -504,6 +506,39 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-11-sociology', 11, 'sociology', 7, "The Challenge of Cultural Diversity", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Bridge Source: Indian Society Ch.6 PDF (lesy1)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook/pdf/lesy106.pdf"}]),
     ],
   },
+  {
+    bundleKey: 'class-11-accountancy',
+    classGrade: 11,
+    subjectSlug: 'accountancy',
+    chapters: [
+      chEntry('class-11-accountancy', 11, 'accountancy', 1, "Introduction to Accounting", 'keac1', 1, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 2, "Theory Base of Accounting", 'keac1', 2, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 3, "Recording of Business Transactions", 'keac1', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 4, "Bank Reconciliation Statement", 'keac1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 5, "Trial Balance and Rectification of Errors", 'keac1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 6, "Depreciation, Provisions and Reserves", 'keac1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 7, "Bills of Exchange and Promissory Notes", 'keac1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-accountancy', 11, 'accountancy', 8, "Financial Statements of Sole Proprietorship", 'keac2', 1, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-11-businessstudies',
+    classGrade: 11,
+    subjectSlug: 'businessstudies',
+    chapters: [
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 1, "Business, Trade and Commerce", 'kebs1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 2, "Forms of Business Organisation", 'kebs1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 3, "Private, Public and Global Enterprises", 'kebs1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 4, "Business Services", 'kebs1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 5, "Emerging Modes of Business", 'kebs1', 5, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 6, "Social Responsibilities of Business and Business Ethics", 'kebs1', 6, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 7, "Formation of a Company", 'kebs1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 8, "Sources of Business Finance", 'kebs1', 8, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 9, "Small Business", 'kebs1', 9, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 10, "Internal Trade", 'kebs1', 10, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-11-businessstudies', 11, 'businessstudies', 11, "International Business", 'kebs1', 11, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
   // ── CLASS 12 ──
   {
     bundleKey: 'class-12-physics',
@@ -692,6 +727,43 @@ export const SUBJECT_BUNDLES = [
       chEntry('class-12-sociology', 12, 'sociology', 9, "Social Change and Social Order in Urban Society", 'lesy2', 2, 'High', ['CBSE', 'CUET UG']),
       chEntry('class-12-sociology', 12, 'sociology', 10, "Social Movements", 'lesy2', 3, 'High', ['CBSE', 'CUET UG']),
       chEntry('class-12-sociology', 12, 'sociology', 11, "Challenges of Social Fragmentation", 'lesy2', 4, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-12-accountancy',
+    classGrade: 12,
+    subjectSlug: 'accountancy',
+    chapters: [
+      chEntry('class-12-accountancy', 12, 'accountancy', 1, "Partnership Fundamentals (Accounting for Partnership Firms)", 'leac1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 2, "Goodwill: Nature and Valuation", 'leac1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 3, "Admission of a Partner", 'leac1', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 4, "Retirement and Death of a Partner", 'leac1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 5, "Dissolution of Partnership Firm", 'leac2', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 6, "Issue of Shares (Share Capital)", 'leac2', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 7, "Forfeiture and Reissue of Shares", 'leac2', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 8, "Issue and Redemption of Debentures", 'leac2', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 9, "Analysis of Financial Statements: Comparative and Common Size Statements", 'leac2', 5, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 10, "Accounting Ratios", 'leac2', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-accountancy', 12, 'accountancy', 11, "Cash Flow Statement", 'leac2', 6, 'High', ['CBSE', 'CUET UG']),
+    ],
+  },
+  {
+    bundleKey: 'class-12-businessstudies',
+    classGrade: 12,
+    subjectSlug: 'businessstudies',
+    chapters: [
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 1, "Nature and Significance of Management", 'lebs1', 1, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 2, "Principles of Management", 'lebs1', 2, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 3, "Business Environment", 'lebs1', 3, 'Medium', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 4, "Planning", 'lebs1', 4, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 5, "Organising", 'lebs1', 5, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 6, "Staffing", 'lebs1', 6, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 7, "Directing", 'lebs1', 7, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 8, "Controlling", 'lebs1', 8, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 9, "Marketing", 'lebs2', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 10, "Marketing Mix", 'lebs2', 3, 'High', ['CBSE', 'CUET UG']),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 11, "Consumer Protection", null, null, 'High', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 12 Business Studies Books (lebs2)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?lebs2=0-7"}]),
+      chEntry('class-12-businessstudies', 12, 'businessstudies', 12, "Entrepreneurship Development", null, null, 'Medium', ['CBSE', 'CUET UG'], [{"label":"Official NCERT Class 12 Business Studies Books (lebs2)","readerHref":"/ncert","externalUrl":"https://ncert.nic.in/textbook.php?lebs2=0-7"}]),
     ],
   },
 ];

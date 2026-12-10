@@ -1,0 +1,2083 @@
+[
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-1-partnership-fundamentals-accounting-for-partnership-firms",
+    "slug": "partnership-fundamentals-accounting-for-partnership-firms",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 1,
+    "title": "Partnership Fundamentals (Accounting for Partnership Firms)",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (leac1)",
+        "readerHref": "/reader?book=leac1&ch=1&title=Class%2012%20Accountancy%20%E2%80%94%20Partnership%20Fundamentals",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac101.pdf"
+      }
+    ],
+    "excerpt": "Partnership deed, fixed and fluctuating capitals, interest on capital and drawings, salary, and the Profit and Loss Appropriation Account that turns firm profit into each partner's share.",
+    "readTime": "10 min",
+    "keyTakeaway": "A partnership is governed first by its deed. Profit is not divided straight away: interest on capital, partner salary or commission and the firm's rent are treated as appropriations, interest on drawings is credited back, and only the divisible remainder is shared in the profit-sharing ratio. Fixed capital accounts stay fixed; all appropriations then move through current accounts.",
+    "sections": [
+      {
+        "heading": "Partnership Deed and the Rules in Its Absence",
+        "paragraphs": [
+          "Under the Indian Partnership Act, 1932, partnership is the relation of two or more persons who agree to share the profits of a business carried on by all or any of them acting for all. The agreement, preferably written and registered, is the partnership deed and decides capital, profit sharing, interest, salary, drawings and the settlement on admission, retirement or death.",
+          "If the deed is silent, the Act supplies default rules: profits are shared equally, no interest is allowed on capital, no salary is paid to a partner for working in the firm, and no interest is charged on drawings. Interest on a partner's loan to the firm, distinct from capital, is payable at 6% per annum when the deed does not specify a rate."
+        ],
+        "bullets": [
+          "Partnership deed: written agreement on profit ratio, interest, salary, drawings and capital",
+          "No deed rule: equal profits, no interest on capital, no partner salary",
+          "Partner's loan (advance beyond capital) carries interest; capital does not unless the deed says so",
+          "Every partner is an agent of the firm and is jointly and severally liable for firm acts"
+        ],
+        "callout": "Exam trap: salary and interest on capital are appropriations of profit when the deed allows them, not ordinary expenses charged before net profit. Interest on drawings is income of the firm credited in the appropriation account, not a business expense."
+      },
+      {
+        "heading": "Capital Accounts: Fixed and Fluctuating",
+        "paragraphs": [
+          "With fixed capitals, capital accounts record only capital introduced or withdrawn permanently. Salary, interest on capital, interest on drawings, share of profit and ordinary drawings pass through separate current accounts, so the capital balance remains stable as a base for interest calculations.",
+          "With fluctuating capitals, there is only a capital account. Every appropriation, drawing and profit share changes that one balance. The closing balance therefore mixes permanent capital with accumulated profits and losses, and interest on opening capital is still calculated on the opening capital amount stated in the question."
+        ],
+        "bullets": [
+          "Fixed method: Capital Account plus Current Account for each partner",
+          "Fluctuating method: only Capital Account; current-type entries hit capital directly",
+          "Drawings normally debit current account under the fixed method, capital account under the fluctuating method",
+          "Guaranteed minimum profit to a partner adjusts the other partners' shares, not the firm's total profit"
+        ],
+        "table": {
+          "caption": "Fixed capital versus fluctuating capital",
+          "headers": [
+            "Point",
+            "Fixed capital method",
+            "Fluctuating capital method"
+          ],
+          "rows": [
+            [
+              "Accounts kept",
+              "Capital Account and Current Account",
+              "Capital Account only"
+            ],
+            [
+              "Salary, interest and profit share",
+              "Credited to Current Account",
+              "Credited to Capital Account"
+            ],
+            [
+              "Drawings and interest on drawings",
+              "Debited to Current Account",
+              "Debited to Capital Account"
+            ],
+            [
+              "Capital balance",
+              "Changes only on introduction or permanent withdrawal",
+              "Changes every year with profits and appropriations"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Interest on Capital, Salary and Interest on Drawings",
+        "paragraphs": [
+          "Interest on capital rewards a partner for committing funds and is allowed only as the deed permits, usually on opening capital for the agreed period. Partner salary is a fixed appropriation for working in the firm, and commission may be calculated on net profit before or after charging that commission, as the deed specifies.",
+          "Drawings withdrawn during the year may bear interest to discourage excessive withdrawals. Simple interest uses the months remaining after the drawing date; the product method adds date-weighted products when drawings occur on several dates. Rent paid to a partner for premises is different: it is a charge against profit, recorded in the Profit and Loss Account."
+        ],
+        "bullets": [
+          "Interest on capital: on opening capital, at the deed rate, for the period capital was used",
+          "Interest on drawings: higher drawings and longer outstanding periods mean higher interest",
+          "Rent to a partner is a charge in the Profit and Loss Account; salary and capital interest are appropriations",
+          "If interest on capital exceeds divisible profit, the appropriation account logic and deed wording decide sharing of the shortfall"
+        ]
+      },
+      {
+        "heading": "Profit and Loss Appropriation Account and Division of Profit",
+        "paragraphs": [
+          "The Profit and Loss Account first finds the firm's net profit after charging business expenses, including rent to a partner and interest on a partner's loan. That net profit is then transferred to the Profit and Loss Appropriation Account, where interest on capital, salary and commission are debited and interest on drawings is credited.",
+          "The balance is divisible profit and is credited to partners in the profit-sharing ratio. In the appropriation account, a partner's salary or rent to the firm and drawings are adjusted according to their nature, and any past adjustment is corrected through a single adjustment account in the old ratio so that capital balances are not reopened line by line."
+        ],
+        "bullets": [
+          "Charge items go to Profit and Loss Account; appropriations go to Appropriation Account",
+          "Divisible profit = net profit less interest on capital and salary, plus interest on drawings",
+          "Omitted interest on capital is corrected by debiting the partner who gained and crediting the partner who lost",
+          "Commission on profit must state whether it is before or after charging the commission itself"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Interest on Capital",
+        "formula": "$I = C_{\\text{opening}} \\times \\frac{r}{100} \\times t$",
+        "variablesAndUnits": "$C_{\\text{opening}}$: opening capital in ₹; $r$: annual rate (%); $t$: years",
+        "trapOrCondition": "NCERT problems use opening capital unless capital was introduced or withdrawn mid-year with dates given."
+      },
+      {
+        "name": "Interest on Drawings",
+        "formula": "$I_D = D \\times \\frac{r}{100} \\times \\frac{m}{12}$",
+        "variablesAndUnits": "$D$: drawings in ₹; $r$: annual rate (%); $m$: months from drawing date to year end",
+        "trapOrCondition": "A drawing on 1 April for the full year gets 12 months; a drawing on 1 October gets 6 months."
+      },
+      {
+        "name": "Divisible Profit",
+        "formula": "$\\text{Divisible Profit} = \\text{Net Profit} - \\text{Interest on Capital} - \\text{Salary} + \\text{Interest on Drawings}$",
+        "variablesAndUnits": "All terms in ₹ for the accounting year",
+        "trapOrCondition": "Interest on drawings is added back as firm income in the appropriation account; rent to a partner is already charged before net profit."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Appropriation and divisible profit",
+        "problem": "A and B share profits 3:2. Capitals are A ₹2,00,000 and B ₹1,50,000. Interest on capital is 10%, A gets salary ₹12,000, and net profit is ₹80,000. Find divisible profit and each partner's total appropriation credit.",
+        "solutionSteps": [
+          "Interest on capital: A = ₹2,00,000 × 10% = ₹20,000; B = ₹1,50,000 × 10% = ₹15,000",
+          "Divisible profit = ₹80,000 − ₹20,000 − ₹15,000 − ₹12,000 = ₹33,000",
+          "Share divisible profit 3:2: A ₹19,800 and B ₹13,200",
+          "Total credits: A = ₹20,000 + ₹12,000 + ₹19,800 = ₹51,800; B = ₹15,000 + ₹13,200 = ₹28,200; together ₹80,000"
+        ],
+        "finalAnswer": "Divisible profit is ₹33,000; A is credited ₹51,800 and B ₹28,200 in total."
+      },
+      {
+        "title": "Interest on a mid-year drawing",
+        "problem": "Partner C withdrew ₹60,000 on 1 October 2025. Interest on drawings is 12% per annum and the books close on 31 March 2026. Calculate the interest and state where it is recorded.",
+        "solutionSteps": [
+          "Period from 1 October to 31 March is 6 months",
+          "Interest = ₹60,000 × 12% × 6/12 = ₹3,600",
+          "Debit C's current or capital account ₹3,600 and credit the Profit and Loss Appropriation Account ₹3,600"
+        ],
+        "finalAnswer": "Interest on drawings is ₹3,600, charged to C and credited to the appropriation account."
+      }
+    ],
+    "rapidRevision": [
+      "Partnership Act 1932: deed first; silence means equal shares, no capital interest, no salary",
+      "Fixed capitals: appropriations through Current Account; fluctuating: through Capital Account",
+      "Rent to a partner is a charge in Profit and Loss Account; salary and capital interest are appropriations",
+      "Interest on drawings falls as the drawing date approaches year end",
+      "Divisible profit is what remains after capital interest and salary, with drawings interest added back",
+      "Partner loan interest defaults to 6% per annum when no rate is agreed",
+      "Omitted adjustments are corrected in the profit-sharing (old) ratio through one adjustment entry"
+    ],
+    "mnemonics": [
+      "Deed Decides: D-E-E-D — no deed, Equal shares and no salary or capital interest by Default",
+      "Charge before Profit, Appropriation after Profit: rent is Charged, salary is Appropriated"
+    ],
+    "ncertHighlights": [
+      "Trap: interest on capital is not automatically allowed; check the deed first",
+      "Trap: under fixed capitals the capital balance does not change with profit share or drawings",
+      "Trap: commission 'after charging commission' needs the grossing-up adjustment, not a simple percentage of net profit",
+      "Trap: a partner's loan account is separate from capital and is repaid before capital on dissolution"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a partner's capital and a partner's loan?",
+        "answer": "Capital is the partner's permanent stake and carries interest only if the deed allows it. A loan or advance beyond capital is a liability of the firm owing to the partner, carries interest (6% by default if none is agreed), and is settled separately from capital."
+      },
+      {
+        "question": "Why is rent paid to a partner a charge against profit?",
+        "answer": "Rent is payment for an asset used by the firm, like rent paid to an outsider. It is therefore debited in the Profit and Loss Account before net profit is found, whereas salary and interest on capital merely appropriate that profit among partners."
+      },
+      {
+        "question": "When is a Suspense Account used in partnership accounts?",
+        "answer": "When interest on capital or drawings was omitted in a past year but should be allowed, the gain to one partner and loss to another equalise through a suspense account. The net suspense amount is then taken to partners' accounts in the old profit-sharing ratio."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-2-goodwill-nature-and-valuation",
+    "slug": "goodwill-nature-and-valuation",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 2,
+    "title": "Goodwill: Nature and Valuation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (leac1)",
+        "readerHref": "/reader?book=leac1&ch=2&title=Class%2012%20Accountancy%20%E2%80%94%20Goodwill%20Nature%20and%20Valuation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac102.pdf"
+      }
+    ],
+    "excerpt": "Why a buyer pays more than net assets are worth, and how average-profit, super-profit and capitalisation methods put a number on goodwill.",
+    "readTime": "10 min",
+    "keyTakeaway": "Goodwill is the value of a firm's superior earning capacity from reputation, location, loyal customers and skilled staff. It is valued from past (or maintainable) profits compared with a normal return on capital employed: average profit, super profit multiplied by years' purchase, or capitalisation of super profit or average profit.",
+    "sections": [
+      {
+        "heading": "Nature of Goodwill and Factors Affecting It",
+        "paragraphs": [
+          "Goodwill is an intangible asset arising when a business earns more than a normal return, so a purchaser pays a premium over the fair value of net assets taken over. It cannot be separated from the business and sold independently, and its value depends on the buyer who can continue the same clientele.",
+          "Favourable location, efficient management, quality products, loyal customers, patents and long-standing reputation raise goodwill. Self-generated goodwill of an existing firm is not recorded in the books because it has not been purchased and cannot be measured reliably; purchased goodwill is recorded when consideration is paid on acquiring a business or a share in it."
+        ],
+        "bullets": [
+          "Goodwill = premium paid over net assets acquired or over capital employed value",
+          "Positive factors: location, management, customer loyalty, brand and skilled workforce",
+          "Purchased goodwill is an asset; self-generated goodwill stays off the balance sheet",
+          "Goodwill is not depreciated systematically under the partnership adjustments in this syllabus; it is adjusted on reconstitution"
+        ],
+        "callout": "Exam trap: a firm may be worth more because of goodwill, but the existing partners do not raise a Goodwill Account for self-generated goodwill merely because its value has risen."
+      },
+      {
+        "heading": "Average Profit Method",
+        "paragraphs": [
+          "Past profits are averaged over an agreed number of years after correcting abnormal items. Abnormal gains such as profit on sale of assets and abnormal losses are removed, and non-recurring expenses are added back, so the average represents maintainable profit. Goodwill is then taken as that average profit multiplied by the agreed number of years' purchase.",
+          "If a future maintainable profit is estimated directly, it replaces the historical average. The years' purchase reflects how long the superior earnings are expected to continue and is given in the question, never calculated from the profit figures themselves."
+        ],
+        "bullets": [
+          "Adjust past profits for abnormal and non-recurring items before averaging",
+          "Average profit = total adjusted profits divided by number of years",
+          "Goodwill (average profit method) = average profit × years' purchase",
+          "A loss year is included as a negative amount in the average unless the question excludes it"
+        ],
+        "table": {
+          "caption": "Main goodwill valuation methods at a glance",
+          "headers": [
+            "Method",
+            "Base",
+            "Goodwill formula in words"
+          ],
+          "rows": [
+            [
+              "Average profit",
+              "Adjusted past average profit",
+              "Average profit × years' purchase"
+            ],
+            [
+              "Super profit",
+              "Average profit minus normal profit",
+              "Super profit × years' purchase"
+            ],
+            [
+              "Capitalisation of super profit",
+              "Super profit capitalised at normal rate",
+              "Super profit ÷ normal rate of return"
+            ],
+            [
+              "Capitalisation of average profit",
+              "Average profit capitalised at normal rate",
+              "Capitalised average profit minus capital employed"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Super Profit and Capitalisation Methods",
+        "paragraphs": [
+          "Normal profit is the return capital employed would earn at the normal rate of return in a similar business. Super profit is average profit above that normal profit; if average profit is below normal profit, super profit is negative and there is no goodwill in the ordinary sense.",
+          "Under capitalisation of super profit, super profit divided by the normal rate values the extra earning stream. Under capitalisation of average profit, average profit is capitalised and capital employed is deducted. Capital employed for these calculations is partners' capital plus reserves, or total assets less outside liabilities, as the data present it."
+        ],
+        "bullets": [
+          "Normal profit = capital employed × normal rate of return",
+          "Super profit = average profit − normal profit",
+          "Negative super profit means no goodwill, not negative goodwill in the books",
+          "Capital employed excludes fictitious assets and is usually shown after revaluing assets when data say so"
+        ]
+      },
+      {
+        "heading": "Goodwill on Reconstitution: Premium and Hidden Goodwill",
+        "paragraphs": [
+          "When a partner is admitted, retires or dies, goodwill changes hands between partners without the firm's total value necessarily being recorded. The incoming partner pays a premium for a share of goodwill to the sacrificing partners, and a retiring partner is compensated by the gaining partners, measured by the sacrificing or gaining ratio.",
+          "Hidden goodwill is inferred when the new partner's capital contribution for a stated share implies a firm value higher than existing net assets. The difference is the firm's unrecorded goodwill, and only the incoming partner's share needs adjustment in the sacrifice ratio in typical NCERT problems."
+        ],
+        "bullets": [
+          "Admission: new partner compensates sacrificers for goodwill share",
+          "Retirement or death: gaining partners compensate the outgoing partner or executor",
+          "Hidden goodwill = implied firm value − actual net assets including new capital",
+          "If goodwill is raised in the books, it is written off in the new ratio after adjustment on reconstitution"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Average Profit",
+        "formula": "$\\bar{P} = \\frac{\\text{Total adjusted profits}}{\\text{Number of years}}$",
+        "variablesAndUnits": "Profits in ₹ per year; abnormal items removed before totalling",
+        "trapOrCondition": "Correct each year's profit first; do not average unadjusted profits when abnormal gains or losses are given."
+      },
+      {
+        "name": "Super Profit",
+        "formula": "$SP = AP - (CE \\times r_n)$",
+        "variablesAndUnits": "$AP$: average profit (₹); $CE$: capital employed (₹); $r_n$: normal rate as a decimal",
+        "trapOrCondition": "If $SP$ is negative, goodwill is nil under the super profit method."
+      },
+      {
+        "name": "Goodwill by Super Profit",
+        "formula": "$GW = SP \\times YP \\quad \\text{or} \\quad GW = \\frac{SP}{r_n}$",
+        "variablesAndUnits": "$YP$: years' purchase; second form is capitalisation of super profit",
+        "trapOrCondition": "Use years' purchase when given; use capitalisation only when the question asks for capitalised value."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Super profit goodwill",
+        "problem": "Average profit of a firm is ₹90,000. Capital employed is ₹6,00,000 and the normal rate of return is 10%. Goodwill is valued at 3 years' purchase of super profit. Calculate goodwill.",
+        "solutionSteps": [
+          "Normal profit = ₹6,00,000 × 10% = ₹60,000",
+          "Super profit = ₹90,000 − ₹60,000 = ₹30,000",
+          "Goodwill = ₹30,000 × 3 = ₹90,000"
+        ],
+        "finalAnswer": "Goodwill is ₹90,000."
+      },
+      {
+        "title": "Average profit after abnormal items",
+        "problem": "Profits for three years are ₹60,000 (including ₹12,000 profit on sale of a vehicle), ₹72,000 and ₹66,000. Capital employed is ₹4,40,000, normal rate 12%, and goodwill is 3 years' purchase of super profit. Find goodwill.",
+        "solutionSteps": [
+          "Year 1 adjusted profit = ₹60,000 − ₹12,000 = ₹48,000",
+          "Average profit = (₹48,000 + ₹72,000 + ₹66,000) ÷ 3 = ₹62,000",
+          "Normal profit = ₹4,40,000 × 12% = ₹52,800; super profit = ₹62,000 − ₹52,800 = ₹9,200",
+          "Goodwill = ₹9,200 × 3 = ₹27,600"
+        ],
+        "finalAnswer": "After removing the abnormal gain, goodwill is ₹27,600."
+      }
+    ],
+    "rapidRevision": [
+      "Goodwill is superior earning capacity; purchased goodwill is recorded, self-generated is not",
+      "Adjust past profits for abnormal gains and losses before averaging",
+      "Normal profit = capital employed × normal rate of return",
+      "Super profit = average profit − normal profit; negative means no goodwill",
+      "Goodwill = super profit × years' purchase, or super profit ÷ normal rate when capitalised",
+      "Admission premium goes to sacrificing partners; retirement compensation comes from gaining partners",
+      "Hidden goodwill is implied firm value minus actual net assets including new capital"
+    ],
+    "mnemonics": [
+      "A-S-G steps: Average it, Subtract normal profit, Multiply by years' purchase (A-S-G)",
+      "No Purchase, No Book Entry: self-generated goodwill stays off the books"
+    ],
+    "ncertHighlights": [
+      "Trap: years' purchase is given, not derived from the number of profit years",
+      "Trap: capital employed excludes fictitious assets such as preliminary expenses and debit balance of Profit and Loss Account",
+      "Trap: a single abnormal profit on asset sale must be removed before averaging",
+      "Trap: goodwill valued but not purchased is not raised as an asset in the old firm"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between average profit and super profit methods?",
+        "answer": "The average profit method values goodwill from total maintainable profit, ignoring what a normal business would earn on the same capital. The super profit method first deducts normal profit, so goodwill reflects only earnings above normal; firms earning exactly normal profit have super profit of zero and no goodwill by that method."
+      },
+      {
+        "question": "What is capital employed?",
+        "answer": "Capital employed is the funds invested in the business, normally partners' capitals plus reserves, or total assets minus outside liabilities. Fictitious assets are excluded because they represent no realisable value."
+      },
+      {
+        "question": "Can goodwill be negative?",
+        "answer": "A firm earning less than normal return has negative super profit. In partnership accounting this is treated as no goodwill for adjustment purposes rather than recording a negative goodwill asset, although a buyer would discount the price accordingly."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-3-admission-of-a-partner",
+    "slug": "admission-of-a-partner",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 3,
+    "title": "Admission of a Partner",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (leac1)",
+        "readerHref": "/reader?book=leac1&ch=3&title=Class%2012%20Accountancy%20%E2%80%94%20Admission%20of%20a%20Partner",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac103.pdf"
+      }
+    ],
+    "excerpt": "Sacrificing ratio, goodwill premium, revaluation of assets and liabilities, and distribution of reserves when a new partner enters the firm.",
+    "readTime": "11 min",
+    "keyTakeaway": "Admission reconstitutes the firm. The new partner's share comes from the old partners' sacrifices, goodwill premium is credited in the sacrificing ratio, revaluation profit or loss is shared in the old ratio, and accumulated reserves belong to the old partners in the old ratio before the new ratio applies to future profits.",
+    "sections": [
+      {
+        "heading": "New Ratio and Sacrificing Ratio",
+        "paragraphs": [
+          "On admission the new partner acquires a share, and the balance is shared by the old partners in their new ratio, which may be their old ratio or a separately agreed ratio. Sacrifice of a partner is the old share minus the new share, and the sacrificing ratio governs premium for goodwill and compensation for any loss on revaluation borne disproportionately later.",
+          "When only the new partner's share is given, the remaining share is split between old partners in their old ratio unless the question states a new ratio. Fractions must be brought to a common denominator before subtracting, a common source of arithmetic slips in admission questions."
+        ],
+        "bullets": [
+          "Sacrifice = old share − new share for each old partner",
+          "New partner normally sacrifices nothing; old partners sacrifice in proportion to shares given up",
+          "If the balance is not otherwise agreed, old partners keep their relative old ratio",
+          "A partner whose new share exceeds the old share is gaining, not sacrificing"
+        ],
+        "callout": "Exam trap: goodwill premium is always credited in the sacrificing ratio, never in the new ratio and never equally unless sacrifices happen to be equal."
+      },
+      {
+        "heading": "Treatment of Goodwill on Admission",
+        "paragraphs": [
+          "The incoming partner brings premium for goodwill in cash or kind for his share of the firm's goodwill. The amount is credited to sacrificing partners' capital or current accounts in their sacrificing ratio. If part of the premium is withdrawn by old partners, their capitals are debited and cash is credited for the amount withdrawn.",
+          "Where goodwill is first raised at its full value in the books and then written off, both adjustments run through capital accounts: raising credits old partners in the old ratio, and writing off debits all partners in the new ratio. The net effect on old partners is exactly the premium adjustment, which is why most questions use the direct premium method."
+        ],
+        "bullets": [
+          "Premium brought in cash is credited to sacrificers in sacrificing ratio",
+          "Premium withdrawn reduces the sacrificer's capital or current balance",
+          "Raised-and-written-off goodwill: credit in old ratio, debit in new ratio",
+          "Hidden goodwill needs only the new partner's share adjusted through sacrifice"
+        ],
+        "table": {
+          "caption": "Worked ratio pattern for admission",
+          "headers": [
+            "Partner",
+            "Old share",
+            "New share",
+            "Sacrifice (old − new)"
+          ],
+          "rows": [
+            [
+              "A (old)",
+              "3/5",
+              "12/25",
+              "3/25"
+            ],
+            [
+              "B (old)",
+              "2/5",
+              "8/25",
+              "2/25"
+            ],
+            [
+              "C (new)",
+              "—",
+              "1/5 = 5/25",
+              "—"
+            ],
+            [
+              "Sacrificing ratio A:B",
+              "—",
+              "—",
+              "3:2"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Revaluation of Assets and Liabilities",
+        "paragraphs": [
+          "Before admission, assets and liabilities are revalued to current values so that the incoming partner neither gains nor loses from past changes. Increases in assets and decreases in liabilities are gains; decreases in assets and increases in liabilities are losses. Unrecorded assets and liabilities are likewise recorded through the Revaluation (Profit and Loss Adjustment) Account.",
+          "Revaluation profit is usually transferred to old partners' capital accounts in the old profit-sharing ratio, because the gain arose before admission. Expenses of revaluation reduce the gain, and if revaluation results in a loss, old partners bear it in the old ratio in their capitals."
+        ],
+        "bullets": [
+          "Revaluation Account is temporary and shared in the old ratio on admission",
+          "Stock, machinery and debtors are adjusted to revised values; goodwill is not a revaluation item",
+          "Unrecorded liability increases are debited to Revaluation; unrecorded asset gains are credited",
+          "Recording of assets brought in by the new partner is separate from revaluation of old assets"
+        ]
+      },
+      {
+        "heading": "Reserves, Accumulated Profits and Capital Adjustment",
+        "paragraphs": [
+          "General reserve, credit balance of Profit and Loss Account and other accumulated profits existing at admission belong solely to old partners in the old ratio, because they arose before the new partner joined. Accumulated losses and fictitious assets such as advertisement suspense are likewise borne by old partners in the old ratio.",
+          "Questions may then require capitals to be adjusted according to the new partner's capital and share, with excess withdrawn or deficiency brought in cash. A memorandum revaluation account, when used, shows the effect only in capital accounts without changing asset and liability book values in the balance sheet."
+        ],
+        "bullets": [
+          "Reserves and accumulated profits at admission: old partners, old ratio",
+          "Fictitious assets written off against old partners in old ratio",
+          "Capital adjustment entries use cash brought in or withdrawn to reach target capitals",
+          "Memorandum revaluation: notional profit or loss settles capital differences without restating assets"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Sacrificing Ratio",
+        "formula": "$S = S_{\\text{old}} - S_{\\text{new}}$",
+        "variablesAndUnits": "Shares as fractions of total profit",
+        "trapOrCondition": "A negative sacrifice means the partner is gaining relative to the old share and receives no premium."
+      },
+      {
+        "name": "New Partner's Share of Goodwill",
+        "formula": "$\\text{Goodwill share} = \\text{Firm goodwill} \\times \\text{new partner's share}$",
+        "variablesAndUnits": "Firm goodwill and premium in ₹; share as a fraction",
+        "trapOrCondition": "Credit this premium to old partners in the sacrificing ratio, not the new ratio."
+      },
+      {
+        "name": "Revaluation Profit",
+        "formula": "$\\text{Revaluation Profit} = \\text{Gains on assets} + \\text{Decrease in liabilities} - \\text{Losses} - \\text{Expenses}$",
+        "variablesAndUnits": "All terms in ₹ and shared in the old ratio on admission",
+        "trapOrCondition": "An unrecorded asset is a gain and an unrecorded liability is a loss in the Revaluation Account."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Sacrifice and goodwill premium",
+        "problem": "A and B share profits 3:2. C is admitted for a 1/5 share, the balance remaining in the old ratio. C brings ₹50,000 as premium for goodwill. How is it shared?",
+        "solutionSteps": [
+          "New shares: A = 3/5 × 4/5 = 12/25; B = 2/5 × 4/5 = 8/25; C = 5/25",
+          "Sacrifice: A = 3/5 − 12/25 = 3/25; B = 2/5 − 8/25 = 2/25; sacrificing ratio 3:2",
+          "Premium credited 3:2: A ₹30,000 and B ₹20,000"
+        ],
+        "finalAnswer": "A receives ₹30,000 and B ₹20,000 of C's ₹50,000 goodwill premium."
+      },
+      {
+        "title": "Revaluation profit before admission",
+        "problem": "Before admission, machinery worth ₹12,000 more and stock worth ₹4,000 less are recorded, and a creditor's claim falls by ₹3,000. Revaluation expenses are ₹1,000. Old partners A and B share profits 3:2. Find the revaluation result per partner.",
+        "solutionSteps": [
+          "Gains: machinery ₹12,000 + creditor decrease ₹3,000 = ₹15,000",
+          "Losses and expenses: stock ₹4,000 + expenses ₹1,000 = ₹5,000",
+          "Revaluation profit = ₹15,000 − ₹5,000 = ₹10,000, shared in old ratio 3:2",
+          "A is credited ₹6,000 and B ₹4,000"
+        ],
+        "finalAnswer": "Revaluation profit is ₹10,000: A ₹6,000 and B ₹4,000."
+      }
+    ],
+    "rapidRevision": [
+      "Sacrifice = old share − new share; premium follows the sacrificing ratio",
+      "Revaluation profit or loss on admission goes to old partners in the old ratio",
+      "Reserves and accumulated profits at admission belong to old partners only",
+      "Fictitious assets and accumulated losses are borne by old partners in the old ratio",
+      "Raising goodwill then writing it off nets to the premium method in capitals",
+      "Hidden goodwill uses the new partner's capital and share to imply firm value",
+      "Memorandum revaluation adjusts capitals without changing book values of assets"
+    ],
+    "mnemonics": [
+      "Sacrifice Sends the Premium: S-S-P — premium money follows whoever Sacrificed Share",
+      "Old earns Old reserves: pre-admission profits and revaluation belong to the Old ratio"
+    ],
+    "ncertHighlights": [
+      "Trap: revaluation is shared in the old ratio on admission, even though future profits use the new ratio",
+      "Trap: if a new partner brings goodwill in kind, value it and credit sacrificers, do not pass cash",
+      "Trap: general reserve must not be shared with the incoming partner",
+      "Trap: compute new shares with a common denominator before finding sacrifices"
+    ],
+    "faqs": [
+      {
+        "question": "What is hidden goodwill?",
+        "answer": "When a new partner brings capital for a stated share that implies a total firm value above the existing net assets, the excess is unrecorded goodwill. Example: existing capitals ₹5,00,000, new partner brings ₹1,50,000 for 1/5 share implying firm value ₹7,50,000; net assets including the new capital are ₹6,50,000, so hidden goodwill is ₹1,00,000."
+      },
+      {
+        "question": "Why is revaluation profit shared in the old ratio?",
+        "answer": "The change in asset and liability values arose while the old partners owned those shares, before admission changed the ratio. Sharing it in the old ratio prevents the new partner from gaining, or losing, on pre-admission value changes."
+      },
+      {
+        "question": "What happens if the new partner cannot bring premium in cash?",
+        "answer": "The new partner's capital or current account is debited with his goodwill share and the sacrificing partners are credited in the sacrificing ratio. The debit balance is later settled by the new partner according to the agreement."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-4-retirement-and-death-of-a-partner",
+    "slug": "retirement-and-death-of-a-partner",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 4,
+    "title": "Retirement and Death of a Partner",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (leac1)",
+        "readerHref": "/reader?book=leac1&ch=4&title=Class%2012%20Accountancy%20%E2%80%94%20Retirement%20and%20Death%20of%20a%20Partner",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac104.pdf"
+      }
+    ],
+    "excerpt": "Gaining ratio, goodwill compensation, revaluation, settlement through the retiring partner's loan account, and profit up to the date of death.",
+    "readTime": "11 min",
+    "keyTakeaway": "On retirement the firm continues, so the retiring partner is paid his dues and the gaining partners compensate him for goodwill in the gaining ratio. On death the same settlement is made with the executor, with an additional share of profit from the year start to the date of death and any joint life policy amount credited appropriately.",
+    "sections": [
+      {
+        "heading": "Gaining Ratio and Goodwill Compensation",
+        "paragraphs": [
+          "Continuing partners gain when their new shares exceed their old shares after a partner retires or dies. Gaining ratio is new share minus old share for each continuing partner, and it is the gaining partners who bear the outgoing partner's share of goodwill and any loss on revaluation allotted to them.",
+          "If the retiring partner's goodwill share is paid by the firm directly, capital accounts are still adjusted: gaining partners are debited in the gaining ratio and the retiring partner is credited. When goodwill is raised and written off among continuing partners, the net debit follows the same gaining logic."
+        ],
+        "bullets": [
+          "Gaining ratio = new share − old share for continuing partners",
+          "Retiring partner's goodwill share is borne by gainers in gaining ratio",
+          "Death: gainers bear the deceased partner's goodwill share the same way",
+          "If a continuing partner does not gain, he bears no part of the compensation"
+        ],
+        "callout": "Exam trap: on retirement use the gaining ratio for goodwill; on admission use the sacrificing ratio. Swapping the two is the most common ratio error in this chapter."
+      },
+      {
+        "heading": "Revaluation, Reserves and Settlement of Dues",
+        "paragraphs": [
+          "Assets and liabilities are revalued at retirement, and revaluation profit or loss is credited or debited to all partners including the retiring partner in the old ratio, because the changes arose before retirement. Reserves, accumulated profit and fictitious assets existing at that date are likewise settled in the old ratio.",
+          "After adjusting capital or current account for goodwill, revaluation, reserves, drawings and interest, the balance due to the retiring partner is transferred to his loan account if payment is postponed or made in instalments. The loan generally carries interest at the agreed rate, commonly 10% per annum in NCERT illustrations when stated."
+        ],
+        "bullets": [
+          "Revaluation and reserves on retirement: all partners, old ratio",
+          "Retiring partner's final credit balance moves to Retiring Partner's Loan Account",
+          "Interest on the loan is paid in addition to instalments of principal",
+          "Premiums and goodwill paid by gainers are capital adjustments, not firm expenses"
+        ],
+        "table": {
+          "caption": "Retirement versus death settlement",
+          "headers": [
+            "Point",
+            "Retirement",
+            "Death of a partner"
+          ],
+          "rows": [
+            [
+              "Amount payable to",
+              "Retiring partner",
+              "Executor of the deceased partner"
+            ],
+            [
+              "Goodwill adjustment",
+              "By gaining partners in gaining ratio",
+              "By gaining partners in gaining ratio"
+            ],
+            [
+              "Profit up to exit",
+              "Salary and interest to retirement date if agreed",
+              "Share of profit from year start to date of death"
+            ],
+            [
+              "Joint life policy",
+              "Continues among remaining partners as agreed",
+              "Policy amount received is credited as per agreement, often to all partners in old ratio"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Treatment on Death: Profit to Date and Executor's Account",
+        "paragraphs": [
+          "A deceased partner's share of profit from the beginning of the accounting year to the date of death is credited to his capital account and debited to the Profit and Loss Suspense Account. The share is estimated from profit of the previous year, average profit, or current-year profit to the death date, as the question directs.",
+          "Salary, interest on capital and interest on drawings up to the death date are also adjusted when the deed provides them. The final balance is transferred to the Executor's Account, which is settled by the firm in cash, instalments, or by retaining the amount as a loan to the executor."
+        ],
+        "bullets": [
+          "Profit to death = estimated profit × deceased share × months survived ÷ 12",
+          "Debited through Profit and Loss Suspense Account, not current-year profit directly",
+          "Executor's Account replaces the deceased partner's capital account after transfer",
+          "Drawings by the deceased partner before death reduce the executor's dues"
+        ]
+      },
+      {
+        "heading": "Joint Life Policy and New Profit Sharing",
+        "paragraphs": [
+          "Firms often insure partners under a joint life policy, paying premiums as a business expense or as an appropriation depending on the deed and premium treatment taught in the chapter. On death, the policy amount received compensates the firm for loss of the partner, and is credited to all partners in the old ratio when premiums were charged to the firm, after settling any surrender or reserve position stated in the question.",
+          "After retirement or death, continuing partners adopt a new profit-sharing ratio and may also adjust capitals to a common base. Goodwill already raised in the books is written off in the new ratio if the firm does not retain goodwill as an asset, preventing a departing partner's share from remaining embedded in assets."
+        ],
+        "bullets": [
+          "Policy premium treatment depends on whether premiums were expensed or treated as investment",
+          "Policy money on death is not the deceased partner's profit share; it is a firm receipt",
+          "New ratio may differ from both old and gaining ratios after settlement",
+          "Existing goodwill in books is written off in the new ratio on reconstitution when required"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Gaining Ratio",
+        "formula": "$G = S_{\\text{new}} - S_{\\text{old}}$",
+        "variablesAndUnits": "Shares as fractions; applies to each continuing partner",
+        "trapOrCondition": "Only partners with positive $G$ bear goodwill compensation; ratios are expressed after a common denominator."
+      },
+      {
+        "name": "Deceased Partner's Profit to Date of Death",
+        "formula": "$P_{\\text{death}} = \\text{Estimated annual profit} \\times \\text{share} \\times \\frac{m}{12}$",
+        "variablesAndUnits": "Profit in ₹; $m$: completed months from year start to death",
+        "trapOrCondition": "Estimated profit comes from the basis stated: last year, average, or current profit to the death date."
+      },
+      {
+        "name": "Amount Due on Retirement or Death",
+        "formula": "$\\text{Amount due} = \\text{Capital} + \\text{Goodwill} + \\text{Revaluation} + \\text{Reserves} + \\text{Profit to exit} - \\text{Drawings}$",
+        "variablesAndUnits": "All components in ₹; profit to exit only on death unless salary or interest applies on retirement",
+        "trapOrCondition": "Share of revaluation, reserves and goodwill are computed in their respective ratios before totalling dues."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Gaining ratio and goodwill share",
+        "problem": "A, B and C share profits 3:2:1. B retires and A and C will share 3:2. Firm goodwill is valued at ₹90,000. Find gaining ratio and B's goodwill compensation from each continuing partner.",
+        "solutionSteps": [
+          "B's share = 2/6 = 1/3, so B's goodwill share = ₹90,000 × 1/3 = ₹30,000",
+          "Gains: A = 3/5 − 3/6 = 1/10; C = 2/5 − 1/6 = 7/30; gaining ratio 3:7",
+          "Compensation borne: A = ₹30,000 × 3/10 = ₹9,000; C = ₹30,000 × 7/10 = ₹21,000"
+        ],
+        "finalAnswer": "Gaining ratio is 3:7; A bears ₹9,000 and C bears ₹21,000 of B's goodwill share."
+      },
+      {
+        "title": "Profit share to the date of death",
+        "problem": "Partner D, with a 1/4 share, died three months into the accounting year. Average annual profit is ₹1,20,000. Calculate D's profit share to the date of death.",
+        "solutionSteps": [
+          "Annual share of profit = ₹1,20,000 × 1/4 = ₹30,000",
+          "For 3 months: ₹30,000 × 3/12 = ₹7,500",
+          "Credit D's capital account ₹7,500 through the Profit and Loss Suspense Account"
+        ],
+        "finalAnswer": "D's estate is credited ₹7,500 for profit to the date of death."
+      }
+    ],
+    "rapidRevision": [
+      "Gaining ratio = new share − old share; gainers pay the outgoing goodwill share",
+      "Revaluation, reserves and fictitious assets on retirement: old ratio, all partners",
+      "Retiring partner's dues move to a loan account, usually interest-bearing",
+      "Death settlement is made with the executor, not the deceased partner",
+      "Profit to death uses months survived and goes through Profit and Loss Suspense Account",
+      "Joint life policy money is a firm receipt credited per the premium treatment agreed",
+      "After exit, continuing partners adopt a new ratio and write off old goodwill if required"
+    ],
+    "mnemonics": [
+      "Gainers Gain, Gainers Pay: goodwill compensation on retirement follows the gaining ratio",
+      "Months Survived, Share Earned: death profit = annual profit × share × months/12"
+    ],
+    "ncertHighlights": [
+      "Trap: do not use sacrificing ratio on retirement; that belongs to admission",
+      "Trap: revaluation on retirement includes the retiring partner in the old ratio",
+      "Trap: profit to death is estimated for the part year, not credited for the full year",
+      "Trap: executor dues are reduced by the deceased partner's drawings and any loan taken from the firm"
+    ],
+    "faqs": [
+      {
+        "question": "How is a retiring partner paid if the firm cannot pay at once?",
+        "answer": "The amount due after all capital adjustments is transferred to the Retiring Partner's Loan Account. It is repaid in instalments, normally with interest at the agreed rate (10% per annum in many NCERT problems), and the loan is a firm liability until settled."
+      },
+      {
+        "question": "What is the Profit and Loss Suspense Account?",
+        "answer": "It is a temporary account used to credit a deceased partner's share of current-year profit up to death. When the year's profit is finally determined, the suspense account is closed to the Profit and Loss Account so the deceased partner's capital is not reopened."
+      },
+      {
+        "question": "How is goodwill treated when a partner dies?",
+        "answer": "The deceased partner's share of goodwill is credited to his capital account and debited to the gaining partners in the gaining ratio. The executor then receives the total dues including that goodwill share."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-5-dissolution-of-partnership-firm",
+    "slug": "dissolution-of-partnership-firm",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 5,
+    "title": "Dissolution of Partnership Firm",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=1&title=Class%2012%20Accountancy%20%E2%80%94%20Dissolution%20of%20a%20Partnership%20Firm",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac201.pdf"
+      }
+    ],
+    "excerpt": "Realisation Account, settlement of outside liabilities, partner loans and capitals in order, and the Garner versus Murray rule for an insolvent partner.",
+    "readTime": "11 min",
+    "keyTakeaway": "Dissolution ends the firm itself, unlike retirement. Assets are realised, outside liabilities and expenses are paid through the Realisation Account, any partner's loan is repaid before capital, and capital balances are settled last, with an insolvent partner's deficiency borne by solvent partners in the capital ratio under Garner versus Murray.",
+    "sections": [
+      {
+        "heading": "Dissolution versus Retirement and the Realisation Account",
+        "paragraphs": [
+          "Dissolution terminates the partnership business: assets are sold, liabilities are discharged and the firm ceases to exist. Retirement, by contrast, changes only the partners while the business continues under the remaining partners. On dissolution, a Realisation Account is opened to record asset transfers at book value, amounts realised, liabilities taken over and payments made.",
+          "Cash and bank balances are not transferred to Realisation; they pay liabilities and expenses. Fictitious assets such as debit balance of Profit and Loss Account and advertisement suspense are transferred directly to partners' capital accounts in the profit-sharing ratio and never enter Realisation."
+        ],
+        "bullets": [
+          "Realisation Account records profit or loss on selling assets and paying liabilities",
+          "Reserve and accumulated profit balances go to capital accounts, not Realisation",
+          "Fictitious assets are borne by partners in profit-sharing ratio",
+          "Cash or bank itself is the settlement medium, not a realisable asset in the account"
+        ],
+        "callout": "Exam trap: partner's loan is not taken to the Realisation Account. A loan from a partner is settled after outside liabilities but before capital, in the statutory order of payments."
+      },
+      {
+        "heading": "Assets Realised and Liabilities Paid",
+        "paragraphs": [
+          "Assets are transferred to Realisation at book value on the debit side. When an asset is sold, cash received is credited to Realisation; when a partner takes over an asset, his capital account is debited at the agreed value and Realisation is credited. Expenses of dissolution are debited to Realisation and paid in cash.",
+          "Outside liabilities are credited to Realisation when transferred and debited when paid or taken over by a partner. Accidental losses during realisation, such as stock destroyed by fire without insurance, are debited to Realisation as losses, while insurance recoveries are credited when received."
+        ],
+        "bullets": [
+          "Asset sold for cash: credit Realisation, debit Cash or Bank",
+          "Asset taken by partner: debit partner capital, credit Realisation at agreed value",
+          "Partner paying a firm liability personally: credit his capital, debit Realisation",
+          "Realisation expenses reduce the profit, or increase the loss, on dissolution"
+        ],
+        "table": {
+          "caption": "Realisation Account: main entries",
+          "headers": [
+            "Item",
+            "Debit side",
+            "Credit side"
+          ],
+          "rows": [
+            [
+              "Assets transferred (book value)",
+              "Yes, at balance sheet value",
+              "—"
+            ],
+            [
+              "Liabilities transferred",
+              "—",
+              "Yes, at book value"
+            ],
+            [
+              "Cash realised and assets taken by partners",
+              "—",
+              "At realised or agreed value"
+            ],
+            [
+              "Liabilities paid and dissolution expenses",
+              "At amount paid",
+              "—"
+            ],
+            [
+              "Result",
+              "Loss if debits exceed credits",
+              "Profit if credits exceed debits"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Order of Settlement and Partner's Loan",
+        "paragraphs": [
+          "Payments on dissolution follow a clear order: first outside creditors and dissolution expenses, next partners' loans, and finally partners' capitals. A loan from a partner's spouse or relative is treated as an outside liability and paid with creditors, before partner loans and capitals.",
+          "If cash is insufficient to pay all capitals in full, capitals are repaid in the ratio of their final balances at the commencement of dissolution after adjusting realisation result and reserves, subject to the solvent-partner rules for insolvency. No partner's capital is repaid before outstanding partner loans."
+        ],
+        "bullets": [
+          "Order: outside liabilities → partners' loans → capitals",
+          "Spouse's or relative's loan is an outside liability, not a partner loan",
+          "Capital repayments use final capital balances, not original contributions",
+          "A partner with a debit capital balance must bring cash unless insolvency rules apply"
+        ]
+      },
+      {
+        "heading": "Insolvency of a Partner: Garner versus Murray",
+        "paragraphs": [
+          "If a partner is insolvent and cannot bring his debit capital balance, the deficiency is not simply shared in the profit-sharing ratio. Under the rule in Garner versus Murray, solvent partners bear the insolvent partner's deficiency in the ratio of their capitals as they stood just before dissolution.",
+          "For hearing solvency, capitals are compared after adjusting reserves, revaluation or realisation profit or loss, and accumulated profits or losses, but before bearing the insolvent partner's deficiency itself. The rule protects solvent partners whose capitals were larger from bearing losses merely because profit shares were large."
+        ],
+        "bullets": [
+          "Insolvent partner's deficiency: borne by solvent partners in capital ratio",
+          "Capital ratio is taken just before dissolution after reserves and realisation result",
+          "Profit-sharing ratio is not used for the deficiency itself",
+          "Amount recoverable from the insolvent partner's estate reduces the deficiency first"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Realisation Profit or Loss",
+        "formula": "$\\text{Realisation Result} = \\text{Credits (liabilities + amounts realised)} - \\text{Debits (assets + payments + expenses)}$",
+        "variablesAndUnits": "All amounts in ₹ from the Realisation Account",
+        "trapOrCondition": "A credit excess is profit shared in the profit-sharing ratio; a debit excess is loss shared the same way."
+      },
+      {
+        "name": "Cash Paid to a Partner at Settlement",
+        "formula": "$\\text{Paid to partner} = \\text{Partner loan} + \\text{Credit capital balance after settlement adjustments}$",
+        "variablesAndUnits": "Loan and capital balance in ₹, after realisation result and reserves",
+        "trapOrCondition": "Loans are paid before any capital is repaid, and only if cash remains after outside liabilities."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Loss on realisation",
+        "problem": "Book value of assets transferred to Realisation is ₹1,00,000 and outside liabilities are ₹30,000. Assets realise ₹85,000, liabilities are paid in full at ₹25,000 after discount, and dissolution expenses are ₹3,000. Find the realisation result.",
+        "solutionSteps": [
+          "Debits to Realisation: assets ₹1,00,000 + liabilities paid ₹25,000 + expenses ₹3,000 = ₹1,28,000",
+          "Credits to Realisation: liabilities transferred ₹30,000 + amounts realised ₹85,000 = ₹1,15,000",
+          "Result = ₹1,15,000 − ₹1,28,000 = loss of ₹13,000, shared by partners in the profit-sharing ratio"
+        ],
+        "finalAnswer": "Dissolution results in a realisation loss of ₹13,000."
+      },
+      {
+        "title": "Partner loan before capital",
+        "problem": "After paying outside creditors, ₹40,000 cash remains. A partner's loan due is ₹15,000 and final capital balances total more than the remaining cash. State the order and amounts of payment.",
+        "solutionSteps": [
+          "Outside liabilities are already paid, so partner loans come next",
+          "Pay the partner's loan in full: ₹15,000",
+          "Remaining cash ₹40,000 − ₹15,000 = ₹25,000 is applied toward capital balances in the prescribed capital ratio"
+        ],
+        "finalAnswer": "The ₹15,000 partner loan is paid first, leaving ₹25,000 for capital repayment."
+      }
+    ],
+    "rapidRevision": [
+      "Dissolution ends the firm; retirement only changes partners",
+      "Realisation Account: assets at book value debited, liabilities credited",
+      "Fictitious assets bypass Realisation and hit partners in profit-sharing ratio",
+      "Payment order: outside liabilities, partner loans, then capitals",
+      "Spouse's loan to the firm counts as an outside liability",
+      "Realisation profit or loss is shared in the profit-sharing ratio",
+      "Insolvent partner's deficiency is borne by solvents in capital ratio (Garner versus Murray)"
+    ],
+    "mnemonics": [
+      "Outsiders, Loans, Capitals: O-L-C payment order on dissolution",
+      "Garner versus Murray: deficiency follows Capital, not profit share"
+    ],
+    "ncertHighlights": [
+      "Trap: cash and bank balances are not transferred to the Realisation Account",
+      "Trap: a partner taking over an asset is debited at the agreed value, not book value",
+      "Trap: general reserve is credited to partners, never to Realisation Account",
+      "Trap: Garner versus Murray uses capitals just before dissolution, after reserves and realisation result"
+    ],
+    "faqs": [
+      {
+        "question": "How does dissolution differ from retirement of a partner?",
+        "answer": "On retirement the business continues with the remaining partners and only the retiring partner is settled. On dissolution the business itself ends: all assets are realised, all liabilities paid, and the firm ceases to exist."
+      },
+      {
+        "question": "Where is a partner's loan shown on dissolution?",
+        "answer": "It is not transferred to Realisation. After outside liabilities are paid, partner loans are repaid from remaining cash before any capital is returned, reflecting that a loan is a debt owed to the partner whereas capital is his residual stake."
+      },
+      {
+        "question": "What is Garner versus Murray?",
+        "answer": "It is the rule for an insolvent partner's deficiency. Solvent partners bear the deficiency in the ratio of their capitals as adjusted just before dissolution, rather than in the profit-sharing ratio."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-6-issue-of-shares-share-capital",
+    "slug": "issue-of-shares-share-capital",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 6,
+    "title": "Issue of Shares (Share Capital)",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=2&title=Class%2012%20Accountancy%20%E2%80%94%20Issue%20of%20Shares",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac202.pdf"
+      }
+    ],
+    "excerpt": "Share capital, issue at par, premium and discount, application-allotment-calls entries, oversubscription with pro-rata allotment, and calls in arrears.",
+    "readTime": "11 min",
+    "keyTakeaway": "A company raises share capital by issuing shares for application, allotment and call money. Issue above face value creates Securities Premium Reserve credited at allotment; oversubscription is adjusted pro-rata against allotment or refunded, and unpaid calls are calls in arrears deducted from called-up capital.",
+    "sections": [
+      {
+        "heading": "Meaning of Share Capital and Types of Shares",
+        "paragraphs": [
+          "Share capital is the funds raised from shareholders, recorded at face value in the Share Capital Account. Equity shares carry voting rights and residual profit after preference shareholders are paid a preferential dividend. Preference shares carry priority for dividend and repayment of capital, and may be cumulative, participating, redeemable or convertible as terms state.",
+          "Authorised capital is the maximum in the memorandum, issued capital is offered for subscription, subscribed capital is actually applied for, and called-up capital is the portion demanded so far. Paid-up capital is called-up capital actually received, and the difference between called-up and paid-up is calls unpaid."
+        ],
+        "bullets": [
+          "Equity shares: voting rights and residual return; preference shares: priority dividend and capital repayment",
+          "Authorised → Issued → Subscribed → Called-up → Paid-up is the capital sequence",
+          "Share Capital Account is credited at face value, not issue price",
+          "Equity shares cannot be issued at a discount under the Companies Act, 2013; sweat equity follows separate rules"
+        ],
+        "callout": "Exam trap: Securities Premium is credited when the allotment money including premium becomes due, even if some allottees later default on allotment. The unpaid premium is then handled through calls in arrears, not by reversing the premium account."
+      },
+      {
+        "heading": "Issue at Par, Premium and Discount",
+        "paragraphs": [
+          "At par, issue price equals face value and the full amount is credited to Share Capital as stages become due. At a premium, the excess over face value is credited to Securities Premium Reserve, a capital reserve usable only for specified purposes such as issuing bonus shares or writing off preliminary expenses and discount on share or debenture issue.",
+          "Historically shares could be issued at a discount, with discount on issue of shares debited and written off against Securities Premium or profits. CUET and CBSE now emphasise that equity shares cannot be issued at a discount under Section 53, except sweat equity to employees or directors under Section 54, so discount entries appear mainly as legacy or debenture contexts."
+        ],
+        "bullets": [
+          "Premium per share = issue price − face value",
+          "Securities Premium Reserve is not available for dividend",
+          "Premium is usually included in the allotment instalment unless stated otherwise",
+          "Discount on issue, where it arises in older problems, is debited to Discount on Issue of Shares Account"
+        ],
+        "table": {
+          "caption": "Amounts credited on issue of shares",
+          "headers": [
+            "Issue price",
+            "Share Capital credit",
+            "Other credit or debit"
+          ],
+          "rows": [
+            [
+              "At par (issue price = face value)",
+              "Full face value",
+              "No premium or discount"
+            ],
+            [
+              "At premium",
+              "Face value only",
+              "Premium to Securities Premium Reserve"
+            ],
+            [
+              "At discount (restricted, legacy treatment)",
+              "Face value",
+              "Discount debited to Discount on Issue Account"
+            ],
+            [
+              "Pro-rata oversubscription excess",
+              "Adjusted to allotment due",
+              "Refunded only if not adjusted"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Journal Entries: Application, Allotment and Calls",
+        "paragraphs": [
+          "Application money received is first credited to Share Application Account. When shares are allotted, the application amount on allotted shares moves to Share Capital, excess application money on oversubscribed applications is adjusted toward allotment or refunded, and allotment money including premium becomes due from allottees. Cash received is then recorded stage by stage.",
+          "Each call makes the instalment due: Share Capital is debited and Share Allotment or Share Call Account is credited for face-value portion, with premium credited to Securities Premium if premium is payable at that stage. Amounts not received on a call are calls in arrears, shown as a deduction from called-up capital in the balance sheet note."
+        ],
+        "bullets": [
+          "Application stage: Bank debit, Share Application credit",
+          "Allotment due: Share Allotment debit; credit Share Capital and Securities Premium",
+          "Calls in arrears reduce paid-up capital presentation, not called-up capital",
+          "Calls in advance are received before due and are not part of paid-up capital until due"
+        ]
+      },
+      {
+        "heading": "Oversubscription, Pro-rata Allotment and Underwriting",
+        "paragraphs": [
+          "Oversubscription occurs when applications exceed shares offered. The company may allot pro-rata, so an applicant who applied for more shares receives fewer, and the excess application money is transferred to allotment due or refunded. Full allotment to some and rejection to others must be read carefully from the question's allotment pattern.",
+          "Underwriting is an agreement where underwriters agree to take up unsubscribed shares and receive commission. Firm underwriting, partial underwriting and marked or unmarked applications affect how many shares each underwriter must take, but the share capital accounting stages remain application, allotment and calls."
+        ],
+        "bullets": [
+          "Pro-rata allotment: allotted shares follow the stated application-to-allotment ratio",
+          "Excess application money first adjusts allotment due, then may be refunded",
+          "Underwriters take the shortfall after valid applications and firm underwriting",
+          "Rejected applications are refunded in full and never reach Share Capital"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Securities Premium on Issue",
+        "formula": "$SP = N \\times (P_{\\text{issue}} - FV)$",
+        "variablesAndUnits": "$N$: shares issued; $P_{\\text{issue}}$ and $FV$: issue price and face value per share in ₹",
+        "trapOrCondition": "Premium is credited on the instalment where it is payable, commonly allotment, for the shares allotted."
+      },
+      {
+        "name": "Shares Allotted under Pro-rata",
+        "formula": "$\\text{Allotted} = \\text{Applied} \\times \\frac{\\text{Shares offered}}{\text{Total valid applications}}$",
+        "variablesAndUnits": "Share counts for the applicant or application class",
+        "trapOrCondition": "Apply the ratio to the applicant's applied shares, not to total applications again."
+      },
+      {
+        "name": "Amount Due on Allotment or Call",
+        "formula": "$\\text{Amount due} = N_{\\text{allotted}} \\times \\text{instalment per share}$",
+        "variablesAndUnits": "$N_{\\text{allotted}}$: allotted shares; instalment in ₹ per share including premium where payable",
+        "trapOrCondition": "Cash received on allotment is amount due minus excess application money adjusted and minus arrears."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Issue at a premium: stage amounts",
+        "problem": "A company issues 10,000 equity shares of ₹10 at a premium of ₹2. Payable: application ₹3, allotment ₹4 including premium, and first call ₹3, second call ₹2. All money is received. Give the total credits to Share Capital and Securities Premium.",
+        "solutionSteps": [
+          "Face value per share ₹10 × 10,000 = ₹1,00,000 credited to Share Capital over the stages",
+          "Premium ₹2 × 10,000 = ₹20,000 credited to Securities Premium Reserve at allotment",
+          "Total issue proceeds = ₹1,00,000 + ₹20,000 = ₹1,20,000 received in cash"
+        ],
+        "finalAnswer": "Share Capital ₹1,00,000 and Securities Premium Reserve ₹20,000; total cash ₹1,20,000."
+      },
+      {
+        "title": "Pro-rata excess application money",
+        "problem": "20,000 shares are offered and valid applications are received for 30,000 shares. Application money is ₹3 per share. An applicant applied for 6,000 shares and allotment is ₹4 per share due. Find shares allotted and excess application money adjusted to allotment.",
+        "solutionSteps": [
+          "Allotment ratio = 20,000 ÷ 30,000 = 2:3",
+          "Applicant's allotted shares = 6,000 × 2/3 = 4,000 shares",
+          "Shares applied but not allotted = 2,000; excess application money = 2,000 × ₹3 = ₹6,000",
+          "Allotment due = 4,000 × ₹4 = ₹16,000, of which ₹6,000 is met from excess application money"
+        ],
+        "finalAnswer": "4,000 shares are allotted, and ₹6,000 excess application money is adjusted toward allotment."
+      }
+    ],
+    "rapidRevision": [
+      "Share Capital is credited at face value; premium goes to Securities Premium Reserve",
+      "Stages: application received, allotment due and received, each call due and received",
+      "Excess application money on oversubscription adjusts allotment or is refunded",
+      "Calls in arrears are unpaid called amounts; calls in advance are prepaid amounts",
+      "Equity shares cannot be issued at a discount under the Companies Act, 2013",
+      "Securities Premium cannot be used for dividend; permitted uses are capital purposes",
+      "Pro-rata allotted shares = applied shares × offered ÷ valid applications"
+    ],
+    "mnemonics": [
+      "Face to Capital, Extra to Premium: F-C-E-P for every share issue entry",
+      "Apply-Allot-Call-Receive: A-A-C-R stage order for share capital accounting"
+    ],
+    "ncertHighlights": [
+      "Trap: Application Account is cleared to Share Capital only for allotted shares",
+      "Trap: shares issued at premium — premium is credited even before allotment cash is collected",
+      "Trap: calls in arrears are deducted from called-up capital, not from authorised capital",
+      "Trap: rejected applications are refunded fully; they never affect issued capital"
+    ],
+    "faqs": [
+      {
+        "question": "What is Securities Premium Reserve?",
+        "answer": "It is the reserve created when shares or debentures are issued above face value. It is a capital reserve, not a free reserve, and can be used only for purposes the Companies Act permits, such as issuing fully paid bonus shares or writing off share-issue expenses and discount."
+      },
+      {
+        "question": "What is pro-rata allotment?",
+        "answer": "When applications exceed shares offered, allotment in the ratio of shares offered to valid applications is pro-rata. An applicant for 6,000 shares against a 2:3 ratio receives 4,000 shares, and application money for the excess 2,000 shares is adjusted toward allotment or refunded."
+      },
+      {
+        "question": "What are calls in arrears and calls in advance?",
+        "answer": "Calls in arrears are amounts called but not paid by shareholders; they reduce paid-up capital in presentation. Calls in advance are amounts paid before being called; they are shown separately until the call becomes due and do not carry voting or dividend rights on the advance portion."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-7-forfeiture-and-reissue-of-shares",
+    "slug": "forfeiture-and-reissue-of-shares",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 7,
+    "title": "Forfeiture and Reissue of Shares",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=3&title=Class%2012%20Accountancy%20%E2%80%94%20Forfeiture%20and%20Reissue%20of%20Shares",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac203.pdf"
+      }
+    ],
+    "excerpt": "When shareholders default on calls, shares are forfeited, amounts paid are credited to the Forfeited Shares Account, and reissue gains move to Capital Reserve only on shares actually reissued.",
+    "readTime": "10 min",
+    "keyTakeaway": "Forfeiture cancels a defaulting shareholder's shares for non-payment of calls. Amounts already paid, excluding premium not received, are credited to the amount forfeited; reissue at a discount is limited to that forfeited amount per share, and the surplus on reissued shares only is transferred to Capital Reserve.",
+    "sections": [
+      {
+        "heading": "Meaning and Grounds of Forfeiture",
+        "paragraphs": [
+          "A company may forfeit shares when a shareholder fails to pay allotment or call money within the time allowed and after due notice under the articles. Forfeiture extinguishes the defaulting member's rights in those shares, but he remains liable for amounts unpaid until the shares are reissued or the company is wound up, as the articles and Act provide.",
+          "The company may reissue forfeited shares at face value, at a premium, or at a discount not exceeding the amount forfeited on those shares. Forfeited shares are not cancelled capital; they are shares whose paid amount is held in the Forfeited Shares Account pending reissue by the board."
+        ],
+        "bullets": [
+          "Forfeiture follows default on allotment or calls after notice, not mere delay alone",
+          "Defaulting shareholder loses membership rights in forfeited shares",
+          "Forfeited shares may be reissued by the board at par, premium or limited discount",
+          "Unpaid premium on forfeited shares is not credited to the forfeited amount if never received"
+        ],
+        "callout": "Exam trap: discount on reissue cannot exceed the amount forfeited per share. Any excess discount is impermissible, and Capital Reserve is recognised only on the portion of shares actually reissued."
+      },
+      {
+        "heading": "Journal Entry for Forfeiture",
+        "paragraphs": [
+          "On forfeiture, Share Capital is debited with the called-up amount on forfeited shares. Amounts unpaid on allotment and calls are credited to the respective accounts, Securities Premium is debited back only for premium called but not received, and the balance actually paid by the defaulting shareholder is credited to the Forfeited Shares Account.",
+          "If premium was included in a stage the shareholder did pay, that premium remains in Securities Premium Reserve and is not reversed. This distinction is tested repeatedly: forfeited amount equals amount actually received toward capital excluding premium portion not received and excluding unpaid amounts."
+        ],
+        "bullets": [
+          "Debit Share Capital with called-up value of forfeited shares",
+          "Credit allotment and call accounts with unpaid amounts on those shares",
+          "Credit Forfeited Shares Account with amount actually paid on capital",
+          "Reverse Securities Premium only to the extent premium was due but unpaid"
+        ],
+        "table": {
+          "caption": "Forfeited Shares Account at a glance",
+          "headers": [
+            "Event",
+            "Forfeited Shares Account",
+            "Capital Reserve treatment"
+          ],
+          "rows": [
+            [
+              "Forfeiture",
+              "Credited with amount paid by defaulter",
+              "No transfer yet"
+            ],
+            [
+              "Reissue at discount",
+              "Debited with discount amount",
+              "Discount limited to forfeited amount per share"
+            ],
+            [
+              "Reissue at par or premium",
+              "Premium credited to Securities Premium",
+              "Forfeited amount on reissued shares becomes gain"
+            ],
+            [
+              "Partial reissue",
+              "Balance for unreissued shares remains",
+              "Gain transferred only for shares reissued"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Reissue of Forfeited Shares",
+        "paragraphs": [
+          "Reissued shares are credited to Share Capital at face value. Cash received is debited, any discount is debited to the Forfeited Shares Account up to the forfeited amount on those shares, and any premium on reissue is credited to Securities Premium Reserve. The share capital restored is the face value of shares reissued, making them fully paid as the board determines.",
+          "Frontier cases include shares forfeited after more than one call, shares originally issued at premium with premium unpaid, and reissue partly at discount and partly at premium in the same problem. Each class of shares must be tracked separately because forfeited amount per share differs by class."
+        ],
+        "bullets": [
+          "Reissue discount is an application of the forfeited amount, not a new discount on issue",
+          "Premium on reissue goes to Securities Premium Reserve",
+          "Track forfeited amount per share separately for each class or lot",
+          "Shares can be reissued as fully paid even if originally payable in instalments"
+        ]
+      },
+      {
+        "heading": "Capital Reserve and Balance Sheet Presentation",
+        "paragraphs": [
+          "After reissue, the net gain on forfeited shares reissued, being forfeited amount on those shares minus discount allowed, is transferred from the Forfeited Shares Account to Capital Reserve. The balance remaining for shares not yet reissued stays in the Forfeited Shares Account and is shown as an addition to subscribed capital in the share capital note until reissue.",
+          "Capital Reserve created this way is a capital profit and is not available for cash dividend. It may be used for bonus shares or other capital purposes permitted by law, and examiners frequently ask why the whole forfeited balance cannot be transferred when only part of the shares were reissued."
+        ],
+        "bullets": [
+          "Capital Reserve = forfeited amount on reissued shares − discount on reissue",
+          "Unreissued forfeited balance remains in Forfeited Shares Account",
+          "Capital Reserve from forfeiture is not a free reserve for dividend",
+          "Forfeited amount is added to paid-up capital disclosure until reissue"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Amount Forfeited per Share",
+        "formula": "$\\text{Forfeited per share} = \\text{Amount actually paid on capital per share}$",
+        "variablesAndUnits": "₹ per share actually received toward face value, excluding unpaid premium",
+        "trapOrCondition": "If premium was called but not paid, it is not part of the amount forfeited."
+      },
+      {
+        "name": "Maximum Discount on Reissue",
+        "formula": "$\\text{Discount on reissue} \\leq \\text{Forfeited amount per share}$",
+        "variablesAndUnits": "Both sides in ₹ per share",
+        "trapOrCondition": "Reissue price cannot fall below face value minus forfeited amount per share."
+      },
+      {
+        "name": "Capital Reserve on Reissue",
+        "formula": "$CR = (\\text{Forfeited amount on reissued shares}) - (\\text{Discount on reissue})$",
+        "variablesAndUnits": "₹ for the shares actually reissued",
+        "trapOrCondition": "Compute proportionately for partial reissue; unreissued shares earn no Capital Reserve yet."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Forfeiture and reissue at a discount",
+        "problem": "100 shares of ₹10 were forfeited after the holder paid only application money of ₹3 per share. The shares are reissued at ₹8 per share as fully paid. Find the forfeited amount, discount, and Capital Reserve.",
+        "solutionSteps": [
+          "Amount forfeited = 100 × ₹3 = ₹300 credited on forfeiture",
+          "Discount on reissue = (₹10 − ₹8) × 100 = ₹200, within the ₹300 limit",
+          "Capital Reserve = ₹300 − ₹200 = ₹100 transferred after reissue"
+        ],
+        "finalAnswer": "Capital Reserve of ₹100 is created; the ₹200 discount is met from the forfeited amount."
+      },
+      {
+        "title": "Partial reissue",
+        "problem": "100 shares were forfeited with ₹4 per share paid. Only 60 shares are reissued at a discount of ₹1.50 per share. Calculate Capital Reserve and the balance left in the Forfeited Shares Account.",
+        "solutionSteps": [
+          "Total forfeited amount = 100 × ₹4 = ₹400",
+          "Forfeited amount on reissued 60 shares = 60 × ₹4 = ₹240; discount = 60 × ₹1.50 = ₹90",
+          "Capital Reserve = ₹240 − ₹90 = ₹150",
+          "Balance for unreissued shares = 40 × ₹4 = ₹160 stays in the Forfeited Shares Account"
+        ],
+        "finalAnswer": "Capital Reserve is ₹150, and ₹160 remains for the 40 unreissued shares."
+      }
+    ],
+    "rapidRevision": [
+      "Forfeiture follows non-payment of allotment or calls after notice",
+      "Amount forfeited is amount actually paid on capital, excluding unpaid premium",
+      "Reissue discount cannot exceed forfeited amount per share",
+      "Premium on reissue goes to Securities Premium Reserve",
+      "Capital Reserve = forfeited amount on reissued shares minus reissue discount",
+      "Partial reissue: transfer gain only for shares actually reissued",
+      "Unreissued forfeited balance is shown with subscribed capital until reissued"
+    ],
+    "mnemonics": [
+      "Paid is Forfeited, Reissued earns Reserve: P-F-R-E sequence for forfeiture questions",
+      "Discount cannot Drink more than Forfeited: reissue discount is capped by amount forfeited"
+    ],
+    "ncertHighlights": [
+      "Trap: unpaid premium is reversed on forfeiture and never enters the forfeited amount",
+      "Trap: Capital Reserve on partial reissue is proportionate, not the whole forfeited balance",
+      "Trap: reissue at a discount is allowed only up to the forfeited amount per share",
+      "Trap: forfeited shares are not shown as cancelled; the forfeited amount is added to subscribed capital"
+    ],
+    "faqs": [
+      {
+        "question": "How much discount can be allowed on reissue of forfeited shares?",
+        "answer": "No more than the amount forfeited on those shares. If ₹4 per share was paid before forfeiture, the reissue discount cannot exceed ₹4 per share, so a ₹10 share cannot be reissued below ₹6 on that basis."
+      },
+      {
+        "question": "Why is Capital Reserve transferred only on reissue?",
+        "answer": "Until shares are reissued, the forfeited amount may still be needed to absorb discount. Only when reissue fixes the discount does the net gain on reissued shares become a realised capital profit transferable to Capital Reserve."
+      },
+      {
+        "question": "What happens to premium if forfeited shares are reissued at a premium?",
+        "answer": "The premium on reissue is credited to Securities Premium Reserve. The original forfeited amount on those shares, less any discount (nil in a premium reissue), is transferred to Capital Reserve."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-8-issue-and-redemption-of-debentures",
+    "slug": "issue-and-redemption-of-debentures",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 8,
+    "title": "Issue and Redemption of Debentures",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=4&title=Class%2012%20Accountancy%20%E2%80%94%20Issue%20and%20Redemption%20of%20Debentures",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac204.pdf"
+      }
+    ],
+    "excerpt": "Debentures as borrowed long-term funds: issue at par, premium or discount, interest as a charge, premium on redemption, and redemption through profits or a sinking fund.",
+    "readTime": "11 min",
+    "keyTakeaway": "Debenture holders are creditors paid interest whether the company profits or not, and repayment at maturity may carry a premium. Issue entries place discount or redemption premium into Loss on Issue of Debentures, and redemption from profits builds Debenture Redemption Reserve before the liability is cleared.",
+    "sections": [
+      {
+        "heading": "Meaning and Types of Debentures",
+        "paragraphs": [
+          "A debenture is an instrument acknowledging a long-term loan to the company, usually secured by a charge on assets and repayable on a stated date with fixed interest. Unlike shareholders, debenture holders have no voting rights, but secured debenture holders can enforce security if interest or principal is not paid.",
+          "Debentures may be secured or unsecured, redeemable or irredeemable, convertible into shares or non-convertible, and may carry fixed or floating interest under their terms. Bearer debentures transfer by delivery, while registered debentures record the holder in the company's register, a distinction asked in theory-based CUET items."
+        ],
+        "bullets": [
+          "Debenture holders are creditors, not owners; no voting rights",
+          "Secured debentures carry a charge on company assets",
+          "Convertible debentures may convert into equity shares on stated terms",
+          "Interest rate, redemption date and premium on redemption are contractual terms"
+        ],
+        "callout": "Exam trap: interest on debentures is a charge against profit, payable even in a loss year. Dividend on shares is an appropriation; interest on debentures is never an appropriation."
+      },
+      {
+        "heading": "Issue of Debentures at Par, Premium or Discount",
+        "paragraphs": [
+          "Debentures are credited to the Debentures Account at face value. Cash received is the issue price: at par it equals face value, at a premium it exceeds face value with excess credited to Securities Premium, and at a discount it falls short with discount debited to Discount on Issue of Debentures Account.",
+          "When debentures are redeemable at a premium, the extra amount payable at maturity is a loss recognised at issue: Loss on Issue of Debentures is debited and Premium on Redemption of Debentures is credited for the future premium liability. Discount and redemption premium together form the loss to be written off against Securities Premium or profits as permitted."
+        ],
+        "bullets": [
+          "Debentures Account is credited at face value in all cases",
+          "Premium on issue goes to Securities Premium Reserve",
+          "Discount on issue is debited to Discount on Issue of Debentures",
+          "Premium on redemption is provided at issue through Loss on Issue of Debentures"
+        ],
+        "table": {
+          "caption": "Issue price versus face value for debentures",
+          "headers": [
+            "Terms",
+            "Cash received",
+            "Special account"
+          ],
+          "rows": [
+            [
+              "Issued at par, redeemable at par",
+              "Face value",
+              "No premium or discount"
+            ],
+            [
+              "Issued at premium",
+              "Above face value",
+              "Securities Premium credited"
+            ],
+            [
+              "Issued at discount",
+              "Below face value",
+              "Discount on Issue debited"
+            ],
+            [
+              "Redeemable at premium",
+              "As per issue price",
+              "Premium on Redemption credited at issue"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Interest on Debentures and Tax Deduction",
+        "paragraphs": [
+          "Interest is calculated on face value at the coupon rate for the period outstanding and is charged to the Profit and Loss Account, not to capital. When income tax is deducted at source, the company credits the debenture holder net and credits Tax Deducted at Source payable for the tax remitted to authorities.",
+          "Interest accrued but not due appears as interest outstanding, a current liability, while interest paid in advance is prepaid. Debenture interest continues until redemption, so a mid-year redemption requires interest only up to the redemption date in the question."
+        ],
+        "bullets": [
+          "Interest = face value × coupon rate × period outstanding",
+          "Debited to Profit and Loss Account as a charge",
+          "TDS is credited as payable and the holder is paid the net amount",
+          "No interest after the debentures are redeemed"
+        ]
+      },
+      {
+        "heading": "Redemption: Sources, Reserve and Methods",
+        "paragraphs": [
+          "Redemption means repayment of principal, plus any premium on redemption, on maturity. The company may redeem from profits, from capital proceeds of a fresh issue, by conversion into shares, by purchase in the open market, or by instalments as terms state. Redemption out of profits protects creditors by retaining earnings instead of distributing them as dividend.",
+          "Profits earmarked for redemption are transferred to Debenture Redemption Reserve (DRR), a reserve shown under reserves and surplus until redemption. After debentures are redeemed, the DRR balance relating to them is transferred to General Reserve. A sinking fund method goes further by investing periodic instalments outside the business so cash is ready at maturity."
+        ],
+        "bullets": [
+          "Redemption amount = face value + premium on redemption if any",
+          "DRR is created out of divisible profits before redemption from profits",
+          "After redemption, DRR is transferred to General Reserve",
+          "Buy-back in the market and conversion are alternative redemption routes in theory questions"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Interest on Debentures",
+        "formula": "$I_{\\text{deb}} = FV_{\\text{total}} \\times \\frac{r}{100} \\times t$",
+        "variablesAndUnits": "$FV_{\\text{total}}$: total face value (₹); $r$: coupon rate (%); $t$: years",
+        "trapOrCondition": "Interest is on face value, not on issue price or market value."
+      },
+      {
+        "name": "Cash Received on Issue",
+        "formula": "$\\text{Cash} = N \\times (FV - \\text{discount per deb.} + \\text{premium per deb.})$",
+        "variablesAndUnits": "$N$: number of debentures; amounts per debenture in ₹",
+        "trapOrCondition": "Premium on redemption is not deducted from cash received; it is payable later at maturity."
+      },
+      {
+        "name": "Loss on Issue of Debentures",
+        "formula": "$\\text{Loss on issue} = \\text{Discount on issue} + \\text{Premium on redemption} - \\text{Premium on issue}$",
+        "variablesAndUnits": "All terms are totals in ₹ for the debentures issued",
+        "trapOrCondition": "Recognise redemption premium at issue; do not wait until redemption to record the liability."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Issue at discount, redeemable at premium",
+        "problem": "500 debentures of ₹100 are issued at a 5% discount and are redeemable at a 5% premium. Annual interest is 12%. Find cash received, annual interest, and loss on issue.",
+        "solutionSteps": [
+          "Cash received = 500 × ₹95 = ₹47,500",
+          "Annual interest = ₹50,000 face value × 12% = ₹6,000",
+          "Discount on issue = 500 × ₹5 = ₹2,500; premium on redemption = 500 × ₹5 = ₹2,500",
+          "Loss on issue = ₹2,500 + ₹2,500 = ₹5,000"
+        ],
+        "finalAnswer": "Cash ₹47,500 is received, interest is ₹6,000 per year, and loss on issue is ₹5,000."
+      },
+      {
+        "title": "Redemption at a premium",
+        "problem": "1,000 debentures of ₹100 are redeemed at a premium of 10%. How much is payable to debenture holders, and how much of it is premium?",
+        "solutionSteps": [
+          "Face value payable = 1,000 × ₹100 = ₹1,00,000",
+          "Premium payable = 1,000 × ₹10 = ₹10,000",
+          "Total cash payable = ₹1,00,000 + ₹10,000 = ₹1,10,000"
+        ],
+        "finalAnswer": "₹1,10,000 is payable, including ₹10,000 as premium on redemption."
+      }
+    ],
+    "rapidRevision": [
+      "Debenture holders are creditors with fixed interest and no vote",
+      "Debentures Account is credited at face value on issue",
+      "Premium on issue to Securities Premium; discount and redemption premium form loss on issue",
+      "Interest on debentures is a charge on profits, calculated on face value",
+      "TDS on debenture interest is credited as a payable to authorities",
+      "Redemption amount includes premium on redemption where terms state it",
+      "DRR is built from profits and transferred to General Reserve after redemption"
+    ],
+    "mnemonics": [
+      "Interest is a Charge, Dividend is a Share: debenture interest hits Profit and Loss, dividend appropriates it",
+      "Face in Debentures, Premium in Reserve, Loss at Issue: F-P-L for issue entries"
+    ],
+    "ncertHighlights": [
+      "Trap: premium on redemption is recognised at issue, not only at redemption",
+      "Trap: debenture interest is on face value even when issued at discount or premium",
+      "Trap: Loss on Issue of Debentures is written off against Securities Premium or profits, not against Share Capital",
+      "Trap: DRR after redemption moves to General Reserve, it is not paid to debenture holders"
+    ],
+    "faqs": [
+      {
+        "question": "Why is premium on redemption recorded at the time of issue?",
+        "answer": "The company has promised to pay more than face value at maturity, creating a present liability. Recording Premium on Redemption at issue, with Loss on Issue debited, matches that future cost to the issue transaction instead of surprising profits in the redemption year."
+      },
+      {
+        "question": "What is Debenture Redemption Reserve?",
+        "answer": "DRR is an amount set aside from divisible profits to ensure funds are available to repay debentures at maturity. It is shown under reserves and surplus while debentures remain outstanding and is transferred to General Reserve once redemption is complete."
+      },
+      {
+        "question": "How does debenture interest differ from dividend?",
+        "answer": "Debenture interest is a contractual charge payable whether the company earns profit or makes a loss, calculated on face value. Dividend is an appropriation of profit declared on shares and is payable only out of profits."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-9-analysis-of-financial-statements-comparative-and-common-size-statements",
+    "slug": "analysis-of-financial-statements-comparative-and-common-size-statements",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 9,
+    "title": "Analysis of Financial Statements: Comparative and Common Size Statements",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=5&title=Class%2012%20Accountancy%20%E2%80%94%20Analysis%20of%20Financial%20Statements",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac205.pdf"
+      }
+    ],
+    "excerpt": "Horizontal comparative statements track change over time; vertical common-size statements expose the structure and composition of profit and the balance sheet.",
+    "readTime": "10 min",
+    "keyTakeaway": "Comparative statements place two or more years side by side to show absolute and percentage change in each item, revealing trends. Common-size statements express every item as a percentage of a base (revenue for the Statement of Profit and Loss, balance-sheet total for the Balance Sheet), revealing composition and allowing comparison of firms of different sizes.",
+    "sections": [
+      {
+        "heading": "Objectives and Tools of Financial Statement Analysis",
+        "paragraphs": [
+          "Financial statement analysis interprets the Balance Sheet, Statement of Profit and Loss and cash-flow information to judge liquidity, solvency, profitability, efficiency and financial position. Users include managers, investors, lenders, suppliers and regulators, each focussing on different risks and returns from the same statements.",
+          "Main tools are comparative statements, common-size statements, trend percentages, ratio analysis and cash-flow analysis. This chapter covers the first two tools in depth; ratios and cash flow are treated as separate chapters because CUET examines their formulas and classifications independently."
+        ],
+        "bullets": [
+          "Analysis converts raw statements into trends, structure and ratios for decisions",
+          "Horizontal analysis compares across time; vertical analysis compares within one period",
+          "Lenders emphasise liquidity and solvency; investors emphasise profitability and growth",
+          "Analysis is only as reliable as the underlying statements and accounting policies"
+        ],
+        "callout": "Exam trap: comparative statements show change over time, while common-size statements show composition at a point. A rising sales figure in comparative analysis and a falling sales percentage in common-size analysis can both be true."
+      },
+      {
+        "heading": "Comparative Statements: Horizontal Analysis",
+        "paragraphs": [
+          "A comparative Balance Sheet or Statement of Profit and Loss presents figures for the current and previous year, absolute change and percentage change for each item. Percentage change uses the previous year as base, and items that were zero in the base year cannot show a meaningful percentage change.",
+          "Interpretation focusses on significant movements: sales growth versus cost growth, borrowings versus equity, and current assets versus current liabilities. A statement is comparative only when the same item is shown across periods on a consistent basis; changing accounting policies must be noted before drawing conclusions."
+        ],
+        "bullets": [
+          "Absolute change = current year − previous year",
+          "Percentage change = absolute change ÷ previous year × 100",
+          "Use previous year as base for every percentage change",
+          "Large percentage changes on small bases need cautious interpretation"
+        ],
+        "table": {
+          "caption": "Comparative versus common-size analysis",
+          "headers": [
+            "Point",
+            "Comparative statements",
+            "Common-size statements"
+          ],
+          "rows": [
+            [
+              "Direction",
+              "Horizontal, across years",
+              "Vertical, within one year"
+            ],
+            [
+              "Base",
+              "Previous year figure for the same item",
+              "Revenue from operations or balance-sheet total"
+            ],
+            [
+              "Shows",
+              "Growth, decline and trends",
+              "Structure and composition"
+            ],
+            [
+              "Best comparison",
+              "Same firm over time",
+              "Different firms of different sizes"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Common-Size Statements: Vertical Analysis",
+        "paragraphs": [
+          "In a common-size Statement of Profit and Loss, each item is expressed as a percentage of Revenue from Operations, taken as 100. In a common-size Balance Sheet, each asset and liability is expressed as a percentage of the total of the equity and liabilities side, which equals total assets.",
+          "Because percentages remove scale, a small firm and a large firm can be compared item by item. Rising cost percentages signal margin pressure even when absolute profits grow, while a rising borrowings percentage signals increasing dependence on debt relative to total funds."
+        ],
+        "bullets": [
+          "Common-size profit and loss base: Revenue from Operations = 100",
+          "Common-size balance sheet base: Total Equity and Liabilities = 100",
+          "Each item percentage = item ÷ base × 100",
+          "Percentages reveal structure that absolute rupees conceal"
+        ]
+      },
+      {
+        "heading": "Interpretation, Uses and Limitations",
+        "paragraphs": [
+          "A conclusion from comparative or common-size analysis should link the percentage story to amounts and to operations. For example, if material cost rises from 50% to 55% of revenue while sales grow 20%, margins are squeezed despite higher profit rupees, prompting questions on input prices, wastage or pricing.",
+          "Limitations include differing accounting policies between years or firms, price-level changes, one-off abnormal items, and window dressing near year end. Analysis also cannot capture qualitative facts such as management quality, market position or future contracts disclosed outside the numbers."
+        ],
+        "bullets": [
+          "Always read percentages together with absolute amounts",
+          "Check accounting policy changes and abnormal items before comparing",
+          "Inflation can inflate growth percentages without real volume growth",
+          "Analysis supports judgement; it does not replace it"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Absolute Change",
+        "formula": "$\\Delta X = X_{\\text{current}} - X_{\\text{previous}}$",
+        "variablesAndUnits": "$X$ in ₹ for the same item in two years",
+        "trapOrCondition": "A negative result is a decrease; keep the sign when computing percentage change."
+      },
+      {
+        "name": "Percentage Change (Comparative)",
+        "formula": "$\\%\\Delta X = \\frac{X_{\\text{current}} - X_{\\text{previous}}}{X_{\\text{previous}}} \\times 100$",
+        "variablesAndUnits": "Result in percent; previous year is the base",
+        "trapOrCondition": "Do not divide by the current year figure, and avoid percentages when the base is zero."
+      },
+      {
+        "name": "Common-Size Percentage",
+        "formula": "$\\%\\text{Item} = \\frac{\\text{Item}}{\\text{Base total}} \\times 100$",
+        "variablesAndUnits": "Base is revenue from operations (profit and loss) or balance-sheet total (balance sheet)",
+        "trapOrCondition": "Use the correct base for the statement; revenue is not the balance-sheet base."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Comparative change in sales and cost",
+        "problem": "Revenue from operations rises from ₹4,00,000 to ₹5,00,000. Cost of materials rises from ₹2,00,000 to ₹2,75,000. Compute absolute and percentage changes and interpret the margin effect.",
+        "solutionSteps": [
+          "Revenue: absolute change ₹1,00,000; percentage change = 1,00,000 ÷ 4,00,000 × 100 = 25%",
+          "Material cost: absolute change ₹75,000; percentage change = 75,000 ÷ 2,00,000 × 100 = 37.5%",
+          "Costs grew faster than revenue, so gross margin percentage is squeezed despite higher revenue"
+        ],
+        "finalAnswer": "Revenue grew 25% but material cost grew 37.5%, indicating margin pressure."
+      },
+      {
+        "title": "Common-size balance sheet percentage",
+        "problem": "In a common-size Balance Sheet, total assets are ₹3,00,000 and inventories are ₹90,000. Find the common-size percentage for inventories and state the base used.",
+        "solutionSteps": [
+          "Base total = ₹3,00,000 for the balance sheet",
+          "Inventories % = 90,000 ÷ 3,00,000 × 100 = 30%",
+          "Inventories form 30% of total funds employed in this firm"
+        ],
+        "finalAnswer": "Inventories are 30% of the balance-sheet total."
+      }
+    ],
+    "rapidRevision": [
+      "Comparative = horizontal, across years; common-size = vertical, within one year",
+      "Percentage change base is the previous year figure for that item",
+      "Common-size profit and loss base is Revenue from Operations = 100",
+      "Common-size balance sheet base is total equity and liabilities = 100",
+      "Read percentages with absolute amounts before concluding",
+      "Policy changes, inflation and abnormal items limit comparability",
+      "Rising cost percentage signals margin pressure even if profit rupees rise"
+    ],
+    "mnemonics": [
+      "Compare across Years, Common-size within Year: C-Y versus C-Y initials trap avoided",
+      "Previous is the Base for change, Total is the Base for common-size"
+    ],
+    "ncertHighlights": [
+      "Trap: common-size percentages use revenue or balance-sheet total, never previous-year figures",
+      "Trap: percentage change cannot be computed meaningfully on a zero base",
+      "Trap: a larger absolute profit with a falling margin percentage is possible and common",
+      "Trap: comparative statements require consistent accounting policies across years"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between comparative and common-size statements?",
+        "answer": "Comparative statements show each item for two or more years with absolute and percentage change, revealing trends over time. Common-size statements express each item as a percentage of a base within a single year, revealing internal structure and enabling comparison between firms of different sizes."
+      },
+      {
+        "question": "Why is revenue from operations the base in a common-size Statement of Profit and Loss?",
+        "answer": "Revenue is the scale of operations, so expressing costs and profit as percentages of revenue shows how each rupee of sales is absorbed or earned. This makes profitability and cost structure comparable across years and firms."
+      },
+      {
+        "question": "What are the limitations of comparative analysis?",
+        "answer": "Comparisons suffer when accounting policies change, prices inflate, abnormal items distort a year, or small bases produce misleading percentages. Window dressing and qualitative factors such as management and competition also lie outside the statements."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-10-accounting-ratios",
+    "slug": "accounting-ratios",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 10,
+    "title": "Accounting Ratios",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=5&title=Class%2012%20Accountancy%20%E2%80%94%20Accounting%20Ratios",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac205.pdf"
+      }
+    ],
+    "excerpt": "Liquidity, solvency, activity and profitability ratios: current and quick ratios, debt-equity and interest coverage, turnover and return measures for CBSE and CUET calculation questions.",
+    "readTime": "12 min",
+    "keyTakeaway": "Ratios express relationships between statement items. Liquidity ratios test short-term payment capacity, solvency ratios test long-term debt burden, activity ratios test how efficiently assets are used, and profitability ratios test return on sales and investment, each computed from clearly defined components such as current liabilities, liquid assets, debt and equity.",
+    "sections": [
+      {
+        "heading": "Meaning, Objectives and Classification of Ratios",
+        "paragraphs": [
+          "A ratio is an arithmetical relationship between two related figures, expressed as a pure ratio, percentage or times. Ratios simplify complex statements into comparable indicators, but a single ratio is meaningless without a benchmark such as the industry average, the firm's own past, or a norm like current ratio of 2:1.",
+          "Ratios are classified by purpose into liquidity, solvency, activity (efficiency) and profitability ratios, and by statement into balance-sheet ratios, revenue-statement ratios and composite ratios. Correct component definitions matter more than memorised answers: debt for debt-equity, liquid assets for quick ratio, and cost of goods sold for turnover ratios are frequent CUET traps."
+        ],
+        "bullets": [
+          "Liquidity: can the firm pay short-term dues? Solvency: can it bear long-term debt?",
+          "Activity: how fast do inventory and receivables convert into sales and cash?",
+          "Profitability: what return is earned on sales, capital employed and shareholders' funds?",
+          "Always state components used; textbook variations change the answer"
+        ],
+        "callout": "Exam trap: do not use total sales where credit sales or cost of goods sold is required for turnover ratios, and do not include inventory or prepaid expenses in liquid assets for the quick ratio."
+      },
+      {
+        "heading": "Liquidity Ratios: Current and Quick",
+        "paragraphs": [
+          "Current ratio compares current assets with current liabilities and is conventionally expected around 2:1, though the ideal depends on industry and credit terms. Current assets exclude fictitious assets and include inventory, receivables, cash and short-term advances; current liabilities include trade payables, short-term borrowings, outstanding expenses and provisions with short maturity.",
+          "Quick or acid-test ratio removes inventory and prepaid expenses, the least liquid current assets, to test immediate payment capacity, conventionally around 1:1. Working capital is current assets minus current liabilities, and a negative or falling working capital trend warns that expansion is being funded by short-term creditors."
+        ],
+        "bullets": [
+          "Current ratio conventional benchmark: 2:1; quick ratio: 1:1",
+          "Liquid assets = current assets − inventory − prepaid expenses",
+          "Working capital = current assets − current liabilities",
+          "Window dressing at year end can inflate the current ratio temporarily"
+        ],
+        "table": {
+          "caption": "Core liquidity and solvency ratios",
+          "headers": [
+            "Ratio",
+            "Formula in words",
+            "What it tests"
+          ],
+          "rows": [
+            [
+              "Current ratio",
+              "Current assets ÷ current liabilities",
+              "Short-term payment capacity"
+            ],
+            [
+              "Quick ratio",
+              "Liquid assets ÷ current liabilities",
+              "Immediate payment capacity without inventory"
+            ],
+            [
+              "Debt-equity ratio",
+              "Long-term debt ÷ equity (shareholders' funds)",
+              "Long-term solvency and leverage"
+            ],
+            [
+              "Interest coverage",
+              "EBIT ÷ interest expense",
+              "Safety margin for interest payment"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Solvency Ratios: Debt-Equity, Proprietary and Interest Coverage",
+        "paragraphs": [
+          "Debt-equity ratio measures long-term debt against shareholders' funds; in NCERT usage debt means long-term borrowings plus debentures plus long-term provisions, while equity means share capital plus reserves and surplus less fictitious assets. A high ratio signals lender risk, a low ratio signals under-use of leverage, and the conventional comfort level is often cited around 2:1 for textbook questions.",
+          "Proprietary ratio compares shareholders' funds with total assets, showing the owners' stake in assets. Interest coverage compares earnings before interest and tax with interest expense, showing how many times interest is covered by operating earnings; falling coverage is an early solvency warning even before default."
+        ],
+        "bullets": [
+          "Debt excludes short-term borrowings and current maturities in the standard debt-equity formula",
+          "Equity = share capital + reserves − fictitious assets",
+          "Proprietary ratio = shareholders' funds ÷ total assets",
+          "Interest coverage uses EBIT, before interest and tax, not net profit after interest"
+        ]
+      },
+      {
+        "heading": "Activity and Profitability Ratios",
+        "paragraphs": [
+          "Inventory turnover compares cost of goods sold with average inventory, and receivables turnover compares credit revenue from operations with average trade receivables. Higher turnover generally means faster conversion, but excessively high inventory turnover may indicate stock-outs, and receivables turnover must be read with credit policy and discount terms.",
+          "Profitability ratios include gross profit ratio and net profit ratio on revenue, return on capital employed, and return on equity. Gross profit uses cost of goods sold, net profit ratios use profit after all operating expenses, and returns compare profit with capital employed or shareholders' funds using an explicitly stated profit measure."
+        ],
+        "bullets": [
+          "Inventory turnover = cost of goods sold ÷ average inventory",
+          "Receivables turnover = credit revenue ÷ average trade receivables",
+          "Gross profit ratio = gross profit ÷ revenue from operations × 100",
+          "Return on capital employed = EBIT ÷ capital employed × 100 in NCERT usage"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Current Ratio",
+        "formula": "$\\text{Current Ratio} = \\frac{\\text{Current Assets}}{\\text{Current Liabilities}}$",
+        "variablesAndUnits": "Both amounts in ₹; result expressed as ratio:1",
+        "trapOrCondition": "Exclude fictitious assets from current assets; include short-term provisions in current liabilities."
+      },
+      {
+        "name": "Quick Ratio",
+        "formula": "$\\text{Quick Ratio} = \\frac{\\text{Current Assets} - \\text{Inventory} - \\text{Prepaid Expenses}}{\\text{Current Liabilities}}$",
+        "variablesAndUnits": "Liquid assets and current liabilities in ₹",
+        "trapOrCondition": "Inventory and prepaid expenses are never liquid assets for this ratio."
+      },
+      {
+        "name": "Debt-Equity Ratio",
+        "formula": "$\\text{Debt-Equity} = \\frac{\\text{Long-term Borrowings + Debentures + Long-term Provisions}}{\\text{Shareholders' Funds}}$",
+        "variablesAndUnits": "Debt and equity in ₹; result as ratio:1",
+        "trapOrCondition": "Short-term borrowings are excluded from debt in the standard NCERT debt-equity computation."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Current and quick ratios",
+        "problem": "Current assets are ₹1,80,000 including inventory ₹60,000 and prepaid expenses ₹10,000. Current liabilities are ₹90,000. Calculate current ratio, quick ratio and working capital.",
+        "solutionSteps": [
+          "Current ratio = 1,80,000 ÷ 90,000 = 2:1",
+          "Liquid assets = 1,80,000 − 60,000 − 10,000 = ₹1,10,000",
+          "Quick ratio = 1,10,000 ÷ 90,000 = 1.22:1",
+          "Working capital = 1,80,000 − 90,000 = ₹90,000"
+        ],
+        "finalAnswer": "Current ratio 2:1, quick ratio 1.22:1, working capital ₹90,000."
+      },
+      {
+        "title": "Debt-equity and interest coverage",
+        "problem": "Long-term borrowings are ₹2,00,000, debentures ₹1,00,000 and long-term provisions ₹50,000. Share capital is ₹4,00,000 and reserves are ₹1,50,000. EBIT is ₹1,05,000 and interest is ₹35,000. Find debt-equity and interest coverage.",
+        "solutionSteps": [
+          "Debt = 2,00,000 + 1,00,000 + 50,000 = ₹3,50,000",
+          "Equity = 4,00,000 + 1,50,000 = ₹5,50,000; debt-equity = 3,50,000 ÷ 5,50,000 = 0.64:1",
+          "Interest coverage = 1,05,000 ÷ 35,000 = 3 times"
+        ],
+        "finalAnswer": "Debt-equity is 0.64:1 and interest is covered 3 times by EBIT."
+      }
+    ],
+    "rapidRevision": [
+      "Current ratio = current assets ÷ current liabilities; conventional norm 2:1",
+      "Quick assets exclude inventory and prepaid expenses; norm about 1:1",
+      "Debt-equity debt = long-term borrowings + debentures + long-term provisions",
+      "Equity = share capital + reserves − fictitious assets",
+      "Interest coverage = EBIT ÷ interest expense",
+      "Inventory turnover uses cost of goods sold ÷ average inventory",
+      "Receivables turnover uses credit revenue ÷ average receivables"
+    ],
+    "mnemonics": [
+      "Liquid means No Stock, No Prepaid: quick ratio drops inventory and advances",
+      "Debt is Long-term Only: debt-equity uses long-term debt over owners' equity"
+    ],
+    "ncertHighlights": [
+      "Trap: preliminary expenses and debit balance of Profit and Loss Account reduce shareholders' funds",
+      "Trap: short-term borrowings are current liabilities, not debt in debt-equity ratio",
+      "Trap: turnover denominators use average inventory and average receivables when opening balances exist",
+      "Trap: interest coverage uses EBIT before interest and tax, not profit after tax"
+    ],
+    "faqs": [
+      {
+        "question": "Why is inventory excluded from the quick ratio?",
+        "answer": "Inventory cannot pay creditors until it is sold and the sale collected, so it is less liquid than receivables and cash. The quick ratio tests whether the firm can meet current liabilities from near-cash assets alone."
+      },
+      {
+        "question": "What components form debt in the debt-equity ratio?",
+        "answer": "In NCERT usage, debt is long-term borrowings plus debentures plus long-term provisions. Short-term borrowings and current liabilities are excluded because the ratio judges long-term solvency, and shareholders' funds form the denominator."
+      },
+      {
+        "question": "Is a higher ratio always better?",
+        "answer": "No. Very high liquidity may mean idle funds, very high turnover may mean stock-outs or harsh credit, and very low debt-equity may mean costly equity is under-leveraged. Ratios must be judged against industry norms, trends and the firm's strategy."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-accountancy",
+    "id": "c12-accountancy-11-cash-flow-statement",
+    "slug": "cash-flow-statement",
+    "classGrade": 12,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 11,
+    "title": "Cash Flow Statement",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "leac2",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (leac2)",
+        "readerHref": "/reader?book=leac2&ch=6&title=Class%2012%20Accountancy%20%E2%80%94%20Cash%20Flow%20Statement",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/leac206.pdf"
+      }
+    ],
+    "excerpt": "Operating, investing and financing cash flows under AS 3: why profit is not cash, how the indirect method adjusts profit, and how working-capital changes drive operating cash.",
+    "readTime": "12 min",
+    "keyTakeaway": "The Cash Flow Statement explains the change in cash and cash equivalents between two balance-sheet dates, classified as operating, investing and financing activities. Under the indirect method, net profit is adjusted for non-cash and non-operating items, then for working-capital changes, tax and extraordinary items to reach operating cash flow.",
+    "sections": [
+      {
+        "heading": "Meaning, Scope and Cash Equivalents",
+        "paragraphs": [
+          "A Cash Flow Statement reports cash inflows and outflows during a period and reconciles opening and closing cash and cash equivalents. Cash includes cash in hand and demand deposits, while cash equivalents are short-term, highly liquid investments readily convertible into known cash amounts with insignificant risk of value change, commonly deposits with maturity up to three months.",
+          "The statement follows Accounting Standard 3 (AS 3) in the NCERT syllabus and explains why profit and cash moved differently: credit sales create profit without cash, depreciation reduces profit without cash outflow, and loan repayment is a financing outflow that never touches the Statement of Profit and Loss."
+        ],
+        "bullets": [
+          "Cash equivalents: short-term, highly liquid, insignificant value-change risk",
+          "Bank overdraft is generally a financing arrangement in textbook presentation when repayable on demand",
+          "Cash flow statement starts and ends with cash and equivalents, not with working capital",
+          "Non-cash transactions such as bonus shares are excluded from the statement"
+        ],
+        "callout": "Exam trap: profit is not cash. Buying machinery on credit, selling on credit, or charging depreciation all move profit without the matching cash movement, which is exactly what this statement reconciles."
+      },
+      {
+        "heading": "Classification: Operating, Investing and Financing",
+        "paragraphs": [
+          "Operating activities are the principal revenue-producing activities of the firm: cash from customers, payments to suppliers and employees, and under the indirect method the adjustments that convert profit to operating cash. Investing activities acquire and dispose of long-term assets and investments, such as purchase or sale of machinery, land and securities.",
+          "Financing activities change the size and composition of owners' capital and borrowings: proceeds of share or debenture issues, repayment of borrowings, interest and dividend paid by a non-financial enterprise are presented as financing flows in the NCERT treatment, while interest and dividend received are investing flows."
+        ],
+        "bullets": [
+          "Operating: customers, suppliers, employees, tax on operating profit",
+          "Investing: buy or sell plant, land, investments; interest and dividend received",
+          "Financing: issue or repay shares, debentures and loans; interest and dividend paid",
+          "Purchase of stock for resale is operating, purchase of machinery is investing"
+        ],
+        "table": {
+          "caption": "Classification of common cash flows",
+          "headers": [
+            "Activity",
+            "Examples",
+            "Typical sign"
+          ],
+          "rows": [
+            [
+              "Operating",
+              "Cash from customers, paid to suppliers, tax paid",
+              "Inflow from profitable operations"
+            ],
+            [
+              "Investing",
+              "Machinery purchased, investments sold, dividend received",
+              "Outflow on purchase, inflow on sale"
+            ],
+            [
+              "Financing",
+              "Shares issued, loans repaid, dividend and interest paid",
+              "Inflow on issue, outflow on repayment"
+            ],
+            [
+              "Non-cash",
+              "Bonus shares, asset acquired by share issue",
+              "Excluded from the statement"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Indirect Method: From Profit to Operating Cash",
+        "paragraphs": [
+          "Under the indirect method, net profit before tax is adjusted by adding back non-cash expenses such as depreciation and amortisation, provisions and losses on sale of assets, and by deducting non-operating incomes such as profit on sale of assets, interest and dividend received. This gives operating profit before working-capital changes.",
+          "Increases in current assets other than cash reduce operating cash, decreases increase it; increases in current liabilities increase operating cash, decreases reduce it. Income tax paid, after adjusting tax payable movements, and extraordinary items are then shown to reach net cash from operating activities."
+        ],
+        "bullets": [
+          "Add back depreciation and other non-cash charges",
+          "Deduct profit on sale of assets because sale proceeds belong to investing",
+          "Rise in debtors or stock uses cash; rise in creditors provides cash",
+          "Tax paid is deducted after working-capital adjustments in the indirect format"
+        ]
+      },
+      {
+        "heading": "Direct Method, Investing and Financing Sections, and Reconciliation",
+        "paragraphs": [
+          "The direct method lists major gross cash receipts and payments from customers, to suppliers and to employees. NCERT and AS 3 encourage the direct method for operating cash flow, while the indirect method, starting from profit, is the format most examination questions expect because profit and balance-sheet changes are supplied.",
+          "Investing and financing sections follow from non-current asset and liability account movements: opening balance plus purchases or issues, minus depreciation, disposals and repayments, equals closing balance. The three net sections sum to the change in cash, which added to opening cash and equivalents must equal closing cash and equivalents."
+        ],
+        "bullets": [
+          "Direct method: gross operating receipts and payments",
+          "Indirect method: profit adjusted for non-cash, non-operating and working-capital items",
+          "Prepare asset and loan accounts to extract investing and financing flows",
+          "Net operating + investing + financing = closing cash − opening cash"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Operating Profit before Working-Capital Changes",
+        "formula": "$OP_{BWC} = NP_{BT} + \\text{Non-cash expenses} - \\text{Non-operating incomes}$",
+        "variablesAndUnits": "$NP_{BT}$: net profit before tax (₹); adjustments in ₹",
+        "trapOrCondition": "Add depreciation and losses on asset sale; deduct profits on sale and interest or dividend income."
+      },
+      {
+        "name": "Net Cash from Operating Activities (Indirect)",
+        "formula": "$NCFO = OP_{BWC} \\pm \\Delta WC - \\text{Tax paid} \\pm \\text{Extraordinary items}$",
+        "variablesAndUnits": "Working-capital increases in assets subtract, increases in liabilities add (₹)",
+        "trapOrCondition": "A rise in debtors or inventory reduces operating cash even when profit rises."
+      },
+      {
+        "name": "Change in Cash and Equivalents",
+        "formula": "$\\Delta Cash = \\text{Net Operating} + \\text{Net Investing} + \\text{Net Financing}$",
+        "variablesAndUnits": "All sections in ₹ for the period",
+        "trapOrCondition": "Opening cash plus $\\Delta Cash$ must equal closing cash and equivalents."
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Indirect method operating cash flow",
+        "problem": "Net profit is ₹2,00,000. Depreciation is ₹30,000 and profit on sale of assets is ₹20,000. Debtors increase by ₹15,000, creditors increase by ₹10,000, and tax paid is ₹25,000. Find net cash from operating activities.",
+        "solutionSteps": [
+          "Operating profit before working-capital changes = 2,00,000 + 30,000 − 20,000 = ₹2,10,000",
+          "Working-capital effect: debtors up −₹15,000, creditors up +₹10,000, net −₹5,000",
+          "Cash generated from operations = 2,10,000 − 5,000 = ₹2,05,000",
+          "Less tax paid ₹25,000 gives net operating cash inflow ₹1,80,000"
+        ],
+        "finalAnswer": "Net cash from operating activities is ₹1,80,000."
+      },
+      {
+        "title": "Investing and financing classification",
+        "problem": "A firm buys machinery for ₹80,000, issues debentures for ₹1,00,000, repays a bank loan of ₹40,000, and pays dividend of ₹12,000. State net investing and net financing cash flows from these items.",
+        "solutionSteps": [
+          "Investing: machinery purchase is an outflow of ₹80,000, so net investing cash flow is −₹80,000 from this item",
+          "Financing inflows: debentures issued +₹1,00,000",
+          "Financing outflows: loan repaid ₹40,000 and dividend paid ₹12,000",
+          "Net financing = 1,00,000 − 40,000 − 12,000 = +₹48,000"
+        ],
+        "finalAnswer": "Net investing outflow is ₹80,000 and net financing inflow is ₹48,000."
+      }
+    ],
+    "rapidRevision": [
+      "Cash equivalents are short-term highly liquid investments, usually up to 3 months",
+      "Operating, investing and financing are the three AS 3 classifications",
+      "Depreciation is added back; profit on asset sale is deducted in operating adjustments",
+      "Increase in current assets uses cash; increase in current liabilities provides cash",
+      "Interest and dividend received are investing; interest and dividend paid are financing for non-financial firms",
+      "Extraordinary items are shown separately in the relevant activity",
+      "Opening cash + net change = closing cash and equivalents"
+    ],
+    "mnemonics": [
+      "Profit Plus Non-cash, Minus Non-operating: P-P-N start for the indirect method",
+      "Assets up, Cash down; Liabilities up, Cash up: working-capital sign rule"
+    ],
+    "ncertHighlights": [
+      "Trap: depreciation is added back because it is non-cash, not because it is income",
+      "Trap: sale proceeds of an asset are investing inflow; only the profit element is removed from operating profit",
+      "Trap: purchase of inventory for resale is operating, purchase of machinery is investing",
+      "Trap: bonus shares and assets acquired by share issue are non-cash and excluded"
+    ],
+    "faqs": [
+      {
+        "question": "Why can a profitable firm run out of cash?",
+        "answer": "Profit includes credit sales not yet collected, stock purchases, and non-cash charges, while cash may be absorbed by debtors, inventory, machinery purchases, loan repayment or dividend. The Cash Flow Statement exposes these gaps between profit and cash."
+      },
+      {
+        "question": "What is the difference between the direct and indirect methods?",
+        "answer": "The direct method lists gross operating cash receipts and payments from customers, suppliers and employees. The indirect method starts with net profit and adjusts it for non-cash, non-operating and working-capital items to reach the same operating cash figure."
+      },
+      {
+        "question": "How are interest and dividend classified?",
+        "answer": "For a non-financial enterprise in NCERT treatment, interest and dividend received are investing inflows, while interest and dividend paid are financing outflows. Financial enterprises classify interest flows as operating because they are principal revenue activities."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

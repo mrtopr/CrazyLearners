@@ -1,0 +1,1559 @@
+[
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-1-introduction-to-accounting",
+    "slug": "introduction-to-accounting",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 1,
+    "title": "Introduction to Accounting",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=1&title=Class%2011%20Accountancy%20%E2%80%94%20Introduction%20to%20Accounting",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac101.pdf"
+      }
+    ],
+    "excerpt": "What accounting records, classifies and communicates, who uses it, and why the accounting equation must always balance.",
+    "readTime": "7 min",
+    "keyTakeaway": "Accounting is an information system: it identifies and records monetary transactions, classifies them into accounts, summarises them as statements, and communicates results to internal and external users. Every transaction changes assets, liabilities or capital, and the accounting equation keeps that double effect in balance.",
+    "sections": [
+      {
+        "heading": "Meaning, Objectives and Functions",
+        "paragraphs": [
+          "Accounting begins when a business transaction with monetary value is identified during origination. Transactions are recorded chronologically in books of original entry, classified under suitable account heads in ledger accounts, and summarised periodically into a trial balance and financial statements for analysis and decision-making.",
+          "Its objectives are to maintain systematic records, ascertain profit or loss and financial position, communicate information to interested parties and satisfy legal requirements. Functions include identifying, recording, classifying, summarising, analysing, interpreting and communicating financial information."
+        ],
+        "bullets": [
+          "Identification: only measurable money transactions enter accounting records",
+          "Classification brings transactions of similar nature under one account head",
+          "Summarisation converts detailed books into trading, profit and loss and balance sheet information",
+          "Analysis and interpretation explain performance, liquidity and solvency to users"
+        ],
+        "callout": "Exam trap: accounting is not merely book-keeping. Book-keeping records transactions; accounting also classifies, summarises, analyses and communicates them."
+      },
+      {
+        "heading": "Users and Qualitative Characteristics",
+        "paragraphs": [
+          "Internal users such as owners, managers and employees use accounting for planning, control and performance evaluation. External users include lenders, suppliers, investors, government and tax authorities. Their needs differ: a bank stresses repayment capacity, while a manager stresses cost and efficiency details.",
+          "Useful information should be relevant to decisions, reliably represent what it claims to represent, be comparable across periods and firms, and be understandable to a reader with reasonable business knowledge. Timeliness matters because late information loses decision value."
+        ],
+        "bullets": [
+          "Internal users: owners, managers and employees within the enterprise",
+          "External users: investors, creditors, banks, government, customers and public",
+          "Key qualities: relevance, reliability, comparability and understandability",
+          "A supplier on credit mainly checks liquidity and payment record; an investor checks profitability and risk"
+        ],
+        "table": {
+          "caption": "Main branches and accounting systems at a glance",
+          "headers": [
+            "Branch or system",
+            "Core question it answers",
+            "Typical user focus"
+          ],
+          "rows": [
+            [
+              "Financial accounting",
+              "What is profit and financial position?",
+              "Owners, investors, lenders and regulators"
+            ],
+            [
+              "Cost accounting",
+              "What does each product or service cost?",
+              "Managers controlling production and pricing"
+            ],
+            [
+              "Management accounting",
+              "How should resources be planned and controlled?",
+              "Managers making internal decisions"
+            ],
+            [
+              "Double entry system",
+              "What are both aspects of each transaction?",
+              "Complete recording with debit equals credit"
+            ],
+            [
+              "Single entry system",
+              "What incomplete records are available?",
+              "Small concerns; profit often estimated, not fully proved"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "The Accounting Equation",
+        "paragraphs": [
+          "The traditional accounting equation states that the resources owned by a firm equal claims against those resources by lenders and by the owner. A purchase of goods for cash reduces one asset and increases another; a credit purchase increases assets and liabilities together, so both sides remain equal.",
+          "Profit increases capital, loss decreases it, and drawings reduce capital. Revenue and expense accounts are temporary subdivisions of capital in the extended equation, while liabilities and capital together are often watched as the financing side of the balance sheet."
+        ],
+        "bullets": [
+          "Assets are resources from which future benefits are expected",
+          "Liabilities are present obligations to pay cash, goods or services",
+          "Capital increases with introduction of funds and profits, decreases with losses and drawings",
+          "Every transaction keeps the equation balanced, though individual items change"
+        ]
+      },
+      {
+        "heading": "Book-Keeping, Accounting and GAAP Link",
+        "paragraphs": [
+          "Book-keeping is the recording stage and the first step of accounting. Accounting builds on it by using generally accepted accounting principles, or GAAP, to select recognition and measurement rules consistently. Without common rules, two firms could report identical transactions in misleadingly different ways.",
+          "Branches such as cost accounting support managerial decisions, while tax accounting focuses on compliance with tax law. Financial accounting concentrates on general-purpose statements for outside users, which is the main scope of this class."
+        ],
+        "bullets": [
+          "Book-keeping: recording; accounting: recording plus processing and communication",
+          "GAAP are rules and practices accepted as authoritative for financial reporting",
+          "Legal requirements may prescribe record formats for companies and tax assesses",
+          "Accounting information is financial in nature; it does not record skill or market loyalty in money terms"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Accounting equation",
+        "formula": "$Assets = Liabilities + Capital$",
+        "variablesAndUnits": "$Assets$, $Liabilities$ and $Capital$ in Rs; always at a point in time",
+        "trapOrCondition": "Both sides must stay equal after every transaction"
+      },
+      {
+        "name": "Extended accounting equation",
+        "formula": "$Assets = Liabilities + Capital + Revenues - Expenses - Drawings$",
+        "variablesAndUnits": "$Revenues$ and $Expenses$ are for one accounting period",
+        "trapOrCondition": "Drawings are deducted because they are withdrawals by the owner, not a business expense"
+      },
+      {
+        "name": "Closing capital",
+        "formula": "$ClosingCapital = OpeningCapital + AdditionalCapital + Profit - Loss - Drawings$",
+        "variablesAndUnits": "Use only profit or only loss according to the result, in Rs",
+        "trapOrCondition": "Do not add both profit and loss; a net loss reduces capital"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Accounting equation after two transactions",
+        "problem": "Original problem: Kavya starts a studio with cash Rs 80,000. She then buys furniture on credit from Mehta Traders for Rs 25,000. Find assets, liabilities and capital.",
+        "solutionSteps": [
+          "Start: cash asset Rs 80,000 and capital Rs 80,000, so $80000 = 0 + 80000$",
+          "Credit purchase of furniture: furniture asset rises by Rs 25,000 and Mehta Traders liability rises by Rs 25,000",
+          "Assets become $80000 + 25000 = 105000$",
+          "Liabilities plus capital become $25000 + 80000 = 105000$"
+        ],
+        "finalAnswer": "Assets Rs 1,05,000 = Liabilities Rs 25,000 + Capital Rs 80,000."
+      },
+      {
+        "title": "Closing capital from its components",
+        "problem": "Original problem: Opening capital Rs 60,000, additional capital introduced Rs 15,000, revenue Rs 48,000, expenses Rs 31,000 and drawings Rs 9,000. Calculate closing capital.",
+        "solutionSteps": [
+          "Profit $= 48000 - 31000 = 17000$",
+          "Closing capital $= 60000 + 15000 + 17000 - 9000$",
+          "Compute step by step: $60000 + 15000 = 75000$; $75000 + 17000 = 92000$; $92000 - 9000 = 83000$"
+        ],
+        "finalAnswer": "Closing capital is Rs 83,000."
+      }
+    ],
+    "rapidRevision": [
+      "Accounting = identifying, recording, classifying, summarising, analysing, interpreting and communicating",
+      "Only monetary transactions are recorded in money terms",
+      "Internal users: owners, managers, employees; external users: investors, banks, government, suppliers",
+      "Qualities of useful accounting information: relevance, reliability, comparability, understandability",
+      "Book-keeping is recording only; accounting is wider than book-keeping",
+      "Accounting equation: $Assets = Liabilities + Capital$",
+      "Profit and additional capital increase capital; loss and drawings decrease it",
+      "Double entry records both aspects of every transaction"
+    ],
+    "mnemonics": [
+      "IRCS AIC: Identify, Record, Classify, Summarise, Analyse, Interpret, Communicate",
+      "RR CU: Relevant, Reliable, Comparable, Understandable qualities of information"
+    ],
+    "ncertHighlights": [
+      "Trap: non-monetary events such as a strike or staff skill are not recorded as transactions",
+      "Trap: drawings reduce capital but are not shown as an expense of the business",
+      "Trap: a credit purchase raises both assets and liabilities; it does not increase capital",
+      "Owners are internal users, whereas banks and tax authorities are external users"
+    ],
+    "faqs": [
+      {
+        "question": "Why is book-keeping called only the first step of accounting?",
+        "answer": "Book-keeping is confined to systematic recording of transactions. Accounting also classifies and summarises data, analyses results and communicates financial statements to users."
+      },
+      {
+        "question": "What happens to the accounting equation when goods are bought for cash?",
+        "answer": "Cash, an asset, decreases and stock, another asset, increases by the same amount. Total assets and total claims remain unchanged."
+      },
+      {
+        "question": "What is the difference between financial and management accounting?",
+        "answer": "Financial accounting prepares general-purpose statements mainly for external users. Management accounting supplies detailed internal information for planning, control and decision-making."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-2-theory-base-of-accounting",
+    "slug": "theory-base-of-accounting",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 2,
+    "title": "Theory Base of Accounting",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=2&title=Class%2011%20Accountancy%20%E2%80%94%20Theory%20Base%20of%20Accounting",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac102.pdf"
+      }
+    ],
+    "excerpt": "GAAP concepts, cash versus accrual bases, and why entity, going concern, matching and prudence shape every entry.",
+    "readTime": "8 min",
+    "keyTakeaway": "Accounting follows generally accepted principles so that measurements are comparable. Business entity, money measurement, going concern, accounting period, cost, accrual, matching, revenue recognition, consistency, prudence and materiality decide when a transaction is recognised and how it is measured.",
+    "sections": [
+      {
+        "heading": "GAAP and Accounting Standards",
+        "paragraphs": [
+          "Generally Accepted Accounting Principles are the rules, concepts and practices followed while recording and reporting transactions. They are not written by one statute alone; they develop through concepts, conventions, standards and professional practice, and they make statements comparable across entities and periods.",
+          "In India, accounting standards are issued by the Institute of Chartered Accountants of India, and companies also follow standards and formats prescribed under company law, while Ind AS applies to specified companies. A standard narrows acceptable alternatives for a topic such as depreciation or inventories."
+        ],
+        "bullets": [
+          "GAAP ensure consistency and comparability rather than arbitrary measurement",
+          "Accounting standards are issued by ICAI; notified standards govern companies",
+          "Concepts guide recognition; conventions guide judgement under uncertainty",
+          "GAAP do not change daily cash facts, they govern how facts are recognised and shown"
+        ],
+        "callout": "Exam trap: GAAP is a body of concepts, principles and practices, not simply a single Companies Act rule. Standards operationalise GAAP for specific items."
+      },
+      {
+        "heading": "Basic Concepts I: Entity, Money and Going Concern",
+        "paragraphs": [
+          "The business entity concept treats the firm as separate from its owner. The owner may invest, withdraw or lend to the business, but personal transactions are not business transactions. This is why capital and drawings are recorded, while the owner's household expenses are excluded.",
+          "Money measurement records only transactions expressible in money. The going concern concept assumes the business will continue for the foreseeable future, so assets are not valued at forced sale prices merely because an owner hopes to continue.",
+          "Under the accounting period concept, the life of a firm is divided into periods, usually one year, so profit and financial position are reported regularly rather than only at closure."
+        ],
+        "bullets": [
+          "Business entity: owner and firm are distinct for accounting",
+          "Money measurement: exclude events with no monetary value",
+          "Going concern: assume continuity unless evidence shows closure",
+          "Accounting period: divide business life into annual reporting periods"
+        ],
+        "table": {
+          "caption": "Concepts and their practical effect",
+          "headers": [
+            "Concept",
+            "Meaning in one line",
+            "Effect on accounts"
+          ],
+          "rows": [
+            [
+              "Cost concept",
+              "Assets are recorded at acquisition cost",
+              "Machinery is debited at purchase price including installation"
+            ],
+            [
+              "Accrual concept",
+              "Revenue and expense belong to the period earned or incurred",
+              "Outstanding and prepaid items are adjusted"
+            ],
+            [
+              "Matching concept",
+              "Expenses are matched with revenue of the same period",
+              "Expired prepaid insurance becomes current expense"
+            ],
+            [
+              "Revenue recognition",
+              "Revenue is recognised when earned, not merely when cash arrives",
+              "Accrued income is recognised as receivable"
+            ],
+            [
+              "Prudence",
+              "Do not anticipate profit; provide for known losses",
+              "A provision for doubtful debts is created"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Basic Concepts II: Accrual, Matching and Prudence",
+        "paragraphs": [
+          "Cost is the basis of initial measurement, so an asset is recorded at the amount paid to acquire it. The accrual concept recognises revenue when earned and expenses when incurred, regardless of cash movement, creating receivables, payables, prepaid expenses and outstanding expenses.",
+          "Matching requires costs used to earn revenue to be charged in that same period. Prudence, or conservatism, requires caution with uncertain future gains while providing for probable losses. Full disclosure requires material facts to be shown, consistency requires the same policies period after period, and materiality permits ignoring truly insignificant details."
+        ],
+        "bullets": [
+          "Accrual basis records earned and incurred amounts, not only cash",
+          "Matching links expired costs with related revenue",
+          "Prudence: provide for losses, do not record merely possible profits",
+          "Materiality and consistency improve usefulness but do not justify deliberate errors"
+        ]
+      },
+      {
+        "heading": "Cash Basis versus Accrual Basis",
+        "paragraphs": [
+          "Under the cash basis, revenue is recorded when cash is received and expenses when cash is paid. It is simple but can misstate period profit when dues are outstanding. Professionals and companies generally use the accrual basis because it gives a truer measure of obligations and performance for an accounting period.",
+          "A hybrid or modified basis may be used where some items are on cash and others on accrual, but examiners expect the pure distinction. The same transaction can appear in different periods under the two bases, which is why basis must always be stated."
+        ],
+        "bullets": [
+          "Cash basis: recognition on receipt or payment of cash",
+          "Accrual basis: recognition when earned or incurred",
+          "Accrual creates assets and liabilities for accrued and prepaid amounts",
+          "Hybrid basis combines features of cash and accrual systems"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Accrual profit",
+        "formula": "$Profit_{accrual} = Revenue_{earned} - Expenses_{incurred}$",
+        "variablesAndUnits": "$Revenue_{earned}$ and $Expenses_{incurred}$ for one period, in Rs",
+        "trapOrCondition": "Cash received or paid alone does not decide accrual profit"
+      },
+      {
+        "name": "Accrued income",
+        "formula": "$AccruedIncome = IncomeEarned - IncomeReceived$",
+        "variablesAndUnits": "Income receivable at period-end, in Rs",
+        "trapOrCondition": "If cash received exceeds income earned, the excess is income received in advance, a liability"
+      },
+      {
+        "name": "Prepaid expense",
+        "formula": "$PrepaidExpense = ExpensePaid - ExpenseIncurred$",
+        "variablesAndUnits": "Unexpired expense carried forward, in Rs",
+        "trapOrCondition": "Only the expired part of a prepayment is expense of the current period"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Prepaid insurance calculation",
+        "problem": "Original problem: A firm pays Rs 9,000 on 1 October for a 12-month insurance policy ending the following 30 September. Its accounting year ends on 31 March. Find expense and prepaid insurance.",
+        "solutionSteps": [
+          "Monthly premium $= 9000 / 12 = 750$",
+          "Expired from October to March is 6 months: $6 \\times 750 = 4500$",
+          "Prepaid for April to September is the remaining 6 months: $9000 - 4500 = 4500$"
+        ],
+        "finalAnswer": "Insurance expense Rs 4,500 and prepaid insurance asset Rs 4,500."
+      },
+      {
+        "title": "Accrued commission",
+        "problem": "Original problem: A consultant earns Rs 14,000 commission in March but receives only Rs 10,000 by 31 March. The balance is received in April. State March treatment on accrual basis.",
+        "solutionSteps": [
+          "Revenue earned in March is Rs 14,000, not merely cash received",
+          "Accrued income $= 14000 - 10000 = 4000$",
+          "March recognises Rs 14,000 revenue and Rs 4,000 receivable; April receipt only reduces receivable"
+        ],
+        "finalAnswer": "March commission income Rs 14,000, with Rs 4,000 accrued at year-end."
+      }
+    ],
+    "rapidRevision": [
+      "GAAP: concepts, principles and practices accepted for financial reporting",
+      "Business entity separates owner transactions from business transactions",
+      "Money measurement records only monetary events",
+      "Going concern justifies carrying assets at cost less depreciation, not break-up value",
+      "Accounting period divides firm life into reporting periods",
+      "Cost concept records assets at acquisition cost",
+      "Accrual and matching align revenue and expense of the same period",
+      "Prudence: anticipate no profit, provide for anticipated losses; consistency and materiality aid comparability"
+    ],
+    "mnemonics": [
+      "EMC-CAP: Entity, Money measurement, Cost, Continuity, Accrual, Period concepts in order",
+      "Be Wise, Provide Losses: prudence means provide for losses but do not book anticipated profits"
+    ],
+    "ncertHighlights": [
+      "Trap: business entity does not mean the firm is always a separate legal person; a sole proprietor remains legally linked to the owner",
+      "Trap: going concern is an assumption, not a guarantee of survival",
+      "Trap: under accrual basis prepaid expense is an asset and outstanding expense is a liability",
+      "Trap: consistency means same policies each period; it does not forbid a disclosed and justified change"
+    ],
+    "faqs": [
+      {
+        "question": "What is meant by the matching concept?",
+        "answer": "It requires expenses incurred to earn a period's revenue to be charged against that revenue, even if cash payment occurs in another period."
+      },
+      {
+        "question": "How does prudence affect a provision for doubtful debts?",
+        "answer": "Some receivables may not be realised, so prudence requires treating that probable loss in the current period even before a specific debtor defaults."
+      },
+      {
+        "question": "Why is accrual basis preferred for measuring periodic profit?",
+        "answer": "It recognises revenue when earned and expenses when incurred, so profit reflects the period's activity rather than the timing of cash receipts and payments."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-3-recording-of-business-transactions",
+    "slug": "recording-of-business-transactions",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 3,
+    "title": "Recording of Business Transactions",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=3&title=Class%2011%20Accountancy%20%E2%80%94%20Recording%20of%20Business%20Transactions",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac103.pdf"
+      }
+    ],
+    "excerpt": "Source documents, journal format, debit-credit rules, trade and cash discount, and posting to the ledger.",
+    "readTime": "9 min",
+    "keyTakeaway": "Every monetary transaction is first evidenced by a source document, analysed into debit and credit aspects, entered in the journal, and then posted to ledger accounts. Correct classification of personal, real and nominal accounts and correct treatment of discounts are the heart of this chapter.",
+    "sections": [
+      {
+        "heading": "Source Documents and Vouchers",
+        "paragraphs": [
+          "Recording starts from source documents such as invoices, cash memos, receipts, pay slips and cheque counterfoils. A voucher authorises payment and summarises supporting evidence for cash or bank transactions. These documents fix date, amount, parties and nature of transaction before any journal entry is made.",
+          "Proper documents prevent errors and fraud, support audit and allow an accountant to decide whether the item is revenue, expense, asset or liability. Terms of trade discount and cash discount on an invoice must be identified at this stage because they are treated very differently."
+        ],
+        "bullets": [
+          "Invoice and cash memo evidence sales and purchases",
+          "Receipt and pay-in slip evidence cash and bank movements",
+          "Voucher supports authorisation for payment",
+          "No source document, no reliable journal entry"
+        ],
+        "callout": "Exam trap: trade discount is deducted from the invoice price before recording purchases or sales. Cash discount is recorded only when payment is made within the discount period."
+      },
+      {
+        "heading": "Journal Format and the Golden Rules",
+        "paragraphs": [
+          "The journal is the book of original entry in chronological order. Each entry shows the accounts debited and credited, ledger folio references after posting, debit and credit amounts, and a brief narration explaining the transaction. Compound entries combine several debits or credits with the same underlying event.",
+          "Traditional rules classify accounts as personal, real and nominal. Debit the receiver, credit the giver for personal accounts; debit what comes in, credit what goes out for real accounts; debit expenses and losses, credit incomes and gains for nominal accounts. The modern approach applies asset, liability, capital, revenue and expense increases and decreases."
+        ],
+        "bullets": [
+          "Personal accounts relate to persons, firms, banks and outstanding or prepaid items",
+          "Real accounts relate to assets and properties",
+          "Nominal accounts relate to expenses, losses, incomes and gains",
+          "Narration is brief but in examinations it should state the transaction clearly"
+        ],
+        "table": {
+          "caption": "Journal format used in answers",
+          "headers": [
+            "Date",
+            "Particulars",
+            "L.F.",
+            "Dr. (Rs)",
+            "Cr. (Rs)"
+          ],
+          "rows": [
+            [
+              "Example-day",
+              "Purchases A/c Dr. To Cash A/c (Goods purchased for cash)",
+              "—",
+              "Amount debited",
+              "Amount credited"
+            ],
+            [
+              "Posting step",
+              "Ledger account is opened and folio number is written",
+              "Ledger folio",
+              "Debit side total",
+              "Credit side total"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Ledger, Posting and Trial Balance Link",
+        "paragraphs": [
+          "The ledger is the principal book where transactions from the journal and special books are posted account-wise. Posting transfers each debit and credit to its account, after which the account is balanced to find whether it has a debit or credit balance.",
+          "Subsidiary books such as purchases book, sales book, purchases return book and sales return book reduce repetitive recording for frequent credit transactions. Cash book, journal proper and ledger together form the traditional recording system expected in this class."
+        ],
+        "bullets": [
+          "Journal is chronological; ledger is classified by account",
+          "Balancing an account gives its closing balance",
+          "Credit purchases go to purchases book, not journal proper, in a full system",
+          "Ledger folio in journal and journal folio in ledger create a cross-reference"
+        ]
+      },
+      {
+        "heading": "Discounts, GST Lens and Common Entries",
+        "paragraphs": [
+          "Trade discount is a deduction from the list price offered by a seller and is never recorded in accounts; purchases are entered at net invoice price. Cash discount is an incentive for prompt payment, recorded as discount allowed by the payer's creditor or discount received by the buyer.",
+          "Modern invoices may show GST separately, with input tax credit where admissible, but the core journal logic remains debit the asset or expense, debit input tax where applicable, and credit cash, bank or supplier for the total payable. Capital expenditure creates or improves an asset; revenue expenditure is consumed in the period."
+        ],
+        "bullets": [
+          "Trade discount: deduct first; do not open a discount account for it",
+          "Cash discount received is income; cash discount allowed is expense or loss",
+          "Capital expenditure increases earning capacity or asset life",
+          "Revenue expenditure maintains normal earning capacity for the period"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Net invoice price after trade discount",
+        "formula": "$NetInvoicePrice = ListPrice - TradeDiscount$",
+        "variablesAndUnits": "All amounts in Rs on the tax invoice",
+        "trapOrCondition": "Record purchases or sales at net price; trade discount itself gets no journal entry"
+      },
+      {
+        "name": "Cash paid after cash discount",
+        "formula": "$CashPaid = AmountPayable - CashDiscountReceived$",
+        "variablesAndUnits": "$CashDiscountReceived$ applies only if paid within terms",
+        "trapOrCondition": "On expiry of the discount period the full payable amount is paid"
+      },
+      {
+        "name": "Entry balance check",
+        "formula": "$TotalDebits = TotalCredits$",
+        "variablesAndUnits": "For each journal entry and for the trial balance, in Rs",
+        "trapOrCondition": "Equality proves arithmetic balance, not that the correct accounts were chosen"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Trade discount and rent entries",
+        "problem": "Original problem: Meera starts business with cash Rs 50,000. She buys goods from a supplier whose list price is Rs 8,000 less 10 percent trade discount, on credit. She pays shop rent Rs 1,500 in cash. Journalise.",
+        "solutionSteps": [
+          "Capital introduced: Cash A/c Dr. 50,000 To Capital A/c 50,000",
+          "Trade discount $= 10\\% \\times 8000 = 800$; net purchase $= 8000 - 800 = 7200$",
+          "Credit purchase: Purchases A/c Dr. 7,200 To Supplier A/c 7,200",
+          "Rent paid: Rent A/c Dr. 1,500 To Cash A/c 1,500"
+        ],
+        "finalAnswer": "Purchases are recorded at Rs 7,200; no entry is made for the Rs 800 trade discount."
+      },
+      {
+        "title": "Cash discount on payment to a creditor",
+        "problem": "Original problem: A firm owes Rs 10,000 to a creditor and pays Rs 9,800 in full settlement. Journalise the payment.",
+        "solutionSteps": [
+          "Creditor account must be closed by debiting Rs 10,000",
+          "Cash credited is Rs 9,800 actually paid",
+          "Difference $10000 - 9800 = 200$ is discount received, a gain credited to Discount Received A/c",
+          "Entry: Creditor A/c Dr. 10,000; To Cash A/c 9,800; To Discount Received A/c 200"
+        ],
+        "finalAnswer": "Cash Rs 9,800 paid, Discount Received Rs 200 credited, creditor settled."
+      }
+    ],
+    "rapidRevision": [
+      "Source documents evidence date, amount, parties and nature of transaction",
+      "Journal: book of original entry, chronological recording",
+      "Personal rule: debit receiver, credit giver",
+      "Real rule: debit what comes in, credit what goes out",
+      "Nominal rule: debit expenses and losses, credit incomes and gains",
+      "Ledger is account-wise classification; posting transfers journal entries to ledger",
+      "Trade discount deducted before entry; cash discount recorded at payment",
+      "Capital expenditure creates or enhances an asset; revenue expenditure is period cost"
+    ],
+    "mnemonics": [
+      "PRN Golden Rules: Personal Receiver-Giver, Real In-Out, Nominal Expenses-Incomes",
+      "Trade Tucked, Cash Counted: trade discount is tucked off invoice; cash discount is counted in books at payment"
+    ],
+    "ncertHighlights": [
+      "Trap: goods withdrawn by owner for personal use are drawings, not business sales or shop expense",
+      "Trap: depreciation is charged on asset account to Profit and Loss Account; it is not cash paid",
+      "Trap: purchase of furniture is capital expenditure, not purchases of goods for resale",
+      "Trap: a compound entry still has total debits equal to total credits"
+    ],
+    "faqs": [
+      {
+        "question": "Why is trade discount not recorded in a separate account?",
+        "answer": "It is merely a reduction of list price before sale or purchase is completed. Recording goods at the net invoice price already reflects it, so a separate entry would double count."
+      },
+      {
+        "question": "What is the difference between journal and ledger?",
+        "answer": "The journal records transactions date-wise as they occur. The ledger rearranges them account-wise, balances each account and provides the basis for the trial balance."
+      },
+      {
+        "question": "Is salary paid in advance a nominal account transaction?",
+        "answer": "The prepaid part is a personal account asset representing salary paid but not yet due. Only the expired portion is salary expense of the current period."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-4-bank-reconciliation-statement",
+    "slug": "bank-reconciliation-statement",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 4,
+    "title": "Bank Reconciliation Statement",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=4&title=Class%2011%20Accountancy%20%E2%80%94%20Bank%20Reconciliation%20Statement",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac104.pdf"
+      }
+    ],
+    "excerpt": "Why cash book and pass book differ, how to adjust the cash book first, and how overdraft signs are handled.",
+    "readTime": "8 min",
+    "keyTakeaway": "A bank reconciliation statement explains differences between the bank balance in the cash book and the balance in the pass book. First correct the cash book for bank-recorded items not yet entered; then reconcile timing items such as unpresented cheques and uncleared deposits.",
+    "sections": [
+      {
+        "heading": "Why the Two Balances Differ",
+        "paragraphs": [
+          "The cash book records bank transactions when cheques are issued or deposits are made, while the pass book is the bank's record and changes when the bank actually honours or credits an item. Cheques issued but not yet presented and cheques deposited but not yet cleared are timing differences at the date of reconciliation.",
+          "Other causes are bank charges, interest, direct deposits by customers, standing instructions, dishonour of cheques and errors by either party. A reconciliation does not force agreement by a plug figure; every difference must be identified and either adjusted or listed as timing."
+        ],
+        "bullets": [
+          "Unpresented cheques: in cash book, not yet in pass book",
+          "Uncleared deposits: in cash book, not yet credited in pass book",
+          "Bank charges and interest are recorded by bank before the firm learns of them",
+          "Direct customer deposits and standing orders appear first in pass book"
+        ],
+        "callout": "Exam trap: items recorded only by the bank are first entered in an adjusted cash book. Do not put them again as timing differences in the reconciliation statement."
+      },
+      {
+        "heading": "Adjusted Cash Book Method",
+        "paragraphs": [
+          "In the adjusted cash book method, the firm updates its cash book for pass-book-only items: bank charges are credited, direct deposits and interest received are debited, dishonoured cheques are credited back, and bank payments under standing instructions are credited. The resulting adjusted balance is then reconciled with the pass book for timing items only.",
+          "This method is preferred because after adjustment both books should differ only due to uncleared and unpresented items. Starting from the adjusted cash book, add cheques issued but not presented and deduct cheques deposited but not cleared to reach a favourable pass book balance.",
+          "For overdraft balances, apply the same logic with signs: an overdraft in cash book is shown as a negative or credit balance, and the statement is prepared carefully item by item rather than by memorised plus-minus slogans."
+        ],
+        "bullets": [
+          "Step 1: adjust cash book for bank-only entries",
+          "Step 2: reconcile adjusted balance with pass book using timing items",
+          "Unpresented cheques are added to adjusted favourable cash book balance",
+          "Uncleared deposits are deducted from adjusted favourable cash book balance"
+        ],
+        "table": {
+          "caption": "Common causes and where they are handled",
+          "headers": [
+            "Cause",
+            "First adjusted in cash book?",
+            "If starting from adjusted favourable cash book"
+          ],
+          "rows": [
+            [
+              "Bank charges Rs 250 in pass book only",
+              "Yes: credit cash book",
+              "Already reflected; no further timing entry"
+            ],
+            [
+              "Cheque issued Rs 2,000 not presented",
+              "No: already in cash book",
+              "Add Rs 2,000 to reach pass book balance"
+            ],
+            [
+              "Cheque deposited Rs 3,500 not cleared",
+              "No: already in cash book",
+              "Deduct Rs 3,500 to reach pass book balance"
+            ],
+            [
+              "Customer direct deposit Rs 5,000",
+              "Yes: debit cash book",
+              "Already reflected; no further timing entry"
+            ],
+            [
+              "Cheque dishonoured by bank",
+              "Yes: credit cash book",
+              "Debtor is debited again in books"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Preparing the Statement Step by Step",
+        "paragraphs": [
+          "Begin by comparing cash book and pass book entries for the period and ticking matched items. Identify bank-only items for the adjusted cash book, then list remaining timing items. Write the starting balance with its nature, favourable or overdraft, and show additions and deductions on opposite sides in columnar format.",
+          "If the question starts from the pass book balance instead, reverse the timing signs: deduct unpresented cheques and add uncleared deposits when moving from a favourable pass book balance to the cash book. The logic is identical; only the direction changes."
+        ],
+        "bullets": [
+          "Always state whether starting balance is favourable or overdraft",
+          "Separate adjustments to cash book from reconciliation timing items",
+          "Cross-check that final balance nature matches pass book or cash book as required",
+          "Errors need correction entries, not mere b/f difference"
+        ]
+      },
+      {
+        "heading": "Overdraft and Error Cases",
+        "paragraphs": [
+          "An overdraft means payments exceed deposits, so the bank balance is a credit balance in the pass book and as per cash book. Examiners often mix favourable deposits, unpresented cheques and bank charges with an overdraft to test sign discipline rather than formula memory.",
+          "If one balance is favourable and the other overdraft, the net difference equals the sum of the absolute amounts after adjustments. Working with signed balances, where overdraft is negative, prevents most errors in such questions."
+        ],
+        "bullets": [
+          "Favourable balance: debit balance in cash book, credit balance in pass book",
+          "Overdraft: credit balance in cash book, debit balance in pass book",
+          "Use signs consistently across the whole statement",
+          "A dishonoured deposited cheque credited by bank later must be reversed in cash book"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Adjusted cash book balance",
+        "formula": "$AdjustedBalance = CashBookBalance \\pm BankOnlyItems$",
+        "variablesAndUnits": "Add direct deposits and interest received; deduct bank charges and standing-order payments",
+        "trapOrCondition": "Adjust only items recorded in pass book but not yet in cash book"
+      },
+      {
+        "name": "Pass book balance from adjusted cash book",
+        "formula": "$PassBookBalance = AdjustedBalance + UnpresentedCheques - UnclearedDeposits$",
+        "variablesAndUnits": "For a favourable adjusted balance, in Rs",
+        "trapOrCondition": "Reverse signs when starting from a favourable pass book balance"
+      },
+      {
+        "name": "Timing difference check",
+        "formula": "$CashBookBalance - PassBookBalance = UnclearedDeposits - UnpresentedCheques$",
+        "variablesAndUnits": "Both balances favourable and expressed as positive amounts",
+        "trapOrCondition": "Formula is invalid if either balance is overdraft unless signs are applied"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Adjusted cash book then reconciliation",
+        "problem": "Original problem: Cash book shows a favourable balance of Rs 12,400. A cheque issued for Rs 2,000 is not presented; a cheque deposited for Rs 3,500 is not cleared. Bank charges Rs 250 and a direct customer deposit Rs 5,000 appear only in the pass book. Find the pass book balance.",
+        "solutionSteps": [
+          "Adjusted cash book: $12400 - 250 + 5000 = 17150$ favourable",
+          "Add unpresented cheque: $17150 + 2000 = 19150$",
+          "Less uncleared deposit: $19150 - 3500 = 15650$",
+          "Bank charges and direct deposit are already adjusted, so they are not repeated in the statement"
+        ],
+        "finalAnswer": "Pass book balance is Rs 15,650 favourable (credit balance)."
+      },
+      {
+        "title": "Starting from pass book balance",
+        "problem": "Original problem: A favourable pass book balance is Rs 20,000. Cheques issued but not presented are Rs 4,500 and deposits not cleared are Rs 1,500. Find the cash book balance before any bank-only adjustments.",
+        "solutionSteps": [
+          "Moving from pass book to cash book reverses timing signs",
+          "Cash book balance $= 20000 - 4500 + 1500$",
+          "Compute: $20000 - 4500 = 15500$; $15500 + 1500 = 17000$"
+        ],
+        "finalAnswer": "Cash book balance is Rs 17,000 favourable."
+      }
+    ],
+    "rapidRevision": [
+      "BRS explains difference between cash book bank balance and pass book balance",
+      "Timing causes: issued not presented, deposited not cleared",
+      "Bank-only items are adjusted in cash book first",
+      "Adjusted method: adjust cash book, then reconcile timing items only",
+      "From favourable adjusted cash book: add unpresented, deduct uncleared",
+      "From favourable pass book: deduct unpresented, add uncleared",
+      "Overdraft is a negative favourable balance; keep signs consistent",
+      "Dishonoured cheque deposited must be credited back in cash book"
+    ],
+    "mnemonics": [
+      "A-T-A: Adjust bank-only items, then Timing items only in BRS",
+      "Issued Unpresented Add, Deposited Uncleared Deduct from cash book to pass book"
+    ],
+    "ncertHighlights": [
+      "Trap: bank charges appear in the reconciliation only if the adjusted cash book method is not used; in adjusted method they are already corrected",
+      "Trap: interest allowed by bank is added in adjusted cash book, interest charged by bank is deducted",
+      "Trap: an overdraft shown in brackets or as credit balance is not a favourable balance",
+      "Trap: posting errors in cash book need correction, not automatic BRS difference"
+    ],
+    "faqs": [
+      {
+        "question": "What is the adjusted cash book method?",
+        "answer": "The cash book is first updated for entries appearing only in the pass book. The adjusted balance is then reconciled with the pass book using only timing differences."
+      },
+      {
+        "question": "Why are unpresented cheques added when starting from the cash book?",
+        "answer": "The firm has already deducted them, but the bank has not yet paid them, so the pass book balance is higher by that amount for a favourable balance."
+      },
+      {
+        "question": "When would the two balances be equal without a statement?",
+        "answer": "When all cheques issued have been presented, all deposits have been cleared, and all bank-only entries have been recorded in the cash book."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-5-trial-balance-and-rectification-of-errors",
+    "slug": "trial-balance-and-rectification-of-errors",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 5,
+    "title": "Trial Balance and Rectification of Errors",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=5&title=Class%2011%20Accountancy%20%E2%80%94%20Trial%20Balance%20and%20Rectification%20of%20Errors",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac105.pdf"
+      }
+    ],
+    "excerpt": "Trial balance objectives and limits, types of errors, suspense account and one-sided versus two-sided rectification.",
+    "readTime": "9 min",
+    "keyTakeaway": "A trial balance checks arithmetical accuracy by comparing debit and credit balances. It cannot detect several types of errors, so errors are classified and rectified through journal entries, using a suspense account when only one side of an error has affected the trial balance.",
+    "sections": [
+      {
+        "heading": "Trial Balance: Objectives and Limitations",
+        "paragraphs": [
+          "A trial balance is a statement, not an account, listing ledger balances at a date. If total debits equal total credits, the arithmetical recording and posting are probably correct. It helps locate one-sided posting errors and summarises balances for financial statements.",
+          "Agreement of a trial balance does not prove absence of errors. Complete omission, error of principle, compensating errors and recording the wrong amount on both sides with equal debit and credit can all leave totals equal. A trial balance also does not prove that balances are correctly classified."
+        ],
+        "bullets": [
+          "Objective: arithmetical check and summary of ledger balances",
+          "Method: list debit balances and credit balances from ledger",
+          "Agreement means debits equal credits, not that accounts are correct",
+          "Capital, liabilities and incomes normally show credit balances"
+        ],
+        "callout": "Exam trap: a balanced trial balance is not proof of accuracy. Errors of principle and complete omission do not disturb trial balance totals."
+      },
+      {
+        "heading": "Types of Errors",
+        "paragraphs": [
+          "Errors of omission may be partial, affecting one side, or complete, affecting both sides. Errors of commission include wrong amount, wrong account of the same class, wrong side posting or wrong balancing. An error of principle violates accounting theory, such as debiting machinery repairs to machinery or treating capital expenditure as revenue expenditure.",
+          "Compensating errors are two or more independent errors that cancel in totals. Errors of complete reversal put equal amounts on opposite sides, and errors in original entry record the wrong amount equally in journal and ledger."
+        ],
+        "bullets": [
+          "Omission: transaction not recorded wholly or partly",
+          "Commission: wrong account, wrong amount or wrong side",
+          "Principle: capital and revenue items confused",
+          "Compensating: totals cancel, so trial balance agrees despite errors"
+        ],
+        "table": {
+          "caption": "Error type, trial balance effect and rectification style",
+          "headers": [
+            "Error type",
+            "Trial balance affected?",
+            "Typical correction"
+          ],
+          "rows": [
+            [
+              "Complete omission of a sale",
+              "No",
+              "Two-sided entry: debtor and sales"
+            ],
+            [
+              "Amount posted on wrong side",
+              "Yes, difference is double on suspense",
+              "One-sided entry through suspense"
+            ],
+            [
+              "Repairs debited to machinery",
+              "No",
+              "Two-sided entry: repairs and machinery"
+            ],
+            [
+              "Cast of sales book undercast",
+              "Yes",
+              "Suspense and sales account correction"
+            ],
+            [
+              "Compensating errors",
+              "No",
+              "Correct each error by its own entry"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Suspense Account and Difference",
+        "paragraphs": [
+          "When a trial balance disagrees, the difference is temporarily placed in a suspense account to proceed with final accounts. If debit total exceeds credit total, suspense is credited with the difference, and vice versa. As each one-sided error is found and rectified, the suspense account is used on the opposite side.",
+          "When all one-sided errors causing the difference are corrected, the suspense account closes. If it does not close, some one-sided error remains undiscovered. Two-sided errors are rectified directly between the concerned accounts and do not pass through suspense."
+        ],
+        "bullets": [
+          "Suspense difference is a temporary parking of disagreement",
+          "Debit excess: suspense credited; credit excess: suspense debited",
+          "Only one-sided rectifications use suspense account",
+          "Suspense must be closed before finalising accounts"
+        ]
+      },
+      {
+        "heading": "Rectification Before and After Trial Balance",
+        "paragraphs": [
+          "Before a trial balance is prepared, errors are located in journal or ledger and corrected by reversing or completing entries as needed. After the trial balance, rectification entries are passed in journal proper and posted to ledger, with suspense used wherever only one affected account is wrong.",
+          "Always ask: which account is wrong, which account is missing, and has the trial balance been disturbed? The answer decides whether the entry is one-sided through suspense or two-sided between real accounts."
+        ],
+        "bullets": [
+          "Identify wrong side, wrong account and wrong amount separately",
+          "Draft the correct entry first, then compare with the wrong entry",
+          "Difference between correct and wrong entry is the rectification",
+          "Write narration stating the error being corrected"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Trial balance agreement check",
+        "formula": "$TotalDebits = TotalCredits$",
+        "variablesAndUnits": "Totals of ledger balances at a date, in Rs",
+        "trapOrCondition": "Agreement does not detect complete omission, principle or compensating errors"
+      },
+      {
+        "name": "Trial balance difference",
+        "formula": "$Difference = |TotalDebits - TotalCredits|$",
+        "variablesAndUnits": "Absolute difference placed in suspense account, in Rs",
+        "trapOrCondition": "Side of suspense depends on which total is larger"
+      },
+      {
+        "name": "Wrong-side posting effect",
+        "formula": "$SuspenseDifference = 2 \\times WronglyPostedAmount$",
+        "variablesAndUnits": "When an amount is posted to the wrong side of an account",
+        "trapOrCondition": "Applies to wrong-side error, not to a simple omission of posting"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Under-recorded cash sales",
+        "problem": "Original problem: Cash sales of Rs 2,750 were credited to Sales Account as Rs 2,570. Rectify the error after the trial balance, giving the cash account correction.",
+        "solutionSteps": [
+          "Correct credit to Sales should be Rs 2,750, so Sales is under-credited by $2750 - 2570 = 180$",
+          "Cash was debited correctly for Rs 2,750 in this stated case, so only Sales needs correction",
+          "If trial balance difference was carried to suspense, entry is: Suspense A/c Dr. 180 To Sales A/c 180"
+        ],
+        "finalAnswer": "Sales Account is credited Rs 180 more through suspense to remove the understatement."
+      },
+      {
+        "title": "Error of principle: wages debited to machinery",
+        "problem": "Original problem: Wages paid for installation and repairs totalling Rs 1,200 were debited to Machinery Account instead of Wages Account. The trial balance agreed. Rectify.",
+        "solutionSteps": [
+          "Machinery was wrongly debited Rs 1,200 and Wages was not debited",
+          "This is an error of principle because an expense was capitalised",
+          "Rectification: Wages A/c Dr. 1,200 To Machinery A/c 1,200"
+        ],
+        "finalAnswer": "Machinery is reduced and Wages expense is recognised; no suspense entry is needed."
+      }
+    ],
+    "rapidRevision": [
+      "Trial balance checks debit totals against credit totals",
+      "Agreement does not prove correctness of accounts",
+      "Complete omission and error of principle do not affect trial balance",
+      "Compensating errors cancel each other in totals",
+      "Wrong-side posting creates double-amount difference",
+      "Suspense account parks one-sided trial balance difference temporarily",
+      "Two-sided errors are rectified directly without suspense",
+      "Rectification = correct entry minus wrong entry effect"
+    ],
+    "mnemonics": [
+      "COPE C: Complete omission, Original entry, Principle, Compensating errors hide from trial balance",
+      "One Side Suspense, Two Sides Direct: use suspense only for one-sided errors"
+    ],
+    "ncertHighlights": [
+      "Trap: furniture purchased debited to purchases is error of principle, trial balance still agrees",
+      "Trap: casting error in subsidiary book affects only one account and needs suspense",
+      "Trap: wrong amount recorded equally in journal is error of original entry",
+      "Trap: suspense account is not a real asset or liability; it is a temporary clearing account"
+    ],
+    "faqs": [
+      {
+        "question": "Why does a trial balance sometimes agree despite errors?",
+        "answer": "Some errors affect both debit and credit equally, omit both sides, or cancel through compensating errors, so debit and credit totals remain equal."
+      },
+      {
+        "question": "When is suspense account used?",
+        "answer": "When trial balance totals differ and a one-sided error must be corrected after the difference has been placed in suspense to allow final accounts to proceed."
+      },
+      {
+        "question": "What is an error of principle?",
+        "answer": "An error violating accounting principles, typically confusing capital and revenue expenditure or debiting an expense to an asset account."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-6-depreciation-provisions-and-reserves",
+    "slug": "depreciation-provisions-and-reserves",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 6,
+    "title": "Depreciation, Provisions and Reserves",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=6&title=Class%2011%20Accountancy%20%E2%80%94%20Depreciation%2C%20Provisions%20and%20Reserves",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac106.pdf"
+      }
+    ],
+    "excerpt": "SLM and WDV depreciation, why provisions are charges against profit and reserves are appropriations of profit.",
+    "readTime": "9 min",
+    "keyTakeaway": "Depreciation allocates the depreciable amount of an asset over its useful life. A provision is a charge against profit for a known liability or loss whose amount is estimated; a reserve is an appropriation of profit retained for a purpose or general strength.",
+    "sections": [
+      {
+        "heading": "Meaning and Causes of Depreciation",
+        "paragraphs": [
+          "Depreciation is the systematic allocation of the depreciable amount of an asset over its useful life. It arises from wear and tear, passage of time, obsolescence, depletion of natural resources and accidents. Land normally is not depreciated because its life is indefinite, though depletable land used for quarrying may be.",
+          "Depreciation is not a valuation technique and it is not a cash payment. The cost concept, going concern and matching principle support charging depreciation each period so that revenue is matched with the expired cost of assets used to earn it."
+        ],
+        "bullets": [
+          "Depreciable amount $= Cost - ResidualValue$",
+          "Useful life is estimated in years, units or time",
+          "Depreciation continues on assets in use even if not replaced yet",
+          "Charged to Profit and Loss Account or production cost as appropriate"
+        ],
+        "callout": "Exam trap: depreciation is an allocation of cost, not recognition that the asset's market value fell by exactly that amount. It is also not a fund of cash set aside automatically."
+      },
+      {
+        "heading": "Straight Line and Written Down Value Methods",
+        "paragraphs": [
+          "Under the straight line method, a fixed amount is charged every year on original cost. Under the written down value method, a fixed percentage is charged on the reducing book value, so depreciation declines each year. SLM suits assets with stable benefit and a clear residual value; WDV suits assets whose efficiency falls faster in early years.",
+          "If accumulated depreciation is shown separately, the asset account stays at cost and provision for depreciation accumulates on the credit side. If depreciation is credited directly to the asset account, the ledger balance itself becomes written down value."
+        ],
+        "bullets": [
+          "SLM: annual charge stays constant",
+          "WDV: rate constant, amount falls as book value falls",
+          "Additions and part-period use need pro-rata calculation",
+          "Sale proceeds above or below book value create gain or loss on disposal"
+        ],
+        "table": {
+          "caption": "SLM versus WDV compared",
+          "headers": [
+            "Feature",
+            "Straight Line Method",
+            "Written Down Value Method"
+          ],
+          "rows": [
+            [
+              "Base for calculation",
+              "Original cost less residual value",
+              "Opening book value each year"
+            ],
+            [
+              "Annual amount",
+              "Constant",
+              "Decreasing over time"
+            ],
+            [
+              "Rate on original cost",
+              "Effectively fixed amount, rate may be computed",
+              "Percentage rate is fixed"
+            ],
+            [
+              "Asset reaches zero?",
+              "Can reach residual value exactly",
+              "Does not normally reach zero mathematically"
+            ],
+            [
+              "Best fit",
+              "Leases, patents with level benefit",
+              "Machinery losing efficiency faster early"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Provisions: Charge Against Profit",
+        "paragraphs": [
+          "A provision is recognised for a present obligation or probable loss arising from past events, where outflow is likely and amount can be estimated. Examples are provision for doubtful debts, provision for discount on debtors, provision for depreciation in older terminology and provision for warranties. It must be charged against profit before net profit is determined.",
+          "A provision for doubtful debts is based on expected default among receivables. Provision for discount on debtors is calculated after providing for doubtful debts on the remaining good debtors, because discount cannot be allowed on debts already expected to be bad."
+        ],
+        "bullets": [
+          "Provision meets a known liability or loss of uncertain amount or timing",
+          "It is a charge against profits",
+          "Excess provision may be written back when no longer needed",
+          "Specific secret reserves are not recognised as provisions in modern reporting"
+        ]
+      },
+      {
+        "heading": "Reserves: Appropriation of Profit",
+        "paragraphs": [
+          "A reserve is created out of profits after net profit is ascertained. A general reserve strengthens overall financial position; a specific reserve is for a stated purpose such as redemption of debentures or replacement. Capital reserves arise from capital profits and are not normally available for dividend.",
+          "The distinction matters: provisions reduce profit, reserves distribute retained profit. A sinking fund reserve combines depreciation-like accumulation with investment for replacement or repayment, so cash management must be considered separately from the book entry."
+        ],
+        "bullets": [
+          "Reserve is an appropriation of profit, not a charge",
+          "General reserve has no specific purpose; specific reserve has a stated purpose",
+          "Capital reserve comes from capital profits",
+          "Creating a reserve does not by itself create cash"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Straight Line Method depreciation",
+        "formula": "$AnnualDepreciation = (Cost - ResidualValue) / UsefulLifeYears$",
+        "variablesAndUnits": "$Cost$ and $ResidualValue$ in Rs; life in years",
+        "trapOrCondition": "For a part year, multiply by months used divided by 12"
+      },
+      {
+        "name": "Written Down Value depreciation",
+        "formula": "$Depreciation = BookValue_{opening} \\times Rate$",
+        "variablesAndUnits": "$Rate$ as a decimal; $BookValue$ in Rs",
+        "trapOrCondition": "Rate stays fixed but rupee charge falls every year"
+      },
+      {
+        "name": "Provision for doubtful debts",
+        "formula": "$ProvisionForDoubtfulDebts = TradeReceivables \\times ProvisionRate$",
+        "variablesAndUnits": "Calculated on debtors after bad debts written off",
+        "trapOrCondition": "Provision for discount on debtors is calculated on debtors net of doubtful-debt provision"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "SLM annual depreciation",
+        "problem": "Original problem: A machine costs Rs 1,20,000. Its residual value after 6 years is expected to be Rs 12,000. Calculate annual depreciation under SLM.",
+        "solutionSteps": [
+          "Depreciable amount $= 120000 - 12000 = 108000$",
+          "Annual depreciation $= 108000 / 6 = 18000$",
+          "Charge each full year: Depreciation A/c Dr. 18,000 To Machine A/c or Provision for Depreciation A/c 18,000"
+        ],
+        "finalAnswer": "Annual SLM depreciation is Rs 18,000."
+      },
+      {
+        "title": "WDV over two years and doubtful-debt provision",
+        "problem": "Original problem: Equipment with book value Rs 80,000 is depreciated at 20 percent WDV. Separately, trade receivables after writing off bad debts are Rs 50,000 and provision required is 5 percent. Calculate depreciation for two years and the provision.",
+        "solutionSteps": [
+          "Year 1 depreciation $= 20\\% \\times 80000 = 16000$; closing book value $= 64000$",
+          "Year 2 depreciation $= 20\\% \\times 64000 = 12800$; closing book value $= 51200$",
+          "Provision for doubtful debts $= 5\\% \\times 50000 = 2500$"
+        ],
+        "finalAnswer": "WDV depreciation Rs 16,000 then Rs 12,800; provision for doubtful debts Rs 2,500."
+      }
+    ],
+    "rapidRevision": [
+      "Depreciation allocates depreciable amount over useful life",
+      "$DepreciableAmount = Cost - ResidualValue$",
+      "SLM charge is constant; WDV charge declines annually",
+      "Depreciation is charged to Profit and Loss or production cost",
+      "Provision is a charge against profit for probable loss or liability",
+      "Reserve is an appropriation of profit after net profit is known",
+      "Provision for discount on debtors follows doubtful-debt provision",
+      "Creating provision or reserve does not itself create cash"
+    ],
+    "mnemonics": [
+      "Charge before Profit, Reserve after Profit: provisions reduce profit, reserves appropriate it",
+      "SLM Straight Line Same, WDV Value Falls: SLM amount same yearly, WDV amount falls yearly"
+    ],
+    "ncertHighlights": [
+      "Trap: land is not depreciated unless its usefulness is depleting, such as a quarry",
+      "Trap: depreciation credited to provision account leaves asset at cost in ledger presentation",
+      "Trap: a reserve is not a liability to an outsider; a provision may be",
+      "Trap: discount on debtors provision is not calculated on debts already provided as doubtful"
+    ],
+    "faqs": [
+      {
+        "question": "What is the main difference between SLM and WDV?",
+        "answer": "SLM charges a fixed amount on original cost minus residual value each year. WDV charges a fixed percentage on the opening book value, so the amount declines every year."
+      },
+      {
+        "question": "Is depreciation a cash expense?",
+        "answer": "No. It records expired asset cost through allocation. Cash outflow occurred when the asset was purchased, though replacement will again require cash."
+      },
+      {
+        "question": "How does a provision differ from a reserve?",
+        "answer": "A provision is a charge against profit for a present obligation or probable loss. A reserve is an appropriation of retained profit for general or specific purposes."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-7-bills-of-exchange-and-promissory-notes",
+    "slug": "bills-of-exchange-and-promissory-notes",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 7,
+    "title": "Bills of Exchange and Promissory Notes",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (keac1)",
+        "readerHref": "/reader?book=keac1&ch=7&title=Class%2011%20Accountancy%20%E2%80%94%20Bills%20of%20Exchange%20and%20Promissory%20Notes",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac107.pdf"
+      }
+    ],
+    "excerpt": "Parties and essentials of bills and notes, acceptance, grace days, discounting, endorsement and dishonour.",
+    "readTime": "9 min",
+    "keyTakeaway": "A bill of exchange is an unconditional written order by a drawer to a drawee to pay a sum to a payee; acceptance makes the drawee liable. A promissory note is an unconditional written promise by its maker to pay the payee, requiring no acceptance.",
+    "sections": [
+      {
+        "heading": "Meaning, Parties and Essentials",
+        "paragraphs": [
+          "In a bill of exchange there are normally three parties: the drawer who draws it, the drawee who is ordered to pay and becomes acceptor on acceptance, and the payee who receives payment. It may be payable to order or bearer subject to law, and it must contain an unconditional order, a definite sum, parties, date and signature of the drawer.",
+          "A promissory note has two main parties: the maker who promises to pay and the payee to whom payment is promised. It is an unconditional written promise to pay a certain sum to a certain person or order. Because maker and acceptor roles merge, acceptance is unnecessary for a note."
+        ],
+        "bullets": [
+          "Bill: drawer orders drawee; acceptance converts drawee into acceptor",
+          "Note: maker promises payee; no acceptance stage",
+          "Both must be unconditional and for a definite sum in money",
+          "Date, place where required, signature and stamp requirements must be observed"
+        ],
+        "callout": "Exam trap: a bill of exchange is an order to pay, a promissory note is a promise to pay. Books treat acceptor under a bill and maker under a note as the party liable."
+      },
+      {
+        "heading": "Acceptance, Maturity and Days of Grace",
+        "paragraphs": [
+          "When a bill is presented to the drawee and he signs acceptance, he becomes liable to pay at maturity. Maturity is the date when payment is due. For bills payable after a stated period, three days of grace are added unless the bill is payable on demand or at sight.",
+          "In calculating maturity, exclude the date of the bill or acceptance as the instrument requires, count the term, then add grace days. If maturity falls on a public holiday, rules on preceding business day apply, and for an emergency holiday the next business day logic is used in negotiable-instrument law questions."
+        ],
+        "bullets": [
+          "After date terms run from bill date; after sight terms run from presentation or acceptance",
+          "Add three grace days for usance bills",
+          "Demand or at-sight bills have no grace period for maturity in accounting exercises",
+          "Acceptance may be general or qualified; accounting assumes general acceptance unless stated"
+        ],
+        "table": {
+          "caption": "Bill of exchange versus promissory note",
+          "headers": [
+            "Feature",
+            "Bill of Exchange",
+            "Promissory Note"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Unconditional order to pay",
+              "Unconditional promise to pay"
+            ],
+            [
+              "Parties",
+              "Drawer, drawee and payee",
+              "Maker and payee"
+            ],
+            [
+              "Acceptance",
+              "Required to bind drawee",
+              "Not required"
+            ],
+            [
+              "Copy",
+              "May be drawn in set of copies",
+              "Single original instrument"
+            ],
+            [
+              "Creditor in drawer's books",
+              "Bills Receivable Account",
+              "Promissory note receivable may be treated similarly as note receivable"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Discounting, Endorsement and Retention",
+        "paragraphs": [
+          "A holder may discount a bill with a bank before maturity; the bank deducts interest for the unexpired period and credits the balance. Alternatively, the holder may endorse the bill to a creditor in settlement of a debt, or retain it till maturity and collect from the acceptor.",
+          "Discounting charges discount expense in the holder's books. Endorsement transfers the instrument to the endorsee, usually in full settlement consideration at face value unless cash discount or premium is stated. The drawer remains contingently liable if the acceptor dishonours a bill he endorsed or discounted."
+        ],
+        "bullets": [
+          "Discounting: bank credits face value less discount",
+          "Endorsement: creditor account debited at face value credited by bill",
+          "Retention: no entry until maturity or dishonour",
+          "Renewal needs cancellation of old bill and issue of a new bill"
+        ]
+      },
+      {
+        "heading": "Dishonour, Noting Charges and Renewal",
+        "paragraphs": [
+          "If the acceptor fails to pay at maturity, the bill is dishonoured. The holder may get noting done by a notary to prove dishonour; noting charges are borne initially by holder and recoverable from the party liable. The acceptor account is debited with face value plus noting charges in the holder's books.",
+          "Bills may be renewed by agreement before or after maturity, with interest often charged for extension. Partial payment and retirement under rebate follow the same principle: cancel the old obligation by the agreed amount and record any interest or discount explicitly."
+        ],
+        "bullets": [
+          "Dishonour for non-payment: acceptor debited face value plus expenses",
+          "Dishonour by non-acceptance: bill returned without acceptance liability",
+          "Noting charges are recoverable from acceptor or subsequent liable party",
+          "Renewal is not automatic; it needs a fresh bill and entries cancelling the old one"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Maturity date",
+        "formula": "$MaturityDate = BillDate + TermPeriod + 3GraceDays$",
+        "variablesAndUnits": "For usance bills; exclude the bill date when counting term days",
+        "trapOrCondition": "Do not add grace days to demand or at-sight instruments"
+      },
+      {
+        "name": "Bank discount on a bill",
+        "formula": "$Discount = FaceValue \\times Rate \\times DiscountPeriod / 12$",
+        "variablesAndUnits": "$Rate$ per annum; $DiscountPeriod$ in months",
+        "trapOrCondition": "Discount is for the unexpired period from discounting date to maturity"
+      },
+      {
+        "name": "Amount credited by bank",
+        "formula": "$BankCredit = FaceValue - Discount$",
+        "variablesAndUnits": "Face value and discount in Rs",
+        "trapOrCondition": "If bill later dishonoured, bank debits the full face value plus charges as per agreement"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Maturity date with grace days",
+        "problem": "Original problem: A bill dated 10 January is payable 2 months after date. Find its maturity date in a non-leap year.",
+        "solutionSteps": [
+          "Two months after 10 January expires on 10 March",
+          "Add three days of grace: 11, 12 and 13 March",
+          "Maturity date is therefore 13 March, subject to holiday rules"
+        ],
+        "finalAnswer": "Maturity date: 13 March."
+      },
+      {
+        "title": "Discounting a bill with bank",
+        "problem": "Original problem: A bill of face value Rs 24,000 is discounted with a bank at 8 percent per annum for the remaining 2 months. Find discount and bank credit.",
+        "solutionSteps": [
+          "Discount $= 24000 \\times 8\\% \\times 2/12 = 320$",
+          "Bank credit $= 24000 - 320 = 23680$",
+          "Entry in holder books: Bank A/c Dr. 23,680; Discount A/c Dr. 320; To Bills Receivable A/c 24,000"
+        ],
+        "finalAnswer": "Discount Rs 320; bank credits Rs 23,680."
+      }
+    ],
+    "rapidRevision": [
+      "Bill: drawer orders drawee to pay payee; acceptance binds drawee",
+      "Promissory note: maker promises to pay payee; no acceptance needed",
+      "Both instruments must be unconditional, written and for a definite sum",
+      "Add 3 grace days for usance bills to find maturity",
+      "Discounting deducts interest for unexpired period",
+      "Endorsement transfers bill to creditor in settlement",
+      "On dishonour, acceptor debited with face value plus noting charges",
+      "Renewal cancels old bill and creates a new bill, often with interest"
+    ],
+    "mnemonics": [
+      "Order versus Promise: Bill orders, Note promises",
+      "Grace Three: add 3 days grace to usance maturity, never to demand bills"
+    ],
+    "ncertHighlights": [
+      "Trap: drawer and payee may be the same person in a bill, but drawee as acceptor is distinct before acceptance",
+      "Trap: a cheque is a bill drawn on a banker payable on demand, so grace days do not apply",
+      "Trap: endorsement does not extinguish contingent liability of prior parties when dishonoured",
+      "Trap: noting charges are debited to acceptor account on dishonour, not treated as bill face value"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a bill of exchange and a promissory note?",
+        "answer": "A bill is an unconditional order by the drawer to the drawee to pay the payee and needs acceptance. A promissory note is the maker's unconditional promise to pay the payee and needs no acceptance."
+      },
+      {
+        "question": "What are days of grace?",
+        "answer": "Three additional days allowed after the stated period of a usance bill before payment becomes due at maturity."
+      },
+      {
+        "question": "What happens when a discounted bill is dishonoured?",
+        "answer": "The bank recovers the face value and charges from its customer, so the customer debits the acceptor and credits bank, recognising dishonour and any charges."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-accountancy",
+    "id": "c11-accountancy-8-financial-statements-of-sole-proprietorship",
+    "slug": "financial-statements-of-sole-proprietorship",
+    "classGrade": 11,
+    "subjectSlug": "accountancy",
+    "subject": "Accountancy",
+    "chapterNumber": 8,
+    "title": "Financial Statements of Sole Proprietorship",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "keac2",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (keac2)",
+        "readerHref": "/reader?book=keac2&ch=1&title=Class%2011%20Accountancy%20%E2%80%94%20Financial%20Statements%20of%20Sole%20Proprietorship",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/keac201.pdf"
+      }
+    ],
+    "excerpt": "Trading account, profit and loss account and balance sheet for a sole trader, with the usual year-end adjustments.",
+    "readTime": "9 min",
+    "keyTakeaway": "For a sole proprietor, final accounts consist of the trading account to find gross profit, the profit and loss account to find net profit, and the balance sheet to show assets, liabilities and capital. Adjustments for closing stock, outstanding and prepaid items, depreciation and provisions must be reflected consistently.",
+    "sections": [
+      {
+        "heading": "Trading Account and Gross Profit",
+        "paragraphs": [
+          "The trading account relates to buying and selling goods. Its debit side shows opening stock, net purchases and direct expenses such as carriage inward, wages and freight. Its credit side shows net sales and closing stock, and the balance is gross profit or gross loss transferred to the profit and loss account.",
+          "Net purchases are purchases less returns outward and less trade discount already excluded from invoice recording. Net sales are sales less returns inward. Carriage outward is not a direct expense; it belongs in the profit and loss account as a selling expense."
+        ],
+        "bullets": [
+          "Direct expenses go to trading account",
+          "Closing stock is credited in trading account and shown as asset in balance sheet",
+          "Gross profit $= NetSales - CostOfGoodsSold$",
+          "Purchases of furniture or machinery are not trading purchases"
+        ],
+        "callout": "Exam trap: closing stock appears in both trading account credit side and balance sheet asset side. It is not double-counted in profit; the two effects are the mechanism of adjustment."
+      },
+      {
+        "heading": "Profit and Loss Account and Net Profit",
+        "paragraphs": [
+          "The profit and loss account starts with gross profit brought down and indirect incomes credited, then deducts indirect expenses and losses such as salaries, rent, insurance, advertisement, depreciation and bad debts. The balance is net profit added to capital, or net loss deducted from capital.",
+          "Office and selling expenses, interest on loans and discount allowed are charged here. Discount received, commission received, interest received and rent received are credited here when they are not trading income."
+        ],
+        "bullets": [
+          "Indirect expenses are charged to profit and loss account",
+          "Indirect incomes are credited to profit and loss account",
+          "Net profit increases capital in balance sheet",
+          "Drawings reduce capital after net profit is added"
+        ],
+        "table": {
+          "caption": "Where common items are shown in final accounts",
+          "headers": [
+            "Item",
+            "Trading Account",
+            "Profit and Loss Account",
+            "Balance Sheet"
+          ],
+          "rows": [
+            [
+              "Closing stock",
+              "Credit side",
+              "—",
+              "Asset side"
+            ],
+            [
+              "Outstanding wages",
+              "Debit side added to wages",
+              "—",
+              "Liability side"
+            ],
+            [
+              "Prepaid rent",
+              "—",
+              "Debit side net of prepaid",
+              "Asset side"
+            ],
+            [
+              "Depreciation on machinery",
+              "Production cost treatment as applicable",
+              "Debit side if not in trading cost",
+              "Deducted from machinery"
+            ],
+            [
+              "Provision for doubtful debts",
+              "—",
+              "Debit side charge",
+              "Deducted from debtors"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Balance Sheet and Capital",
+        "paragraphs": [
+          "The balance sheet lists assets and liabilities at the year-end date. Capital in the balance sheet is adjusted for opening capital plus net profit and additional capital introduced, less net loss and drawings. Goods withdrawn by the owner are valued at cost and treated like drawings, not sales.",
+          "Current assets include cash, bank, debtors net of provision, closing stock and prepaid expenses. Current liabilities include creditors, outstanding expenses and income received in advance. Fixed assets are shown at cost less depreciation."
+        ],
+        "bullets": [
+          "Balance sheet is a statement of position, not an account",
+          "Closing capital ties profit and loss account to balance sheet",
+          "Goods taken by owner: drawings at cost, purchases reduced where required",
+          "Provision for doubtful debts is deducted from debtors, not shown as liability"
+        ]
+      },
+      {
+        "heading": "Year-End Adjustments Checklist",
+        "paragraphs": [
+          "Before preparing final accounts, check outstanding and prepaid expenses, accrued and advance incomes, closing stock, depreciation, bad debts and provisions, interest accrued or outstanding, and goods withdrawn or distributed as free samples. Each adjustment usually affects profit and the balance sheet simultaneously.",
+          "If closing stock given in trial balance does not appear, it is adjusted for the first time. If it already appears in the trial balance, it is shown only in the balance sheet because the trading effect has already been recorded."
+        ],
+        "bullets": [
+          "Outstanding expense: add to expense, show liability",
+          "Prepaid expense: deduct from expense, show asset",
+          "Accrued income: add to income, show asset",
+          "Depreciation: charge profit and deduct from asset"
+        ]
+      }
+    ],
+    "formulas": [
+      {
+        "name": "Cost of goods sold",
+        "formula": "$CostOfGoodsSold = OpeningStock + NetPurchases + DirectExpenses - ClosingStock$",
+        "variablesAndUnits": "All stock and purchase amounts at cost, in Rs",
+        "trapOrCondition": "Direct expenses exclude carriage outward and selling expenses"
+      },
+      {
+        "name": "Gross profit",
+        "formula": "$GrossProfit = NetSales - CostOfGoodsSold$",
+        "variablesAndUnits": "$NetSales = GrossSales - SalesReturns$; if negative, it is gross loss",
+        "trapOrCondition": "Closing stock is credited in trading account, not added to sales"
+      },
+      {
+        "name": "Net profit",
+        "formula": "$NetProfit = GrossProfit + IndirectIncomes - IndirectExpenses$",
+        "variablesAndUnits": "For one accounting period, in Rs",
+        "trapOrCondition": "Drawings are not an expense in profit and loss account"
+      }
+    ],
+    "solvedExamples": [
+      {
+        "title": "Trading account gross profit",
+        "problem": "Original problem: Opening stock Rs 12,000, purchases Rs 85,000 less returns outward Rs 5,000, direct wages Rs 7,000, freight inward Rs 3,000, sales Rs 1,50,000 less returns inward Rs 6,000, closing stock Rs 18,000. Find gross profit.",
+        "solutionSteps": [
+          "Net purchases $= 85000 - 5000 = 80000$",
+          "Net sales $= 150000 - 6000 = 144000$",
+          "Cost of goods sold $= 12000 + 80000 + 7000 + 3000 - 18000 = 84000$",
+          "Gross profit $= 144000 - 84000 = 60000$"
+        ],
+        "finalAnswer": "Gross profit is Rs 60,000."
+      },
+      {
+        "title": "Profit and loss account net profit",
+        "problem": "Original problem: Gross profit Rs 60,000, commission received Rs 4,000, salaries Rs 18,000 of which Rs 2,000 is outstanding, rent Rs 6,000, depreciation Rs 5,000. Find net profit taking the outstanding salary into account.",
+        "solutionSteps": [
+          "Salaries charged $= 18000 + 2000 = 20000$, with Rs 2,000 shown as liability",
+          "Total indirect incomes $= 4000$",
+          "Total indirect expenses $= 20000 + 6000 + 5000 = 31000$",
+          "Net profit $= 60000 + 4000 - 31000 = 33000$"
+        ],
+        "finalAnswer": "Net profit is Rs 33,000; outstanding salaries Rs 2,000 also appear as a balance sheet liability."
+      }
+    ],
+    "rapidRevision": [
+      "Trading account finds gross profit from direct items",
+      "$CostOfGoodsSold = OpeningStock + NetPurchases + DirectExpenses - ClosingStock$",
+      "Profit and loss account deducts indirect expenses from gross profit plus indirect incomes",
+      "Balance sheet shows closing capital, assets and liabilities at year-end",
+      "Closing capital $= OpeningCapital + NetProfit + AdditionalCapital - Drawings$",
+      "Closing stock: trading credit and balance sheet asset when not in trial balance",
+      "Outstanding expenses are liabilities; prepaid expenses are assets",
+      "Goods withdrawn by owner are drawings at cost, not sales"
+    ],
+    "mnemonics": [
+      "DTP-BS flow: Trading finds GP, Profit and Loss finds NP, Balance Sheet shows position",
+      "Direct to Trading, Indirect to P and L: wages and freight inward trading, salaries and rent P and L"
+    ],
+    "ncertHighlights": [
+      "Trap: carriage outward is indirect selling expense, carriage inward is direct expense",
+      "Trap: if closing stock is already in trial balance, do not credit trading account again",
+      "Trap: provision for doubtful debts reduces debtors in balance sheet and is charged to profit and loss",
+      "Trap: capital expenditure such as new machinery goes to balance sheet, not trading account"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between gross profit and net profit?",
+        "answer": "Gross profit is net sales minus cost of goods sold in the trading account. Net profit further deducts indirect expenses and adds indirect incomes in the profit and loss account."
+      },
+      {
+        "question": "How does closing stock affect final accounts?",
+        "answer": "When given as an adjustment, closing stock is credited to the trading account, reducing cost of goods sold, and shown as a current asset in the balance sheet."
+      },
+      {
+        "question": "How is closing capital calculated in a sole proprietorship balance sheet?",
+        "answer": "Opening capital plus net profit and additional capital introduced, minus net loss and drawings including goods withdrawn at cost."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

@@ -1,0 +1,2043 @@
+[
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-1-nature-and-significance-of-management",
+    "slug": "nature-and-significance-of-management",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 1,
+    "title": "Nature and Significance of Management",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=1&title=Class%2012%20Business%20Studies%20%E2%80%94%20Nature%20and%20Significance%20of%20Management",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs101.pdf"
+      }
+    ],
+    "excerpt": "Management as goal-directed group work: its characteristics, levels, functions and why coordination is its essence.",
+    "readTime": "8 min",
+    "keyTakeaway": "Management means getting things done through people in an organised way to achieve goals efficiently and effectively. It is pervasive, multidimensional and continuous, operates at top, middle and lower levels, and performs planning, organising, staffing, directing and controlling so that work, people and operations fit together.",
+    "sections": [
+      {
+        "heading": "What Management Means",
+        "paragraphs": [
+          "Management is the art and process of getting things done through the efforts of people working in groups. A manager sets goals, arranges resources and guides people so that individual efforts add up to organisational results. Harold Koontz described management as creating an environment in which people can perform as individuals yet cooperate towards group goals.",
+          "Effectiveness means doing the right task and achieving the intended goal, while efficiency means doing it in the right way with minimum cost, time and wastage of resources. A firm can be efficient in producing an unwanted product, but it will not be effective unless customers want that product."
+        ],
+        "bullets": [
+          "Goal-oriented: every action is judged against organisational objectives",
+          "Group activity: tasks are divided among people who must cooperate",
+          "Dynamic: goals, methods and environments change and management must adapt",
+          "Intangible: management itself cannot be seen, only its visible activities and results can be observed"
+        ],
+        "callout": "Exam trap: efficiency without effectiveness is wasted effort, and effectiveness at very high cost may be wasteful; good management needs both."
+      },
+      {
+        "heading": "Dimensions, Objectives and Levels",
+        "paragraphs": [
+          "Management has three dimensions. Management of work means designing and producing goods or services. Management of people deals with individual needs, teams and leadership. Management of operations links the production process with sales so that supply matches demand and inventories do not pile up.",
+          "Organisational objectives aim at survival, profit and growth. Social objectives include quality products, employment generation and protection of the environment. Personal objectives of employees include fair pay, good working conditions, growth and social recognition. Managers must balance these objectives because they often pull in different directions."
+        ],
+        "bullets": [
+          "Pervasive: needed in business, hospitals, schools, government and non-profit organisations",
+          "Continuous: planning, guiding and controlling never really finish in an organisation",
+          "Multidimensional: managers handle work, people and operations together",
+          "Aims at growth, survival and profit without ignoring society and employees"
+        ],
+        "table": {
+          "caption": "Levels of management and their main concern",
+          "headers": [
+            "Level",
+            "Who occupies it",
+            "Main concern"
+          ],
+          "rows": [
+            [
+              "Top level",
+              "Chief Executive Officer, Board of Directors, Managing Director",
+              "Overall goals, policies and planning for the whole enterprise"
+            ],
+            [
+              "Middle level",
+              "Departmental and divisional heads",
+              "Translating top-level plans into departmental programmes and coordinating sections"
+            ],
+            [
+              "Lower level",
+              "Supervisors and foremen",
+              "Day-to-day oversight, instruction and quality of work by operative employees"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Functions of Management and Coordination",
+        "paragraphs": [
+          "Planning decides what to do and how. Organising assigns duties, groups similar jobs and fixes authority. Staffing fills positions with suitable people. Directing guides, motivates and leads people while work proceeds. Controlling checks whether performance matches plans and guides correction.",
+          "Coordination synchronises activities, timing and efforts of all departments. It is not a separate sixth function but the essence of management, present in every function. Without coordination, marketing may promise delivery dates that production cannot meet and purchases may arrive after they are needed."
+        ],
+        "bullets": [
+          "Planning: deciding future course of action in advance",
+          "Organising: creating structure, departments and authority relationships",
+          "Staffing and directing: putting people in jobs and guiding them to perform",
+          "Controlling: comparing results with standards and correcting deviations"
+        ]
+      },
+      {
+        "heading": "Science, Art and Profession",
+        "paragraphs": [
+          "Management is treated as a science because it uses tested principles, concepts and techniques that can be studied and applied across situations. It is not an exact science like physics because human behaviour cannot be predicted with complete certainty and principles must be adapted to context.",
+          "It is also an art because skilled managers apply knowledge creatively, judge people and solve problems in changing situations. It is developing as a profession through specialised knowledge, formal education, codes of conduct and professional bodies, although entry is not yet as restricted by a licence as in law or medicine."
+        ],
+        "bullets": [
+          "Science aspect: systematic body of principles and techniques",
+          "Art aspect: personal skill, judgement and creativity in application",
+          "Professional features growing: specialised knowledge, training and ethics",
+          "Importance: achieves goals, increases efficiency, builds a dynamic organisation and develops society"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: A growing bakery loses customers",
+        "problem": "A bakery owner works long hours, production is cheap, but bread arrives late and stale. Employees blame each other. Identify the management problems and remedies.",
+        "solutionSteps": [
+          "The bakery is efficient in effort but not effective because customers value freshness and timely delivery",
+          "There is weak coordination between baking schedules, delivery and sales promises",
+          "The owner needs planning of daily batches, organising duties, staffing a delivery helper and controlling quality and timing"
+        ],
+        "finalAnswer": "The problem is absence of coordinated management functions, not lack of hard work; planning and controlling must align production with customer needs."
+      },
+      {
+        "title": "Case: Hospital ward coordination",
+        "problem": "In a hospital, medicines are purchased but nurses are not informed of new stock, while doctors prescribe unavailable items. Which dimension of management is missing?",
+        "solutionSteps": [
+          "Work, people and operations are present but information flow between departments is broken",
+          "Coordination is the essence of management because it synchronises pharmacy, nursing and medical decisions",
+          "A shared stock system and daily briefing by the superintendent would restore coordination"
+        ],
+        "finalAnswer": "Management of operations and coordination have failed; synchronising departments is essential, not optional."
+      }
+    ],
+    "rapidRevision": [
+      "Management: getting things done through people in groups to achieve goals",
+      "Effectiveness: right task, goal achieved; Efficiency: right way, least resources",
+      "Characteristics: goal-oriented, pervasive, multidimensional, continuous, group activity, dynamic, intangible",
+      "Three dimensions: management of work, people and operations",
+      "Objectives: organisational, social and personal",
+      "Levels: top plans whole enterprise, middle coordinates departments, lower supervises daily work",
+      "Functions: planning, organising, staffing, directing, controlling; coordination is the essence in all of them",
+      "Science and art, developing profession; importance includes efficiency, dynamism, growth and social development"
+    ],
+    "mnemonics": [
+      "POSDC: Planning, Organising, Staffing, Directing, Controlling - the five functions",
+      "OPS balance objectives: Organisational, Personal and Social objectives must be balanced by managers"
+    ],
+    "ncertHighlights": [
+      "Trap: coordination is not a separate sixth function; it is the essence of all management functions",
+      "Trap: management is pervasive in non-business organisations too, not only companies",
+      "Trap: lower level supervises operative staff; it does not frame overall enterprise policy",
+      "CUET focus: management of operations means matching production with sales to avoid excess inventory"
+    ],
+    "faqs": [
+      {
+        "question": "Why is management called intangible?",
+        "answer": "Management cannot be touched like a machine. What observers see are activities such as meetings, instructions and decisions, and the results those activities produce."
+      },
+      {
+        "question": "What is the difference between effectiveness and efficiency?",
+        "answer": "Effectiveness is achieving the right goal, while efficiency is achieving it with minimum cost and resources. Effective managers need both."
+      },
+      {
+        "question": "Is management a profession?",
+        "answer": "It is developing as a profession because it needs specialised knowledge and training and has professional bodies and ethics, but entry is not restricted by a statutory licence as in medicine or law."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-2-principles-of-management",
+    "slug": "principles-of-management",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 2,
+    "title": "Principles of Management",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=2&title=Class%2012%20Business%20Studies%20%E2%80%94%20Principles%20of%20Management",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs102.pdf"
+      }
+    ],
+    "excerpt": "Fayol's 14 principles of administration and Taylor's scientific management: two foundations tested in almost every case.",
+    "readTime": "9 min",
+    "keyTakeaway": "Henri Fayol gave 14 flexible principles of managing the whole enterprise, while Frederick Winslow Taylor developed scientific management for shop-floor efficiency through work study, functional foremanship and differential piece wages. Case questions usually ask you to name the violated or applied principle, not merely describe the firm.",
+    "sections": [
+      {
+        "heading": "Fayol and the Principles of Administration",
+        "paragraphs": [
+          "Henri Fayol, known as the father of modern management, wrote from experience as a top manager. His 14 principles describe cause-and-effect relationships that guide managerial decisions, but they are flexible guidelines rather than rigid rules. They must be applied with judgement according to the situation.",
+          "Important principles include division of work for specialisation, authority with matching responsibility, discipline, unity of command where each subordinate receives orders from one superior, and unity of direction where activities with the same objective have one plan and one head."
+        ],
+        "bullets": [
+          "Division of work: specialisation improves skill and output",
+          "Unity of command: one boss for one subordinate avoids confusion",
+          "Unity of direction: one plan and one leader for similar activities",
+          "Subordination: individual interest must yield to general organisational interest"
+        ],
+        "callout": "Exam trap: unity of command is about one superior per subordinate, while unity of direction is about one plan for a group of activities with the same objective."
+      },
+      {
+        "heading": "More Fayol Principles: People, Order and Morale",
+        "paragraphs": [
+          "Remuneration should be fair and rewarding, centralisation and decentralisation should be balanced according to circumstances, and the scalar chain is the formal line of authority from top to bottom. The gang plank is an exception path allowing people at the same level to contact each other directly with their superiors informed, to avoid delay.",
+          "Order means proper organisation of men and materials, equity combines kindness and justice, stability of tenure avoids unnecessary turnover, initiative encourages employees to think and act, and esprit de corps builds pride, harmony and unity among personnel."
+        ],
+        "bullets": [
+          "Scalar chain: formal authority line; gang plank: shortcut across it with permission",
+          "Equity: kind and just treatment wins loyalty and devotion",
+          "Stability of tenure: frequent change of personnel is costly and inefficient",
+          "Initiative and esprit de corps: encourage ideas and team pride"
+        ],
+        "table": {
+          "caption": "Fayol compared with Taylor",
+          "headers": [
+            "Basis",
+            "Henri Fayol",
+            "F. W. Taylor"
+          ],
+          "rows": [
+            [
+              "Focus",
+              "Whole organisation and top-level administration",
+              "Shop floor and production efficiency"
+            ],
+            [
+              "Origin of ideas",
+              "Personal experience as a manager",
+              "Experiments and work study at factory level"
+            ],
+            [
+              "Key contribution",
+              "14 principles of management",
+              "Scientific management and techniques such as functional foremanship"
+            ],
+            [
+              "Approach",
+              "Flexible principles to be adapted",
+              "Science, standardisation and measured tasks"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Taylor and Scientific Management",
+        "paragraphs": [
+          "Frederick Winslow Taylor is called the father of scientific management. He argued that management should study work scientifically instead of relying on rule of thumb. His four principles are science not rule of thumb, harmony not discord, cooperation not individualism, and development of each person to greatest efficiency and prosperity.",
+          "Time study measures the time needed for a job, motion study selects the best sequence of movements, fatigue study provides rest pauses so workers are not exhausted, and method study finds the one best way of doing the complete job. These studies help set fair standards and remove wasted effort."
+        ],
+        "bullets": [
+          "Time study: standard time for each element of work",
+          "Motion study: eliminates unnecessary movements",
+          "Fatigue study: rest intervals to maintain efficiency",
+          "Method study: finds the best overall method of production"
+        ]
+      },
+      {
+        "heading": "Techniques and Significance",
+        "paragraphs": [
+          "Functional foremanship divides supervision among eight specialists: four planning supervisors for route clerk, instruction card clerk, time and cost clerk, and shop disciplinarian, and four production foremen handling gang boss, speed boss, repair boss and inspector functions. Taylor also supported standardisation of tools, materials and conditions, and simplified work for training.",
+          "The differential piece wage system pays a higher rate per piece to workers who finish within standard time and an ordinary or lower rate to those who do not. Principles matter because they improve efficiency, create workable organisations, satisfy social needs and guide managers facing similar problems in different settings."
+        ],
+        "bullets": [
+          "Functional foremanship: eight specialist bosses instead of one general foreman",
+          "Standardisation: uniform tools, methods and working conditions",
+          "Differential piece wage: rewards efficient workers, discourages low output",
+          "Principles are flexible guides and provide cause-and-effect insight, not ready-made orders"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Two bosses, one confused worker",
+        "problem": "A warehouse picker receives contradictory instructions from the sales manager and the logistics manager, delays work and is blamed by both. Name the principle violated and a remedy respecting the scalar chain.",
+        "solutionSteps": [
+          "The picker faces orders from two superiors, violating unity of command",
+          "Senior managers should clarify who alone will direct the picker for warehouse tasks",
+          "If managers at the same level must cooperate urgently, they may use a gang plank with their superiors informed instead of bypassing authority silently"
+        ],
+        "finalAnswer": "Unity of command is violated; fix accountability through one superior, using the gang plank only as a permitted shortcut."
+      },
+      {
+        "title": "Case: Piece wages and wasted motion",
+        "problem": "A garment unit pays everyone the same daily wage though some stitch far more pieces, and workers repeat needless bending and reaching. Suggest two Taylor techniques.",
+        "solutionSteps": [
+          "Motion study can eliminate unnecessary movements and method study can find the one best way to stitch",
+          "Time study can set a fair standard output for a day",
+          "Differential piece wage should pay a higher rate to workers meeting or exceeding the standard and a lower rate below it"
+        ],
+        "finalAnswer": "Apply work study for method and time standards, then differential piece wages to reward efficiency scientifically."
+      }
+    ],
+    "rapidRevision": [
+      "Fayol: father of modern management; 14 principles for the whole enterprise",
+      "Taylor: father of scientific management; science not rule of thumb, harmony not discord, cooperation not individualism, development of each person",
+      "Unity of command: one boss; Unity of direction: one plan; Scalar chain: formal line; Gang plank: permitted shortcut",
+      "Equity, stability of tenure, initiative and esprit de corps protect morale and teamwork",
+      "Work study: time study, motion study, fatigue study, method study",
+      "Functional foremanship: eight specialists, four in planning and four in production",
+      "Differential piece wage: higher rate for standard performance, lower rate below standard",
+      "Principles are flexible cause-effect guides, not rigid laws"
+    ],
+    "mnemonics": [
+      "Fayol 14 in order: Division, Authority, Discipline, Unity of Command, Unity of Direction, Subordination, Remuneration, Centralisation, Scalar Chain, Order, Equity, Stability, Initiative, Esprit - remember DA DUUD SRC OESIE",
+      "Taylor work study: Time, Motion, Fatigue, Method - Teachers Make Fine Managers"
+    ],
+    "ncertHighlights": [
+      "Trap: gang plank does not abolish the scalar chain; it is a permitted exception with superiors informed",
+      "Trap: remuneration, equity and stability relate to satisfaction and loyalty, not only to authority",
+      "Trap: Taylor's differential piece wage has different rates above and below standard, unlike a uniform wage",
+      "CUET focus: functional foremanship separates planning functions from production functions among eight specialists"
+    ],
+    "faqs": [
+      {
+        "question": "How do Fayol and Taylor differ?",
+        "answer": "Fayol focused on administration of the whole enterprise from top management and gave flexible principles. Taylor focused on shop-floor efficiency through scientific study, standardisation and measured work."
+      },
+      {
+        "question": "What is the gang plank?",
+        "answer": "It allows employees at the same level to deal directly with each other to avoid delay, provided their superiors are kept informed. It is an exception to the scalar chain, not its replacement."
+      },
+      {
+        "question": "Why are principles called flexible?",
+        "answer": "The same principle may need different application in different situations, sizes of firms and cultures. Managers must adapt principles with judgement rather than apply them mechanically."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-3-business-environment",
+    "slug": "business-environment",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 3,
+    "title": "Business Environment",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=3&title=Class%2012%20Business%20Studies%20%E2%80%94%20Business%20Environment",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs103.pdf"
+      }
+    ],
+    "excerpt": "Specific and general forces around a firm, their dimensions, and why scanning the environment creates first-mover advantage.",
+    "readTime": "8 min",
+    "keyTakeaway": "Business environment means forces outside the firm that affect its functioning. It is complex, dynamic, uncertain, interrelated and relative. Managers scan economic, social, technological, political and legal dimensions, plus specific forces such as suppliers, customers, competitors and investors, to spot opportunities and threats early.",
+    "sections": [
+      {
+        "heading": "Meaning, Features and Two Layers",
+        "paragraphs": [
+          "The business environment consists of all forces, institutions and conditions outside the enterprise, such as the economy, society, technology, government and laws. A firm does not control these forces, but its decisions on prices, products, locations and investments are shaped by them.",
+          "Specific environment affects an individual firm directly and includes suppliers, customers, competitors, investors and creditors. General environment affects all firms indirectly and includes economic conditions, social customs, political stability, technology and legal rules. Identifying the right layer is a favourite CUET skill."
+        ],
+        "bullets": [
+          "Complex: many forces interact at once",
+          "Dynamic: forces change continuously over time",
+          "Uncertain: managers cannot predict the future with certainty",
+          "Interrelated and relative: a change in one dimension affects others, and impact depends on the firm and place"
+        ],
+        "callout": "Exam trap: a competitor is specific environment because it affects one firm directly, while the country's inflation rate is general environment affecting firms broadly."
+      },
+      {
+        "heading": "Dimensions of the General Environment",
+        "paragraphs": [
+          "Economic dimensions include interest rates, inflation, income levels, unemployment and demand conditions. Social dimensions include family systems, lifestyles, education, health consciousness and demographic change. Technological dimensions cover innovations, research and automation that create new products or make old ones obsolete.",
+          "Political dimensions involve government stability, taxation policy and foreign policy, while legal dimensions include laws on contracts, business conduct, consumer protection and employment. A tax change, say, is political in origin but becomes economic when it affects prices and profits."
+        ],
+        "bullets": [
+          "Economic: interest rates, inflation, purchasing power and demand",
+          "Social: lifestyle, education, values, demographics and health awareness",
+          "Technological: innovation, automation and research breaking into products",
+          "Political and legal: government policy, stability, tax and business laws"
+        ],
+        "table": {
+          "caption": "Reading an environmental dimension from a clue",
+          "headers": [
+            "Dimension",
+            "Example clue",
+            "Likely business effect"
+          ],
+          "rows": [
+            [
+              "Economic",
+              "Repo rate rises and loans become costly",
+              "Expansion plans may be postponed and prices may rise"
+            ],
+            [
+              "Social",
+              "More consumers prefer fitness and organic food",
+              "Demand shifts towards healthier product lines"
+            ],
+            [
+              "Technological",
+              "Low-cost smartphones spread rapidly",
+              "Digital marketing and online selling become essential"
+            ],
+            [
+              "Political",
+              "Trade policy favours exports",
+              "Export-oriented units gain incentive and confidence"
+            ],
+            [
+              "Legal",
+              "New rules require clear labelling and safety standards",
+              "Firms must change packs, spend on compliance and avoid penalties"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Why Environmental Scanning Matters",
+        "paragraphs": [
+          "Good scanning helps a firm identify opportunities and threats before competitors do. A first mover can enter a new market, lock in customers or adopt a beneficial technology early. Scanning also warns the firm about restrictions, new rivals and changing tastes in time to adjust.",
+          "Environmental shifts can force changes in strategy, structure and even survival. Firms that understand their environment use resources better, improve performance and build a strong base for long-term decisions. Scanning is therefore a continuing managerial duty, not a once-a-year report."
+        ],
+        "bullets": [
+          "Early warning: threats from rivals, laws or technology can be prepared for",
+          "First-mover advantage: enter markets and adopt profitable ideas early",
+          "Better resource use: invest where demand and policy support growth",
+          "Continuous scanning supports strategy, structure and performance"
+        ]
+      },
+      {
+        "heading": "Economic Reforms of 1991",
+        "paragraphs": [
+          "India's New Economic Policy of 1991 launched liberalisation, privatisation and globalisation. Liberalisation removed many controls and licences, privatisation reduced government ownership and control in many areas, and globalisation integrated the Indian economy with world markets through trade, investment and technology flows.",
+          "These reforms increased competition, foreign investment and consumer choice, but also exposed Indian firms to global rivals and cycles. Subsequent measures such as demonetisation in 2016 remind students that government economic actions can suddenly change cash use, demand and the working of small businesses."
+        ],
+        "bullets": [
+          "Liberalisation: fewer controls, licences and restrictions on business",
+          "Privatisation: transfer of ownership or management from government to private hands",
+          "Globalisation: integration with the world economy and cross-border flows",
+          "Reforms changed competition, markets, technology access and consumer expectations"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Interest rates rise for a hotel chain",
+        "problem": "A hotel chain planned a new property with a bank loan. Interest rates rise sharply and a new competitor opens nearby. Classify the forces and suggest a response.",
+        "solutionSteps": [
+          "Higher interest rate is an economic dimension of general environment affecting financing cost",
+          "The new competitor is specific environment because it directly affects this hotel's bookings",
+          "The chain should rephase the loan, review pricing and differentiate service instead of borrowing blindly at high cost"
+        ],
+        "finalAnswer": "Both general economic and specific competitive forces matter; scanning them early prevents a costly expansion mistake."
+      },
+      {
+        "title": "Case: Electric scooters enter a town",
+        "problem": "Battery prices fall, the state gives EV subsidies, and young buyers prefer quiet pollution-free scooters. Identify dimensions at work.",
+        "solutionSteps": [
+          "Falling battery cost and better motors are technological changes",
+          "State subsidy is a political and economic support from government policy",
+          "Preference of young buyers is a social change in lifestyle and values",
+          "A petrol-scooter dealer must scan all three and consider adding EV service and sales"
+        ],
+        "finalAnswer": "Technology, politics and society are interrelated here; the dealer who adapts early gains an opportunity instead of facing only a threat."
+      }
+    ],
+    "rapidRevision": [
+      "Business environment: external forces, institutions and conditions affecting a firm",
+      "Features: complex, dynamic, uncertain, interrelated and relative",
+      "Specific environment: suppliers, customers, competitors, investors, creditors - direct effect",
+      "General environment: economic, social, technological, political, legal - indirect effect",
+      "Importance: identify opportunities and threats, first-mover advantage, better resource use and performance",
+      "1991 reforms: liberalisation, privatisation and globalisation",
+      "Dimensions are interrelated: a political tax change has economic effects",
+      "Environmental scanning must be continuous, not a one-time exercise"
+    ],
+    "mnemonics": [
+      "ESTPL dimensions: Economic, Social, Technological, Political, Legal - eager students take practical lessons",
+      "LPG 1991: Liberalisation freed controls, Privatisation shifted ownership, Globalisation linked India to the world"
+    ],
+    "ncertHighlights": [
+      "Trap: customers and competitors are specific environment; national inflation is general environment",
+      "Trap: technological change is not automatically good; it is an opportunity for adopters and a threat to laggards",
+      "Trap: business environment is relative - the same change affects firms differently by size, place and industry",
+      "CUET focus: demonetisation (2016) is an economic policy action affecting cash-based businesses"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between specific and general environment?",
+        "answer": "Specific environment affects an individual firm directly, such as its suppliers, customers and competitors. General environment affects all firms indirectly, such as the overall economy, society, technology and laws."
+      },
+      {
+        "question": "Why is the environment called uncertain?",
+        "answer": "Future changes in government policy, technology, demand and competition cannot be predicted exactly, so managers must scan continuously and keep plans flexible."
+      },
+      {
+        "question": "What were the three components of the 1991 reforms?",
+        "answer": "Liberalisation removed controls and licensing, privatisation reduced government ownership and control, and globalisation integrated India with the world economy."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-4-planning",
+    "slug": "planning",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 4,
+    "title": "Planning",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=4&title=Class%2012%20Business%20Studies%20%E2%80%94%20Planning",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs104.pdf"
+      }
+    ],
+    "excerpt": "Planning bridges the gap between where we are and where we want to go: steps, types, importance and limits.",
+    "readTime": "8 min",
+    "keyTakeaway": "Planning is deciding in advance what to do, how, when and by whom. It involves setting objectives, developing premises, identifying and evaluating alternatives, selecting the best course, implementing it and following up. It focuses effort, reduces risk and waste, but cannot remove uncertainty or replace judgement.",
+    "sections": [
+      {
+        "heading": "Meaning and Importance",
+        "paragraphs": [
+          "Planning means looking ahead and deciding future actions before work begins. It bridges the gap between where the organisation is and where it wants to reach. Goals give direction to all functions, and plans arrange resources, timing and responsibilities to reach those goals.",
+          "Planning focuses attention on objectives, reduces uncertainty by anticipating change, makes better use of resources, improves coordinated action and supports control because standards are set in advance. It also encourages creativity at lower levels when people help design future programmes."
+        ],
+        "bullets": [
+          "Forward-looking: concerned with future actions, not past events",
+          "Goal-oriented and pervasive at every level, though detail differs",
+          "Reduces overlapping and wasteful activities through coordination",
+          "Provides standards against which controlling later compares performance"
+        ],
+        "callout": "Exam trap: planning reduces risk from uncertainty, it does not eliminate uncertainty; a plan is a guide, not a guarantee."
+      },
+      {
+        "heading": "Steps in the Planning Process",
+        "paragraphs": [
+          "First set objectives for the whole enterprise and departments. Next develop planning premises, which are assumptions about the future based on forecasts of demand, prices, policies and technology. Then identify alternative courses of action that could achieve the objectives.",
+          "Evaluate each alternative against cost, risk, time and feasibility, then select the best course. Implement the plan by putting it into action with budgets and schedules, and finally follow up to check whether implementation proceeds as intended and needs revision."
+        ],
+        "bullets": [
+          "Setting objectives: goals for enterprise and units",
+          "Developing premises: assumptions and forecasts for the future",
+          "Identifying and evaluating alternatives before choosing",
+          "Selecting, implementing and following up the chosen plan"
+        ]
+      },
+      {
+        "heading": "Types of Plans",
+        "paragraphs": [
+          "Standing plans are used repeatedly for routine situations, such as policies, procedures, methods and rules. Single-use plans are made for a specific project and end when the project ends, such as programmes and budgets for a launch. Objectives, strategies and schedules sit between these ideas in everyday use.",
+          "A policy is a general guideline for decisions, a procedure is a chronological sequence of steps, a method is a prescribed way for a task, and a rule states what must or must not be done with no discretion. A strategy is the comprehensive plan for achieving objectives under competition, while a budget is a numerical statement of expected results."
+        ],
+        "bullets": [
+          "Policy guides thinking; procedure lists steps; method prescribes the way; rule allows no discretion",
+          "Programme: a single-use plan for a project with steps and resources",
+          "Budget: single-use numerical plan for income, expenditure or production",
+          "Strategy responds to competitors and long-term objectives"
+        ],
+        "table": {
+          "caption": "Standing plans versus single-use plans",
+          "headers": [
+            "Feature",
+            "Standing plans",
+            "Single-use plans"
+          ],
+          "rows": [
+            [
+              "Use",
+              "Repeated guidance for routine situations",
+              "One specific project or occasion"
+            ],
+            [
+              "Examples",
+              "Policy, procedure, method, rule",
+              "Programme, budget, schedule for a project"
+            ],
+            [
+              "Life",
+              "Remains in force until revised",
+              "Ends when the project is completed"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Limitations of Planning",
+        "paragraphs": [
+          "Planning can fail because rigid plans cannot adapt quickly to sudden change. It may create a false sense of security, delay action while managers debate details, and involve heavy cost and time. Human wrongdoing, accidental events and external factors can also defeat even well-made plans.",
+          "Managers must therefore keep plans flexible, review premises regularly and combine planning with judgement and control. Limitations argue for better planning, not for abandoning planning, because unplanned action is usually riskier."
+        ],
+        "bullets": [
+          "Rigidity: plans may not suit sudden environmental change",
+          "False security: a written plan is mistaken for guaranteed success",
+          "Costly and time-consuming if over-detailed",
+          "External events and human behaviour can upset assumptions"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Choosing a warehouse location",
+        "problem": "A trader needs a warehouse. Options are a costly central site, a cheap distant site and a leased site near the highway. Show the planning steps using this case.",
+        "solutionSteps": [
+          "Objective: deliver goods within one day at reasonable cost; premises include fuel prices, rental trends and expected sales growth",
+          "Alternatives are the three sites; evaluate rent, transport time, expansion space and risk",
+          "Select the highway lease as a balanced choice, implement with a budget and schedule, then follow up actual delivery time and cost"
+        ],
+        "finalAnswer": "Premises and evaluation come before selection; implementation and follow-up close the planning loop."
+      },
+      {
+        "title": "Case: Festival budget for a school fair",
+        "problem": "A school plans a one-day fair with stalls, expected ticket income and expenses. Is this a standing or single-use plan? Also name a standing plan the school already has.",
+        "solutionSteps": [
+          "The fair programme and its budget are single-use plans made for one event",
+          "A rule that no stall may sell outside the fair ground is a standing rule used repeatedly",
+          "The budget lists figures, while the programme sequences decorations, stalls, inauguration and closing"
+        ],
+        "finalAnswer": "Fair programme and budget are single-use; the recurring safety rule is a standing plan."
+      }
+    ],
+    "rapidRevision": [
+      "Planning: deciding in advance what to do, how, when and by whom",
+      "Importance: focus on objectives, less uncertainty, better resource use, coordination and control standards",
+      "Steps: objectives, premises, identify alternatives, evaluate alternatives, select best, implement, follow-up",
+      "Standing plans: policy, procedure, method, rule; Single-use: programme, budget, project schedule",
+      "Policy is a guideline, procedure is steps in sequence, rule allows no discretion",
+      "Strategy is the comprehensive competitive plan; budget is a numerical statement",
+      "Limitations: rigidity, false security, cost and time, and unforeseen external change",
+      "Planning is pervasive and forward-looking, and it provides the basis for controlling"
+    ],
+    "mnemonics": [
+      "Planning steps ODIESIF: Objectives, Developing premises, Identifying alternatives, Evaluating alternatives, Selecting best, Implementing, Follow-up",
+      "Standing stays, single springs once: standing plans repeat, single-use plans serve one project"
+    ],
+    "ncertHighlights": [
+      "Trap: a rule permits no discretion, unlike a policy which is only a guideline",
+      "Trap: budget is a single-use numerical plan, not a standing plan",
+      "Trap: planning premises are assumptions based on forecasts, made before alternatives are evaluated",
+      "CUET focus: planning bridges the gap between where the organisation is and where it wants to go"
+    ],
+    "faqs": [
+      {
+        "question": "What are planning premises?",
+        "answer": "They are assumptions about future conditions, such as expected demand, prices, policies and technology, on the basis of which plans are prepared."
+      },
+      {
+        "question": "Differentiate between a policy and a rule.",
+        "answer": "A policy is a general guideline that leaves room for judgement in decisions. A rule clearly states what must or must not be done and allows no discretion."
+      },
+      {
+        "question": "Why is planning said to reduce risk?",
+        "answer": "It anticipates future conditions, prepares for change and prevents overlap and waste, so uncertainty is handled more systematically even though it cannot be eliminated."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-5-organising",
+    "slug": "organising",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 5,
+    "title": "Organising",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=5&title=Class%2012%20Business%20Studies%20%E2%80%94%20Organising",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs105.pdf"
+      }
+    ],
+    "excerpt": "From identifying work to fixing authority: formal and informal structures, delegation and decentralisation.",
+    "readTime": "9 min",
+    "keyTakeaway": "Organising is the process of identifying and dividing work, grouping jobs into departments, assigning duties and establishing authority and reporting relationships. Formal structure can be functional or divisional; informal structure grows from social relations. Delegation shares authority downward, while decentralisation extends delegation systematically through the organisation.",
+    "sections": [
+      {
+        "heading": "Meaning and Steps of Organising",
+        "paragraphs": [
+          "Organising means arranging physical, financial and human resources and establishing relationships among them so that work can be performed as planned. A factory may have the best plan, but without clear departments, duties and reporting lines people duplicate effort or wait for instructions.",
+          "The process begins by identifying and dividing work into jobs, then departmentalising grouped jobs, assigning duties to employees, and establishing reporting relationships. This creates an organisation structure and an organisation chart showing who reports to whom."
+        ],
+        "bullets": [
+          "Identifying work: list activities needed to achieve objectives",
+          "Departmentalisation: group similar jobs into departments or units",
+          "Assignment of duties: match work to employees with authority to do it",
+          "Reporting relationships: fix who is accountable to whom"
+        ],
+        "callout": "Exam trap: delegation is sharing authority with a specific subordinate; decentralisation is systematic extension of delegation to the lowest levels."
+      },
+      {
+        "heading": "Formal Structure: Functional and Divisional",
+        "paragraphs": [
+          "A formal organisation is the official structure of authority and relationships created by management. In a functional structure, the firm is divided by functions such as production, marketing, finance and personnel, and each department managerisation of that function across products. It avoids duplication and supports specialisation.",
+          "In a divisional structure, departments are created for each product or division, such as soaps, detergents and foods, with separate production, marketing and finance teams. Divisional heads gain autonomy and profit responsibility, but duplication of resources across divisions is a cost."
+        ],
+        "bullets": [
+          "Functional: specialisation by work function, economies and duplication avoided",
+          "Divisional: autonomy by product, quick decisions, managerial development",
+          "Functional weakness: conflict may arise because function heads pursue departmental goals",
+          "Divisional weakness: higher cost due to duplication of staff and facilities"
+        ],
+        "table": {
+          "caption": "Functional structure compared with divisional structure",
+          "headers": [
+            "Basis",
+            "Functional structure",
+            "Divisional structure"
+          ],
+          "rows": [
+            [
+              "Grouping",
+              "By functions such as production and marketing",
+              "By product or division such as foods and detergents"
+            ],
+            [
+              "Advantage",
+              "Specialisation; no duplication of resources",
+              "Autonomy, speed and profit accountability"
+            ],
+            [
+              "Disadvantage",
+              "Departmental conflict and slower coordinated decisions",
+              "Duplication raises cost of staff and facilities"
+            ],
+            [
+              "Suitability",
+              "Single product line with many functions",
+              "Diversified products with separate markets"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Delegation, Authority and Accountability",
+        "paragraphs": [
+          "Delegation means entrusting responsibility and authority to another person and creating accountability for performance. Authority is the right to take decisions and issue orders, responsibility is the obligation to perform assigned duties, and accountability is answerability for the outcome.",
+          "A manager can delegate authority and responsibility, but accountability cannot be fully delegated because the manager remains answerable upward. Effective delegation needs clear goals, matching authority, communication and follow-up. Span of management is the number of subordinates one superior can effectively supervise."
+        ],
+        "bullets": [
+          "Authority: right to command and decide within limits",
+          "Responsibility: obligation to perform an assigned task",
+          "Accountability: obligation to report and be answerable; it cannot be delegated away",
+          "Centralisation keeps authority at top; decentralisation spreads it systematically"
+        ]
+      },
+      {
+        "heading": "Informal Organisation and Its Role",
+        "paragraphs": [
+          "An informal organisation arises when people interact socially beyond formal rules, forming friendships, groups and informal communication networks such as the grapevine. It emerges automatically and no manager creates it by order, yet it can speed up communication and fill gaps left by formal rules.",
+          "Informal groups can support the firm by satisfying social needs and giving quick feedback, but they can also spread rumours and resist change. Wise managers recognise informal groups, keep formal communication clear and use informal channels without weakening official authority."
+        ],
+        "bullets": [
+          "Formal organisation: officially designed structure and authority",
+          "Informal organisation: spontaneous social relations and groups",
+          "Grapevine: informal communication network, fast but unreliable",
+          "Importance of organising: benefits of specialisation, clarity in working relationships and optimum use of resources"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: One product becomes five",
+        "problem": "A food company selling only biscuits grows into biscuits, chocolates, noodles, juices and ready meals. Its single production head is overloaded though marketing is weak for juices. Suggest a structural change.",
+        "solutionSteps": [
+          "Pure functional structure worked for one product but now hides profit and responsibility of each product line",
+          "A divisional structure by product would give each division its own production and marketing teams and a profit centre head",
+          "Common services such as finance research could be centralised to control duplication cost"
+        ],
+        "finalAnswer": "Move towards divisional departments by product as the firm diversifies, while retaining shared services where duplication is wasteful."
+      },
+      {
+        "title": "Case: Manager delegates but blames worker",
+        "problem": "A store manager gives a clerk authority to approve discounts up to five percent but no clear responsibility for stock loss, then blames the clerk entirely when loss occurs. Analyse using delegation concepts.",
+        "solutionSteps": [
+          "Authority was given for discounts but responsibility for stock was not clearly assigned",
+          "Accountability of the manager cannot be delegated away once authority is entrusted to a subordinate",
+          "The manager must define duties, matching authority, limits and reporting so the clerk knows what must be reported"
+        ],
+        "finalAnswer": "Delegation failed because authority, responsibility and accountability were not matched and defined."
+      }
+    ],
+    "rapidRevision": [
+      "Organising: identifying and dividing work, departmentalising, assigning duties, establishing reporting relationships",
+      "Formal organisation: official authority structure; Informal: spontaneous social groups and grapevine",
+      "Functional structure: by function, specialisation, no duplication; Divisional: by product, autonomy but duplication",
+      "Delegation: authority plus responsibility entrusted, accountability created",
+      "Accountability cannot be delegated; a manager remains answerable upward",
+      "Centralisation: authority retained at top; Decentralisation: systematic extension to lower levels",
+      "Span of management: subordinates a superior can effectively handle",
+      "Benefits: specialisation, clarity in relations, optimum resource use, expansion and harmony"
+    ],
+    "mnemonics": [
+      "Organising steps IDADE in prose: Identify work, Divide it, Assign duties, Departmentalise groups, Establish reporting",
+      "Delegation ARA: Authority given, Responsibility assigned, Accountability remains upward"
+    ],
+    "ncertHighlights": [
+      "Trap: informal organisation cannot be created by official order; it emerges from social interaction",
+      "Trap: in functional structure departments are by function, in divisional structure by product",
+      "Trap: decentralisation is not the same as delegation to one person; it is a planned extension of delegation",
+      "CUET focus: span of management increases when subordinates need less supervision and work is routine"
+    ],
+    "faqs": [
+      {
+        "question": "What is departmentalisation?",
+        "answer": "It is grouping similar jobs and activities into departments or units, such as production, sales or product divisions, so work can be managed conveniently."
+      },
+      {
+        "question": "Can accountability be delegated?",
+        "answer": "No. A manager may delegate authority and responsibility to a subordinate, but remains accountable upward for the final outcome."
+      },
+      {
+        "question": "When is a divisional structure suitable?",
+        "answer": "When a firm has diversified products or divisions, a divisional structure gives each unit autonomy and profit responsibility, though it duplicates some resources."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-6-staffing",
+    "slug": "staffing",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 6,
+    "title": "Staffing",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=6&title=Class%2012%20Business%20Studies%20%E2%80%94%20Staffing",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs106.pdf"
+      }
+    ],
+    "excerpt": "Putting the right person on the right job: recruitment, selection, training and the wider human resource process.",
+    "readTime": "9 min",
+    "keyTakeaway": "Staffing is filling and keeping positions with competent people through estimating manpower needs, recruitment, selection, placement, training and development, appraisal, promotion and compensation. Recruitment searches for candidates, selection chooses among them, training improves present job skill and development prepares for future roles.",
+    "sections": [
+      {
+        "heading": "Meaning, Objectives and Human Resource Management",
+        "paragraphs": [
+          "Staffing means obtaining competent personnel for various jobs and achieving the right person for the right job. It includes estimating manpower requirements, recruiting and selecting employees, placing them, training them, appraising performance, promoting them and deciding compensation.",
+          "Human resource management is broader: it involves acquiring, developing and motivating human resources and creating a work environment where people use their potential well. Staffing is the part of human resource management concerned with manpower planning and filling posts."
+        ],
+        "bullets": [
+          "Right person, right job, right time is the central staffing aim",
+          "Staffing helps discover and obtain competent employees",
+          "It improves job satisfaction, morale and performance",
+          "It ensures continuous availability of trained people for expansion and replacement"
+        ],
+        "callout": "Exam trap: recruitment is a positive process that invites many applicants, while selection is a negative process that rejects unsuitable candidates."
+      },
+      {
+        "heading": "Recruitment: Internal and External Sources",
+        "paragraphs": [
+          "Recruitment is the process of searching for prospective employees and stimulating them to apply for jobs. Internal sources include transfers, which shift employees between jobs without major change in responsibility, and promotions, which move them to higher posts with more pay and status.",
+          "External sources include direct recruitment at factory gates, casual callers, advertisements in newspapers and journals, employment exchange, placement agencies, labour contractors, campus recruitment, recommendations and walk-ins. External hiring brings fresh talent but costs more and takes longer."
+        ],
+        "bullets": [
+          "Internal: transfer and promotion; quick, known employees, motivates staff",
+          "External direct recruitment: workers waiting at factory gate for casual jobs",
+          "Advertisement: wide reach for managerial and skilled posts",
+          "Campus and agencies: trainees and specialised manpower, but costlier"
+        ],
+        "table": {
+          "caption": "Internal recruitment compared with external recruitment",
+          "headers": [
+            "Basis",
+            "Internal sources",
+            "External sources"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Filling posts from within the organisation",
+              "Inviting candidates from outside the organisation"
+            ],
+            [
+              "Examples",
+              "Transfer, promotion",
+              "Advertisement, employment exchange, campus recruitment"
+            ],
+            [
+              "Merit",
+              "Economical, quick, motivates employees and loyalty rises",
+              "Fresh skills, wider choice and new ideas enter the firm"
+            ],
+            [
+              "Demerit",
+              "Limited choice and may breed narrowness or favouritism",
+              "Costly, slower and new employees need longer adjustment"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Selection Process",
+        "paragraphs": [
+          "Selection starts with preliminary screening of applications to reject obviously unfit candidates. Suitable applicants take selection tests measuring aptitude, intelligence, personality or job knowledge, followed by an employment interview deepening information about suitability.",
+          "References and background checks verify claims, then a selection decision is made. The chosen candidate undergoes a medical examination, receives a job offer, and after acceptance a contract of employment specifies terms, duties and conditions of work."
+        ],
+        "bullets": [
+          "Preliminary screening removes unqualified applications cheaply",
+          "Tests and interviews assess ability, aptitude and personality",
+          "Reference checks and medical examination guard against risk",
+          "Job offer and contract convert choice into employment terms"
+        ]
+      },
+      {
+        "heading": "Training and Development",
+        "paragraphs": [
+          "Training is a learning process that improves skills for the present job, while development prepares employees for future responsibilities and broader roles. On-the-job methods include apprenticeship, internships, job rotation and coaching at the workplace under supervision.",
+          "Off-the-job methods include vestibule training on dummy equipment away from the shop floor, lectures, conferences, films and case-based learning. Performance appraisal later measures achievement against standards and guides promotion, training needs and compensation decisions."
+        ],
+        "bullets": [
+          "Training: present job skill; development: future managerial ability",
+          "Vestibule: off-the-job training on simulated machines",
+          "Apprenticeship and internship combine theory with supervised practice",
+          "Appraisal, promotion and career planning and compensation complete staffing"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Nurse vacancies in a clinic",
+        "problem": "A clinic needs six nurses quickly. The manager plans to advertise in medical journals, screen applications, conduct a practical test and interview, verify references and offer contracts. Identify recruitment and selection steps.",
+        "solutionSteps": [
+          "Advertising is an external recruitment source because candidates come from outside",
+          "Screening, practical test, interview and reference checks are selection steps that reject unsuitable applicants",
+          "Medical check, job offer and contract follow the selection decision"
+        ],
+        "finalAnswer": "External recruitment brings applicants; selection then filters them through tests, interview, verification and contract."
+      },
+      {
+        "title": "Case: Machine operators damaging cloth",
+        "problem": "New stitching operators repeatedly jam machines during live production. The supervisor suggests removing trainees to a training room with duplicate machines, supervised by trainers.",
+        "solutionSteps": [
+          "Training on dummy or duplicate equipment away from the floor is vestibule training",
+          "It is off-the-job because real production is not disturbed while skills are built",
+          "After basic competence, operators can move to joint work and apprenticeship under experienced workers"
+        ],
+        "finalAnswer": "Use vestibule training first to protect production, then supervised on-the-job practice."
+      }
+    ],
+    "rapidRevision": [
+      "Staffing: right person on right job through recruitment, selection, placement, training and appraisal",
+      "HRM is broader than staffing; staffing handles manpower planning and filling positions",
+      "Recruitment positive: invites applicants; Selection negative: rejects the unsuitable",
+      "Internal: transfer, promotion; External: direct, casual, advertisement, exchange, placement agencies, campus, walk-in",
+      "Selection: screening, tests, interview, reference check, decision, medical, job offer, contract",
+      "Training improves present skill; development prepares for future roles",
+      "On-the-job: apprenticeship, internship, rotation; Off-the-job: vestibule, lecture, conference",
+      "Staffing process also includes performance appraisal, promotion and career planning, compensation"
+    ],
+    "mnemonics": [
+      "Selection steps: Pretty School Teachers Enter Room Making Joint Contracts - Preliminary screening, Selection tests, Employment interview, Reference check, Medical examination, Job offer, Contract",
+      "Training T-I-V: Training present job, Internship and apprenticeship learn by doing, Vestibule simulates the floor"
+    ],
+    "ncertHighlights": [
+      "Trap: transfer is lateral movement; promotion is vertical movement to higher position",
+      "Trap: vestibule training is off-the-job even though it uses machines identical to real ones",
+      "Trap: staffing includes compensation and appraisal, not only hiring",
+      "CUET focus: employment exchange helps unskilled and clerical workers; placement agencies serve managerial and professional posts"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between recruitment and selection?",
+        "answer": "Recruitment searches for and encourages prospective candidates to apply, so it is positive. Selection chooses the best among applicants and rejects the rest, so it is negative."
+      },
+      {
+        "question": "What is vestibule training?",
+        "answer": "It is off-the-job training in which employees learn to operate machines in a separate training setting with equipment similar to real equipment, without disturbing production."
+      },
+      {
+        "question": "How is training different from development?",
+        "answer": "Training improves knowledge and skill for the present job. Development prepares employees for future responsibilities and senior roles through broader learning."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-7-directing",
+    "slug": "directing",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 7,
+    "title": "Directing",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=7&title=Class%2012%20Business%20Studies%20%E2%80%94%20Directing",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs107.pdf"
+      }
+    ],
+    "excerpt": "Directing people while work happens: supervision, Maslow's motivation, leadership styles and communication barriers.",
+    "readTime": "9 min",
+    "keyTakeaway": "Directing guides people in performing tasks through supervision, motivation, leadership and communication. Maslow explained motivation through five needs from physiological to self-actualisation. Leaders may be autocratic, democratic or laissez-faire, and communication succeeds only when barriers are removed and feedback closes the loop.",
+    "sections": [
+      {
+        "heading": "Meaning, Features and Principles",
+        "paragraphs": [
+          "Directing means instructing, guiding, counselling and leading people in day-to-day performance so that plans are actually executed. It begins when subordinates start work and continues throughout execution. Its elements are supervision, motivation, leadership and communication.",
+          "Good directing maximises individual contribution by developing potential, promotes harmony by reconciling individual and group goals, ensures unity of command, and provides appropriate supervision. It also uses formal organisation and follows through so guidance does not end with a mere instruction."
+        ],
+        "bullets": [
+          "Pervasive: needed at every level where superiors guide subordinates",
+          "Continuous: guidance is needed while work is being done",
+          "Human element: directing deals with people, not only machines",
+          "Elements: supervision, motivation, leadership, communication"
+        ],
+        "callout": "Exam trap: directing is the function performed while work is in progress, unlike planning which is done in advance."
+      },
+      {
+        "heading": "Supervision and Motivation including Maslow",
+        "paragraphs": [
+          "Supervision means overseeing the work of subordinates, guiding them, maintaining discipline and solving their day-to-day problems. A supervisor links top management with workers, issues instructions, ensures quality and quantity goals, and keeps a close eye on performance.",
+          "Motivation is the process of stimulating people to act in a desired way. Financial incentives such as wages, bonus and profit sharing meet economic needs. Non-financial incentives such as recognition, participation, job enrichment and status meet social and psychological needs. Maslow arranged needs in a hierarchy that must be understood before incentives are designed."
+        ],
+        "bullets": [
+          "Supervision: guidance, oversight, instruction and problem solving at work",
+          "Financial incentives: pay, bonus, commission, retirement benefits",
+          "Non-financial incentives: recognition, participation, career growth, job security",
+          "Motivated employees work willingly and efficiently towards goals"
+        ],
+        "table": {
+          "caption": "Maslow's hierarchy of needs from bottom to top",
+          "headers": [
+            "Level",
+            "Need",
+            "Workplace example"
+          ],
+          "rows": [
+            [
+              "1",
+              "Physiological",
+              "Food, clothing, shelter; wages sufficient for basic living"
+            ],
+            [
+              "2",
+              "Safety",
+              "Job security, safe workplace, insurance and stable income"
+            ],
+            [
+              "3",
+              "Social or belongingness",
+              "Acceptance by team, friendship and group membership"
+            ],
+            [
+              "4",
+              "Esteem",
+              "Self-respect, recognition, prestige and status at work"
+            ],
+            [
+              "5",
+              "Self-actualisation",
+              "Realising one's full potential, creativity and personal growth"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Leadership Styles",
+        "paragraphs": [
+          "Leadership is the ability to influence people to willingly strive for group goals. An autocratic leader centralises authority, decides alone and expects obedience; this can be quick in crises but suppresses initiative. A democratic leader consults subordinates, encourages participation and builds morale.",
+          "A laissez-faire or free-rein leader gives followers full freedom to decide and implement, intervening rarely. The best style depends on followers, situation and urgency, and managers often blend approaches rather than follow one label rigidly."
+        ],
+        "bullets": [
+          "Autocratic: centralised decisions, orders and close control",
+          "Democratic: consultation, participation and shared decision making",
+          "Laissez-faire: maximum freedom to subordinates, minimal interference",
+          "Leadership differs from supervision because it influences attitudes and willingness"
+        ]
+      },
+      {
+        "heading": "Communication and Its Barriers",
+        "paragraphs": [
+          "Communication is the exchange of facts, ideas and opinions through a sender, encoding, message, channel, receiver, decoding and feedback. Formal communication follows official channels by authority, while informal communication through the grapevine is fast, social and often inaccurate.",
+          "Barriers include semantic barriers from badly expressed messages, symbols with different meanings and differing perceptions; psychological barriers such as prejudice and inattention; organisational barriers like complex hierarchy and rules; and personal barriers such as fear of authority and lack of confidence."
+        ],
+        "bullets": [
+          "Semantic: poor wording, ambiguous symbols, different perceptions",
+          "Psychological: premature evaluation, distrust, lack of attention",
+          "Organisational: rigid rules, status hierarchy, complex structure",
+          "Remedies: clarify ideas, use feedback, listen carefully, simplify language and remain consistent"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Unpaid canteen workers lose interest",
+        "problem": "Canteen workers say wages do not cover basic needs and there is no safety gear. The owner offers a praise certificate only. Use Maslow to evaluate the response.",
+        "solutionSteps": [
+          "Unmet physiological needs for adequate wages and safety needs for protection are lower-level needs",
+          "Recognition relates to esteem, a higher need, and cannot motivate well while lower needs remain unsatisfied",
+          "The owner should first ensure fair wages, rest breaks and safe equipment, then add recognition and participation"
+        ],
+        "finalAnswer": "Maslow's hierarchy is violated; meet basic and safety needs before relying on esteem incentives."
+      },
+      {
+        "title": "Case: Silent team under an autocratic foreman",
+        "problem": "Workers obey but never suggest improvements, accidents are hidden from a strict foreman, and quality complaints rise. Suggest directing changes.",
+        "solutionSteps": [
+          "Pure autocratic leadership suppresses initiative and honest communication, creating personal and psychological barriers",
+          "The foreman should adopt a more democratic style: consult workers, encourage safe reporting and give feedback",
+          "Supervision should guide and solve problems, not only issue orders, so latent safety problems surface early"
+        ],
+        "finalAnswer": "Shift towards democratic leadership and open communication to restore initiative, trust and quality."
+      }
+    ],
+    "rapidRevision": [
+      "Directing: instructing, guiding and leading people while work proceeds",
+      "Elements: supervision, motivation, leadership, communication",
+      "Principles: maximise contribution, harmony, unity of command, appropriate supervision, formal organisation, follow-through",
+      "Maslow bottom to top: physiological, safety, social, esteem, self-actualisation",
+      "Financial incentives meet economic needs; non-financial meet psychological and social needs",
+      "Leadership styles: autocratic, democratic, laissez-faire or free-rein",
+      "Formal communication follows official authority; informal grapevine is fast but unreliable",
+      "Barriers: semantic, psychological, organisational, personal; feedback reduces misunderstanding"
+    ],
+    "mnemonics": [
+      "Maslow bottom-up: Please Send Snacks Every Saturday - Physiological, Safety, Social, Esteem, Self-actualisation",
+      "Barriers SPOP: Semantic, Psychological, Organisational, Personal barriers block communication"
+    ],
+    "ncertHighlights": [
+      "Trap: supervision is overseeing and guiding work; leadership is influencing willingness towards goals",
+      "Trap: free-rein is laissez-faire leadership with least interference, not leaderless chaos by definition",
+      "Trap: safety needs come before social and esteem needs in Maslow's ascending hierarchy",
+      "CUET focus: feedback is essential in communication; without it the sender never knows if decoding matched encoding"
+    ],
+    "faqs": [
+      {
+        "question": "What are the elements of directing?",
+        "answer": "Supervision, motivation, leadership and communication are the four elements through which directing guides people during execution of work."
+      },
+      {
+        "question": "How do financial and non-financial incentives differ?",
+        "answer": "Financial incentives are monetary rewards such as wages, bonus and profit sharing. Non-financial incentives such as recognition, participation and job enrichment satisfy social and psychological needs."
+      },
+      {
+        "question": "What is a semantic barrier?",
+        "answer": "It arises when words or symbols are badly expressed, ambiguous or perceived differently by sender and receiver, so the intended meaning is lost."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-8-controlling",
+    "slug": "controlling",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 8,
+    "title": "Controlling",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (lebs1)",
+        "readerHref": "/reader?book=lebs1&ch=8&title=Class%2012%20Business%20Studies%20%E2%80%94%20Controlling",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs108.pdf"
+      }
+    ],
+    "excerpt": "Ensuring that performance matches plans: standards, measurement, deviation analysis and corrective action.",
+    "readTime": "8 min",
+    "keyTakeaway": "Controlling is measuring performance against standards, comparing actual with planned, analysing deviations and taking corrective action. Planning sets standards and controlling checks them, so the two are inseparable. Management by exception and critical point control help managers focus only on significant deviations.",
+    "sections": [
+      {
+        "heading": "Meaning and Importance",
+        "paragraphs": [
+          "Controlling means ensuring that events conform to plans by measuring performance, comparing it with standards and correcting significant deviations. It is a forward-looking function because corrective action improves future performance even though it detects deviations in the past.",
+          "Controlling helps in achieving organisational goals by monitoring progress, facilitates coordination by keeping departments within plans, improves employee motivation when standards and rewards are linked, and supports future planning through lessons learned."
+        ],
+        "bullets": [
+          "Ends at actual performance: measurement and correction happen after action begins",
+          "Forward-looking in effect because correction prevents future deviation",
+          "Ensures resources are used efficiently and effectively",
+          "Acts as a watchdog keeping activities within accepted limits"
+        ],
+        "callout": "Exam trap: controlling is not only fault-finding in the past; its purpose is corrective action for better future performance."
+      },
+      {
+        "heading": "Steps in the Controlling Process",
+        "paragraphs": [
+          "Standards are set first in quantitative or qualitative terms, such as units to produce, cost per unit, quality levels or time to deliver. Actual performance is then measured through reports, observation, budgets or personal inspection so that comparison is possible.",
+          "Actual performance is compared with standards to find deviations. Significant deviations are analysed for causes, and corrective action is taken such as changing methods, retraining, revising standards if they were unrealistic, or acting on the source of deviation."
+        ],
+        "bullets": [
+          "Setting performance standards: quantity, quality, time and cost",
+          "Measuring actual performance regularly and accurately",
+          "Comparing actual with standard to identify deviation",
+          "Analysing causes and taking corrective action"
+        ],
+        "table": {
+          "caption": "Controlling steps in a production example",
+          "headers": [
+            "Step",
+            "Action",
+            "Example"
+          ],
+          "rows": [
+            [
+              "1. Standards",
+              "Set measurable targets",
+              "Produce 1,000 packets a day at a set cost"
+            ],
+            [
+              "2. Measure",
+              "Record actual performance",
+              "Daily production report shows 820 packets"
+            ],
+            [
+              "3. Compare and analyse",
+              "Find size and cause of deviation",
+              "Shortfall traced to machine breakdown and absenteeism"
+            ],
+            [
+              "4. Correct",
+              "Act after analysis",
+              "Repair schedule, overtime plan and new work roster"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Relationship Between Planning and Controlling",
+        "paragraphs": [
+          "Planning without controlling is blind, and controlling without planning is aimless. Planning lays down standards, while controlling checks whether activities conform to them. When deviations are found, controlling may also lead to revised plans.",
+          "Both functions are interdependent and forward-looking in purpose. Planning is the first function to begin and controlling is the last, yet control information improves the next round of planning. This loop continues in every organisation."
+        ],
+        "bullets": [
+          "Planning sets the course and standards",
+          "Controlling evaluates progress against those standards",
+          "Deviations can trigger corrective action or plan revision",
+          "No controlling means no assurance that plans are being followed"
+        ]
+      },
+      {
+        "heading": "Techniques, Exception and Critical Points",
+        "paragraphs": [
+          "Techniques include personal observation, budgets that set financial limits, ratio analysis of financial statements, break-even analysis linking cost, volume and profit, and audits that check records impartially. Each technique trades detail against cost and speed.",
+          "Management by exception means a manager intervenes only when deviation exceeds a set limit, saving time for important matters. Critical point control focuses on key areas whose results determine overall success, such as quality of a key component or delivery of a major order."
+        ],
+        "bullets": [
+          "Budgets and ratios turn plans into measurable financial standards",
+          "Management by exception: act only on deviations beyond tolerance",
+          "Critical point control: watch key result areas closely",
+          "Controlling must be economical, accurate and timely to be useful"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Sales target missed by a region",
+        "problem": "A footwear firm sets a monthly target of 5,000 pairs for its east region. Actual sales are 3,800 pairs, while other regions meet targets. The manager stops all advertising nationally. Evaluate the controlling response.",
+        "solutionSteps": [
+          "Target is the standard and 3,800 is measured performance, showing a notable deviation",
+          "Analysis should first find causes in the east region such as stock shortage, weak dealer network or local competitor offers",
+          "Corrective action should be focused on the cause, not a blanket national stop that punishes performing regions"
+        ],
+        "finalAnswer": "Compare, analyse causes and correct the specific deviation; indiscriminate action is poor controlling."
+      },
+      {
+        "title": "Case: Small daily errors, one big quality failure",
+        "problem": "A food packer ignores minor weight variation in each packet but a large consignment is rejected for underweight. Which controlling ideas were missed?",
+        "solutionSteps": [
+          "Critical point control was missed because packet weight is a key result area for a food firm",
+          "Management by exception was misused: routine small deviations accumulated into a significant failure",
+          "Corrective action needs tighter standards, sampling and machine calibration at the critical point"
+        ],
+        "finalAnswer": "Focus control on critical points and deviations beyond tolerance before they become costly failures."
+      }
+    ],
+    "rapidRevision": [
+      "Controlling: measure performance, compare with standards, analyse deviations, take corrective action",
+      "Importance: goal achievement, coordination, efficiency, motivation and learning for future plans",
+      "Standards can be targets for output, cost, quality, time and profit",
+      "Planning sets standards; controlling checks conformity - they are interdependent",
+      "Controlling is forward-looking because correction improves the future",
+      "Management by exception: intervene only beyond set limits",
+      "Critical point control: monitor key result areas closely",
+      "Techniques: observation, budgets, ratio analysis, break-even analysis, audit"
+    ],
+    "mnemonics": [
+      "Controlling steps: Some Real Companies Analyse Correctly - Standards, Measure performance, Compare, Analyse deviations, Corrective action",
+      "Exception only, Critical always: management by exception acts only beyond tolerance, critical points are watched always"
+    ],
+    "ncertHighlights": [
+      "Trap: controlling without planning is impossible because there would be no standards to compare against",
+      "Trap: management by exception does not mean ignoring all control; it means acting only on significant deviation",
+      "Trap: break-even analysis relates cost, volume and profit and helps judge a safe level of activity",
+      "CUET focus: corrective action follows analysis of causes, not blind punishment for every deviation"
+    ],
+    "faqs": [
+      {
+        "question": "Why is controlling called a forward-looking function?",
+        "answer": "Although deviations are detected in past performance, corrective action is taken to improve future performance and prevent recurrence."
+      },
+      {
+        "question": "What is management by exception?",
+        "answer": "It is controlling only significant deviations beyond a set tolerance and leaving routine performance to subordinates, so managers save attention for important matters."
+      },
+      {
+        "question": "How are planning and controlling related?",
+        "answer": "Planning lays down objectives and standards, and controlling measures actual performance against them and corrects deviations. They depend on each other."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-9-marketing",
+    "slug": "marketing",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 9,
+    "title": "Marketing",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter PDF (lebs2) - Marketing",
+        "readerHref": "/reader?book=lebs2&ch=3&title=Class%2012%20Business%20Studies%20%E2%80%94%20Marketing",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs203.pdf"
+      }
+    ],
+    "excerpt": "Marketing is identifying and satisfying customer needs profitably: concepts, functions, branding and distribution channels.",
+    "readTime": "9 min",
+    "keyTakeaway": "Marketing is the process of identifying customer needs and satisfying them through product, price, place and promotion so that customer value and satisfaction create profitable exchange. It begins before production with research and continues after sale with service. Selling is only one exchange function within marketing.",
+    "sections": [
+      {
+        "heading": "Meaning and Marketing Concepts",
+        "paragraphs": [
+          "Marketing means activities that facilitate exchange and create customer value by identifying needs, designing products, setting prices, informing buyers and delivering goods at convenient places. The aim is not simply to sell what exists, but to discover what customers value and provide it profitably.",
+          "Customer value is the difference between benefits from ownership and costs of obtaining the product, and satisfaction compares perceived performance with expectations. Firms target chosen groups of customers whose needs they can serve better than competitors."
+        ],
+        "bullets": [
+          "Customer needs and wants drive product design",
+          "Target market: group of customers firm chooses to serve",
+          "Customer value and satisfaction sustain repeat buying",
+          "Marketing starts before production and extends beyond sale"
+        ],
+        "callout": "Exam trap: marketing is wider than selling and advertising; it includes research, product planning, pricing, distribution and after-sale service."
+      },
+      {
+        "heading": "Five Marketing Philosophies",
+        "paragraphs": [
+          "The production concept assumes buyers favour widely available low-cost products, so the firm focuses on efficient production and distribution. The product concept assumes buyers favour quality and features, so the firm improves the product, sometimes ignoring what customers actually need.",
+          "The selling concept assumes buyers will not buy enough unless persuaded through aggressive selling. The marketing concept puts customer needs at the centre and seeks satisfaction profitably. The societal marketing concept adds social welfare and environmental responsibility to customer satisfaction and profit."
+        ],
+        "bullets": [
+          "Production: availability and low cost",
+          "Product: quality and features above all",
+          "Selling: push persuasion to create sales",
+          "Marketing and societal marketing: customer needs, the latter with social welfare"
+        ],
+        "table": {
+          "caption": "Marketing philosophies and their focus",
+          "headers": [
+            "Concept",
+            "Central belief",
+            "Risk or limitation"
+          ],
+          "rows": [
+            [
+              "Production concept",
+              "Consumers prefer available, affordable products",
+              "May ignore quality changes and customer taste"
+            ],
+            [
+              "Product concept",
+              "Consumers prefer superior quality and features",
+              "May overlook customer needs and affordability"
+            ],
+            [
+              "Selling concept",
+              "Consumers must be persuaded and promoted to buy",
+              "Focuses on selling existing goods, not satisfaction"
+            ],
+            [
+              "Marketing concept",
+              "Success comes from identifying and satisfying target customers profitably",
+              "Needs research and integration of all departments"
+            ],
+            [
+              "Societal marketing concept",
+              "Balance profit, consumer satisfaction and social welfare",
+              "Requires responsibility towards environment and society"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Functions of Marketing",
+        "paragraphs": [
+          "Exchange functions of buying and selling transfer ownership, while physical supply functions of transportation and warehousing move goods to the right place and time and store them near customers. Standardisation and grading set quality benchmarks so buyers can trust specifications.",
+          "Facilitating functions include financing through credit from banks and suppliers, bearing market risks of price change and damage, and gathering market information about demand, competitors and trends. Together these functions bridge the gap between producer and consumer."
+        ],
+        "bullets": [
+          "Exchange: buying and selling create ownership transfer",
+          "Physical supply: transport and warehousing create place and time utility",
+          "Facilitating: financing, risk bearing, market information, standardisation and grading",
+          "Functions connect production with consumption efficiently"
+        ]
+      },
+      {
+        "heading": "Branding, Packaging, Labelling and Channels",
+        "paragraphs": [
+          "A brand is a name, term, sign or design that identifies a seller's product and distinguishes it from rivals. Branding helps recall, quality assurance and advertising, though it can increase cost. Packaging protects goods, aids handling and promotes the product at the shelf.",
+          "Labelling describes contents, price, manufacturer, expiry and usage, helping buyers compare and protecting health and safety. Distribution channels move goods from manufacturer to consumer through intermediaries such as wholesalers and retailers; direct channels have no middleman, indirect channels use one or more levels."
+        ],
+        "bullets": [
+          "Brand: identity that distinguishes and builds trust",
+          "Packaging: protection, convenience and promotion",
+          "Labelling: information on contents, price, maker and expiry",
+          "Channels: direct zero-level to multi-level through wholesalers and retailers"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Soap maker pushing unsold stock",
+        "problem": "A soap maker has excess stock of a harsh soap. Its sales team offers discounts and door-to-door persuasion though customers ask for mild, skin-friendly soap. Which concept is this?",
+        "solutionSteps": [
+          "The firm focuses on selling existing stock through persuasion, reflecting the selling concept",
+          "Customer needs for mildness are being ignored, so satisfaction and repeat purchase will stay low",
+          "Under the marketing concept it should research needs, reformulate or launch a mild variant and then promote its real benefits"
+        ],
+        "finalAnswer": "This is the selling concept; the marketing concept would begin with customer needs and product adaptation."
+      },
+      {
+        "title": "Case: Fresh paneer needs a channel",
+        "problem": "A dairy makes fresh paneer that spoils quickly. It must reach neighbourhood stores by morning without a long chain. Choose channel and related functions.",
+        "solutionSteps": [
+          "A short or direct channel from dairy to retailers suits perishable goods needing speed",
+          "Warehousing is minimal cold storage, while transportation and timely delivery create place and time utility",
+          "Packaging and labelling must show weight, expiry and storage instructions to protect customers"
+        ],
+        "finalAnswer": "Use a short channel with fast transport, cold handling and clear labelling for a perishable product."
+      }
+    ],
+    "rapidRevision": [
+      "Marketing: identify needs and satisfy target customers profitably through exchange",
+      "Concepts in order: production, product, selling, marketing, societal marketing",
+      "Functions: exchange, physical supply, facilitating such as financing, risk and market information",
+      "Customer value is benefits minus costs; satisfaction compares performance with expectations",
+      "Branding identifies and distinguishes; packaging protects and promotes; labelling informs",
+      "Channels: direct zero-level, one-level through retailer, two-level through wholesaler and retailer",
+      "Physical distribution: order processing, transportation, warehousing, inventory control",
+      "Marketing is broader than selling or advertising alone"
+    ],
+    "mnemonics": [
+      "Concepts PPSMS: Production, Product, Selling, Marketing, Societal marketing - People Prefer Selling Marketing Socially",
+      "Functions: Exchange, Physical, Facilitating - Every Physical Facility helps Exchange happen"
+    ],
+    "ncertHighlights": [
+      "Trap: product concept firms may perfect features customers did not ask for",
+      "Trap: selling concept pushes existing products, marketing concept starts with customer needs",
+      "Trap: a retailer-only route is one-level channel, while wholesaler plus retailer is two-level",
+      "CUET focus: labelling must carry statutory and usage information, not only an attractive design"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between marketing and selling?",
+        "answer": "Selling is transferring ownership through promotion and persuasion. Marketing is wider: it identifies needs, designs the offer, prices, distributes and services customers profitably."
+      },
+      {
+        "question": "What is societal marketing concept?",
+        "answer": "It aims to balance firm profit, customer satisfaction and social welfare, including environmental protection and long-term public interest."
+      },
+      {
+        "question": "Why is branding useful?",
+        "answer": "A brand identifies the product, distinguishes it from competitors, assures quality, aids recall and makes advertising and repeat buying easier."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-10-marketing-mix",
+    "slug": "marketing-mix",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 10,
+    "title": "Marketing Mix",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "lebs2",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Marketing PDF (lebs2) - Marketing Mix section",
+        "readerHref": "/reader?book=lebs2&ch=3&title=Class%2012%20Business%20Studies%20%E2%80%94%20Marketing%20Mix",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/lebs203.pdf"
+      }
+    ],
+    "excerpt": "The four controllable Ps - product, price, place and promotion - blending them for a chosen target market.",
+    "readTime": "9 min",
+    "keyTakeaway": "The marketing mix is the blend of product, price, place and promotion decisions used to satisfy a target market. Product covers core, actual and augmented benefits; price must cover costs, match value and competition; place delivers the offer conveniently; promotion informs and persuades through advertising, personal selling, sales promotion and public relations.",
+    "sections": [
+      {
+        "heading": "What the Marketing Mix Means",
+        "paragraphs": [
+          "The marketing mix is the set of controllable marketing variables that a firm blends to create the desired response from its target market. Unlike general environment forces, these decisions are largely within the firm's control and must be adjusted together, not in isolation.",
+          "A firm may have a fine product but fail if price is unaffordable, distribution is absent or promotion never reaches buyers. McCarthy's 4Ps framework remains the standard examination tool because cases usually hide clues inside product, price, place or promotion."
+        ],
+        "bullets": [
+          "Product: what is offered to satisfy needs",
+          "Price: amount charged in exchange for the offer",
+          "Place: making the offer available at convenient locations",
+          "Promotion: communicating value and persuading buyers"
+        ],
+        "callout": "Exam trap: the 4Ps are controllable by the firm, while competitors, income levels and laws belong to the environment."
+      },
+      {
+        "heading": "Product Decisions",
+        "paragraphs": [
+          "A product has levels. The core product is the basic benefit sought, such as thirst relief from a cold drink. The actual product includes its quality, features, design, brand name and packaging. The augmented product adds services such as warranty, after-sale service, delivery and installation.",
+          "Product decisions include branding, packaging and labelling, range and assortment, quality standards and warranties. A durable washing machine brand strengthens its augmented element through home service and extended warranty, which can outweigh a small price advantage of rivals."
+        ],
+        "bullets": [
+          "Core: central benefit or need satisfaction",
+          "Actual: quality, features, design, brand and packaging",
+          "Augmented: warranty, service, delivery and after-sale support",
+          "Branding, packaging and labelling shape the actual product"
+        ]
+      },
+      {
+        "heading": "Price and Place Decisions",
+        "paragraphs": [
+          "Price is influenced by cost of production, utility and demand, competition, government rules, pricing objectives and the image of the product. A firm must cover costs and earn profit while staying within what target customers perceive as fair value. Discounts, credit terms and product-line pricing are part of price decisions.",
+          "Place decisions select channels and physical distribution so goods are available at the right place and time in desired quantities. Intermediaries such as wholesalers and retailers reduce contact burden for producers, while direct selling and e-commerce cut levels but need logistics and service capability."
+        ],
+        "bullets": [
+          "Price factors: cost, demand, competition, objectives and regulation",
+          "Place: channel choice and physical distribution systems",
+          "Right quantity, right place, right time create place utility",
+          "Intermediaries add cost but also reach, storage and selling effort"
+        ],
+        "table": {
+          "caption": "Identifying the P from a case clue",
+          "headers": [
+            "P",
+            "Decision clue",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Product",
+              "Features, brand, packaging, warranty and service",
+              "Two-year warranty and quick home repair"
+            ],
+            [
+              "Price",
+              "Charge, discount, credit terms and perceived value",
+              "Festival discount with no-cost instalments"
+            ],
+            [
+              "Place",
+              "Channel, availability and delivery convenience",
+              "Sold through neighbourhood stores and a website"
+            ],
+            [
+              "Promotion",
+              "Advertising, personal selling, sales promotion or public relations",
+              "Free sample, salesperson demo and press release"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Promotion Decisions",
+        "paragraphs": [
+          "Promotion communicates the offer and persuades buyers. Advertising is impersonal mass communication through media and builds awareness but cannot answer individual queries. Personal selling is two-way interpersonal communication that clarifies doubts and closes sales, though it costs more per contact.",
+          "Sales promotion uses short-term incentives such as discounts, coupons, free samples and contests to encourage quicker buying. Public relations builds a favourable image through press releases, events and goodwill activities without direct selling pressure. Effective mixes combine these tools according to product and buyers."
+        ],
+        "bullets": [
+          "Advertising: impersonal, mass media, awareness building",
+          "Personal selling: interpersonal, feedback-rich, higher cost",
+          "Sales promotion: short-term incentives to speed purchase",
+          "Public relations: image and goodwill with public and media"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Premium mixer grinder launch",
+        "problem": "A firm launches a mixer grinder at a price above rivals, sells through kitchen stores, demonstrates it in homes and gives a three-year service warranty. Identify the four Ps.",
+        "solutionSteps": [
+          "Product is the grinder with features, brand and augmented warranty and service",
+          "Higher price signals quality if target buyers value durability and service",
+          "Place is kitchen stores chosen for demonstration impact, promotion is personal selling along with advertising"
+        ],
+        "finalAnswer": "Product includes augmented service, price is premium, place is selective stores and promotion relies on personal selling."
+      },
+      {
+        "title": "Case: Rural shampoo sachets",
+        "problem": "A shampoo firm packs low-price sachets, distributes them through village kirana stores and bicycle sellers, and advertises on local radio. Explain the mix logic.",
+        "solutionSteps": [
+          "Sachet packaging lowers the cash outlay while keeping the core benefit of shampoo for low-income buyers",
+          "Village stores and mobile sellers create place utility where big supermarkets are absent",
+          "Local radio advertising informs first-time users in their language and habits"
+        ],
+        "finalAnswer": "Pack size affects price and product, rural channels fix place, and local advertising completes promotion for the chosen segment."
+      }
+    ],
+    "rapidRevision": [
+      "Marketing mix: product, price, place, promotion blended for a target market",
+      "Product levels: core benefit, actual product, augmented services such as warranty",
+      "Price factors: cost, demand, competition, objectives, perceived value and government control",
+      "Place: channels and physical distribution for right product, place, time and quantity",
+      "Promotion tools: advertising, personal selling, sales promotion, public relations",
+      "Advertising is impersonal mass communication; personal selling is interpersonal",
+      "Sales promotion is short-term incentive; public relations builds goodwill and image",
+      "All four Ps must be consistent with each other and with the target segment"
+    ],
+    "mnemonics": [
+      "4Ps: Product, Price, Place, Promotion - Please Provide Products Promptly",
+      "Product levels CAA: Core benefit, Actual features, Augmented service"
+    ],
+    "ncertHighlights": [
+      "Trap: warranty and after-sale service belong to augmented product, not to promotion",
+      "Trap: a free sample is sales promotion and a short-term incentive, not advertising",
+      "Trap: distribution through retailers is place, even if retailers also display posters",
+      "CUET focus: public relations builds image and goodwill and is not paid direct advertising"
+    ],
+    "faqs": [
+      {
+        "question": "What are the three levels of a product?",
+        "answer": "The core product is the basic benefit, the actual product includes quality, features, design, brand and packaging, and the augmented product adds warranty, service, delivery and other support."
+      },
+      {
+        "question": "How is personal selling different from advertising?",
+        "answer": "Personal selling is two-way interpersonal communication that can answer objections and adapt to the buyer. Advertising is impersonal mass communication through media to many people at once."
+      },
+      {
+        "question": "Why must the four Ps be consistent?",
+        "answer": "Buyers judge the whole offer. A premium product at a very low price in a poor outlet with no information creates confusion and weakens perceived value."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-11-consumer-protection",
+    "slug": "consumer-protection",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 11,
+    "title": "Consumer Protection",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Class 12 Business Studies Books (lebs2)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook.php?lebs2=0-7"
+      }
+    ],
+    "excerpt": "Rights, responsibilities and redressal under the Consumer Protection Act 2019, plus marks of quality and role of consumer organisations.",
+    "readTime": "9 min",
+    "keyTakeaway": "Consumer protection safeguards buyers against unsafe goods, deficient services and unfair trade practices. The Consumer Protection Act 2019 recognises rights to safety, information, choice, being heard, redressal and consumer education, and provides District, State and National Commissions. Consumers also act responsibly by informing themselves, checking marks and using redressal promptly.",
+    "sections": [
+      {
+        "heading": "Why Consumers Need Protection",
+        "paragraphs": [
+          "Consumers face complex products, persuasive advertising, standard-form contracts and unequal bargaining power against large sellers. Exploitation can take the form of defective goods, deficient services, unfair trade practices, restrictive practices and misleading claims about price, quality or safety.",
+          "Protection is needed because of ignorance, illiteracy, complexity of goods, widespread malpractices and lack of organisation among consumers. Awareness campaigns, standard marks and a legal redressal system together reduce this imbalance."
+        ],
+        "bullets": [
+          "Unsafe products and deficient services harm health and money",
+          "Misleading advertising and hidden charges exploit buyers",
+          "Consumers are often unorganised against organised sellers",
+          "Protection balances information, choice and remedy"
+        ],
+        "callout": "Exam trap: under the Consumer Protection Act 2019, do not quote the old 1986 pecuniary limits; NCERT-based answers now use District up to Rs 1 crore, State Rs 1-10 crore, National above Rs 10 crore."
+      },
+      {
+        "heading": "Rights of Consumers under CPA 2019",
+        "paragraphs": [
+          "The right to safety protects against goods and services hazardous to life and property. The right to be informed requires disclosure of quality, quantity, potency, purity, standard and price so buyers can choose wisely. The right to choose means access to a variety of goods at competitive prices without forced purchase.",
+          "The right to be heard ensures consumer grievances receive attention at appropriate forums. The right to seek redressal gives protection against unfair practices and compensation for loss. The right to consumer education helps consumers know their rights and remedies and act knowledgeably."
+        ],
+        "bullets": [
+          "Safety, information and choice protect purchase decisions",
+          "Being heard and redressal protect after purchase",
+          "Consumer education builds long-term awareness",
+          "Rights must be used with corresponding responsibilities"
+        ]
+      },
+      {
+        "heading": "Redressal Forums and Reliefs",
+        "paragraphs": [
+          "A consumer can approach District Commission for claims up to Rs 1 crore, State Commission for more than Rs 1 crore up to Rs 10 crore, and National Commission for above Rs 10 crore, based on the value of goods or services and compensation claimed. Complaints can be filed by a consumer, registered consumer association, government or legal representative in specified situations.",
+          "Reliefs may include removal of defect, replacement of goods, refund of price, compensation for loss or injury, discontinuation of unfair practice and correction of misleading advertisement. Consumer organisations and NGOs also help consumers through awareness, guidance, testing support and representation."
+        ],
+        "bullets": [
+          "District Commission: up to Rs 1 crore",
+          "State Commission: above Rs 1 crore and up to Rs 10 crore",
+          "National Commission: above Rs 10 crore",
+          "Reliefs include refund, replacement, compensation and stopping unfair practices"
+        ],
+        "table": {
+          "caption": "Three-tier redressal machinery under CPA 2019 as in NCERT",
+          "headers": [
+            "Forum",
+            "Pecuniary jurisdiction",
+            "Typical complaint"
+          ],
+          "rows": [
+            [
+              "District Commission",
+              "Up to Rs 1 crore",
+              "Defective appliance bought for Rs 40,000"
+            ],
+            [
+              "State Commission",
+              "More than Rs 1 crore, up to Rs 10 crore",
+              "Housing defect claim valued at Rs 3 crore"
+            ],
+            [
+              "National Commission",
+              "More than Rs 10 crore",
+              "Large-scale deficiency claim above Rs 10 crore"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Responsibilities, Standards and Organisations",
+        "paragraphs": [
+          "Consumers should inform themselves about products and standard marks, be alert against unfair offers, ask questions, read labels and manuals, use products properly, insist on cash memo or bill, and file complaints promptly with evidence. They should also respect the environment and avoid unsafe or wasteful practices.",
+          "Standard marks assure quality: ISI for industrial products, Agmark for agricultural commodities and Hallmark for jewellery are classic NCERT examples. Consumer organisations publish comparisons, campaign against malpractices, represent consumers and spread education, strengthening protection beyond individual complaints."
+        ],
+        "bullets": [
+          "Responsibilities: be informed, alert, ask, read labels, keep bills, complain promptly",
+          "ISI mark: industrial goods standard; Agmark: farm produce; Hallmark: precious metal jewellery",
+          "Consumer organisations educate, test guidance and represent buyers",
+          "Government standards and legal forums support but do not replace alert consumers"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Defective refrigerator claim",
+        "problem": "A buyer purchased a refrigerator for Rs 48,000. It repeatedly fails, the dealer refuses repair and replacement, and the buyer seeks refund plus compensation. Which forum and rights apply?",
+        "solutionSteps": [
+          "Rights to safety, information and redressal are involved because a deficient defective product was supplied",
+          "The claim value is up to Rs 1 crore, so the District Commission has jurisdiction",
+          "Reliefs sought can include removal of defect, replacement or refund and compensation, supported by bill and complaint record"
+        ],
+        "finalAnswer": "File before the District Commission for refund or replacement and compensation under the rights to redressal and safety."
+      },
+      {
+        "title": "Case: Misleading health drink advertisement",
+        "problem": "An advertisement claims a drink cures illness and doubles height in a week, without evidence. Parents feel cheated after buying it. Identify violated rights and responsibilities.",
+        "solutionSteps": [
+          "Right to be informed is violated because benefits are exaggerated without truthful disclosure",
+          "Right to safety may also be involved if consumption poses health risk",
+          "Parents should keep advertisement proof and bill, complain to a consumer forum or organisation, and check standard marks before buying"
+        ],
+        "finalAnswer": "Misleading claims violate information and safety rights; documented complaint and responsible checking are the remedy."
+      }
+    ],
+    "rapidRevision": [
+      "Consumer Protection Act 2019 replaced the 1986 Act with a stronger three-tier system",
+      "Six rights: safety, informed, choose, be heard, seek redressal, consumer education",
+      "District Commission up to Rs 1 crore; State up to Rs 10 crore; National above Rs 10 crore",
+      "Reliefs: repair, replacement, refund, compensation, stop unfair trade practice",
+      "Responsibilities: inform yourself, be alert, ask questions, read labels, keep bills, complain promptly",
+      "Standard marks: ISI for industrial products, Agmark for agriculture, Hallmark for gold jewellery",
+      "Consumer organisations spread awareness, guide complaints and represent consumers",
+      "Exploitation forms: defective goods, deficient services, unfair and restrictive practices"
+    ],
+    "mnemonics": [
+      "Six rights: Safety, Information, Choice, Hearing, Redressal, Education - SIC HERE",
+      "Forums 1-10 rule: District up to 1 crore, State 1 to 10 crore, National above 10 crore"
+    ],
+    "ncertHighlights": [
+      "Trap: do not use old CPA 1986 limits of Rs 20 lakh and Rs 1 crore in fresh NCERT-aligned answers",
+      "Trap: right to choose is denied when a seller forces a tied product or refuses alternatives",
+      "Trap: ISI, Agmark and Hallmark are standard marks, not brand names",
+      "CUET focus: consumer responsibilities include reading labels and filing complaints with evidence promptly"
+    ],
+    "faqs": [
+      {
+        "question": "Which commission hears a claim of Rs 5 crore?",
+        "answer": "The State Commission, because its pecuniary jurisdiction under the Consumer Protection Act 2019 covers claims above Rs 1 crore and up to Rs 10 crore."
+      },
+      {
+        "question": "What is the right to seek redressal?",
+        "answer": "It is the right to protection against unfair practices and to relief such as refund, replacement or compensation through consumer forums when goods or services cause loss."
+      },
+      {
+        "question": "What do consumer organisations do?",
+        "answer": "They spread awareness, publish comparative information, guide and support complainants, campaign against malpractices and represent consumer interests before authorities."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-12-businessstudies",
+    "id": "c12-businessstudies-12-entrepreneurship-development",
+    "slug": "entrepreneurship-development",
+    "classGrade": 12,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 12,
+    "title": "Entrepreneurship Development",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": null,
+    "ncertChNum": null,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Class 12 Business Studies Books (lebs2)",
+        "readerHref": "/ncert",
+        "externalUrl": "https://ncert.nic.in/textbook.php?lebs2=0-7"
+      }
+    ],
+    "excerpt": "Who an entrepreneur is, the personal qualities behind enterprise, and the process from spotting an opportunity to launching a venture.",
+    "readTime": "9 min",
+    "keyTakeaway": "An entrepreneur is a person who brings together land, labour, capital and enterprise to start and run a venture, bearing risk while pursuing innovation and opportunity. Entrepreneurship development works through identifying opportunities, assessing feasibility, acquiring resources, setting up the enterprise and launching it, supported by economic, social, political and psychological factors.",
+    "sections": [
+      {
+        "heading": "Concept of Entrepreneur and Entrepreneurship",
+        "paragraphs": [
+          "An entrepreneur is an individual or group that initiates, organises, manages and controls a business undertaking, combining factors of production and bearing the risk of profit or loss. Entrepreneurship is the process of identifying opportunities, taking initiative and creating value through a new or improved venture.",
+          "Entrepreneurs are innovators who introduce new products, methods, markets, sources of supply or forms of organisation. An intrapreneur is an employee who acts entrepreneurially inside an existing organisation, while a manager mainly administers resources within an established framework."
+        ],
+        "bullets": [
+          "Entrepreneur: risk bearer and organiser of a new venture",
+          "Entrepreneurship: opportunity recognition, initiative and value creation",
+          "Innovation may be product, process, market or organisational",
+          "Intrapreneur acts within an existing firm; entrepreneur typically creates a new venture"
+        ],
+        "callout": "Exam trap: an entrepreneur is not merely a trader or manager; the defining marks are innovation, risk bearing and organising a new combination of resources."
+      },
+      {
+        "heading": "Characteristics and Functions",
+        "paragraphs": [
+          "Entrepreneurs typically show self-confidence, persistence, result orientation, risk taking, creativity, initiative, leadership and ability to marshal resources. They accept uncertainty because profit is not guaranteed, unlike wages or interest paid under contract.",
+          "Their main functions are innovation, risk bearing, organisation and management of the venture, resource mobilisation and coordination. They judge demand, arrange finance and technology, hire people, decide strategies and adapt when markets change."
+        ],
+        "bullets": [
+          "Self-confidence, perseverance and result orientation sustain effort",
+          "Moderate, calculated risk taking differs from gambling or reckless speculation",
+          "Innovation and opportunity seeking are central functions",
+          "Mobilising resources and organising production turn ideas into enterprises"
+        ]
+      },
+      {
+        "heading": "Process of Entrepreneurship Development",
+        "paragraphs": [
+          "The process begins with identifying a business opportunity through observation of unmet needs, technology change or gaps in supply. Feasibility assessment then examines technical possibility, market demand, financial viability, managerial capability and economic or social suitability before heavy investment.",
+          "After feasibility, the entrepreneur acquires resources such as land, labour, capital, technology and licences, sets up the enterprise by designing structure and processes, and launches operations through production, marketing and initial control systems. Feedback and adaptation continue after launch."
+        ],
+        "bullets": [
+          "Opportunity identification from needs and changes",
+          "Feasibility: technical, market, financial, managerial and economic checks",
+          "Resource acquisition and enterprise set-up",
+          "Launch, operation, feedback and growth adaptation"
+        ],
+        "table": {
+          "caption": "Entrepreneur compared with manager",
+          "headers": [
+            "Basis",
+            "Entrepreneur",
+            "Manager"
+          ],
+          "rows": [
+            [
+              "Main role",
+              "Creates a new venture or new combination",
+              "Administers an existing organisation efficiently"
+            ],
+            [
+              "Risk",
+              "Bears residual risk of profit or loss",
+              "Usually receives salary; risk lies mainly with owners"
+            ],
+            [
+              "Innovation",
+              "Introduces new products, methods or markets",
+              "May innovate, but mainly improves given systems"
+            ],
+            [
+              "Orientation",
+              "Opportunity and growth seeking",
+              "Goal achievement within established structure"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Factors Influencing and Role in Development",
+        "paragraphs": [
+          "Entrepreneurial growth is influenced by economic factors such as capital, infrastructure, demand and finance; social factors such as attitudes to risk, mobility and family support; political factors such as stable policy and incentives; technological factors such as research and know-how; and psychological factors such as achievement motivation.",
+          "Entrepreneurs promote economic development by creating jobs, increasing income and output, using local resources, spreading industry to regions, encouraging exports and innovation, and improving living standards. Government and institutional support through districts industries centres, training, credit and MSME promotion lowers entry barriers."
+        ],
+        "bullets": [
+          "Economic and technological conditions make ventures viable",
+          "Social attitudes and motivation encourage risk taking",
+          "Political stability and support schemes reduce barriers",
+          "Role: jobs, regional balance, innovation, exports and income growth"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: From repair skill to venture",
+        "problem": "A bicycle mechanic notices many e-cycle batteries fail locally and no authorised repair unit exists. She saves money, trains in battery diagnostics, registers a workshop and hires two technicians. Explain the process.",
+        "solutionSteps": [
+          "Unmet repair need is the identified opportunity emerging from technology change in transport",
+          "Feasibility checks cover demand, training, workshop cost, spare supply and pricing against distant service centres",
+          "Resource acquisition includes finance, premises, tools and trained labour before launch and marketing of the service"
+        ],
+        "finalAnswer": "Opportunity, feasibility assessment, resource mobilisation and launch convert a skill into an entrepreneurial venture."
+      },
+      {
+        "title": "Case: Employee launches a new delivery app inside a firm",
+        "problem": "A logistics employee designs a route-optimisation feature, persuades management, leads its pilot and shares savings from reduced fuel use. Is she an entrepreneur or intrapreneur?",
+        "solutionSteps": [
+          "She innovates within an existing organisation and does not own the main venture risk personally in the same way as a founder",
+          "Her behaviour shows initiative, opportunity recognition and leadership characteristic of entrepreneurship",
+          "Inside an established firm such a person is best called an intrapreneur"
+        ],
+        "finalAnswer": "She is an intrapreneur because entrepreneurial innovation is occurring inside an existing organisation."
+      }
+    ],
+    "rapidRevision": [
+      "Entrepreneur: organiser who bears risk and combines resources to create a venture",
+      "Entrepreneurship: identifying opportunities, innovating and creating value",
+      "Functions: innovation, risk bearing, organisation, management and resource mobilisation",
+      "Qualities: self-confidence, persistence, creativity, initiative, leadership and calculated risk taking",
+      "Process: identify opportunity, assess feasibility, acquire resources, set up, launch and adapt",
+      "Feasibility checks: technical, market, financial, managerial, economic and social viability",
+      "Influencing factors: economic, social, political, technological and psychological",
+      "Contribution: employment, income, regional development, innovation and exports"
+    ],
+    "mnemonics": [
+      "Entrepreneur functions RIM: Risk bearing, Innovation, Mobilising resources and managing",
+      "Process OFRL: Opportunity, Feasibility, Resources, Launch - entrepreneurs first observe feasibility before resources and launch"
+    ],
+    "ncertHighlights": [
+      "Trap: calculated risk taking is not gambling; feasibility study is meant to reduce blind risk",
+      "Trap: an intrapreneur innovates inside an existing firm, unlike a founder creating a new venture",
+      "Trap: profit is residual and uncertain, while salary and interest are contractual returns",
+      "CUET focus: entrepreneurship promotes regional balance by establishing industries in underdeveloped areas"
+    ],
+    "faqs": [
+      {
+        "question": "Who is an entrepreneur?",
+        "answer": "An entrepreneur is a person who initiates and organises a business venture, combines factors of production, innovates and bears the risk of profit or loss."
+      },
+      {
+        "question": "What is feasibility assessment?",
+        "answer": "It is the checking of a business idea for technical possibility, market demand, financial viability, managerial capability and economic suitability before committing resources."
+      },
+      {
+        "question": "How do entrepreneurs help economic development?",
+        "answer": "They create employment and income, mobilise local resources, spread industries to backward regions, introduce innovations, promote exports and raise standards of living."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]

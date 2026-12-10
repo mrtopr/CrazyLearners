@@ -304,7 +304,8 @@ function pickDiagramKind(subjectSlug: string, title: string): string {
   if (has('chemical bonding', 'molecule', 'periodic')) return 'molecule';
   if (has('organic', 'hydrocarbon', 'carbon')) return 'molecule';
   if (has('solution', 'equilibrium', 'salt', 'p-block', 'd-block', 'coordination')) return 'flask';
-  if (subjectSlug === 'english' || subjectSlug === 'politicalscience') return 'book';
+  if (subjectSlug === 'english' || subjectSlug === 'politicalscience' || subjectSlug === 'businessstudies') return 'book';
+  if (subjectSlug === 'accountancy') return 'graph';
   if (subjectSlug === 'geography' || subjectSlug === 'history' || subjectSlug === 'sociology') return 'globe';
   if (subjectSlug === 'economics') return 'graph';
   if (has('nationalism', 'global world', 'industrialisation', 'resources and development', 'agriculture', 'industries', 'lifelines', 'federalism', 'democracy', 'globalisation', 'sectors of')) return 'globe';

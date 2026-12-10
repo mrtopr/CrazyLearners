@@ -1823,6 +1823,310 @@
       "tag": "Board"
     }
   ],
+  "c11-accountancy-1-introduction-to-accounting": [
+    {
+      "question": "Goods are purchased for cash. What is the effect on total assets and total claims in the accounting equation?",
+      "options": [
+        "Assets and liabilities both increase by the purchase price",
+        "Capital increases by the purchase price with no asset change",
+        "Cash decreases and stock increases by the same amount, so totals stay unchanged",
+        "Assets decrease and capital decreases by the purchase price"
+      ],
+      "correctIndex": 2,
+      "explanation": "A cash purchase swaps one asset, cash, for another asset, stock. Total assets remain unchanged and no liability or capital arises, so $Assets = Liabilities + Capital$ still balances.",
+      "tag": "Board"
+    },
+    {
+      "question": "How are drawings treated in the extended accounting equation for a sole proprietor?",
+      "options": [
+        "Added to capital because the owner withdraws business funds",
+        "Treated as a business expense in arriving at profit",
+        "Added to liabilities as an amount owed by the firm",
+        "Deducted from capital because they are withdrawals by the owner"
+      ],
+      "correctIndex": 3,
+      "explanation": "Drawings reduce the owner's claim and are not an operating expense. In $Assets = Liabilities + Capital + Revenues - Expenses - Drawings$, drawings are deducted.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which set correctly classifies users of accounting information?",
+      "options": [
+        "Manager and employee are external users; bank is an internal user",
+        "Owner and manager are internal users; bank and supplier are external users",
+        "Investor and tax authority are internal users of the firm",
+        "All users are external because statements are prepared outside books"
+      ],
+      "correctIndex": 1,
+      "explanation": "Internal users work inside the enterprise, such as owners, managers and employees. Banks, investors, suppliers and government authorities are external users with different information needs.",
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-2-theory-base-of-accounting": [
+    {
+      "question": "Insurance premium is paid in advance for the next accounting period. How is the unexpired amount shown at year-end?",
+      "options": [
+        "As prepaid insurance, an asset, under the accrual basis",
+        "As outstanding expense, a liability, of the current year",
+        "As income received in advance by the insurer only",
+        "Ignored until cash is received in the next year"
+      ],
+      "correctIndex": 0,
+      "explanation": "Only the expired portion is current expense. The unexpired premium is prepaid expense, an asset: $PrepaidExpense = ExpensePaid - ExpenseIncurred$.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly describes the prudence concept in accounting?",
+      "options": [
+        "Anticipate all possible profits but provide for losses later",
+        "Record assets at forced-sale value whenever market falls",
+        "Provide for probable losses but do not anticipate uncertain profits",
+        "Ignore probable losses until a debtor actually defaults"
+      ],
+      "correctIndex": 2,
+      "explanation": "Prudence requires caution: probable losses are provided for, such as doubtful debts, while merely possible future profits are not anticipated or recorded early.",
+      "tag": "Board"
+    },
+    {
+      "question": "Business entity concept for a sole proprietorship means which of the following?",
+      "options": [
+        "The owner and firm are always separate legal persons in law",
+        "The firm and owner are treated as separate for accounting records",
+        "The owner's household expenses must be recorded as business expenses",
+        "Capital can never be withdrawn by the owner during the year"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entity is an accounting separation: personal transactions are excluded and capital or drawings are recorded. It does not by itself make a sole proprietor a separate legal person.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-accountancy-3-recording-of-business-transactions": [
+    {
+      "question": "Goods with list price Rs 20,000 are bought less 10 percent trade discount on credit. What amount is recorded as purchases?",
+      "options": [
+        "Rs 20,000, with a separate Trade Discount Account credited",
+        "Rs 22,000, including the discount as extra cost",
+        "Rs 18,000, and trade discount gets no separate journal entry",
+        "Rs 20,000, with trade discount debited to Profit and Loss"
+      ],
+      "correctIndex": 2,
+      "explanation": "Trade discount is deducted before recording: $NetInvoicePrice = ListPrice - TradeDiscount$. Purchases are entered at Rs 18,000 and no account is opened for trade discount.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A creditor of Rs 9,000 is paid Rs 8,700 in full settlement. How is the Rs 300 difference treated?",
+      "options": [
+        "Discount Received A/c is credited Rs 300 as a gain",
+        "Discount Allowed A/c is debited Rs 300 as a loss",
+        "Cash A/c is debited Rs 300 in addition to payment",
+        "Creditor A/c is credited Rs 300 instead of debited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Creditor is debited Rs 9,000 to close the account, cash is credited Rs 8,700 actually paid, and the balance Rs 300 is discount received, a gain credited to Discount Received Account.",
+      "tag": "Board"
+    },
+    {
+      "question": "Under the traditional golden rule for personal accounts, which side is debited and credited?",
+      "options": [
+        "Debit what comes in and credit what goes out",
+        "Debit expenses and losses and credit incomes and gains",
+        "Debit the giver and credit the receiver",
+        "Debit the receiver and credit the giver"
+      ],
+      "correctIndex": 3,
+      "explanation": "Personal accounts follow debit the receiver, credit the giver. Real accounts use in-out, while nominal accounts use expenses-losses debit and incomes-gains credit.",
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-4-bank-reconciliation-statement": [
+    {
+      "question": "Starting from a favourable adjusted cash book balance, how are unpresented cheques and uncleared deposits treated to reach the pass book?",
+      "options": [
+        "Add unpresented cheques and deduct uncleared deposits",
+        "Deduct unpresented cheques and add uncleared deposits",
+        "Add both unpresented cheques and uncleared deposits",
+        "Deduct both unpresented cheques and uncleared deposits"
+      ],
+      "correctIndex": 0,
+      "explanation": "$PassBookBalance = AdjustedBalance + UnpresentedCheques - UnclearedDeposits$ for a favourable balance. The bank has not yet paid issued cheques, nor credited deposited cheques.",
+      "tag": "Board"
+    },
+    {
+      "question": "Bank charges appear only in the pass book. Under the adjusted cash book method, what is done first?",
+      "options": [
+        "Show bank charges again as a timing difference in the statement",
+        "Credit the cash book, then do not repeat them in the reconciliation",
+        "Debit the pass book and ignore the cash book entry",
+        "Treat bank charges as an uncleared deposit item"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bank-only items are adjusted in the cash book first: charges are credited. The adjusted balance is then reconciled using timing items only, avoiding double counting.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "An overdraft as per cash book is correctly described as which type of balance?",
+      "options": [
+        "A debit balance in the cash book and credit in pass book",
+        "A favourable balance in both cash book and pass book",
+        "A credit balance in the cash book, treated as negative",
+        "A balance that is added to deposits without sign change"
+      ],
+      "correctIndex": 2,
+      "explanation": "Overdraft means payments exceed deposits. It is a credit balance in the cash book and debit balance in the pass book, handled consistently as a negative favourable amount.",
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-5-trial-balance-and-rectification-of-errors": [
+    {
+      "question": "Which error does not affect the agreement of a trial balance?",
+      "options": [
+        "Complete omission of a credit sale transaction",
+        "Posting an amount to the wrong side of an account",
+        "Undercasting the sales book by a stated amount",
+        "Crediting a creditor more than the amount debited to him"
+      ],
+      "correctIndex": 0,
+      "explanation": "Complete omission affects neither debit nor credit totals, so the trial balance still agrees. Wrong-side and one-sided casting errors disturb totals and need suspense.",
+      "tag": "Board"
+    },
+    {
+      "question": "Rent received Rs 2,000 is wrongly debited instead of credited. What is the trial balance difference created?",
+      "options": [
+        "Rs 2,000, equal to the amount wrongly posted",
+        "Rs 4,000, because the wrong side creates a double difference",
+        "Nil, because rent received is a nominal account",
+        "Rs 1,000, half of the amount posted to suspense"
+      ],
+      "correctIndex": 1,
+      "explanation": "Wrong-side posting increases one total and decreases the other by Rs 2,000 each. Hence $SuspenseDifference = 2 \\times WronglyPostedAmount = Rs\\ 4,000$.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Repairs on machinery are debited to Machinery Account. This is best classified as which type of error?",
+      "options": [
+        "Compensating error that cancels another error",
+        "Error of commission in the amount posted",
+        "Error of principle confusing capital and revenue items",
+        "Partial omission affecting only the credit side"
+      ],
+      "correctIndex": 2,
+      "explanation": "Debiting revenue repairs to an asset violates accounting principle and does not affect trial balance totals. Rectification debits Repairs and credits Machinery directly, without suspense.",
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-6-depreciation-provisions-and-reserves": [
+    {
+      "question": "Under the straight line method, the annual depreciation charge on a given asset remains which of the following?",
+      "options": [
+        "Constant each year on the depreciable amount",
+        "Falling each year with opening book value",
+        "Equal to residual value divided by cost each year",
+        "Zero after the first year of asset use"
+      ],
+      "correctIndex": 0,
+      "explanation": "SLM gives $AnnualDepreciation = (Cost - ResidualValue)/UsefulLifeYears$, a constant amount. WDV instead applies a fixed rate to falling book value, so its charge declines.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which distinction between provision and reserve is correct?",
+      "options": [
+        "Reserve is a charge; provision is an appropriation of profit",
+        "Provision is needed for known losses; reserve is retained profit",
+        "Provision creates cash; reserve is only a book entry",
+        "Reserve is compulsory for doubtful debts; provision is voluntary"
+      ],
+      "correctIndex": 1,
+      "explanation": "A provision is a charge against profit for a probable loss or liability, whereas a reserve is an appropriation of profit after net profit is determined. Neither creation itself creates cash.",
+      "tag": "Board"
+    },
+    {
+      "question": "A provision for doubtful debts at 5 percent on receivables of Rs 80,000 equals how much?",
+      "options": [
+        "Rs 400, calculated as 5 percent of 5 percent of receivables",
+        "Rs 8,000, calculated by adding 5 percent twice",
+        "Rs 40,000, treating 5 percent as 50 percent of receivables",
+        "Rs 4,000, calculated as $80,000 \\times 5\\%$"
+      ],
+      "correctIndex": 3,
+      "explanation": "Provision is charged on trade receivables after actual bad debts are written off: $ProvisionForDoubtfulDebts = TradeReceivables \\times ProvisionRate = Rs\\ 4,000$.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c11-accountancy-7-bills-of-exchange-and-promissory-notes": [
+    {
+      "question": "For a bill payable a stated number of months after date, maturity includes how many grace days?",
+      "options": [
+        "No grace days are added for usance bills",
+        "One grace day is added after the due date",
+        "Three grace days are added after the due date",
+        "Seven grace days are added before the due date"
+      ],
+      "correctIndex": 2,
+      "explanation": "Usance bills get three days of grace: $MaturityDate = BillDate + TermPeriod + 3GraceDays$. The grace period follows completion of the stated term.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement correctly distinguishes a promissory note from a bill of exchange?",
+      "options": [
+        "A promissory note requires acceptance by the drawee before use",
+        "A bill is a promise by the maker and needs no drawee",
+        "A promissory note is an order to a drawee to pay",
+        "A promissory note is the maker's promise and needs no acceptance"
+      ],
+      "correctIndex": 3,
+      "explanation": "A bill is the drawer's order to a drawee, binding after acceptance. A promissory note is the maker's own unconditional promise to pay the payee, so acceptance is not required.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A Rs 30,000 bill is discounted for 2 months at 12 percent per annum. What is the bank credit?",
+      "options": [
+        "Rs 29,400 after deducting discount of Rs 600",
+        "Rs 30,600 after adding interest to face value",
+        "Rs 30,000 because discount is charged separately later",
+        "Rs 26,400 after deducting a full year's interest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Discount is $30,000 \\times 12\\% \\times 2/12 = Rs\\ 600$. Bank credit is face value minus discount, Rs 29,400, for the unexpired period only.",
+      "tag": "Board"
+    }
+  ],
+  "c11-accountancy-8-financial-statements-of-sole-proprietorship": [
+    {
+      "question": "Which formula correctly gives cost of goods sold for the Trading Account?",
+      "options": [
+        "Closing stock plus sales minus opening stock and purchases",
+        "Opening stock plus net purchases plus direct expenses minus closing stock",
+        "Net purchases plus indirect expenses minus closing stock only",
+        "Opening stock plus net sales minus direct expenses and closing stock"
+      ],
+      "correctIndex": 1,
+      "explanation": "$CostOfGoodsSold = OpeningStock + NetPurchases + DirectExpenses - ClosingStock$. Gross profit is net sales minus this cost, separating direct items from indirect expenses.",
+      "tag": "Board"
+    },
+    {
+      "question": "Closing stock given as an adjustment outside the trial balance is shown where?",
+      "options": [
+        "Credited in Trading Account and shown as a Balance Sheet asset",
+        "Debited in Profit and Loss Account and shown as a liability",
+        "Credited in Balance Sheet only with no Trading effect",
+        "Added to purchases and omitted from the Balance Sheet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Unsold stock reduces cost of goods sold, so it is credited in Trading Account. It is also an asset owned at year-end and appears on the assets side of the Balance Sheet.",
+      "tag": "Board"
+    },
+    {
+      "question": "Outstanding salary at year-end is shown in final accounts as which of the following?",
+      "options": [
+        "Added to salary expense and shown as a prepaid asset",
+        "Deducted from gross profit only, with no Balance Sheet effect",
+        "Added to salary expense and shown as a Balance Sheet liability",
+        "Treated as drawings and deducted directly from capital"
+      ],
+      "correctIndex": 2,
+      "explanation": "Salary incurred but unpaid belongs to the current period, so it increases Profit and Loss expense. The unpaid amount is a present obligation and a Balance Sheet liability.",
+      "tag": "CUET UG"
+    }
+  ],
   "c11-biology-1-the-living-world": [
     {
       "question": "Which statement correctly distinguishes a defining feature of life?",
@@ -2542,6 +2846,424 @@
       ],
       "correctIndex": 2,
       "explanation": "DNA uses deoxyribose and thymine in a double helix with A-T and G-C pairing. RNA uses ribose and uracil instead of thymine and is generally single-stranded.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-1-business-trade-and-commerce": [
+    {
+      "question": "A firm imports goods only to re-export them to another country. This activity is known as:",
+      "options": [
+        "Entrepot trade",
+        "Export trade for home consumption",
+        "Internal wholesale trade",
+        "Retail trade to consumers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Entrepot trade means importing for re-export, not selling for home consumption, linking two foreign markets.",
+      "tag": "Board"
+    },
+    {
+      "question": "Transport removes which hindrance, while warehousing removes which hindrance to trade?",
+      "options": [
+        "Time hindrance and place hindrance",
+        "Finance hindrance and risk hindrance",
+        "Place hindrance and time hindrance",
+        "Information hindrance and person hindrance"
+      ],
+      "correctIndex": 2,
+      "explanation": "Transport moves goods across place, warehousing stores goods across time until demand arises.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Which activity is NOT business under the notes because it lacks profit motive and continuity?",
+      "options": [
+        "Production of goods for sale at profit",
+        "Charity pursued for personal satisfaction without return",
+        "Wholesale trade bearing risk",
+        "Banking service supplied for a charge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Charity or hobby pursuits without return are not business; business is continuous economic activity for profit with risk.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-10-internal-trade": [
+    {
+      "question": "A trader buys 500 cartons and sells 20-carton lots to Kirana shops. This is:",
+      "options": [
+        "Retail trade to households",
+        "Entrepot international trade",
+        "Itinerant hawking trade",
+        "Internal wholesale trade"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bulk purchase and resale in smaller lots to retailers is wholesale trade breaking bulk.",
+      "tag": "Board"
+    },
+    {
+      "question": "A footwear chain runs 40 branches of same organisation with central buying and uniform prices. The form is:",
+      "options": [
+        "Multiple or chain shops",
+        "Departmental store departments",
+        "Mail order catalogue selling",
+        "Chamber of commerce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiple shops share ownership and central control across branches selling same line uniformly.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Arbitration of trade disputes and trade information are functions of:",
+      "options": [
+        "Wholesaler breaking bulk",
+        "Ultimate consumers",
+        "Chambers of commerce",
+        "Itinerant traders"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chambers represent members, collect information, promote trade and assist arbitration.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-11-international-business": [
+    {
+      "question": "A software firm earns foreign royalty without factories abroad. Its entry mode is:",
+      "options": [
+        "Wholly owned subsidiary plant",
+        "Licensing intellectual property",
+        "Direct importing for consumption",
+        "Departmental undertaking"
+      ],
+      "correctIndex": 1,
+      "explanation": "Licensing grants IP use for royalty with low investment and limited operational commitment.",
+      "tag": "Board"
+    },
+    {
+      "question": "IMF differs from World Bank because IMF mainly provides:",
+      "options": [
+        "Long-term development project loans only",
+        "Trade dispute settlement rules",
+        "Intellectual property TRIPS rules",
+        "Short-term balance-of-payments support"
+      ],
+      "correctIndex": 3,
+      "explanation": "IMF monitors exchange rates and supports BOP short term; World Bank funds long-term development.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Goods exports are 800 and goods imports are 650. The merchandise trade balance is:",
+      "options": [
+        "Favourable surplus of 150",
+        "Adverse deficit of 150",
+        "Equal to total BOP always",
+        "Zero because services excluded"
+      ],
+      "correctIndex": 0,
+      "explanation": "Exports exceed imports by 150, a favourable trade balance, while overall BOP includes other items.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-2-forms-of-business-organisation": [
+    {
+      "question": "Two consultants want flexibility but limited liability. Ordinary partnership is unsuitable mainly because:",
+      "options": [
+        "It needs compulsory government registration",
+        "It cannot share profits",
+        "It has perpetual succession",
+        "Partners bear unlimited liability"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ordinary partners risk personal assets; LLP gives limited liability with flexible agreement.",
+      "tag": "Board"
+    },
+    {
+      "question": "Perpetual succession means a company:",
+      "options": [
+        "Continues despite changes in members",
+        "Ends on death of a shareholder",
+        "Can sue only through promoters",
+        "Must be dissolved yearly"
+      ],
+      "correctIndex": 0,
+      "explanation": "A company has separate legal personality and continues regardless of member changes until winding up.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Who manages an HUF business while coparceners jointly own it?",
+      "options": [
+        "Any outside director",
+        "The Registrar of Companies",
+        "The karta, the eldest member",
+        "A sole proprietor partner"
+      ],
+      "correctIndex": 2,
+      "explanation": "Karta manages HUF and is liable without limit; coparceners hold defined joint shares.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-3-private-public-and-global-enterprises": [
+    {
+      "question": "Government holds 60 percent shares in a Companies Act firm. It is classified as:",
+      "options": [
+        "Departmental undertaking",
+        "Government company",
+        "Statutory corporation",
+        "Private partnership firm"
+      ],
+      "correctIndex": 1,
+      "explanation": "At least 51 percent government paid-up capital under Companies Act makes a government company.",
+      "tag": "Board"
+    },
+    {
+      "question": "A public limited company offered shares to the public is not automatically a public sector enterprise because public sector means:",
+      "options": [
+        "Shares offered to public",
+        "Many departments under one roof",
+        "Foreign investment in India",
+        "Government ownership and control"
+      ],
+      "correctIndex": 3,
+      "explanation": "Public company describes invitation to public; public sector describes government ownership and control.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A global enterprise differs from a mere exporter because it:",
+      "options": [
+        "Controls production and marketing abroad",
+        "Sells only to domestic retailers",
+        "Has no foreign investment",
+        "Operates only through imports"
+      ],
+      "correctIndex": 0,
+      "explanation": "Global firms own or control operations in several countries with integrated strategy, not only exports.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-4-business-services": [
+    {
+      "question": "A prospectus hides material facts in a share issue. The appropriate regulator is:",
+      "options": [
+        "RBI as banking regulator",
+        "LIC for life insurance",
+        "SEBI for securities markets",
+        "India Post for delivery"
+      ],
+      "correctIndex": 2,
+      "explanation": "SEBI protects securities investors, enforces disclosure and regulates issuers and intermediaries.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why does indemnity NOT apply to a life insurance contract?",
+      "options": [
+        "Life premium is refundable",
+        "Insurer pools fire risks only",
+        "Human life cannot be valued in money loss",
+        "Sum assured is pre-agreed payable amount"
+      ],
+      "correctIndex": 3,
+      "explanation": "Life insurance is assurance paying agreed sum on death or maturity; fire and marine indemnify actual loss.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "After paying a marine loss, insurer steps into insured rights against a third party. This is:",
+      "options": [
+        "Utmost good faith",
+        "Subrogation",
+        "Causa proxima",
+        "Mitigation of loss"
+      ],
+      "correctIndex": 1,
+      "explanation": "Subrogation lets insurer pursue third-party rights after indemnifying the insured.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-5-emerging-modes-of-business": [
+    {
+      "question": "A manufacturer sells cartons through a portal to a foreign department store. The e-business scope is:",
+      "options": [
+        "C2C between consumers",
+        "B2C to households",
+        "Intra-B internal process",
+        "B2B between firms"
+      ],
+      "correctIndex": 3,
+      "explanation": "Both parties are business firms transacting for resale, so it is B2B.",
+      "tag": "Board"
+    },
+    {
+      "question": "Market research and analytics contracted to external specialists is best described as:",
+      "options": [
+        "KPO knowledge process outsourcing",
+        "Routine BPO payroll processing",
+        "LPO legal document printing",
+        "C2C resale by consumers"
+      ],
+      "correctIndex": 0,
+      "explanation": "KPO handles knowledge-intensive research and analytics beyond routine BPO transactions.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Having only a company website, without online transactions or processes, is insufficient for e-business because e-business requires:",
+      "options": [
+        "A physical shop in every city",
+        "Cash only payments",
+        "Transactions and processes through networks",
+        "Consumer to consumer auction"
+      ],
+      "correctIndex": 2,
+      "explanation": "E-business covers trade, marketing, payments and internal processes online; a static website alone is not enough.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-6-social-responsibilities-of-business-and-business-ethics": [
+    {
+      "question": "Paying fair wages and selling safe products are examples of social responsibility because they are:",
+      "options": [
+        "Optional charity donations only",
+        "Core duties in conducting business",
+        "Tax evasion avoidance tricks",
+        "Shareholder profit maximisation only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Responsibility concerns core operations toward stakeholders, not donations alone.",
+      "tag": "Board"
+    },
+    {
+      "question": "A code covering gifts and conflicts of interest mainly operationalises:",
+      "options": [
+        "Legal punishment by courts",
+        "Dividend declaration policy",
+        "CSR spending after pollution",
+        "Business ethics beyond minimum law"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ethics are moral principles guiding conduct where law may be silent or weak; codes guide such behaviour.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Section 135 CSR under Companies Act, 2013 applies to:",
+      "options": [
+        "Qualifying companies meeting specified criteria",
+        "All sole proprietors equally",
+        "Only firms causing pollution",
+        "Foreign consumers directly"
+      ],
+      "correctIndex": 0,
+      "explanation": "Qualifying companies must constitute CSR committee and spend specified amount based on average net profits.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-7-formation-of-a-company": [
+    {
+      "question": "Directors start a hotel business outside MOA objects. The act is likely:",
+      "options": [
+        "Intra vires internal rule",
+        "Ultra vires beyond objects",
+        "Commencement certificate",
+        "Prospectus subscription"
+      ],
+      "correctIndex": 1,
+      "explanation": "MOA defines external scope; acts beyond objects are ultra vires unless objects are altered.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which document contains internal rules for meetings, directors and management?",
+      "options": [
+        "Memorandum of Association",
+        "Certificate of incorporation",
+        "Prospectus to public",
+        "Articles of Association"
+      ],
+      "correctIndex": 3,
+      "explanation": "AOA governs internal management subject to MOA and Companies Act; MOA is the external charter.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A private company generally does not need which stage required for a public company?",
+      "options": [
+        "Promotion and feasibility study",
+        "Incorporation with Registrar",
+        "Separate commencement certificate stage",
+        "Selection of company name"
+      ],
+      "correctIndex": 2,
+      "explanation": "Public companies must meet commencement conditions before trading; private companies generally start after incorporation.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-8-sources-of-business-finance": [
+    {
+      "question": "Retained earnings are classified as owners funds because they are:",
+      "options": [
+        "Borrowed from banks",
+        "Debenture creditor money",
+        "Profits kept inside the firm",
+        "Public deposits from investors"
+      ],
+      "correctIndex": 2,
+      "explanation": "Retained earnings are internal owners funds generated from profits, not borrowed funds.",
+      "tag": "Board"
+    },
+    {
+      "question": "FDI differs from portfolio investment because FDI involves:",
+      "options": [
+        "Passive financial holding only",
+        "Short-term treasury bill purchase",
+        "Lasting interest and management influence",
+        "No cross-border capital flow"
+      ],
+      "correctIndex": 2,
+      "explanation": "FDI implies lasting management interest; portfolio investment is passive financial holding without direct control.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A firm finances ten-year machinery with a one-year loan. The main error is:",
+      "options": [
+        "Mismatch of fund maturity with asset life",
+        "Equity shareholders voting too much",
+        "Preference dividend being fixed",
+        "SEBI regulating the primary market"
+      ],
+      "correctIndex": 0,
+      "explanation": "Long-term assets need long-term funds; short borrowing creates repayment and refinancing risk.",
+      "tag": "Board"
+    }
+  ],
+  "c11-businessstudies-9-small-business": [
+    {
+      "question": "A big buyer pays a parts maker after 120 days, starving wages and loans. This is primarily:",
+      "options": [
+        "Marketing abundance problem",
+        "Working-capital shortage from delayed payment",
+        "Excess collateral problem",
+        "Regional balance achievement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Delayed receivables strain working capital and can push a viable unit toward sickness.",
+      "tag": "Board"
+    },
+    {
+      "question": "Why should obsolete MSME investment ceilings not be quoted as universal?",
+      "options": [
+        "Thresholds are never notified",
+        "Small means large industry only",
+        "Turnover is ignored in India",
+        "Government revises criteria periodically"
+      ],
+      "correctIndex": 3,
+      "explanation": "MSME classification uses notified investment and turnover criteria revised from time to time; concept is relative scale.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "SIDBI principally supports small business through:",
+      "options": [
+        "Small-enterprise finance and development",
+        "Khadi village industry promotion only",
+        "Railway departmental management",
+        "Securities prospectus approval"
+      ],
+      "correctIndex": 0,
+      "explanation": "SIDBI is the development bank for micro, small and medium enterprise finance in NCERT support structure.",
       "tag": "Board"
     }
   ],
@@ -5471,6 +6193,424 @@
       "tag": "Board"
     }
   ],
+  "c12-accountancy-1-partnership-fundamentals-accounting-for-partnership-firms": [
+    {
+      "question": "If the partnership deed is silent, what is the default treatment of partner salary and interest on capital?",
+      "options": [
+        "Both are automatically allowed at market rates",
+        "Neither salary nor interest on capital is allowed",
+        "Salary is allowed but capital interest is not allowed",
+        "Interest on capital is allowed but salary is never paid"
+      ],
+      "correctIndex": 1,
+      "explanation": "Without a deed provision, profits are shared equally, no salary is paid and no interest on capital is allowed. A partner's separate loan, however, carries 6 percent interest by default.",
+      "tag": "Board"
+    },
+    {
+      "question": "Rent for firm premises paid to a partner is recorded where?",
+      "options": [
+        "Debited to Profit and Loss Appropriation Account as salary",
+        "Credited to partner's capital as a profit share",
+        "Debited to Profit and Loss Account as a charge before net profit",
+        "Adjusted only in the Profit and Loss Appropriation Account"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rent is payment for an asset used by the firm, like rent to an outsider. It is a charge in Profit and Loss Account, unlike salary and capital interest which are appropriations.",
+      "tag": "Board"
+    },
+    {
+      "question": "With fixed capitals, where are salary, interest on capital and share of profit credited?",
+      "options": [
+        "Directly to Capital Account, changing its balance each year",
+        "To Current Account, leaving Capital Account balance fixed",
+        "To Drawings Account and then to Profit and Loss Account",
+        "To Partner Loan Account until retirement of the partner"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fixed capital method keeps Capital Account for permanent capital only. Salary, interest, profit share, drawings and drawings interest pass through Current Account.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-accountancy-10-accounting-ratios": [
+    {
+      "question": "Quick ratio differs from current ratio by excluding which assets from current assets?",
+      "options": [
+        "Cash, bank balances and short-term investments only",
+        "Trade receivables and bills receivable held by firm",
+        "Inventory and prepaid expenses from liquid assets",
+        "Current liabilities payable within the next month"
+      ],
+      "correctIndex": 2,
+      "explanation": "$Quick\\ Ratio = (Current\\ Assets - Inventory - Prepaid\\ Expenses)/Current\\ Liabilities$. Inventory and prepaid expenses are not readily convertible into cash to pay creditors.",
+      "tag": "Board"
+    },
+    {
+      "question": "In debt-equity ratio, debt is correctly measured as which combination?",
+      "options": [
+        "Share capital plus reserves minus fictitious assets only",
+        "Long-term borrowings plus debentures plus long-term provisions",
+        "Current liabilities plus inventory and prepaid expenses",
+        "Total assets minus equity and interest expense for year"
+      ],
+      "correctIndex": 1,
+      "explanation": "Debt for debt-equity uses long-term borrowings, debentures and long-term provisions. Equity is shareholders funds: share capital plus reserves minus fictitious assets.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Interest coverage ratio is correctly calculated by which formula?",
+      "options": [
+        "Current assets divided by current liabilities for period",
+        "Net profit after interest divided by dividend paid",
+        "Long-term debt divided by shareholders funds employed",
+        "Earnings before interest and tax divided by interest expense"
+      ],
+      "correctIndex": 3,
+      "explanation": "Interest coverage is $EBIT/Interest\\ Expense$, showing how many times operating earnings cover interest. Using profit after interest would understate coverage capacity.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-11-cash-flow-statement": [
+    {
+      "question": "Trade receivables increase during the year under the indirect method. How is this treated for operating cash flow?",
+      "options": [
+        "Added because higher receivables mean more cash collected",
+        "Deducted because increase in current assets uses cash",
+        "Ignored because receivables are financing activities only",
+        "Added as non-cash expense like depreciation charge"
+      ],
+      "correctIndex": 1,
+      "explanation": "Increase in current assets uses cash: sales are recognised but not yet collected. It is deducted from operating profit before working-capital changes under the indirect method.",
+      "tag": "Board"
+    },
+    {
+      "question": "Depreciation charged to Profit and Loss Account is adjusted in operating cash flow by:",
+      "options": [
+        "Deducting it again as a cash payment of the year",
+        "Adding it back because it is a non-cash expense",
+        "Showing it only as investing cash outflow for assets",
+        "Ignoring it because assets were bought in earlier years"
+      ],
+      "correctIndex": 1,
+      "explanation": "$OP_{BWC} = NP_{BT} + Non\\text{-}cash\\ expenses - Non\\text{-}operating\\ incomes$. Depreciation reduces profit without cash outflow, so it is added back.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "For a non-financial firm, dividend paid is classified in the cash flow statement as:",
+      "options": [
+        "Operating activity because dividend is an expense",
+        "Investing activity like purchase of machinery assets",
+        "Financing activity as distribution to providers of capital",
+        "Extraordinary item deducted only from investing cash flow"
+      ],
+      "correctIndex": 2,
+      "explanation": "Interest and dividend paid are financing costs for non-financial firms. Interest and dividend received are investing returns, while machinery purchase is also investing outflow.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-2-goodwill-nature-and-valuation": [
+    {
+      "question": "Capital employed is Rs 7,50,000 and normal rate of return is 12 percent. What is normal profit?",
+      "options": [
+        "Rs 62,50,000, found by dividing capital by the rate",
+        "Rs 7,50,000, because normal profit equals capital employed",
+        "Rs 90,000, calculated as capital employed multiplied by normal rate",
+        "Rs 12,000, treating the percentage rate as rupees"
+      ],
+      "correctIndex": 2,
+      "explanation": "Normal profit is $CE \\times r_n = 750,000 \\times 12\\% = Rs\\ 90,000$. Super profit is average profit minus this normal profit.",
+      "tag": "Board"
+    },
+    {
+      "question": "Past profit includes a large profit on sale of fixed assets. For average profit, this abnormal gain is:",
+      "options": [
+        "Added again to maintainable profit for every year",
+        "Removed before averaging to get maintainable profit",
+        "Multiplied by years purchase before removing it",
+        "Treated as capital employed in the super profit method"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abnormal gains and losses are removed before averaging because they are not maintainable. Average profit then represents recurring earnings used for goodwill valuation.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "In goodwill valuation, years purchase of super profit is best described as:",
+      "options": [
+        "The number of past profit years given in the data",
+        "Super profit divided by capital employed each year",
+        "Average profit multiplied by the normal rate of return",
+        "A given number reflecting expected duration of superior earnings"
+      ],
+      "correctIndex": 3,
+      "explanation": "Years purchase is an agreed multiple given in the question, not derived from the count of profit years. Goodwill under super profit method is $SP \\times YP$.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-3-admission-of-a-partner": [
+    {
+      "question": "Premium for goodwill brought by a new partner is credited to old partners in which ratio?",
+      "options": [
+        "New profit-sharing ratio of all partners",
+        "Equal ratio regardless of shares sacrificed",
+        "Sacrificing ratio based on old share minus new share",
+        "Capital ratio of old partners at admission date"
+      ],
+      "correctIndex": 2,
+      "explanation": "Premium compensates those who sacrificed profit share. It is credited in sacrificing ratio, $S = S_{old} - S_{new}$, never automatically in the new ratio.",
+      "tag": "Board"
+    },
+    {
+      "question": "Revaluation profit arising before admission of a new partner is shared by:",
+      "options": [
+        "All partners in the new ratio including the new partner",
+        "Old partners only in their old profit-sharing ratio",
+        "New partner only because admission triggers revaluation",
+        "Sacrificing partners only in the sacrificing ratio"
+      ],
+      "correctIndex": 1,
+      "explanation": "Value changes arose before admission, so revaluation profit or loss belongs to old partners in the old ratio. Future profits after admission use the new ratio.",
+      "tag": "Board"
+    },
+    {
+      "question": "General reserve existing at the date of admission is credited to whom?",
+      "options": [
+        "New partner alone as compensation for joining the firm",
+        "All partners equally irrespective of old and new shares",
+        "Old partners in the new ratio after admission",
+        "Old partners in the old ratio, excluding the new partner"
+      ],
+      "correctIndex": 3,
+      "explanation": "Reserves and accumulated profits arose before admission. They belong solely to old partners in the old ratio and must not be shared with the incoming partner.",
+      "tag": "CUET UG"
+    }
+  ],
+  "c12-accountancy-4-retirement-and-death-of-a-partner": [
+    {
+      "question": "For a continuing partner on retirement, gaining ratio is calculated as which difference?",
+      "options": [
+        "Old share minus new share for that partner",
+        "New share minus old share for that partner",
+        "Retiring partner share minus new partner share",
+        "Capital balance minus profit share of the partner"
+      ],
+      "correctIndex": 1,
+      "explanation": "Gain is $G = S_{new} - S_{old}$. Gaining partners bear the retiring partner's goodwill share in this ratio, unlike admission where sacrifice ratio is used.",
+      "tag": "Board"
+    },
+    {
+      "question": "Revaluation of assets and liabilities on retirement is shared by whom?",
+      "options": [
+        "Continuing partners only in the new ratio after retirement",
+        "Retiring partner only because he is leaving the firm",
+        "All partners including the retiring partner in the old ratio",
+        "Gaining partners only in the gaining ratio of profit shares"
+      ],
+      "correctIndex": 2,
+      "explanation": "Changes arose before retirement, while all partners shared profits in the old ratio. Therefore revaluation profit or loss, reserves and fictitious assets are settled in the old ratio including the retiree.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A deceased partner's share of profit up to death is credited through which account?",
+      "options": [
+        "Profit and Loss Suspense Account for the part-year share",
+        "Executor Account directly as a full-year profit share",
+        "Realisation Account as an asset sold on death of partner",
+        "Joint Life Policy Account as premium received by firm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Profit to death equals estimated annual profit times share times months survived divided by 12. It is credited through Profit and Loss Suspense Account and transferred to executor dues.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-5-dissolution-of-partnership-firm": [
+    {
+      "question": "On dissolution, assets transferred to Realisation Account are recorded at which value?",
+      "options": [
+        "Realised value only, ignoring their book values in books",
+        "Market value assumed by partners at dissolution date",
+        "Book value of assets debited to Realisation Account",
+        "Net realisable value after deducting partner capitals"
+      ],
+      "correctIndex": 2,
+      "explanation": "Realisation Account is debited with book values of assets transferred and credited with liabilities taken over and amounts actually realised, giving realisation profit or loss.",
+      "tag": "Board"
+    },
+    {
+      "question": "A loan given by a partner's spouse to the firm on dissolution is treated as:",
+      "options": [
+        "A partner's loan, paid after all partner capitals",
+        "Part of the spouse's capital share in profit ratio",
+        "An amount adjusted in fixed capital accounts of partners",
+        "An outside liability paid through Realisation Account"
+      ],
+      "correctIndex": 3,
+      "explanation": "The spouse is not a partner, so a spouse loan is an outside liability. It is paid with creditor claims through Realisation Account before partner loans and capitals.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "After outside liabilities are paid on dissolution, cash is applied next to:",
+      "options": [
+        "Partners' capital balances in profit-sharing ratio",
+        "Partners' loans before their capital balances are repaid",
+        "Goodwill premium payable to retiring partners first",
+        "General reserve distribution among all partners equally"
+      ],
+      "correctIndex": 1,
+      "explanation": "Payment order is outside liabilities, then partner loans or advances beyond capital, and finally capital balances. This separates a partner acting as lender from a partner acting as owner.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-6-issue-of-shares-share-capital": [
+    {
+      "question": "Shares of Rs 10 are issued at a premium of Rs 2. How are the two credits shown on allotment?",
+      "options": [
+        "Share Capital Rs 12 per share and no premium reserve",
+        "Share Capital Rs 10 per share and Securities Premium Rs 2",
+        "Share Capital Rs 2 per share and Securities Premium Rs 10",
+        "Both amounts credited to General Reserve as profit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Share Capital is credited at face value only. Excess over face value, $SP = N \\times (P_{issue} - FV)$, is credited to Securities Premium Reserve.",
+      "tag": "Board"
+    },
+    {
+      "question": "Which statement about issue of equity shares at a discount is correct under the Companies Act, 2013 approach in the notes?",
+      "options": [
+        "Equity shares may be issued at any discount payable in cash",
+        "Discount is debited to Securities Premium Reserve account",
+        "Equity shares cannot be issued at a discount as stated",
+        "Discount amount is added to Share Capital face value"
+      ],
+      "correctIndex": 2,
+      "explanation": "The notes state equity shares cannot be issued at a discount under the Companies Act, 2013 framework used. Issue above face value creates Securities Premium Reserve instead.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Calls in arrears on shares are presented in the balance sheet by:",
+      "options": [
+        "Adding them to called-up capital as amounts received",
+        "Showing them as a free reserve available for dividend",
+        "Treating them as calls in advance held as assets",
+        "Deducting unpaid called amounts from called-up capital"
+      ],
+      "correctIndex": 3,
+      "explanation": "Calls in arrears are called but unpaid amounts. They are deducted from called-up capital to show subscribed and paid-up capital correctly, unlike calls in advance which are liabilities.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-7-forfeiture-and-reissue-of-shares": [
+    {
+      "question": "What is the maximum discount allowed when forfeited shares are reissued as fully paid?",
+      "options": [
+        "Discount cannot exceed amount forfeited per share",
+        "Discount may equal full face value of each share",
+        "Discount may equal premium originally charged on issue",
+        "Discount is unlimited if directors approve the reissue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Reissue discount is limited by money forfeited: $Discount\\ on\\ reissue \\leq Forfeited\\ amount\\ per\\ share$. The discount is met from the Forfeited Shares Account.",
+      "tag": "Board"
+    },
+    {
+      "question": "Capital Reserve on reissue is calculated by which formula?",
+      "options": [
+        "Face value of reissued shares minus total cash received",
+        "Forfeited amount on reissued shares minus reissue discount",
+        "Total forfeited amount minus discount on all forfeited shares",
+        "Securities Premium on reissue minus calls in arrears"
+      ],
+      "correctIndex": 1,
+      "explanation": "$CR = (Forfeited\\ amount\\ on\\ reissued\\ shares) - (Discount\\ on\\ reissue)$. On partial reissue, only the proportion relating to shares actually reissued is transferred.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Premium on issue was demanded but not received before forfeiture. How does it affect amount forfeited?",
+      "options": [
+        "Unpaid premium is included in amount actually paid",
+        "Unpaid premium increases Capital Reserve immediately",
+        "Amount forfeited excludes premium that was not received",
+        "Premium unpaid is treated as calls in advance received"
+      ],
+      "correctIndex": 2,
+      "explanation": "Amount forfeited is amount actually paid on capital per share. Premium not received is not credited to Securities Premium, so it is excluded from the forfeited amount.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-8-issue-and-redemption-of-debentures": [
+    {
+      "question": "Debentures of face value Rs 100 are issued at a discount. At what amount is the Debentures Account credited?",
+      "options": [
+        "Issue price received in cash per debenture",
+        "Face value per debenture, regardless of discount or premium",
+        "Redemption amount including premium payable at maturity",
+        "Face value minus annual interest payable on debentures"
+      ],
+      "correctIndex": 1,
+      "explanation": "Debentures Account is credited at face value on issue. Discount is debited, premium on issue is credited to Securities Premium, and cash reflects the actual issue price.",
+      "tag": "Board"
+    },
+    {
+      "question": "Annual interest on debentures is calculated on which amount for the period?",
+      "options": [
+        "Cash received after discount on issue of debentures",
+        "Redemption amount including premium at maturity date",
+        "Market price paid by investors in secondary market",
+        "Total face value of debentures multiplied by coupon rate"
+      ],
+      "correctIndex": 3,
+      "explanation": "$I_{deb} = FV_{total} \\times r/100 \\times t$. Interest is a charge on profits based on face value, not on discounted issue proceeds or redemption premium.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Loss on issue of debentures includes which combination of amounts?",
+      "options": [
+        "Premium on issue plus annual interest payable each year",
+        "Discount on issue plus premium on redemption is reduced by premium on issue",
+        "Redemption premium only, because discount is a capital receipt",
+        "Annual interest plus discount, ignoring redemption premium owed"
+      ],
+      "correctIndex": 1,
+      "explanation": "$Loss\\ on\\ issue = Discount\\ on\\ issue + Premium\\ on\\ redemption - Premium\\ on\\ issue$. Discount and future redemption premium are losses; premium on issue offsets them.",
+      "tag": "Board"
+    }
+  ],
+  "c12-accountancy-9-analysis-of-financial-statements-comparative-and-common-size-statements": [
+    {
+      "question": "Comparative statements are horizontal because they mainly show which comparison?",
+      "options": [
+        "Items within one year as percentages of a base total",
+        "Same item across two or more years with change computed",
+        "Assets against liabilities regardless of reporting period",
+        "Firms of different sizes after removing all absolute amounts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comparative statements place years side by side. Absolute change is current minus previous, and percentage change uses the previous year figure for that item as base.",
+      "tag": "Board"
+    },
+    {
+      "question": "In a common-size balance sheet, 100 percent base is taken as:",
+      "options": [
+        "Revenue from operations for that financial year",
+        "Total equity and liabilities or balance-sheet total",
+        "Shareholders funds only, excluding all outside liabilities",
+        "Gross profit before deducting any operating expenses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Common-size Balance Sheet expresses each item as a percentage of total equity and liabilities, taken as 100. For Profit and Loss Account, revenue from operations is the base.",
+      "tag": "Board"
+    },
+    {
+      "question": "Revenue rises but material cost percentage of revenue also rises. The best interpretation is:",
+      "options": [
+        "Margin pressure exists even if profit rupees may have risen",
+        "Profitability has definitely improved because revenue rose",
+        "Common-size percentages should be ignored in analysis",
+        "Cost increase is irrelevant when sales growth is positive"
+      ],
+      "correctIndex": 0,
+      "explanation": "A rising cost percentage signals margin pressure. Percentages must be read with absolute amounts, policy changes and abnormal items before concluding on performance.",
+      "tag": "CUET UG"
+    }
+  ],
   "c12-biology-1-sexual-reproduction-in-flowering-plants": [
     {
       "question": "In double fertilization in angiosperms, the fusion of one sperm with the egg and the other sperm with the polar nuclei respectively produces:",
@@ -5963,6 +7103,462 @@
       "correctIndex": 2,
       "explanation": "Enzymes are specific biological catalysts that lower activation energy without being consumed. Thermostability of Taq polymerase from thermophilic bacteria makes repeated PCR cycling possible.",
       "tag": "Mixed"
+    }
+  ],
+  "c12-businessstudies-1-nature-and-significance-of-management": [
+    {
+      "question": "A bakery produces cheaply but bread is stale and late. It is efficient but not effective because:",
+      "options": [
+        "Cost is too low for buyers",
+        "Right customer goal is not achieved",
+        "Coordination is a separate function",
+        "Management is tangible machine work"
+      ],
+      "correctIndex": 1,
+      "explanation": "Effectiveness means achieving the intended goal; freshness and timely delivery are missed despite low-cost effort.",
+      "tag": "Board"
+    },
+    {
+      "question": "Management of operations specifically means matching production with sales to:",
+      "options": [
+        "Frame enterprise policy only",
+        "Motivate individual employees only",
+        "Design goods without demand",
+        "Avoid excess inventory pile-up"
+      ],
+      "correctIndex": 3,
+      "explanation": "Operations dimension links production process with sales so supply matches demand and inventories do not pile up.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Coordination is best described as:",
+      "options": [
+        "Essence present in every function",
+        "A sixth separate function",
+        "Not needed in hospitals",
+        "Only lower level supervision"
+      ],
+      "correctIndex": 0,
+      "explanation": "Coordination synchronises activities and is present in planning, organising, staffing, directing and controlling, not separate.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-10-marketing-mix": [
+    {
+      "question": "Three-year warranty and home repair strengthen which product level?",
+      "options": [
+        "Core benefit level",
+        "Actual product level",
+        "Price discount level",
+        "Augmented product level"
+      ],
+      "correctIndex": 3,
+      "explanation": "Warranty, service, delivery and installation are augmented product elements beyond actual features and brand.",
+      "tag": "Board"
+    },
+    {
+      "question": "A free sample given to encourage quicker buying is:",
+      "options": [
+        "Sales promotion short-term incentive",
+        "Advertising mass communication",
+        "Public relations goodwill activity",
+        "Personal selling interview"
+      ],
+      "correctIndex": 0,
+      "explanation": "Samples, discounts and coupons are sales promotion incentives, not impersonal advertising or PR.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Competitor prices and income levels affect a firm but are not part of marketing mix because marketing mix variables are:",
+      "options": [
+        "Uncontrollable environmental forces",
+        "Legal rules of government",
+        "Controllable decisions of the firm",
+        "Social customs of buyers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Product, price, place and promotion are controllable blends; environment forces lie largely outside firm control.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-11-consumer-protection": [
+    {
+      "question": "A refrigerator claim of Rs 48,000 with refund sought goes under CPA 2019 to:",
+      "options": [
+        "National Commission only",
+        "State Commission only",
+        "Old 1986 consumer forum limits",
+        "District Commission up to Rs 1 crore"
+      ],
+      "correctIndex": 3,
+      "explanation": "District Commission handles claims up to Rs 1 crore including goods value and compensation claimed.",
+      "tag": "Board"
+    },
+    {
+      "question": "Seller forces a tied product and refuses alternatives. The violated right is:",
+      "options": [
+        "Right to choose",
+        "Right to be heard",
+        "Right to consumer education",
+        "Right to seek redressal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Choice means variety at competitive prices without forced purchase; tying denies alternatives.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "ISI, Agmark and Hallmark are respectively marks for:",
+      "options": [
+        "Brands of packaged foods",
+        "Advertisement claims certification",
+        "Standard quality assurance marks",
+        "Channel intermediary licences"
+      ],
+      "correctIndex": 2,
+      "explanation": "ISI for industrial products, Agmark for agricultural commodities and Hallmark for jewellery are standard marks, not brands.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-12-entrepreneurship-development": [
+    {
+      "question": "A mechanic spots unmet e-cycle battery repair need, checks feasibility, arranges finance and launches workshop. This illustrates:",
+      "options": [
+        "Routine management of existing firm",
+        "Passive portfolio investment",
+        "Wholesale breaking of bulk",
+        "Entrepreneurship development process"
+      ],
+      "correctIndex": 3,
+      "explanation": "Opportunity identification, feasibility, resource acquisition, set-up and launch convert skill into a venture.",
+      "tag": "Board"
+    },
+    {
+      "question": "An employee pilots a new route app inside her logistics firm. She is best called:",
+      "options": [
+        "Intrapreneur within existing organisation",
+        "Founder entrepreneur of new firm",
+        "Passive investor seeking salary",
+        "Creditor bearing fixed interest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Intrapreneurs innovate entrepreneurially inside an existing firm, unlike founders creating a new venture.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Calculated risk taking by an entrepreneur differs from gambling because it follows:",
+      "options": [
+        "Blind speculation without assessment",
+        "Guaranteed salary contract",
+        "Feasibility study reducing blind risk",
+        "Interest income certainty"
+      ],
+      "correctIndex": 2,
+      "explanation": "Entrepreneurs assess technical, market, financial and managerial viability before committing resources and bearing residual risk.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-2-principles-of-management": [
+    {
+      "question": "A picker gets contradictory orders from two managers. The violated Fayol principle is:",
+      "options": [
+        "Unity of direction",
+        "Esprit de corps",
+        "Stability of tenure",
+        "Unity of command"
+      ],
+      "correctIndex": 3,
+      "explanation": "One subordinate should receive orders from one superior; two bosses violate unity of command.",
+      "tag": "Board"
+    },
+    {
+      "question": "Gang plank differs from scalar chain because it is:",
+      "options": [
+        "Permitted shortcut with superiors informed",
+        "Abolition of all authority",
+        "One plan for similar activities",
+        "Fair remuneration system"
+      ],
+      "correctIndex": 0,
+      "explanation": "Same-level persons may contact directly to avoid delay, keeping superiors informed without abolishing chain.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Workers repeating needless bending movements should first be studied through:",
+      "options": [
+        "Time study for wage rates",
+        "Fatigue study for rest pauses",
+        "Motion study eliminating wasteful movements",
+        "Method study for recruitment"
+      ],
+      "correctIndex": 2,
+      "explanation": "Motion study selects best sequence and eliminates unnecessary movements; other studies address time, fatigue and overall method.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-3-business-environment": [
+    {
+      "question": "A new competitor opening nearby directly affects one hotel bookings. It belongs to:",
+      "options": [
+        "General economic environment",
+        "Specific environment",
+        "Legal dimension only",
+        "Social dimension only"
+      ],
+      "correctIndex": 1,
+      "explanation": "Competitors, customers and suppliers are specific environment affecting an individual firm directly.",
+      "tag": "Board"
+    },
+    {
+      "question": "Falling battery prices, EV subsidies and youth preference for quiet scooters show environment is:",
+      "options": [
+        "Static and unrelated",
+        "Relative only to government",
+        "Controllable by one firm",
+        "Interrelated across dimensions"
+      ],
+      "correctIndex": 3,
+      "explanation": "Technology, political support and social lifestyle interact, illustrating interrelated and dynamic environment.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Liberalisation in 1991 mainly meant:",
+      "options": [
+        "Removing controls and licences",
+        "Increasing government ownership",
+        "Banning foreign investment",
+        "Fixing all prices nationally"
+      ],
+      "correctIndex": 0,
+      "explanation": "Liberalisation freed controls and licensing; privatisation reduced government ownership and globalisation integrated markets.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-4-planning": [
+    {
+      "question": "Forecasts of demand, prices and technology used before choosing alternatives are:",
+      "options": [
+        "Follow-up actions",
+        "Planning premises",
+        "Single-use budgets",
+        "Standing rules"
+      ],
+      "correctIndex": 1,
+      "explanation": "Premises are assumptions based on forecasts, developed after objectives and before evaluating alternatives.",
+      "tag": "Board"
+    },
+    {
+      "question": "A rule differs from a policy because a rule:",
+      "options": [
+        "Leaves judgement to managers",
+        "Lists chronological steps only",
+        "Is a numerical budget",
+        "Allows no discretion in conduct"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rule states what must or must not be done with no discretion; policy is a general guideline.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "A one-day fair budget and programme are single-use plans because they:",
+      "options": [
+        "Repeat for routine work",
+        "Guide all future decisions",
+        "Permit unlimited discretion",
+        "End when the project ends"
+      ],
+      "correctIndex": 3,
+      "explanation": "Single-use plans serve one project or occasion; standing plans like rules repeat until revised.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-5-organising": [
+    {
+      "question": "Departments created for soaps, detergents and foods each with own teams show:",
+      "options": [
+        "Functional structure by function",
+        "Informal grapevine structure",
+        "Divisional structure by product",
+        "Centralisation at top only"
+      ],
+      "correctIndex": 2,
+      "explanation": "Divisional grouping is by product or division, giving autonomy and profit responsibility despite duplication cost.",
+      "tag": "Board"
+    },
+    {
+      "question": "A manager delegates authority but remains answerable upward because accountability:",
+      "options": [
+        "Can be delegated fully away",
+        "Cannot be delegated away",
+        "Is same as span of control",
+        "Ends after delegation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Authority and responsibility can be entrusted, but manager remains accountable for outcome upward.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Informal organisation through grapevine emerges from:",
+      "options": [
+        "Official organisation chart",
+        "Delegation to one subordinate",
+        "Departmentalisation by product",
+        "Spontaneous social interaction"
+      ],
+      "correctIndex": 3,
+      "explanation": "Informal groups arise automatically from social relations, not by managerial order, and grapevine is their communication network.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-6-staffing": [
+    {
+      "question": "Recruitment invites many applicants while selection rejects unsuitable ones. Hence recruitment is positive and selection is:",
+      "options": [
+        "Negative elimination process",
+        "Also positive expansion",
+        "Training on present job",
+        "Performance appraisal only"
+      ],
+      "correctIndex": 0,
+      "explanation": "Recruitment stimulates applications; selection screens, tests and interviews to reject unfit candidates.",
+      "tag": "Board"
+    },
+    {
+      "question": "Training new operators on duplicate machines away from live production is:",
+      "options": [
+        "On-the-job apprenticeship",
+        "Promotion to higher post",
+        "Vestibule off-the-job training",
+        "External recruitment advertisement"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vestibule training uses simulated equipment off the shop floor to build skill without disturbing production.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Transfer differs from promotion because transfer is:",
+      "options": [
+        "Vertical higher status move",
+        "External campus hiring",
+        "Selection test rejection",
+        "Lateral shift between jobs"
+      ],
+      "correctIndex": 3,
+      "explanation": "Transfer shifts employees between jobs without major responsibility change; promotion moves to higher post.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-7-directing": [
+    {
+      "question": "Workers lack wages for basics and safety gear, but owner offers praise certificate. Maslow predicts praise will fail because:",
+      "options": [
+        "Esteem is lowest need",
+        "Physiological and safety needs precede esteem",
+        "Self-actualisation is safety need",
+        "Social needs are basic food needs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hierarchy rises physiological, safety, social, esteem, self-actualisation; lower needs must be met first.",
+      "tag": "Board"
+    },
+    {
+      "question": "A leader gives followers full freedom and intervenes rarely. The style is:",
+      "options": [
+        "Autocratic centralised leadership",
+        "Supervision of daily output",
+        "Laissez-faire free-rein leadership",
+        "Democratic consultative leadership"
+      ],
+      "correctIndex": 2,
+      "explanation": "Laissez-faire leaders allow maximum subordinate freedom with minimal interference, unlike autocratic or democratic styles.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Poor wording and differing perceptions create which communication barrier?",
+      "options": [
+        "Organisational hierarchy barrier",
+        "Personal fear barrier",
+        "Feedback closure barrier",
+        "Semantic barrier"
+      ],
+      "correctIndex": 3,
+      "explanation": "Semantic barriers arise from badly expressed messages, ambiguous symbols and differing perceptions; feedback remedies them.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-8-controlling": [
+    {
+      "question": "A region misses sales target while others meet it. Good controlling requires first:",
+      "options": [
+        "Punish all regions equally",
+        "Analyse deviation causes before correction",
+        "Stop planning standards",
+        "Ignore deviations below target"
+      ],
+      "correctIndex": 1,
+      "explanation": "Measure, compare, analyse causes and then correct specifically; blanket action is poor controlling.",
+      "tag": "Board"
+    },
+    {
+      "question": "Controlling without planning is aimless because without plans there are no:",
+      "options": [
+        "Employees to supervise",
+        "Production machines",
+        "Standards for comparison",
+        "Past records to audit"
+      ],
+      "correctIndex": 2,
+      "explanation": "Planning sets standards; controlling checks conformity, so the two functions are interdependent.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Intervening only when deviation exceeds a tolerance limit is:",
+      "options": [
+        "Critical point control",
+        "Break-even analysis",
+        "Personal observation only",
+        "Management by exception"
+      ],
+      "correctIndex": 3,
+      "explanation": "Management by exception focuses managerial attention on significant deviations beyond set limits, saving time.",
+      "tag": "Board"
+    }
+  ],
+  "c12-businessstudies-9-marketing": [
+    {
+      "question": "Pushing excess harsh soap through persuasion despite demand for mild soap reflects:",
+      "options": [
+        "Marketing concept",
+        "Societal marketing concept",
+        "Selling concept",
+        "Production concept of availability"
+      ],
+      "correctIndex": 2,
+      "explanation": "Selling concept pushes existing goods through aggressive persuasion rather than starting with customer needs.",
+      "tag": "Board"
+    },
+    {
+      "question": "Transport and warehousing in marketing are classified as:",
+      "options": [
+        "Exchange functions",
+        "Facilitating financing functions",
+        "Labelling information functions",
+        "Physical supply functions"
+      ],
+      "correctIndex": 3,
+      "explanation": "Physical supply moves and stores goods to right place and time, creating place and time utility.",
+      "tag": "CUET UG"
+    },
+    {
+      "question": "Labelling differs from packaging because labelling mainly:",
+      "options": [
+        "Describes contents, price and expiry",
+        "Protects goods in transit",
+        "Promotes at the shelf only",
+        "Distinguishes seller brand name"
+      ],
+      "correctIndex": 0,
+      "explanation": "Labelling informs buyers with contents, manufacturer, price, expiry and usage; packaging protects and promotes.",
+      "tag": "Board"
     }
   ],
   "c12-chemistry-1-solutions": [

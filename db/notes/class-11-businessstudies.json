@@ -1,0 +1,1886 @@
+[
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-1-business-trade-and-commerce",
+    "slug": "business-trade-and-commerce",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 1,
+    "title": "Business, Trade and Commerce",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 1,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 1 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=1&title=Class%2011%20Business%20Studies%20%E2%80%94%20Business%2C%20Trade%20and%20Commerce",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs101.pdf"
+      }
+    ],
+    "excerpt": "What business, industry, trade and commerce really mean — and how they jointly remove the hindrances between production and consumption.",
+    "readTime": "8 min",
+    "keyTakeaway": "Business is an economic activity of producing and distributing goods and services for profit, accepting risk. Industry produces goods, trade exchanges them, and commerce — trade plus auxiliaries such as transport, banking, insurance and warehousing — removes hindrances of place, time, person, risk, finance and information.",
+    "sections": [
+      {
+        "heading": "Business: Meaning and Objectives",
+        "paragraphs": [
+          "Business is a continuous economic activity that produces or purchases goods and services, sells them to consumers or other firms, and aims to earn profit while bearing risk and uncertainty. Profit is an objective, but not the only motive: survival, growth, service to society and customer satisfaction also matter.",
+          "Activities pursued for personal satisfaction, charity or social service without return are not business. Relying only on profit therefore misleads: courts, examiners and managers also judge a firm by continuity, reputation and service."
+        ],
+        "bullets": [
+          "Economic objectives: profit, market standing, innovation and productivity",
+          "Social objectives: employment, quality goods, fair dealing and community welfare",
+          "Human objectives: fair wages, safety, training and self-respect for employees",
+          "Risk and uncertainty are inseparable from expected return"
+        ],
+        "callout": "Exam trap: Business is not just trade. Trade is only buying and selling; production, services and support activities also belong to the wider business system."
+      },
+      {
+        "heading": "Industry: Primary, Secondary and Tertiary Activities",
+        "paragraphs": [
+          "Industry converts resources into useful goods. Primary industry extracts or produces natural products — mining, fishing, farming and forestry. Secondary industry manufactures raw materials into finished goods through analytical splitting, synthetical combining, processing, assembling parts, or continuous processing.",
+          "Tertiary activity provides services rather than tangible goods. Transport, banking, insurance, warehousing, communication and consultancy support production and distribution, and are often grouped with commerce because they remove hindrances to trade."
+        ],
+        "bullets": [
+          "Extractive: mining, oil drilling, fishing; genetic: farming and animal rearing",
+          "Manufacturing types: analytical, synthetical, processing and assembling",
+          "Construction belongs to secondary industry",
+          "Services are intangible, often inseparable from the provider and perishable"
+        ],
+        "table": {
+          "caption": "Industry, trade and commerce distinguished",
+          "headers": [
+            "Activity",
+            "Main function",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Primary industry",
+              "Extract or grow from nature",
+              "Fishing, mining, crop production"
+            ],
+            [
+              "Secondary industry",
+              "Manufacture raw material into goods",
+              "Steel plant, cement mixing, vehicle assembly"
+            ],
+            [
+              "Trade",
+              "Buying and selling, distribution",
+              "Wholesaler selling goods to retailer"
+            ],
+            [
+              "Commerce",
+              "Trade plus auxiliaries removing hindrances",
+              "Transport, insurance, banking and warehousing"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Trade and Commerce: Removing Hindrances",
+        "paragraphs": [
+          "Trade means exchange of goods and services for money or money value. Internal or home trade takes place within a country, often in rupees; external or international trade crosses borders through import, export and re-export through entrepot trade.",
+          "Commerce is broader than trade. It includes trade and all activities that aid it: transport removes place hindrance, warehousing removes time hindrance, banking and credit remove finance hindrance, insurance covers risk, and advertising supplies information."
+        ],
+        "bullets": [
+          "Wholesale trade: bulk buying and selling mainly to retailers",
+          "Retail trade: sale in small quantities to ultimate consumers",
+          "Import: buying from abroad; export: selling abroad; entrepot: import for re-export",
+          "Auxiliaries to trade are called commerce in NCERT usage"
+        ]
+      },
+      {
+        "heading": "Changing Business Environment and Interdependence",
+        "paragraphs": [
+          "Industry, trade and commerce depend on each other. Without production there is nothing to trade, and without transport, finance and information goods cannot reach buyers at the right place and time. Modern business therefore plans supply chains, not isolated factories or shops.",
+          "Liberalisation, technology, global sourcing and consumer awareness make survival depend on quality, speed and ethics. A firm must anticipate demand, manage risk and serve society, because reputation affects future profit as surely as cost affects price."
+        ],
+        "bullets": [
+          "Business operates in economic, technological, legal, social and global environments",
+          "Change creates opportunity for firms that adapt products and processes",
+          "Interdependence explains why a transport strike can become a market shortage",
+          "Profit earned unfairly usually damages long-term continuity"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Factory, trader or commerce?",
+        "problem": "A firm mines iron ore, another makes steel, a third ships and insures steel to buyers. Classify each activity.",
+        "solutionSteps": [
+          "Mining is primary or extractive industry",
+          "Steel making is secondary manufacturing industry",
+          "Shipping and insurance are auxiliaries to trade, hence part of commerce"
+        ],
+        "finalAnswer": "Mining = primary industry; steel = secondary industry; shipping and insurance = commerce supporting trade."
+      },
+      {
+        "title": "Case: Truck breakdown and place hindrance",
+        "problem": "Vegetables spoil because they cannot reach a distant city market in time. Which hindrance and auxiliary is involved?",
+        "solutionSteps": [
+          "Goods are produced in one place but demanded in another",
+          "Fast, reliable transport removes place hindrance",
+          "Storage may also bridge time gaps, but transport is the immediate need"
+        ],
+        "finalAnswer": "Place hindrance; transport as an auxiliary to trade solves it."
+      }
+    ],
+    "rapidRevision": [
+      "Business = production/distribution of goods and services for profit with risk",
+      "Industry creates form utility; trade creates exchange; commerce removes hindrances",
+      "Primary: extractive and genetic; secondary: manufacturing and construction",
+      "Internal trade = within country; international trade = imports, exports, entrepot",
+      "Wholesale sells bulk to retailers; retail sells small quantities to consumers",
+      "Auxiliaries: transport, warehousing, banking, insurance, advertising",
+      "Objectives are economic, social and human — profit is necessary but not sufficient"
+    ],
+    "mnemonics": [
+      "Hindrances to remember: Place, Time, Person, Risk, Finance, Information — PTPRFI",
+      "Make-Move-Match: Industry makes goods, commerce moves them, trade matches buyer and seller"
+    ],
+    "ncertHighlights": [
+      "Trap: Charity and hobby pursuits are not business because they lack profit motive and continuity",
+      "Trap: Commerce includes trade plus auxiliaries; trade alone is narrower",
+      "Entrepot trade means importing for re-export, not home consumption",
+      "Services are tertiary activities but also functions of commerce when they aid trade"
+    ],
+    "faqs": [
+      {
+        "question": "Is profit the only objective of business?",
+        "answer": "No. Profit is essential for survival and growth, but NCERT also stresses social objectives such as quality and employment and human objectives such as fair wages and safety."
+      },
+      {
+        "question": "How is commerce different from trade?",
+        "answer": "Trade is buying and selling. Commerce is trade plus auxiliary activities like transport, banking, insurance, warehousing and advertising that remove hindrances to exchange."
+      },
+      {
+        "question": "Give one example each of analytical and assembling manufacturing.",
+        "answer": "Refining crude oil into petrol and other products is analytical; assembling television sets or cars from parts is assembling manufacturing."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-2-forms-of-business-organisation",
+    "slug": "forms-of-business-organisation",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 2,
+    "title": "Forms of Business Organisation",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 2,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 2 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=2&title=Class%2011%20Business%20Studies%20%E2%80%94%20Forms%20of%20Business%20Organisation",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs102.pdf"
+      }
+    ],
+    "excerpt": "Sole proprietorship, partnership, HUF, company and cooperative — how ownership, liability and continuity shape the choice of form.",
+    "readTime": "8 min",
+    "keyTakeaway": "The form of organisation decides who owns the firm, who bears loss, how easily partners can act and whether the business survives its owner. Sole proprietorship and partnership are simple but risky; a company offers separate legal personality and limited liability at the cost of heavy formalities.",
+    "sections": [
+      {
+        "heading": "Sole Proprietorship and Partnership",
+        "paragraphs": [
+          "A sole proprietor owns, manages and controls the business alone. Formation is easy, profit is not shared and decisions are quick, but capital is limited, liability is unlimited and the business usually ends with the proprietor. It suits small, local and personalised trades.",
+          "Partnership under the Indian Partnership Act, 1932 arises from agreement between two or more persons to share business profits. Partners may contribute capital and skill, but in an ordinary firm liability is unlimited, and a private agreement for a firm of more than 20 persons, or 10 for banking, is restricted by law."
+        ],
+        "bullets": [
+          "Sole proprietorship has no separate legal existence from the owner",
+          "Partnership deed is desirable; oral agreement is possible but risky",
+          "LLP under the LLP Act, 2008 gives limited liability with flexible internal rules",
+          "Partnership risks: unlimited liability, disputes, implied authority of a partner"
+        ],
+        "callout": "Exam trap: Limited liability is not automatic in partnership. Only an LLP or a company separates the firm from owners; ordinary partners risk personal assets."
+      },
+      {
+        "heading": "Comparing Forms of Organisation",
+        "paragraphs": [
+          "Choice of form depends on nature of business, capital needed, risk, control desired, continuity, legal formalities and tax. A risky, capital-intensive venture needs limited liability and many investors; a small service may prefer quick formation and direct control.",
+          "A Hindu Undivided Family business is owned jointly by family members called coparceners, managed by the eldest member or karta. Cooperatives are voluntary associations run for mutual benefit on democratic control, limited return on capital and service motive."
+        ],
+        "bullets": [
+          "Karta manages HUF and is liable without limit; coparceners have defined shares",
+          "Cooperative principle: one member, one vote in the form taught by NCERT",
+          "Company registration under Companies Act, 2013 is compulsory for incorporation",
+          "No separate registration is prescribed for sole proprietorship"
+        ],
+        "table": {
+          "caption": "Forms of business organisation compared",
+          "headers": [
+            "Form",
+            "Liability and continuity",
+            "Capital and control"
+          ],
+          "rows": [
+            [
+              "Sole proprietorship",
+              "Unlimited liability; ends with owner",
+              "Owner alone funds and controls"
+            ],
+            [
+              "Partnership firm",
+              "Unlimited liability; instability on death or exit",
+              "Shared capital and skill; deed governs sharing"
+            ],
+            [
+              "LLP",
+              "Limited liability; separate legal entity",
+              "Partners contribute; flexible agreement"
+            ],
+            [
+              "Company",
+              "Limited liability; perpetual succession",
+              "Many investors; board controls, shareholders own"
+            ],
+            [
+              "Cooperative society",
+              "Limited liability usually; continuity as body corporate",
+              "Members fund; democratic control and service motive"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Company Form: Separate Personality",
+        "paragraphs": [
+          "A company is an artificial legal person created by registration. It can own property, sue and be sued in its own name, and continues despite changes in shareholders. Members enjoy limited liability, normally up to the unpaid amount on shares.",
+          "This separation lets firms raise large capital and transfer shares, but requires incorporation, meetings, accounts, audit and filings. A company may be limited by shares or guarantee, private with restricted membership, or public with wider invitation to investors."
+        ],
+        "bullets": [
+          "Perpetual succession separates company life from member life",
+          "Common seal was traditional authentication; modern practices use authorised signatures",
+          "Private company restricts transfer of shares and number of members as prescribed",
+          "Shareholders are owners; directors manage the company"
+        ]
+      },
+      {
+        "heading": "Factors in Choosing a Form",
+        "paragraphs": [
+          "Small capital, low risk and desire for secrecy favour proprietorship. Partnership adds complementary skill and pooled funds without company formalities. Large projects, public deposits of trust, or need for continuity push firms toward company form despite regulation.",
+          "Tax treatment, ability to raise finance, scale of operations, degree of control and legal compliance must be balanced. The best form is not the cheapest to start, but the one whose risks and governance fit the venture over time."
+        ],
+        "bullets": [
+          "Start-up cost and legal formalities rise from proprietorship to company",
+          "Continuity and capital-raising capacity rise in the same direction",
+          "Implied authority can bind a partnership firm through a partner act",
+          "Cooperative suits producers or consumers who need collective bargaining power"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Choosing between partnership and LLP",
+        "problem": "Two consultants want shared skill and decision rights but fear personal loss if a client sues. Which form fits and why?",
+        "solutionSteps": [
+          "Ordinary partnership exposes partners to unlimited liability",
+          "LLP gives separate legal entity and limited liability",
+          "An LLP agreement can still allocate management and profit flexibly"
+        ],
+        "finalAnswer": "Choose an LLP: partnership-like flexibility with protection of personal assets beyond agreed contribution."
+      },
+      {
+        "title": "Case: Limited liability in a venture",
+        "problem": "A founder needs heavy machinery and many outside investors, but wants the firm to continue after her exit. Recommend a form.",
+        "solutionSteps": [
+          "Heavy capital needs many investors and transferable shares",
+          "Company form offers limited liability and perpetual succession",
+          "Formalities are higher, but continuity and fund-raising justify them"
+        ],
+        "finalAnswer": "Incorporate a company, because large capital, limited liability and continuity outweigh compliance costs."
+      }
+    ],
+    "rapidRevision": [
+      "Sole proprietorship: single owner, unlimited liability, easy formation, limited capital",
+      "Partnership Act 1932 governs ordinary firms; deed should state capital, profit and authority",
+      "LLP Act 2008: limited liability plus flexible partner agreement",
+      "HUF: coparceners own jointly; karta manages",
+      "Company: separate legal person, limited liability, perpetual succession",
+      "Cooperative Act 1912 framework: voluntary, democratic, service-oriented",
+      "Choose form by capital, risk, control, continuity, formalities and taxation"
+    ],
+    "mnemonics": [
+      "Company advantages: C-L-P-S — Capital large, Liability limited, Personality separate, Succession perpetual",
+      "Form ladder: Sole simple, Partnership shares risk, Company separates firm from owner"
+    ],
+    "ncertHighlights": [
+      "Trap: A partnership firm has no separate legal personality apart from partners, unlike LLP and company",
+      "Trap: HUF karta is not an owner in the sole-proprietor sense; coparceners hold joint rights",
+      "Trap: Cooperative profits are limited by cooperative principles; it is not run solely for maximum investor return",
+      "Trap: Death of a partner can dissolve or reconstitute a firm unless agreement provides otherwise"
+    ],
+    "faqs": [
+      {
+        "question": "Why is sole proprietorship still common despite unlimited liability?",
+        "answer": "It is easy and cheap to start, gives full control and secrecy, and suits small low-risk local businesses where the owner has enough personal resources and confidence."
+      },
+      {
+        "question": "What advantage does an LLP have over an ordinary partnership?",
+        "answer": "Partners get limited liability and the LLP has separate legal entity, while internal management and profit sharing remain flexible through the LLP agreement."
+      },
+      {
+        "question": "What is perpetual succession?",
+        "answer": "It means a company continues to exist regardless of death, retirement or insolvency of members; only legal winding up ends it."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-3-private-public-and-global-enterprises",
+    "slug": "private-public-and-global-enterprises",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 3,
+    "title": "Private, Public and Global Enterprises",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 3,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 3 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=3&title=Class%2011%20Business%20Studies%20%E2%80%94%20Private%2C%20Public%20and%20Global%20Enterprises",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs103.pdf"
+      }
+    ],
+    "excerpt": "Private initiative, public sector forms and multinational enterprises — who owns, controls and benefits from large organisations.",
+    "readTime": "8 min",
+    "keyTakeaway": "Private enterprises are owned and controlled by individuals or private groups for profit. Public enterprises are owned by government to serve public interest through departmental undertakings, statutory corporations or government companies. Global enterprises operate across countries with integrated strategies and large foreign investment.",
+    "sections": [
+      {
+        "heading": "Private Sector Enterprises",
+        "paragraphs": [
+          "In the private sector, ownership and control rest with individuals, families, partners or private companies. Motive is profit through efficiency, innovation and customer service, subject to law. Sole proprietorships, partnerships, LLPs and private or public companies owned by non-government investors all belong here.",
+          "Private firms respond quickly to demand and risk their own capital. Their limitation is that purely private profit may ignore public goods, regional balance or social costs, which is why government sets rules and itself runs enterprises in strategic areas."
+        ],
+        "bullets": [
+          "Private ownership does not mean absence of regulation",
+          "Forms include proprietorship, partnership, company and cooperative owned privately",
+          "Profit motive drives efficiency but must meet legal and ethical limits",
+          "Private sector is the main source of entrepreneurial initiative"
+        ],
+        "callout": "Exam trap: A public limited company is not automatically a public sector enterprise. Public sector means government ownership and control, not merely shares offered to the public."
+      },
+      {
+        "heading": "Public Sector: Three Forms",
+        "paragraphs": [
+          "Departmental undertakings are government departments financed from the budget, staffed like departments and accountable directly to a ministry — Railways and Posts are classic examples. They suit essential services but suffer bureaucratic rigidity and weak commercial autonomy.",
+          "Statutory corporations are created by a special Act, with defined powers and finances, such as LIC or RBI in their statutory roles. Government companies are incorporated under the Companies Act where government holds at least 51 percent paid-up share capital and can appoint directors."
+        ],
+        "bullets": [
+          "Departmental: budget-financed, ministry-controlled department",
+          "Statutory corporation: created by Parliament or state legislature Act",
+          "Government company: Companies Act registration, at least 51% government holding",
+          "Mixed ownership PPP blends public purpose with private efficiency"
+        ],
+        "table": {
+          "caption": "Public sector forms compared",
+          "headers": [
+            "Form",
+            "How created and controlled",
+            "Typical example"
+          ],
+          "rows": [
+            [
+              "Departmental undertaking",
+              "Government department under a ministry",
+              "Indian Railways, Posts"
+            ],
+            [
+              "Statutory corporation",
+              "Special Act defines powers and autonomy",
+              "LIC, RBI"
+            ],
+            [
+              "Government company",
+              "Company with at least 51% government shareholding",
+              "ONGC, BHEL, SAIL"
+            ],
+            [
+              "Public-private partnership",
+              "Government and private firms share project risk",
+              "Toll road built and operated jointly"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Objectives and Problems of Public Enterprises",
+        "paragraphs": [
+          "Public enterprises seek social welfare: supplies at fair prices, strategic security, infrastructure, regional development and employment, not profit alone. They can check monopolies and provide goods private firms may avoid because returns are low or slow.",
+          "Problems include political interference, overstaffing, weak accountability and inability to price commercially. Reforms therefore emphasise professional boards, performance targets, disinvestment debates and greater autonomy with transparent audit."
+        ],
+        "bullets": [
+          "Social objectives may justify losses on essential services",
+          "Autonomy must balance ministerial answerability and managerial freedom",
+          "Audit by public authorities differs from purely private audit",
+          "Disinvestment means reducing government stake, not always closing a firm"
+        ]
+      },
+      {
+        "heading": "Global Enterprises",
+        "paragraphs": [
+          "Global or multinational enterprises own or control production and marketing in several countries. They transfer technology, management systems and brands, source components globally and sell under integrated strategies. Examples in textbooks include large car, food and technology groups operating across continents.",
+          "Host countries gain investment, jobs, technology and exports, but may face dependence, cultural concerns and profit repatriation. Global firms must adapt products and obey local laws while exploiting scale economies and global supply chains."
+        ],
+        "bullets": [
+          "Also called multinational or transnational corporations",
+          "Characteristics: huge assets, foreign investment, global strategy, advanced technology",
+          "Entry may be by subsidiary, joint venture, licensing or acquisition",
+          "Nepotism concern: dominance of home-country managers is a common criticism in NCERT"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Identify the public form",
+        "problem": "Government holds 60 percent shares in a steel company registered under the Companies Act. Is it a statutory corporation or government company?",
+        "solutionSteps": [
+          "Statutory corporations are created by a special Act",
+          "A Companies Act firm with at least 51 percent government holding is a government company",
+          "Here 60 percent government holding satisfies that test"
+        ],
+        "finalAnswer": "It is a government company, not a statutory corporation."
+      },
+      {
+        "title": "Case: Why a global subsidiary?",
+        "problem": "A car maker builds a plant abroad near customers instead of only exporting. State two benefits and one concern for the host country.",
+        "solutionSteps": [
+          "Local production saves transport cost and adapts models to local rules and tastes",
+          "It creates jobs, supplier networks and technology spillovers in the host country",
+          "Concern: decisions and profits may be controlled from the home country"
+        ],
+        "finalAnswer": "Benefits are lower logistics cost and local adaptation; concern is external control over strategic decisions."
+      }
+    ],
+    "rapidRevision": [
+      "Private sector: owned and controlled by private persons or groups for profit",
+      "Departmental undertaking: ministry department, budget financed",
+      "Statutory corporation: created by special Act with defined powers",
+      "Government company: at least 51% government paid-up capital",
+      "Public enterprise objectives include welfare, security and regional balance",
+      "Global enterprise: multi-country production, investment and integrated strategy",
+      "PPP shares public purpose with private capital and expertise"
+    ],
+    "mnemonics": [
+      "Public forms D-S-G: Departmental direct, Statutory by Act, Government company by shares",
+      "Global firms GIST: Global sourcing, Investment abroad, Scale economies, Technology transfer"
+    ],
+    "ncertHighlights": [
+      "Trap: Public company and public sector enterprise are different ideas",
+      "Trap: 51 percent threshold identifies a government company",
+      "Trap: A statutory corporation gets autonomy from its Act, not from company registration",
+      "Trap: Global enterprises are not merely exporters; they control operations abroad"
+    ],
+    "faqs": [
+      {
+        "question": "Why does government run enterprises if private firms seek profit?",
+        "answer": "To provide essential or strategic services, check monopolies, support regions and sectors private capital avoids, and pursue social objectives beyond immediate profit."
+      },
+      {
+        "question": "How does a government company differ from a statutory corporation?",
+        "answer": "A government company is incorporated under the Companies Act with majority government shareholding, while a statutory corporation is created by a special Act defining its powers and functions."
+      },
+      {
+        "question": "What are the main features of a global enterprise?",
+        "answer": "Huge assets and turnover, production or marketing in many countries, foreign direct investment, advanced technology and an integrated global strategy."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-4-business-services",
+    "slug": "business-services",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 4,
+    "title": "Business Services",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 4,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 4 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=4&title=Class%2011%20Business%20Studies%20%E2%80%94%20Business%20Services",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs104.pdf"
+      }
+    ],
+    "excerpt": "Banking, insurance, telecom, postal, warehousing, transport and securities services that keep business and daily life running.",
+    "readTime": "9 min",
+    "keyTakeaway": "Business services are intangible activities that support trade and industry. Banking moves money, insurance spreads risk, transport and warehousing move and store goods, telecom and postal services move information, and SEBI-regulated securities services channel savings into investment.",
+    "sections": [
+      {
+        "heading": "Banking Services and the RBI",
+        "paragraphs": [
+          "Banks accept deposits, advance loans, provide payments and support trade through credit instruments. Commercial banks serve individuals and firms; central bank RBI issues currency, acts as banker to government and banks, controls monetary policy and safeguards the payment system.",
+          "Modern banking includes savings and current accounts, overdrafts, cash credit, digital payments and foreign exchange. RBI regulation seeks stability, depositor protection and financial inclusion through scheduled banks and payment systems oversight."
+        ],
+        "bullets": [
+          "RBI is India apex bank under the RBI Act, 1934",
+          "Commercial banks: deposits, advances, remittance and agency services",
+          "E-banking enables anytime transfers and payments through banks",
+          "NEFT, RTGS and IMPS are NCERT-era examples of electronic funds transfer"
+        ],
+        "callout": "Exam trap: RBI is not a commercial bank competing for deposits. It regulates banks and conducts monetary policy; SEBI regulates securities markets, not banking."
+      },
+      {
+        "heading": "Insurance: Principles and Types",
+        "paragraphs": [
+          "Insurance replaces uncertain heavy loss with certain premium paid to an insurer who pools risks. Life insurance assures a sum on death or maturity and is not a contract of indemnity, whereas fire and marine insurance indemnify actual loss subject to policy terms.",
+          "Key principles include utmost good faith, insurable interest, indemnity where applicable, subrogation, causa proxima non remota, mitigation of loss and contribution. LIC deals mainly with life insurance and GIC with general insurance in the public sector structure taught by NCERT."
+        ],
+        "bullets": [
+          "Utmost good faith: disclose all material facts",
+          "Insurable interest is required; for life it is needed at inception",
+          "Indemnity does not apply to life insurance",
+          "Subrogation: after paying loss insurer steps into insured rights against third party"
+        ],
+        "table": {
+          "caption": "Major business services and regulators",
+          "headers": [
+            "Service",
+            "Core function",
+            "Regulator or main channel"
+          ],
+          "rows": [
+            [
+              "Banking",
+              "Deposits, credit and payments",
+              "RBI; commercial banks"
+            ],
+            [
+              "Insurance",
+              "Risk pooling against premium",
+              "IRDAI; LIC and GIC system"
+            ],
+            [
+              "Securities services",
+              "Issue and trade of shares and debentures",
+              "SEBI; stock exchanges and brokers"
+            ],
+            [
+              "Telecom and postal",
+              "Communication of messages and mail",
+              "Government and licensed providers; India Post"
+            ],
+            [
+              "Warehousing and transport",
+              "Storage and physical movement of goods",
+              "Warehousing corporations, transporters"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Telecom, Postal, Warehousing and Transport",
+        "paragraphs": [
+          "Telecom services transmit voice and data; postal services deliver letters and parcels and provide savings and remittance-linked services through India Post. Together they remove communication hindrance and connect markets, offices and households across distance.",
+          "Warehousing stores goods from production until demand arises, allowing bulk buying, grading, packing and timely supply. Transport links production centres to markets, creates place utility and determines delivered cost, speed and reliability."
+        ],
+        "bullets": [
+          "Cold storage preserves perishables; bonded warehousing is under customs control",
+          "Public warehousing protects stored goods for a charge",
+          "Road, rail, water and air differ in cost, speed, capacity and reach",
+          "Postal network reaches areas where private couriers may be uneconomical"
+        ]
+      },
+      {
+        "heading": "Securities Services and SEBI",
+        "paragraphs": [
+          "Securities services help companies raise funds from investors through shares and debentures and help investors trade them safely. Brokers, registrars, depositories, merchant bankers and stock exchanges form this market infrastructure.",
+          "SEBI, a statutory regulator under the SEBI Act, 1992, protects investors, develops the securities market and regulates issuers and intermediaries against fraud and unfair practices. Reliable disclosure and supervision make primary issuance and secondary trading credible."
+        ],
+        "bullets": [
+          "Primary market: new securities issued; secondary market: existing securities traded",
+          "Depository holds securities electronically",
+          "SEBI regulates stock exchanges, brokers and listed companies",
+          "Investor protection includes disclosure, grievance redress and action against manipulation"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Life insurance and indemnity",
+        "problem": "A claimant says life policy should pay exactly the financial loss proved after death. Is the claim correct under insurance principles?",
+        "solutionSteps": [
+          "Life insurance is an assurance contract, not indemnity",
+          "Sum assured is payable as per policy on the insured event",
+          "Indemnity applies to fire and marine contracts where loss is measured"
+        ],
+        "finalAnswer": "No. Life insurance pays the assured sum; indemnity does not apply to life policies."
+      },
+      {
+        "title": "Case: Who regulates a misleading share issue?",
+        "problem": "A listed company hides material facts in a prospectus. Identify the regulator and likely protective role.",
+        "solutionSteps": [
+          "Share issuance and disclosure fall in securities markets",
+          "SEBI regulates intermediaries and listed companies and can act against fraud",
+          "RBI regulates banks and monetary policy, not prospectus disclosure"
+        ],
+        "finalAnswer": "SEBI, because it protects investors and enforces securities-market disclosure and conduct rules."
+      }
+    ],
+    "rapidRevision": [
+      "Banking aids trade by deposits, credit, payments and remittance",
+      "RBI: central bank, currency issuer and banking regulator",
+      "Insurance: utmost good faith, insurable interest, indemnity except life",
+      "Subrogation, causa proxima and mitigation are core insurance principles",
+      "Warehousing removes time hindrance; transport removes place hindrance",
+      "Telecom and postal services remove communication hindrance",
+      "SEBI (1992 Act) regulates securities markets and protects investors"
+    ],
+    "mnemonics": [
+      "Insurance principles U-I-I-S-C-M: Utmost faith, Insurable interest, Indemnity, Subrogation, Causa proxima, Mitigation",
+      "Services remove hindrances: Bank-finance, Insurance-risk, Transport-place, Warehouse-time"
+    ],
+    "ncertHighlights": [
+      "Trap: SEBI regulates securities; RBI regulates banks and currency",
+      "Trap: Life insurance is not indemnity, fire and marine are",
+      "Trap: Premium is price of cover, but sum assured in life is agreed in policy",
+      "Trap: Warehousing is not production; it preserves form and time utility"
+    ],
+    "faqs": [
+      {
+        "question": "What is the main role of RBI in business services?",
+        "answer": "RBI is the central bank: it issues currency notes, formulates monetary policy, regulates and supervises banks and oversees payment and settlement systems for stability."
+      },
+      {
+        "question": "Why is insurable interest necessary?",
+        "answer": "It ensures the insured would actually suffer financial loss from damage or death, preventing wagering contracts and giving insurance its protective purpose."
+      },
+      {
+        "question": "What does SEBI do?",
+        "answer": "SEBI protects securities investors, develops the market and regulates exchanges, brokers, issuers and other intermediaries to ensure fair and transparent trading."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-5-emerging-modes-of-business",
+    "slug": "emerging-modes-of-business",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 5,
+    "title": "Emerging Modes of Business",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 5,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 5 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=5&title=Class%2011%20Business%20Studies%20%E2%80%94%20Emerging%20Modes%20of%20Business",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs105.pdf"
+      }
+    ],
+    "excerpt": "E-business and outsourcing — how internet transactions and contracted services are reshaping firms, jobs and countries.",
+    "readTime": "8 min",
+    "keyTakeaway": "E-business uses internet and IT networks to trade, communicate and manage processes across firms and customers. Outsourcing contracts non-core activities to a specialist or foreign provider; BPO handles business processes, KPO knowledge work and LPO legal processes.",
+    "sections": [
+      {
+        "heading": "E-Business: Meaning and Scope",
+        "paragraphs": [
+          "E-business means conducting business transactions and process activities through computer networks, mainly the internet. It covers buying and selling, marketing, customer support, payments, internal communication and supplier coordination, not merely having a website.",
+          "NCERT scope includes B2B between firms, B2C firm to consumers, C2C between consumers, and intra-B within a firm. Portals, e-commerce, e-procurement and online payment or delivery systems connect these segments into digital supply chains."
+        ],
+        "bullets": [
+          "B2B: firm trades with suppliers or distributors",
+          "B2C: firm sells directly to consumers online",
+          "C2C: consumers transact through platforms such as auction or resale sites",
+          "Intra-B: internal processes of one firm over its network"
+        ],
+        "callout": "Exam trap: E-commerce is only buying/selling over the internet. E-business is wider and also includes production support, marketing, finance and internal management over networks."
+      },
+      {
+        "heading": "Benefits and Limitations of E-Business",
+        "paragraphs": [
+          "E-business reduces transaction and search costs, widens market reach, speeds ordering and payment and allows firms to operate beyond shop hours or city limits. Customers compare prices, track orders and transact conveniently, while firms gather data to personalise offers.",
+          "Risks remain: payment security, privacy, delivery delays, digital exclusion, website failure and legal uncertainty across jurisdictions. Trust therefore depends on secure gateways, clear return policies and reliable logistics."
+        ],
+        "bullets": [
+          "Benefits: global reach, lower intermediary cost implicitly may reduce margin, quicker transactions",
+          "Limitations: security, fraud, connectivity and product examination problems",
+          "Online process needs authentication, payment gateway and fulfilment delivery",
+          "CRM uses customer data to improve service and retention"
+        ],
+        "table": {
+          "caption": "Outsourcing forms compared",
+          "headers": [
+            "Mode",
+            "Work contracted out",
+            "Typical example"
+          ],
+          "rows": [
+            [
+              "BPO",
+              "Routine business processes",
+              "Call centre, payroll, claims processing"
+            ],
+            [
+              "KPO",
+              "Knowledge and research-intensive work",
+              "Market research, analytics, engineering services"
+            ],
+            [
+              "LPO",
+              "Legal support processes",
+              "Legal research, document review"
+            ],
+            [
+              "IT outsourcing",
+              "Technology operations",
+              "Software maintenance, help desk, hosting"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Outsourcing: Why Firms Contract Out",
+        "paragraphs": [
+          "Outsourcing means getting an activity done by an external provider instead of in-house. Firms outsource non-core functions to specialists to cut cost, access skill, focus on core strengths and handle fluctuations without building permanent capacity.",
+          "India, China, Philippines and other locations attract work due tolower cost, skilled English-speaking professionals, IT infrastructure, time-zone advantage and scale. Contracts must still manage quality, confidentiality, data security and provider dependence."
+        ],
+        "bullets": [
+          "Core activities should usually remain under firm control",
+          "Contract specifies service level, price, confidentiality and exit terms",
+          "Vendor expertise can improve technology and responsiveness",
+          "Risks: secrecy leakage, job loss concerns and loss of internal capability"
+        ]
+      },
+      {
+        "heading": "Online Transactions and Knowledge Management",
+        "paragraphs": [
+          "An online transaction moves from search and negotiation to payment and delivery. The buyer authenticates identity, the seller confirms order, a payment gateway settles funds, and physical delivery or digital download completes fulfilment. Records created at each step support tracking and dispute resolution.",
+          "Knowledge management captures, organises and shares expertise inside the firm. Together with CRM, it turns data into better decisions, faster service and innovation, which is why information systems are strategic assets rather than back-office tools."
+        ],
+        "bullets": [
+          "Payment methods include cards, net banking, wallets and cash on delivery in retail practice",
+          "Delivery risk remains where goods are physical",
+          "Knowledge portals make expert experience searchable",
+          "Outsourcing and e-business often combine in global service delivery"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Classify the online trade",
+        "problem": "A garment manufacturer sells export cartons to a European department store through a portal. Which e-business scope is it?",
+        "solutionSteps": [
+          "Both parties are business firms",
+          "Transaction is for wholesale resale, not household consumption",
+          "So exchange is business to business"
+        ],
+        "finalAnswer": "B2B e-business."
+      },
+      {
+        "title": "Case: Outsourcing payroll",
+        "problem": "A hotel outsources payroll to a specialist in another city. State benefit and risk.",
+        "solutionSteps": [
+          "Payroll is non-core and repetitive, suited to specialists",
+          "Benefit is lower cost and updated compliance expertise",
+          "Risk is confidentiality of employee and wage data, managed by contract and controls"
+        ],
+        "finalAnswer": "Benefit is efficiency and expertise; risk is data confidentiality requiring secure outsourcing controls."
+      }
+    ],
+    "rapidRevision": [
+      "E-business wider than e-commerce; includes internal and inter-firm processes",
+      "Scopes: B2B, B2C, C2C and intra-B",
+      "Advantages: reach, speed, lower search and transaction cost, convenience",
+      "Limitations: security, privacy, delivery, connectivity and legal issues",
+      "Outsourcing = contracting non-core activities to external specialist",
+      "BPO processes, KPO knowledge work, LPO legal processes",
+      "CRM and knowledge management support customer focus and learning"
+    ],
+    "mnemonics": [
+      "E-business scopes: BBC wears Intra suit — B2B, B2C, C2C, Intra-B",
+      "Outsource when NONCORE: Non-core, Outside expert, Lower cost, Core focus, Risk shared, Efficiency"
+    ],
+    "ncertHighlights": [
+      "Trap: Having a website alone is not e-business unless transactions or processes occur online",
+      "Trap: KPO is higher knowledge work than routine BPO call-centre work",
+      "Trap: Outsourcing does not mean abandoning accountability to customers",
+      "Trap: C2C requires a platform but parties are consumers, not firms"
+    ],
+    "faqs": [
+      {
+        "question": "How is e-business different from e-commerce?",
+        "answer": "E-commerce is the buying and selling part over the internet. E-business also includes marketing, payments, supplier relations, customer care and internal processes conducted electronically."
+      },
+      {
+        "question": "Why do firms outsource to India?",
+        "answer": "NCERT cites skilled manpower, English proficiency, lower costs, IT capability, favourable time zone and large educated workforce, together with specialist infrastructure."
+      },
+      {
+        "question": "What is KPO?",
+        "answer": "Knowledge Process Outsourcing involves high-skill, knowledge-intensive tasks such as research, analytics and specialised services, beyond routine BPO transactions."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-6-social-responsibilities-of-business-and-business-ethics",
+    "slug": "social-responsibilities-of-business-and-business-ethics",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 6,
+    "title": "Social Responsibilities of Business and Business Ethics",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 6,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 6 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=6&title=Class%2011%20Business%20Studies%20%E2%80%94%20Social%20Responsibilities%20of%20Business%20and%20Business%20Ethics",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs106.pdf"
+      }
+    ],
+    "excerpt": "Responsibility to shareholders, employees, consumers, government, community and environment — and the ethics that turn profit into trust.",
+    "readTime": "8 min",
+    "keyTakeaway": "Business uses society resources and affects many stakeholders, so it bears social responsibilities beyond earning profit. Business ethics are moral principles guiding conduct; fair wages, honest disclosure, safe products and environmental care build legitimacy and long-term value.",
+    "sections": [
+      {
+        "heading": "Meaning of Social Responsibility",
+        "paragraphs": [
+          "Social responsibility is the obligation of business to consider interests of society affected by its actions, beyond legal compliance and profit. A firm employs people, uses natural resources, shapes towns and influences consumers, so its decisions create obligations to several groups.",
+          "The shareholder-only view says maximise profit within law. The stakeholder view argues firms must balance shareholders, employees, customers, suppliers, government, community and environment because success depends on all of them."
+        ],
+        "bullets": [
+          "Responsibility goes beyond charity; it concerns how core business is conducted",
+          "Stakeholders are groups affected by or able to affect the firm",
+          "Legal duty is minimum; social responsibility is broader moral expectation",
+          "Good relations reduce conflict and support continuity"
+        ],
+        "callout": "Exam trap: Social responsibility is not donations alone. Paying fair wages, safe products and honest advertising are core responsibilities, not optional charity."
+      },
+      {
+        "heading": "Responsibilities to Different Groups",
+        "paragraphs": [
+          "To shareholders a business owes fair return and honest disclosure; to employees fair wages, safety, training and respectful conditions; to consumers quality, safety, fair price and true information. Each duty prevents exploitation by the more powerful party.",
+          "To government firms owe taxes, lawful conduct and cooperation; to the community jobs, support for local welfare and protection of environment. A polluting or tax-evading firm may profit briefly but loses licence to operate socially."
+        ],
+        "bullets": [
+          "Shareholders: dividend policy, accounts truth and investor protection",
+          "Employees: timely wages, safe workplace, grievance handling and development",
+          "Consumers: no deceptive ads, clear labels, after-sales service",
+          "Community and environment: employment, pollution control, resource conservation"
+        ],
+        "table": {
+          "caption": "Stakeholder responsibilities at a glance",
+          "headers": [
+            "Stakeholder",
+            "Main responsibility",
+            "Failure looks like"
+          ],
+          "rows": [
+            [
+              "Shareholders",
+              "Fair return and honest accounts",
+              "Fraudulent results, insider misuse"
+            ],
+            [
+              "Employees",
+              "Fair wages, safety and growth",
+              "Unsafe work, arbitrary dismissal"
+            ],
+            [
+              "Consumers",
+              "Safe quality and truthful information",
+              "Adulteration, misleading ads"
+            ],
+            [
+              "Government and community",
+              "Taxes, lawfulness and welfare",
+              "Tax evasion, pollution, displacement harm"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Business Ethics and Ethical Dilemmas",
+        "paragraphs": [
+          "Business ethics are norms of right and wrong in commercial conduct: honesty, fairness, respect for law, human dignity and avoidance of harm. Ethics guide behaviour where law is silent, weak or difficult to enforce in bribery, privacy, advertising and workplace decisions.",
+          "An ethical dilemma arises when two duties conflict, such as reporting a profitable but unsafe practice. Firms resolve dilemmas through codes of conduct, whistle-blowing channels, independent review and leadership that rewards reporting over concealment."
+        ],
+        "bullets": [
+          "Ethics are moral standards; law is enforceable minimum conduct",
+          "Code of ethics should cover conflicts of interest and gifts",
+          "Unethical gains create legal, reputational and employee-trust costs",
+          "Ethical conduct supports brand, retention and investor confidence"
+        ]
+      },
+      {
+        "heading": "Environmental Protection and CSR",
+        "paragraphs": [
+          "Business must limit air, water and noise pollution, manage waste and conserve scarce resources. Cleaner technology, recycling, effluent treatment and efficient energy use protect health and may lower long-run cost through resource savings.",
+          "In India, Companies Act, 2013 Section 135 requires qualifying companies to constitute CSR committee and spend specified amount on social activities based on average net profits. CSR is therefore structured corporate contribution, distinct from everyday ethical operations."
+        ],
+        "bullets": [
+          "Environmental duties include prevention more than cure",
+          "CSR commonly targets education, health, environment and community welfare",
+          "Responsible firms measure social impact, not only donations",
+          "Government also frames consumer and environmental laws to guide business"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Unsafe low-cost component",
+        "problem": "A manager can save cost by using a component likely to overheat, but must decide whether to ship products. Apply responsibilities.",
+        "solutionSteps": [
+          "Consumer safety is a core responsibility and legal duty",
+          "Short-term profit cannot justify foreseeable harm or deceptive sale",
+          "Firm should redesign, test and disclose any risk through recall if needed"
+        ],
+        "finalAnswer": "Do not ship unsafe products; disclose and fix the fault because consumer and ethical duties override cost saving."
+      },
+      {
+        "title": "Case: Factory pollution complaint",
+        "problem": "Villagers complain effluents harm fields. Which responsibilities are involved and what should the firm do?",
+        "solutionSteps": [
+          "Community and environment are stakeholders affected by operations",
+          "Firm must stop unlawful discharge, install treatment and cooperate with authorities",
+          "Compensation and transparent monitoring restore trust"
+        ],
+        "finalAnswer": "Treat effluents, comply with law, remedy harm and involve community in monitoring."
+      }
+    ],
+    "rapidRevision": [
+      "Social responsibility = obligation to society beyond legal profit seeking",
+      "Stakeholders: shareholders, employees, consumers, government, community, environment",
+      "Ethics = moral principles beyond enforceable law",
+      "Core duties: fair wages, safe products, honest disclosure, taxes and pollution control",
+      "Shareholder view focuses profit; stakeholder view balances all affected groups",
+      "CSR under Companies Act Section 135 applies to qualifying companies",
+      "Ethical firms gain trust, reputation and long-term continuity"
+    ],
+    "mnemonics": [
+      "Stakeholders SECGE plus shareholders: Society, Employees, Consumers, Government, Environment",
+      "Ethics E-H-F-L: Honesty, Fairness, Lawfulness, care for Life and dignity"
+    ],
+    "ncertHighlights": [
+      "Trap: Charity is not the whole of social responsibility",
+      "Trap: Ethics and law overlap but ethics extends beyond law",
+      "Trap: CSR spending does not excuse unsafe or polluting core operations",
+      "Trap: Consumers are stakeholders, not merely profit sources"
+    ],
+    "faqs": [
+      {
+        "question": "Why should a profit-seeking firm accept social responsibilities?",
+        "answer": "Because firm depends on society for labour, consumers, infrastructure and resources; responsible conduct builds trust, avoids conflict and supports sustainable long-term profit."
+      },
+      {
+        "question": "What is business ethics?",
+        "answer": "Business ethics are moral principles and standards governing commercial behaviour, such as honesty, fairness, respect for law and avoidance of harm to stakeholders."
+      },
+      {
+        "question": "How does CSR differ from ethics?",
+        "answer": "Ethics guides everyday conduct and decisions. CSR refers to structured corporate contributions and programmes for social welfare, governed for qualifying companies under Section 135."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-7-formation-of-a-company",
+    "slug": "formation-of-a-company",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 7,
+    "title": "Formation of a Company",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 7,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 7 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=7&title=Class%2011%20Business%20Studies%20%E2%80%94%20Formation%20of%20a%20Company",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs107.pdf"
+      }
+    ],
+    "excerpt": "From promotion and name reservation to incorporation, capital subscription and commencement — the legal birth of a company.",
+    "readTime": "8 min",
+    "keyTakeaway": "Company formation has four stages: promotion, incorporation with the Registrar of Companies, capital subscription through securities issue, and commencement of business for public companies. MOA defines external powers, AOA sets internal rules, and a prospectus invites public subscription.",
+    "sections": [
+      {
+        "heading": "Promotion Stage",
+        "paragraphs": [
+          "Promotion is conceiving a business opportunity, testing feasibility, selecting a name and arranging initial resources. Promoters may be individuals or firms who assemble land, capital, technology and people before legal existence, and they bear initial organisational work.",
+          "A promoter is not merely an agent after incorporation. Preliminary contracts made before incorporation usually require the company to adopt them after birth because, before registration, the company does not legally exist to be bound."
+        ],
+        "bullets": [
+          "Steps: discovery of idea, feasibility study, name search, financing plan",
+          "Promoters take initiative and risk in organising the venture",
+          "Name must not be identical or misleadingly similar to existing company or trademark",
+          "Professional promoters may specialise in launching enterprises"
+        ],
+        "callout": "Exam trap: A company cannot contract before incorporation because it does not yet exist. Promoters act personally and later seek adoption or ratification as law permits."
+      },
+      {
+        "heading": "Incorporation: MOA, AOA and Registrar",
+        "paragraphs": [
+          "Incorporation means registering the company with the Registrar of Companies by filing Memorandum of Association, Articles of Association, consent of directors and other documents. On registration the company receives a certificate of incorporation and becomes a legal person separate from promoters.",
+          "MOA is the company charter defining name, state of registered office, objects, liability and capital; acts beyond it may be ultra vires. AOA contains internal rules for shares, meetings, directors and management, subject to the Companies Act and MOA."
+        ],
+        "bullets": [
+          "MOA clauses: name, domicile, objects, liability, capital, subscription",
+          "AOA governs internal management and member-director relations",
+          "Certificate of incorporation is conclusive proof of registration",
+          "Private company can generally commence after incorporation; public company needs commencement certificate stage"
+        ],
+        "table": {
+          "caption": "Key formation documents",
+          "headers": [
+            "Document or step",
+            "Purpose",
+            "Filed or issued to"
+          ],
+          "rows": [
+            [
+              "Memorandum of Association",
+              "External constitution and scope of powers",
+              "Registrar of Companies"
+            ],
+            [
+              "Articles of Association",
+              "Internal rules of management",
+              "Registrar of Companies"
+            ],
+            [
+              "Prospectus",
+              "Invitation to public to subscribe securities",
+              "Public investors through market process"
+            ],
+            [
+              "Certificate of incorporation",
+              "Legal birth of company",
+              "Issued by Registrar"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Capital Subscription Stage",
+        "paragraphs": [
+          "Capital subscription means raising share capital and, where applicable, debentures from investors. A public company may issue a prospectus inviting public subscription, appoint bankers, brokers and registrars, and comply with SEBI disclosure and stock-exchange listing requirements.",
+          "Private companies raise funds privately from restricted members and cannot invite public subscription the same way. Minimum subscription and allotment rules protect investors because money is collected before the full project begins."
+        ],
+        "bullets": [
+          "Prospectus discloses projects, risks, financials and objects of issue",
+          "SEBI regulates public issues and investor protection",
+          "Application money is held through banking channels as prescribed",
+          "Allotment creates members and shares"
+        ]
+      },
+      {
+        "heading": "Commencement of Business",
+        "paragraphs": [
+          "After incorporation and capital subscription, a public company obtains certificate of commencement of business, historically after meeting minimum subscription and director qualification conditions. A private company does not need that separate commencement certificate under the scheme taught in NCERT.",
+          "Only then can the public company start business in full legal form. Formation therefore is gradual: idea, legal personality, money, and lawful permission to trade are separate hurdles, each protecting investors or creditors."
+        ],
+        "bullets": [
+          "Incorporation gives legal existence; commencement permits business start",
+          "Public company restrictions protect dispersed investors",
+          "Listing on stock exchange is separate from incorporation",
+          "Non-compliance can lead to penalties or winding up in serious cases"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Ultra vires activity",
+        "problem": "Company MOA objects allow textile manufacturing only. Directors start a hotel business without altering objects. What is the issue?",
+        "solutionSteps": [
+          "MOA defines external scope of company powers",
+          "Hotel activity is outside stated objects and may be ultra vires",
+          "Company should alter objects lawfully before undertaking it"
+        ],
+        "finalAnswer": "The hotel venture is beyond MOA objects and ultra vires unless objects are properly altered."
+      },
+      {
+        "title": "Case: Public company ready to trade?",
+        "problem": "A public firm has incorporation certificate but has not met subscription conditions for commencement. Can it lawfully start?",
+        "solutionSteps": [
+          "Incorporation creates legal person",
+          "Public company still needs commencement stage compliance",
+          "It must complete prescribed subscription and filing requirements first"
+        ],
+        "finalAnswer": "No. Incorporation alone is insufficient; commencement requirements must be satisfied."
+      }
+    ],
+    "rapidRevision": [
+      "Four stages: promotion, incorporation, capital subscription, commencement",
+      "Promoters conceive idea, study feasibility and arrange preliminaries",
+      "MOA = external constitution; AOA = internal regulations",
+      "Registrar issues certificate of incorporation",
+      "Prospectus invites public to subscribe shares/debentures",
+      "SEBI regulates public issues and protects investors",
+      "Public company needs commencement certificate; private company generally does not"
+    ],
+    "mnemonics": [
+      "Formation sequence P-I-C-C: Promotion, Incorporation, Capital subscription, Commencement",
+      "MOA-Mission (outside scope), AOA-Arrangement (inside rules)"
+    ],
+    "ncertHighlights": [
+      "Trap: MOA, not AOA, defines objects and external powers",
+      "Trap: Incorporation certificate proves birth, not permission for every public company activity",
+      "Trap: Promoters are not employees of a not-yet-formed company",
+      "Trap: SEBI regulates issue process; Registrar handles incorporation filings"
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between MOA and AOA?",
+        "answer": "MOA is the external charter stating name, domicile, objects, liability and capital. AOA is the internal rulebook for management, meetings, shares and directors, subordinate to MOA and the Act."
+      },
+      {
+        "question": "What is a prospectus?",
+        "answer": "A prospectus is a formal invitation and disclosure document issued by a company offering securities to the public, stating project details, risks and terms of subscription."
+      },
+      {
+        "question": "Who is a promoter?",
+        "answer": "A promoter is the person or group who conceives the business idea, analyses feasibility, assembles resources and takes steps and risks to form the company."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-8-sources-of-business-finance",
+    "slug": "sources-of-business-finance",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 8,
+    "title": "Sources of Business Finance",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 8,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 8 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=8&title=Class%2011%20Business%20Studies%20%E2%80%94%20Sources%20of%20Business%20Finance",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs108.pdf"
+      }
+    ],
+    "excerpt": "Owners funds versus borrowed funds, short to long term — equity, preference, debentures, loans, deposits and market instruments compared.",
+    "readTime": "9 min",
+    "keyTakeaway": "Business finance is classified by ownership, period and generation. Owners funds are equity and retained earnings; borrowed funds include debentures, loans and deposits. Choice balances cost, risk, control, maturity and legal formalities, with SEBI regulating securities markets.",
+    "sections": [
+      {
+        "heading": "Classification of Business Finance",
+        "paragraphs": [
+          "On ownership basis finance is own funds from owners or borrowed funds from outsiders. On period basis it is short-term for working capital, medium-term for a few years, and long-term for fixed assets and expansion. On generation basis it is internal, such as retained profits, or external from markets and institutions.",
+          "No source is free. Equity has dividend expectation and loss of control risk, debt has interest and repayment compulsion but usually no voting control, and retained earnings avoid flotation cost but depend on earning profit."
+        ],
+        "bullets": [
+          "Owners funds: equity shares and retained earnings",
+          "Borrowed funds: debentures, loans, public deposits and trade credit in broader finance",
+          "Short term: up to one year generally; long term spans many years",
+          "Internal finance does not require approaching external market"
+        ],
+        "callout": "Exam trap: Retained earnings are owners funds generated internally, not borrowed funds. Equity is permanent capital, but dividend is not a fixed legal obligation unlike interest."
+      },
+      {
+        "heading": "Owners Funds: Shares and Retained Earnings",
+        "paragraphs": [
+          "Equity shareholders are residual owners: they vote, bear risk and receive dividend after preference holders and lenders, but share elevated profits. Preference shareholders get priority in dividend and capital repayment with usually fixed dividend and limited or no voting rights.",
+          "Retained earnings or ploughing back reinvests profits for expansion. It is economical and preserves independent control, but may disappoint shareholders expecting dividend and can be misused if managers retain idle cash without productive projects."
+        ],
+        "bullets": [
+          "Equity: voting, residual claim, risk-bearing, permanent capital",
+          "Preference: priority claim, fixed rate dividend, usually non-voting",
+          "Retained earnings: internal source, no flotation cost or interest",
+          "Bonus shares capitalise reserves without fresh cash inflow"
+        ],
+        "table": {
+          "caption": "Major finance sources compared",
+          "headers": [
+            "Source",
+            "Claim and control",
+            "Main cost or risk"
+          ],
+          "rows": [
+            [
+              "Equity shares",
+              "Residual owners with voting rights",
+              "Dividend uncertain; control may dilute"
+            ],
+            [
+              "Preference shares",
+              "Priority dividend, limited vote",
+              "Fixed dividend burden"
+            ],
+            [
+              "Debentures",
+              "Creditors, usually no voting rights",
+              "Interest and redemption compulsory"
+            ],
+            [
+              "Bank loan",
+              "Lender with security and covenants",
+              "Interest cost and repayment schedule"
+            ],
+            [
+              "Retained earnings",
+              "Owners funds kept inside firm",
+              "Foregone dividend; use must be productive"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Borrowed Funds and Market Instruments",
+        "paragraphs": [
+          "Debentures are debt instruments acknowledging borrowed money, often secured by charge on assets, carrying fixed interest and redemption terms. Companies may also raise loans from banks and financial institutions, public deposits from public, and international instruments such as GDRs, ADRs and foreign currency convertible bonds.",
+          "Short-term market instruments include commercial paper for highly rated companies, certificates of deposit issued by banks, and factoring where receivables are sold to a factor for immediate finance. Leasing finances asset use without outright purchase in the classic NCERT discussion."
+        ],
+        "bullets": [
+          "Debenture holders are creditors, not owners",
+          "Commercial paper is short-term unsecured promissory note",
+          "Certificate of deposit is bank-issued money market instrument",
+          "Factoring converts book debts into immediate funds for a discount and fee"
+        ]
+      },
+      {
+        "heading": "SEBI and Choice of Finance",
+        "paragraphs": [
+          "SEBI regulates issue and trading of securities, protects investors and promotes orderly markets under the SEBI Act, 1992. Primary market raises new capital; secondary market trades existing securities and provides liquidity and price discovery.",
+          "Managers choose finance by cost, duration matching asset life, risk of fixed charges, dilution of control, collateral available and market conditions. Funding long-term assets with short-term borrowing creates repayment danger even if interest looks cheap."
+        ],
+        "bullets": [
+          "Match maturity of funds with life of asset financed",
+          "Debt magnifies gains and losses because interest is fixed",
+          "FDI gives foreign investor lasting interest and management influence",
+          "Portfolio investment is financial holding without direct management control"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Permanent plant, short loan?",
+        "problem": "A firm buys machinery repayable over ten years using a one-year loan because interest is low. Identify the finance error.",
+        "solutionSteps": [
+          "Machinery is long-term asset requiring long-term funds",
+          "One-year loan must be repaid or refinanced before asset earns enough",
+          "Period mismatch creates liquidity and refinancing risk"
+        ],
+        "finalAnswer": "Use long-term finance such as equity, debentures or term loan matched to asset life."
+      },
+      {
+        "title": "Case: Equity versus debenture",
+        "problem": "A company wants funds without voting dilution but accepts fixed interest. Which source fits?",
+        "solutionSteps": [
+          "Equity shareholders vote and dilute control",
+          "Debenture holders are creditors with fixed interest and redemption",
+          "Debt therefore raises funds without shareholder voting dilution, but adds compulsory repayment"
+        ],
+        "finalAnswer": "Debentures, subject to ability to pay fixed interest and redeem on maturity."
+      }
+    ],
+    "rapidRevision": [
+      "Classification: ownership, period and internal/external generation",
+      "Owners funds are permanent; borrowed funds must be repaid with interest",
+      "Equity residual and voting; preference priority with fixed dividend",
+      "Retained earnings are internal owners funds",
+      "Debentures are creditor instruments, not ownership shares",
+      "Commercial paper, CDs and factoring serve short-term needs",
+      "SEBI regulates securities markets and investor protection"
+    ],
+    "mnemonics": [
+      "Finance choice COST: Control, Obligation, Size of period, Tax and cost of funds",
+      "Equity Earns Residual Risk; Preference Priority Payment; Debenture Debt Duty"
+    ],
+    "ncertHighlights": [
+      "Trap: Dividend on equity is not guaranteed; interest on debenture is contractual",
+      "Trap: Preference shares are owners funds, debentures are borrowed funds",
+      "Trap: FDI is lasting management interest, portfolio investment is passive financial holding",
+      "Trap: Primary market is new issue; secondary market is resale trading"
+    ],
+    "faqs": [
+      {
+        "question": "Why is equity called permanent capital?",
+        "answer": "Equity shares normally have no maturity or compulsory repayment; shareholders remain residual owners, so funds stay with the company unless capital is reduced lawfully."
+      },
+      {
+        "question": "What is retained earnings finance?",
+        "answer": "It is ploughing back undistributed profits into the business for expansion or working capital without issuing new securities or borrowing."
+      },
+      {
+        "question": "What role does SEBI play in finance?",
+        "answer": "SEBI regulates securities issuance and trading, protects investors, ensures disclosures and supervises market intermediaries to maintain fair, transparent markets."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-9-small-business",
+    "slug": "small-business",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 9,
+    "title": "Small Business",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 9,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 9 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=9&title=Class%2011%20Business%20Studies%20%E2%80%94%20Small%20Business",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs109.pdf"
+      }
+    ],
+    "excerpt": "Micro, small and medium enterprises — their role in jobs, rural industry and exports, and the finance, technology and marketing problems they face.",
+    "readTime": "8 min",
+    "keyTakeaway": "Small businesses are independently owned enterprises with limited capital, workforce and market share, usually owner-managed and labour-intensive. India supports them as MSMEs because they create employment, use local resources, promote balanced regional growth and earn exports.",
+    "sections": [
+      {
+        "heading": "Meaning of Small Business and MSME",
+        "paragraphs": [
+          "A small business is independently owned and operated, not dominant in its industry and limited in capital, employment and turnover. It is typically managed by the owner, uses personal supervision and serves a local or niche market with flexible products.",
+          "Government policy groups micro, small and medium enterprises as MSMEs. Classification in India is notified from time to time under MSMED framework using investment and turnover criteria for manufacturing and services, so examiners expect the concept and features rather than memorising changing monetary ceilings."
+        ],
+        "bullets": [
+          "Features: independence, owner management, limited resources, local market",
+          "Labour-intensive methods suit abundant workforce",
+          "Personal contact with customers is common",
+          "Scale is larger than micro household activity but far below large corporations"
+        ],
+        "callout": "Exam trap: Do not quote obsolete investment limits as universal. MSME thresholds are revised by government notification; NCERT concept is small scale relative to large industry."
+      },
+      {
+        "heading": "Role in the Economy",
+        "paragraphs": [
+          "Small firms generate employment at relatively low capital cost, absorb rural and educated workforce and reduce migration pressures. They utilise local raw materials, skills and traditional crafts, and supply components and services to large industries.",
+          "Their dispersed location promotes regional balance and income distribution. Many small units export products or support exporters, bringing foreign exchange and making Indian handicrafts, food products and specialised manufactures globally visible."
+        ],
+        "bullets": [
+          "Employment generation, especially self-employment and family labour",
+          "Industrialisation of rural and backward areas",
+          "Supports large firms as ancillaries and suppliers",
+          "Exports and import substitution strengthen external balance"
+        ],
+        "table": {
+          "caption": "Small scale categories and typical traits",
+          "headers": [
+            "Category",
+            "Typical scale",
+            "Common strength and limit"
+          ],
+          "rows": [
+            [
+              "Micro enterprise",
+              "Very small, owner-run unit",
+              "Low capital and local flexibility but limited finance"
+            ],
+            [
+              "Small enterprise",
+              "Small factory or service firm",
+              "Uses local labour and materials; technology may be modest"
+            ],
+            [
+              "Medium enterprise",
+              "Larger MSME with formal systems",
+              "Greater capacity and exports but more compliance"
+            ],
+            [
+              "Ancillary unit",
+              "Supplies parts to large industry",
+              "Stable buyer but dependence on one customer"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Problems of Small Business",
+        "paragraphs": [
+          "Finance is the classic problem: owners have limited collateral, banks perceive higher risk, and delayed payments from buyers strain working capital. Units then underinvest in machinery, quality testing and skilled workers, lowering competitiveness.",
+          "Other problems include outdated technology, raw-material price and supply uncertainty, poor marketing reach against large brands, managerial limits and industrial sickness when losses erode net worth. Sickness often combines internal weaknesses with external shocks."
+        ],
+        "bullets": [
+          "Working capital shortage and high borrowing cost",
+          "Raw material quality, quantity and price instability",
+          "Obsolete technology and shortage of trained personnel",
+          "Marketing weakness and competition from large and imported goods"
+        ]
+      },
+      {
+        "heading": "Government and Institutional Support",
+        "paragraphs": [
+          "Support for MSMEs includes credit guarantees, priority-sector lending expectations, industrial estates, technology upgradation assistance, marketing support and simplified compliance. Institutions taught in NCERT include KVIC for khadi and village industries, SIDBI for small-industry finance and NSIC and district industries centres for promotion.",
+          "Effective support connects finance with training, clusters, quality certification and market access. Loans alone cannot cure sickness if product, technology and buyer linkage remain weak."
+        ],
+        "bullets": [
+          "SIDBI: development bank for micro, small and medium enterprises",
+          "KVIC: khadi and village industries promotion",
+          "District Industries Centres act locally for entrepreneurs",
+          "Credit guarantee reduces collateral difficulty for eligible units"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Delayed payment and sickness",
+        "problem": "A parts maker supplies a big buyer who pays after 120 days. Wages and loans are due. What problem and remedy fit?",
+        "solutionSteps": [
+          "Delayed receivables create working-capital shortage",
+          "Firm should enforce invoice terms, use bill discounting or factoring and diversify buyers",
+          "Repeated arrears can push a viable unit toward sickness"
+        ],
+        "finalAnswer": "Working-capital crisis from delayed payment; remedy is faster collection, discounting receivables and buyer diversification."
+      },
+      {
+        "title": "Case: Rural handicraft unit",
+        "problem": "A village unit uses local clay, employs ten artisans and sells regionally. Why is it economically significant?",
+        "solutionSteps": [
+          "It uses local resources and skills with modest capital",
+          "It creates rural employment and preserves craft tradition",
+          "Linking to buyers or export channels can raise income and foreign exchange"
+        ],
+        "finalAnswer": "It promotes employment, local resource use and balanced rural industrialisation."
+      }
+    ],
+    "rapidRevision": [
+      "Small business: independent, owner-managed, limited capital and market",
+      "MSME groups micro, small and medium enterprises by notified criteria",
+      "Role: jobs, rural industry, local resources, ancillaries and exports",
+      "Major problems: finance, raw material, technology, skills and marketing",
+      "Industrial sickness means accumulated losses erode financial viability",
+      "SIDBI supports small-enterprise finance; KVIC village industries",
+      "Support must combine credit, technology, training and markets"
+    ],
+    "mnemonics": [
+      "Small business role J-ROOT: Jobs, Rural industry, Ownership local, Outsourcing support, Trade exports",
+      "Problems F-R-T-M: Finance, Raw material, Technology, Marketing"
+    ],
+    "ncertHighlights": [
+      "Trap: Small scale is relative and thresholds are notified periodically",
+      "Trap: Labour intensity is strength for employment but may signal low technology",
+      "Trap: Sickness is financial viability failure, not merely a temporary low-sales month",
+      "Trap: Ancillary unit depends on large buyer, increasing buyer-concentration risk"
+    ],
+    "faqs": [
+      {
+        "question": "Why are small businesses important for India?",
+        "answer": "They create employment with low capital, use local resources and skills, industrialise rural areas, support large industries and contribute exports and balanced income distribution."
+      },
+      {
+        "question": "What is industrial sickness?",
+        "answer": "It is a condition where an industrial unit has accumulated losses and eroded net worth, making it unable to meet obligations or operate viably without revival measures."
+      },
+      {
+        "question": "Name two institutions supporting small business.",
+        "answer": "SIDBI finances and develops MSMEs, while KVIC promotes khadi and village industries. NSIC and District Industries Centres also support promotion and services."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-10-internal-trade",
+    "slug": "internal-trade",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 10,
+    "title": "Internal Trade",
+    "weightage": "Medium",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 10,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 10 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=10&title=Class%2011%20Business%20Studies%20%E2%80%94%20Internal%20Trade",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs110.pdf"
+      }
+    ],
+    "excerpt": "Wholesalers and retailers inside the country — breaking bulk, display to consumers, fixed shops, chain stores and chambers of commerce.",
+    "readTime": "8 min",
+    "keyTakeaway": "Internal trade is buying and selling within national boundaries. Wholesalers buy in bulk, break bulk and supply retailers; retailers sell small quantities to consumers. Retail forms range from itinerant traders to departmental stores, multiple shops and mail-order houses.",
+    "sections": [
+      {
+        "heading": "Wholesale Trade: Functions",
+        "paragraphs": [
+          "A wholesaler buys goods in bulk from producers or manufacturers and sells them in smaller lots to retailers, bulk consumers or other wholesalers. By breaking bulk, the wholesaler absorbs warehousing, transport, financing and market-risk functions that small retailers cannot efficiently perform.",
+          "Wholesalers gather products from many producers, grade and pack them, hold stocks for steady supply and often extend credit. Their reward is margin between purchase and resale after bearing storage, wastage and credit risks."
+        ],
+        "bullets": [
+          "Breaks bulk into retailer-manageable quantities",
+          "Warehousing and transport link producers to dispersed shops",
+          "Assortment and market information help retailers",
+          "Credit to retailers bridges producer-retailer payment timing"
+        ],
+        "callout": "Exam trap: A wholesaler normally does not sell to ultimate consumers. If a wholesaler sells directly to household users, that part is retailing."
+      },
+      {
+        "heading": "Retail Trade: Link with Consumers",
+        "paragraphs": [
+          "Retailers buy from wholesalers or producers and sell relatively small quantities to ultimate consumers. They hold assortment, display goods, advise buyers, provide after-sales support and bear local demand risk for the locality they serve.",
+          "Retail services reduce consumer search effort by bringing many goods to one place. Small shops offer personal attention and credit, whereas large stores offer variety, fixed prices and scale economies."
+        ],
+        "bullets": [
+          "Retailer is final link in distribution channel",
+          "Functions seen by consumers: assortment, display, information and service",
+          "Perishables need quick turnover and local sourcing",
+          "Location rent and customer traffic decide viability"
+        ],
+        "table": {
+          "caption": "Retail forms compared",
+          "headers": [
+            "Retail form",
+            "Scale and method",
+            "Strength and limit"
+          ],
+          "rows": [
+            [
+              "Itinerant traders",
+              "Move place to place, small stock",
+              "Low cost and reach rural buyers; limited variety"
+            ],
+            [
+              "Small-scale fixed shops",
+              "Permanent local shop",
+              "Personal service and credit; limited range"
+            ],
+            [
+              "Departmental store",
+              "Large store with departments under one roof",
+              "Wide variety and services; high overhead"
+            ],
+            [
+              "Multiple or chain shops",
+              "Many branches of same organisation",
+              "Uniform prices and central buying; less local flexibility"
+            ],
+            [
+              "Mail order and e-retailing",
+              "Order by post or online, home delivery",
+              "Wide reach; no physical inspection and delivery delay"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Fixed Shop Retailers: Small and Large Scale",
+        "paragraphs": [
+          "Small-scale retailers include general stores, specialised shops and street stalls with fixed places. They survive through proximity, informal credit, knowledge of neighbourhood tastes and low overheads, even when assortment is narrow.",
+          "Large-scale retailers include departmental stores, multiple shops, super bazaars and mail-order houses. Centralised buying, standardised procedures and large turnover lower unit cost, but require heavy capital, trained staff and formal management."
+        ],
+        "bullets": [
+          "Departmental store departments are separately managed under common ownership",
+          "Multiple shops sell same line through branches and often employ cash sales",
+          "Super bazaar combines supermarket self-service with cooperative or public support features",
+          "Mail order suited to standardised books and products describable in catalogue"
+        ]
+      },
+      {
+        "heading": "Chambers of Commerce and Internal Trade Support",
+        "paragraphs": [
+          "Chambers of commerce are voluntary associations of traders and businesses in a locality, district or country. They represent member interests, collect trade information, arrange exhibitions, settle disputes by arbitration and advise government on trade policy.",
+          "Internal trade thus is supported by wholesalers, retailers, transport, warehousing, banking and associations. Efficient channels keep prices reasonable, stocks available and producers connected to consumers across regions."
+        ],
+        "bullets": [
+          "Chamber functions: representation, information, arbitration and promotion",
+          "Foreign trade promotion is separate from internal trade chambers",
+          "Trade associations may issue certificates and standard practices",
+          "Good distribution reduces regional scarcity and price gaps"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Bulk breaker identified",
+        "problem": "A trader buys 500 cartons of soap from a manufacturer, stores them and sells 20-carton lots to Kirana shops. Identify trade level.",
+        "solutionSteps": [
+          "Bulk purchase from producer and resale in smaller lots",
+          "Buyers are retailers, not household consumers",
+          "Therefore activity is wholesale trade"
+        ],
+        "finalAnswer": "Wholesale trade because bulk is broken for retailers."
+      },
+      {
+        "title": "Case: Choosing chain shops",
+        "problem": "A footwear brand wants identical prices and central designs in 40 towns. Which retail form suits it?",
+        "solutionSteps": [
+          "Branches under one organisation indicate multiple or chain shops",
+          "Central buying gives uniform assortment and pricing",
+          "Head office can control quality and stock across outlets"
+        ],
+        "finalAnswer": "Multiple or chain shops."
+      }
+    ],
+    "rapidRevision": [
+      "Internal trade occurs within a country, usually in domestic currency",
+      "Wholesaler: bulk to retailers, breaks bulk, stores and finances",
+      "Retailer: small quantities to ultimate consumers",
+      "Itinerant traders move, fixed shops remain at a location",
+      "Departmental stores have many departments under one roof",
+      "Multiple shops are branches of one organisation with central buying",
+      "Chambers represent trade, inform members and assist arbitration"
+    ],
+    "mnemonics": [
+      "Channel M to C: Manufacturer - Wholesaler - Retailer - Consumer",
+      "Retail ladder: Itinerant moves, Small shop serves, Departmental divides, Chain repeats"
+    ],
+    "ncertHighlights": [
+      "Trap: Wholesalers sell mainly to retailers, not final consumers",
+      "Trap: Departmental store is one large store with departments, not separate firms",
+      "Trap: Multiple shops share ownership and central control across branches",
+      "Trap: Internal trade is within borders; international trade crosses them"
+    ],
+    "faqs": [
+      {
+        "question": "What is breaking bulk?",
+        "answer": "Breaking bulk means a wholesaler buys goods in large quantities and sells them in smaller lots suited to retailers and their storage and finance capacity."
+      },
+      {
+        "question": "How do departmental stores differ from multiple shops?",
+        "answer": "A departmental store is one large store divided into departments offering many product lines. Multiple shops are many branches of one organisation usually selling a similar line with central buying."
+      },
+      {
+        "question": "What do chambers of commerce do?",
+        "answer": "They represent business interests, provide trade information and facilities, promote commerce, help settle disputes and advise governments on commercial policy."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "bundleKey": "class-11-businessstudies",
+    "id": "c11-businessstudies-11-international-business",
+    "slug": "international-business",
+    "classGrade": 11,
+    "subjectSlug": "businessstudies",
+    "subject": "Business Studies",
+    "chapterNumber": 11,
+    "title": "International Business",
+    "weightage": "High",
+    "examTags": [
+      "CBSE",
+      "CUET UG"
+    ],
+    "ncertBookCode": "kebs1",
+    "ncertChNum": 11,
+    "additionalPdfs": [
+      {
+        "label": "Official NCERT Chapter 11 PDF (kebs1)",
+        "readerHref": "/reader?book=kebs1&ch=11&title=Class%2011%20Business%20Studies%20%E2%80%94%20International%20Business",
+        "externalUrl": "https://ncert.nic.in/textbook/pdf/kebs111.pdf"
+      }
+    ],
+    "excerpt": "Why nations trade, how firms enter foreign markets, and the roles of WTO, IMF and World Bank in world business.",
+    "readTime": "9 min",
+    "keyTakeaway": "International business involves transactions crossing national borders for resources, markets, lower costs and technology. Firms enter through export-import, licensing, franchising, contract manufacturing, joint ventures or subsidiaries, under rules shaped by WTO and support from IMF and World Bank institutions.",
+    "sections": [
+      {
+        "heading": "Nature and Reasons for International Business",
+        "paragraphs": [
+          "International business is commercial transaction between residents of two or more countries, involving movement of goods, services, capital, technology or people. Imports bring foreign goods in, exports send domestic goods out, and entrepot trade re-exports imported goods.",
+          "Countries trade because resources, climate, technology and production costs differ, creating comparative advantage. Firms also seek larger markets, growth beyond domestic demand, scarce inputs, better technology and diversification of risk."
+        ],
+        "bullets": [
+          "Reasons: resources, markets, cost, technology, competition and growth",
+          "International trade permits specialisation according to relative efficiency",
+          "Foreign exchange earnings pay for essential imports",
+          "Global sourcing lowers cost but creates political and exchange risks"
+        ],
+        "callout": "Exam trap: International business is wider than international trade. Trade moves goods and services; business also moves capital, technology, licensing rights and production abroad."
+      },
+      {
+        "heading": "Modes of Entry into Foreign Markets",
+        "paragraphs": [
+          "Exporting is selling domestic production abroad, directly through own office or indirectly through export houses. It has lower commitment but firms face transport cost, tariffs, foreign rules and dependence on intermediaries in indirect exporting.",
+          "Contractual modes transfer rights or production without full ownership: licensing allows product/process use for royalty, franchising allows format and brand use, and contract manufacturing hires foreign producers. Higher-commitment modes include joint ventures and wholly owned subsidiaries."
+        ],
+        "bullets": [
+          "Direct exporting: firm handles foreign buyers itself",
+          "Licensing: foreign firm pays royalty for intellectual property",
+          "Franchising: franchisee uses brand, format and support system",
+          "Joint venture shares ownership, risk and local knowledge with partner"
+        ],
+        "table": {
+          "caption": "Foreign market entry modes compared",
+          "headers": [
+            "Mode",
+            "Commitment and control",
+            "Example risk or benefit"
+          ],
+          "rows": [
+            [
+              "Exporting",
+              "Low investment, moderate control",
+              "Fast entry but tariff and logistics exposure"
+            ],
+            [
+              "Licensing or franchising",
+              "Contractual, limited ownership",
+              "Royalty income but quality and brand risk"
+            ],
+            [
+              "Contract manufacturing",
+              "Foreign production by agreement",
+              "Low capital but dependence on contractor"
+            ],
+            [
+              "Joint venture",
+              "Shared ownership and control",
+              "Local partner knowledge but possible conflict"
+            ],
+            [
+              "Wholly owned subsidiary",
+              "Full ownership and control",
+              "Maximum control but high capital and political risk"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "WTO and World Trade Rules",
+        "paragraphs": [
+          "The World Trade Organisation, established in 1995 at Geneva as successor to GATT, sets rules for trade in goods, services and intellectual property and provides a dispute-settlement forum. Its agreements cover agriculture, textiles historically, sanitary measures, TRIPS for intellectual property and TRIMs on investment measures.",
+          "WTO aims predictable, non-discriminatory trade through most-favoured-nation and national treatment principles, while allowing exceptions for development and public policy. Members negotiate tariff reductions and resolve disputes, though enforcement depends on state compliance and authorised retaliation."
+        ],
+        "bullets": [
+          "WTO headquarters Geneva; founded 1995 replacing GATT framework",
+          "Covers goods under GATT, services under GATS and IP under TRIPS",
+          "Functions: rule-making, trade negotiation, dispute settlement and review",
+          "MFN means treat partners alike; national treatment fears post-entry discrimination"
+        ]
+      },
+      {
+        "heading": "IMF, World Bank and Balance of Payments",
+        "paragraphs": [
+          "The IMF, created at Bretton Woods, monitors exchange rates and provides short-term balance-of-payments support with policy conditions. The World Bank group, especially IBRD and IDA, lends for long-term development projects, while IFC supports private sector and MIGA insures political risk.",
+          "A country balance of payments records receipts and payments with abroad. A favourable trade balance means exports exceed imports in merchandise trade, but overall BOP also includes services, income, transfers and capital flows, and exchange-rate changes affect competitiveness."
+        ],
+        "bullets": [
+          "IMF: monetary stability and short-term BOP assistance",
+          "IBRD lends to governments for development; IDA soft loans to poorest countries",
+          "UNCTAD studies trade and development issues",
+          "Devaluation makes exports cheaper in foreign currency but imports costlier"
+        ]
+      }
+    ],
+    "formulas": [],
+    "solvedExamples": [
+      {
+        "title": "Case: Licensing versus subsidiary",
+        "problem": "A software firm wants foreign royalty income without building factories abroad or hiring many staff. Which entry mode fits?",
+        "solutionSteps": [
+          "Licensing grants use of intellectual property for royalty",
+          "No full subsidiary capital or production commitment is needed",
+          "Firm must protect quality and intellectual property through contract"
+        ],
+        "finalAnswer": "Licensing, because it earns royalties with low investment and limited operational commitment."
+      },
+      {
+        "title": "Case: Favourable trade balance",
+        "problem": "Exports of goods are 800 and imports of goods are 650 in a period. State merchandise trade balance.",
+        "solutionSteps": [
+          "Exports exceed imports by 150",
+          "Merchandise trade balance is favourable or surplus",
+          "Overall BOP would also need services, income and capital items"
+        ],
+        "finalAnswer": "Favourable trade balance of 150 units, while full BOP includes other receipts and payments."
+      }
+    ],
+    "rapidRevision": [
+      "International business crosses borders in goods, services, capital and technology",
+      "Why trade: unequal resources, markets, costs, technology and comparative advantage",
+      "Modes rise from exporting to licensing, contract production, joint venture, subsidiary",
+      "WTO Geneva 1995 successor to GATT; GATS services, TRIPS intellectual property",
+      "IMF supports BOP and exchange stability; World Bank funds development",
+      "IBRD loans, IDA soft credit, IFC private sector finance",
+      "Trade balance covers goods only; BOP is comprehensive record"
+    ],
+    "mnemonics": [
+      "Entry ladder E-L-F-C-J-W: Export, Licence, Franchise, Contract-make, Joint venture, Wholly owned",
+      "Institutions W-I-B: WTO rules trade, IMF money stability, Bank development finance"
+    ],
+    "ncertHighlights": [
+      "Trap: WTO replaced GATT in 1995; GATT still names goods agreement",
+      "Trap: IMF is not World Bank — IMF short-term BOP, World Bank long-term development",
+      "Trap: Favourable trade balance is not identical to favourable overall BOP",
+      "Trap: Franchising sells a business format, licensing mainly sells IP rights"
+    ],
+    "faqs": [
+      {
+        "question": "Why do countries engage in international business?",
+        "answer": "Resources and productive capacities differ, so trade lets countries specialise, obtain scarce goods and technology, widen markets, reduce costs and earn foreign exchange."
+      },
+      {
+        "question": "What are the main functions of WTO?",
+        "answer": "WTO sets and administers trade rules, provides a forum for negotiations, reviews member policies and settles trade disputes among members."
+      },
+      {
+        "question": "How does IMF differ from World Bank?",
+        "answer": "IMF focuses on monetary cooperation, exchange stability and short-term balance-of-payments assistance, whereas World Bank institutions finance long-term development and private-sector projects."
+      }
+    ],
+    "updatedAt": "2026-12-10"
+  }
+]
