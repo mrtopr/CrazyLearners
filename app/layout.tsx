@@ -1,5 +1,5 @@
-import type { Metadata, Viewport } from "next";
-import { Plus_Jakarta_Sans, Instrument_Serif, Lora, JetBrains_Mono } from "next/font/google";
+﻿import type { Metadata, Viewport } from "next";
+import { Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/lib/auth-context";
 import DPDPBanner from "@/app/components/DPDPBanner";
@@ -12,36 +12,13 @@ const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
   variable: "--font-jakarta",
   display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const instrument = Instrument_Serif({
-  subsets: ["latin"],
-  variable: "--font-instrument",
-  display: "swap",
-  weight: ["400"],
-  style: ["normal", "italic"],
-});
-
-const lora = Lora({
-  subsets: ["latin"],
-  variable: "--font-lora",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-  style: ["normal", "italic"],
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin"],
-  variable: "--font-jetbrains",
-  display: "swap",
   weight: ["400", "500", "600", "700"],
 });
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F8FAFC" },
-    { media: "(prefers-color-scheme: dark)",  color: "#0B1120" },
+    { media: "(prefers-color-scheme: light)", color: "#FAFAFA" },
+    { media: "(prefers-color-scheme: dark)", color: "#111315" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -56,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s — CrazyLearners",
   },
   description:
-    "CrazyLearners provides free JEE Main, JEE Advanced, NEET UG, and Class 9–12 study resources including NCERT textbooks, PYQs, NTA-style CBT mock tests, study planner, and live exam updates.",
+    "CrazyLearners provides free JEE Main, JEE Advanced, NEET UG, and Class 9–12 study resources including NCERT textbooks, PYQs, NTA-style CBT mock tests, study planner, and exam updates.",
   keywords: [
     "JEE Main 2027", "NEET 2027", "free JEE preparation", "free NEET study material",
     "NCERT books PDF", "JEE Main PYQ", "NEET PYQ", "CBT mock test JEE",
@@ -108,19 +85,22 @@ export default function RootLayout({
     <html
       lang="en-IN"
       suppressHydrationWarning
-      className={`${jakarta.variable} ${instrument.variable} ${lora.variable} ${jetbrains.variable} h-full`}
+      className={`${jakarta.variable} h-full`}
     >
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <ThemeProvider
           attribute="class"
-          defaultTheme="system"
-          enableSystem
+          defaultTheme="dark"
+          enableSystem={false}
           storageKey="cl-theme"
         >
           <AuthProvider>
+            <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-white focus:text-black">Skip to content</a>
             <FullScreenLoader />
             <NavigationLoader />
-            {children}
+            <div id="main-content" tabIndex={-1}>
+              {children}
+            </div>
             <DPDPBanner />
           </AuthProvider>
           <script
@@ -146,3 +126,4 @@ export default function RootLayout({
     </html>
   );
 }
+
