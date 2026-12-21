@@ -1,22 +1,21 @@
 @import "tailwindcss";
 
 /* ═══════════════════════════════════════════════════
-   CRAZYLEARNERS — MINIMAL INK THEME
-   Light: Paper White (#FAFAFA) & Ink (#18181B)
-   Dark:  Near Black (#0A0A0B) & Bone (#FAFAFA)
-   One quiet accent (ink buttons, zinc text); color only for semantic
-   states (success green, warning amber, danger red) — CBT palette aside.
+   CRAZYLEARNERS — FOREST EMERALD & CRISP WHITE
+   Light: Crisp White (#F8FAFC / #FFFFFF) & Forest Emerald (#059669)
+   Dark:  Deep Obsidian (#090D0B / #111714) & Bright Emerald (#10B981)
+   Zero skyblue, zero purple/blue gradients.
    ═══════════════════════════════════════════════════ */
 
 @theme {
-  --color-brand:      #18181B;
-  --color-brand-dark: #27272A;
-  --color-accent:     #52525B;
+  --color-brand:      #059669;
+  --color-brand-dark: #047857;
+  --color-accent:     #059669;
   --color-sage:       #16A34A;
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-instrument), var(--font-lora), Georgia, serif;
-  --font-serif: var(--font-lora), Georgia, Cambria, "Times New Roman", Times, serif;
-  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
 @variant dark (&:where(.dark, .dark *));
@@ -28,75 +27,75 @@
     --surface-inset:   #F4F4F5;
     --surface-input:   #FFFFFF;
     --surface-nav:     rgba(250, 250, 250, 0.92);
-    --surface-hover:   rgba(24, 24, 27, 0.045);
-    --surface-overlay: rgba(24, 24, 27, 0.45);
+    --surface-hover:   rgba(24, 24, 27, 0.04);
+    --surface-overlay: rgba(24, 24, 27, 0.4);
 
     --text-1: #18181B;
     --text-2: #3F3F46;
     --text-3: #71717A;
     --text-4: #A1A1AA;
 
-    --border-1: #ECECEC;
+    --border-1: #E4E4E7;
     --border-2: #D4D4D8;
 
-    --brand:       #18181B;
-    --brand-hover: #27272A;
-    --brand-soft:  rgba(24, 24, 27, 0.06);
-    --brand-contrast: #FAFAFA;
+    --brand:       #059669;
+    --brand-hover: #047857;
+    --brand-soft:  rgba(5, 150, 105, 0.08);
+    --brand-contrast: #FFFFFF;
 
-    --accent:      #52525B;
-    --accent-soft: rgba(82, 82, 91, 0.08);
+    --accent:      #059669;
+    --accent-soft: rgba(5, 150, 105, 0.08);
 
     --sage:        #16A34A;
     --sage-soft:   rgba(22, 163, 74, 0.08);
 
     --amber:       #B45309;
-    --amber-soft:  rgba(217, 119, 6, 0.08);
+    --amber-soft:  rgba(180, 83, 9, 0.08);
 
     --danger:      #DC2626;
     --danger-soft: rgba(220, 38, 38, 0.08);
 
     --shadow-card: 0 1px 2px rgba(24, 24, 27, 0.04);
-    --shadow-pop:  0 8px 24px rgba(24, 24, 27, 0.08);
-    --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+    --shadow-pop:  0 8px 24px -8px rgba(24, 24, 27, 0.12);
+    --ease-out:    cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 
   .dark {
-    --surface-bg:      #0A0A0B;
-    --surface-card:    #131315;
-    --surface-inset:   #1C1C1F;
-    --surface-input:   #141416;
-    --surface-nav:     rgba(10, 10, 11, 0.92);
-    --surface-hover:   rgba(255, 255, 255, 0.06);
-    --surface-overlay: rgba(0, 0, 0, 0.70);
+    --surface-bg:      #111315;
+    --surface-card:    #181B1E;
+    --surface-inset:   #1E2226;
+    --surface-input:   #141719;
+    --surface-nav:     rgba(17, 19, 21, 0.92);
+    --surface-hover:   rgba(255, 255, 255, 0.04);
+    --surface-overlay: rgba(0, 0, 0, 0.6);
 
-    --text-1: #FAFAFA;
-    --text-2: #E4E4E7;
+    --text-1: #F4F4F5;
+    --text-2: #D4D4D8;
     --text-3: #A1A1AA;
     --text-4: #71717A;
 
-    --border-1: #232326;
-    --border-2: #34343A;
+    --border-1: #272A2E;
+    --border-2: #34383D;
 
-    --brand:       #FAFAFA;
-    --brand-hover: #E4E4E7;
-    --brand-soft:  rgba(255, 255, 255, 0.10);
-    --brand-contrast: #0A0A0B;
+    --brand:       #34D399;
+    --brand-hover: #10B981;
+    --brand-soft:  rgba(52, 211, 153, 0.10);
+    --brand-contrast: #052E1C;
 
-    --accent:      #A1A1AA;
-    --accent-soft: rgba(161, 161, 170, 0.12);
+    --accent:      #34D399;
+    --accent-soft: rgba(52, 211, 153, 0.10);
 
     --sage:        #4ADE80;
-    --sage-soft:   rgba(74, 222, 128, 0.12);
+    --sage-soft:   rgba(74, 222, 128, 0.10);
 
     --amber:       #FBBF24;
-    --amber-soft:  rgba(251, 191, 36, 0.12);
+    --amber-soft:  rgba(251, 191, 36, 0.10);
 
     --danger:      #F87171;
-    --danger-soft: rgba(248, 113, 113, 0.12);
+    --danger-soft: rgba(248, 113, 113, 0.10);
 
-    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.35);
-    --shadow-pop:  0 12px 32px rgba(0, 0, 0, 0.45);
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.2);
+    --shadow-pop:  0 10px 28px -10px rgba(0, 0, 0, 0.45);
   }
 
   *, *::before, *::after {
@@ -194,13 +193,13 @@
 
 /* ── Typography Helpers ── */
 .font-display {
-  font-family: var(--font-instrument), var(--font-lora), Georgia, serif;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 .font-editorial {
-  font-family: var(--font-lora), Georgia, serif;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 .font-mono-tabular {
-  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   font-variant-numeric: tabular-nums;
 }
 .tabular-nums {
@@ -271,9 +270,11 @@
 .btn-primary {
   background-color: var(--brand);
   color: var(--brand-contrast);
+  box-shadow: 0 4px 12px -4px rgba(5, 150, 105, 0.40);
 }
 .btn-primary:hover:not(:disabled) {
   background-color: var(--brand-hover);
+  box-shadow: 0 6px 16px -4px rgba(5, 150, 105, 0.50);
 }
 
 .btn-secondary {
@@ -366,6 +367,12 @@
   font-size: 1.0625rem;
   line-height: 1.78;
   max-width: 68ch;
+  overflow-x: clip;
+}
+.prose-editorial .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
 }
 .prose-editorial h2 {
   font-family: var(--font-jakarta), ui-sans-serif, sans-serif;
@@ -374,7 +381,8 @@
   color: var(--text-1);
   margin-top: 2.25rem;
   margin-bottom: 0.75rem;
-  padding-bottom: 0.5rem;
+  padding: 0.25rem 0 0.5rem 0.75rem;
+  border-left: 4px solid var(--brand);
   border-bottom: 1px solid var(--border-1);
   letter-spacing: -0.015em;
 }
@@ -441,7 +449,10 @@
 }
 .prose-editorial th {
   font-weight: 700;
-  color: var(--text-1);
+  color: var(--brand-contrast);
+  background-color: var(--brand);
+}
+.prose-editorial tbody tr:nth-child(even) td {
   background-color: var(--surface-inset);
 }
 .prose-editorial td {
@@ -754,3 +765,8 @@
     box-shadow: none !important;
   }
 }
+
+
+/* i18n: prevent long Hindi/Hinglish strings from overflowing on small screens */
+.btn, button, [role="button"] { min-width: 0; }
+.btn { white-space: normal; text-align: center; }
