@@ -1,89 +1,66 @@
-'use client';
+﻿'use client';
 
 import Link from 'next/link';
-import { useMemo } from 'react';
 import { BarChart3, Target, Clock, AlertTriangle, TrendingUp } from 'lucide-react';
-import { usePracticeStore } from '@/lib/practice/store';
-import { getOverallStats, getSubjectStats, getWeakChapters, getMistakeAttempts } from '@/lib/practice/selectors';
 import { useStudyStore } from '@/lib/study-store';
+import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 
 export function AnalysisClient() {
-  const practice = usePracticeStore();
-  const { mounted } = practice;
-  const { cbtHistory } = useStudyStore();
-
-  const stats = useMemo(() => getOverallStats(practice), [practice]);
-  const subjects = useMemo(() => getSubjectStats(practice), [practice]);
-  const weak = useMemo(() => getWeakChapters(practice, 1, 8), [practice]);
-  const mistakes = useMemo(() => getMistakeAttempts(practice), [practice]);
+  const { mounted, cbtHistory, bookmarks, completedChapters, doubts } = useStudyStore();
 
   if (!mounted) {
     return <div className="page-container py-8"><div className="h-24 rounded-2xl animate-pulse" style={{ backgroundColor: 'var(--surface-inset)' }} /></div>;
   }
 
-  const hasData = stats.total > 0 || cbtHistory.length > 0;
+  const totalTests = cbtHistory.length;
+  const avgAccuracy = totalTests > 0 ? Math.round(cbtHistory.reduce((sum, t) => sum + (t.accuracy || 0), 0) / totalTests) : 0;
+  const avgTime = totalTests > 0 ? Math.round(cbtHistory.reduce((sum, t) => sum + (t.avgSecondsPerQ || 0), 0) / totalTests) : 0;
+  const totalMistakes = cbtHistory.reduce((sum, t) => sum + (t.wrong || 0), 0);
+  const hasData = totalTests > 0 || bookmarks.length > 0 || completedChapters.length > 0 || doubts.length > 0;
 
   return (
     <div className="page-container py-6 md:py-8 space-y-8">
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: 'var(--text-4)' }}>Analysis</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight" style={{ color: 'var(--text-1)' }}>See what needs work</h1>
-        <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Based on your real practice and test history on this device.</p>
+        <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Based on your real test and study history on this device.</p>
       </div>
 
       {!hasData ? (
         <div className="surface-card p-8 text-center max-w-xl">
           <BarChart3 className="w-8 h-8 mx-auto mb-3" style={{ color: 'var(--text-4)' }} />
           <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>No analysis yet</h2>
-          <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Answer a few questions and your accuracy, weak chapters, and time stats will show up here.</p>
+          <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Take a test or start practicing and your progress will show up here.</p>
           <Link href="/practice" className="btn btn-primary mt-5 inline-flex">Start practice</Link>
         </div>
       ) : (
         <>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
-            <StatCard icon={Target} label="Accuracy" value={stats.attempted > 0 ? `${stats.accuracy}%` : '—'} />
-            <StatCard icon={TrendingUp} label="Attempted" value={String(stats.total)} />
-            <StatCard icon={AlertTriangle} label="Mistakes" value={String(mistakes.length)} />
-            <StatCard icon={Clock} label="Avg time / Q" value={stats.avgTimeSec > 0 ? `${stats.avgTimeSec}s` : '—'} />
+            <StatCard icon={Target} label="Avg accuracy" value={totalTests > 0 ? `${avgAccuracy}%` : '—'} />
+            <StatCard icon={TrendingUp} label="Tests taken" value={String(totalTests)} />
+            <StatCard icon={AlertTriangle} label="Wrong answers" value={String(totalMistakes)} />
+            <StatCard icon={Clock} label="Avg time / Q" value={avgTime > 0 ? `${avgTime}s` : '—'} />
           </div>
 
           <div className="grid lg:grid-cols-2 gap-6">
             <section className="surface-card p-5">
-              <h2 className="text-base font-semibold" style={{ color: 'var(--text-1)' }}>Subjects</h2>
-              {subjects.length === 0 ? (
-                <p className="mt-3 text-sm" style={{ color: 'var(--text-3)' }}>No subject data yet.</p>
-              ) : (
-                <div className="mt-4 space-y-3">
-                  {subjects.map((s) => (
-                    <div key={s.subject} className="flex items-center justify-between gap-4">
-                      <div className="min-w-0">
-                        <p className="text-sm font-medium truncate" style={{ color: 'var(--text-1)' }}>{s.subject}</p>
-                        <p className="text-xs" style={{ color: 'var(--text-3)' }}>{s.correct}/{s.attempted || 0} correct · {s.total} attempted</p>
-                      </div>
-                      <span className="text-sm font-semibold tabular-nums" style={{ color: 'var(--text-1)' }}>{s.attempted > 0 ? `${s.accuracy}%` : '—'}</span>
-                    </div>
-                  ))}
-                </div>
-              )}
+              <h2 className="text-base font-semibold" style={{ color: 'var(--text-1)' }}>Syllabus progress</h2>
+              <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>
+                {completedChapters.length} of {SYLLABUS_CHAPTERS.length} chapters marked complete.
+              </p>
+              <div className="mt-4 h-2 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
+                <div className="h-full rounded-full" style={{ width: `${SYLLABUS_CHAPTERS.length ? Math.round((completedChapters.length / SYLLABUS_CHAPTERS.length) * 100) : 0}%`, backgroundColor: 'var(--brand)' }} />
+              </div>
+              <Link href="/planner" className="inline-block mt-4 text-sm font-medium" style={{ color: 'var(--brand)' }}>Open planner</Link>
             </section>
 
             <section className="surface-card p-5">
-              <h2 className="text-base font-semibold" style={{ color: 'var(--text-1)' }}>Weak chapters</h2>
-              {weak.length === 0 ? (
-                <p className="mt-3 text-sm" style={{ color: 'var(--text-3)' }}>No weak-chapter signal yet. Practice a chapter to see it here.</p>
-              ) : (
-                <div className="mt-4 space-y-3">
-                  {weak.map((c) => (
-                    <div key={c.key} className="flex items-center justify-between gap-4">
-                      <div className="min-w-0">
-                        <p className="text-sm font-medium truncate" style={{ color: 'var(--text-1)' }}>{c.chapterName}</p>
-                        <p className="text-xs" style={{ color: 'var(--text-3)' }}>{c.subject || 'Subject'} · {c.attempted} attempted</p>
-                      </div>
-                      <span className="text-sm font-semibold tabular-nums" style={{ color: c.accuracy < 50 ? 'var(--danger)' : 'var(--amber)' }}>{c.accuracy}%</span>
-                    </div>
-                  ))}
-                </div>
-              )}
+              <h2 className="text-base font-semibold" style={{ color: 'var(--text-1)' }}>Saved items</h2>
+              <div className="mt-4 space-y-3 text-sm" style={{ color: 'var(--text-2)' }}>
+                <div className="flex items-center justify-between"><span>Bookmarks</span><span className="font-semibold tabular-nums">{bookmarks.length}</span></div>
+                <div className="flex items-center justify-between"><span>Doubts saved</span><span className="font-semibold tabular-nums">{doubts.length}</span></div>
+                <div className="flex items-center justify-between"><span>Completed chapters</span><span className="font-semibold tabular-nums">{completedChapters.length}</span></div>
+              </div>
             </section>
           </div>
 

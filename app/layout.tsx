@@ -1,12 +1,11 @@
-import type { Metadata, Viewport } from "next";
+﻿import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/lib/auth-context";
 import DPDPBanner from "@/app/components/DPDPBanner";
 import { NavigationLoader } from "@/app/components/NavigationLoader";
-import { PwaManager } from "@/app/components/PwaManager";
-import { ClientErrorReporter } from "@/components/ClientErrorReporter";
-import { Analytics } from "@/app/components/Analytics";
+import { FullScreenLoader } from "@/app/components/FullScreenLoader";
+import "katex/dist/katex.min.css";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -29,15 +28,12 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://crazylearners.in"),
-  alternates: {
-    canonical: './',
-  },
   title: {
     default: "CrazyLearners — Free JEE, NEET & Class 9–12 Study Command Center",
     template: "%s — CrazyLearners",
   },
   description:
-    "CrazyLearners provides free JEE Main, JEE Advanced, NEET UG, and Class 9–12 study resources including NCERT textbooks, PYQs, NTA-style CBT mock tests, study planner, and exam notices.",
+    "CrazyLearners provides free JEE Main, JEE Advanced, NEET UG, and Class 9–12 study resources including NCERT textbooks, PYQs, NTA-style CBT mock tests, study planner, and exam updates.",
   keywords: [
     "JEE Main 2027", "NEET 2027", "free JEE preparation", "free NEET study material",
     "NCERT books PDF", "JEE Main PYQ", "NEET PYQ", "CBT mock test JEE",
@@ -57,7 +53,7 @@ export const metadata: Metadata = {
     url: "https://crazylearners.in",
     siteName: "CrazyLearners",
     title: "CrazyLearners — Free JEE, NEET & Class 9–12 Study Command Center",
-    description: "Free JEE & NEET study resources — NCERT books, PYQs, CBT simulator, study guides, and NTA exam notices.",
+    description: "Free JEE & NEET study resources — NCERT books, PYQs, CBT simulator, study guides, and live NTA notices.",
     images: [
       {
         url: "/logo.png",
@@ -100,14 +96,12 @@ export default function RootLayout({
         >
           <AuthProvider>
             <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-white focus:text-black">Skip to content</a>
+            <FullScreenLoader />
             <NavigationLoader />
-            <ClientErrorReporter />
-            <Analytics />
             <div id="main-content" tabIndex={-1}>
               {children}
             </div>
             <DPDPBanner />
-            <PwaManager />
           </AuthProvider>
           <script
             type="application/ld+json"
@@ -132,3 +126,4 @@ export default function RootLayout({
     </html>
   );
 }
+
