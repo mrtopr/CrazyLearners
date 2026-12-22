@@ -262,14 +262,66 @@ def main() -> None:
             }
         )
 
+    # Preserve extra subject datasets already present in data/ or public/pyq-data
+    # (e.g. NEET biology) that are not produced by this JEE export.
+    extra_items: list[dict] = []
+    seen_extra: set[str] = set()
+    extra_dirs = [OUTPUT_DIR, ROOT / "public" / "pyq-data"]
+    for extra_dir in extra_dirs:
+        if not extra_dir.exists():
+            continue
+        for extra_path in sorted(extra_dir.glob("*.json")):
+            if extra_path.name == "meta.json":
+                continue
+            subject_id = extra_path.stem.lower()
+            if subject_id in by_subject or subject_id in seen_extra:
+                continue
+        try:
+            extra = json.loads(extra_path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if not isinstance(extra, list):
+            continue
+        extra_items.extend(extra)
+        chapters = collections.Counter(str(q.get("chapter", "")) for q in extra)
+        topics = collections.Counter(str(q.get("topic", "")) for q in extra)
+        chapter_meta = []
+        for chapter, count in sorted(chapters.items()):
+            chapter_meta.append(
+                {
+                    "id": chapter,
+                    "name": slug_to_title(chapter),
+                    "count": count,
+                    "topics": sorted(
+                        {
+                            str(q.get("topic", ""))
+                            for q in extra
+                            if str(q.get("chapter", "")) == chapter and q.get("topic")
+                        }
+                    ),
+                }
+            )
+        subjects_meta.append(
+            {
+                "id": subject_id,
+                "name": slug_to_title(subject_id),
+                "count": len(extra),
+                "chapters": chapter_meta,
+                "topicCounts": dict(topics.most_common()),
+            }
+        )
+        seen_extra.add(subject_id)
+        print(f"  preserved extra dataset: {extra_path.relative_to(ROOT)} ({len(extra)} questions)")
+
+    all_questions = questions + extra_items
     meta = {
         "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "source": SOURCE_LABEL,
+        "source": SOURCE_LABEL + (" + extra local datasets" if extra_items else ""),
         "sourceUrl": "https://pypi.org/project/jee-data-base/",
-        "total": len(questions),
-        "years": sorted({q["year"] for q in questions}, reverse=True),
+        "total": len(all_questions),
+        "years": sorted({int(q.get("year", 0) or 0) for q in all_questions}, reverse=True),
         "difficulties": ["easy", "medium", "hard"],
-        "types": sorted({q["type"] for q in questions}),
+        "types": sorted({str(q.get("type", "") or "mcq") for q in all_questions}),
         "subjects": subjects_meta,
     }
     with (OUTPUT_DIR / "meta.json").open("w", encoding="utf-8") as handle:
