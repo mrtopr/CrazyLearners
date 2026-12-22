@@ -46,17 +46,17 @@ export default function ExamsHubPage() {
   };
 
   return (
-    <div className="page-container py-8 md:py-12">
+    <div className="page-container pt-5 pb-8 md:py-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
       />
 
-      <header className="space-y-3 pb-8 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <header className="space-y-3 pb-5 md:pb-8 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <p className="text-xs font-bold uppercase tracking-[0.2em]" style={{ color: 'var(--text-3)' }}>
           Exam Corners
         </p>
-        <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+        <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl lg:text-5xl" style={{ color: 'var(--text-1)' }}>
           Every exam. One calm study desk.
         </h1>
         <p className="text-base leading-relaxed max-w-3xl" style={{ color: 'var(--text-2)' }}>

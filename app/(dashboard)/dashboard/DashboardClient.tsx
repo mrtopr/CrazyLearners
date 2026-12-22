@@ -215,9 +215,9 @@ export default function DashboardClient() {
       </div>
 
       {/* Desk Header + Inline Stream/Class Controls (desktop) */}
-      <div className="hidden md:flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <div className="hidden md:flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-1.5">
-          <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+          <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Welcome back, <span style={{ color: 'var(--brand)' }}>{displayName}</span>
           </h1>
           <p className="text-sm" style={{ color: 'var(--text-3)' }}>
@@ -573,13 +573,13 @@ export default function DashboardClient() {
           </section>
 
           <section className="surface-card p-5 sm:p-6 space-y-3.5">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
               <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
                 <CalendarCheck className="w-4 h-4" style={{ color: 'var(--brand)' }} />
                 Syllabus Progress
               </h2>
-              <Link href="/planner" className="text-xs font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
-                Open planner →
+              <Link href="/planner" aria-label="Open planner" className="text-xs font-semibold hover:underline shrink-0 whitespace-nowrap" style={{ color: 'var(--brand)' }}>
+                Planner →
               </Link>
             </div>
             <div className="flex items-end gap-2">

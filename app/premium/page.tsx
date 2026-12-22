@@ -196,7 +196,7 @@ export default function PremiumPage() {
   return (
     <div className="flex min-h-dvh flex-col" style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}>
       <SiteHeader showBulletin={false} />
-      <main className="page-container flex-1 space-y-10 py-8 sm:py-10">
+      <main className="page-container w-full min-w-0 flex-1 space-y-10 py-8 sm:py-10">
         {/* ── Hero ── */}
         <section
           className="premium-sheen premium-rise relative overflow-hidden rounded-[28px] px-6 py-12 sm:px-10 sm:py-16"

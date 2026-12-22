@@ -58,7 +58,7 @@ export default async function TrackNotesPage({
   };
 
   return (
-    <div className="page-container paper-bg py-8 md:py-10 space-y-8">
+    <div className="page-container paper-bg pt-5 pb-8 md:py-10 space-y-5 md:space-y-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -73,8 +73,8 @@ export default async function TrackNotesPage({
         <span>{cfg.shortTitle}</span>
       </nav>
 
-      <header className="pb-6 border-b space-y-2 max-w-3xl" style={{ borderColor: 'var(--border-1)' }}>
-        <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+      <header className="pb-5 md:pb-6 border-b space-y-2 max-w-3xl" style={{ borderColor: 'var(--border-1)' }}>
+        <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
           {cfg.title} — Complete Study Notes
         </h1>
         <p className="text-sm sm:text-base leading-relaxed" style={{ color: 'var(--text-3)' }}>

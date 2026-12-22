@@ -95,11 +95,11 @@ export default function PlannerPage() {
   };
 
   return (
-    <div className="page-container py-8 md:py-10 space-y-8">
+    <div className="page-container pt-5 pb-8 md:py-10 space-y-5 md:space-y-8">
       {/* Header */}
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-2 max-w-2xl">
-          <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+          <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Burnout-Aware Syllabus Planner
           </h1>
           <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
@@ -112,7 +112,7 @@ export default function PlannerPage() {
             <span className="text-xs font-semibold block" style={{ color: 'var(--text-3)' }}>Overall Syllabus</span>
             <span className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--brand)' }}>{totalPct}%</span>
           </div>
-          <div className="w-28 h-2.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
+          <div className="flex-1 min-w-0 h-2.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
             <div className="h-full rounded-full" style={{ width: `${totalPct}%`, backgroundColor: 'var(--brand)' }} />
           </div>
         </div>

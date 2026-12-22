@@ -91,7 +91,7 @@ export default async function ExamCornerPage({
   };
 
   return (
-    <div className="page-container py-8 md:py-12">
+    <div className="page-container pt-5 pb-8 md:py-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
 
@@ -103,7 +103,7 @@ export default async function ExamCornerPage({
         <span>{corner.shortName}</span>
       </nav>
 
-      <header className="space-y-3 pb-8 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <header className="space-y-3 pb-5 md:pb-8 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="flex flex-wrap items-center gap-2">
           <span className="badge badge-terracotta">{corner.name}</span>
           <span className="badge badge-neutral">{corner.conductingBody}</span>

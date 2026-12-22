@@ -176,7 +176,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
 
   if (paper) {
     return (
-      <div className="mx-auto w-full max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+      <div className="page-container max-w-7xl py-4 md:py-6">
         <CbtWindow
           key={session}
           questions={paper}
@@ -194,35 +194,35 @@ export default function PyqClient({ meta }: PyqClientProps) {
     "";
 
   return (
-    <div className="mx-auto w-full max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
-      <p className="mb-1 text-xs font-semibold uppercase tracking-[0.2em] text-zinc-900">
-        JEE Main previous year questions
-      </p>
-      <h1 className="text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
-        CBT Test
-      </h1>
-      <p className="mt-2 max-w-2xl text-sm leading-6 text-zinc-600 dark:text-zinc-400">
-        All {meta.total.toLocaleString()} JEE Main PYQs in an organised,
-        NTA-style computer-based test window — subject sections, question
-        palette, mark for review, timer, and scored review with solutions
-        after submission.
-      </p>
+    <div className="page-container max-w-5xl pt-5 pb-8 md:py-8 space-y-5 md:space-y-6">
+      <div className="space-y-1.5">
+        <p className="text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: 'var(--text-3)' }}>
+          JEE Main previous year questions
+        </p>
+        <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight md:text-3xl" style={{ color: 'var(--text-1)' }}>
+          PYQ Practice
+        </h1>
+        <p className="max-w-2xl text-sm leading-6" style={{ color: 'var(--text-3)' }}>
+          All {meta.total.toLocaleString()} JEE Main PYQs in an organised,
+          NTA-style computer-based test window — subject sections, question
+          palette, mark for review, timer, and scored review with solutions
+          after submission.
+        </p>
+      </div>
 
-      <section className="mt-6 rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900 sm:p-6">
+      <section className="surface-card p-4 sm:p-6">
         <div className="mb-1 flex flex-wrap items-center gap-2">
-          <h2 className="text-xl font-bold text-zinc-900 dark:text-white">
+          <h2 className="font-display text-lg font-bold" style={{ color: 'var(--text-1)' }}>
             Test setup
           </h2>
-          <span className="rounded-lg bg-zinc-100 px-2.5 py-1 text-xs font-semibold text-zinc-800 ring-1 ring-zinc-200 dark:bg-zinc-700/10 dark:text-zinc-300 dark:ring-zinc-700/30">
-            NTA-style window
-          </span>
+          <span className="badge badge-terracotta">NTA-style window</span>
         </div>
 
         <div className="mt-5">
-          <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-400">
+          <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
             Test / subject
           </p>
-          <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
             {(
               [
                 ["all", "Full mock", "Split across 3 subjects"],
@@ -230,32 +230,38 @@ export default function PyqClient({ meta }: PyqClientProps) {
                 ["chemistry", "Chemistry", `${subjectCount("chemistry")} questions`],
                 ["mathematics", "Mathematics", `${subjectCount("mathematics")} questions`],
               ] as [CbtScope, string, string][]
-            ).map(([value, label, hint]) => (
-              <button
-                key={value}
-                type="button"
-                onClick={() => {
-                  setScope(value);
-                  setChapter("");
-                  setTopic("");
-                  if (value === "all") setCount(90);
-                }}
-                className={`rounded-xl border px-4 py-3 text-left transition ${
-                  scope === value
-                    ? "border-zinc-700 bg-zinc-100 ring-1 ring-zinc-200 dark:border-zinc-400 dark:bg-zinc-700/10 dark:ring-zinc-700/30"
-                    : "border-zinc-200 bg-white hover:border-zinc-300 dark:border-zinc-700 dark:bg-zinc-800/40 dark:hover:border-zinc-700"
-                }`}
-              >
-                <span className="block text-sm font-bold text-zinc-900 dark:text-white">
-                  {label}
-                </span>
-                <span className="block text-xs text-zinc-400">{hint}</span>
-              </button>
-            ))}
+            ).map(([value, label, hint]) => {
+              const active = scope === value;
+              return (
+                <button
+                  key={value}
+                  type="button"
+                  onClick={() => {
+                    setScope(value);
+                    setChapter("");
+                    setTopic("");
+                    if (value === "all") setCount(90);
+                  }}
+                  className="rounded-2xl border px-3.5 py-3 text-left transition active:scale-[0.98] cursor-pointer"
+                  style={
+                    active
+                      ? { backgroundColor: 'var(--brand-soft)', borderColor: 'var(--brand)' }
+                      : { backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)' }
+                  }
+                >
+                  <span className="block text-sm font-bold" style={{ color: 'var(--text-1)' }}>
+                    {label}
+                  </span>
+                  <span className="block text-[11px] mt-0.5" style={{ color: 'var(--text-3)' }}>
+                    {hint}
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </div>
 
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <FilterSelect
             label="Chapter"
             value={chapter}
@@ -313,28 +319,32 @@ export default function PyqClient({ meta }: PyqClientProps) {
 
         <div className="mt-6 grid gap-5 lg:grid-cols-3">
           <div>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-400">
+            <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
               Number of questions
             </p>
             <div className="flex flex-wrap gap-2">
-              {([10, 25, 50, 90, "all"] as const).map((value) => (
-                <button
-                  key={String(value)}
-                  type="button"
-                  onClick={() => setCount(value)}
-                  className={`rounded-xl px-4 py-2.5 text-sm font-semibold ring-1 transition ${
-                    count === value
-                      ? "bg-zinc-900 text-white ring-zinc-900 dark:bg-white dark:text-zinc-900 dark:ring-white"
-                      : "bg-white text-zinc-600 ring-zinc-200 hover:bg-zinc-50 dark:bg-zinc-900 dark:text-zinc-300 dark:ring-zinc-700 dark:hover:bg-zinc-800"
-                  }`}
-                >
-                  {value === "all" ? "All matching" : value}
-                </button>
-              ))}
+              {([10, 25, 50, 90, "all"] as const).map((value) => {
+                const active = count === value;
+                return (
+                  <button
+                    key={String(value)}
+                    type="button"
+                    onClick={() => setCount(value)}
+                    className="rounded-full border px-4 py-2 text-sm font-semibold transition cursor-pointer"
+                    style={
+                      active
+                        ? { backgroundColor: 'var(--brand)', borderColor: 'var(--brand)', color: 'var(--brand-contrast)' }
+                        : { backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)', color: 'var(--text-2)' }
+                    }
+                  >
+                    {value === "all" ? "All matching" : value}
+                  </button>
+                );
+              })}
             </div>
           </div>
           <div>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-zinc-400">
+            <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
               Timer
             </p>
             <FilterSelect
@@ -352,31 +362,32 @@ export default function PyqClient({ meta }: PyqClientProps) {
               type="checkbox"
               checked={shuffle}
               onChange={(event) => setShuffle(event.target.checked)}
-              className="mt-0.5 h-4 w-4 accent-zinc-900"
+              className="mt-0.5 h-4 w-4"
+              style={{ accentColor: 'var(--brand)' }}
             />
-            <span className="text-sm text-zinc-600 dark:text-zinc-300">
+            <span className="text-sm" style={{ color: 'var(--text-2)' }}>
               Shuffle questions
-              <span className="block text-xs text-zinc-400">
+              <span className="block text-[11px]" style={{ color: 'var(--text-3)' }}>
                 Random order for a fresh paper every attempt.
               </span>
             </span>
           </label>
         </div>
 
-        <div className="mt-7 flex flex-col gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800 sm:flex-row sm:items-center">
-          <p className="text-sm text-zinc-500 dark:text-zinc-400">
+        <div className="mt-7 flex flex-col gap-3 border-t pt-5 sm:flex-row sm:items-center" style={{ borderColor: 'var(--border-1)' }}>
+          <p className="text-sm" style={{ color: 'var(--text-3)' }}>
             {matching === null ? (
               "Counting matching questions…"
             ) : (
               <>
-                <strong className="text-zinc-900 dark:text-white">
+                <strong style={{ color: 'var(--text-1)' }}>
                   {matching.toLocaleString()}
                 </strong>{" "}
                 questions match these filters
                 {count !== "all" && matching > 0 && (
                   <>
                     {" "}· paper will have{" "}
-                    <strong className="text-zinc-900 dark:text-white">
+                    <strong style={{ color: 'var(--text-1)' }}>
                       {Math.min(count, matching)}
                     </strong>
                   </>
@@ -388,16 +399,16 @@ export default function PyqClient({ meta }: PyqClientProps) {
             type="button"
             disabled={loadingPaper || matching === 0}
             onClick={() => void startTest()}
-            className="rounded-xl bg-zinc-900 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-zinc-900/20 transition hover:bg-zinc-700 disabled:cursor-not-allowed disabled:opacity-40 sm:ml-auto"
+            className="btn btn-primary w-full sm:w-auto sm:ml-auto px-6 py-3"
           >
-            {loadingPaper ? (loadProgress || "Loading…") : "Start CBT test →"}
+            {loadingPaper ? (loadProgress || "Loading…") : "Start practice test →"}
           </button>
         </div>
         {loadError && (
-          <p className="mt-3 text-sm text-rose-600 dark:text-rose-400">{loadError}</p>
+          <p className="mt-3 text-sm" style={{ color: 'var(--danger)' }}>{loadError}</p>
         )}
 
-        <ul className="mt-5 grid gap-1.5 text-xs leading-5 text-zinc-400 sm:grid-cols-2">
+        <ul className="mt-5 grid gap-1.5 text-[11px] leading-5 sm:grid-cols-2" style={{ color: 'var(--text-3)' }}>
           <li>• Palette: green = answered, red = visited, violet = marked for review.</li>
           <li>• Marking: MCQ +4 / −1, numericals +4 / 0 (self-checked in review).</li>
           <li>• Full mock splits the paper evenly across Physics, Chemistry and Maths.</li>
@@ -421,13 +432,15 @@ function FilterSelect({
 }) {
   return (
     <label className="block">
-      <span className="mb-1.5 block text-xs font-semibold uppercase tracking-wide text-zinc-400">
-        {label}
-      </span>
+      {label ? (
+        <span className="mb-1.5 block text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
+          {label}
+        </span>
+      ) : null}
       <select
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-3 py-2.5 text-sm text-zinc-800 outline-none transition focus:border-zinc-400 focus:bg-white focus:ring-2 focus:ring-zinc-100 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-100 dark:focus:border-zinc-700"
+        className="input-base text-sm"
       >
         {children}
       </select>

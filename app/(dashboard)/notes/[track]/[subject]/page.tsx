@@ -68,7 +68,7 @@ export default async function SubjectNotesDirectoryPage({
   };
 
   return (
-    <div className="page-container paper-bg py-8 md:py-10 space-y-8">
+    <div className="page-container paper-bg pt-5 pb-8 md:py-10 space-y-5 md:space-y-8">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
@@ -83,9 +83,9 @@ export default async function SubjectNotesDirectoryPage({
         <span>{subLabel}</span>
       </nav>
 
-      <header className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <header className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-2 max-w-2xl">
-          <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+          <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             {cfg.shortTitle} {subLabel} — Complete Chapter Directory
           </h1>
           <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>

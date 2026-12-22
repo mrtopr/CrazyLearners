@@ -36,9 +36,9 @@ export default function SettingsPage() {
   };
 
   return (
-    <div className="page-container py-8 md:py-10 max-w-3xl space-y-8">
-      <div className="pb-6 border-b space-y-1.5" style={{ borderColor: 'var(--border-1)' }}>
-        <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+    <div className="page-container pt-5 pb-8 md:py-10 max-w-3xl space-y-8">
+      <div className="pb-5 md:pb-6 border-b space-y-1.5" style={{ borderColor: 'var(--border-1)' }}>
+        <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
           Workspace Settings
         </h1>
         <p className="text-sm" style={{ color: 'var(--text-3)' }}>

@@ -72,11 +72,11 @@ export default function BlogClient({ posts }: { posts: BlogCardPost[] }) {
   }, [posts, selectedCategory, search]);
 
   return (
-    <div className="page-container py-8 md:py-10">
+    <div className="page-container pt-5 pb-8 md:py-10">
       {/* Header */}
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-1.5 max-w-2xl">
-          <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+          <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Student Study Guides
           </h1>
           <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>

@@ -164,7 +164,7 @@ export default async function ChapterNotesPage({
       : null;
 
   return (
-    <div className="page-container paper-bg py-8 md:py-12">
+    <div className="page-container paper-bg pt-5 pb-8 md:py-12">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(learningResourceJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       {faqJsonLd && (
@@ -183,7 +183,7 @@ export default async function ChapterNotesPage({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <main className="lg:col-span-8 space-y-6">
-          <header className="space-y-3.5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+          <header className="space-y-3.5 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
             <div className="flex flex-wrap items-center gap-2">
               <span className="badge badge-cobalt font-mono-tabular">
                 Class {meta.classGrade} · Ch {meta.chapterNumber}

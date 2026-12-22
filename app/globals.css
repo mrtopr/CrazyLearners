@@ -208,20 +208,6 @@
   }
 }
 
-/* ── Layout Container ── */
-.page-container {
-  max-width: 1320px;
-  margin: 0 auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
-}
-@media (min-width: 640px) {
-  .page-container { padding-left: 1.5rem; padding-right: 1.5rem; }
-}
-@media (min-width: 1024px) {
-  .page-container { padding-left: 2rem; padding-right: 2rem; }
-}
-
 /* ── Typography Helpers ── */
 .font-display {
   font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
@@ -248,22 +234,22 @@
     background: var(--app-bg);
     background-attachment: fixed;
   }
-  .surface-card,
-  .surface-card-interactive {
-    border-radius: 1.375rem;
-  }
-  .surface-inset {
-    border-radius: 1rem;
-  }
-  .btn {
-    border-radius: 9999px;
-  }
-  .input-base {
-    border-radius: 1rem;
-  }
-  .badge {
-    border-radius: 9999px;
-  }
+}
+
+/* ── Primitives (layered so Tailwind utilities like pl-10, max-w-3xl,
+   w-20, rounded-* can override them — unlayered rules beat utilities). ── */
+@layer components {
+.page-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+@media (min-width: 640px) {
+  .page-container { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
+@media (min-width: 1024px) {
+  .page-container { padding-left: 2rem; padding-right: 2rem; }
 }
 
 /* ── Surface Primitives ── */
@@ -298,6 +284,7 @@
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-1);
+}
 }
 
 /* ── Buttons (Snappy Response) — layered so responsive utilities
@@ -359,6 +346,7 @@
 }
 
 /* ── Inputs ── */
+@layer components {
 .input-base {
   width: 100%;
   padding: 0.625rem 0.875rem;
@@ -390,6 +378,27 @@
   font-weight: 600;
   line-height: 1.3;
   border: 1px solid transparent;
+}
+
+/* ── Mobile pastel overrides (after base primitives so they win) ── */
+@media (max-width: 767px) {
+  .surface-card,
+  .surface-card-interactive {
+    border-radius: 1.375rem;
+  }
+  .surface-inset {
+    border-radius: 1rem;
+  }
+  .btn {
+    border-radius: 9999px;
+  }
+  .input-base {
+    border-radius: 1rem;
+  }
+  .badge {
+    border-radius: 9999px;
+  }
+}
 }
 /* Full-screen splash loader progress bar */
 @keyframes cl-loader-slide {

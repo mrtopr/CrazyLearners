@@ -160,7 +160,7 @@ export default async function BlogArticlePage({
       : null;
 
   return (
-    <div className="page-container py-8 md:py-12">
+    <div className="page-container pt-5 pb-8 md:py-12">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
@@ -187,7 +187,7 @@ export default async function BlogArticlePage({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <article className="lg:col-span-8 space-y-8">
-          <header className="space-y-4 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+          <header className="space-y-4 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
             <div className="flex flex-wrap items-center gap-2">
               <span className="badge badge-terracotta">{post.category}</span>
               <span className="badge badge-sage">

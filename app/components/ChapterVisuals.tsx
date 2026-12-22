@@ -336,9 +336,9 @@ export function ChapterDiagram({
 }) {
   const kind = pickDiagramKind(subjectSlug, title);
   return (
-    <figure className="space-y-2">
+    <figure className="space-y-2 min-w-0">
       <div
-        className="rounded-2xl border p-4 sm:p-5"
+        className="rounded-2xl border p-4 sm:p-5 overflow-hidden"
         style={{
           backgroundColor: 'var(--surface-inset)',
           borderColor: 'var(--border-1)',

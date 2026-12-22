@@ -63,15 +63,15 @@ export default function NotesHubPage() {
   const { totalManifest, readyCount } = getNotesCoverageStats();
 
   return (
-    <div className="page-container paper-bg py-8 md:py-12 space-y-10">
+    <div className="page-container paper-bg pt-5 pb-8 md:py-12 space-y-6 md:space-y-10">
       {/* Header */}
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-2.5 max-w-2xl">
           <div className="inline-flex items-center gap-1.5 text-xs font-bold" style={{ color: 'var(--brand)' }}>
             <BookOpen className="w-4 h-4" />
             100% Native Readable Text Study Hub
           </div>
-          <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight" style={{ color: 'var(--text-1)' }}>
+          <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl lg:text-5xl" style={{ color: 'var(--text-1)' }}>
             Chapter-Wise Detailed Notes, Formulas &amp; Rapid Revision
           </h1>
           <p className="text-sm sm:text-base leading-relaxed" style={{ color: 'var(--text-3)' }}>

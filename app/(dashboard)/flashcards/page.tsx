@@ -57,12 +57,12 @@ export default async function FlashcardsPage({
     : '/notes';
 
   return (
-    <div className="page-container py-8 md:py-12">
-      <header className="space-y-3 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+    <div className="page-container pt-5 pb-8 md:py-12">
+      <header className="space-y-3 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <p className="text-xs font-bold uppercase tracking-[0.2em]" style={{ color: 'var(--text-3)' }}>
           Flashcards · Spaced Repetition
         </p>
-        <h1 className="font-display text-3xl sm:text-4xl tracking-tight flex items-center gap-3" style={{ color: 'var(--text-1)' }}>
+        <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl flex items-center gap-3" style={{ color: 'var(--text-1)' }}>
           <Layers className="w-8 h-8 shrink-0" style={{ color: 'var(--brand)' }} />
           Active-recall deck
         </h1>

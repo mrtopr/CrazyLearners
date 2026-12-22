@@ -132,7 +132,7 @@ export default function ChapterReaderClient({
       </div>
 
       {/* Visual hero: concept diagram + chapter roadmap */}
-      <div className="surface-card p-5 sm:p-6 grid gap-6 md:grid-cols-2 items-center no-print">
+      <div className="surface-card p-5 sm:p-6 grid grid-cols-1 gap-6 md:grid-cols-2 items-center no-print">
         <ChapterDiagram subjectSlug={note.subjectSlug} title={note.title} />
         <div className="space-y-4">
           <div>
