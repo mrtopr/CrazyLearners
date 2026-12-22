@@ -23,6 +23,7 @@ export function getDatasetMeta(): DatasetMeta {
 }
 
 const questionCache = new Map<string, Question[]>();
+const questionLoads = new Map<string, Promise<Question[]>>();
 
 async function loadFromDisk(subject: string): Promise<Question[]> {
   const raw = fs.readFileSync(path.join(DATA_DIR, `${subject}.json`), "utf8");
@@ -68,16 +69,43 @@ function mergeUnique(base: Question[], extra: Question[]): Question[] {
 async function loadAddonFiles(subject: string, baseUrl?: string): Promise<Question[]> {
   const names = [`${subject}.addon.json`, `${subject}.neet-addon.json`];
   const out: Question[] = [];
+
+  // Never call back into our own dev server for optional addon files: in
+  // `next dev` a self-fetch queues behind the in-flight request and stalls
+  // /api/questions for several seconds. Local hosts can read `public/` directly.
+  let allowHttp = process.env.NODE_ENV !== "development";
+  if (allowHttp && baseUrl) {
+    try {
+      const host = new URL(baseUrl).hostname;
+      if (host === "localhost" || host === "127.0.0.1" || host === "[::1]") allowHttp = false;
+    } catch {
+      // ignore malformed request URLs
+    }
+  }
+
   for (const name of names) {
-    // disk
+    // 1. data/ on disk
     try {
       const raw = fs.readFileSync(path.join(DATA_DIR, name), "utf8");
       const parsed = JSON.parse(raw) as Question[];
       if (Array.isArray(parsed)) out.push(...parsed);
       continue;
     } catch {
-      // fall through to assets
+      // fall through
     }
+    // 2. public/pyq-data/ on disk (local `next start` and similar Node hosts)
+    try {
+      const raw = fs.readFileSync(path.join(process.cwd(), "public", "pyq-data", name), "utf8");
+      const parsed = JSON.parse(raw) as Question[];
+      if (Array.isArray(parsed)) {
+        out.push(...parsed);
+        continue;
+      }
+    } catch {
+      // fall through
+    }
+    // 3. HTTP fallback for serverless hosts where only the filesystem is absent
+    if (!allowHttp) continue;
     try {
       const origin = baseUrl || "http://localhost:3000";
       const response = await fetch(new URL(`/pyq-data/${name}`, origin));
@@ -105,25 +133,37 @@ export async function getQuestions(subject: string, baseUrl?: string): Promise<Q
   const cached = questionCache.get(key);
   if (cached) return cached;
 
-  let questions: Question[] = [];
-  try {
-    questions = await loadFromDisk(key);
-  } catch {
+  const inflight = questionLoads.get(key);
+  if (inflight) return inflight;
+
+  const load = (async () => {
+    let questions: Question[] = [];
     try {
-      questions = await loadFromAssets(key, baseUrl);
+      questions = await loadFromDisk(key);
     } catch {
-      // No dataset file for this subject yet (e.g. foundation class 9/10) — return empty safely.
-      questions = [];
+      try {
+        questions = await loadFromAssets(key, baseUrl);
+      } catch {
+        // No dataset file for this subject yet (e.g. foundation class 9/10) — return empty safely.
+        questions = [];
+      }
     }
-  }
 
-  const addons = await loadAddonFiles(key, baseUrl);
-  if (addons.length > 0) {
-    questions = mergeUnique(Array.isArray(questions) ? questions : [], addons);
-  }
+    const addons = await loadAddonFiles(key, baseUrl);
+    if (addons.length > 0) {
+      questions = mergeUnique(Array.isArray(questions) ? questions : [], addons);
+    }
 
-  questionCache.set(key, questions);
-  return questions;
+    questionCache.set(key, questions);
+    return questions;
+  })();
+
+  questionLoads.set(key, load);
+  try {
+    return await load;
+  } finally {
+    questionLoads.delete(key);
+  }
 }
 
 export function searchableText(question: Question): string {

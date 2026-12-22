@@ -88,6 +88,12 @@ export default function RootLayout({
       className={`${jakarta.variable} h-full`}
     >
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(sessionStorage.getItem('cl-splash-shown')==='1')document.documentElement.classList.add('cl-splash-seen')}catch(e){}",
+          }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"

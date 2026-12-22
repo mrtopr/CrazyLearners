@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { Logo } from './Logo';
+import { HourglassLoader } from './HourglassLoader';
 
 const MESSAGES = [
   'Opening your study desk…',
@@ -10,12 +11,12 @@ const MESSAGES = [
 ];
 
 const SESSION_KEY = 'cl-splash-shown';
-const MIN_DISPLAY_MS = 800;
-const MAX_DISPLAY_MS = 2200;
+const MIN_DISPLAY_MS = 120;
+const FADE_MS = 280;
 
 /**
  * Branded full-screen splash shown on first load of a tab session.
- * Fades out once the page is ready (minimum display time so it never
+ * Fades out as soon as React hydrates (short minimum display so it never
  * flashes), and never re-appears within the same session — route
  * transitions are covered by NavigationLoader instead.
  */
@@ -27,7 +28,7 @@ export function FullScreenLoader() {
   useEffect(() => {
     let cancelled = false;
 
-    const finish = () => {
+    const finish = (immediate = false) => {
       if (cancelled) return;
       setVisible(false);
       try {
@@ -35,9 +36,13 @@ export function FullScreenLoader() {
       } catch {
         // storage unavailable — splash simply shows again next load
       }
+      if (immediate) {
+        setGone(true);
+        return;
+      }
       window.setTimeout(() => {
         if (!cancelled) setGone(true);
-      }, 450);
+      }, FADE_MS);
     };
 
     let alreadyShown = false;
@@ -48,34 +53,21 @@ export function FullScreenLoader() {
     }
 
     if (alreadyShown) {
-      finish();
+      finish(true);
       return () => {
         cancelled = true;
       };
     }
 
-    const startedAt = Date.now();
     const messageTimer = window.setInterval(() => {
       setMessageIndex((i) => (i + 1) % MESSAGES.length);
-    }, 1100);
-
-    const tryFinish = () => {
-      const elapsed = Date.now() - startedAt;
-      const wait = Math.max(0, MIN_DISPLAY_MS - elapsed);
-      window.setTimeout(finish, wait);
-    };
-
-    if (document.readyState === 'complete') {
-      tryFinish();
-    } else {
-      window.addEventListener('load', tryFinish, { once: true });
-    }
-    const safetyTimer = window.setTimeout(finish, MAX_DISPLAY_MS);
+    }, 900);
+    const dismissTimer = window.setTimeout(() => finish(), MIN_DISPLAY_MS);
 
     return () => {
       cancelled = true;
       window.clearInterval(messageTimer);
-      window.clearTimeout(safetyTimer);
+      window.clearTimeout(dismissTimer);
     };
   }, []);
 
@@ -88,7 +80,7 @@ export function FullScreenLoader() {
     } catch {
       // ignore
     }
-    window.setTimeout(() => setGone(true), 450);
+    window.setTimeout(() => setGone(true), FADE_MS);
   };
 
   return (
@@ -96,27 +88,23 @@ export function FullScreenLoader() {
       aria-hidden={!visible}
       onClick={dismissNow}
       title="Click to enter"
-      className="cl-loader-autohide fixed inset-0 z-[100] flex flex-col items-center justify-center gap-7 transition-opacity duration-500 cursor-pointer"
+      className="cl-loader-autohide fixed inset-0 z-[100] flex flex-col items-center justify-center gap-1 transition-opacity duration-300 cursor-pointer"
       style={{
         backgroundColor: 'var(--surface-bg)',
         opacity: visible ? 1 : 0,
         pointerEvents: visible ? 'auto' : 'none',
       }}
     >
-      <div className="animate-pulse">
-        <Logo size="lg" subtitle="JEE · NEET · Class 9–12" />
-      </div>
+      <Logo size="md" subtitle="JEE · NEET · Class 9–12" />
 
-      <div
-        className="h-1.5 w-52 overflow-hidden rounded-full"
-        style={{ backgroundColor: 'var(--surface-inset)' }}
-        role="progressbar"
-        aria-label="Loading CrazyLearners"
+      <HourglassLoader />
+
+      <p
+        role="status"
+        aria-live="polite"
+        className="text-xs font-semibold tracking-wide"
+        style={{ color: 'var(--text-3)' }}
       >
-        <div className="cl-loader-bar h-full w-1/3 rounded-full" style={{ backgroundColor: 'var(--brand)' }} />
-      </div>
-
-      <p className="text-xs font-semibold tracking-wide" style={{ color: 'var(--text-3)' }}>
         {MESSAGES[messageIndex]}
       </p>
     </div>
