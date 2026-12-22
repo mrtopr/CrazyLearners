@@ -9,6 +9,13 @@ import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 export default function ProfilePage() {
   const { profile, updateProfile, cbtHistory, bookmarks, completedChapters } = useStudyStore();
   const [savedNotice, setSavedNotice] = useState(false);
+  const currentYear = new Date().getFullYear();
+  const targetYears = Array.from(
+    new Set([
+      ...Array.from({ length: 4 }, (_, i) => String(currentYear + 1 + i)),
+      profile.targetYear,
+    ])
+  ).sort();
 
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault();
@@ -98,9 +105,11 @@ export default function ProfilePage() {
                   onChange={(e) => updateProfile({ targetYear: e.target.value })}
                   className="input-base font-mono-tabular"
                 >
-                  <option value="2027">2027</option>
-                  <option value="2028">2028</option>
-                  <option value="2029">2029</option>
+                  {targetYears.map((year) => (
+                    <option key={year} value={year}>
+                      {year}
+                    </option>
+                  ))}
                 </select>
               </div>
               <div>

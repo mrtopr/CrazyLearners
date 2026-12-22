@@ -12,6 +12,8 @@ export interface StudentProfile {
   classGrade: ClassGrade;
   targetYear: string;
   dailyHoursGoal: number;
+  /** True once the student has completed the first-login onboarding flow. */
+  onboardingComplete: boolean;
 }
 
 export interface BookmarkItem {
@@ -81,6 +83,7 @@ const DEFAULT_STATE: StudyState = {
     classGrade: '12',
     targetYear: '2027',
     dailyHoursGoal: 6,
+    onboardingComplete: false,
   },
   bookmarks: [],
   tasks: [],
@@ -122,8 +125,20 @@ function readStoredState(): StudyState {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_STATE;
     const parsed = JSON.parse(raw) as Partial<StudyState>;
+    const storedProfile: Partial<StudentProfile> = parsed.profile || {};
+    const mergedProfile: StudentProfile = {
+      ...DEFAULT_STATE.profile,
+      ...storedProfile,
+      // Older saved profiles never had this flag. Treat anyone who already
+      // customised their profile (or came from the old /auth setup) as done
+      // so existing students are not forced through onboarding again.
+      onboardingComplete:
+        typeof storedProfile.onboardingComplete === 'boolean'
+          ? storedProfile.onboardingComplete
+          : Boolean(storedProfile.name && storedProfile.name !== 'Student'),
+    };
     return {
-      profile: { ...DEFAULT_STATE.profile, ...(parsed.profile || {}) },
+      profile: mergedProfile,
       bookmarks: withoutSeeds(parsed.bookmarks),
       tasks: withoutSeeds(parsed.tasks),
       completedChapters: Array.isArray(parsed.completedChapters)
