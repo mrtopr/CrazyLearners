@@ -3,12 +3,13 @@
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 
-// The old guest-personalisation form now lives in the guided onboarding flow.
+// /auth used to be the guest personalisation form; it now points at the real
+// sign-in page (onboarding lives at /onboarding after sign-in).
 export default function AuthPage() {
   const router = useRouter();
 
   useEffect(() => {
-    router.replace('/onboarding');
+    router.replace('/login');
   }, [router]);
 
   return (
@@ -18,7 +19,7 @@ export default function AuthPage() {
       role="status"
       aria-live="polite"
     >
-      <p className="text-sm">Taking you to study desk setup…</p>
+      <p className="text-sm">Taking you to sign in…</p>
     </div>
   );
 }

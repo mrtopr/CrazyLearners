@@ -107,17 +107,33 @@ export default function OnboardingClient() {
   useEffect(() => {
     if (!mounted || hydrated) return;
 
+    const meta = user?.user_metadata ?? {};
+    const metaStream =
+      typeof meta.stream === 'string' && ['JEE', 'NEET', 'Both', 'Foundation'].includes(meta.stream)
+        ? (meta.stream as StreamType)
+        : '';
+    const metaGrade =
+      meta.class_grade != null && ['9', '10', '11', '12'].includes(String(meta.class_grade))
+        ? (String(meta.class_grade) as ClassGrade)
+        : '';
+    const metaYear = meta.target_year != null ? String(meta.target_year) : '';
+    const metaGoal =
+      typeof meta.daily_hours_goal === 'number' && meta.daily_hours_goal >= 1 && meta.daily_hours_goal <= 24
+        ? meta.daily_hours_goal
+        : 6;
+
     const remoteStream =
       authProfile?.stream && ['JEE', 'NEET', 'Both', 'Foundation'].includes(authProfile.stream)
         ? (authProfile.stream as StreamType)
-        : '';
+        : metaStream;
     const remoteGrade =
       authProfile?.class_grade != null && ['9', '10', '11', '12'].includes(String(authProfile.class_grade))
         ? (String(authProfile.class_grade) as ClassGrade)
-        : '';
-    const remoteYear = authProfile?.target_year != null ? String(authProfile.target_year) : '';
+        : metaGrade;
+    const remoteYear =
+      authProfile?.target_year != null ? String(authProfile.target_year) : metaYear;
     const metadataName =
-      typeof user?.user_metadata?.full_name === 'string' ? user.user_metadata.full_name : '';
+      typeof meta.full_name === 'string' ? meta.full_name : '';
 
     const localName = profile.name && profile.name !== 'Student' ? profile.name : '';
     setName(localName || authProfile?.full_name || metadataName || '');
@@ -126,7 +142,7 @@ export default function OnboardingClient() {
     setClassGrade(prior ? profile.classGrade : remoteGrade || '');
     setStream(prior ? profile.stream : remoteStream || '');
     setTargetYear(prior ? profile.targetYear : remoteYear || '');
-    setDailyHoursGoal(prior ? profile.dailyHoursGoal : 6);
+    setDailyHoursGoal(prior ? profile.dailyHoursGoal : metaGoal);
     setHydrated(true);
   }, [mounted, hydrated, profile, authProfile, user]);
 
@@ -248,9 +264,14 @@ export default function OnboardingClient() {
                 Sign out
               </button>
             ) : (
-              <Link href="/dashboard" className="btn btn-ghost text-xs">
-                Skip for now
-              </Link>
+              <>
+                <Link href="/login?next=%2Fonboarding" className="btn btn-secondary text-xs">
+                  Sign in
+                </Link>
+                <Link href="/dashboard" className="btn btn-ghost text-xs">
+                  Skip for now
+                </Link>
+              </>
             )}
             <ThemeToggle />
           </div>

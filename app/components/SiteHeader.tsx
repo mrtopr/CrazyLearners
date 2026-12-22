@@ -22,12 +22,15 @@ import {
   GraduationCap,
   Crown,
   ChevronRight,
+  LogIn,
+  User,
 } from 'lucide-react';
 import { Logo } from './Logo';
 import { BackButton } from './BackButton';
 import { ThemeToggle } from './ThemeToggle';
 import { SearchCommand } from './SearchCommand';
 import { LiveAnnouncementStrip } from './LiveAnnouncementStrip';
+import { useAuth } from '@/lib/auth-context';
 
 const PRIMARY_NAV = [
   { label: 'Study Desk', href: '/dashboard', icon: LayoutDashboard },
@@ -52,6 +55,7 @@ const SECONDARY_NAV = [
 
 export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) {
   const pathname = usePathname();
+  const { user, initialized } = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
@@ -117,6 +121,27 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
               <SearchCommand />
               <ThemeToggle />
 
+              {initialized &&
+                (user ? (
+                  <Link
+                    href="/profile"
+                    className="inline-flex items-center justify-center gap-1.5 btn btn-secondary text-xs py-2 px-2.5 sm:px-3.5"
+                    aria-label="Your account"
+                  >
+                    <User className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">Account</span>
+                  </Link>
+                ) : (
+                  <Link
+                    href="/login"
+                    className="inline-flex items-center justify-center gap-1.5 btn btn-secondary text-xs py-2 px-2.5 sm:px-3.5"
+                    aria-label="Sign in"
+                  >
+                    <LogIn className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">Sign in</span>
+                  </Link>
+                ))}
+
               <Link
                 href="/doubts"
                 className="hidden lg:inline-flex btn btn-primary text-xs py-2 px-3.5"
@@ -153,6 +178,15 @@ export function SiteHeader({ showBulletin = true }: { showBulletin?: boolean }) 
             }}
           >
             <div className="page-container py-4 space-y-4">
+              {initialized && !user && (
+                <Link
+                  href="/login"
+                  className="btn btn-primary w-full py-2.5 text-sm"
+                >
+                  <LogIn className="w-4 h-4" />
+                  Sign in or create an account
+                </Link>
+              )}
               <Link
                 href="/premium"
                 className="premium-sheen flex items-center gap-3 rounded-2xl border px-4 py-3.5"

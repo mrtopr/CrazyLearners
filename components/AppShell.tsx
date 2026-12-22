@@ -15,6 +15,7 @@ import {
   Settings,
   User,
   GraduationCap,
+  LogIn,
 } from 'lucide-react';
 import { Logo } from '@/app/components/Logo';
 import { ThemeToggle } from '@/app/components/ThemeToggle';
@@ -61,7 +62,7 @@ function isActive(pathname: string, item: NavItem) {
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const { user, profile: authProfile } = useAuth();
+  const { user, initialized, profile: authProfile } = useAuth();
   const { profile, updateProfile } = useStudyStore();
   const [manualCollapsed, setManualCollapsed] = useState(false);
 
@@ -120,7 +121,22 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             })}
           </nav>
 
-          <div className="p-3 border-t" style={{ borderColor: 'var(--border-1)' }}>
+          <div className="p-3 border-t space-y-2" style={{ borderColor: 'var(--border-1)' }}>
+            {initialized && !user && (
+              <Link
+                href={`/login?next=${encodeURIComponent(pathname)}`}
+                title={collapsed ? 'Sign in' : undefined}
+                className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition-colors hover:bg-[var(--brand-soft)]"
+                style={{
+                  color: 'var(--brand)',
+                  backgroundColor: collapsed ? 'transparent' : 'var(--brand-soft)',
+                  justifyContent: collapsed ? 'center' : 'flex-start',
+                }}
+              >
+                <LogIn className="w-[18px] h-[18px] shrink-0" />
+                {!collapsed && <span className="truncate">Sign in to sync</span>}
+              </Link>
+            )}
             {!collapsed ? (
               <div className="rounded-xl border px-3 py-3" style={{ borderColor: 'var(--border-1)', backgroundColor: 'var(--surface-card)' }}>
                 <p className="text-[11px] font-semibold uppercase tracking-wide" style={{ color: 'var(--text-4)' }}>Exam focus</p>
@@ -167,6 +183,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     ))}
                   </select>
                 </label>
+                {initialized && !user && (
+                  <Link
+                    href={`/login?next=${encodeURIComponent(pathname)}`}
+                    className="inline-flex items-center justify-center gap-1.5 btn btn-secondary text-xs py-2 px-2.5 sm:px-3"
+                    aria-label="Sign in"
+                  >
+                    <LogIn className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">Sign in</span>
+                  </Link>
+                )}
                 <ThemeToggle />
               </div>
             </div>
