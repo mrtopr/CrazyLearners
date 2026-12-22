@@ -262,10 +262,12 @@ def main() -> None:
             }
         )
 
-    # Preserve extra subject datasets already present in data/ or public/pyq-data
-    # (e.g. NEET biology) that are not produced by this JEE export.
+    # Preserve extra subject datasets/addons already present in data/ or public/pyq-data
+    # (e.g. NEET biology full bank, or physics.neet-addon.json) that are not produced
+    # by this JEE export.
     extra_items: list[dict] = []
     seen_extra: set[str] = set()
+    merged_addons: set[str] = set()
     extra_dirs = [OUTPUT_DIR, ROOT / "public" / "pyq-data"]
     for extra_dir in extra_dirs:
         if not extra_dir.exists():
@@ -273,45 +275,96 @@ def main() -> None:
         for extra_path in sorted(extra_dir.glob("*.json")):
             if extra_path.name == "meta.json":
                 continue
-            subject_id = extra_path.stem.lower()
+            stem = extra_path.stem.lower()
+            # addon files: physics.addon.json / physics.neet-addon.json
+            addon_base = None
+            for suffix in (".neet-addon", ".addon"):
+                if stem.endswith(suffix):
+                    addon_base = stem[: -len(suffix)]
+                    break
+            if addon_base:
+                addon_key = f"{addon_base}:{extra_path.name}"
+                if addon_key in merged_addons:
+                    continue
+                try:
+                    extra = json.loads(extra_path.read_text(encoding="utf-8"))
+                except Exception:
+                    continue
+                if not isinstance(extra, list):
+                    continue
+                merged_addons.add(addon_key)
+                extra_items.extend(extra)
+                # merge into existing subject meta if present
+                target = next((s0 for s0 in subjects_meta if s0.get("id") == addon_base), None)
+                if target is None:
+                    target = {
+                        "id": addon_base,
+                        "name": slug_to_title(addon_base),
+                        "count": 0,
+                        "chapters": [],
+                        "topicCounts": {},
+                    }
+                    subjects_meta.append(target)
+                existing_chapters = {c["id"]: c for c in target.get("chapters", [])}
+                for q in extra:
+                    ch = str(q.get("chapter", ""))
+                    topic = str(q.get("topic", ""))
+                    if not ch:
+                        continue
+                    if ch not in existing_chapters:
+                        existing_chapters[ch] = {"id": ch, "name": slug_to_title(ch), "count": 0, "topics": []}
+                    existing_chapters[ch]["count"] += 1
+                    if topic and topic not in existing_chapters[ch]["topics"]:
+                        existing_chapters[ch]["topics"].append(topic)
+                    if topic:
+                        target.setdefault("topicCounts", {})[topic] = target.get("topicCounts", {}).get(topic, 0) + 1
+                target["chapters"] = sorted(existing_chapters.values(), key=lambda c: c["id"])
+                for c in target["chapters"]:
+                    c["topics"] = sorted(c.get("topics", []))
+                target["count"] = int(target.get("count", 0)) + len(extra)
+                seen_extra.add(addon_base)
+                print(f"  merged addon dataset: {extra_path.relative_to(ROOT)} -> {addon_base} ({len(extra)} questions)")
+                continue
+
+            subject_id = stem
             if subject_id in by_subject or subject_id in seen_extra:
                 continue
-        try:
-            extra = json.loads(extra_path.read_text(encoding="utf-8"))
-        except Exception:
-            continue
-        if not isinstance(extra, list):
-            continue
-        extra_items.extend(extra)
-        chapters = collections.Counter(str(q.get("chapter", "")) for q in extra)
-        topics = collections.Counter(str(q.get("topic", "")) for q in extra)
-        chapter_meta = []
-        for chapter, count in sorted(chapters.items()):
-            chapter_meta.append(
+            try:
+                extra = json.loads(extra_path.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            if not isinstance(extra, list):
+                continue
+            extra_items.extend(extra)
+            chapters = collections.Counter(str(q.get("chapter", "")) for q in extra)
+            topics = collections.Counter(str(q.get("topic", "")) for q in extra)
+            chapter_meta = []
+            for chapter, count in sorted(chapters.items()):
+                chapter_meta.append(
+                    {
+                        "id": chapter,
+                        "name": slug_to_title(chapter),
+                        "count": count,
+                        "topics": sorted(
+                            {
+                                str(q.get("topic", ""))
+                                for q in extra
+                                if str(q.get("chapter", "")) == chapter and q.get("topic")
+                            }
+                        ),
+                    }
+                )
+            subjects_meta.append(
                 {
-                    "id": chapter,
-                    "name": slug_to_title(chapter),
-                    "count": count,
-                    "topics": sorted(
-                        {
-                            str(q.get("topic", ""))
-                            for q in extra
-                            if str(q.get("chapter", "")) == chapter and q.get("topic")
-                        }
-                    ),
+                    "id": subject_id,
+                    "name": slug_to_title(subject_id),
+                    "count": len(extra),
+                    "chapters": chapter_meta,
+                    "topicCounts": dict(topics.most_common()),
                 }
             )
-        subjects_meta.append(
-            {
-                "id": subject_id,
-                "name": slug_to_title(subject_id),
-                "count": len(extra),
-                "chapters": chapter_meta,
-                "topicCounts": dict(topics.most_common()),
-            }
-        )
-        seen_extra.add(subject_id)
-        print(f"  preserved extra dataset: {extra_path.relative_to(ROOT)} ({len(extra)} questions)")
+            seen_extra.add(subject_id)
+            print(f"  preserved extra dataset: {extra_path.relative_to(ROOT)} ({len(extra)} questions)")
 
     all_questions = questions + extra_items
     meta = {

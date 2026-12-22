@@ -1,40 +1,139 @@
-import fs from "node:fs";
+﻿import fs from "node:fs";
 import path from "node:path";
+import type { DatasetMeta, Question } from "@/lib/types";
+// meta.json is small (~60 KB) and committed, so it can be bundled directly.
+// The 24 MB question banks stay out of the bundle and are served as static
+// assets from /pyq-data/*.json (see scripts/prepare-build-data.mjs) — that
+// keeps the serverless/Worker bundle small on every host.
+import metaJson from "../data/meta.json";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 
-export function isSubjectId(value: string): value is "physics" | "chemistry" | "mathematics" {
-  return ["physics", "chemistry", "mathematics"].includes(value);
+export const SUPPORTED_SUBJECT_IDS = [
+  "physics", "chemistry", "mathematics", "science", "biology", "social-science", "english", "hindi", "sanskrit", "information-technology"
+] as const;
+export type SupportedSubjectId = typeof SUPPORTED_SUBJECT_IDS[number];
+
+export function isSubjectId(value: string): value is SupportedSubjectId {
+  return (SUPPORTED_SUBJECT_IDS as readonly string[]).includes(value);
 }
 
-let metaCache: any = null;
-
-export function getDatasetMeta(): any {
-  if (metaCache) return metaCache;
-  const raw = fs.readFileSync(path.join(DATA_DIR, "meta.json"), "utf8");
-  metaCache = JSON.parse(raw);
-  return metaCache;
+export function getDatasetMeta(): DatasetMeta {
+  return metaJson as unknown as DatasetMeta;
 }
 
-const questionCache = new Map<string, any[]>();
+const questionCache = new Map<string, Question[]>();
 
-export function getQuestions(subject: string): any[] {
-  const cached = questionCache.get(subject);
-  if (cached) return cached;
+async function loadFromDisk(subject: string): Promise<Question[]> {
   const raw = fs.readFileSync(path.join(DATA_DIR, `${subject}.json`), "utf8");
-  const questions = JSON.parse(raw);
-  questionCache.set(subject, questions);
+  return JSON.parse(raw) as Question[];
+}
+
+async function loadFromAssets(subject: string, baseUrl?: string): Promise<Question[]> {
+  const origin = baseUrl || "http://localhost:3000";
+  const response = await fetch(new URL(`/pyq-data/${subject}.json`, origin));
+  if (!response.ok) {
+    throw new Error(`Failed to load ${subject} dataset (${response.status})`);
+  }
+  return response.json() as Promise<Question[]>;
+}
+
+function normalizeText(value: string): string {
+  return String(value || "")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .toLowerCase();
+}
+
+function fingerprint(q: Question): string {
+  const opts = (q.options || []).map((o) => normalizeText(o.content)).join("|");
+  return `${normalizeText(q.question)}__${opts}__${(q.correct || []).join(",").toUpperCase()}`;
+}
+
+function mergeUnique(base: Question[], extra: Question[]): Question[] {
+  const seen = new Set<string>();
+  const out: Question[] = [];
+  for (const q of [...base, ...extra]) {
+    if (!q || !q.question) continue;
+    const id = String(q.id || "").trim();
+    const key = id ? `id:${id}` : `fp:${fingerprint(q)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(q);
+  }
+  return out;
+}
+
+async function loadAddonFiles(subject: string, baseUrl?: string): Promise<Question[]> {
+  const names = [`${subject}.addon.json`, `${subject}.neet-addon.json`];
+  const out: Question[] = [];
+  for (const name of names) {
+    // disk
+    try {
+      const raw = fs.readFileSync(path.join(DATA_DIR, name), "utf8");
+      const parsed = JSON.parse(raw) as Question[];
+      if (Array.isArray(parsed)) out.push(...parsed);
+      continue;
+    } catch {
+      // fall through to assets
+    }
+    try {
+      const origin = baseUrl || "http://localhost:3000";
+      const response = await fetch(new URL(`/pyq-data/${name}`, origin));
+      if (response.ok) {
+        const parsed = (await response.json()) as Question[];
+        if (Array.isArray(parsed)) out.push(...parsed);
+      }
+    } catch {
+      // no addon
+    }
+  }
+  return out;
+}
+
+/**
+ * Loads a question bank.
+ *
+ * Local Node (dev / `next start`): read from `data/` on disk.
+ * Vercel / Cloudflare Workers: the filesystem is unavailable at request time,
+ * so fall back to the statically served copy in `public/pyq-data/`.
+ * Parsed banks are cached in module memory per instance/isolate.
+ */
+export async function getQuestions(subject: string, baseUrl?: string): Promise<Question[]> {
+  const key = subject.toLowerCase();
+  const cached = questionCache.get(key);
+  if (cached) return cached;
+
+  let questions: Question[] = [];
+  try {
+    questions = await loadFromDisk(key);
+  } catch {
+    try {
+      questions = await loadFromAssets(key, baseUrl);
+    } catch {
+      // No dataset file for this subject yet (e.g. foundation class 9/10) — return empty safely.
+      questions = [];
+    }
+  }
+
+  const addons = await loadAddonFiles(key, baseUrl);
+  if (addons.length > 0) {
+    questions = mergeUnique(Array.isArray(questions) ? questions : [], addons);
+  }
+
+  questionCache.set(key, questions);
   return questions;
 }
 
-export function searchableText(question: any): string {
+export function searchableText(question: Question): string {
   return [
     question.question,
     question.explanation,
     question.topic,
     question.chapter,
     question.paperTitle,
-    question.options.map((o: any) => o.content).join(" "),
+    question.options.map((o) => o.content).join(" "),
   ]
     .join(" ")
     .replace(/<[^>]*>/g, " ")

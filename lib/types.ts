@@ -1,4 +1,4 @@
-export type SubjectId = "physics" | "chemistry" | "mathematics";
+export type SubjectId = "physics" | "chemistry" | "mathematics" | "science" | "biology" | "social-science" | "english" | "hindi" | "sanskrit" | "information-technology";
 
 export interface QuestionOption {
   id: string;
@@ -8,7 +8,7 @@ export interface QuestionOption {
 export interface Question {
   id: string;
   exam: string;
-  subject: SubjectId;
+  subject: SubjectId | string;
   chapter: string;
   chapterGroup: string;
   topic: string;
@@ -22,6 +22,13 @@ export interface Question {
   explanation: string;
   hasImages: boolean;
   isBonus: boolean;
+  // Optional foundation/board metadata (backward-compatible)
+  classLevel?: 9 | 10 | 11 | 12;
+  board?: 'CBSE' | 'Bihar' | 'NCERT' | 'Olympiad' | 'NTSE' | string;
+  chapterId?: string;
+  source?: string;
+  solution?: string;
+  tags?: string[];
 }
 
 export interface ChapterMeta {
@@ -51,13 +58,16 @@ export interface DatasetMeta {
 }
 
 export interface QuestionFilters {
-  subject: SubjectId;
+  subject: SubjectId | string;
   chapter?: string;
   topic?: string;
   year?: number;
   difficulty?: string;
   type?: string;
   search?: string;
+  classLevel?: 9 | 10 | 11 | 12;
+  board?: string;
+  chapterId?: string;
 }
 
 export interface QuestionsResponse {
@@ -65,6 +75,7 @@ export interface QuestionsResponse {
   total: number;
   page: number;
   limit: number;
+  pageSize?: number;
   hasMore: boolean;
-  applied: QuestionFilters & { page: number; limit: number };
+  applied: QuestionFilters & { page: number; limit: number; pageSize?: number };
 }
