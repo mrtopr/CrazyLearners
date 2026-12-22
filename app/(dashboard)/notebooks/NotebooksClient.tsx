@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -74,7 +74,7 @@ export function NotebooksClient() {
             <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>Mistake review</h2>
             <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Practice questions to build your mistake history. Your wrong answers will help guide what to revise next.</p>
             <div className="mt-5 flex items-center justify-center gap-3">
-              <Link href="/practice" className="btn btn-primary">Start practice</Link>
+              <Link href="/pyqs" className="btn btn-primary">Start practice</Link>
               <Link href="/pyqs" className="btn btn-secondary">Open PYQs</Link>
             </div>
           </div>

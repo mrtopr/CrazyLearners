@@ -249,27 +249,28 @@ export default function OnboardingClient() {
 
   return (
     <div
-      className="min-h-dvh flex flex-col"
-      style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}
+      className="min-h-dvh flex flex-col app-bg"
+      style={{ color: 'var(--text-1)' }}
     >
       <header className="border-b" style={{ borderColor: 'var(--border-1)' }}>
-        <div className="mx-auto w-full max-w-5xl h-16 px-4 sm:px-6 flex items-center justify-between gap-4">
-          <Link href="/" className="inline-flex items-center" aria-label="CrazyLearners home">
-            <Logo size="sm" subtitle="" />
+        <div className="mx-auto w-full max-w-5xl h-16 px-4 sm:px-6 flex items-center justify-between gap-3">
+          <Link href="/" className="inline-flex items-center min-w-0" aria-label="CrazyLearners home">
+            <Logo size="sm" subtitle="" hideTextOnSmall />
           </Link>
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {user ? (
-              <button type="button" onClick={handleSignOut} className="btn btn-ghost text-xs">
+              <button type="button" onClick={handleSignOut} className="btn btn-ghost text-xs px-2.5 sm:px-3" style={{ whiteSpace: 'nowrap' }}>
                 <LogOut className="w-3.5 h-3.5" />
                 Sign out
               </button>
             ) : (
               <>
-                <Link href="/login?next=%2Fonboarding" className="btn btn-secondary text-xs">
+                <Link href="/login?next=%2Fonboarding" className="btn btn-secondary text-xs px-3 py-1.5" style={{ whiteSpace: 'nowrap' }}>
                   Sign in
                 </Link>
-                <Link href="/dashboard" className="btn btn-ghost text-xs">
-                  Skip for now
+                <Link href="/dashboard" className="btn btn-ghost text-xs px-2.5 py-1.5" style={{ whiteSpace: 'nowrap' }}>
+                  <span className="hidden sm:inline">Skip for now</span>
+                  <span className="sm:hidden">Skip</span>
                 </Link>
               </>
             )}

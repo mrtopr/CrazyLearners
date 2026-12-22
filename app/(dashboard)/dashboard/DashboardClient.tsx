@@ -18,6 +18,7 @@ import {
   BookMarked,
   ChevronDown,
   ChevronUp,
+  ChevronRight,
   Layers,
   GraduationCap,
 } from 'lucide-react';
@@ -118,10 +119,103 @@ export default function DashboardClient() {
     </div>
   );
 
+  const targetPct = tasks.length ? Math.round((doneTasks / tasks.length) * 100) : 0;
+  const heroName = !authProfile && !user && profile.name === 'Student' ? 'there' : displayName;
+
   return (
-    <div className="page-container py-8 md:py-10 space-y-7">
-      {/* Desk Header + Inline Stream/Class Controls */}
-      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+    <div className="page-container pt-5 pb-8 md:py-10 space-y-5 md:space-y-7">
+      {/* Mobile hero */}
+      <div className="md:hidden space-y-1">
+        <p className="text-sm font-medium" style={{ color: 'var(--text-3)' }}>
+          Hello, {heroName}!
+        </p>
+        <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight" style={{ color: 'var(--text-1)' }}>
+          What would you like to study today?
+        </h1>
+        <p className="text-[11px] pt-1" style={{ color: 'var(--text-3)' }}>
+          {todayLabel} · {profile.stream} · Class {profile.classGrade} · Target {profile.targetYear}
+        </p>
+      </div>
+
+      {/* Mobile pastel stat cards */}
+      <div className="md:hidden grid grid-cols-2 gap-3">
+        <Link
+          href="/planner"
+          className="rounded-[22px] p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
+          style={{
+            backgroundColor: 'var(--pastel-blue)',
+            border: '1px solid color-mix(in srgb, var(--pastel-blue-ink) 12%, transparent)',
+          }}
+        >
+          <span
+            className="w-9 h-9 rounded-xl flex items-center justify-center"
+            style={{
+              backgroundColor: 'color-mix(in srgb, var(--pastel-blue-ink) 16%, transparent)',
+              color: 'var(--pastel-blue-ink)',
+            }}
+          >
+            <CheckCircle2 className="w-[18px] h-[18px]" />
+          </span>
+          <div>
+            <p className="font-mono-tabular text-2xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+              {doneTasks}
+              <span className="text-sm font-semibold" style={{ color: 'var(--text-3)' }}>/{tasks.length}</span>
+            </p>
+            <p className="text-[11px] font-semibold mt-1.5" style={{ color: 'var(--text-2)' }}>
+              Targets done
+            </p>
+          </div>
+          <div
+            className="h-1.5 rounded-full overflow-hidden"
+            style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-blue-ink) 16%, transparent)' }}
+          >
+            <div
+              className="h-full rounded-full transition-all"
+              style={{ width: `${targetPct}%`, backgroundColor: 'var(--pastel-blue-ink)' }}
+            />
+          </div>
+        </Link>
+
+        <Link
+          href="/planner"
+          className="rounded-[22px] p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
+          style={{
+            backgroundColor: 'var(--pastel-orange)',
+            border: '1px solid color-mix(in srgb, var(--pastel-orange-ink) 12%, transparent)',
+          }}
+        >
+          <span
+            className="w-9 h-9 rounded-xl flex items-center justify-center"
+            style={{
+              backgroundColor: 'color-mix(in srgb, var(--pastel-orange-ink) 16%, transparent)',
+              color: 'var(--pastel-orange-ink)',
+            }}
+          >
+            <CalendarCheck className="w-[18px] h-[18px]" />
+          </span>
+          <div>
+            <p className="font-mono-tabular text-2xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+              {syllabusPct}
+              <span className="text-sm font-semibold" style={{ color: 'var(--text-3)' }}>%</span>
+            </p>
+            <p className="text-[11px] font-semibold mt-1.5" style={{ color: 'var(--text-2)' }}>
+              Syllabus covered
+            </p>
+          </div>
+          <div
+            className="h-1.5 rounded-full overflow-hidden"
+            style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-orange-ink) 16%, transparent)' }}
+          >
+            <div
+              className="h-full rounded-full transition-all"
+              style={{ width: `${syllabusPct}%`, backgroundColor: 'var(--pastel-orange-ink)' }}
+            />
+          </div>
+        </Link>
+      </div>
+
+      {/* Desk Header + Inline Stream/Class Controls (desktop) */}
+      <div className="hidden md:flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-1.5">
           <h1 className="font-display text-3xl sm:text-4xl tracking-tight" style={{ color: 'var(--text-1)' }}>
             Welcome back, <span style={{ color: 'var(--brand)' }}>{displayName}</span>
@@ -163,8 +257,8 @@ export default function DashboardClient() {
         </div>
       </div>
 
-      {/* Slim progress strip */}
-      <div className="surface-card px-2 py-4 grid grid-cols-2 lg:grid-cols-4">
+      {/* Slim progress strip (desktop) */}
+      <div className="hidden md:grid surface-card px-2 py-4 grid-cols-2 lg:grid-cols-4">
         <div className="px-4 py-1">
           <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
             {doneTasks}<span style={{ color: 'var(--text-4)' }}> / {tasks.length}</span>
@@ -197,8 +291,68 @@ export default function DashboardClient() {
         </div>
       </div>
 
-      {/* Quick access tiles */}
-      <div className="grid grid-cols-4 lg:grid-cols-8 gap-3">
+      {/* Mobile quick access — pastel icon cards + list */}
+      <div className="md:hidden space-y-3">
+        <p className="text-[11px] font-bold uppercase tracking-wider px-1" style={{ color: 'var(--text-3)' }}>
+          Study
+        </p>
+        <div className="grid grid-cols-2 gap-3">
+          {[
+            { href: '/pyqs', label: 'PYQ Practice', sub: 'Previous year questions', icon: FileText, bg: 'var(--pastel-blue)', ink: 'var(--pastel-blue-ink)' },
+            { href: '/cbt', label: 'CBT Mock', sub: 'Full-length tests', icon: MonitorCheck, bg: 'var(--pastel-orange)', ink: 'var(--pastel-orange-ink)' },
+            { href: '/flashcards', label: 'Flashcards', sub: 'Spaced repetition', icon: Layers, bg: 'var(--pastel-violet)', ink: 'var(--pastel-violet-ink)' },
+            { href: '/notes', label: 'Notes', sub: 'Chapter summaries', icon: BookOpenCheck, bg: 'var(--pastel-green)', ink: 'var(--pastel-green-ink)' },
+          ].map(({ href, label, sub, icon: Icon, bg, ink }) => (
+            <Link
+              key={href}
+              href={href}
+              className="surface-card p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
+            >
+              <span
+                className="w-10 h-10 rounded-xl flex items-center justify-center"
+                style={{ backgroundColor: bg, color: ink }}
+              >
+                <Icon className="w-5 h-5" />
+              </span>
+              <span>
+                <span className="block text-sm font-bold" style={{ color: 'var(--text-1)' }}>{label}</span>
+                <span className="block text-[11px] mt-0.5" style={{ color: 'var(--text-3)' }}>{sub}</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+
+        <div className="surface-card p-1.5">
+          {[
+            { href: '/ncert', label: 'NCERT Textbooks', sub: 'Official volumes & chapters', icon: BookOpen, bg: 'var(--pastel-green)', ink: 'var(--pastel-green-ink)' },
+            { href: '/planner', label: 'Study Planner', sub: 'Daily targets & syllabus ticks', icon: CalendarCheck, bg: 'var(--pastel-blue)', ink: 'var(--pastel-blue-ink)' },
+            { href: '/exams', label: 'Exam Corners', sub: 'Dates, patterns & weightage', icon: GraduationCap, bg: 'var(--pastel-pink)', ink: 'var(--pastel-pink-ink)' },
+            { href: '/blog', label: 'Study Guides', sub: 'Strategy & revision notes', icon: BookMarked, bg: 'var(--pastel-orange)', ink: 'var(--pastel-orange-ink)' },
+          ].map(({ href, label, sub, icon: Icon, bg, ink }, idx) => (
+            <Link
+              key={href}
+              href={href}
+              className="flex items-center gap-3 px-2.5 py-2.5 rounded-2xl transition-colors hover:bg-[var(--surface-hover)]"
+              style={idx > 0 ? { borderTop: '1px solid var(--border-1)' } : undefined}
+            >
+              <span
+                className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0"
+                style={{ backgroundColor: bg, color: ink }}
+              >
+                <Icon className="w-[18px] h-[18px]" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-semibold truncate" style={{ color: 'var(--text-1)' }}>{label}</span>
+                <span className="block text-[11px] truncate" style={{ color: 'var(--text-3)' }}>{sub}</span>
+              </span>
+              <ChevronRight className="w-4 h-4 shrink-0" style={{ color: 'var(--text-4)' }} />
+            </Link>
+          ))}
+        </div>
+      </div>
+
+      {/* Quick access tiles (desktop) */}
+      <div className="hidden md:grid grid-cols-4 lg:grid-cols-8 gap-3">
         {[
           { href: '/notes', label: 'Notes', icon: BookOpenCheck },
           { href: '/ncert', label: 'NCERT', icon: BookOpen },

@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import Link from 'next/link';
 import { BarChart3, Target, Clock, AlertTriangle, TrendingUp } from 'lucide-react';
@@ -31,7 +31,7 @@ export function AnalysisClient() {
           <BarChart3 className="w-8 h-8 mx-auto mb-3" style={{ color: 'var(--text-4)' }} />
           <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>No analysis yet</h2>
           <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Take a test or start practicing and your progress will show up here.</p>
-          <Link href="/practice" className="btn btn-primary mt-5 inline-flex">Start practice</Link>
+          <Link href="/pyqs" className="btn btn-primary mt-5 inline-flex">Start practice</Link>
         </div>
       ) : (
         <>

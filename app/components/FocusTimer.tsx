@@ -171,7 +171,7 @@ export function FocusTimer() {
                 key={p.label}
                 type="button"
                 onClick={() => selectPreset(i)}
-                className="px-3 py-1.5 rounded-lg text-xs font-semibold border transition-colors cursor-pointer font-mono-tabular"
+                className="px-3 py-1.5 rounded-full sm:rounded-lg text-xs font-semibold border transition-colors cursor-pointer font-mono-tabular"
                 style={{
                   backgroundColor: presetIdx === i && phase === 'focus' ? 'var(--brand)' : 'var(--surface-inset)',
                   borderColor: presetIdx === i && phase === 'focus' ? 'var(--brand)' : 'var(--border-1)',

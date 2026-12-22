@@ -237,8 +237,8 @@ export default function LoginClient() {
 
   return (
     <div
-      className="min-h-dvh flex flex-col"
-      style={{ backgroundColor: 'var(--surface-bg)', color: 'var(--text-1)' }}
+      className="min-h-dvh flex flex-col app-bg"
+      style={{ color: 'var(--text-1)' }}
     >
       <header className="border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="mx-auto w-full max-w-5xl h-16 px-4 sm:px-6 flex items-center justify-between gap-4">
