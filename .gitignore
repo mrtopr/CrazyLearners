@@ -121,3 +121,4 @@ scripts/extract-pdf-questions.py
 scripts/prepare-build-data.mjs
 tests/
 # Ignored from GitHub (kept locally only)\nREADME.old.md\nAUDIT_REPORT.md\nIMPLEMENTATION.md\nPLAN.md\nPROGRESS.md\n
+# Local documentation only - not on GitHub\n/docs/\n
