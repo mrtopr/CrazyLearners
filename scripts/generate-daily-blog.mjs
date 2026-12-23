@@ -39,6 +39,11 @@ function loadLocalEnv() {
 
 loadLocalEnv();
 
+// Long-form generation (6000 tokens) routinely takes over a minute on free
+// NIM/OpenRouter/Groq tiers, so chat calls get a generous timeout. The
+// GitHub Actions job timeout (20m) still bounds the worst case.
+const CHAT_TIMEOUT_MS = 240000;
+
 const NVIDIA_API_KEY = process.env.NVIDIA_API_KEY?.trim();
 const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY?.trim();
 const GROQ_API_KEY = process.env.GROQ_API_KEY?.trim();
@@ -196,7 +201,7 @@ async function callNvidiaNIM(prompt) {
     for (let attempt = 1; attempt <= 2; attempt++) {
       try {
         const controller = new AbortController();
-        const timer = setTimeout(() => controller.abort(), 60000);
+        const timer = setTimeout(() => controller.abort(), CHAT_TIMEOUT_MS);
 
         console.log(`Trying NVIDIA NIM model: ${model} (attempt ${attempt})`);
         const res = await fetch('https://integrate.api.nvidia.com/v1/chat/completions', {
@@ -289,7 +294,7 @@ async function callOpenRouter(prompt) {
   for (const model of models) {
     try {
       const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 60000);
+      const timer = setTimeout(() => controller.abort(), CHAT_TIMEOUT_MS);
       console.log(`Trying OpenRouter fallback model: ${model}`);
       const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
         method: 'POST',
@@ -326,7 +331,7 @@ async function callOpenRouter(prompt) {
 
 async function callGroq(prompt) {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 60000);
+  const timer = setTimeout(() => controller.abort(), CHAT_TIMEOUT_MS);
   try {
     console.log('Trying Groq fallback (llama-3.3-70b-versatile)...');
     const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
