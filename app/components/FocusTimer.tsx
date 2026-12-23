@@ -11,6 +11,7 @@ import {
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Pause, Play, RotateCcw, Coffee, Brain, Maximize2 } from 'lucide-react';
+import { FOCUS_TASKS_EVENT, loadLocalTasks } from '@/lib/focus-tasks';
 
 export type FocusPhase = 'focus' | 'break';
 
@@ -53,8 +54,26 @@ function loadSessions(): number {
 function saveSessions(count: number) {
   try {
     window.localStorage.setItem(SESSION_KEY, JSON.stringify({ date: todayKey(), count }));
+    const histRaw = window.localStorage.getItem(HISTORY_KEY);
+    const hist = histRaw ? (JSON.parse(histRaw) as Record<string, number>) : {};
+    hist[todayKey()] = count;
+    window.localStorage.setItem(HISTORY_KEY, JSON.stringify(hist));
   } catch {
     // storage unavailable — session count simply stays in memory
+  }
+}
+
+const HISTORY_KEY = 'cl-focus-history-v1';
+
+/** Per-day completed focus sessions: { 'yyyy-mm-dd': count }. */
+export function loadFocusHistory(): Record<string, number> {
+  try {
+    const raw = window.localStorage.getItem(HISTORY_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    return parsed && typeof parsed === 'object' ? (parsed as Record<string, number>) : {};
+  } catch {
+    return {};
   }
 }
 
@@ -77,6 +96,8 @@ interface FocusTimerContextValue {
   progress: number;
   sessions: number;
   justFinished: boolean;
+  /** Set on every phase completion so task panels can count pomodoros. */
+  lastCompletion: { kind: 'natural' | 'skip'; phase: FocusPhase; at: number } | null;
   selectPreset: (idx: number) => void;
   toggleRun: () => void;
   resetTimer: () => void;
@@ -104,6 +125,7 @@ export function FocusTimerProvider({ children }: { children: React.ReactNode }) 
   const [remainingSec, setRemainingSec] = useState(FOCUS_PRESETS[0].focusMin * 60);
   const [sessions, setSessions] = useState(0);
   const [justFinished, setJustFinished] = useState(false);
+  const [lastCompletion, setLastCompletion] = useState<FocusTimerContextValue['lastCompletion']>(null);
   const [hydrated, setHydrated] = useState(false);
 
   const endAtRef = useRef<number | null>(null);
@@ -135,29 +157,36 @@ export function FocusTimerProvider({ children }: { children: React.ReactNode }) 
     [],
   );
 
-  const completePhase = useCallback(() => {
-    const cur = stateRef.current;
-    endAtRef.current = null;
-    setRunning(false);
-    if (cur.phase === 'focus') {
-      setSessions((prev) => {
-        const next = prev + 1;
-        saveSessions(next);
-        return next;
-      });
-      setPhase('break');
-      const left = phaseTotal('break', cur.presetIdx);
-      setRemainingSec(left);
-      persist({ phase: 'break', running: false, endAt: null, remainingSec: left });
-    } else {
-      setPhase('focus');
-      const left = phaseTotal('focus', cur.presetIdx);
-      setRemainingSec(left);
-      persist({ phase: 'focus', running: false, endAt: null, remainingSec: left, engaged: false });
-      setEngaged(false);
-    }
-    setJustFinished(true);
-  }, [persist]);
+  const completePhase = useCallback(
+    (source: 'natural' | 'skip' = 'natural') => {
+      const cur = stateRef.current;
+      endAtRef.current = null;
+      setRunning(false);
+      setLastCompletion({ kind: source, phase: cur.phase, at: Date.now() });
+      if (cur.phase === 'focus') {
+        // Only natural completions count as a finished pomodoro; every
+        // 4th one earns a long break.
+        let breakSec = phaseTotal('break', cur.presetIdx);
+        if (source === 'natural') {
+          const completedToday = loadSessions() + 1;
+          saveSessions(completedToday);
+          setSessions(completedToday);
+          if (completedToday % 4 === 0) breakSec = 15 * 60;
+        }
+        setPhase('break');
+        setRemainingSec(breakSec);
+        persist({ phase: 'break', running: false, endAt: null, remainingSec: breakSec });
+      } else {
+        setPhase('focus');
+        const left = phaseTotal('focus', cur.presetIdx);
+        setRemainingSec(left);
+        persist({ phase: 'focus', running: false, endAt: null, remainingSec: left, engaged: false });
+        setEngaged(false);
+      }
+      setJustFinished(true);
+    },
+    [persist],
+  );
 
   // Restore persisted timer once on mount (survives navigation + reload).
   useEffect(() => {
@@ -181,17 +210,33 @@ export function FocusTimerProvider({ children }: { children: React.ReactNode }) 
         } else if (saved.running && saved.endAt && saved.endAt <= Date.now()) {
           // Finished while away — settle exactly like a live completion.
           if (ph === 'focus') {
-            setSessions((prev) => {
-              const next = prev + 1;
-              saveSessions(next);
-              return next;
-            });
+            const completedToday = loadSessions() + 1;
+            saveSessions(completedToday);
+            setSessions(completedToday);
+            const breakSec = completedToday % 4 === 0 ? 15 * 60 : phaseTotal('break', idx);
             setPhase('break');
-            setRemainingSec(phaseTotal('break', idx));
+            setRemainingSec(breakSec);
             setJustFinished(true);
+            setLastCompletion({ kind: 'natural', phase: 'focus', at: Date.now() });
+            persist({
+              presetIdx: idx,
+              phase: 'break',
+              running: false,
+              endAt: null,
+              remainingSec: breakSec,
+              engaged: Boolean(saved.engaged),
+            });
           } else {
             setPhase('focus');
             setRemainingSec(phaseTotal('focus', idx));
+            persist({
+              presetIdx: idx,
+              phase: 'focus',
+              running: false,
+              endAt: null,
+              remainingSec: phaseTotal('focus', idx),
+              engaged: false,
+            });
             setEngaged(false);
           }
           setRunning(false);
@@ -212,7 +257,7 @@ export function FocusTimerProvider({ children }: { children: React.ReactNode }) 
       cancelled = true;
       window.clearTimeout(t);
     };
-  }, []);
+  }, [persist]);
 
   useEffect(() => {
     if (!running) return;
@@ -270,7 +315,7 @@ export function FocusTimerProvider({ children }: { children: React.ReactNode }) 
   }, [persist]);
 
   const skipPhase = useCallback(() => {
-    completePhase();
+    completePhase('skip');
   }, [completePhase]);
 
   const value: FocusTimerContextValue = {
@@ -283,6 +328,7 @@ export function FocusTimerProvider({ children }: { children: React.ReactNode }) 
     progress: totalSec === 0 ? 0 : 1 - remainingSec / totalSec,
     sessions,
     justFinished,
+    lastCompletion,
     selectPreset,
     toggleRun,
     resetTimer,
@@ -311,6 +357,32 @@ export function FocusTimer() {
   const progress = totalSec === 0 ? 0 : 1 - remainingSec / totalSec;
   const R = 34;
   const CIRC = 2 * Math.PI * R;
+
+  const [activeFocusTask, setActiveFocusTask] = useState<string | null>(null);
+
+  useEffect(() => {
+    const read = () => {
+      try {
+        const activeId = window.localStorage.getItem('cl-focus-active-task-v1');
+        const task = loadLocalTasks().find((t) => t.id === activeId && !t.isDone);
+        setActiveFocusTask(
+          task
+            ? `${task.title} · ${task.donePomodoros}/${task.estPomodoros}`
+            : null,
+        );
+      } catch {
+        setActiveFocusTask(null);
+      }
+    };
+    const t = window.setTimeout(read, 0);
+    window.addEventListener(FOCUS_TASKS_EVENT, read);
+    window.addEventListener('storage', read);
+    return () => {
+      window.clearTimeout(t);
+      window.removeEventListener(FOCUS_TASKS_EVENT, read);
+      window.removeEventListener('storage', read);
+    };
+  }, []);
 
   return (
     <section className="surface-card p-5 sm:p-6" aria-label="Focus timer">
@@ -359,6 +431,12 @@ export function FocusTimer() {
           {justFinished && (
             <p className="text-xs font-semibold" style={{ color: phase === 'break' ? 'var(--sage)' : 'var(--brand)' }}>
               {phase === 'break' ? 'Session complete — take your break.' : 'Break over — back to focus when ready.'}
+            </p>
+          )}
+
+          {activeFocusTask && (
+            <p className="truncate text-xs font-semibold" style={{ color: 'var(--brand)' }}>
+              Now: {activeFocusTask}
             </p>
           )}
 

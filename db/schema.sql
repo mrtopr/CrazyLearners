@@ -52,6 +52,20 @@ CREATE TABLE IF NOT EXISTS srs_progress (
 CREATE INDEX IF NOT EXISTS srs_progress_user_due_idx ON srs_progress (user_id, due_on);
 CREATE INDEX IF NOT EXISTS srs_progress_user_updated_idx ON srs_progress (user_id, updated_at);
 
+-- Focus Room to-do tasks (Pomodoro planner, synced when signed in)
+CREATE TABLE IF NOT EXISTS focus_tasks (
+  id UUID PRIMARY KEY,
+  user_id UUID NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+  title TEXT NOT NULL,
+  subject TEXT,
+  est_pomodoros INTEGER NOT NULL DEFAULT 1 CHECK (est_pomodoros BETWEEN 1 AND 24),
+  done_pomodoros INTEGER NOT NULL DEFAULT 0,
+  is_done BOOLEAN NOT NULL DEFAULT false,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS focus_tasks_user_idx ON focus_tasks (user_id, created_at);
+
 -- Premium founding-waitlist signups
 CREATE TABLE IF NOT EXISTS premium_waitlist (
   id BIGSERIAL PRIMARY KEY,

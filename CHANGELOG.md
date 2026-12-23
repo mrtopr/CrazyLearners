@@ -3,6 +3,17 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.2.0 — Pomodoro + task planner to-do app (23 Dec 2026)
+
+- **Focus Room becomes a full Pomodoro to-do app:** add tasks with estimated
+  pomodoros, tap a task to make it active, and every finished focus session
+  fills one tomato on that task (auto-completes at the estimate).
+- **Tasks sync across devices** when signed in (Neon); guests keep them
+  locally. Your active task also shows on the dashboard Focus Timer card.
+- **Proper Pomodoro cycles:** 4 focus dots track the cycle, every 4th
+  session earns a 15-minute long break; skipping a phase no longer counts
+  as a finished session.
+
 ## v1.1.0 — Versioned releases for every update (23 Dec 2026)
 
 - **Every update now ships as a versioned GitHub Release** (like v1.1.0,
