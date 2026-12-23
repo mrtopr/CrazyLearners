@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { CbtWindow } from "@/components/CbtWindow";
+import { PracticeWindow } from "@/components/PracticeWindow";
 import type {
   DatasetMeta,
   Question,
@@ -14,7 +14,6 @@ interface PyqClientProps {
 }
 
 type CbtScope = SubjectId | "all";
-type CbtTimer = "none" | "per-question" | "full-paper";
 
 function prettyLabel(slug: string): string {
   return slug
@@ -40,12 +39,10 @@ export default function PyqClient({ meta }: PyqClientProps) {
   const [type, setType] = useState("");
   const [count, setCount] = useState<number | "all">(90);
   const [shuffle, setShuffle] = useState(true);
-  const [timer, setTimer] = useState<CbtTimer>("per-question");
 
   const [paper, setPaper] = useState<Question[] | null>(null);
   const [session, setSession] = useState(0);
   const [title, setTitle] = useState("");
-  const [duration, setDuration] = useState<number | null>(null);
   const [matching, setMatching] = useState<number | null>(null);
   const [loadingPaper, setLoadingPaper] = useState(false);
   const [loadProgress, setLoadProgress] = useState("");
@@ -85,7 +82,6 @@ export default function PyqClient({ meta }: PyqClientProps) {
   useEffect(() => {
     if (paper) return;
     let cancelled = false;
-    setMatching(null);
     void (async () => {
       try {
         const totals = await Promise.all(
@@ -150,17 +146,10 @@ export default function PyqClient({ meta }: PyqClientProps) {
         : "";
       const scopeLabel =
         scope === "all"
-          ? "Full mock (Physics · Chemistry · Maths)"
-          : `${prettyLabel(scope)} PYQ mock`;
+          ? "Full practice (Physics · Chemistry · Maths)"
+          : `${prettyLabel(scope)} PYQ practice`;
       setTitle(
         `${scopeLabel}${chapterName ? ` — ${chapterName}` : ""} · ${built.length} questions`,
-      );
-      setDuration(
-        timer === "none"
-          ? null
-          : timer === "full-paper"
-            ? 180 * 60
-            : built.length * 60,
       );
       setSession((value) => value + 1);
       setPaper(built);
@@ -177,11 +166,10 @@ export default function PyqClient({ meta }: PyqClientProps) {
   if (paper) {
     return (
       <div className="page-container max-w-7xl py-4 md:py-6">
-        <CbtWindow
+        <PracticeWindow
           key={session}
           questions={paper}
           title={title}
-          durationSeconds={duration}
           onExit={() => setPaper(null)}
           onRetake={() => void startTest()}
         />
@@ -207,19 +195,19 @@ export default function PyqClient({ meta }: PyqClientProps) {
       <section className="surface-card p-4 sm:p-6">
         <div className="mb-1 flex flex-wrap items-center gap-2">
           <h2 className="font-display text-lg font-bold" style={{ color: 'var(--text-1)' }}>
-            Test setup
+            Practice setup
           </h2>
-          <span className="badge badge-terracotta">NTA-style window</span>
+          <span className="badge badge-terracotta">Practice mode</span>
         </div>
 
         <div className="mt-5">
           <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
-            Test / subject
+            Subject
           </p>
           <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
             {(
               [
-                ["all", "Full mock", "Split across 3 subjects"],
+                ["all", "All subjects", "Split across 3 subjects"],
                 ["physics", "Physics", `${subjectCount("physics")} questions`],
                 ["chemistry", "Chemistry", `${subjectCount("chemistry")} questions`],
                 ["mathematics", "Mathematics", `${subjectCount("mathematics")} questions`],
@@ -265,7 +253,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
             }}
           >
             <option value="">
-              {scope === "all" ? "All chapters (full mock)" : "All chapters"}
+              All chapters
             </option>
             {chapterOptions.map((item) => (
               <option key={item.id} value={item.id}>
@@ -311,7 +299,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
           </FilterSelect>
         </div>
 
-        <div className="mt-6 grid gap-5 lg:grid-cols-3">
+        <div className="mt-6 grid gap-5 sm:grid-cols-2">
           <div>
             <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
               Number of questions
@@ -336,20 +324,6 @@ export default function PyqClient({ meta }: PyqClientProps) {
                 );
               })}
             </div>
-          </div>
-          <div>
-            <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
-              Timer
-            </p>
-            <FilterSelect
-              label=""
-              value={timer}
-              onChange={(value) => setTimer(value as CbtTimer)}
-            >
-              <option value="none">Practice — no timer</option>
-              <option value="per-question">Timed — 1 minute per question</option>
-              <option value="full-paper">Full paper — 3 hours</option>
-            </FilterSelect>
           </div>
           <label className="flex items-start gap-3 self-end pb-1">
             <input
@@ -395,7 +369,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
             onClick={() => void startTest()}
             className="btn btn-primary w-full sm:w-auto sm:ml-auto px-6 py-3"
           >
-            {loadingPaper ? (loadProgress || "Loading…") : "Start practice test →"}
+            {loadingPaper ? (loadProgress || "Loading…") : "Start practice →"}
           </button>
         </div>
         {loadError && (
@@ -403,10 +377,10 @@ export default function PyqClient({ meta }: PyqClientProps) {
         )}
 
         <ul className="mt-5 grid gap-1.5 text-[11px] leading-5 sm:grid-cols-2" style={{ color: 'var(--text-3)' }}>
-          <li>• Palette: green = answered, red = visited, violet = marked for review.</li>
-          <li>• Marking: MCQ +4 / −1, numericals +4 / 0 (self-checked in review).</li>
-          <li>• Full mock splits the paper evenly across Physics, Chemistry and Maths.</li>
-          <li>• Solutions open only after submission — attempt first, then revise.</li>
+          <li>• Instant check: pick an answer and see right/wrong immediately.</li>
+          <li>• Solutions and explanations open right after you answer.</li>
+          <li>• No exam timer or negative-marking pressure — learn at your pace.</li>
+          <li>• Want a timed exam simulation? Use the Tests (CBT) tab.</li>
         </ul>
       </section>
     </div>

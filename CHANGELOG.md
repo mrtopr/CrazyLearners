@@ -3,6 +3,17 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.2.3 — Practice gets a real practice mode (23 Dec 2026)
+
+- **PYQ Practice is now a normal practice screen**, separate from Tests: pick an
+  answer and get instant right/wrong feedback with the solution right away, no
+  exam timer, no negative-marking pressure.
+- **Easy navigation:** numbered question chips show correct (green), wrong
+  (red), pending self-check (amber), and the current question; finish anytime
+  to see your score and accuracy, then review every explanation.
+- **Tests (CBT) stay the NTA-style exam window** — timed, with palette,
+  guidelines and final analysis — when you want a full mock simulation.
+
 ## v1.2.2 — Clean console on first load (23 Dec 2026)
 
 - **No more false "hydration mismatch" console errors** on load for users with
