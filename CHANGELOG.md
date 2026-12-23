@@ -3,8 +3,18 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
-## v1.1.0 — Focus Room, subject planner, broadcast bell (23 Dec 2026)
+## v1.1.0 — Versioned releases for every update (23 Dec 2026)
 
+- **Every update now ships as a versioned GitHub Release** (like v1.1.0,
+  v1.0.2, v1.0.1): features bump the minor version, fixes bump the patch.
+  Release notes always list what changed for students, in plain language.
+
+## v1.0.2 — Neon accounts + Focus Room (23 Dec 2026)
+
+- **Accounts & data now on Neon Postgres** (Supabase removed): email +
+  password sign-in with secure hashed passwords and database sessions;
+  profile sync and flashcard progress sync across devices. Guests still
+  need no account.
 - **Focus Room (`/focus`):** a full-screen, distraction-free Pomodoro space —
   animated aurora background, big timer ring, 25·5 / 50·10 / 90·15 presets,
   reset/skip, and today's session count.
@@ -29,21 +39,19 @@ they affect speed, reliability, or cost.
 - **New app icon:** the Android app now uses the same brain + bolt logo as
   the website.
 
-## Earlier — Neon database, faster loading (web)
+## v1.0.1 — Faster loading, hourglass splash (22 Dec 2026)
 
-- **Accounts & data now on Neon Postgres** (Supabase removed): email +
-  password sign-in with secure hashed passwords and database sessions;
-  profile sync and flashcard progress sync across devices. Guests still
-  need no account.
-- **Much faster first load:** the splash screen dismisses as soon as the app
-  is ready (no forced waiting), heavy chart code loads only when needed,
-  and pages show skeleton loaders instead of blank screens.
-- **Hourglass loader:** a friendly animated hourglass on first open.
+- **Hourglass splash loader:** a friendly animated hourglass on first open
+  that dismisses as soon as the app is ready — no more forced waiting.
+- **Much faster first load:** loading stalls fixed (question data no longer
+  blocked by the app's own server), heavy chart code loads only when
+  needed, and pages show skeleton loaders instead of blank screens.
 - **Layout fixes everywhere:** search icons no longer overlap text, pages
   fit phone screens correctly (no sideways scrolling), and note diagrams
   display properly.
 
-## Android app v1.0.1
+## v1.0.0 — First Android APK (22 Dec 2026)
 
-- First public APK release: installable Android app (Android 8.0+) that
-  opens the live CrazyLearners site with a friendly offline page.
+- **First public Android release:** installable Android app (Android 8.0+)
+  that opens the live CrazyLearners site full-screen, with a friendly
+  offline page when there is no internet connection.
