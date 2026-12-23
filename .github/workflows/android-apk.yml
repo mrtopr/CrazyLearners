@@ -58,18 +58,27 @@ jobs:
           path: CrazyLearners-android-debug.apk
           if-no-files-found: error
 
+      - name: Extract release notes from CHANGELOG
+        if: startsWith(github.ref, 'refs/tags/android-v') || inputs.version != ''
+        run: |
+          awk '/^## /{n++} n==1{print} n==2{exit}' CHANGELOG.md > release-notes.md
+          cat >> release-notes.md <<'EOF'
+
+          ---
+          **Android APK:** installable build for testing on a phone.
+          - Loads the live site at https://crazy-learners.vercel.app (internet connection required)
+          - Package: `in.crazylearners.app`
+          - Minimum Android: 8.0 (API 26)
+          - Debug-signed build for testing: allow "Install unknown apps" for the browser/file manager you download with, then open the APK to install.
+          EOF
+          cat release-notes.md
+
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/android-v') || inputs.version != ''
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ startsWith(github.ref, 'refs/tags/android-v') && github.ref_name || inputs.version }}
-          name: CrazyLearners Android ${{ startsWith(github.ref, 'refs/tags/android-v') && github.ref_name || inputs.version }}
+          name: CrazyLearners ${{ startsWith(github.ref, 'refs/tags/android-v') && github.ref_name || inputs.version }}
           prerelease: true
-          body: |
-            Installable Android APK for testing CrazyLearners on a phone.
-
-            - Loads the live site at https://crazy-learners.vercel.app (internet connection required)
-            - Package: `in.crazylearners.app`
-            - Minimum Android: 8.0 (API 26)
-            - Debug-signed build for testing: allow "Install unknown apps" for the browser/file manager you download with, then open the APK to install.
+          body_path: release-notes.md
           files: CrazyLearners-android-debug.apk

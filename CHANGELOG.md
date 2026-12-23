@@ -3,7 +3,7 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
-## Focus Room, subject planner, broadcast bell (v1.0.2)
+## v1.1.0 — Focus Room, subject planner, broadcast bell (23 Dec 2026)
 
 - **Focus Room (`/focus`):** a full-screen, distraction-free Pomodoro space —
   animated aurora background, big timer ring, 25·5 / 50·10 / 90·15 presets,
@@ -29,7 +29,7 @@ they affect speed, reliability, or cost.
 - **New app icon:** the Android app now uses the same brain + bolt logo as
   the website.
 
-## Neon database, faster loading (web)
+## Earlier — Neon database, faster loading (web)
 
 - **Accounts & data now on Neon Postgres** (Supabase removed): email +
   password sign-in with secure hashed passwords and database sessions;

@@ -12,3 +12,13 @@ clearer, new capability, fixed problem) in plain language. Technical detail
 (files, commits, verification) comes after, briefly. Also keep user-facing
 changes recorded in `CHANGELOG.md` under "For students" bullets.
 
+**Versioning & GitHub Releases (same owner instruction):** every shipped
+update gets a new version — features bump the minor (`1.1.0` → `1.2.0`),
+fixes bump the patch (`1.1.0` → `1.1.1`). Bump `version` in `package.json`
+and `versionCode`/`versionName` in `android/app/build.gradle`, add a
+`## vX.Y.Z — title (date)` section at the top of `CHANGELOG.md` with the
+user-valued changes, then push both tags `vX.Y.Z` and `android-vX.Y.Z`.
+The `android-v*` tag triggers the Android APK workflow, which publishes a
+GitHub Release whose notes are auto-extracted from the top CHANGELOG
+section. Never reuse a version number.
+
