@@ -41,18 +41,12 @@ export default function SettingsPage() {
         <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
           Workspace Settings
         </h1>
-        <p className="text-sm" style={{ color: 'var(--text-3)' }}>
-          Manage your study desk lighting, export a local backup, or reset stored progress.
-        </p>
       </div>
 
       {/* Theme Selector */}
       <section className="surface-card p-6 space-y-4">
         <div>
           <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Appearance &amp; Lighting</h2>
-          <p className="text-xs mt-1" style={{ color: 'var(--text-3)' }}>
-            Choose clean Crisp Slate for daylight reading or deep Midnight Cobalt for zero-glare night study.
-          </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -87,8 +81,8 @@ export default function SettingsPage() {
         <div className="flex items-start justify-between gap-4">
           <div>
             <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Local Study Data &amp; Backup</h2>
-            <p className="text-xs mt-1 leading-relaxed" style={{ color: 'var(--text-3)' }}>
-              Your bookmarks, daily targets, syllabus checkboxes, and CBT scores are stored locally in your browser without requiring login.
+            <p className="text-xs mt-1" style={{ color: 'var(--text-3)' }}>
+              Stored locally in your browser.
             </p>
           </div>
           <ShieldCheck className="w-5 h-5 shrink-0" style={{ color: 'var(--sage)' }} />

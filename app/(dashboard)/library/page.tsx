@@ -63,9 +63,6 @@ export default function LibraryPage() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Books &amp; Smart Notes Library
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Curated textbooks (HC Verma, Cengage, Irodov, MTG) paired with CrazyLearners 1-page formula sheets and trust verification metadata.
-          </p>
         </div>
 
         <div className="surface-inset px-4 py-2.5 flex items-center gap-2 text-xs shrink-0">
@@ -86,9 +83,6 @@ export default function LibraryPage() {
           <h2 className="font-display text-2xl sm:text-3xl tracking-tight" style={{ color: 'var(--text-1)' }}>
             High-Yield Physics &amp; NCERT Biology Revision Compendium
           </h2>
-          <p className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
-            Combine chapter-wise weightage breakdowns with official NCERT PDFs and timed CBT drills—verified and attributed by Sachin Kumar.
-          </p>
         </div>
         <div className="flex flex-wrap gap-3 shrink-0">
           <Link href="/blog/jee-main-chapter-wise-weightage-physics-2025" className="btn btn-primary text-xs px-5 py-2.5">
@@ -246,9 +240,6 @@ export default function LibraryPage() {
             <h2 className="font-display text-2xl sm:text-3xl tracking-tight" style={{ color: 'var(--text-1)' }}>
               Formula &amp; Concept Trap Cheat Sheets
             </h2>
-            <p className="text-sm mt-1" style={{ color: 'var(--text-3)' }}>
-              Distilled equations, NCERT numerical constants, and classic NTA exam traps across Physics, Chemistry, Maths &amp; Biology.
-            </p>
           </div>
 
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter formula sheets by subject">
@@ -316,9 +307,6 @@ export default function LibraryPage() {
             <h2 className="font-display text-2xl sm:text-3xl tracking-tight" style={{ color: 'var(--text-1)' }}>
               Open-Access Full Textbooks (NIOS &amp; OpenStax CC-BY)
             </h2>
-            <p className="text-sm mt-1" style={{ color: 'var(--text-3)' }}>
-              100% free, legally open-licensed Physics, Chemistry, Maths, and Biology textbooks for deep self-study.
-            </p>
           </div>
           <span className="badge badge-sage shrink-0">Direct PDF &amp; Open Licences</span>
         </div>

@@ -170,9 +170,6 @@ export default function ChapterReaderClient({
               </li>
             ))}
           </ol>
-          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-            Formula cutouts below are printable — tap <strong>Print handout</strong> in the formula sheet to stick them on your wall.
-          </p>
         </div>
       </div>
 
@@ -465,9 +462,6 @@ export default function ChapterReaderClient({
               <Zap className="w-5 h-5" style={{ color: 'var(--sage)' }} />
               5-Minute Rapid Revision Notes
             </h2>
-            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-              Quick active-recall checklist before school tests, boards, or JEE/NEET mock sessions.
-            </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -528,9 +522,6 @@ export default function ChapterReaderClient({
               <Layers className="w-5 h-5" style={{ color: 'var(--accent)' }} />
               Active-Recall Flashcards
             </h2>
-            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-              Built from this chapter&apos;s formulas, rapid-revision points and NCERT traps. Think of the answer, flip the card, and mark yourself honestly.
-            </p>
           </div>
           <FlashcardDeck cards={flashCards} />
         </section>
@@ -566,9 +557,6 @@ export default function ChapterReaderClient({
                 <FileText className="w-4 h-4" style={{ color: 'var(--text-3)' }} />
                 Additional Official PDF References (Optional)
               </h2>
-              <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-                Need the original government textbook layout alongside these readable web notes? Open the optional PDF viewer below.
-              </p>
             </div>
           </div>
           <div className="flex flex-wrap gap-2.5">

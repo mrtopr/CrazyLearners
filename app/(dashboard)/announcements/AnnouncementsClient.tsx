@@ -176,9 +176,6 @@ export default function AnnouncementsClient() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Official NTA &amp; Exam Notices
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Direct exam circulars, registration bulletins, and official portals sourced from NTA, CBSE, and IIT websites.
-          </p>
         </div>
 
         <div className="flex items-center gap-3">

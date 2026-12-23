@@ -1,16 +1,39 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
-import { Pause, Play, RotateCcw, Coffee, Brain } from 'lucide-react';
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useRef,
+  useState,
+} from 'react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { Pause, Play, RotateCcw, Coffee, Brain, Maximize2 } from 'lucide-react';
 
-type Preset = { label: string; focusMin: number; breakMin: number };
-const PRESETS: Preset[] = [
+export type FocusPhase = 'focus' | 'break';
+
+export interface FocusPreset {
+  label: string;
+  focusMin: number;
+  breakMin: number;
+}
+
+export const FOCUS_PRESETS: FocusPreset[] = [
   { label: '25 · 5', focusMin: 25, breakMin: 5 },
   { label: '50 · 10', focusMin: 50, breakMin: 10 },
   { label: '90 · 15', focusMin: 90, breakMin: 15 },
 ];
 
 const SESSION_KEY = 'cl-focus-sessions-v1';
+const TIMER_KEY = 'cl-focus-timer-v1';
+
+export function formatFocusTime(totalSec: number) {
+  const m = Math.floor(Math.max(0, totalSec) / 60);
+  const s = Math.max(0, totalSec) % 60;
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+}
 
 function todayKey() {
   return new Date().toISOString().slice(0, 10);
@@ -35,56 +58,161 @@ function saveSessions(count: number) {
   }
 }
 
-function formatTime(totalSec: number) {
-  const m = Math.floor(totalSec / 60);
-  const s = totalSec % 60;
-  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+interface PersistedTimer {
+  presetIdx: number;
+  phase: FocusPhase;
+  running: boolean;
+  engaged: boolean;
+  endAt: number | null;
+  remainingSec: number;
 }
 
-/**
- * Pomodoro-style focus timer for the Study Desk. Runs off a wall-clock
- * end timestamp (drift-free), cycles focus → break, and counts completed
- * focus sessions for today in localStorage.
- */
-export function FocusTimer() {
+interface FocusTimerContextValue {
+  presetIdx: number;
+  phase: FocusPhase;
+  running: boolean;
+  engaged: boolean;
+  remainingSec: number;
+  totalSec: number;
+  progress: number;
+  sessions: number;
+  justFinished: boolean;
+  selectPreset: (idx: number) => void;
+  toggleRun: () => void;
+  resetTimer: () => void;
+  skipPhase: () => void;
+}
+
+const FocusTimerContext = createContext<FocusTimerContextValue | null>(null);
+
+export function useFocusTimer(): FocusTimerContextValue {
+  const ctx = useContext(FocusTimerContext);
+  if (!ctx) throw new Error('useFocusTimer must be used inside <FocusTimerProvider>');
+  return ctx;
+}
+
+function phaseTotal(phase: FocusPhase, presetIdx: number) {
+  const preset = FOCUS_PRESETS[presetIdx] ?? FOCUS_PRESETS[0];
+  return (phase === 'focus' ? preset.focusMin : preset.breakMin) * 60;
+}
+
+export function FocusTimerProvider({ children }: { children: React.ReactNode }) {
   const [presetIdx, setPresetIdx] = useState(0);
-  const [phase, setPhase] = useState<'focus' | 'break'>('focus');
+  const [phase, setPhase] = useState<FocusPhase>('focus');
   const [running, setRunning] = useState(false);
-  const [remainingSec, setRemainingSec] = useState(PRESETS[0].focusMin * 60);
+  const [engaged, setEngaged] = useState(false);
+  const [remainingSec, setRemainingSec] = useState(FOCUS_PRESETS[0].focusMin * 60);
   const [sessions, setSessions] = useState(0);
   const [justFinished, setJustFinished] = useState(false);
+  const [hydrated, setHydrated] = useState(false);
 
   const endAtRef = useRef<number | null>(null);
-  const totalSec = (phase === 'focus' ? PRESETS[presetIdx].focusMin : PRESETS[presetIdx].breakMin) * 60;
+  const stateRef = useRef({ presetIdx, phase, remainingSec, engaged });
 
   useEffect(() => {
-    const t = window.setTimeout(() => setSessions(loadSessions()), 0);
-    return () => window.clearTimeout(t);
-  }, []);
+    stateRef.current = { presetIdx, phase, remainingSec, engaged };
+  }, [presetIdx, phase, remainingSec, engaged]);
 
-  const resetTimer = (nextPhase: 'focus' | 'break', nextPreset: number) => {
-    setRunning(false);
+  const totalSec = phaseTotal(phase, presetIdx);
+
+  const persist = useCallback(
+    (next: Partial<PersistedTimer>) => {
+      try {
+        const cur = stateRef.current;
+        const data: PersistedTimer = {
+          presetIdx: next.presetIdx ?? cur.presetIdx,
+          phase: next.phase ?? cur.phase,
+          running: next.running ?? false,
+          engaged: next.engaged ?? cur.engaged,
+          endAt: next.endAt ?? null,
+          remainingSec: next.remainingSec ?? cur.remainingSec,
+        };
+        window.localStorage.setItem(TIMER_KEY, JSON.stringify(data));
+      } catch {
+        // storage unavailable — timer still works in-memory
+      }
+    },
+    [],
+  );
+
+  const completePhase = useCallback(() => {
+    const cur = stateRef.current;
     endAtRef.current = null;
-    setPhase(nextPhase);
-    setRemainingSec((nextPhase === 'focus' ? PRESETS[nextPreset].focusMin : PRESETS[nextPreset].breakMin) * 60);
-    setJustFinished(false);
-  };
-
-  const selectPreset = (idx: number) => {
-    setPresetIdx(idx);
-    resetTimer('focus', idx);
-  };
-
-  const toggleRun = () => {
-    if (running) {
-      endAtRef.current = null;
-      setRunning(false);
-      return;
+    setRunning(false);
+    if (cur.phase === 'focus') {
+      setSessions((prev) => {
+        const next = prev + 1;
+        saveSessions(next);
+        return next;
+      });
+      setPhase('break');
+      const left = phaseTotal('break', cur.presetIdx);
+      setRemainingSec(left);
+      persist({ phase: 'break', running: false, endAt: null, remainingSec: left });
+    } else {
+      setPhase('focus');
+      const left = phaseTotal('focus', cur.presetIdx);
+      setRemainingSec(left);
+      persist({ phase: 'focus', running: false, endAt: null, remainingSec: left, engaged: false });
+      setEngaged(false);
     }
-    setJustFinished(false);
-    endAtRef.current = Date.now() + remainingSec * 1000;
-    setRunning(true);
-  };
+    setJustFinished(true);
+  }, [persist]);
+
+  // Restore persisted timer once on mount (survives navigation + reload).
+  useEffect(() => {
+    let cancelled = false;
+    const t = window.setTimeout(() => {
+      if (cancelled) return;
+      setSessions(loadSessions());
+    try {
+      const raw = window.localStorage.getItem(TIMER_KEY);
+      if (raw) {
+        const saved = JSON.parse(raw) as PersistedTimer;
+        const idx = FOCUS_PRESETS[saved.presetIdx] ? saved.presetIdx : 0;
+        const ph: FocusPhase = saved.phase === 'break' ? 'break' : 'focus';
+        setPresetIdx(idx);
+        setPhase(ph);
+        setEngaged(Boolean(saved.engaged));
+        if (saved.running && saved.endAt && saved.endAt > Date.now()) {
+          endAtRef.current = saved.endAt;
+          setRunning(true);
+          setRemainingSec(Math.max(0, Math.round((saved.endAt - Date.now()) / 1000)));
+        } else if (saved.running && saved.endAt && saved.endAt <= Date.now()) {
+          // Finished while away — settle exactly like a live completion.
+          if (ph === 'focus') {
+            setSessions((prev) => {
+              const next = prev + 1;
+              saveSessions(next);
+              return next;
+            });
+            setPhase('break');
+            setRemainingSec(phaseTotal('break', idx));
+            setJustFinished(true);
+          } else {
+            setPhase('focus');
+            setRemainingSec(phaseTotal('focus', idx));
+            setEngaged(false);
+          }
+          setRunning(false);
+        } else {
+          setRemainingSec(
+            typeof saved.remainingSec === 'number' && saved.remainingSec > 0
+              ? saved.remainingSec
+              : phaseTotal(ph, idx),
+          );
+        }
+      }
+    } catch {
+      // corrupted storage — start fresh
+    }
+      setHydrated(true);
+    }, 0);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(t);
+    };
+  }, []);
 
   useEffect(() => {
     if (!running) return;
@@ -93,28 +221,93 @@ export function FocusTimer() {
       const left = Math.round((endAtRef.current - Date.now()) / 1000);
       if (left <= 0) {
         window.clearInterval(timer);
-        setRunning(false);
-        endAtRef.current = null;
-        if (phase === 'focus') {
-          setSessions((prev) => {
-            const next = prev + 1;
-            saveSessions(next);
-            return next;
-          });
-          setPhase('break');
-          setRemainingSec(PRESETS[presetIdx].breakMin * 60);
-        } else {
-          setPhase('focus');
-          setRemainingSec(PRESETS[presetIdx].focusMin * 60);
-        }
-        setJustFinished(true);
+        completePhase();
       } else {
         setRemainingSec(left);
       }
     }, 250);
     return () => window.clearInterval(timer);
-  }, [running, phase, presetIdx]);
+  }, [running, completePhase]);
 
+  const selectPreset = useCallback(
+    (idx: number) => {
+      endAtRef.current = null;
+      setRunning(false);
+      setPresetIdx(idx);
+      setPhase('focus');
+      setEngaged(false);
+      const total = phaseTotal('focus', idx);
+      setRemainingSec(total);
+      setJustFinished(false);
+      persist({ presetIdx: idx, phase: 'focus', running: false, endAt: null, remainingSec: total, engaged: false });
+    },
+    [persist],
+  );
+
+  const toggleRun = useCallback(() => {
+    if (running) {
+      endAtRef.current = null;
+      setRunning(false);
+      persist({ running: false, endAt: null, remainingSec: stateRef.current.remainingSec });
+      return;
+    }
+    setJustFinished(false);
+    setEngaged(true);
+    const endAt = Date.now() + stateRef.current.remainingSec * 1000;
+    endAtRef.current = endAt;
+    setRunning(true);
+    persist({ running: true, endAt, engaged: true, remainingSec: stateRef.current.remainingSec });
+  }, [running, persist]);
+
+  const resetTimer = useCallback(() => {
+    endAtRef.current = null;
+    setRunning(false);
+    setEngaged(false);
+    const total = phaseTotal(stateRef.current.phase, stateRef.current.presetIdx);
+    setRemainingSec(total);
+    setJustFinished(false);
+    persist({ running: false, endAt: null, remainingSec: total, engaged: false });
+  }, [persist]);
+
+  const skipPhase = useCallback(() => {
+    completePhase();
+  }, [completePhase]);
+
+  const value: FocusTimerContextValue = {
+    presetIdx,
+    phase,
+    running,
+    engaged,
+    remainingSec,
+    totalSec,
+    progress: totalSec === 0 ? 0 : 1 - remainingSec / totalSec,
+    sessions,
+    justFinished,
+    selectPreset,
+    toggleRun,
+    resetTimer,
+    skipPhase,
+  };
+
+  void hydrated;
+  return <FocusTimerContext.Provider value={value}>{children}</FocusTimerContext.Provider>;
+}
+
+/** Dashboard card UI for the shared focus timer. */
+export function FocusTimer() {
+  const {
+    presetIdx,
+    phase,
+    running,
+    remainingSec,
+    sessions,
+    justFinished,
+    selectPreset,
+    toggleRun,
+    resetTimer,
+  } = useFocusTimer();
+
+  const totalSec = phaseTotal(phase, presetIdx);
   const progress = totalSec === 0 ? 0 : 1 - remainingSec / totalSec;
   const R = 34;
   const CIRC = 2 * Math.PI * R;
@@ -122,7 +315,6 @@ export function FocusTimer() {
   return (
     <section className="surface-card p-5 sm:p-6" aria-label="Focus timer">
       <div className="flex flex-col sm:flex-row sm:items-center gap-5">
-        {/* Ring */}
         <div className="relative h-24 w-24 shrink-0 mx-auto sm:mx-0">
           <svg viewBox="0 0 80 80" className="h-24 w-24 -rotate-90">
             <circle cx="40" cy="40" r={R} fill="none" strokeWidth="7" style={{ stroke: 'var(--surface-inset)' }} />
@@ -140,7 +332,7 @@ export function FocusTimer() {
           </svg>
           <div className="absolute inset-0 flex flex-col items-center justify-center">
             <span className="font-mono-tabular text-lg font-bold leading-none" style={{ color: 'var(--text-1)' }}>
-              {formatTime(remainingSec)}
+              {formatFocusTime(remainingSec)}
             </span>
             <span className="text-[10px] font-bold uppercase tracking-wider mt-1" style={{ color: 'var(--text-3)' }}>
               {phase === 'focus' ? 'Focusing' : 'Break'}
@@ -154,8 +346,13 @@ export function FocusTimer() {
               {phase === 'focus' ? <Brain className="w-4 h-4" style={{ color: 'var(--brand)' }} /> : <Coffee className="w-4 h-4" style={{ color: 'var(--sage)' }} />}
               Focus Timer
             </h2>
-            <span className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
-              {sessions} session{sessions === 1 ? '' : 's'} today
+            <span className="flex items-center gap-2">
+              <span className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
+                {sessions} session{sessions === 1 ? '' : 's'} today
+              </span>
+              <Link href="/focus" className="inline-flex items-center gap-1 text-xs font-bold hover:underline" style={{ color: 'var(--brand)' }}>
+                <Maximize2 className="w-3.5 h-3.5" /> Focus room
+              </Link>
             </span>
           </div>
 
@@ -166,7 +363,7 @@ export function FocusTimer() {
           )}
 
           <div className="flex flex-wrap gap-1.5" role="group" aria-label="Timer presets (focus minutes · break minutes)">
-            {PRESETS.map((p, i) => (
+            {FOCUS_PRESETS.map((p, i) => (
               <button
                 key={p.label}
                 type="button"
@@ -195,19 +392,76 @@ export function FocusTimer() {
             </button>
             <button
               type="button"
-              onClick={() => resetTimer(phase, presetIdx)}
+              onClick={resetTimer}
               className="btn btn-secondary text-xs py-2 px-3 inline-flex items-center gap-1.5"
               aria-label="Reset timer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               Reset
             </button>
-            <span className="text-[11px] hidden sm:inline" style={{ color: 'var(--text-4)' }}>
-              Work in one focus block, then tick the matching task in your queue.
-            </span>
           </div>
         </div>
       </div>
     </section>
+  );
+}
+
+/**
+ * Floating mini timer shown (in every dashboard screen) once a session has
+ * started. Tap the ring to open the full-screen focus room; the small
+ * button pauses/resumes without navigating.
+ */
+export function FloatingFocusTimer() {
+  const pathname = usePathname();
+  const { running, engaged, remainingSec, totalSec, phase, toggleRun } = useFocusTimer();
+
+  if (!engaged || pathname === '/focus' || pathname === '/login' || pathname.startsWith('/auth')) return null;
+
+  const progress = totalSec === 0 ? 0 : 1 - remainingSec / totalSec;
+  const R = 26;
+  const CIRC = 2 * Math.PI * R;
+  const color = phase === 'focus' ? 'var(--brand)' : 'var(--sage)';
+
+  return (
+    <div
+      className="fixed right-3 bottom-[6.5rem] md:right-6 md:bottom-6 z-[85] flex flex-col items-end gap-1.5"
+      aria-label={`Focus timer ${formatFocusTime(remainingSec)} remaining`}
+    >
+      <div className="relative">
+        <Link
+          href="/focus"
+          className="block h-[64px] w-[64px] rounded-full shadow-lg transition-transform active:scale-95"
+          style={{ backgroundColor: 'var(--surface-card)', border: '1px solid var(--border-2)' }}
+          aria-label="Open focus room"
+        >
+          <svg viewBox="0 0 64 64" className="h-full w-full -rotate-90">
+            <circle cx="32" cy="32" r={R} fill="none" strokeWidth="5" style={{ stroke: 'var(--surface-inset)' }} />
+            <circle
+              cx="32"
+              cy="32"
+              r={R}
+              fill="none"
+              strokeWidth="5"
+              strokeLinecap="round"
+              strokeDasharray={CIRC}
+              strokeDashoffset={CIRC * (1 - progress)}
+              style={{ stroke: color, transition: 'stroke-dashoffset 0.3s linear' }}
+            />
+          </svg>
+          <span className="absolute inset-0 flex items-center justify-center font-mono-tabular text-[11px] font-bold" style={{ color: 'var(--text-1)' }}>
+            {formatFocusTime(remainingSec)}
+          </span>
+        </Link>
+        <button
+          type="button"
+          onClick={toggleRun}
+          aria-label={running ? 'Pause focus timer' : 'Resume focus timer'}
+          className="absolute -bottom-1 -right-1 flex h-7 w-7 items-center justify-center rounded-full border shadow cursor-pointer"
+          style={{ backgroundColor: color, color: 'var(--brand-contrast)', borderColor: 'var(--border-2)' }}
+        >
+          {running ? <Pause className="h-3.5 w-3.5" /> : <Play className="h-3.5 w-3.5" />}
+        </button>
+      </div>
+    </div>
   );
 }

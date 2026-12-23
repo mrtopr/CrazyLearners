@@ -169,9 +169,6 @@ export default function BlogClient({ posts }: { posts: BlogCardPost[] }) {
           <h2 className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>
             Turn reading into marks
           </h2>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-3)' }}>
-            Practise with previous-year questions and full CBT mocks — free, no login needed.
-          </p>
         </div>
         <div className="flex flex-wrap gap-2.5 shrink-0">
           <Link href="/pyqs" className="btn btn-secondary text-xs px-4 py-2.5">PYQ Bank</Link>

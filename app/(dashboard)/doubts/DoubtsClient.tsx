@@ -172,9 +172,6 @@ export default function DoubtsClient() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Concept-Linked Doubt Solver
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Powered by NVIDIA NIM (`Nemotron`) with offline NCERT/PYQ concept fallback. Every answer links to relevant PYQ practice.
-          </p>
         </div>
 
         <Link href="/pyqs" className="btn btn-secondary text-xs shrink-0">

@@ -6,6 +6,7 @@ import DPDPBanner from "@/app/components/DPDPBanner";
 import { NavigationLoader } from "@/app/components/NavigationLoader";
 import { FullScreenLoader } from "@/app/components/FullScreenLoader";
 import { ServiceWorkerRegister } from "@/app/components/ServiceWorkerRegister";
+import { FocusTimerProvider } from "@/app/components/FocusTimer";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 
@@ -102,6 +103,7 @@ export default function RootLayout({
           enableSystem={false}
           storageKey="cl-theme"
         >
+          <FocusTimerProvider>
           <AuthProvider>
             <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-white focus:text-black">Skip to content</a>
             <FullScreenLoader />
@@ -112,6 +114,7 @@ export default function RootLayout({
             </div>
             <DPDPBanner />
           </AuthProvider>
+          </FocusTimerProvider>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{

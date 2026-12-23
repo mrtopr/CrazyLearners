@@ -59,12 +59,6 @@ export default function ExamsHubPage() {
         <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl lg:text-5xl" style={{ color: 'var(--text-1)' }}>
           Every exam. One calm study desk.
         </h1>
-        <p className="text-base leading-relaxed max-w-3xl" style={{ color: 'var(--text-2)' }}>
-          Official pattern, marking scheme and syllabus for JEE Main, JEE Advanced, NEET UG, CUET UG,
-          CBSE boards, Olympiads and state entrances — each corner wired straight into free notes,
-          14,973 PYQs, flashcards, important questions and CBT mocks on CrazyLearners.
-          Patterns summarise the official bulletins; always confirm on the linked source.
-        </p>
       </header>
 
       <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3 mt-8">
@@ -118,9 +112,6 @@ export default function ExamsHubPage() {
       <section className="mt-10 surface-inset p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h2 className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>Not sure which exam fits you?</h2>
-          <p className="text-sm mt-1" style={{ color: 'var(--text-3)' }}>
-            Compare streams and careers first, then come back and pick your corner.
-          </p>
         </div>
         <div className="flex flex-wrap gap-2.5 shrink-0">
           <Link href="/blog/stream-selection-guide" className="btn btn-secondary text-xs px-4 py-2.5 inline-flex items-center gap-1.5">

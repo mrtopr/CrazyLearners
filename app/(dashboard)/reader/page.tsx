@@ -96,7 +96,7 @@ function ReaderContent() {
           No document selected
         </h1>
         <p className="text-sm max-w-md" style={{ color: 'var(--text-3)' }}>
-          Select any official NCERT textbook, chapter PDF, or Exemplar unit from the NCERT Hub to read directly inline.
+          Pick a textbook from the NCERT Hub.
         </p>
         <Link href="/ncert" className="btn btn-primary text-xs px-5 py-2.5">
           Browse NCERT Hub

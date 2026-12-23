@@ -156,10 +156,6 @@ export default async function ExamCornerPage({
               <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>
                 Official CBSE Question Bank &amp; latest sample papers
               </h2>
-              <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-                Topic-wise official question banks and the newest (2026-27) sample papers live on
-                cbseacademic.nic.in — the board&apos;s own practice sets, marked with official schemes.
-              </p>
               <div className="flex flex-wrap gap-2 pt-1">
                 <a href="https://cbseacademic.nic.in/qbclass10.html" target="_blank" rel="noopener noreferrer" className="btn btn-primary text-xs py-2 px-3.5 inline-flex items-center gap-1.5">
                   Class X Question Bank <ExternalLink className="w-3.5 h-3.5" />
@@ -260,9 +256,6 @@ export default async function ExamCornerPage({
                 </Link>
               ))}
             </div>
-            <p className="text-xs" style={{ color: 'var(--text-3)' }}>
-              Tap any topic to open the full guide library with matching study material.
-            </p>
           </section>
         </main>
 
@@ -301,8 +294,7 @@ export default async function ExamCornerPage({
 
           <div className="surface-inset p-5 space-y-2">
             <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-              Patterns change between cycles. This corner summarises the official bulletin
-              researched in Dec 2026 — always confirm dates, eligibility and marking on{' '}
+              Confirm dates &amp; marking on{' '}
               <a href={corner.officialUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline" style={{ color: 'var(--brand)' }}>
                 {corner.officialLabel}
               </a>{' '}

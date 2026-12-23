@@ -66,11 +66,6 @@ export default async function FlashcardsPage({
           <Layers className="w-8 h-8 shrink-0" style={{ color: 'var(--brand)' }} />
           Active-recall deck
         </h1>
-        <p className="text-sm sm:text-base leading-relaxed max-w-3xl" style={{ color: 'var(--text-2)' }}>
-          Pick any chapter — its deck is built from its own formulas, rapid-revision points,
-          NCERT traps, memory hooks and important exam questions. Cards you know graduate
-          through Leitner boxes (1 → 3 → 7 days) until mastered; shaky ones return tomorrow.
-        </p>
       </header>
 
       <form

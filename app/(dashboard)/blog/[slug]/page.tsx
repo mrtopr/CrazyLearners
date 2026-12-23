@@ -378,9 +378,6 @@ export default async function BlogArticlePage({
             <h2 className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
               Apply Directly
             </h2>
-            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-              Pair this guide with official NCERT chapter PDFs and timed NTA-mode CBT mock questions.
-            </p>
             <div className="flex flex-col gap-2 pt-1">
               <Link href="/cbt" className="btn btn-primary text-xs py-2 justify-between">
                 <span className="inline-flex items-center gap-2"><MonitorCheck className="w-3.5 h-3.5" /> Start CBT Practice</span>

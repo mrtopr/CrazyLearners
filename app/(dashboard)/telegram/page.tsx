@@ -44,9 +44,6 @@ export default function TelegramHubPage() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             CrazyLearners Telegram Network
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Direct access to CrazyLearners&apos; JEE, NEET, and Mindmaps Telegram channels for instant PDF drops and daily exam alerts.
-          </p>
         </div>
 
         <div className="flex flex-wrap gap-1.5">

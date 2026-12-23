@@ -1307,3 +1307,18 @@
 /* i18n: prevent long Hindi/Hinglish strings from overflowing on small screens */
 .btn, button, [role="button"] { min-width: 0; }
 .btn { white-space: normal; text-align: center; }
+
+/* Focus room aurora blobs */
+@keyframes cl-focus-drift-a {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(90px, 60px) scale(1.15); }
+}
+@keyframes cl-focus-drift-b {
+  0%, 100% { transform: translate(0, 0) scale(1.1); }
+  50% { transform: translate(-80px, -50px) scale(0.95); }
+}
+.cl-focus-blob-a { animation: cl-focus-drift-a 16s ease-in-out infinite; }
+.cl-focus-blob-b { animation: cl-focus-drift-b 20s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .cl-focus-blob-a, .cl-focus-blob-b { animation: none; }
+}

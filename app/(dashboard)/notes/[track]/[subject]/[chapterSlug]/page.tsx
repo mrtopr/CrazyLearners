@@ -249,9 +249,6 @@ export default async function ChapterNotesPage({
               <h2 className="text-xl font-bold" style={{ color: 'var(--text-1)' }}>
                 Chapter {meta.chapterNumber}: {meta.title}
               </h2>
-              <p className="text-sm leading-relaxed" style={{ color: 'var(--text-2)' }}>
-                Full readable web text notes, formula tables, solved examples, and 5-minute revision summaries for this chapter are queued in the current authoring batch.
-              </p>
               {meta.additionalPdfs.length > 0 && (
                 <div className="pt-2 flex flex-wrap gap-2">
                   {meta.additionalPdfs.map((pdf) => (
@@ -347,9 +344,6 @@ export default async function ChapterNotesPage({
             <h2 className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
               Test Yourself Now
             </h2>
-            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-              Convert reading into exam marks with timed NTA-pattern PYQs and formula sheets.
-            </p>
             <div className="flex flex-col gap-2">
               <Link href="/cbt" className="btn btn-primary text-xs py-2 justify-between">
                 <span className="inline-flex items-center gap-2"><MonitorCheck className="w-3.5 h-3.5" /> Practice in CBT</span>

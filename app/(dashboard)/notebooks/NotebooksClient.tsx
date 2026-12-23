@@ -22,7 +22,6 @@ export function NotebooksClient() {
       <div className="max-w-5xl">
         <p className="text-xs font-semibold uppercase tracking-[0.18em]" style={{ color: 'var(--text-4)' }}>Notebooks</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight" style={{ color: 'var(--text-1)' }}>Bookmarks and mistakes</h1>
-        <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Keep the questions and resources worth revisiting in one place.</p>
 
         <div className="mt-6 inline-flex rounded-xl border p-1 gap-1" style={{ borderColor: 'var(--border-1)', backgroundColor: 'var(--surface-card)' }}>
           {([
@@ -52,7 +51,6 @@ export function NotebooksClient() {
             <div className="surface-card p-8 text-center max-w-xl">
               <Bookmark className="w-8 h-8 mx-auto mb-3" style={{ color: 'var(--text-4)' }} />
               <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>No bookmarks yet</h2>
-              <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Save a chapter, note, or resource and it will appear here.</p>
               <Link href="/library" className="btn btn-primary mt-5 inline-flex">Browse resources</Link>
             </div>
           ) : (
@@ -72,7 +70,6 @@ export function NotebooksClient() {
           <div className="surface-card p-8 text-center max-w-xl">
             <AlertTriangle className="w-8 h-8 mx-auto mb-3" style={{ color: 'var(--text-4)' }} />
             <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>Mistake review</h2>
-            <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Practice questions to build your mistake history. Your wrong answers will help guide what to revise next.</p>
             <div className="mt-5 flex items-center justify-center gap-3">
               <Link href="/pyqs" className="btn btn-primary">Start practice</Link>
               <Link href="/pyqs" className="btn btn-secondary">Open PYQs</Link>

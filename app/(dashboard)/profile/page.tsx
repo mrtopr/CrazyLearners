@@ -30,9 +30,6 @@ export default function ProfilePage() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Student Profile
           </h1>
-          <p className="text-sm" style={{ color: 'var(--text-3)' }}>
-            Customize your active exam track, class grade, and review your mock test history.
-          </p>
         </div>
         <Link href="/settings" className="btn btn-secondary text-xs">
           <Settings className="w-3.5 h-3.5" />

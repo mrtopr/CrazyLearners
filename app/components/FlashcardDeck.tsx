@@ -133,7 +133,7 @@ export function PhysicalFlashcard({
           >
             {/* ── Front: printed question card ── */}
             <div
-              className="flashcard-face flashcard-paper relative flex h-[320px] flex-col sm:h-[348px]"
+              className="flashcard-face flashcard-paper relative flex h-[min(52dvh,400px)] flex-col sm:h-[348px]"
               style={{ color: 'var(--text-1)' }}
             >
               <span
@@ -409,10 +409,8 @@ export function FlashcardDeck({ cards }: { cards: Flashcard[] }) {
           <p className="text-lg font-bold" style={{ color: 'var(--text-1)' }}>
             Deck complete — {knownCount}/{cards.length} known ({pct}%)
           </p>
-          <p className="mt-1 text-sm" style={{ color: 'var(--text-3)' }}>
-            {pct === 100
-              ? 'Perfect recall. Move on to a timed mock while it is fresh.'
-              : 'Re-run the deck shuffled — the cards you miss are exactly what to revise next in the notes above.'}
+          <p className="mt-1 text-sm font-medium" style={{ color: 'var(--text-3)' }}>
+            Shuffle &amp; retry the missed ones.
           </p>
         </div>
         <div className="flex flex-wrap justify-center gap-2">
@@ -486,7 +484,7 @@ export function FlashcardDeck({ cards }: { cards: Flashcard[] }) {
             disabled={gradingLocked}
             onClick={() => handleMark(false)}
             title={flipped ? 'Still learning (←)' : 'Reveal the answer first'}
-            className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-4 py-3.5 text-sm font-bold shadow-sm transition enabled:hover:-translate-y-0.5 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
+            className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-4 py-4 text-base sm:text-sm font-bold shadow-sm transition enabled:hover:-translate-y-0.5 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
             style={{ borderColor: 'var(--danger)', color: 'var(--danger)', backgroundColor: 'var(--danger-soft)' }}
           >
             <X className="h-4 w-4" /> Still learning
@@ -499,7 +497,7 @@ export function FlashcardDeck({ cards }: { cards: Flashcard[] }) {
             disabled={gradingLocked}
             onClick={() => handleMark(true)}
             title={flipped ? 'I knew it (→)' : 'Reveal the answer first'}
-            className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-4 py-3.5 text-sm font-bold shadow-sm transition enabled:hover:-translate-y-0.5 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
+            className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-2xl border px-4 py-4 text-base sm:text-sm font-bold shadow-sm transition enabled:hover:-translate-y-0.5 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-45"
             style={{ borderColor: 'var(--sage)', color: 'var(--sage)', backgroundColor: 'var(--sage-soft)' }}
           >
             <Check className="h-4 w-4" /> I knew it
@@ -509,12 +507,6 @@ export function FlashcardDeck({ cards }: { cards: Flashcard[] }) {
           </button>
         </div>
       </div>
-      <p className="text-center text-[11px]" style={{ color: 'var(--text-4)' }}>
-        {flipped
-          ? 'Honest self-marking beats slow re-reading — active recall is how memory sticks.'
-          : 'Think of the answer, tap the card to reveal it, then grade yourself.'}
-        <span className="hidden sm:inline"> Space flips · ← / → grade</span>
-      </p>
     </div>
   );
 }

@@ -202,12 +202,6 @@ export default function PyqClient({ meta }: PyqClientProps) {
         <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight md:text-3xl" style={{ color: 'var(--text-1)' }}>
           PYQ Practice
         </h1>
-        <p className="max-w-2xl text-sm leading-6" style={{ color: 'var(--text-3)' }}>
-          All {meta.total.toLocaleString()} JEE Main PYQs in an organised,
-          NTA-style computer-based test window — subject sections, question
-          palette, mark for review, timer, and scored review with solutions
-          after submission.
-        </p>
       </div>
 
       <section className="surface-card p-4 sm:p-6">

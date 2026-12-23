@@ -88,9 +88,6 @@ export default async function SubjectNotesDirectoryPage({
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             {cfg.shortTitle} {subLabel} — Complete Chapter Directory
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Select any chapter to read complete Detailed Text Notes, Important Formulas &amp; Traps, Solved Examples, and Rapid Revision Sheets directly in your browser.
-          </p>
         </div>
 
         <span className="badge badge-sage font-mono-tabular shrink-0">

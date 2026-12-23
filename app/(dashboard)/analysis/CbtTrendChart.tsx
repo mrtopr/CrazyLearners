@@ -14,8 +14,8 @@ export type CbtTrendPoint = { name: string; accuracy: number; score: number };
 
 /**
  * CBT accuracy trend chart. Loaded lazily via next/dynamic in
- * DashboardClient (ssr: false) so the ~100 KB recharts bundle is not
- * part of the dashboard's initial JavaScript.
+ * AnalysisClient (ssr: false) so the ~100 KB recharts bundle is not
+ * part of the analysis page's initial JavaScript.
  */
 export default function CbtTrendChart({ chartData }: { chartData: CbtTrendPoint[] }) {
   return (

@@ -135,9 +135,6 @@ export default function NCERTHubClient() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             NCERT Textbooks &amp; Chapter PDFs
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Read complete Class 9–12 NCERT volumes, merged GitHub mirror PDFs, individual chapter PDFs, and Class 10 Markdown notes inline.
-          </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-3 text-xs">
@@ -543,9 +540,6 @@ export default function NCERTHubClient() {
                 <FileText className="w-8 h-8 mx-auto" style={{ color: 'var(--text-4)' }} />
                 <p className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>
                   Select any Class 10 topic on the left
-                </p>
-                <p className="text-xs" style={{ color: 'var(--text-3)' }}>
-                  Structured Physics, Chemistry, and Maths revision notes sourced from MIT-licensed moiSentineL/tenthnotes.
                 </p>
               </div>
             )}

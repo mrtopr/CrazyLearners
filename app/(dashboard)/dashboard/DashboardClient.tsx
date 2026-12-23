@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import dynamic from 'next/dynamic';
 import {
   CheckCircle2,
   Circle,
@@ -15,7 +14,6 @@ import {
   BookOpen,
   CalendarCheck,
   ArrowRight,
-  TrendingUp,
   BookMarked,
   ChevronDown,
   ChevronUp,
@@ -27,13 +25,6 @@ import { useStudyStore, StreamType, ClassGrade } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 import { useAuth } from '@/lib/auth-context';
 import { FocusTimer } from '@/app/components/FocusTimer';
-
-// Lazy-load recharts (~100 KB) so it stays out of the dashboard's initial
-// bundle; a skeleton block shows while the chart chunk downloads.
-const CbtTrendChart = dynamic(() => import('./CbtTrendChart'), {
-  ssr: false,
-  loading: () => <div className="skeleton h-52 w-full rounded-xl" aria-hidden="true" />,
-});
 
 export default function DashboardClient() {
   const { user, profile: authProfile } = useAuth();
@@ -65,14 +56,6 @@ export default function DashboardClient() {
     day: 'numeric',
     month: 'long',
   });
-
-  const chartData = [...cbtHistory]
-    .reverse()
-    .map((item, idx) => ({
-      name: `Test ${idx + 1}`,
-      accuracy: item.accuracy,
-      score: Math.round((item.score / Math.max(1, item.maxScore)) * 100),
-    }));
 
   const handleAddTask = (e: React.FormEvent) => {
     e.preventDefault();
@@ -389,9 +372,6 @@ export default function DashboardClient() {
                 <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>
                   Today&apos;s Study Queue
                 </h2>
-                <p className="text-xs" style={{ color: 'var(--text-3)' }}>
-                  Check off completed blocks or add a focused revision sprint.
-                </p>
               </div>
               <Link href="/planner" className="text-xs font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
                 Full Planner →
@@ -461,40 +441,6 @@ export default function DashboardClient() {
                   </div>
                 )}
               </div>
-            )}
-          </section>
-
-          {/* CBT Accuracy Trend Chart */}
-          <section className="surface-card p-5 sm:p-6 space-y-4">
-            <div className="flex items-center justify-between">
-              <div>
-                <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
-                  <TrendingUp className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                  CBT Accuracy &amp; Score Trajectory
-                </h2>
-                <p className="text-xs" style={{ color: 'var(--text-3)' }}>
-                  Updated automatically after every CBT simulator submission
-                </p>
-              </div>
-              <Link href="/cbt" className="text-xs font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
-                Take Mock →
-              </Link>
-            </div>
-
-            {chartData.length === 0 ? (
-              <div className="surface-inset rounded-xl p-6 text-center space-y-2.5">
-                <p className="text-sm font-semibold" style={{ color: 'var(--text-1)' }}>
-                  No mock tests yet
-                </p>
-                <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-                  Attempt your first CBT mock and your accuracy trend will appear here after every submission.
-                </p>
-                <Link href="/cbt" className="btn btn-primary text-xs py-2 px-4 inline-flex">
-                  Take your first mock
-                </Link>
-              </div>
-            ) : (
-            <CbtTrendChart chartData={chartData} />
             )}
           </section>
         </div>

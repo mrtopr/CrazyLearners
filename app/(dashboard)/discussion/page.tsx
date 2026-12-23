@@ -108,9 +108,6 @@ export default function DiscussionPage() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
             Student Discussion Forum
           </h1>
-          <p className="text-sm sm:text-base" style={{ color: 'var(--text-3)' }}>
-            Share study sequences, NCERT vs reference book strategies, and mock-test fixes with fellow JEE, NEET, and Class 9–12 aspirants.
-          </p>
         </div>
 
         <div className="flex gap-2.5 shrink-0">
@@ -186,9 +183,6 @@ export default function DiscussionPage() {
             <div className="surface-card p-10 text-center space-y-2">
               <MessageSquare className="w-8 h-8 mx-auto" style={{ color: 'var(--text-4)' }} />
               <p className="text-base font-bold" style={{ color: 'var(--text-1)' }}>No discussions yet</p>
-              <p className="text-sm" style={{ color: 'var(--text-3)' }}>
-                Be the first to start a thread — ask how to revise a chapter, compare books, or share what worked in your last mock.
-              </p>
             </div>
           )}
           {visibleThreads.map((t) => {

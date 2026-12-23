@@ -74,9 +74,6 @@ export default function NotesHubPage() {
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl lg:text-5xl" style={{ color: 'var(--text-1)' }}>
             Chapter-Wise Detailed Notes, Formulas &amp; Rapid Revision
           </h1>
-          <p className="text-sm sm:text-base leading-relaxed" style={{ color: 'var(--text-3)' }}>
-            Read clean, structured NCERT-aligned chapter guides right on your screen—complete with KaTeX formula sheets, worked examples, and 5-minute revision cards across Class 9, 10, 11, 12, JEE, and NEET.
-          </p>
         </div>
 
         <div className="surface-inset px-4 py-3 flex items-center gap-3 shrink-0">
@@ -99,27 +96,18 @@ export default function NotesHubPage() {
             <BookOpen className="w-4 h-4" style={{ color: 'var(--brand)' }} />
             Complete Detailed Text Notes
           </div>
-          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-            Step-by-step NCERT derivations, mechanisms, solved problems, and conceptual tables readable cleanly without external PDF lag.
-          </p>
         </div>
         <div className="surface-card p-5 space-y-1.5">
           <div className="flex items-center gap-2 text-sm font-bold" style={{ color: 'var(--text-1)' }}>
             <Sigma className="w-4 h-4" style={{ color: 'var(--accent)' }} />
             KaTeX Formula Sheets &amp; Traps
           </div>
-          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-            Every chapter pairs equations with SI units, physical constants, validity bounds, and frequent NTA exam pitfalls.
-          </p>
         </div>
         <div className="surface-card p-5 space-y-1.5">
           <div className="flex items-center gap-2 text-sm font-bold" style={{ color: 'var(--text-1)' }}>
             <Zap className="w-4 h-4" style={{ color: 'var(--sage)' }} />
             5-Minute Rapid Revision
           </div>
-          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-            High-yield revision bullets, memory mnemonics, NCERT key-line highlights, and FAQ cards per chapter.
-          </p>
         </div>
       </div>
 
