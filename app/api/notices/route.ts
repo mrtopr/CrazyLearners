@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import * as cheerio from 'cheerio';
+import { getSql } from '@/lib/db';
 
 export const dynamic = 'force-dynamic';
 
@@ -125,22 +126,55 @@ export async function GET(request: Request) {
       });
     });
 
-    if (notices.length === 0) {
+    // Also fetch admin notices from Neon Postgres (if configured)
+    const sql = getSql();
+    const adminNotices: Notice[] = [];
+    if (sql) {
+      try {
+        const { rows } = (await sql`
+          SELECT id, title, tag, link, created_at FROM admin_notices WHERE is_active = true ORDER BY created_at DESC LIMIT 5
+        `) as unknown as {
+          rows: Array<{ id: string; title: string; tag: string; link: string | null; created_at: string }>;
+        };
+        for (const r of rows) {
+          const dateISO = r.created_at ? new Date(r.created_at).toISOString().slice(0, 10) : '';
+          adminNotices.push({
+            id: `admin-${r.id}`,
+            title: r.title,
+            tag: r.tag || 'Announcement',
+            date: dateISO ? new Date(r.created_at).toLocaleDateString('en-IN') : 'Announcement',
+            dateISO,
+            isNew: r.created_at ? Date.now() - new Date(r.created_at).getTime() <= 7 * 24 * 60 * 60 * 1000 : false,
+            link: r.link || '',
+          });
+        }
+      } catch (dbErr) {
+        // DB not configured yet — continue without admin notices
+        console.error('Admin notices DB query failed:', dbErr);
+      }
+    }
+
+    // Merge NTA notices with admin notices (admin notices appear at the top)
+    const allNotices = [...adminNotices, ...notices];
+
+    if (allNotices.length === 0) {
       return NextResponse.json(
         { success: false, data: PORTAL_FALLBACK, fetchedAt: new Date().toISOString() },
         { headers: cacheHeaders },
       );
     }
 
-    memoryCache = { at: Date.now(), notices };
+    // Update memory cache with merged notices
+    const cachedAt = Date.now();
+    memoryCache = { at: cachedAt, notices: allNotices };
 
     return NextResponse.json(
       {
         success: true,
-        data: notices,
-        fetchedAt: new Date(memoryCache.at).toISOString(),
+        data: allNotices,
+        fetchedAt: new Date(cachedAt).toISOString(),
         source: fresh ? 'live' : 'cache',
-        count: notices.length,
+        count: allNotices.length,
       },
       { headers: cacheHeaders },
     );

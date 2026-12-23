@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import {
   Users,
@@ -16,9 +16,143 @@ import { useAuth } from '@/lib/auth-context';
 import { NCERT_BOOKS, PYQ_PAPERS, BLOG_POSTS } from '@/lib/catalog';
 import { ThemeToggle } from '../components/ThemeToggle';
 
+type Announcement = {
+  id: string;
+  title: string;
+  tag: string;
+  link: string | null;
+  created_at: string;
+};
+
+function AnnouncementsPanel() {
+  const [title, setTitle] = useState('');
+  const [tag, setTag] = useState('Announcement');
+  const [link, setLink] = useState('');
+  const [items, setItems] = useState<Announcement[]>([]);
+  const [busy, setBusy] = useState(false);
+  const [message, setMessage] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  const load = async () => {
+    try {
+      const res = await fetch('/api/admin/announcement', { credentials: 'same-origin', cache: 'no-store' });
+      const body = await res.json().catch(() => null);
+      if (res.ok && body?.announcements) setItems(body.announcements);
+    } catch {
+      // Ignore load errors; the list stays as-is.
+    }
+  };
+
+  useEffect(() => {
+    let active = true;
+    fetch('/api/admin/announcement', { credentials: 'same-origin', cache: 'no-store' })
+      .then((res) => res.json().catch(() => null))
+      .then((body) => {
+        if (active && body?.announcements) setItems(body.announcements);
+      })
+      .catch(() => {
+        // Ignore load errors; the list stays empty.
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setMessage(null);
+    setError(null);
+    if (!title.trim()) {
+      setError('Title is required.');
+      return;
+    }
+    setBusy(true);
+    try {
+      const res = await fetch('/api/admin/announcement', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ title: title.trim(), tag: tag.trim() || 'Announcement', link: link.trim() || null }),
+      });
+      const body = await res.json().catch(() => null);
+      if (!res.ok || !body?.success) {
+        setError(body?.error || 'Could not post the announcement.');
+      } else {
+        setTitle('');
+        setTag('Announcement');
+        setLink('');
+        setMessage('Announcement posted. It will appear in the notice bell for all students.');
+        await load();
+      }
+    } catch {
+      setError('Could not reach the server. Please try again.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div className="space-y-6">
+      <form onSubmit={submit} className="surface-card p-5 space-y-4">
+        <h2 className="text-sm font-semibold" style={{ color: 'var(--text-1)' }}>Post an announcement</h2>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <label className="sm:col-span-2 space-y-1 text-xs font-semibold" style={{ color: 'var(--text-2)' }}>
+            Title
+            <input
+              value={title}
+              onChange={(e) => setTitle(e.target.value)}
+              className="input-base py-2.5 text-sm font-normal"
+              placeholder="e.g. New mock test series is live"
+              disabled={busy}
+            />
+          </label>
+          <label className="space-y-1 text-xs font-semibold" style={{ color: 'var(--text-2)' }}>
+            Tag
+            <input
+              value={tag}
+              onChange={(e) => setTag(e.target.value)}
+              className="input-base py-2.5 text-sm font-normal"
+              placeholder="Announcement"
+              disabled={busy}
+            />
+          </label>
+          <label className="sm:col-span-3 space-y-1 text-xs font-semibold" style={{ color: 'var(--text-2)' }}>
+            Link (optional)
+            <input
+              value={link}
+              onChange={(e) => setLink(e.target.value)}
+              className="input-base py-2.5 text-sm font-normal"
+              placeholder="https://..."
+              disabled={busy}
+            />
+          </label>
+        </div>
+        {error && <p role="alert" className="text-xs font-medium" style={{ color: 'var(--danger)' }}>{error}</p>}
+        {message && <p role="status" className="text-xs font-medium" style={{ color: 'var(--sage)' }}>{message}</p>}
+        <button type="submit" disabled={busy} className="btn btn-primary text-xs px-4 py-2.5">
+          {busy ? 'Posting…' : 'Post announcement'}
+        </button>
+      </form>
+
+      <div className="surface-card divide-y overflow-hidden" style={{ borderColor: 'var(--border-1)' }}>
+        {items.length === 0 ? (
+          <p className="px-5 py-4 text-sm" style={{ color: 'var(--text-3)' }}>No active announcements yet.</p>
+        ) : (
+          items.map((a) => (
+            <div key={a.id} className="px-5 py-3.5 flex items-center justify-between gap-4 text-sm">
+              <span className="font-semibold" style={{ color: 'var(--text-1)' }}>{a.title}</span>
+              <span className="badge badge-neutral shrink-0">{a.tag}</span>
+            </div>
+          ))
+        )}
+      </div>
+    </div>
+  );
+}
+
 export default function AdminDashboard() {
   const { user, profile } = useAuth();
-  const [activeTab, setActiveTab] = useState<'overview' | 'resources' | 'blog'>('overview');
+  const [activeTab, setActiveTab] = useState<'overview' | 'resources' | 'blog' | 'announcements'>('overview');
 
   if (profile?.role !== 'admin' && user) {
     return (
@@ -65,13 +199,14 @@ export default function AdminDashboard() {
               { id: 'overview', label: 'Overview', icon: LayoutDashboard },
               { id: 'resources', label: 'Catalog Index', icon: FileText },
               { id: 'blog', label: 'Journal Articles', icon: Megaphone },
+              { id: 'announcements', label: 'Announcements', icon: Megaphone },
             ].map((item) => {
               const active = activeTab === item.id;
               return (
                 <button
                   key={item.id}
                   type="button"
-                  onClick={() => setActiveTab(item.id as 'overview' | 'resources' | 'blog')}
+                  onClick={() => setActiveTab(item.id as 'overview' | 'resources' | 'blog' | 'announcements')}
                   className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-xs font-semibold whitespace-nowrap transition-colors cursor-pointer"
                   style={{
                     backgroundColor: active ? 'var(--brand-soft)' : 'transparent',
@@ -127,7 +262,7 @@ export default function AdminDashboard() {
               <span className="text-xs font-semibold flex items-center gap-1.5" style={{ color: 'var(--text-3)' }}>
                 <Database className="w-4 h-4" style={{ color: 'var(--sage)' }} /> Storage Mode
               </span>
-              <p className="text-lg font-bold pt-1">Local-First + Supabase</p>
+              <p className="text-lg font-bold pt-1">Local-First + Neon</p>
             </div>
           </div>
         )}
@@ -155,6 +290,8 @@ export default function AdminDashboard() {
             ))}
           </div>
         )}
+
+        {activeTab === 'announcements' && <AnnouncementsPanel />}
       </main>
     </div>
   );

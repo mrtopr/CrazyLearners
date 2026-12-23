@@ -3,6 +3,18 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.2.1 — Sign out button + cleaner sign-in (23 Dec 2026)
+
+- **Sign out is now easy to find:** a clear "Sign out" button lives in the
+  desktop header and sidebar (with a quick icon on mobile) — one click ends
+  your session and returns you home.
+- **Email + password sign-in only:** the Google button is gone from the sign-in
+  page, so accounts stay simple and private.
+- **Admin announcements reach the Notice Bell:** maintainers can post a notice
+  from Admin → Announcements; it appears alongside NTA updates for students.
+- **Notice feed reliability fix:** the live NTA notice feed no longer logs
+  database-module errors when loading admin notices.
+
 ## v1.2.0 — Pomodoro + task planner to-do app (23 Dec 2026)
 
 - **Focus Room becomes a full Pomodoro to-do app:** add tasks with estimated
