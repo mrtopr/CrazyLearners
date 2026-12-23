@@ -71,3 +71,52 @@ Desktop.ini
 *.tmp
 *.temp
 *.log
+
+# local-only: secrets, cloudflare dev vars, build artifacts, temp work files
+# (never commit these — GitHub gets only product code/data/docs that ship)
+.dev.vars
+.dev.vars.*
+.open-next/
+.wrangler/
+.local-backup-*/
+.tmp-*
+.tmp/
+_tmp.txt
+shots/
+dist/
+.vercel/
+.turbo/
+
+# local-only research/planning docs and unfinished old-branch WIP
+# (kept on this machine only — never uploaded; remove a line to track again)
+AGENT.md
+AUDIT_REPORT.md
+IMPLEMENTATION.md
+PLAN.md
+PROGRESS.md
+RULES.md
+New Materials/
+docs/doc.md
+docs/execution.md
+docs/features.md
+docs/reports/
+docs/CLOUDFLARE_DEPLOYMENT.md
+.github/workflows/deploy-cloudflare.yml
+open-next.config.ts
+wrangler.jsonc
+app/admin/AdminClient.tsx
+app/(dashboard)/bookmarks/
+app/(dashboard)/challenges/
+app/(dashboard)/resources/
+app/(dashboard)/review-mistakes/
+lib/admin-guard.ts
+lib/llm-guard.ts
+lib/sanitize-html.ts
+lib/cbt/
+lib/practice/
+data/practice/
+data/resources/
+scripts/check-sanitize.mjs
+scripts/extract-pdf-questions.py
+scripts/prepare-build-data.mjs
+tests/

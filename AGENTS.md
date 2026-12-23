@@ -22,3 +22,9 @@ The `android-v*` tag triggers the Android APK workflow, which publishes a
 GitHub Release whose notes are auto-extracted from the top CHANGELOG
 section. Never reuse a version number.
 
+**GitHub hygiene (same owner instruction):** upload only useful product
+code/data/docs to GitHub. Never commit secrets (`.env*`, `.dev.vars`, keys),
+temp files (`.tmp-*`, `*.log`, screenshots), build artifacts (`.next/`,
+`.open-next/`, `.wrangler/`), backups, or local-only research/WIP — keep
+those in `.gitignore`, local only. No faltu (empty/trivial) commits.
+
