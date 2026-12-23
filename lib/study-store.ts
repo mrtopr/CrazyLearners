@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useCallback } from 'react';
+import { useCallback, useSyncExternalStore } from 'react';
 import { LEGACY_CHAPTER_MAP } from './catalog';
 
 export type StreamType = 'JEE' | 'NEET' | 'Both' | 'Foundation';
@@ -161,35 +161,73 @@ function readStoredState(): StudyState {
   }
 }
 
+/* -------------------------------------------------------------------------- */
+/* Shared external store: every component using useStudyStore sees the same   */
+/* state, so switching exam in the sidebar immediately updates practice, etc. */
+/* -------------------------------------------------------------------------- */
+
+let cachedState: StudyState | null = null;
+let storageListenerAttached = false;
+const storeListeners = new Set<() => void>();
+
+function emitStoreChange() {
+  storeListeners.forEach((listener) => listener());
+}
+
+function handleStorageChange(event: StorageEvent) {
+  if (event.key !== null && event.key !== STORAGE_KEY) return;
+  cachedState = readStoredState();
+  emitStoreChange();
+}
+
+function subscribeStore(listener: () => void) {
+  storeListeners.add(listener);
+  if (!storageListenerAttached && typeof window !== 'undefined') {
+    window.addEventListener('storage', handleStorageChange);
+    storageListenerAttached = true;
+  }
+  return () => {
+    storeListeners.delete(listener);
+    if (storeListeners.size === 0 && storageListenerAttached) {
+      window.removeEventListener('storage', handleStorageChange);
+      storageListenerAttached = false;
+    }
+  };
+}
+
+function getClientSnapshot(): StudyState {
+  if (typeof window === 'undefined') return DEFAULT_STATE;
+  if (!cachedState) cachedState = readStoredState();
+  return cachedState;
+}
+
+function getServerSnapshot(): StudyState {
+  return DEFAULT_STATE;
+}
+
+const subscribeMounted = () => () => {};
+const getMountedSnapshot = () => true;
+const getMountedServerSnapshot = () => false;
+
 export function useStudyStore() {
-  const [state, setState] = useState<StudyState>(DEFAULT_STATE);
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setState(readStoredState());
-    setMounted(true);
-
-    const handleSync = (e: StorageEvent) => {
-      if (e.key === STORAGE_KEY) {
-        setState(readStoredState());
-      }
-    };
-    window.addEventListener('storage', handleSync);
-    return () => window.removeEventListener('storage', handleSync);
-  }, []);
+  const state = useSyncExternalStore(subscribeStore, getClientSnapshot, getServerSnapshot);
+  const mounted = useSyncExternalStore(
+    subscribeMounted,
+    getMountedSnapshot,
+    getMountedServerSnapshot,
+  );
 
   const updateState = useCallback((updater: (prev: StudyState) => StudyState) => {
-    setState((prev) => {
-      const next = updater(prev);
-      if (typeof window !== 'undefined') {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-        } catch {
-          // Ignore quota errors
-        }
-      }
-      return next;
-    });
+    if (typeof window === 'undefined') return;
+    const prev = cachedState ?? readStoredState();
+    const next = updater(prev);
+    cachedState = next;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+    } catch {
+      // Ignore quota errors
+    }
+    emitStoreChange();
   }, []);
 
   const updateProfile = useCallback(
@@ -324,8 +362,9 @@ export function useStudyStore() {
   const resetAllData = useCallback(() => {
     if (typeof window !== 'undefined') {
       localStorage.removeItem(STORAGE_KEY);
+      cachedState = DEFAULT_STATE;
+      emitStoreChange();
     }
-    setState(DEFAULT_STATE);
   }, []);
 
   return {

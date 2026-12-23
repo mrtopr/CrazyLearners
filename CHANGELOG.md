@@ -3,6 +3,24 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.2.4 — Smarter practice setup + check-answer flow (23 Dec 2026)
+
+- **Choose your answer, then press Check answer:** practice no longer reveals the
+  result the moment you tap an option. Select your choice, hit Check answer, and
+  then see right/wrong feedback plus the full solution. Numerical questions use
+  the same Check answer button.
+- **No question table / jump palette in practice:** practice stays focused on
+  one question at a time with just Previous and Next — the exam-style question
+  grid remains only in Tests (CBT).
+- **Subject choices follow your stream:** JEE students get All, Physics,
+  Chemistry and Mathematics; NEET students get All, Physics, Chemistry and
+  Biology. Switching exam in the sidebar updates practice immediately.
+- **Full practice filters:** pick Subject → Chapter → Topic (when available),
+  Year, Difficulty, Question type, number of questions, optional timing
+  (relaxed / 1 min per question / full 3-hour paper) and shuffle.
+- **Better papers:** questions are balanced fairly across chosen subjects, and
+  timed sessions let you review answers after auto-submit.
+
 ## v1.2.3 — Practice gets a real practice mode (23 Dec 2026)
 
 - **PYQ Practice is now a normal practice screen**, separate from Tests: pick an

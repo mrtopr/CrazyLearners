@@ -1,12 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { RichContent } from "./RichContent";
 import type { Question } from "@/lib/types";
 
 export interface PracticeWindowProps {
   questions: Question[];
   title: string;
+  /** Total seconds for the practice session, or null for untimed practice. */
+  durationSeconds: number | null;
   onExit: () => void;
   onRetake: () => void;
 }
@@ -45,15 +47,38 @@ function typeLabel(type: string): string {
   return "Single correct";
 }
 
+function formatClock(totalSeconds: number): string {
+  const safe = Math.max(0, totalSeconds);
+  const minutes = Math.floor(safe / 60);
+  const seconds = safe % 60;
+  return `${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+}
+
 export function PracticeWindow({
   questions,
   title,
+  durationSeconds,
   onExit,
   onRetake,
 }: PracticeWindowProps) {
   const [current, setCurrent] = useState(0);
   const [answers, setAnswers] = useState<Record<string, PracticeAnswer>>({});
   const [showSummary, setShowSummary] = useState(false);
+  const [reviewingAfterTimeout, setReviewingAfterTimeout] = useState(false);
+  const [remaining, setRemaining] = useState<number | null>(durationSeconds);
+
+  useEffect(() => {
+    if (durationSeconds === null) return;
+    const id = window.setInterval(() => {
+      setRemaining((previous) =>
+        previous === null ? previous : Math.max(0, previous - 1),
+      );
+    }, 1000);
+    return () => window.clearInterval(id);
+  }, [durationSeconds]);
+
+  const timeUp = durationSeconds !== null && remaining !== null && remaining <= 0;
+  const summaryVisible = showSummary || (timeUp && !reviewingAfterTimeout);
 
   const question = questions[current];
   const answer = answers[question?.id ?? ""] ?? EMPTY_ANSWER;
@@ -76,27 +101,23 @@ export function PracticeWindow({
     }));
   };
 
-  const checkQuestion = (selectedOverride?: string[], numericOverride?: string) => {
+  const checkQuestion = () => {
     if (!question) return;
-    const selected = selectedOverride ?? answer.selected;
-    const numeric = numericOverride ?? answer.numeric;
-
     if (isNumeric) {
-      const trimmed = numeric.trim();
+      const trimmed = answer.numeric.trim();
       if (!trimmed) return;
       const hasKey = question.correct.length > 0;
       const correct = hasKey
         ? question.correct.some((value) => value.trim() === trimmed)
         : null;
-      setAnswer({ numeric, checked: true, correct });
+      setAnswer({ numeric: trimmed, checked: true, correct });
       return;
     }
 
-    if (selected.length === 0) return;
+    if (answer.selected.length === 0) return;
     setAnswer({
-      selected,
       checked: true,
-      correct: sameSet(selected, question.correct),
+      correct: sameSet(answer.selected, question.correct),
     });
   };
 
@@ -108,7 +129,7 @@ export function PracticeWindow({
         : [...answer.selected, optionId];
       setAnswer({ selected: next });
     } else {
-      checkQuestion([optionId]);
+      setAnswer({ selected: [optionId] });
     }
   };
 
@@ -121,7 +142,7 @@ export function PracticeWindow({
   };
 
   /* ------------------------------- Summary ------------------------------- */
-  if (showSummary) {
+  if (summaryVisible) {
     const attempted = correctCount + wrongCount;
     const accuracy = attempted > 0 ? Math.round((correctCount / attempted) * 100) : 0;
     return (
@@ -156,12 +177,19 @@ export function PracticeWindow({
             </p>
           )}
 
+          {timeUp && (
+            <p className="text-xs font-semibold" style={{ color: "var(--danger)" }}>
+              Time is up — practice submitted automatically.
+            </p>
+          )}
+
           <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5">
             <button
               type="button"
               onClick={() => {
                 setCurrent(0);
                 setShowSummary(false);
+                setReviewingAfterTimeout(timeUp);
               }}
               className="btn btn-secondary text-sm w-full sm:w-auto px-5 py-2.5"
             >
@@ -221,6 +249,19 @@ export function PracticeWindow({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+          {durationSeconds !== null && remaining !== null && (
+            <span
+              className="rounded-lg px-2.5 py-1.5 font-mono-tabular"
+              style={
+                remaining <= 60
+                  ? { backgroundColor: "var(--danger-soft)", color: "var(--danger)" }
+                  : { backgroundColor: "var(--surface-inset)", color: "var(--text-1)" }
+              }
+              aria-label="Time remaining"
+            >
+              ⏱ {formatClock(remaining)}
+            </span>
+          )}
           <span
             className="rounded-lg px-2.5 py-1.5"
             style={{ backgroundColor: "var(--sage-soft, var(--surface-inset))", color: "var(--sage, var(--text-2))" }}
@@ -252,44 +293,6 @@ export function PracticeWindow({
         >
           Exit practice
         </button>
-      </div>
-
-      {/* Question navigator */}
-      <div className="flex flex-wrap gap-1.5" aria-label="Question navigator">
-        {questions.map((item, index) => {
-          const state = answers[item.id];
-          const isCurrent = index === current;
-          const isCorrect = state?.checked && state.correct === true;
-          const isWrong = state?.checked && state.correct === false;
-          const isPending = state?.checked && state.correct === null;
-          return (
-            <button
-              key={item.id}
-              type="button"
-              onClick={() => setCurrent(index)}
-              aria-label={`Question ${index + 1}${isCorrect ? " — correct" : isWrong ? " — incorrect" : state?.checked ? " — checked" : ""}`}
-              aria-current={isCurrent ? "true" : undefined}
-              className="h-8 min-w-8 rounded-lg px-2 text-xs font-bold transition"
-              style={
-                isCorrect
-                  ? { backgroundColor: "#16a34a", color: "#fff", border: "1px solid #15803d" }
-                  : isWrong
-                    ? { backgroundColor: "#e11d48", color: "#fff", border: "1px solid #be123c" }
-                    : isPending
-                      ? { backgroundColor: "#f59e0b", color: "#fff", border: "1px solid #d97706" }
-                      : isCurrent
-                        ? { backgroundColor: "var(--brand)", color: "var(--brand-contrast)", border: "1px solid var(--brand)" }
-                        : {
-                            backgroundColor: "var(--surface-card)",
-                            color: isCurrent ? "var(--text-1)" : "var(--text-3)",
-                            border: isCurrent ? "1px solid var(--brand)" : "1px solid var(--border-1)",
-                          }
-              }
-            >
-              {index + 1}
-            </button>
-          );
-        })}
       </div>
 
       {/* Question card */}
@@ -430,7 +433,7 @@ export function PracticeWindow({
                 );
               })}
 
-              {isMulti && !answer.checked && (
+              {!answer.checked && (
                 <button
                   type="button"
                   onClick={() => checkQuestion()}

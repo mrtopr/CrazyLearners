@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { PracticeWindow } from "@/components/PracticeWindow";
+import { useStudyStore } from "@/lib/study-store";
 import type {
   DatasetMeta,
   Question,
@@ -14,6 +15,15 @@ interface PyqClientProps {
 }
 
 type CbtScope = SubjectId | "all";
+type PracticeTimer = "none" | "per-question" | "full-paper";
+
+/** Subjects available for practice, based on the student's chosen stream. */
+const STREAM_SUBJECTS: Record<string, SubjectId[]> = {
+  JEE: ["physics", "chemistry", "mathematics"],
+  NEET: ["physics", "chemistry", "biology"],
+  Both: ["physics", "chemistry", "mathematics", "biology"],
+  Foundation: ["physics", "chemistry", "mathematics", "biology"],
+};
 
 function prettyLabel(slug: string): string {
   return slug
@@ -31,6 +41,10 @@ function shuffled<T>(items: T[]): T[] {
 }
 
 export default function PyqClient({ meta }: PyqClientProps) {
+  const { profile } = useStudyStore();
+  const stream = profile.stream;
+  const availableSubjects = STREAM_SUBJECTS[stream] ?? STREAM_SUBJECTS.JEE;
+
   const [scope, setScope] = useState<CbtScope>("all");
   const [chapter, setChapter] = useState("");
   const [topic, setTopic] = useState("");
@@ -38,22 +52,29 @@ export default function PyqClient({ meta }: PyqClientProps) {
   const [difficulty, setDifficulty] = useState("");
   const [type, setType] = useState("");
   const [count, setCount] = useState<number | "all">(90);
+  const [timer, setTimer] = useState<PracticeTimer>("none");
   const [shuffle, setShuffle] = useState(true);
 
   const [paper, setPaper] = useState<Question[] | null>(null);
   const [session, setSession] = useState(0);
   const [title, setTitle] = useState("");
+  const [duration, setDuration] = useState<number | null>(null);
   const [matching, setMatching] = useState<number | null>(null);
   const [loadingPaper, setLoadingPaper] = useState(false);
   const [loadProgress, setLoadProgress] = useState("");
   const [loadError, setLoadError] = useState("");
 
+  // If the student switches stream while a subject is selected, fall back to All.
+  const activeScope: CbtScope =
+    scope !== "all" && availableSubjects.includes(scope)
+      ? scope
+      : "all";
   const scopedSubjects: SubjectId[] =
-    scope === "all" ? ["physics", "chemistry", "mathematics"] : [scope];
+    activeScope === "all" ? availableSubjects : [activeScope];
   const subjectMeta =
-    scope === "all"
+    activeScope === "all"
       ? null
-      : (meta.subjects.find((item) => item.id === scope) ?? null);
+      : (meta.subjects.find((item) => item.id === activeScope) ?? null);
   const chapterOptions = subjectMeta?.chapters ?? [];
   const topicOptions = useMemo(() => {
     if (!subjectMeta) return [];
@@ -68,7 +89,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
 
   const buildParams = (subjectId: SubjectId, limit: string) => {
     const params = new URLSearchParams({ subject: subjectId, page: "0", limit });
-    if (scope !== "all") {
+    if (activeScope !== "all") {
       if (chapter) params.set("chapter", chapter);
       if (topic) params.set("topic", topic);
     }
@@ -105,21 +126,15 @@ export default function PyqClient({ meta }: PyqClientProps) {
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [paper, scope, chapter, topic, year, difficulty, type]);
+  }, [paper, activeScope, stream, chapter, topic, year, difficulty, type]);
 
   const startTest = async () => {
     setLoadingPaper(true);
     setLoadError("");
     setLoadProgress("Building your question paper…");
     try {
-      const built: Question[] = [];
       const totalWanted = count === "all" ? null : count;
-      const quotaBase = totalWanted
-        ? Math.floor(totalWanted / scopedSubjects.length)
-        : 0;
-      const quotaExtra = totalWanted
-        ? totalWanted - quotaBase * scopedSubjects.length
-        : 0;
+      const pools: Question[][] = [];
 
       for (let s = 0; s < scopedSubjects.length; s += 1) {
         const subjectId = scopedSubjects[s];
@@ -131,25 +146,47 @@ export default function PyqClient({ meta }: PyqClientProps) {
           throw new Error(`Request failed (${response.status})`);
         }
         const data = (await response.json()) as QuestionsResponse;
-        const pool = shuffle ? shuffled(data.questions) : data.questions;
-        if (totalWanted === null) {
-          built.push(...pool);
-        } else {
-          const quota = quotaBase + (s < quotaExtra ? 1 : 0);
-          built.push(...pool.slice(0, quota));
-        }
+        pools.push(shuffle ? shuffled(data.questions) : data.questions);
       }
+
+      const available = pools.reduce((sum, pool) => sum + pool.length, 0);
+      const wanted = totalWanted === null ? available : Math.min(totalWanted, available);
+      const quotas = pools.map(() => 0);
+      let assigned = 0;
+      while (assigned < wanted) {
+        let progressed = false;
+        for (let i = 0; i < pools.length && assigned < wanted; i += 1) {
+          if (quotas[i] < pools[i].length) {
+            quotas[i] += 1;
+            assigned += 1;
+            progressed = true;
+          }
+        }
+        if (!progressed) break;
+      }
+
+      const picked = pools.flatMap((pool, i) => pool.slice(0, quotas[i]));
+      const built = shuffle ? shuffled(picked) : picked;
 
       const chapterName = chapter
         ? (chapterOptions.find((item) => item.id === chapter)?.name ??
           prettyLabel(chapter))
         : "";
       const scopeLabel =
-        scope === "all"
-          ? "Full practice (Physics · Chemistry · Maths)"
-          : `${prettyLabel(scope)} PYQ practice`;
+        activeScope === "all"
+          ? `Full practice (${availableSubjects
+              .map((id) => meta.subjects.find((item) => item.id === id)?.name ?? prettyLabel(id))
+              .join(" · ")})`
+          : `${prettyLabel(activeScope)} PYQ practice`;
       setTitle(
         `${scopeLabel}${chapterName ? ` — ${chapterName}` : ""} · ${built.length} questions`,
+      );
+      setDuration(
+        timer === "none"
+          ? null
+          : timer === "full-paper"
+            ? 180 * 60
+            : built.length * 60,
       );
       setSession((value) => value + 1);
       setPaper(built);
@@ -170,6 +207,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
           key={session}
           questions={paper}
           title={title}
+          durationSeconds={duration}
           onExit={() => setPaper(null)}
           onRetake={() => void startTest()}
         />
@@ -177,15 +215,36 @@ export default function PyqClient({ meta }: PyqClientProps) {
     );
   }
 
+  const subjectName = (id: SubjectId) =>
+    meta.subjects.find((item) => item.id === id)?.name ?? prettyLabel(id);
   const subjectCount = (id: SubjectId) =>
-    meta.subjects.find((item) => item.id === id)?.count.toLocaleString() ??
-    "";
+    meta.subjects.find((item) => item.id === id)?.count.toLocaleString() ?? "";
+
+  const subjectCards: [CbtScope, string, string][] = [
+    ["all", "All subjects", `Split across ${availableSubjects.length} subjects`],
+    ...availableSubjects.map(
+      (id): [CbtScope, string, string] => [
+        id,
+        subjectName(id),
+        `${subjectCount(id)} questions`,
+      ],
+    ),
+  ];
+
+  const examEyebrow =
+    stream === "NEET"
+      ? "NEET UG previous year questions"
+      : stream === "Both"
+        ? "JEE Main & NEET previous year questions"
+        : stream === "Foundation"
+          ? "Foundation previous year questions"
+          : "JEE Main previous year questions";
 
   return (
     <div className="page-container max-w-5xl pt-5 pb-8 md:py-8 space-y-5 md:space-y-6">
       <div className="space-y-1.5">
         <p className="text-[11px] font-bold uppercase tracking-[0.18em]" style={{ color: 'var(--text-3)' }}>
-          JEE Main previous year questions
+          {examEyebrow}
         </p>
         <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight md:text-3xl" style={{ color: 'var(--text-1)' }}>
           PYQ Practice
@@ -202,18 +261,11 @@ export default function PyqClient({ meta }: PyqClientProps) {
 
         <div className="mt-5">
           <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
-            Subject
+            Subject <span className="font-medium normal-case tracking-normal">· for {stream} prep</span>
           </p>
-          <div className="grid grid-cols-2 gap-2.5 lg:grid-cols-4">
-            {(
-              [
-                ["all", "All subjects", "Split across 3 subjects"],
-                ["physics", "Physics", `${subjectCount("physics")} questions`],
-                ["chemistry", "Chemistry", `${subjectCount("chemistry")} questions`],
-                ["mathematics", "Mathematics", `${subjectCount("mathematics")} questions`],
-              ] as [CbtScope, string, string][]
-            ).map(([value, label, hint]) => {
-              const active = scope === value;
+          <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
+            {subjectCards.map(([value, label, hint]) => {
+              const active = activeScope === value;
               return (
                 <button
                   key={value}
@@ -222,7 +274,6 @@ export default function PyqClient({ meta }: PyqClientProps) {
                     setScope(value);
                     setChapter("");
                     setTopic("");
-                    if (value === "all") setCount(90);
                   }}
                   className="rounded-2xl border px-3.5 py-3 text-left transition active:scale-[0.98] cursor-pointer"
                   style={
@@ -247,13 +298,14 @@ export default function PyqClient({ meta }: PyqClientProps) {
           <FilterSelect
             label="Chapter"
             value={chapter}
+            disabled={activeScope === "all"}
             onChange={(value) => {
               setChapter(value);
               setTopic("");
             }}
           >
             <option value="">
-              All chapters
+              {activeScope === "all" ? "Select a subject to filter chapters" : "All chapters"}
             </option>
             {chapterOptions.map((item) => (
               <option key={item.id} value={item.id}>
@@ -261,17 +313,19 @@ export default function PyqClient({ meta }: PyqClientProps) {
               </option>
             ))}
           </FilterSelect>
-          <FilterSelect label="Topic" value={topic} onChange={setTopic}>
-            <option value="">All topics</option>
-            {topicOptions.map((item) => (
-              <option key={item} value={item}>
-                {prettyLabel(item)}
-              </option>
-            ))}
-          </FilterSelect>
+          {topicOptions.length > 0 && (
+            <FilterSelect label="Topic" value={topic} onChange={setTopic}>
+              <option value="">All topics</option>
+              {topicOptions.map((item) => (
+                <option key={item} value={item}>
+                  {prettyLabel(item)}
+                </option>
+              ))}
+            </FilterSelect>
+          )}
           <FilterSelect label="Year" value={year} onChange={setYear}>
             <option value="">All years</option>
-            {meta.years.map((item) => (
+            {meta.years.filter((item) => item > 0).map((item) => (
               <option key={item} value={item}>
                 {item}
               </option>
@@ -299,7 +353,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
           </FilterSelect>
         </div>
 
-        <div className="mt-6 grid gap-5 sm:grid-cols-2">
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <p className="mb-2 text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
               Number of questions
@@ -325,6 +379,15 @@ export default function PyqClient({ meta }: PyqClientProps) {
               })}
             </div>
           </div>
+          <FilterSelect
+            label="Timing (optional)"
+            value={timer}
+            onChange={(value) => setTimer(value as PracticeTimer)}
+          >
+            <option value="none">No timer — relaxed practice</option>
+            <option value="per-question">Timed — 1 minute per question</option>
+            <option value="full-paper">Full paper — 3 hours</option>
+          </FilterSelect>
           <label className="flex items-start gap-3 self-end pb-1">
             <input
               type="checkbox"
@@ -336,7 +399,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
             <span className="text-sm" style={{ color: 'var(--text-2)' }}>
               Shuffle questions
               <span className="block text-[11px]" style={{ color: 'var(--text-3)' }}>
-                Random order for a fresh paper every attempt.
+                Random order for a fresh set every attempt.
               </span>
             </span>
           </label>
@@ -377,10 +440,10 @@ export default function PyqClient({ meta }: PyqClientProps) {
         )}
 
         <ul className="mt-5 grid gap-1.5 text-[11px] leading-5 sm:grid-cols-2" style={{ color: 'var(--text-3)' }}>
-          <li>• Instant check: pick an answer and see right/wrong immediately.</li>
-          <li>• Solutions and explanations open right after you answer.</li>
-          <li>• No exam timer or negative-marking pressure — learn at your pace.</li>
-          <li>• Want a timed exam simulation? Use the Tests (CBT) tab.</li>
+          <li>• Pick an answer, then press Check answer to see right/wrong instantly.</li>
+          <li>• Solutions and explanations open right after you check.</li>
+          <li>• No timer by default — choose a timing mode above if you want one.</li>
+          <li>• Want a full exam simulation? Use the Tests (CBT) tab.</li>
         </ul>
       </section>
     </div>
@@ -391,11 +454,13 @@ function FilterSelect({
   label,
   value,
   onChange,
+  disabled = false,
   children,
 }: {
   label: string;
   value: string;
   onChange: (value: string) => void;
+  disabled?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -407,8 +472,9 @@ function FilterSelect({
       ) : null}
       <select
         value={value}
+        disabled={disabled}
         onChange={(event) => onChange(event.target.value)}
-        className="input-base text-sm"
+        className="input-base text-sm disabled:opacity-60"
       >
         {children}
       </select>
