@@ -10,15 +10,13 @@ import {
   Eye,
   EyeOff,
   LogOut,
-  Mail,
 } from 'lucide-react';
 import { Logo } from '@/app/components/Logo';
 import { ThemeToggle } from '@/app/components/ThemeToggle';
 import { useAuth } from '@/lib/auth-context';
-import { createClient } from '@/lib/supabase/client';
 
 type Mode = 'signin' | 'signup';
-type Busy = 'password' | 'google' | 'magic' | 'signout' | null;
+type Busy = 'password' | 'google' | 'signout' | null;
 
 function GoogleIcon() {
   return (
@@ -45,17 +43,12 @@ function GoogleIcon() {
 
 function friendlyError(message: string): string {
   const m = message.toLowerCase();
-  if (m.includes('invalid login credentials')) return 'Incorrect email or password.';
-  if (m.includes('email not confirmed'))
-    return 'Please confirm your email first — we sent you a confirmation link.';
-  if (m.includes('already registered') || m.includes('already been registered'))
-    return 'An account with this email already exists. Try signing in instead.';
-  if (m.includes('password should be at least') || m.includes('password is too short'))
-    return 'Password must be at least 6 characters.';
-  if (m.includes('rate limit') || m.includes('too many'))
-    return 'Too many attempts. Please wait a minute and try again.';
-  if (m.includes('provider is not enabled') || m.includes('unsupported provider'))
-    return 'That sign-in method is not enabled right now. Use email and password instead.';
+  if (m.includes('incorrect email or password')) return 'Incorrect email or password.';
+  if (m.includes('already exists')) return 'An account with this email already exists. Try signing in instead.';
+  if (m.includes('password must be at least')) return 'Password must be at least 6 characters.';
+  if (m.includes('valid email')) return 'Enter a valid email address.';
+  if (m.includes('temporarily unavailable') || m.includes('not configured'))
+    return 'Sign-in is temporarily unavailable. You can still use the study desk as a guest.';
   if (m.includes('failed to fetch') || m.includes('network'))
     return 'Could not reach the sign-in service. Check your internet connection and try again.';
   return message;
@@ -73,16 +66,18 @@ export default function LoginClient() {
   const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [busy, setBusy] = useState<Busy>(null);
-  const [error, setError] = useState<string | null>(
-    searchParams.get('error') === 'link'
-      ? 'That sign-in link has expired or was already used. Request a new one below.'
-      : null
-  );
+  const [error, setError] = useState<string | null>(() => {
+    const param = searchParams.get('error');
+    if (param === 'link') return 'That sign-in link has expired or was already used. Sign in below.';
+    if (param === 'google-not-configured')
+      return 'Google sign-in is not enabled right now. Use email and password instead.';
+    return null;
+  });
   const [notice, setNotice] = useState<string | null>(null);
 
-  const configured = Boolean(
-    process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-  );
+  // Auth runs on our own Neon-backed API (/api/auth/*); when the database
+  // is not configured the API returns a friendly 503 shown as an error.
+  const configured = true;
 
   const switchMode = (next: Mode) => {
     if (busy) return;
@@ -117,43 +112,23 @@ export default function LoginClient() {
 
     setBusy('password');
     try {
-      const supabase = createClient();
-      const callbackUrl = `${window.location.origin}/auth/callback?next=${encodeURIComponent(nextPath)}`;
-
-      if (mode === 'signin') {
-        const { error: signInError } = await supabase.auth.signInWithPassword({
-          email: emailTrim,
-          password,
-        });
-        if (signInError) {
-          setError(friendlyError(signInError.message));
-          setBusy(null);
-          return;
-        }
-        // Full navigation so the session cookie is picked up by middleware,
-        // AuthProvider and the onboarding gate.
-        window.location.assign(nextPath);
-        return;
-      }
-
-      const { data, error: signUpError } = await supabase.auth.signUp({
-        email: emailTrim,
-        password,
-        options: { emailRedirectTo: callbackUrl },
+      const endpoint = mode === 'signin' ? '/api/auth/login' : '/api/auth/signup';
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: emailTrim, password }),
       });
-      if (signUpError) {
-        setError(friendlyError(signUpError.message));
+      const body = await res.json().catch(() => null);
+      if (!res.ok || !body?.ok) {
+        setError(friendlyError(body?.error || 'Something went wrong. Please try again.'));
         setBusy(null);
         return;
       }
-      if (data.session) {
-        window.location.assign(nextPath);
-        return;
-      }
-      setNotice(
-        `We sent a confirmation link to ${emailTrim}. Open it to activate your account, then sign in.`
-      );
-      setBusy(null);
+      // Session cookie is set by the API; full navigation so AuthProvider
+      // and the onboarding gate pick it up immediately.
+      window.location.assign(nextPath);
+      return;
     } catch (err) {
       setError(
         err instanceof Error ? friendlyError(err.message) : 'Something went wrong. Please try again.'
@@ -162,41 +137,7 @@ export default function LoginClient() {
     }
   };
 
-  const handleMagicLink = async () => {
-    setError(null);
-    setNotice(null);
-    if (!configured) {
-      setError('Sign-in is not configured in this build. You can still use the study desk as a guest.');
-      return;
-    }
-    const emailTrim = email.trim();
-    if (!emailTrim) {
-      setError('Enter your email address first, then request a magic link.');
-      return;
-    }
-    setBusy('magic');
-    try {
-      const supabase = createClient();
-      const { error: otpError } = await supabase.auth.signInWithOtp({
-        email: emailTrim,
-        options: {
-          emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(nextPath)}`,
-        },
-      });
-      if (otpError) {
-        setError(friendlyError(otpError.message));
-      } else {
-        setNotice(`We sent a sign-in link to ${emailTrim}. Open it on this device to continue.`);
-      }
-    } catch (err) {
-      setError(
-        err instanceof Error ? friendlyError(err.message) : 'Something went wrong. Please try again.'
-      );
-    }
-    setBusy(null);
-  };
-
-  const handleGoogle = async () => {
+  const handleGoogle = () => {
     setError(null);
     setNotice(null);
     if (!configured) {
@@ -204,24 +145,7 @@ export default function LoginClient() {
       return;
     }
     setBusy('google');
-    try {
-      const supabase = createClient();
-      const { error: oauthError } = await supabase.auth.signInWithOAuth({
-        provider: 'google',
-        options: {
-          redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(nextPath)}`,
-        },
-      });
-      if (oauthError) {
-        setError(friendlyError(oauthError.message));
-        setBusy(null);
-      }
-    } catch (err) {
-      setError(
-        err instanceof Error ? friendlyError(err.message) : 'Something went wrong. Please try again.'
-      );
-      setBusy(null);
-    }
+    window.location.assign(`/api/auth/google?next=${encodeURIComponent(nextPath)}`);
   };
 
   const handleSignOut = async () => {
@@ -507,15 +431,6 @@ export default function LoginClient() {
                   >
                     <GoogleIcon />
                     {busy === 'google' ? 'Opening Google…' : 'Continue with Google'}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={handleMagicLink}
-                    disabled={isBusy || !configured}
-                    className="btn btn-secondary w-full py-2.5 text-sm"
-                  >
-                    <Mail className="w-4 h-4" />
-                    {busy === 'magic' ? 'Sending link…' : 'Email me a magic link'}
                   </button>
                 </div>
               </div>

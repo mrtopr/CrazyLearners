@@ -17,9 +17,8 @@ import {
 } from 'lucide-react';
 import { Logo } from '@/app/components/Logo';
 import { ThemeToggle } from '@/app/components/ThemeToggle';
-import { useAuth } from '@/lib/auth-context';
+import { useAuth, type AuthProfile } from '@/lib/auth-context';
 import { useStudyStore, type ClassGrade, type StreamType } from '@/lib/study-store';
-import { createClient } from '@/lib/supabase/client';
 
 type Step = 1 | 2 | 3;
 
@@ -104,10 +103,10 @@ export default function OnboardingClient() {
   const suggestedYear = classGrade ? String(baseYear + (13 - Number(classGrade))) : '';
 
   // Prefill from the local desk or an existing account profile (for editing).
-  useEffect(() => {
-    if (!mounted || hydrated) return;
-
-    const meta = user?.user_metadata ?? {};
+  // Adjusting state during render (once, when the local store mounts) avoids
+  // an effect cascade and keeps hydration deterministic.
+  if (mounted && !hydrated) {
+    const meta: Partial<AuthProfile> = authProfile ?? {};
     const metaStream =
       typeof meta.stream === 'string' && ['JEE', 'NEET', 'Both', 'Foundation'].includes(meta.stream)
         ? (meta.stream as StreamType)
@@ -144,7 +143,7 @@ export default function OnboardingClient() {
     setTargetYear(prior ? profile.targetYear : remoteYear || '');
     setDailyHoursGoal(prior ? profile.dailyHoursGoal : metaGoal);
     setHydrated(true);
-  }, [mounted, hydrated, profile, authProfile, user]);
+  }
 
   // Move keyboard/screen-reader focus to the new step heading.
   useEffect(() => {
@@ -191,39 +190,21 @@ export default function OnboardingClient() {
     let savedToAccount = false;
     if (user) {
       try {
-        const supabase = createClient();
-        const metaResult = await withTimeout(
-          supabase.auth.updateUser({
-            data: {
+        const profileResult = await withTimeout(
+          fetch('/api/auth/profile', {
+            method: 'PATCH',
+            credentials: 'same-origin',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
               full_name: finalName,
               stream,
               class_grade: Number(classGrade),
               target_year: Number(targetYear),
-              daily_hours_goal: dailyHoursGoal,
-              onboarding_complete: true,
-            },
+            }),
           }),
           5000
         );
-        if (metaResult && !metaResult.error) savedToAccount = true;
-
-        // Best-effort sync to the public.users row (may be blocked by RLS if the
-        // row does not exist yet; the auth metadata above still carries the data).
-        const tableResult = await withTimeout(
-          supabase.from('users').upsert(
-            {
-              id: user.id,
-              full_name: finalName,
-              stream,
-              class_grade: Number(classGrade),
-              target_year: Number(targetYear),
-              updated_at: new Date().toISOString(),
-            },
-            { onConflict: 'id' }
-          ),
-          5000
-        );
-        if (tableResult && !tableResult.error) savedToAccount = true;
+        if (profileResult && profileResult.ok) savedToAccount = true;
 
         await withTimeout(refreshProfile(), 3000);
       } catch {

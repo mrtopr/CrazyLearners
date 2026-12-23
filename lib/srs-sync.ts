@@ -1,15 +1,12 @@
-import { createClient } from './supabase/client';
-
 /**
  * Cross-device sync for flashcard SRS progress (docs/SRS_SYNC_DESIGN.md).
  *
  * Local state stays the source of truth for rendering: `cl-srs-v1` in
- * localStorage. This module only mirrors it to/from the `srs_progress`
- * table for signed-in users. Guests never call Supabase from here.
+ * localStorage. This module only mirrors it to/from Neon (`srs_progress`
+ * table) via the /api/srs routes for signed-in users. Guests never sync.
  *
- * Every export fails soft: signed-out, offline, missing env vars, a
- * missing table, or malformed rows degrade to local-only behaviour
- * (null / no-op) instead of throwing into the UI.
+ * Every export fails soft: signed-out, offline, or server errors degrade
+ * to local-only behaviour (null / no-op) instead of throwing into the UI.
  */
 
 export interface SrsProgressEntry {
@@ -47,9 +44,7 @@ export type PushProgressInput =
   | ReadonlyArray<SrsPushEntryInput>
   | ReadonlyMap<string, PushableSrsEntry>;
 
-const TABLE = 'srs_progress';
 const CLIENT_ID_KEY = 'cl-srs-client-id';
-const PAGE_SIZE = 1000;
 
 let cachedClientId: string | null = null;
 
@@ -204,89 +199,37 @@ export function mergeProgress(
   return merged;
 }
 
-function tryCreateClient(): any {
-  try {
-    if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
-      return null;
-    }
-    return createClient();
-  } catch {
-    return null;
-  }
-}
-
 /**
- * Resolve the signed-in user id.
- * Returns the id when signed in, null when definitely signed out, and
- * undefined when auth state cannot be determined (e.g. a client without
- * getSession) — callers then proceed and let RLS be the boundary.
- */
-async function resolveUserId(supabase: any, userId?: string): Promise<string | null | undefined> {
-  if (userId) return userId;
-  try {
-    const auth = supabase?.auth;
-    if (!auth || typeof auth.getSession !== 'function') return undefined;
-    const res = await auth.getSession();
-    const uid = res?.data?.session?.user?.id ?? res?.data?.user?.id ?? null;
-    if (typeof uid === 'string' && uid) return uid;
-    if (res && typeof res === 'object' && 'data' in res) return null; // signed out
-    return undefined;
-  } catch {
-    return undefined;
-  }
-}
-
-/**
- * Pull all `srs_progress` rows for the signed-in user, paginated.
- * Returns null when signed out, when Supabase is unconfigured, or on
- * any error — callers simply keep their local store. Malformed rows
- * are skipped individually.
+ * Pull all `srs_progress` rows for the signed-in user from /api/srs.
+ * The userId argument is accepted for backward compatibility — the server
+ * derives the user from the session cookie. Returns null when signed out
+ * or on any error; callers simply keep their local store.
  */
 export async function loadRemoteProgress(
-  userId?: string,
+  _userId?: string,
 ): Promise<SrsProgressMap | null> {
+  void _userId;
   try {
-    const supabase = tryCreateClient();
-    if (!supabase) return null;
-
-    const uid = await resolveUserId(supabase, userId);
-    if (uid === null) return null; // signed out: guests never sync
+    const res = await fetch('/api/srs', { credentials: 'same-origin', cache: 'no-store' });
+    if (!res.ok) return null;
+    const body = await res.json().catch(() => null);
+    const rows: unknown = body?.entries;
+    if (!Array.isArray(rows)) return null;
 
     const result: SrsProgressMap = {};
-
-    for (let from = 0; ; from += PAGE_SIZE) {
-      let query = supabase.from(TABLE).select('user_id, card_key, box, due_on, updated_at, client_id');
-      if (uid && query && typeof query.eq === 'function') {
-        query = query.eq('user_id', uid);
-      }
-      if (query && typeof query.range === 'function') {
-        query = query.range(from, from + PAGE_SIZE - 1);
-      }
-
-      const res = await query;
-      if (!res || res.error) return null;
-
-      const rows: unknown = res.data;
-      if (!Array.isArray(rows)) return null;
-
-      for (const row of rows) {
-        const entry = normalizeEntry(row);
-        if (!entry || !entry.updatedAt) continue; // malformed remote row: skip it
-        const r = row as Record<string, unknown>;
-        const cardKey = r.card_key ?? r.cardKey ?? r.key;
-        if (typeof cardKey !== 'string' || !cardKey) continue;
-        if (uid && typeof r.user_id === 'string' && r.user_id && r.user_id !== uid) continue;
-        result[cardKey] = {
-          box: entry.box,
-          due: entry.due,
-          updatedAt: entry.updatedAt,
-          clientId: entry.clientId ?? '',
-        };
-      }
-
-      if (rows.length < PAGE_SIZE) break;
+    for (const row of rows) {
+      const entry = normalizeEntry(row);
+      if (!entry || !entry.updatedAt) continue; // malformed remote row: skip it
+      const r = row as Record<string, unknown>;
+      const cardKey = r.card_key ?? r.cardKey ?? r.key;
+      if (typeof cardKey !== 'string' || !cardKey) continue;
+      result[cardKey] = {
+        box: entry.box,
+        due: entry.due,
+        updatedAt: entry.updatedAt,
+        clientId: entry.clientId ?? '',
+      };
     }
-
     return result;
   } catch {
     return null;
@@ -366,19 +309,15 @@ export async function pushProgress(
 
     const rows = toPushRows(entries).map(([, row]) => row);
     if (rows.length === 0) return;
+    void userId; // server derives the user from the session cookie
 
-    const supabase = tryCreateClient();
-    if (!supabase) return;
-
-    const uid = await resolveUserId(supabase, userId);
-    if (uid === null) return; // signed out: stops pushing immediately
-
-    const payload: PushRow[] = uid ? rows.map((row) => ({ ...row, user_id: uid })) : rows;
-
-    const res = await supabase
-      .from(TABLE)
-      .upsert(payload, { onConflict: 'user_id,card_key' });
-    void res; // errors (offline, RLS, missing table) leave the card dirty for the next sync
+    await fetch('/api/srs', {
+      method: 'PUT',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ entries: rows }),
+    });
+    // Network/401 errors leave the card dirty for the next sync attempt.
   } catch {
     // fail soft: local marks are already saved, sync retries on next mount
   }

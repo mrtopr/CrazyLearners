@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { neon } from '@neondatabase/serverless';
+import { getSql, type Sql } from '@/lib/db';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,38 +14,6 @@ export const dynamic = 'force-dynamic';
  * DB error) it reports stored:false and the client keeps its
  * localStorage copy, so the form can never break.
  */
-
-type Sql = ReturnType<typeof neon>;
-
-function getSql(): Sql | null {
-  // The Vercel↔Neon integration may expose the connection under plain
-  // names (DATABASE_URL, POSTGRES_URL…) or project-prefixed ones
-  // (CRAZY_LEARNERS_DATABASE_URL…). Accept exact names first, then any
-  // env var whose name ends in DATABASE_URL / POSTGRES_URL.
-  const exact = [
-    process.env.DATABASE_URL,
-    process.env.POSTGRES_URL,
-    process.env.POSTGRES_PRISMA_URL,
-    process.env.NEON_DATABASE_URL,
-    process.env.DATABASE_URL_UNPOOLED,
-  ];
-  let url = exact.find((v) => v?.trim())?.trim() || '';
-  if (!url) {
-    const prefixedDb = Object.entries(process.env).find(
-      ([k, v]) => /(^|_)DATABASE_URL$/.test(k) && v?.trim(),
-    );
-    const prefixedPg = Object.entries(process.env).find(
-      ([k, v]) => /(^|_)POSTGRES_URL$/.test(k) && v?.trim(),
-    );
-    url = (prefixedDb?.[1] || prefixedPg?.[1] || '').trim();
-  }
-  if (!url) return null;
-  try {
-    return neon(url);
-  } catch {
-    return null;
-  }
-}
 
 async function ensureTable(sql: Sql) {
   await sql`

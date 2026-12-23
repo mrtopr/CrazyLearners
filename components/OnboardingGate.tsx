@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { useAuth } from '@/lib/auth-context';
+import { useAuth, type AuthProfile } from '@/lib/auth-context';
 import { useStudyStore, type ClassGrade, type StreamType } from '@/lib/study-store';
 
 const VALID_STREAMS: StreamType[] = ['JEE', 'NEET', 'Both', 'Foundation'];
@@ -21,7 +21,7 @@ export function OnboardingGate({ children }: { children: React.ReactNode }) {
   const { user, profile: authProfile, initialized } = useAuth();
   const { profile, updateProfile, mounted } = useStudyStore();
 
-  const meta = user?.user_metadata ?? {};
+  const meta: Partial<AuthProfile> = authProfile ?? {};
   const metaStream = typeof meta.stream === 'string' ? meta.stream : undefined;
   const metaGrade = meta.class_grade != null ? String(meta.class_grade) : undefined;
   const metaYear = meta.target_year != null ? String(meta.target_year) : undefined;
