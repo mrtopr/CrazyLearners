@@ -57,8 +57,11 @@ export interface DatasetMeta {
   subjects: SubjectMeta[];
 }
 
+export type ExamTrack = "jee" | "neet";
+
 export interface QuestionFilters {
   subject: SubjectId | string;
+  exam?: ExamTrack;
   chapter?: string;
   topic?: string;
   year?: number;

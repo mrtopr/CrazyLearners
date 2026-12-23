@@ -48,6 +48,10 @@ next-env.d.ts
 /data/*.json
 /.cache/
 *.pkl
+# generated copies of the base banks (prepared locally for builds/deploys)
+/public/pyq-data/physics.json
+/public/pyq-data/chemistry.json
+/public/pyq-data/mathematics.json
 
 # python (dataset exporter)
 /__pycache__/

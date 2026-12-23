@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { getQuestions, isSubjectId, searchableText } from "@/lib/dataset";
+import { filterQuestionsByExam, getQuestions, searchableText } from "@/lib/dataset";
 import type { QuestionFilters, QuestionsResponse } from "@/lib/types";
 
 export const runtime = "nodejs";
@@ -11,6 +11,7 @@ const MAX_PAGE_SIZE = 50;
 
 const QuerySchema = z.object({
   subject: z.string().min(1).max(40).optional(),
+  exam: z.enum(["jee", "neet"]).optional(),
   chapter: z.string().min(1).max(120).optional(),
   chapterId: z.string().min(1).max(120).optional(),
   topic: z.string().min(1).max(120).optional(),
@@ -46,10 +47,11 @@ export async function GET(request: NextRequest) {
   const q = parsed.data;
 
   const subjectParam = (q.subject ?? "physics").toLowerCase();
-  const subject = isSubjectId(subjectParam) ? subjectParam : subjectParam; // allow known + future subject ids; loader returns [] safely
+  const subject = subjectParam; // allow known + future subject ids; loader returns [] safely
 
   const filters: QuestionFilters = {
     subject,
+    exam: q.exam,
     chapter: q.chapter,
     chapterId: q.chapterId,
     topic: q.topic,
@@ -68,6 +70,9 @@ export async function GET(request: NextRequest) {
   const limit = wantAll ? MAX_LIMIT : Math.min(requestedLimit, MAX_LIMIT);
 
   let questions = await getQuestions(subject, request.url);
+  if (filters.exam) {
+    questions = filterQuestionsByExam(questions, filters.exam);
+  }
 
   if (filters.chapter) {
     questions = questions.filter((item) => item.chapter === filters.chapter);
@@ -111,7 +116,7 @@ export async function GET(request: NextRequest) {
     applied: { ...filters, page, limit: effectiveLimit, pageSize: effectiveLimit },
   };
 
-  const etag = 'W/"q-' + Buffer.from(JSON.stringify([subject, page, effectiveLimit, body.total, filters.chapter||'', filters.chapterId||'', filters.topic||'', filters.year||'', filters.difficulty||'', filters.type||'', filters.classLevel||'', filters.board||'', filters.search||''])).toString('base64').slice(0, 48) + '"';
+  const etag = 'W/"q-' + Buffer.from(JSON.stringify([subject, page, effectiveLimit, body.total, filters.exam||'', filters.chapter||'', filters.chapterId||'', filters.topic||'', filters.year||'', filters.difficulty||'', filters.type||'', filters.classLevel||'', filters.board||'', filters.search||''])).toString('base64').slice(0, 48) + '"';
   if (request.headers.get('if-none-match') === etag) {
     return new NextResponse(null, { status: 304, headers: { ETag: etag, 'Cache-Control': 'public, max-age=60, s-maxage=3600, stale-while-revalidate=86400' } });
   }

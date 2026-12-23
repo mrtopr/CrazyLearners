@@ -3,6 +3,21 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.2.5 — Exam switch updates Practice & Tests everywhere (23 Dec 2026)
+
+- **Switching JEE ↔ NEET now changes the question bank too:** Practice and
+  Tests show only that exam's questions, chapters, years and papers.
+- **JEE sees Mathematics; NEET sees Biology instead:** the subject cards and
+  test presets switch live from the sidebar — JEE: Physics, Chemistry,
+  Mathematics; NEET: Physics, Chemistry, Biology.
+- **Practice filters reset cleanly on exam switch:** choosing a subject shows
+  only your exam's chapters and topics (no more empty NEET lists built from JEE
+  chapters, or mixed JEE + NEET Physics/Chemistry questions).
+- **Tests (CBT) follow your stream:** Quick Sprint presets and counts match the
+  selected exam, and the Full Official Paper list shows JEE papers for JEE or
+  NEET papers for NEET.
+- **Accurate question counts** in Practice for every subject and exam.
+
 ## v1.2.4 — Smarter practice setup + check-answer flow (23 Dec 2026)
 
 - **Choose your answer, then press Check answer:** practice no longer reveals the

@@ -1,11 +1,12 @@
 ﻿import fs from "node:fs";
 import path from "node:path";
-import type { DatasetMeta, Question } from "@/lib/types";
-// meta.json is small (~60 KB) and committed, so it can be bundled directly.
-// The 24 MB question banks stay out of the bundle and are served as static
-// assets from /pyq-data/*.json (see scripts/prepare-build-data.mjs) — that
-// keeps the serverless/Worker bundle small on every host.
-import metaJson from "../data/meta.json";
+import type { DatasetMeta, ExamTrack, Question } from "@/lib/types";
+// meta.json is small (~600 KB) and committed under public/ so the client can
+// fetch it statically and the server can bundle it. The 24 MB question banks
+// stay out of the bundle and are served as static assets from
+// /pyq-data/*.json (see scripts/prepare-build-data.mjs) — that keeps the
+// serverless/Worker bundle small on every host.
+import metaJson from "../public/pyq-data/meta.json";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 
@@ -20,6 +21,24 @@ export function isSubjectId(value: string): value is SupportedSubjectId {
 
 export function getDatasetMeta(): DatasetMeta {
   return metaJson as unknown as DatasetMeta;
+}
+
+/**
+ * A question's `exam` field is e.g. "jee-main", "jee", "neet" — match both
+ * the short tag and hyphenated variants so exam filters stay future-proof.
+ */
+export function matchesExamTrack(examValue: string | undefined, track: ExamTrack): boolean {
+  const value = String(examValue || "").trim().toLowerCase();
+  if (!value) return false;
+  if (track === "jee") {
+    return value === "jee" || value.startsWith("jee-") || value.startsWith("jee ");
+  }
+  return value === "neet" || value.startsWith("neet-") || value.startsWith("neet ");
+}
+
+export function filterQuestionsByExam(questions: Question[], exam?: ExamTrack): Question[] {
+  if (!exam) return questions;
+  return questions.filter((question) => matchesExamTrack(question.exam, exam));
 }
 
 const questionCache = new Map<string, Question[]>();
@@ -58,12 +77,42 @@ function mergeUnique(base: Question[], extra: Question[]): Question[] {
   for (const q of [...base, ...extra]) {
     if (!q || !q.question) continue;
     const id = String(q.id || "").trim();
-    const key = id ? `id:${id}` : `fp:${fingerprint(q)}`;
+    // Some banks reuse the same id across chapters (e.g. NEET biology `q1`,
+    // `q2` per chapter), so only treat identical id + content as duplicates.
+    const key = id ? `id:${id}::${fingerprint(q)}` : `fp:${fingerprint(q)}`;
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(q);
   }
   return out;
+}
+
+/**
+ * Question ids are used as answer-map keys in React practice/test windows, so
+ * ids repeated across chapters would merge two answers into one. Keep the
+ * first occurrence untouched and qualify later collisions with their chapter.
+ */
+function ensureUniqueIds(questions: Question[]): Question[] {
+  const seen = new Set<string>();
+  let changed = false;
+  const out = questions.map((q) => {
+    const originalId = String(q.id || "").trim();
+    if (!originalId) return q;
+    let uniqueId = originalId;
+    if (seen.has(uniqueId)) {
+      const chapterSlug = String(q.chapter || "question").trim() || "question";
+      uniqueId = `${originalId}::${chapterSlug}`;
+      let suffix = 2;
+      while (seen.has(uniqueId)) {
+        uniqueId = `${originalId}::${chapterSlug}#${suffix}`;
+        suffix += 1;
+      }
+      changed = true;
+    }
+    seen.add(uniqueId);
+    return uniqueId === originalId ? q : { ...q, id: uniqueId };
+  });
+  return changed ? out : questions;
 }
 
 async function loadAddonFiles(subject: string, baseUrl?: string): Promise<Question[]> {
@@ -154,8 +203,9 @@ export async function getQuestions(subject: string, baseUrl?: string): Promise<Q
       questions = mergeUnique(Array.isArray(questions) ? questions : [], addons);
     }
 
-    questionCache.set(key, questions);
-    return questions;
+    const normalized = ensureUniqueIds(Array.isArray(questions) ? questions : []);
+    questionCache.set(key, normalized);
+    return normalized;
   })();
 
   questionLoads.set(key, load);

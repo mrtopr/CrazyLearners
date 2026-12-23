@@ -25,7 +25,7 @@ import {
 } from 'lucide-react';
 import pyqsRaw from '@/db/pyqs.json';
 import { PYQ_PAPERS, JEEHUB_SHIFT_PAPERS } from '@/lib/catalog';
-import { useStudyStore } from '@/lib/study-store';
+import { useStudyStore, type StreamType } from '@/lib/study-store';
 import {
   buildCBTAnalysis,
   clearCBTPrepHistory,
@@ -49,11 +49,27 @@ interface NormalizedOption {
   imgUrl?: string | null;
 }
 
+type ExamTrackKey = 'jee' | 'neet';
+
+function trackFromExamLabel(label: string): ExamTrackKey | null {
+  const value = String(label || '').toLowerCase();
+  if (value.includes('neet')) return 'neet';
+  if (value.includes('jee')) return 'jee';
+  return null;
+}
+
+function paperMatchesStream(examTitle: string, stream: StreamType): boolean {
+  if (stream === 'JEE') return trackFromExamLabel(examTitle) === 'jee';
+  if (stream === 'NEET') return trackFromExamLabel(examTitle) === 'neet';
+  return true;
+}
+
 interface NormalizedQuestion {
   id: string;
   subject: string;
   chapter: string;
   examLabel: string;
+  examTrack: ExamTrackKey | null;
   difficulty: string;
   text: string;
   imgUrl?: string | null;
@@ -92,6 +108,7 @@ const CURATED_QUESTIONS: NormalizedQuestion[] = (
   // or year, so they are never mistaken for official previous-year papers
   // (those live in /pyqs and the full shift papers below).
   examLabel: 'Curated Practice',
+  examTrack: trackFromExamLabel(q.exam_type),
   difficulty: q.difficulty,
   text: q.question_text,
   isNumerical: false,
@@ -125,6 +142,7 @@ function normalizeJeeHubQuestions(rawList: JeeHubRawQuestion[], examTitle: strin
       subject: examTitle.includes('NEET') ? 'NEET UG' : 'Full Paper',
       chapter: `Question ${item.question_number || idx + 1}`,
       examLabel: examTitle,
+      examTrack: trackFromExamLabel(examTitle),
       difficulty: 'Official Shift',
       text: item.question_value?.text || 'Refer to the diagram below:',
       imgUrl: item.question_value?.img_url || null,
@@ -136,6 +154,47 @@ function normalizeJeeHubQuestions(rawList: JeeHubRawQuestion[], examTitle: strin
 }
 
 type PresetMode = 'ALL' | 'JEE' | 'NEET' | 'Physics' | 'Chemistry' | 'Maths' | 'Biology';
+
+const PRESET_LABELS: Record<PresetMode, string> = {
+  ALL: 'All',
+  JEE: 'All JEE',
+  NEET: 'All NEET',
+  Physics: 'Physics',
+  Chemistry: 'Chemistry',
+  Maths: 'Maths',
+  Biology: 'Biology',
+};
+
+function modesForStream(stream: StreamType): PresetMode[] {
+  if (stream === 'JEE') return ['JEE', 'Physics', 'Chemistry', 'Maths'];
+  if (stream === 'NEET') return ['NEET', 'Physics', 'Chemistry', 'Biology'];
+  return ['ALL', 'JEE', 'NEET', 'Physics', 'Chemistry', 'Maths', 'Biology'];
+}
+
+function streamDefaultMode(stream: StreamType): PresetMode {
+  if (stream === 'JEE') return 'JEE';
+  if (stream === 'NEET') return 'NEET';
+  return 'ALL';
+}
+
+function filterCuratedByMode(mode: PresetMode, stream: StreamType): NormalizedQuestion[] {
+  const streamTrack: ExamTrackKey | null =
+    stream === 'JEE' ? 'jee' : stream === 'NEET' ? 'neet' : null;
+  const exam: ExamTrackKey | null =
+    mode === 'JEE' ? 'jee' : mode === 'NEET' ? 'neet' : streamTrack;
+  const pool = exam
+    ? CURATED_QUESTIONS.filter((question) => question.examTrack === exam)
+    : CURATED_QUESTIONS;
+
+  if (mode === 'JEE') return pool.filter((question) => question.subject !== 'Biology');
+  if (mode === 'NEET') return pool.filter((question) => question.subject !== 'Maths');
+  if (mode === 'Physics' || mode === 'Chemistry' || mode === 'Maths' || mode === 'Biology') {
+    return pool.filter((question) => question.subject === mode);
+  }
+  if (exam === 'jee') return pool.filter((question) => question.subject !== 'Biology');
+  if (exam === 'neet') return pool.filter((question) => question.subject !== 'Maths');
+  return pool;
+}
 
 interface QState {
   visited: boolean;
@@ -152,20 +211,31 @@ function CBTInner() {
   const matchedPaper = PYQ_PAPERS.find((p) => p.id === paperId);
   const matchedShift = JEEHUB_SHIFT_PAPERS.find((s) => s.slug === sqpSlug);
 
+  const { profile, recordCBTAttempt, togglePaperAttempted, attemptedPapers } = useStudyStore();
+  const stream = profile.stream;
+  const streamMode = streamDefaultMode(stream);
+  const streamSprintModes = modesForStream(stream);
+  const paperCompatible = !matchedShift || paperMatchesStream(matchedShift.exam, stream);
+  // A full paper link stays active only while its exam matches the selected stream.
+  const activeShift = matchedShift && paperCompatible ? matchedShift : null;
+
   const initialMode: PresetMode =
-    matchedPaper?.type === 'NEET'
-      ? 'NEET'
-      : matchedPaper?.type === 'JEE Main' || matchedPaper?.type === 'JEE Adv.'
-      ? 'JEE'
-      : 'ALL';
+    streamMode !== 'ALL'
+      ? streamMode
+      : matchedPaper?.type === 'NEET'
+        ? 'NEET'
+        : matchedPaper?.type === 'JEE Main' || matchedPaper?.type === 'JEE Adv.'
+          ? 'JEE'
+          : 'ALL';
 
   const [mode, setMode] = useState<PresetMode>(initialMode);
+  const activeMode: PresetMode = streamSprintModes.includes(mode) ? mode : streamMode;
   const [sqpQuestions, setSqpQuestions] = useState<NormalizedQuestion[] | null>(null);
   const [loadingSqp, setLoadingSqp] = useState(false);
 
   const [currentIdx, setCurrentIdx] = useState(0);
   const [qState, setQState] = useState<Record<number, QState>>({ 0: { visited: true, marked: false } });
-  const [timeLeft, setTimeLeft] = useState(matchedShift ? matchedShift.durationMin * 60 : 1800);
+  const [timeLeft, setTimeLeft] = useState(activeShift ? activeShift.durationMin * 60 : 1800);
   const [isPaused, setIsPaused] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [paletteOpen, setPaletteOpen] = useState(false);
@@ -176,7 +246,7 @@ function CBTInner() {
   type CBTPhase = 'setup' | 'instructions' | 'testing' | 'submitted';
   const [phase, setPhase] = useState<CBTPhase>('setup');
   const [testKind, setTestKind] = useState<'full' | 'sprint'>(
-    sqpSlug && matchedShift ? 'full' : 'sprint',
+    sqpSlug && matchedShift && paperMatchesStream(matchedShift.exam, stream) ? 'full' : 'sprint',
   );
   const [candidateName, setCandidateName] = useState('');
   const [sprintDurationMin, setSprintDurationMin] = useState(30);
@@ -201,10 +271,8 @@ function CBTInner() {
     setHistory(loadCBTPrepHistory());
   }, []);
 
-  const { recordCBTAttempt, togglePaperAttempted, attemptedPapers } = useStudyStore();
-
   useEffect(() => {
-    if (!sqpSlug || !matchedShift) {
+    if (!sqpSlug || !matchedShift || !paperMatchesStream(matchedShift.exam, stream)) {
       setSqpQuestions(null);
       return;
     }
@@ -240,15 +308,12 @@ function CBTInner() {
     return () => {
       active = false;
     };
-  }, [sqpSlug, matchedShift]);
+  }, [sqpSlug, matchedShift, stream]);
 
   const questions = useMemo(() => {
     if (sqpQuestions && sqpQuestions.length > 0) return sqpQuestions;
-    if (mode === 'ALL') return CURATED_QUESTIONS;
-    if (mode === 'JEE') return CURATED_QUESTIONS.filter((q) => q.subject !== 'Biology');
-    if (mode === 'NEET') return CURATED_QUESTIONS.filter((q) => q.subject !== 'Maths');
-    return CURATED_QUESTIONS.filter((q) => q.subject === mode);
-  }, [mode, sqpQuestions]);
+    return filterCuratedByMode(activeMode, stream);
+  }, [activeMode, sqpQuestions, stream]);
 
   const activeQuestion = questions[currentIdx] || questions[0];
 
@@ -404,8 +469,11 @@ function CBTInner() {
     setLastAnalysis(a);
 
     const paperTitle =
-      matchedShift?.title || matchedPaper?.title || `CrazyLearners ${mode} Practice Sprint`;
-    const examType = matchedShift?.exam || matchedPaper?.type || mode;
+      activeShift?.title || matchedPaper?.title || `CrazyLearners ${activeMode} Practice Sprint`;
+    const examType =
+      activeShift?.exam ||
+      matchedPaper?.type ||
+      (stream === 'JEE' || stream === 'NEET' ? `${stream} · ${activeMode}` : activeMode);
 
     recordCBTAttempt({
       paperTitle,
@@ -433,8 +501,8 @@ function CBTInner() {
       paperTitle,
       examType,
       kindLabel: testKind === 'full' ? 'Full Official Paper' : 'Quick Sprint',
-      sqpSlug: matchedShift?.slug || null,
-      sprintMode: testKind === 'sprint' ? mode : null,
+      sqpSlug: activeShift?.slug || null,
+      sprintMode: testKind === 'sprint' ? activeMode : null,
       score: a.score,
       maxScore: a.maxScore,
       scorePct: a.scorePct,
@@ -575,17 +643,12 @@ function CBTInner() {
     setPhase('setup');
   };
 
-  const countForMode = (m: PresetMode) =>
-    m === 'ALL'
-      ? CURATED_QUESTIONS.length
-      : m === 'JEE'
-        ? CURATED_QUESTIONS.filter((q) => q.subject !== 'Biology').length
-        : m === 'NEET'
-          ? CURATED_QUESTIONS.filter((q) => q.subject !== 'Maths').length
-          : CURATED_QUESTIONS.filter((q) => q.subject === m).length;
+  const countForMode = (m: PresetMode) => filterCuratedByMode(m, stream).length;
+  const streamBankCount = filterCuratedByMode(streamMode, stream).length;
 
-  const paperExams = ['All', ...Array.from(new Set(JEEHUB_SHIFT_PAPERS.map((p) => p.exam)))];
-  const filteredPapers = JEEHUB_SHIFT_PAPERS.filter((p) => {
+  const streamPapers = JEEHUB_SHIFT_PAPERS.filter((paper) => paperMatchesStream(paper.exam, stream));
+  const paperExams = ['All', ...Array.from(new Set(streamPapers.map((p) => p.exam)))];
+  const filteredPapers = streamPapers.filter((p) => {
     if (paperExamFilter !== 'All' && p.exam !== paperExamFilter) return false;
     const q = paperSearch.trim().toLowerCase();
     return !q || p.title.toLowerCase().includes(q);
@@ -596,14 +659,14 @@ function CBTInner() {
   const canViewGuidelines =
     testKind === 'sprint'
       ? questions.length > 0
-      : !!matchedShift && !loadingSqp && (sqpQuestions?.length || 0) > 0;
+      : !!matchedShift && paperCompatible && !loadingSqp && (sqpQuestions?.length || 0) > 0;
   const setupTestTitle =
     testKind === 'full'
-      ? matchedShift?.title || 'Select a full official paper'
-      : matchedPaper?.title || `CrazyLearners ${mode} Practice Sprint`;
+      ? (paperCompatible ? matchedShift?.title : undefined) || 'Select a full official paper'
+      : matchedPaper?.title || `CrazyLearners ${activeMode} Practice Sprint`;
 
   if (loadingSqp && phase !== 'setup') {
-    return <CBTSimulatorSkeleton title={`Loading ${matchedShift?.title || 'exam paper'}…`} />;
+    return <CBTSimulatorSkeleton title={`Loading ${activeShift?.title || 'exam paper'}…`} />;
   }
 
   // ── Stage 1: candidate details + test selection ──
@@ -649,7 +712,7 @@ function CBTInner() {
                 >
                   <span className="block text-sm font-bold" style={{ color: 'var(--text-1)' }}>Full Official Paper</span>
                   <span className="mt-1 block text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-                    {JEEHUB_SHIFT_PAPERS.length} official shift sets with real duration and marking.
+                    {streamPapers.length} official shift sets of your exam with real duration and marking.
                   </span>
                 </button>
                 <button
@@ -658,7 +721,7 @@ function CBTInner() {
                   aria-checked={testKind === 'sprint'}
                   onClick={() => {
                     setTestKind('sprint');
-                    if (sqpSlug) handleModeSwitch(mode);
+                    if (sqpSlug) handleModeSwitch(activeMode);
                   }}
                   className="cursor-pointer rounded-2xl border p-4 text-left transition"
                   style={{
@@ -668,7 +731,7 @@ function CBTInner() {
                 >
                   <span className="block text-sm font-bold" style={{ color: 'var(--text-1)' }}>Quick Sprint by Subject</span>
                   <span className="mt-1 block text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-                    Curated practice bank ({CURATED_QUESTIONS.length} questions) filtered by subject.
+                    {stream === 'JEE' ? 'JEE' : stream === 'NEET' ? 'NEET' : 'Curated'} practice bank ({streamBankCount} questions) filtered by subject.
                   </span>
                 </button>
               </div>
@@ -748,8 +811,8 @@ function CBTInner() {
                     Sprint subject
                   </p>
                   <div className="flex flex-wrap gap-2">
-                    {(['ALL', 'JEE', 'NEET', 'Physics', 'Chemistry', 'Maths', 'Biology'] as PresetMode[]).map((m) => {
-                      const active = mode === m;
+                    {streamSprintModes.map((m) => {
+                      const active = activeMode === m;
                       return (
                         <button
                           key={m}
@@ -765,7 +828,7 @@ function CBTInner() {
                             borderColor: active ? 'var(--brand)' : 'var(--border-1)',
                           }}
                         >
-                          {m} · {countForMode(m)} Qs
+                          {PRESET_LABELS[m]} · {countForMode(m)} Qs
                         </button>
                       );
                     })}
@@ -810,7 +873,7 @@ function CBTInner() {
                   <dt style={{ color: 'var(--text-3)' }}>Duration</dt>
                   <dd className="font-semibold" style={{ color: 'var(--text-1)' }}>
                     {testKind === 'full' ? (
-                      matchedShift ? `${matchedShift.durationMin} minutes` : 'Select a paper'
+                      matchedShift && paperCompatible ? `${matchedShift.durationMin} minutes` : 'Select a paper'
                     ) : (
                       <select
                         aria-label="Sprint duration"
@@ -1202,7 +1265,7 @@ function CBTInner() {
               </h1>
               <p className="text-sm mt-1" style={{ color: 'var(--text-3)' }}>
                 {candidateName.trim() ? `${candidateName.trim()} · ` : ''}
-                {matchedShift?.title || matchedPaper?.title || `CrazyLearners ${mode} Mock Sprint`} · Saved to Study Desk &amp; local test history
+                {activeShift?.title || matchedPaper?.title || `CrazyLearners ${activeMode} Mock Sprint`} · Saved to Study Desk &amp; local test history
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2.5">
@@ -1475,7 +1538,7 @@ function CBTInner() {
           </button>
           <div className="min-w-0">
             <p className="text-sm font-bold truncate" style={{ color: 'var(--text-1)' }}>
-              {matchedShift?.title || matchedPaper?.title || 'NTA-Style CBT Practice Simulator'}
+              {activeShift?.title || matchedPaper?.title || 'NTA-Style CBT Practice Simulator'}
             </p>
             <p className="text-[11px] truncate hidden sm:block" style={{ color: 'var(--text-3)' }}>
               Marking: +4 Correct · -1 Incorrect · 0 Unattempted
@@ -1528,7 +1591,7 @@ function CBTInner() {
       >
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span className="badge badge-neutral">
-            {testKind === 'full' ? 'Full Official Paper' : `Quick Sprint · ${mode}`}
+            {testKind === 'full' ? 'Full Official Paper' : `Quick Sprint · ${activeMode}`}
           </span>
           {candidateName.trim() && <span className="badge badge-cobalt">{candidateName.trim()}</span>}
           <span className="hidden sm:inline" style={{ color: 'var(--text-3)' }}>
@@ -1822,10 +1885,17 @@ function CBTInner() {
   );
 }
 
+function CBTStreamKeyed() {
+  const { profile } = useStudyStore();
+  // Remount the CBT window per exam stream so switching JEE ↔ NEET resets
+  // test selection, subject presets and any in-progress attempt cleanly.
+  return <CBTInner key={profile.stream} />;
+}
+
 export default function CBTClient() {
   return (
     <Suspense fallback={<CBTSimulatorSkeleton />}>
-      <CBTInner />
+      <CBTStreamKeyed />
     </Suspense>
   );
 }

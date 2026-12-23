@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { PracticeWindow } from "@/components/PracticeWindow";
-import { useStudyStore } from "@/lib/study-store";
+import { useStudyStore, type StreamType } from "@/lib/study-store";
 import type {
   DatasetMeta,
   Question,
@@ -42,8 +42,21 @@ function shuffled<T>(items: T[]): T[] {
 
 export default function PyqClient({ meta }: PyqClientProps) {
   const { profile } = useStudyStore();
-  const stream = profile.stream;
+  // Remounting per stream clears exam-specific filters and any running
+  // practice set, so switching JEE ↔ NEET never keeps old questions/filters.
+  return <PyqSetup key={profile.stream} meta={meta} stream={profile.stream} />;
+}
+
+function PyqSetup({ meta, stream }: { meta: DatasetMeta; stream: StreamType }) {
   const availableSubjects = STREAM_SUBJECTS[stream] ?? STREAM_SUBJECTS.JEE;
+  const examKey = stream === "JEE" ? "jee" : stream === "NEET" ? "neet" : "all";
+
+  const [examMeta, setExamMeta] = useState<{
+    key: typeof examKey;
+    meta: DatasetMeta;
+  } | null>(null);
+  const metaReady = examMeta?.key === examKey;
+  const activeMeta: DatasetMeta = metaReady && examMeta ? examMeta.meta : meta;
 
   const [scope, setScope] = useState<CbtScope>("all");
   const [chapter, setChapter] = useState("");
@@ -64,6 +77,27 @@ export default function PyqClient({ meta }: PyqClientProps) {
   const [loadProgress, setLoadProgress] = useState("");
   const [loadError, setLoadError] = useState("");
 
+  // Load the exam-specific metadata (chapters/topics/counts) for the current
+  // stream so JEE never sees NEET chapters and vice versa.
+  useEffect(() => {
+    let cancelled = false;
+    const url = examKey === "all" ? "/pyq-data/meta.json" : `/pyq-data/meta-${examKey}.json`;
+    fetch(url)
+      .then((response) => {
+        if (!response.ok) throw new Error("meta fetch failed");
+        return response.json() as Promise<DatasetMeta>;
+      })
+      .then((data) => {
+        if (!cancelled) setExamMeta({ key: examKey, meta: data });
+      })
+      .catch(() => {
+        if (!cancelled) setExamMeta(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [examKey]);
+
   // If the student switches stream while a subject is selected, fall back to All.
   const activeScope: CbtScope =
     scope !== "all" && availableSubjects.includes(scope)
@@ -72,12 +106,12 @@ export default function PyqClient({ meta }: PyqClientProps) {
   const scopedSubjects: SubjectId[] =
     activeScope === "all" ? availableSubjects : [activeScope];
   const subjectMeta =
-    activeScope === "all"
+    activeScope === "all" || !metaReady
       ? null
-      : (meta.subjects.find((item) => item.id === activeScope) ?? null);
+      : (activeMeta.subjects.find((item) => item.id === activeScope) ?? null);
   const chapterOptions = subjectMeta?.chapters ?? [];
   const topicOptions = useMemo(() => {
-    if (!subjectMeta) return [];
+    if (!subjectMeta || !metaReady) return [];
     const chapters = chapter
       ? chapterOptions.filter((item) => item.id === chapter)
       : chapterOptions;
@@ -85,10 +119,11 @@ export default function PyqClient({ meta }: PyqClientProps) {
     chapters.forEach((item) => item.topics.forEach((entry) => topics.add(entry)));
     return [...topics].sort();
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [subjectMeta, chapter]);
+  }, [subjectMeta, chapter, metaReady]);
 
   const buildParams = (subjectId: SubjectId, limit: string) => {
     const params = new URLSearchParams({ subject: subjectId, page: "0", limit });
+    if (examKey !== "all") params.set("exam", examKey);
     if (activeScope !== "all") {
       if (chapter) params.set("chapter", chapter);
       if (topic) params.set("topic", topic);
@@ -175,7 +210,7 @@ export default function PyqClient({ meta }: PyqClientProps) {
       const scopeLabel =
         activeScope === "all"
           ? `Full practice (${availableSubjects
-              .map((id) => meta.subjects.find((item) => item.id === id)?.name ?? prettyLabel(id))
+              .map((id) => activeMeta.subjects.find((item) => item.id === id)?.name ?? prettyLabel(id))
               .join(" · ")})`
           : `${prettyLabel(activeScope)} PYQ practice`;
       setTitle(
@@ -216,17 +251,25 @@ export default function PyqClient({ meta }: PyqClientProps) {
   }
 
   const subjectName = (id: SubjectId) =>
-    meta.subjects.find((item) => item.id === id)?.name ?? prettyLabel(id);
+    activeMeta.subjects.find((item) => item.id === id)?.name ?? prettyLabel(id);
   const subjectCount = (id: SubjectId) =>
-    meta.subjects.find((item) => item.id === id)?.count.toLocaleString() ?? "";
+    metaReady
+      ? (activeMeta.subjects.find((item) => item.id === id)?.count.toLocaleString() ?? "0")
+      : "";
 
   const subjectCards: [CbtScope, string, string][] = [
-    ["all", "All subjects", `Split across ${availableSubjects.length} subjects`],
+    [
+      "all",
+      "All subjects",
+      metaReady
+        ? `Split across ${availableSubjects.length} subjects`
+        : "Loading questions…",
+    ],
     ...availableSubjects.map(
       (id): [CbtScope, string, string] => [
         id,
         subjectName(id),
-        `${subjectCount(id)} questions`,
+        metaReady ? `${subjectCount(id)} questions` : "Loading questions…",
       ],
     ),
   ];
@@ -298,14 +341,18 @@ export default function PyqClient({ meta }: PyqClientProps) {
           <FilterSelect
             label="Chapter"
             value={chapter}
-            disabled={activeScope === "all"}
+            disabled={!metaReady || activeScope === "all"}
             onChange={(value) => {
               setChapter(value);
               setTopic("");
             }}
           >
             <option value="">
-              {activeScope === "all" ? "Select a subject to filter chapters" : "All chapters"}
+              {!metaReady
+                ? "Loading chapters…"
+                : activeScope === "all"
+                  ? "Select a subject to filter chapters"
+                  : "All chapters"}
             </option>
             {chapterOptions.map((item) => (
               <option key={item.id} value={item.id}>
@@ -323,25 +370,25 @@ export default function PyqClient({ meta }: PyqClientProps) {
               ))}
             </FilterSelect>
           )}
-          <FilterSelect label="Year" value={year} onChange={setYear}>
+          <FilterSelect label="Year" value={year} onChange={setYear} disabled={!metaReady}>
             <option value="">All years</option>
-            {meta.years.filter((item) => item > 0).map((item) => (
+            {activeMeta.years.filter((item) => item > 0).map((item) => (
               <option key={item} value={item}>
                 {item}
               </option>
             ))}
           </FilterSelect>
-          <FilterSelect label="Difficulty" value={difficulty} onChange={setDifficulty}>
+          <FilterSelect label="Difficulty" value={difficulty} onChange={setDifficulty} disabled={!metaReady}>
             <option value="">Any difficulty</option>
-            {meta.difficulties.map((item) => (
+            {activeMeta.difficulties.map((item) => (
               <option key={item} value={item}>
                 {prettyLabel(item)}
               </option>
             ))}
           </FilterSelect>
-          <FilterSelect label="Question type" value={type} onChange={setType}>
+          <FilterSelect label="Question type" value={type} onChange={setType} disabled={!metaReady}>
             <option value="">Any type</option>
-            {meta.types.map((item) => (
+            {activeMeta.types.map((item) => (
               <option key={item} value={item}>
                 {item === "mcq"
                   ? "Single correct"
