@@ -3,6 +3,22 @@ import * as cheerio from 'cheerio';
 
 export const dynamic = 'force-dynamic';
 
+type Notice = {
+  id: string;
+  title: string;
+  date: string;
+  dateISO: string;
+  tag: string;
+  isNew: boolean;
+  link: string;
+};
+
+// The NTA archive page is >3 MB, which exceeds Next's 2 MB data-cache limit
+// (and logs a warning on every request). Keep a small in-memory copy of the
+// parsed notices for 60s instead — shared across visitors on this instance.
+let memoryCache: { at: number; notices: Notice[] } | null = null;
+const MEMORY_TTL_MS = 60_000;
+
 const PORTAL_FALLBACK = [
   { id: 'portal-jeemain', title: 'JEE Main — Official Portal (latest notices)', date: 'Official site', tag: 'JEE Main', link: 'https://jeemain.nta.ac.in' },
   { id: 'portal-neet', title: 'NEET UG — Official Portal (latest notices)', date: 'Official site', tag: 'NEET', link: 'https://neet.nta.nic.in' },
@@ -36,14 +52,25 @@ export async function GET(request: Request) {
       : 'public, s-maxage=60, stale-while-revalidate=300',
   };
 
+  if (!fresh && memoryCache && Date.now() - memoryCache.at < MEMORY_TTL_MS) {
+    return NextResponse.json(
+      {
+        success: true,
+        data: memoryCache.notices,
+        fetchedAt: new Date(memoryCache.at).toISOString(),
+        source: 'cache',
+        count: memoryCache.notices.length,
+      },
+      { headers: cacheHeaders },
+    );
+  }
+
   try {
     const response = await fetch('https://nta.ac.in/NoticeBoardArchive', {
       headers: {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
       },
-      ...(fresh
-        ? { cache: 'no-store' as const }
-        : { next: { revalidate: 60 } }),
+      cache: 'no-store',
     });
 
     if (!response.ok) {
@@ -53,15 +80,7 @@ export async function GET(request: Request) {
     const html = await response.text();
     const $ = cheerio.load(html);
 
-    const notices: Array<{
-      id: string;
-      title: string;
-      date: string;
-      dateISO: string;
-      tag: string;
-      isNew: boolean;
-      link: string;
-    }> = [];
+    const notices: Notice[] = [];
 
     // NTA archive rows: [serial | title | download]. Grab the newest 20.
     $('table tbody tr').slice(0, 20).each((index, element) => {
@@ -113,11 +132,13 @@ export async function GET(request: Request) {
       );
     }
 
+    memoryCache = { at: Date.now(), notices };
+
     return NextResponse.json(
       {
         success: true,
         data: notices,
-        fetchedAt: new Date().toISOString(),
+        fetchedAt: new Date(memoryCache.at).toISOString(),
         source: fresh ? 'live' : 'cache',
         count: notices.length,
       },

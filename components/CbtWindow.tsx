@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { RichContent } from "./RichContent";
-import type { Question, SubjectId } from "@/lib/types";
+import type { Question } from "@/lib/types";
 
 export interface CbtWindowProps {
   questions: Question[];
@@ -29,13 +29,25 @@ type PaletteStatus =
 
 type ReviewFilter = "all" | "correct" | "wrong" | "skipped" | "numerical";
 
-const SUBJECT_ORDER: SubjectId[] = ["physics", "chemistry", "mathematics"];
+type CbtSubject = "physics" | "chemistry" | "mathematics";
 
-const SUBJECT_LABEL: Record<SubjectId, string> = {
+const SUBJECT_ORDER: CbtSubject[] = ["physics", "chemistry", "mathematics"];
+
+const SUBJECT_LABEL: Record<CbtSubject, string> = {
   physics: "Physics",
   chemistry: "Chemistry",
   mathematics: "Mathematics",
 };
+
+function toCbtSubject(subject: string): CbtSubject {
+  return (SUBJECT_ORDER as string[]).includes(subject)
+    ? (subject as CbtSubject)
+    : "physics";
+}
+
+function subjectLabel(subject: string): string {
+  return SUBJECT_LABEL[subject as CbtSubject] ?? prettyLabel(subject);
+}
 
 const DIFFICULTY_STYLES: Record<string, string> = {
   easy: "bg-emerald-50 text-emerald-700 ring-emerald-200 dark:bg-emerald-500/10 dark:text-emerald-300 dark:ring-emerald-500/30",
@@ -114,7 +126,10 @@ export function CbtWindow({
   onExit,
   onRetake,
 }: CbtWindowProps) {
-  const [answers, setAnswers] = useState<Record<string, AnswerState>>({});
+  const [answers, setAnswers] = useState<Record<string, AnswerState>>(() => {
+    const first = questions[0];
+    return first ? { [first.id]: { ...emptyAnswer(), visited: true } } : {};
+  });
   const [current, setCurrent] = useState(0);
   const [submitted, setSubmitted] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
@@ -130,8 +145,8 @@ export function CbtWindow({
       ),
     [questions],
   );
-  const [activeTab, setActiveTab] = useState<SubjectId>(
-    () => questions[0]?.subject ?? "physics",
+  const [activeTab, setActiveTab] = useState<CbtSubject>(() =>
+    toCbtSubject(questions[0]?.subject ?? "physics"),
   );
 
   const question = questions[current];
@@ -142,31 +157,19 @@ export function CbtWindow({
   const timeLeft =
     durationSeconds === null ? null : durationSeconds - elapsed;
   const timerUrgent = timeLeft !== null && timeLeft <= 300;
+  // Auto-submit is derived during render instead of set in an effect:
+  // once a timed test runs out of time it counts as submitted.
+  const effectiveSubmitted = submitted || (timeLeft !== null && timeLeft <= 0);
 
   // Clock: drives the countdown (timed) and the elapsed display (practice).
   useEffect(() => {
-    if (submitted) return;
+    if (effectiveSubmitted) return;
     const timer = window.setInterval(() => setElapsed((value) => value + 1), 1000);
     return () => window.clearInterval(timer);
-  }, [submitted]);
+  }, [effectiveSubmitted]);
 
-  // Auto-submit when a timed test runs out of time.
-  useEffect(() => {
-    if (!submitted && timeLeft !== null && timeLeft <= 0) setSubmitted(true);
-  }, [submitted, timeLeft]);
-
-  // Mark the question being viewed as visited (palette turns red).
-  useEffect(() => {
-    if (!question) return;
-    setAnswers((previous) => {
-      const existing = previous[question.id];
-      if (existing?.visited) return previous;
-      return {
-        ...previous,
-        [question.id]: { ...(existing ?? emptyAnswer()), visited: true },
-      };
-    });
-  }, [question]);
+  // Question-as-visited is recorded when navigating (see jumpTo) and for the
+  // first question in the initial answers state — no effect needed.
 
   const counts = useMemo(() => {
     const result: Record<PaletteStatus, number> = {
@@ -189,8 +192,17 @@ export function CbtWindow({
     const target = questions[index];
     if (!target) return;
     setCurrent(index);
-    setActiveTab(target.subject);
+    setActiveTab(toCbtSubject(target.subject));
     setPaletteOpen(false);
+    // Mark the target as visited (palette turns red).
+    setAnswers((previous) => {
+      const existing = previous[target.id];
+      if (existing?.visited) return previous;
+      return {
+        ...previous,
+        [target.id]: { ...(existing ?? emptyAnswer()), visited: true },
+      };
+    });
   };
 
   const updateAnswer = (patch: Partial<AnswerState>) => {
@@ -256,7 +268,7 @@ export function CbtWindow({
     let mcqMarks = 0;
     let numericalAttempted = 0;
     const perSubject = new Map<
-      SubjectId,
+      string,
       { total: number; attempted: number; correct: number; wrong: number; marks: number }
     >();
 
@@ -335,7 +347,7 @@ export function CbtWindow({
   }
 
   /* ------------------------------ Results ------------------------------ */
-  if (submitted) {
+  if (effectiveSubmitted) {
     const reviewQuestions = questions
       .map((item, index) => ({ item, index, state: answers[item.id] ?? emptyAnswer() }))
       .filter(({ item, state }) => {
@@ -494,7 +506,7 @@ export function CbtWindow({
               >
                 <div className="mb-3 flex flex-wrap items-center gap-2">
                   <span className="rounded-lg bg-zinc-100 px-2.5 py-1 text-xs font-semibold text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300">
-                    Q{index + 1} · {SUBJECT_LABEL[item.subject]}
+                    Q{index + 1} · {subjectLabel(item.subject)}
                   </span>
                   {isNumerical ? (
                     <span className="rounded-lg bg-amber-50 px-2.5 py-1 text-xs font-semibold text-amber-700 ring-1 ring-amber-200 dark:bg-amber-500/10 dark:text-amber-300 dark:ring-amber-500/30">
@@ -680,7 +692,7 @@ export function CbtWindow({
               of {questions.length}
             </span>
             <span className="ml-auto flex flex-wrap items-center gap-1.5">
-              <Chip>{SUBJECT_LABEL[question.subject]}</Chip>
+              <Chip>{subjectLabel(question.subject)}</Chip>
               <Chip>{prettyLabel(question.chapter)}</Chip>
               {question.year > 0 && <Chip>{question.year}</Chip>}
               {question.difficulty && (

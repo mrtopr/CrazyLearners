@@ -1,156 +1,86 @@
 # CrazyLearners
 
-> Mobile-first PWA aggregating free, legally compliant JEE/NEET foundation study resources for Classes 9–12.
+> Free JEE, NEET & Class 9–12 study command centre — PYQs, chapter notes, NCERT textbooks, an NTA-style CBT simulator, flashcards, planner and live exam notices. No ads, mobile-first, dark mode by default.
 
-Next.js App Router PWA under the "Crazy Learners" personal brand that aggregates free, legally compliant study material for JEE/NEET foundation students (Classes 9–12): a PYQ library, notes, announcements and a daily blog. It uses Supabase for auth/Postgres/storage and optional AI drafting/summaries via NVIDIA, OpenRouter and Groq models, scrapes public announcements with Cheerio, and is configured to deploy on Cloudflare Workers through OpenNext. Project docs live in `docs/` (`PLAN.md`, `PRODUCT.md`, `PROGRESS.md`, `DESIGN.md`, `IMPLEMENTATION.md`, `AGENT.md` at root).
+**Live site:** https://crazy-learners.vercel.app · **Android app:** see [Releases](https://github.com/mrtopr/CrazyLearners/releases)
 
-## Features
+CrazyLearners is a Next.js (App Router) web app that students use every day to prepare for JEE Main, JEE Advanced and NEET UG, and to study Classes 9–12 (CBSE/ICSE boards). It works as a website, an installable PWA, and an Android app (Capacitor shell loading the live site).
 
-- PYQ library and notes browsing with subject/chapter filters and KaTeX math rendering
-- Supabase Auth (SSR helpers) with server-side service-role access for privileged operations
-- AI doubt drafting and summarization using configurable NVIDIA / OpenRouter / Groq models
-- Daily blog generator (`npm run generate-blog`) and announcements scraping via Cheerio
-- Recharts analytics, dark/light themes (next-themes) and Framer Motion transitions
-- PWA/mobile-first responsive layout with Tailwind CSS
-- Cloudflare Workers deployment via OpenNext (`cf:build`, `cf:preview`, `cf:deploy`) and Wrangler typegen
-- GitHub Actions workflow, `prebuild` data preparation (`scripts/prepare-build-data.mjs`), SQL in `supabase/`
+---
 
-## Tech Stack
+## What students get
 
-- Next.js 16 (App Router)
-- React
-- TypeScript
-- Tailwind CSS
-- Supabase
-- Neon serverless Postgres
-- Framer Motion
-- KaTeX
-- Recharts
-- Cheerio
-- next-themes
-- OpenNext Cloudflare / Wrangler
+| Feature | What it does |
+| --- | --- |
+| **Dashboard** | Today's study queue, focus timer, syllabus progress, CBT accuracy trend, bookmarks/revision shelf |
+| **PYQ Practice** | Previous-year questions (Physics, Chemistry, Maths, Biology) with subject/chapter/year/type filters, KaTeX maths rendering |
+| **CBT Mock Simulator** | NTA-pattern computer-based test window: question palette, timer, mark-for-review, +4/−1 marking, scorecard with per-subject breakdown and solution review |
+| **Chapter Notes** | 800+ chapter pages with formulas, rapid revision, detailed notes and diagrams |
+| **NCERT & Library** | NCERT volumes/chapters, reference books and formula sheets |
+| **Flashcards** | Spaced-repetition deck for active recall |
+| **Study Planner** | Chapter-wise syllabus tracker and daily targets — progress is real, stored from your own ticks |
+| **Exam Corners** | Dates, patterns and weightage for JEE Main/Advanced, NEET UG and more |
+| **Announcements** | Live NTA notice feed (scraped from the official notice board, refreshed every minute on the server) |
+| **Study Guides (Blog)** | 130+ strategy/revision articles |
+| **Doubts, Analysis, Notebooks** | Ask doubts, see your performance analysis, keep saved questions in notebooks |
+| **Accounts (optional)** | Google/email sign-in via Supabase; guests are never blocked — progress also works locally |
 
-## Project Structure
+Design: soft pastel cards on phones, dark mode by default (light mode available), 5-tab bottom navigation on mobile, accessible focus states and keyboard-friendly controls throughout.
 
-```text
-.github/
-  workflows/
-New Materials/  (+13 more)
-  2019 Compiled/
-  Challenge 11_Rank Booster Questions Physics.pdf
-  Challenge 13_Top 100 Graphical Questions.pdf
-  Challenge 15_Top 50 Circuit Questions_Full Physics.pdf
-  Challenge 1_All PYQs of JEE Main 2029.pdf
-app/  (+14 more)
-  (dashboard)/
-  admin/
-  api/
-  auth/
-  cbt/
-components/
-  CbtWindow.tsx
-  PracticeVaultSection.tsx
-  PyqExplorer.tsx
-  RichContent.tsx
-  StreakXpWidget.tsx
-data/  (+1 more)
-  practice/
-  resources/
-  chemistry.json
-  mathematics.json
-  meta.json
-db/  (+6 more)
-  notes/
-  board-paper-links.json
-  cbse-sample-papers.json
-  chapter-mcqs.json
-docs/  (+18 more)
-  BOARDS_SCOPE_RESEARCH.md
-  BOARD_PREV_KEYS_UPDATE.md
-  BOARD_PREV_PAPER_PIPELINE.md
-  BOARD_PYQ_PIPELINE.md
-lib/  (+10 more)
-  practice/
-  supabase/
-  auth-context.tsx
-  blog-posts-data.ts
-public/  (+10 more)
-  images/
-  pyq-data/
-  sqp/
-  Crazy Learners logo.png
-scripts/  (+18 more)
-  audit-pyq-images.mjs
-  build-sqp-papers-2020.mjs
-  build-sqp-papers-2021.mjs
-  build-sqp-papers-2022.mjs
-supabase/
-  migrations/
-.env.example
-.gitignore
-AGENT.md
-AGENTS.md
-CLAUDE.md
-DESIGN.md
-IMPLEMENTATION.md
-PLAN.md
-PRODUCT.md
-PROGRESS.md
-... +15 more files
-```
+## Performance
 
-## Getting Started
+- **Hourglass splash loader** (Uiverse `rude-sloth-38`, MIT) that dismisses as soon as the app hydrates instead of holding the screen, and never re-appears within a tab session.
+- **Skeleton loaders** on first paint and route transitions (`loading.tsx` boundaries + `WorkspacePageSkeleton`), plus a slim navigation progress bar for fast navigations.
+- **Lazy-loaded charts** — the dashboard's Recharts bundle loads on demand behind a skeleton, keeping it out of the initial JavaScript.
+- **Optimised package imports** for `lucide-react`, static prerendering of ~1,000 pages, and CDN caching headers on API responses.
+- **Service worker** (`public/sw.js`, production only): network-first page loads with offline fallback, cache-first static assets. `/api/*` is never cached.
+- Question data is read from disk with in-flight de-duplication (no self-fetches to the dev/prod server), and the NTA notices feed uses a 60-second in-memory cache.
 
-### Prerequisites
+## Tech stack
 
-- Node.js 20+ and npm
-- A Supabase project (URL + keys)
-- Postgres connection string (Neon/Supabase)
-- Optional AI provider keys (NVIDIA, OpenRouter, Groq)
+Next.js 16 (App Router, Turbopack) · React 19 · TypeScript · Tailwind CSS 4 · Supabase (auth/Postgres) · KaTeX · Recharts · Framer Motion · lucide-react · Capacitor 9 (Android) · Vercel hosting (region `bom1`).
 
-### Installation
+## Run locally
 
 ```bash
 npm install
-copy .env.example .env.local   # then fill in values
+cp .env.example .env.local   # fill in your Supabase keys
+npm run dev                  # http://localhost:3000
 ```
 
-### Run
+Notes for local development:
+
+- `data/meta.json` and the question banks (`data/*.json`, `public/pyq-data/*.json`) are generated by `scripts/export_pyqs.py` on Vercel (`vercel.json` build command). For local PYQ/CBT testing, generate them with `python scripts/export_pyqs.py` or copy banks into `data/` and `public/pyq-data/`.
+- Supabase setup: apply `supabase/migrations/` (including `20261222000000_auth_profile_bootstrap.sql`), enable Email/Google providers, and add your site/redirect URLs. The app works fully as a guest without this.
+
+## Build & deploy
 
 ```bash
-npm run dev          # Next.js dev server (http://localhost:3000)
-npm run build        # prebuild data prep + next build
-npm run cf:preview   # build + preview on Cloudflare Workers
-npm run cf:deploy    # build + deploy to Cloudflare
+npm run build    # production build (also runs TypeScript checks)
+npm run dev      # local development server
 ```
 
-### Environment Variables
+- **Web:** push to `master` → Vercel auto-deploys (`python3 scripts/export_pyqs.py && npm run build`).
+- **Android APK:** push a tag `android-v*` (e.g. `android-v1.0.1`) or run the *Android APK* workflow manually in GitHub Actions. It builds a debug-signed APK (`in.crazylearners.app`, min Android 8.0 / API 26) and publishes a GitHub Release with install instructions. The app loads the live site, so an internet connection is required; it shows a friendly offline page when unreachable.
+  - Manual local build: `npm run android:debug` (requires JDK 21 and the Android SDK).
+- **Session handling:** Next.js 16 `proxy.ts` (formerly middleware) refreshes the Supabase session, with a fast path that costs nothing for guests (no auth cookie → no network call).
 
-| Variable | Purpose |
-| --- | --- |
-| `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | Public Supabase project URL and client keys |
-| `SUPABASE_SERVICE_ROLE_KEY` | Server-only Supabase service role key (never expose to the client) |
-| `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` | Canonical site URL and Plausible analytics domain |
-| `DATABASE_URL` | Postgres connection string for server-side queries |
-| `NVIDIA_API_KEY`, `NVIDIA_MODEL` | NVIDIA NIM API access and model ID for AI drafting |
-| `OPENROUTER_API_KEY`, `OPENROUTER_MODEL` | OpenRouter API access and model ID |
-| `GROQ_API_KEY` | Groq API key for fast summarization/doubt drafting |
+## Project structure
 
-## Usage
+```text
+app/                  Next.js routes (dashboard group, cbt, api, auth, blog…)
+app/components/       Loaders (hourglass splash, skeletons), SW registration, header/footer
+components/           App shell (sidebar + mobile bottom nav), CBT window, onboarding gate
+lib/                  study-store, dataset reader, Supabase clients, catalog
+data/                 PYQ question banks (generated at build time)
+public/pyq-data/      Static question-bank assets served to the browser
+db/notes/             Chapter notes bundles
+android/              Capacitor Android project (in.crazylearners.app)
+scripts/              Data export/validation and content generation scripts
+supabase/migrations/  Database schema and auth profile bootstrap
+```
 
-- `npm run generate-blog` regenerates daily blog content; `scripts/prepare-build-data.mjs` runs automatically before builds.
-- Schema/SQL files live in `supabase/`; apply them to your Supabase project before first run.
-- Deployment: `npm run cf:deploy` (Workers) or standard Next.js hosting; keep non-public keys server-side.
+## Credits
 
-## Notes
-
-- Only `NEXT_PUBLIC_*` variables are shipped to the browser — keep service-role and AI keys unprefixed so they stay server-side.
-- `.env.local` and `.dev.vars` exist for local dev; `.cache/`, `.next/`, `.open-next/` and `.wrangler/` are build caches.
-- Docs moved to `docs/`; root agent/planning files (`AGENT.md`, `PLAN.md`, `PRODUCT.md`, `PROGRESS.md`, `DESIGN.md`, `IMPLEMENTATION.md`, `RULES.md`) stay at the root.
-- The Slack/notification and scraping pieces depend on third-party endpoints that can change; keep Cheerio selectors updated.
-- The original README is preserved as [`README.old.md`](./README.old.md).
-
-## Links
-
-- **Repository:** [https://github.com/mrtopr/CrazyLearners](https://github.com/mrtopr/CrazyLearners.git)
-- **Category:** Web Apps
+- Hourglass loader: [Uiverse.io](https://uiverse.io/SouravBandyopadhyay/rude-sloth-38) by SouravBandyopadhyay — MIT License (credit kept in `app/components/HourglassLoader.tsx` and `app/globals.css`).
+- Question data, notes and exam information are aggregated from official/public educational sources for personal study use.

@@ -53,7 +53,7 @@ export function NotebooksClient() {
               <Bookmark className="w-8 h-8 mx-auto mb-3" style={{ color: 'var(--text-4)' }} />
               <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>No bookmarks yet</h2>
               <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Save a chapter, note, or resource and it will appear here.</p>
-              <Link href="/resources" className="btn btn-primary mt-5 inline-flex">Browse resources</Link>
+              <Link href="/library" className="btn btn-primary mt-5 inline-flex">Browse resources</Link>
             </div>
           ) : (
             <div className="space-y-3 max-w-4xl">

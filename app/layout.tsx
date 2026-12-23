@@ -5,6 +5,7 @@ import { AuthProvider } from "@/lib/auth-context";
 import DPDPBanner from "@/app/components/DPDPBanner";
 import { NavigationLoader } from "@/app/components/NavigationLoader";
 import { FullScreenLoader } from "@/app/components/FullScreenLoader";
+import { ServiceWorkerRegister } from "@/app/components/ServiceWorkerRegister";
 import "katex/dist/katex.min.css";
 import "./globals.css";
 
@@ -84,6 +85,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-IN"
+      data-scroll-behavior="smooth"
       suppressHydrationWarning
       className={`${jakarta.variable} h-full`}
     >
@@ -103,6 +105,7 @@ export default function RootLayout({
           <AuthProvider>
             <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-white focus:text-black">Skip to content</a>
             <FullScreenLoader />
+            <ServiceWorkerRegister />
             <NavigationLoader />
             <div id="main-content" tabIndex={-1}>
               {children}

@@ -35,7 +35,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: 'Practice (PYQs)', href: '/pyqs', icon: BookOpen, match: (p) => p.startsWith('/practice') || p.startsWith('/pyqs') },
   { label: 'Tests', href: '/cbt', icon: FlaskConical, match: (p) => p.startsWith('/cbt') },
   { label: 'Notebooks', href: '/notebooks', icon: NotebookPen, match: (p) => p.startsWith('/notebooks') || p.startsWith('/bookmarks') || p.startsWith('/review-mistakes') },
-  { label: 'Resources', href: '/resources', icon: Library, match: (p) => p.startsWith('/resources') || p.startsWith('/library') || p.startsWith('/ncert') },
+  { label: 'Resources', href: '/library', icon: Library, match: (p) => p.startsWith('/resources') || p.startsWith('/library') || p.startsWith('/ncert') },
   { label: 'Analysis', href: '/analysis', icon: BarChart3 },
   { label: 'Profile', href: '/profile', icon: User },
   { label: 'Settings', href: '/settings', icon: Settings },
