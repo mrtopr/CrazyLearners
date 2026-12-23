@@ -1377,183 +1377,1331 @@
         "externalUrl": "https://ncert.nic.in/textbook/pdf/keac201.pdf"
       }
     ],
-    "excerpt": "Trading account, profit and loss account and balance sheet for a sole trader, with the usual year-end adjustments.",
-    "readTime": "9 min",
-    "keyTakeaway": "For a sole proprietor, final accounts consist of the trading account to find gross profit, the profit and loss account to find net profit, and the balance sheet to show assets, liabilities and capital. Adjustments for closing stock, outstanding and prepaid items, depreciation and provisions must be reflected consistently.",
-    "sections": [
+    "schemaVersion": 2,
+    "excerpt": "Final accounts of a sole proprietor: trading account, profit and loss account, balance sheet, closing capital and all the standard year-end adjustments — with proformas, formulas, adjustment logic, worked numericals and exam traps.",
+    "readTime": "50 min",
+    "keyTakeaway": "Final accounts convert a trial balance into three linked statements. The trading account finds gross profit from net sales and cost of goods sold. The profit and loss account adds indirect incomes to gross profit and deducts indirect expenses to find net profit. The balance sheet lists assets and liabilities at year-end, with closing capital equal to opening capital plus net profit and additional capital, less drawings and net loss. Every year-end adjustment has a dual effect: it changes profit and also creates or changes an asset or liability in the balance sheet.",
+    "overview": {
+      "introduction": "A sole proprietor keeps day-to-day records to know cash, debtors, creditors, stock and expenses. At the end of the accounting year, these records must be summarised into final accounts so that the owner can see whether the business earned a profit or loss and what it owns and owes. The three statements are the trading account, the profit and loss account and the balance sheet. They are not independent: closing stock, gross profit, net profit, drawings and adjustments flow through them, and every amount must appear in the correct place without being counted twice or omitted. This chapter builds the three statements from a trial balance and then applies the usual year-end adjustments, such as outstanding expenses, prepaid expenses, depreciation, bad debts, provisions and goods taken by the owner.",
+      "learningObjectives": [
+        "Identify the items that belong in the trading account, profit and loss account and balance sheet, and explain why each belongs there.",
+        "Prepare a trading account to find gross profit or gross loss using net sales and cost of goods sold.",
+        "Prepare a profit and loss account to find net profit or net loss after indirect incomes and indirect expenses.",
+        "Prepare a balance sheet and calculate closing capital from opening capital, net profit, additional capital and drawings.",
+        "Explain the dual effect of year-end adjustments and show each adjustment in both the income statement and the balance sheet.",
+        "Deal correctly with closing stock, outstanding and prepaid items, accrued and advance incomes, depreciation, bad debts, provisions and goods withdrawn.",
+        "Solve numerical questions based on a trial balance or a list of balances with adjustments.",
+        "Avoid the standard placement traps: carriage inward vs outward, drawings, provision for doubtful debts, closing stock and capital vs revenue items."
+      ],
+      "prerequisites": [
+        "Accounting equation: Assets = Liabilities + Capital",
+        "Meaning of capital, drawings, assets, liabilities, debtors, creditors and stock",
+        "Journal, ledger and trial balance basics; debit and credit rules",
+        "Simple arithmetic: subtraction, totals and balancing figures"
+      ],
+      "examRelevance": [
+        "CBSE board: preparing trading account, profit and loss account and balance sheet from a trial balance with adjustments; practical numericals and placement-of-items questions.",
+        "CUET UG: adjustment logic, classification of items between trading, profit and loss and balance sheet, and multiple-choice calculations.",
+        "Common marks lost in: mixing direct and indirect expenses, ignoring the dual effect of adjustments, adding closing stock twice and treating drawings as an expense."
+      ]
+    },
+    "quickSummary": [
+      "Trading account: debit side has opening stock, net purchases and direct expenses; credit side has net sales and closing stock. Difference is gross profit or gross loss.",
+      "Net sales $=$ sales $-$ sales returns (returns inward). Net purchases $=$ purchases $-$ purchase returns (returns outward).",
+      "Direct expenses are incurred to bring goods to a saleable condition (wages, carriage inward, freight inward, import duty); carriage outward and office selling expenses are indirect.",
+      "Profit and loss account: starts with gross profit brought down, credits indirect incomes (discount received, commission received, rent received) and debits indirect expenses (salaries, rent, advertisement, discount allowed, depreciation, bad debts, interest on loan). Difference is net profit or net loss.",
+      "Balance sheet is a statement, not an account: liabilities and capital are on one side, assets on the other, and the two sides must agree.",
+      "Closing capital $=$ opening capital $+$ net profit $+$ additional capital $-$ net loss $-$ drawings. Goods withdrawn by the owner are drawings valued at cost.",
+      "Closing stock given as an adjustment is credited in the trading account and shown as a current asset; if it already appears in the trial balance, it is shown only in the balance sheet.",
+      "Outstanding expense: add to the expense and show as a current liability. Prepaid expense: deduct from the expense and show as a current asset.",
+      "Accrued income: add to the income and show as a current asset (accrued income). Income received in advance: deduct from the income and show as a current liability.",
+      "Depreciation: debit profit and loss account (unless it is a direct production expense) and deduct from the asset. Bad debts: debit profit and loss; provision for doubtful debts is also charged to profit and loss and deducted from debtors.",
+      "Credit purchase or sale of fixed assets, capital expenditure and personal expenses of the owner do not belong in the trading account."
+    ],
+    "conceptNotes": [
       {
         "heading": "Trading Account and Gross Profit",
-        "paragraphs": [
-          "The trading account relates to buying and selling goods. Its debit side shows opening stock, net purchases and direct expenses such as carriage inward, wages and freight. Its credit side shows net sales and closing stock, and the balance is gross profit or gross loss transferred to the profit and loss account.",
-          "Net purchases are purchases less returns outward and less trade discount already excluded from invoice recording. Net sales are sales less returns inward. Carriage outward is not a direct expense; it belongs in the profit and loss account as a selling expense."
-        ],
-        "bullets": [
-          "Direct expenses go to trading account",
-          "Closing stock is credited in trading account and shown as asset in balance sheet",
-          "Gross profit $= NetSales - CostOfGoodsSold$",
-          "Purchases of furniture or machinery are not trading purchases"
-        ],
-        "callout": "Exam trap: closing stock appears in both trading account credit side and balance sheet asset side. It is not double-counted in profit; the two effects are the mechanism of adjustment."
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The trading account covers the buying and selling of goods during the year. Its purpose is to find gross profit, which measures how effectively the business buys goods and sells them before considering indirect expenses such as office salaries, rent and advertising. The account has no opening balance because it starts a fresh year with the opening stock and ends with the closing stock."
+          },
+          {
+            "type": "definition",
+            "term": "Gross profit and gross loss",
+            "text": "Gross profit is the excess of net sales over the cost of goods sold. If the cost of goods sold exceeds net sales, the result is a gross loss. Gross profit or loss is transferred to the profit and loss account; it is not the final profit of the business."
+          },
+          {
+            "type": "formula",
+            "name": "Net sales and net purchases",
+            "expression": "$\\text{Net Sales}=\\text{Sales}-\\text{Sales Returns},\\qquad \\text{Net Purchases}=\\text{Purchases}-\\text{Purchase Returns}$",
+            "note": "Sales returns are also called returns inward; purchase returns are also called returns outward. Trade discount is already deducted on the invoice, so it is not shown again."
+          },
+          {
+            "type": "formula",
+            "name": "Cost of goods sold",
+            "expression": "$\\text{COGS}=\\text{Opening Stock}+\\text{Net Purchases}+\\text{Direct Expenses}-\\text{Closing Stock}$",
+            "note": "This is the standard formula; the same result appears on the debit side of the trading account when closing stock is entered on the credit side."
+          },
+          {
+            "type": "table",
+            "caption": "Items on the two sides of a trading account",
+            "headers": [
+              "Debit side (expenses / goods available)",
+              "Credit side (sales / goods left)"
+            ],
+            "rows": [
+              [
+                "Opening stock",
+                "Net sales (sales less sales returns)"
+              ],
+              [
+                "Net purchases (purchases less purchase returns)",
+                "Closing stock"
+              ],
+              [
+                "Direct wages and wages and salaries (if direct)",
+                "—"
+              ],
+              [
+                "Carriage inward / freight inward / cartage",
+                "—"
+              ],
+              [
+                "Import duty, customs duty, octroi (where direct)",
+                "—"
+              ],
+              [
+                "Royalties on production, factory rent, power and fuel (production)",
+                "—"
+              ],
+              [
+                "Gross profit (if credit side is larger than debit side)",
+                "Gross loss (if debit side is larger than credit side)"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Direct vs indirect expenses: placement decision",
+            "headers": [
+              "Expense",
+              "Nature",
+              "Placed in"
+            ],
+            "rows": [
+              [
+                "Wages, carriage inward, freight inward, import duty",
+                "Direct: incurred up to bringing goods to the godown or making them saleable",
+                "Trading account"
+              ],
+              [
+                "Carriage outward, delivery van expenses, advertisement, packing for sale",
+                "Indirect: selling and distribution",
+                "Profit and loss account"
+              ],
+              [
+                "Salaries, office rent, stationery, insurance, audit fees",
+                "Indirect: office and administration",
+                "Profit and loss account"
+              ],
+              [
+                "Depreciation on office furniture",
+                "Indirect",
+                "Profit and loss account"
+              ],
+              [
+                "Depreciation on factory plant (where production-related)",
+                "Direct / production cost",
+                "Trading account if treated as cost of production; otherwise P&L"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "Preparing a trading account from a trial balance",
+            "items": [
+              "Take opening stock from the trial balance and place it on the debit side.",
+              "Adjust purchases for returns outward; if goods are withdrawn at cost or distributed as free samples, deduct those goods from purchases (and treat them as drawings or advertisement expense respectively).",
+              "List direct expenses on the debit side; exclude indirect expenses such as carriage outward, salaries and rent.",
+              "Enter net sales on the credit side and add closing stock (if it is an adjustment not already in the trial balance).",
+              "Total both sides; the difference is gross profit (credit side larger) or gross loss (debit side larger)."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Carriage outward is not a trading expense. It is a selling expense shown in the profit and loss account. On the other hand, wages, carriage inward and freight inward are direct expenses shown in the trading account. Also, a purchase of furniture or machinery is a capital expenditure and goes to the balance sheet, not to purchases."
+          }
+        ]
       },
       {
         "heading": "Profit and Loss Account and Net Profit",
-        "paragraphs": [
-          "The profit and loss account starts with gross profit brought down and indirect incomes credited, then deducts indirect expenses and losses such as salaries, rent, insurance, advertisement, depreciation and bad debts. The balance is net profit added to capital, or net loss deducted from capital.",
-          "Office and selling expenses, interest on loans and discount allowed are charged here. Discount received, commission received, interest received and rent received are credited here when they are not trading income."
-        ],
-        "bullets": [
-          "Indirect expenses are charged to profit and loss account",
-          "Indirect incomes are credited to profit and loss account",
-          "Net profit increases capital in balance sheet",
-          "Drawings reduce capital after net profit is added"
-        ],
-        "table": {
-          "caption": "Where common items are shown in final accounts",
-          "headers": [
-            "Item",
-            "Trading Account",
-            "Profit and Loss Account",
-            "Balance Sheet"
-          ],
-          "rows": [
-            [
-              "Closing stock",
-              "Credit side",
-              "—",
-              "Asset side"
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The profit and loss account begins with the gross profit brought down from the trading account. It then adds indirect incomes and deducts indirect expenses and losses to arrive at net profit or net loss. Net profit is the true operating result for the period; it increases the owner’s capital. A net loss decreases capital."
+          },
+          {
+            "type": "formula",
+            "name": "Net profit",
+            "expression": "$\\text{Net Profit}=\\text{Gross Profit}+\\text{Indirect Incomes}-\\text{Indirect Expenses}$",
+            "note": "If indirect expenses and losses exceed gross profit plus indirect incomes, the result is a net loss."
+          },
+          {
+            "type": "table",
+            "caption": "Typical profit and loss account items",
+            "headers": [
+              "Debit side: indirect expenses and losses",
+              "Credit side: gross profit and indirect incomes"
             ],
-            [
-              "Outstanding wages",
-              "Debit side added to wages",
-              "—",
-              "Liability side"
-            ],
-            [
-              "Prepaid rent",
-              "—",
-              "Debit side net of prepaid",
-              "Asset side"
-            ],
-            [
-              "Depreciation on machinery",
-              "Production cost treatment as applicable",
-              "Debit side if not in trading cost",
-              "Deducted from machinery"
-            ],
-            [
-              "Provision for doubtful debts",
-              "—",
-              "Debit side charge",
-              "Deducted from debtors"
+            "rows": [
+              [
+                "Salaries and wages (office), staff welfare",
+                "Gross profit brought down"
+              ],
+              [
+                "Office rent, rates and taxes, insurance, stationery",
+                "Discount received"
+              ],
+              [
+                "Advertisement, carriage outward, packing, commission to salesmen",
+                "Commission received"
+              ],
+              [
+                "Discount allowed, bad debts, provision for doubtful debts",
+                "Rent received"
+              ],
+              [
+                "Depreciation on office assets, interest on loan/overdraft",
+                "Interest received, dividend received"
+              ],
+              [
+                "Loss by fire/theft not covered by insurance, legal charges",
+                "Profit on sale of asset (unusual income)"
+              ],
+              [
+                "Net profit (if credit side is larger)",
+                "Net loss (if debit side is larger)"
+              ]
             ]
-          ]
-        }
-      },
-      {
-        "heading": "Balance Sheet and Capital",
-        "paragraphs": [
-          "The balance sheet lists assets and liabilities at the year-end date. Capital in the balance sheet is adjusted for opening capital plus net profit and additional capital introduced, less net loss and drawings. Goods withdrawn by the owner are valued at cost and treated like drawings, not sales.",
-          "Current assets include cash, bank, debtors net of provision, closing stock and prepaid expenses. Current liabilities include creditors, outstanding expenses and income received in advance. Fixed assets are shown at cost less depreciation."
-        ],
-        "bullets": [
-          "Balance sheet is a statement of position, not an account",
-          "Closing capital ties profit and loss account to balance sheet",
-          "Goods taken by owner: drawings at cost, purchases reduced where required",
-          "Provision for doubtful debts is deducted from debtors, not shown as liability"
+          },
+          {
+            "type": "definition",
+            "term": "Discount allowed vs discount received",
+            "text": "Discount allowed is given to customers and is an expense (debit profit and loss account). Discount received is obtained from suppliers and is an income (credit profit and loss account). Trade discount is not recorded separately because it is already deducted from the invoice price."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Drawings of cash or goods are not business expenses and must not appear in the profit and loss account. They are deducted from capital in the balance sheet.",
+              "A proprietor’s life insurance premium, income tax or personal expenses are drawings, not business expenses.",
+              "Interest on capital is not a business expense for a sole proprietor; the owner’s capital already earns profit through net profit. Interest on a business loan is a business expense and is debited to profit and loss.",
+              "Goods distributed as free samples are an advertisement expense: deduct their cost from purchases (or stock) and debit advertisement in the profit and loss account.",
+              "Net profit is transferred to the credit side of the capital account (or added to capital in the balance sheet)."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "When a question gives “salaries Rs 18,000, of which Rs 2,000 is outstanding”, charge Rs 20,000 to the profit and loss account and show Rs 2,000 as a current liability. If the question says “salaries paid Rs 18,000” and “outstanding salaries Rs 2,000”, the same treatment applies. If salaries already include the outstanding amount in the trial balance, then only the liability is recorded as an adjustment and no extra expense is added."
+          }
         ]
       },
       {
-        "heading": "Year-End Adjustments Checklist",
-        "paragraphs": [
-          "Before preparing final accounts, check outstanding and prepaid expenses, accrued and advance incomes, closing stock, depreciation, bad debts and provisions, interest accrued or outstanding, and goods withdrawn or distributed as free samples. Each adjustment usually affects profit and the balance sheet simultaneously.",
-          "If closing stock given in trial balance does not appear, it is adjusted for the first time. If it already appears in the trial balance, it is shown only in the balance sheet because the trading effect has already been recorded."
-        ],
-        "bullets": [
-          "Outstanding expense: add to expense, show liability",
-          "Prepaid expense: deduct from expense, show asset",
-          "Accrued income: add to income, show asset",
-          "Depreciation: charge profit and deduct from asset"
+        "heading": "Balance Sheet and Closing Capital",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The balance sheet shows the financial position of the business on the last day of the accounting year. It lists assets on one side and liabilities plus capital on the other side. Unlike the trading and profit and loss accounts, it is a statement of position, not a ledger account. Its two sides must agree because every transaction preserves the accounting equation."
+          },
+          {
+            "type": "formula",
+            "name": "Closing capital",
+            "expression": "$\\text{Closing Capital}=\\text{Opening Capital}+\\text{Additional Capital}+\\text{Net Profit}-\\text{Drawings}-\\text{Net Loss}$",
+            "note": "Net profit is added; net loss is subtracted. Drawings include cash withdrawn, goods withdrawn at cost and personal expenses paid by the business."
+          },
+          {
+            "type": "formula",
+            "name": "Accounting equation check",
+            "expression": "$\\text{Assets}=\\text{Liabilities}+\\text{Closing Capital}$",
+            "note": "If the two sides do not agree, recheck adjustments: most errors come from recording only one effect of an adjustment."
+          },
+          {
+            "type": "table",
+            "caption": "Balance sheet proforma: liabilities and assets",
+            "headers": [
+              "Liabilities and Capital",
+              "Amount (Rs)",
+              "Assets",
+              "Amount (Rs)"
+            ],
+            "rows": [
+              [
+                "Capital (opening adjusted for profit, drawings, etc.)",
+                "xxx",
+                "Fixed assets (cost less depreciation)",
+                "xxx"
+              ],
+              [
+                "Add: Net profit / Less: Net loss",
+                "xxx",
+                "Investments",
+                "xxx"
+              ],
+              [
+                "Current liabilities: creditors, bills payable, outstanding expenses, bank overdraft, income received in advance",
+                "xxx",
+                "Current assets: closing stock, debtors less provision, bills receivable, cash, bank, prepaid expenses, accrued income",
+                "xxx"
+              ],
+              [
+                "Long-term liabilities: loan, mortgage",
+                "xxx",
+                "Intangible assets: goodwill, patents",
+                "xxx"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Closing stock is a current asset. When it is an adjustment, it is also credited to the trading account; when it is already in the trial balance, it is only shown in the balance sheet.",
+              "Debtors are shown after deducting bad debts (if not already adjusted) and provision for doubtful debts. The provision itself is an expense in the profit and loss account.",
+              "Outstanding expenses are current liabilities. Prepaid expenses are current assets. Accrued income is a current asset and income received in advance is a current liability.",
+              "Depreciation is deducted from the concerned asset and charged to the profit and loss account (or trading account if it is a production cost).",
+              "Goods withdrawn by the owner for personal use are deducted from purchases (at cost) and treated as drawings in the capital account.",
+              "Any goods given as free samples are deducted from purchases (at cost) and debited to advertisement in profit and loss.",
+              "A bank overdraft is a current liability; a fixed deposit is an asset."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Provision for doubtful debts is not shown as a liability. It is a contra-asset: deduct it from debtors on the asset side and debit it to the profit and loss account. Likewise, closing stock is not an expense; it is an asset and a credit in the trading account."
+          }
+        ]
+      },
+      {
+        "heading": "Year-End Adjustments and Their Dual Effect",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Final accounts must follow the accrual concept: income and expenses belong to the year in which they are earned or incurred, whether or not cash has moved. Year-end adjustments bring the accounts to this basis. Every adjustment normally has two effects: one in the trading or profit and loss account and one in the balance sheet. Missing one effect makes the balance sheet disagree or the profit wrong."
+          },
+          {
+            "type": "table",
+            "caption": "Adjustment working table: dual effect of each adjustment",
+            "headers": [
+              "Adjustment",
+              "Effect on income statement",
+              "Effect on balance sheet"
+            ],
+            "rows": [
+              [
+                "Closing stock (not yet recorded)",
+                "Credit trading account (reduces COGS)",
+                "Show as current asset"
+              ],
+              [
+                "Outstanding expense",
+                "Add to the expense (debit)",
+                "Show as current liability"
+              ],
+              [
+                "Prepaid expense",
+                "Deduct from the expense",
+                "Show as current asset"
+              ],
+              [
+                "Accrued income",
+                "Add to the income (credit)",
+                "Show as current asset"
+              ],
+              [
+                "Income received in advance",
+                "Deduct from the income",
+                "Show as current liability"
+              ],
+              [
+                "Depreciation on fixed asset",
+                "Debit P&L (or trading if production cost)",
+                "Deduct from asset cost"
+              ],
+              [
+                "Bad debts (not yet recorded)",
+                "Debit P&L",
+                "Deduct from debtors"
+              ],
+              [
+                "Provision for doubtful debts",
+                "Debit P&L",
+                "Deduct from debtors after bad debts"
+              ],
+              [
+                "Provision for discount on debtors",
+                "Debit P&L",
+                "Deduct from debtors"
+              ],
+              [
+                "Interest on capital / drawings",
+                "Not an expense; adjust capital",
+                "Add interest on capital / deduct interest on drawings from capital"
+              ],
+              [
+                "Goods withdrawn by owner (at cost)",
+                "No expense; deduct from purchases",
+                "Deduct from capital as drawings"
+              ],
+              [
+                "Goods given as free samples",
+                "Debit advertisement expense",
+                "Deduct from purchases"
+              ],
+              [
+                "Manager’s commission on net profit",
+                "Debit P&L",
+                "Show as outstanding liability"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "How to process an adjustment without double counting",
+            "items": [
+              "Check whether the item is already partly recorded in the trial balance. For example, if “outstanding salaries” is already among liabilities in the trial balance, do not add it again.",
+              "Write the adjustment’s effect on profit first: add to an expense, deduct from an expense, add to an income or deduct from an income.",
+              "Write the second effect: a new asset, a new liability or a reduction in an existing asset or liability.",
+              "Post both effects. Confirm that the balance sheet still balances (assets = liabilities + capital).",
+              "For closing stock, if it appears in the trial balance, treat it as already adjusted and show it only in the balance sheet; otherwise credit it to the trading account and show it as an asset."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "remember",
+            "text": "“Every adjustment touches two places.” If you can state both places for each adjustment, you have understood the chapter. One effect changes profit; the other changes an asset or liability."
+          }
+        ]
+      },
+      {
+        "heading": "Reading and Checking the Final Accounts",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "After preparing the statements, a good accountant checks the flow of figures: net sales and cost of goods sold give gross profit; gross profit plus indirect incomes minus indirect expenses gives net profit; net profit is added to capital; adjusted capital plus liabilities equals assets. Any mismatch points to a missing adjustment or a misclassified item."
+          },
+          {
+            "type": "table",
+            "caption": "Balance sheet tie-up: where each figure comes from",
+            "headers": [
+              "Balance sheet item",
+              "Source"
+            ],
+            "rows": [
+              [
+                "Closing stock",
+                "From adjustment or trial balance; also credited in trading account if it was an adjustment"
+              ],
+              [
+                "Net profit / net loss",
+                "From profit and loss account; added to / deducted from capital"
+              ],
+              [
+                "Drawings",
+                "From trial balance plus goods withdrawn at cost; deducted from capital"
+              ],
+              [
+                "Debtors net of provision",
+                "Debtors less bad debts not yet recorded and less new provision; the old provision is adjusted in the P&L charge, not deducted again from debtors"
+              ],
+              [
+                "Outstanding expenses",
+                "Expenses accrued but unpaid; also added to the concerned expense"
+              ],
+              [
+                "Prepaid expenses",
+                "Expenses paid in advance; deducted from the concerned expense"
+              ],
+              [
+                "Depreciated fixed assets",
+                "Asset cost less accumulated depreciation including current year depreciation"
+              ],
+              [
+                "Bank overdraft",
+                "Current liability; it appears as a credit balance in the bank column of the cash book"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "If gross profit is negative (gross loss), the profit and loss account starts with a debit balance brought down; net profit may still be positive only if other incomes exceed it, which is unusual and should be checked.",
+              "If the balance sheet does not tally by a small amount, look for an adjustment entered in only one place, a transposition error in totals, or closing stock counted twice.",
+              "Capital introduced during the year is added to opening capital; drawings during the year are deducted. Drawings do not reduce net profit.",
+              "A loan taken during the year increases cash/bank and loan liability; interest accrued on it is an outstanding expense.",
+              "Income tax paid by the business for the proprietor is a drawing, not a business expense."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "shortcut",
+            "text": "To find closing capital quickly when net profit and drawings are known: Closing capital = Opening capital + Additional capital + Net profit − Drawings. Use it as the first check before balancing the balance sheet."
+          }
+        ]
+      },
+      {
+        "heading": "Capital, Revenue, Operating Profit and the Closing Process",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Not every item in the trial balance belongs in the trading or profit and loss account. Before preparing final accounts, classify each item as capital or revenue: capital items create or improve a long-term asset or finance the business, while revenue items are the year's running income and expenses. Misclassifying one changes both profit and the balance sheet."
+          },
+          {
+            "type": "table",
+            "caption": "Capital and revenue: expenditure and receipts",
+            "headers": [
+              "Item",
+              "Meaning",
+              "Examples",
+              "Treatment"
+            ],
+            "rows": [
+              [
+                "Capital expenditure",
+                "Spent to acquire or improve a fixed asset and increase earning capacity; benefit lasts more than one year",
+                "Machinery, furniture, building, installation cost",
+                "Balance sheet as an asset; depreciate over its life"
+              ],
+              [
+                "Revenue expenditure",
+                "Spent on day-to-day operations or to maintain earning capacity; benefit belongs to the current year",
+                "Wages, rent, salaries, repairs, carriage",
+                "Trading or profit and loss account"
+              ],
+              [
+                "Deferred revenue expenditure",
+                "Heavy revenue-type spending whose benefit extends over several years",
+                "Large advertising campaign, preliminary expenses",
+                "Write off over the benefit period; the unexpired part is shown as an asset under the NCERT treatment"
+              ],
+              [
+                "Capital receipt",
+                "Money received from the owner, a loan, or sale of a fixed asset or investment",
+                "Additional capital, bank loan, sale of old machinery",
+                "Balance sheet: capital or liability; sale proceeds reduce the asset"
+              ],
+              [
+                "Revenue receipt",
+                "Money received from normal operations or investments",
+                "Cash sales, commission, rent, interest",
+                "Trading or profit and loss account as income"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "A capital receipt is not revenue. The sale of a fixed asset is not \"sales\"; only the gain or loss on sale is taken to the profit and loss account. Likewise, a large repair bill is still revenue expenditure unless it creates a new asset or clearly extends the asset's life."
+          },
+          {
+            "type": "formula",
+            "name": "Operating profit (EBIT)",
+            "expression": "$\\text{Operating Profit (EBIT)}=\\text{Gross Profit}+\\text{Operating Income}-\\text{Operating Expenses}$",
+            "note": "Operating income and expenses arise from normal operations. Interest on a loan, loss on sale of a fixed asset, income tax and drawings are non-operating or personal items and are excluded from EBIT. EBIT is not the same as net profit."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "EBIT means earnings before interest and tax; it measures profit from ordinary operations before financing and tax.",
+              "Operating expenses include office and administration costs, selling and distribution costs, and depreciation on operating assets. Operating income is income from normal operations, not from selling assets or borrowing.",
+              "Lenders and creditors use EBIT and cash flow to judge whether the business can service debt; the owner also cares about net profit and capital."
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Who uses the financial statements, and why",
+            "headers": [
+              "User",
+              "Main question",
+              "Useful figure"
+            ],
+            "rows": [
+              [
+                "Owner and management",
+                "Is the business profitable and liquid?",
+                "Net profit, closing capital, cash"
+              ],
+              [
+                "Lenders and creditors",
+                "Can it repay loans and pay bills?",
+                "EBIT, assets, liabilities, cash"
+              ],
+              [
+                "Employees",
+                "Is the business stable?",
+                "Profit trend, liquidity"
+              ],
+              [
+                "Government and tax authorities",
+                "Is tax correctly reported?",
+                "Taxable profit, records"
+              ],
+              [
+                "Customers and suppliers",
+                "Will it continue to operate?",
+                "Solvency and continuity"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "Closing entries at the year-end",
+            "items": [
+              "Close revenue accounts: debit each revenue account and credit the trading or profit and loss account.",
+              "Close expense and purchase accounts: credit each expense account and debit the trading or profit and loss account.",
+              "Transfer gross profit to the credit of the profit and loss account (or gross loss to its debit).",
+              "Transfer net profit to the credit of the capital account (or net loss to its debit).",
+              "Close drawings against capital: debit the capital account and credit the drawings account."
+            ]
+          },
+          {
+            "type": "text",
+            "text": "After the closing entries, all temporary accounts (sales, purchases, expenses, income, drawings) have zero balances. The opening entry for the next year then brings forward the permanent balances from the balance sheet: debit assets, credit liabilities, and credit capital."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Marshalling is the order of items in the balance sheet: order of liquidity puts cash and bank first; order of permanence puts fixed assets first. Use one order consistently.",
+              "Grouping means placing similar items under one head, such as current assets, fixed assets, current liabilities and long-term liabilities, so the statement is readable.",
+              "A grouped and marshalled balance sheet still satisfies Assets = Liabilities + Closing capital; the order changes presentation, not totals."
+            ]
+          }
         ]
       }
     ],
-    "formulas": [
+    "subjectComponents": [
       {
+        "kind": "Proforma — Trading Account",
+        "title": "Trading account format for the year ended 31 March",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Trading Account proforma",
+            "headers": [
+              "Particulars (Dr.)",
+              "Amount (Rs)",
+              "Particulars (Cr.)",
+              "Amount (Rs)"
+            ],
+            "rows": [
+              [
+                "To Opening stock",
+                "xxx",
+                "By Net sales (sales less returns inward)",
+                "xxx"
+              ],
+              [
+                "To Net purchases (purchases less returns outward)",
+                "xxx",
+                "By Closing stock (if adjustment)",
+                "xxx"
+              ],
+              [
+                "To Direct wages",
+                "xxx",
+                "By Gross loss c/d (if Dr. total > Cr. total)",
+                "xxx"
+              ],
+              [
+                "To Carriage/freight inward",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "To Import duty / customs duty / octroi",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "To Factory rent, power, fuel (production)",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "To Gross profit c/d (if Cr. total > Dr. total)",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "Total",
+                "xxx",
+                "Total",
+                "xxx"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "“c/d” means carried down: gross profit is transferred to the credit of the profit and loss account, and gross loss to its debit.",
+              "Do not include indirect expenses such as carriage outward, salaries, rent or advertisement in the trading account.",
+              "Closing stock appears on the credit side only when it is given as an adjustment. If it is already in the trial balance, the trading effect is already recorded.",
+              "Goods withdrawn by the owner at cost or given as free samples are deducted from purchases before writing net purchases."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "Proforma — Profit and Loss Account",
+        "title": "Profit and loss account format for the year ended 31 March",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Profit and Loss Account proforma",
+            "headers": [
+              "Particulars (Dr.)",
+              "Amount (Rs)",
+              "Particulars (Cr.)",
+              "Amount (Rs)"
+            ],
+            "rows": [
+              [
+                "To Gross loss b/d (if any)",
+                "xxx",
+                "By Gross profit b/d",
+                "xxx"
+              ],
+              [
+                "To Salaries and wages (office)",
+                "xxx",
+                "By Discount received",
+                "xxx"
+              ],
+              [
+                "To Office rent, rates, insurance",
+                "xxx",
+                "By Commission received",
+                "xxx"
+              ],
+              [
+                "To Advertisement and carriage outward",
+                "xxx",
+                "By Rent received",
+                "xxx"
+              ],
+              [
+                "To Discount allowed and bad debts",
+                "xxx",
+                "By Interest or dividend received",
+                "xxx"
+              ],
+              [
+                "To Provision for doubtful debts",
+                "xxx",
+                "By Net loss c/d (if Dr. total > Cr. total)",
+                "xxx"
+              ],
+              [
+                "To Depreciation on office assets",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "To Interest on loan / bank overdraft",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "To Net profit c/d (if Cr. total > Dr. total)",
+                "xxx",
+                "—",
+                "—"
+              ],
+              [
+                "Total",
+                "xxx",
+                "Total",
+                "xxx"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "Net profit is transferred to the capital account (credit side) or shown as an addition to capital in the balance sheet. Net loss is debited to capital. Do not show net profit as a liability or as cash; it is the period’s increase in the owner’s claim."
+          }
+        ]
+      },
+      {
+        "kind": "Proforma — Balance Sheet",
+        "title": "Balance sheet proforma as at 31 March",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Balance Sheet proforma (vertical order can be used in the exam)",
+            "headers": [
+              "Liabilities and Capital",
+              "Amount (Rs)",
+              "Assets",
+              "Amount (Rs)"
+            ],
+            "rows": [
+              [
+                "Capital (opening)",
+                "xxx",
+                "Fixed assets (cost less depreciation)",
+                "xxx"
+              ],
+              [
+                "Add: Additional capital",
+                "xxx",
+                "Investments",
+                "xxx"
+              ],
+              [
+                "Add: Net profit / Less: Net loss",
+                "xxx",
+                "Goodwill / patents / trademarks",
+                "xxx"
+              ],
+              [
+                "Less: Drawings (cash + goods at cost)",
+                "xxx",
+                "Current assets:",
+                "—"
+              ],
+              [
+                "Long-term liabilities: loan, mortgage",
+                "xxx",
+                "Closing stock",
+                "xxx"
+              ],
+              [
+                "Current liabilities:",
+                "—",
+                "Debtors less bad debts and provision",
+                "xxx"
+              ],
+              [
+                "Creditors / bills payable",
+                "xxx",
+                "Bills receivable",
+                "xxx"
+              ],
+              [
+                "Outstanding expenses",
+                "xxx",
+                "Prepaid expenses and accrued income",
+                "xxx"
+              ],
+              [
+                "Income received in advance / bank overdraft",
+                "xxx",
+                "Cash and bank",
+                "xxx"
+              ],
+              [
+                "Total",
+                "xxx",
+                "Total",
+                "xxx"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "Order of closing the capital account",
+            "items": [
+              "Start with opening capital from the trial balance (or given).",
+              "Add additional capital introduced during the year, if any.",
+              "Add net profit (or deduct net loss) from the profit and loss account.",
+              "Deduct cash drawings, goods withdrawn at cost and personal expenses paid by the business.",
+              "Carry the closing capital to the liabilities side of the balance sheet."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "Flowchart",
+        "title": "Flow from trial balance to final accounts",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Trial balance → trading account → profit and loss account → balance sheet",
+            "caption": "Closing stock flows into the trading account and the balance sheet; gross profit flows into the profit and loss account; net profit and drawings flow into capital; every adjustment links an income-statement line with a balance-sheet line.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 360\" role=\"img\" aria-label=\"Flowchart showing how a trial balance becomes trading account, profit and loss account and balance sheet with adjustments linking them\">\n  <defs>\n    <marker id=\"acc-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"currentColor\"/>\n    </marker>\n  </defs>\n  <text x=\"380\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">From trial balance to final accounts</text>\n  <rect x=\"20\" y=\"140\" width=\"112\" height=\"70\" rx=\"12\" fill=\"var(--brand)\" fill-opacity=\"0.12\" stroke=\"var(--brand)\" stroke-width=\"1.8\"/>\n  <text x=\"76\" y=\"168\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\">Trial Balance</text>\n  <text x=\"76\" y=\"186\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">all ledger balances</text>\n\n  <line x1=\"132\" y1=\"175\" x2=\"196\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#acc-arrow)\"/>\n\n  <rect x=\"200\" y=\"108\" width=\"152\" height=\"134\" rx=\"12\" fill=\"var(--sage)\" fill-opacity=\"0.14\" stroke=\"var(--sage)\" stroke-width=\"1.8\"/>\n  <text x=\"276\" y=\"130\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\">Trading Account</text>\n  <text x=\"276\" y=\"152\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Opening stock</text>\n  <text x=\"276\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">+ Net purchases</text>\n  <text x=\"276\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">+ Direct expenses</text>\n  <text x=\"276\" y=\"200\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">− Closing stock</text>\n  <text x=\"276\" y=\"224\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">= Gross profit</text>\n\n  <line x1=\"352\" y1=\"175\" x2=\"414\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#acc-arrow)\"/>\n  <text x=\"382\" y=\"166\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\">GP b/d</text>\n\n  <rect x=\"418\" y=\"108\" width=\"152\" height=\"134\" rx=\"12\" fill=\"var(--amber)\" fill-opacity=\"0.14\" stroke=\"var(--amber)\" stroke-width=\"1.8\"/>\n  <text x=\"494\" y=\"130\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\">P&amp;L Account</text>\n  <text x=\"494\" y=\"152\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Gross profit</text>\n  <text x=\"494\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">+ Indirect income</text>\n  <text x=\"494\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">− Indirect expenses</text>\n  <text x=\"494\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">= Net profit</text>\n\n  <line x1=\"570\" y1=\"175\" x2=\"620\" y2=\"175\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#acc-arrow)\"/>\n  <text x=\"594\" y=\"166\" text-anchor=\"middle\" font-size=\"10\" fill=\"currentColor\">NP</text>\n\n  <rect x=\"624\" y=\"108\" width=\"118\" height=\"134\" rx=\"12\" fill=\"var(--brand)\" fill-opacity=\"0.10\" stroke=\"var(--brand)\" stroke-width=\"1.8\"/>\n  <text x=\"683\" y=\"130\" text-anchor=\"middle\" font-size=\"12.5\" font-weight=\"700\" fill=\"currentColor\">Balance Sheet</text>\n  <text x=\"683\" y=\"152\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Assets =</text>\n  <text x=\"683\" y=\"168\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Liabilities</text>\n  <text x=\"683\" y=\"184\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">+ Closing capital</text>\n  <text x=\"683\" y=\"208\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">closing capital</text>\n\n  <rect x=\"200\" y=\"266\" width=\"370\" height=\"62\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-dasharray=\"6 4\" stroke-width=\"1.5\"/>\n  <text x=\"385\" y=\"287\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"currentColor\">Adjustments (dual effect)</text>\n  <text x=\"385\" y=\"305\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Outstanding / prepaid · accrued / advance · depreciation · bad debts · provision · closing stock</text>\n  <line x1=\"276\" y1=\"266\" x2=\"276\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#acc-arrow)\"/>\n  <line x1=\"494\" y1=\"266\" x2=\"494\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#acc-arrow)\"/>\n  <line x1=\"570\" y1=\"291\" x2=\"646\" y2=\"291\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"646\" y1=\"291\" x2=\"646\" y2=\"244\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#acc-arrow)\"/>\n\n  <text x=\"276\" y=\"74\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Closing stock → asset</text>\n  <line x1=\"276\" y1=\"80\" x2=\"276\" y2=\"106\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\" marker-end=\"url(#acc-arrow)\"/>\n</svg>"
+          },
+          {
+            "type": "flow",
+            "title": "Five checks before you finish",
+            "steps": [
+              {
+                "label": "Trading account",
+                "detail": "Net sales minus cost of goods sold = gross profit or gross loss."
+              },
+              {
+                "label": "Profit and loss account",
+                "detail": "Gross profit plus indirect incomes minus indirect expenses = net profit or net loss."
+              },
+              {
+                "label": "Capital",
+                "detail": "Opening capital + additional capital + net profit − drawings − net loss = closing capital."
+              },
+              {
+                "label": "Assets and liabilities",
+                "detail": "Every adjustment has been entered in both places; debtors are net of provision and assets are net of depreciation."
+              },
+              {
+                "label": "Balance sheet",
+                "detail": "Total assets equal total liabilities plus closing capital."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "Adjustment Working Table",
+        "title": "Quick adjustment logic and placement",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Adjustment effect checklist",
+            "headers": [
+              "Adjustment given in question",
+              "Trading / P&L effect",
+              "Balance sheet effect",
+              "Watch out for"
+            ],
+            "rows": [
+              [
+                "Closing stock (adjustment)",
+                "Credit trading account",
+                "Current asset",
+                "Do not credit trading again if closing stock is already in trial balance"
+              ],
+              [
+                "Outstanding expense",
+                "Add to expense",
+                "Current liability",
+                "Deduct if the trial balance figure already includes it"
+              ],
+              [
+                "Prepaid expense",
+                "Deduct from expense",
+                "Current asset",
+                "Only the expired portion is expense"
+              ],
+              [
+                "Accrued income",
+                "Add to income",
+                "Current asset",
+                "Record income earned but not yet received"
+              ],
+              [
+                "Income received in advance",
+                "Deduct from income",
+                "Current liability",
+                "Only the earned portion belongs to this year"
+              ],
+              [
+                "Depreciation",
+                "Debit P&L (or trading for production assets)",
+                "Deduct from asset",
+                "No cash outflow; still reduces profit and asset value"
+              ],
+              [
+                "Bad debts",
+                "Debit P&L",
+                "Deduct from debtors",
+                "If already in trial balance, do not deduct again"
+              ],
+              [
+                "Provision for doubtful debts",
+                "Debit P&L",
+                "Deduct from debtors",
+                "Calculate on debtors after new bad debts"
+              ],
+              [
+                "Goods withdrawn by owner",
+                "Deduct from purchases; no expense",
+                "Deduct from capital as drawings",
+                "Value at cost, never at selling price"
+              ],
+              [
+                "Goods given as free samples",
+                "Deduct from purchases; debit advertisement",
+                "No separate asset",
+                "Show as advertisement expense in P&L"
+              ],
+              [
+                "Manager’s commission",
+                "Debit P&L",
+                "Outstanding liability",
+                "Check whether it is on net profit before or after commission"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "formulaSheet": [
+      {
+        "kind": "formula",
+        "name": "Net sales",
+        "expression": "$\\text{Net Sales}=\\text{Credit Sales}+\\text{Cash Sales}-\\text{Sales Returns (Returns Inward)}$",
+        "variables": "Sales figures for the accounting year; returns inward are sales returns.",
+        "conditions": "Trade discount is already excluded from invoice price; do not deduct it again.",
+        "examNote": "Enter only net sales on the credit side of the trading account."
+      },
+      {
+        "kind": "formula",
+        "name": "Net purchases",
+        "expression": "$\\text{Net Purchases}=\\text{Purchases}-\\text{Purchase Returns (Returns Outward)}-\\text{Goods withdrawn}-\\text{Free samples}$",
+        "variables": "Goods withdrawn are at cost and treated as drawings; free samples are at cost and treated as advertisement expense.",
+        "conditions": "Deduct goods not available for sale only when the purchases figure includes them.",
+        "examNote": "Drawings of goods never appear as an expense in profit and loss account."
+      },
+      {
+        "kind": "formula",
         "name": "Cost of goods sold",
-        "formula": "$CostOfGoodsSold = OpeningStock + NetPurchases + DirectExpenses - ClosingStock$",
-        "variablesAndUnits": "All stock and purchase amounts at cost, in Rs",
-        "trapOrCondition": "Direct expenses exclude carriage outward and selling expenses"
+        "expression": "$\\text{COGS}=\\text{Opening Stock}+\\text{Net Purchases}+\\text{Direct Expenses}-\\text{Closing Stock}$",
+        "variables": "Direct expenses include wages, carriage inward, freight inward, import duty and factory power.",
+        "conditions": "Carriage outward, office salaries and selling expenses are excluded.",
+        "examNote": "Closing stock is an adjustment; it appears in both trading account and balance sheet."
       },
       {
-        "name": "Gross profit",
-        "formula": "$GrossProfit = NetSales - CostOfGoodsSold$",
-        "variablesAndUnits": "$NetSales = GrossSales - SalesReturns$; if negative, it is gross loss",
-        "trapOrCondition": "Closing stock is credited in trading account, not added to sales"
+        "kind": "formula",
+        "name": "Gross profit / gross loss",
+        "expression": "$\\text{Gross Profit}=\\text{Net Sales}-\\text{COGS}$",
+        "variables": "If negative, the result is gross loss and is debited to profit and loss account.",
+        "conditions": "Gross profit is transferred to the credit of the profit and loss account.",
+        "examNote": "Gross profit is not cash and not net profit."
       },
       {
-        "name": "Net profit",
-        "formula": "$NetProfit = GrossProfit + IndirectIncomes - IndirectExpenses$",
-        "variablesAndUnits": "For one accounting period, in Rs",
-        "trapOrCondition": "Drawings are not an expense in profit and loss account"
+        "kind": "formula",
+        "name": "Net profit / net loss",
+        "expression": "$\\text{Net Profit}=\\text{Gross Profit}+\\text{Indirect Incomes}-\\text{Indirect Expenses}$",
+        "variables": "Indirect incomes: discount received, commission received, rent received. Indirect expenses: salaries, rent, advertisement, depreciation, provision, interest on loan.",
+        "conditions": "Drawings, proprietor’s income tax and personal expenses are not indirect expenses.",
+        "examNote": "Net profit is added to capital, not shown as a liability."
+      },
+      {
+        "kind": "rule",
+        "name": "Capital versus revenue items",
+        "expression": "$\\text{Capital item}\\to\\text{Balance Sheet};\\qquad \\text{Revenue item}\\to\\text{Trading or Profit and Loss}$",
+        "variables": "Capital expenditure creates or improves a long-term asset; capital receipts come from the owner, loans or sale of a fixed asset. Revenue items are the year’s running income and expenses.",
+        "conditions": "The sale of a fixed asset is a capital receipt, but the gain or loss on sale is revenue. Deferred revenue expenditure is written off over the years that benefit from it.",
+        "examNote": "Misclassification overstates or understates both profit and the balance sheet."
+      },
+      {
+        "kind": "formula",
+        "name": "Operating profit (EBIT)",
+        "expression": "$\\text{EBIT}=\\text{Gross Profit}+\\text{Operating Income}-\\text{Operating Expenses}$",
+        "variables": "Operating income and expenses arise from the business’s normal operations.",
+        "conditions": "Exclude interest, income tax, gains or losses on sale of fixed assets, and drawings.",
+        "examNote": "EBIT measures operating performance before financing and tax; it is not net profit."
+      },
+      {
+        "kind": "formula",
+        "name": "Closing capital",
+        "expression": "$\\text{Closing Capital}=\\text{Opening Capital}+\\text{Additional Capital}+\\text{Net Profit}-\\text{Drawings}-\\text{Net Loss}$",
+        "variables": "Drawings include cash drawings, goods withdrawn at cost and personal expenses paid by the business.",
+        "conditions": "Net profit or net loss comes from the profit and loss account for the same period.",
+        "examNote": "Drawings reduce capital only; they do not reduce net profit."
+      },
+      {
+        "kind": "formula",
+        "name": "Debtors after bad debts and provision",
+        "expression": "$\\text{Net Debtors}=\\text{Debtors}-\\text{New Bad Debts}-\\text{New Provision}$",
+        "variables": "New provision is usually a percentage of debtors remaining after new bad debts.",
+        "conditions": "Profit and loss charge = bad debts + new provision − old provision (if an old provision exists). The old provision is not deducted again from debtors in the balance sheet.",
+        "examNote": "Provision is deducted from debtors on the asset side; it is not a liability."
+      },
+      {
+        "kind": "formula",
+        "name": "Depreciation and net book value",
+        "expression": "$\\text{Depreciation}=\\frac{\\text{Cost}-\\text{Scrap Value}}{\\text{Useful Life}}\\ \\text{(straight line)},\\qquad \\text{Net Book Value}=\\text{Cost}-\\text{Accumulated Depreciation}$",
+        "variables": "Or use the given rate and method in the question; follow the method specified.",
+        "conditions": "Charge depreciation for the period the asset is used, unless the question gives a full-year rate.",
+        "examNote": "Depreciation reduces profit and the asset value, but it is not a cash expense."
+      },
+      {
+        "kind": "rule",
+        "name": "Dual effect of adjustments",
+        "expression": "Every adjustment affects two accounts: one in the income statement and one in the balance sheet.",
+        "conditions": "Closing stock, outstanding/prepaid items, accrued/advance income, depreciation, bad debts and provisions all follow this rule.",
+        "examNote": "If the balance sheet does not tally, check first for an adjustment entered in only one place."
+      },
+      {
+        "kind": "rule",
+        "name": "Marshalling and grouping",
+        "expression": "Choose order of liquidity or order of permanence, and group similar items under one head.",
+        "variables": "Liquidity: cash, bank, debtors, stock, fixed assets. Permanence: the reverse.",
+        "conditions": "Apply one order consistently; grouping does not change totals.",
+        "examNote": "A grouped balance sheet must still satisfy Assets = Liabilities + Closing capital."
       }
     ],
     "solvedExamples": [
       {
-        "title": "Trading account gross profit",
-        "problem": "Original problem: Opening stock Rs 12,000, purchases Rs 85,000 less returns outward Rs 5,000, direct wages Rs 7,000, freight inward Rs 3,000, sales Rs 1,50,000 less returns inward Rs 6,000, closing stock Rs 18,000. Find gross profit.",
+        "title": "Example 1 — Trading account: finding gross profit",
+        "problem": "From the following balances, find gross profit: opening stock Rs 12,000; purchases Rs 85,000; returns outward Rs 5,000; direct wages Rs 7,000; freight inward Rs 3,000; sales Rs 1,50,000; returns inward Rs 6,000; closing stock Rs 18,000.",
         "solutionSteps": [
-          "Net purchases $= 85000 - 5000 = 80000$",
-          "Net sales $= 150000 - 6000 = 144000$",
-          "Cost of goods sold $= 12000 + 80000 + 7000 + 3000 - 18000 = 84000$",
-          "Gross profit $= 144000 - 84000 = 60000$"
+          "Net purchases $= 85,000 - 5,000 = 80,000$.",
+          "Net sales $= 1,50,000 - 6,000 = 1,44,000$.",
+          "Cost of goods sold $= 12,000 + 80,000 + 7,000 + 3,000 - 18,000 = 84,000$.",
+          "Gross profit $= 1,44,000 - 84,000 = 60,000$."
         ],
-        "finalAnswer": "Gross profit is Rs 60,000."
+        "finalAnswer": "Gross profit = Rs 60,000."
       },
       {
-        "title": "Profit and loss account net profit",
-        "problem": "Original problem: Gross profit Rs 60,000, commission received Rs 4,000, salaries Rs 18,000 of which Rs 2,000 is outstanding, rent Rs 6,000, depreciation Rs 5,000. Find net profit taking the outstanding salary into account.",
+        "title": "Example 2 — Profit and loss account: net profit with outstanding salary",
+        "problem": "Using gross profit of Rs 60,000 from Example 1, prepare the profit and loss account from the following: commission received Rs 4,000; salaries Rs 18,000, of which Rs 2,000 is outstanding; rent Rs 6,000; depreciation Rs 5,000.",
         "solutionSteps": [
-          "Salaries charged $= 18000 + 2000 = 20000$, with Rs 2,000 shown as liability",
-          "Total indirect incomes $= 4000$",
-          "Total indirect expenses $= 20000 + 6000 + 5000 = 31000$",
-          "Net profit $= 60000 + 4000 - 31000 = 33000$"
+          "Salaries charged to profit and loss $= 18,000 + 2,000 = 20,000$; the outstanding Rs 2,000 is a current liability.",
+          "Total indirect incomes $= 4,000$.",
+          "Total indirect expenses $= 20,000 + 6,000 + 5,000 = 31,000$.",
+          "Net profit $= 60,000 + 4,000 - 31,000 = 33,000$.",
+          "Balance sheet link: outstanding salaries Rs 2,000 appear as a current liability, and net profit Rs 33,000 is added to capital."
         ],
-        "finalAnswer": "Net profit is Rs 33,000; outstanding salaries Rs 2,000 also appear as a balance sheet liability."
+        "finalAnswer": "Net profit = Rs 33,000; outstanding salaries Rs 2,000 are shown as a current liability."
+      },
+      {
+        "title": "Example 3 — Closing capital and balance sheet link",
+        "problem": "A sole proprietor’s opening capital is Rs 2,00,000. During the year he introduced additional capital of Rs 20,000, earned net profit of Rs 33,000, withdrew cash Rs 15,000 and took goods costing Rs 5,000 for personal use. Find closing capital.",
+        "solutionSteps": [
+          "Add additional capital to opening capital: $2,00,000 + 20,000 = 2,20,000$.",
+          "Add net profit: $2,20,000 + 33,000 = 2,53,000$.",
+          "Total drawings $= 15,000 + 5,000 = 20,000$ (goods are valued at cost).",
+          "Closing capital $= 2,53,000 - 20,000 = 2,33,000$."
+        ],
+        "finalAnswer": "Closing capital = Rs 2,33,000. Drawings of Rs 20,000 reduce capital, not profit."
+      },
+      {
+        "title": "Example 4 — Outstanding and prepaid adjustments",
+        "problem": "The trial balance shows: salaries paid Rs 18,000; rent paid Rs 6,000; insurance paid Rs 12,000 on 1 October for one year. Adjustments: salaries outstanding Rs 2,000; rent outstanding Rs 1,000; insurance premium paid for one year is prepaid for six months (year ends 31 March). Calculate the amounts charged to profit and loss and the liabilities/assets to be shown.",
+        "solutionSteps": [
+          "Salaries expense $= 18,000 + 2,000 = 20,000$; outstanding salaries Rs 2,000 = current liability.",
+          "Rent expense $= 6,000 + 1,000 = 7,000$; outstanding rent Rs 1,000 = current liability.",
+          "Insurance premium of Rs 12,000 covers 12 months, so 6 months are prepaid: $12,000 \\times \\frac{6}{12} = 6,000$.",
+          "Insurance expense for the year $= 12,000 - 6,000 = 6,000$; prepaid insurance Rs 6,000 = current asset.",
+          "Total expense charged to profit and loss $= 20,000 + 7,000 + 6,000 = 33,000$; total additional liabilities $= 3,000$; prepaid asset $= 6,000$."
+        ],
+        "finalAnswer": "Charge to P&L: salaries Rs 20,000, rent Rs 7,000, insurance Rs 6,000. Balance sheet: outstanding salaries Rs 2,000 and outstanding rent Rs 1,000 as liabilities; prepaid insurance Rs 6,000 as an asset."
+      },
+      {
+        "title": "Example 5 — Bad debts and provision for doubtful debts",
+        "problem": "Debtors are Rs 50,000 before recording bad debts of Rs 2,000. Create a provision for doubtful debts at 5% on debtors after writing off bad debts. The old provision is nil. Show the profit and loss charge and the balance sheet figure.",
+        "solutionSteps": [
+          "Write off bad debts: debtors after bad debts $= 50,000 - 2,000 = 48,000$.",
+          "New provision $= 5\\% \\times 48,000 = 2,400$.",
+          "Profit and loss charge $= \\text{Bad debts } 2,000 + \\text{New provision } 2,400 = 4,400$.",
+          "Balance sheet debtors $= 48,000 - 2,400 = 45,600$."
+        ],
+        "finalAnswer": "P&L charge = Rs 4,400; balance sheet debtors = Rs 45,600. The provision of Rs 2,400 is deducted from debtors, not shown as a liability."
+      },
+      {
+        "title": "Example 6 — Goods withdrawn and free samples",
+        "problem": "Opening stock Rs 10,000; purchases Rs 60,000 (including goods costing Rs 4,000 withdrawn by the proprietor and goods costing Rs 1,000 distributed as free samples); direct wages Rs 5,000; sales Rs 90,000; closing stock Rs 8,000. Find gross profit and state the other effects.",
+        "solutionSteps": [
+          "Deduct goods not sold from purchases: net purchases for sale $= 60,000 - 4,000 - 1,000 = 55,000$.",
+          "Cost of goods sold $= 10,000 + 55,000 + 5,000 - 8,000 = 62,000$.",
+          "Gross profit $= 90,000 - 62,000 = 28,000$.",
+          "Other effects: Rs 4,000 goods withdrawn are drawings (reduce capital); Rs 1,000 free samples are advertisement expense (debit P&L, reducing net profit)."
+        ],
+        "finalAnswer": "Gross profit = Rs 28,000. Drawings of goods Rs 4,000 reduce capital; free samples Rs 1,000 are an advertisement expense in P&L."
       }
     ],
     "rapidRevision": [
-      "Trading account finds gross profit from direct items",
-      "$CostOfGoodsSold = OpeningStock + NetPurchases + DirectExpenses - ClosingStock$",
-      "Profit and loss account deducts indirect expenses from gross profit plus indirect incomes",
-      "Balance sheet shows closing capital, assets and liabilities at year-end",
-      "Closing capital $= OpeningCapital + NetProfit + AdditionalCapital - Drawings$",
-      "Closing stock: trading credit and balance sheet asset when not in trial balance",
-      "Outstanding expenses are liabilities; prepaid expenses are assets",
-      "Goods withdrawn by owner are drawings at cost, not sales"
-    ],
-    "mnemonics": [
-      "DTP-BS flow: Trading finds GP, Profit and Loss finds NP, Balance Sheet shows position",
-      "Direct to Trading, Indirect to P and L: wages and freight inward trading, salaries and rent P and L"
+      "Trading account finds gross profit from net sales and cost of goods sold; gross profit is transferred to the profit and loss account.",
+      "$COGS = Opening stock + Net purchases + Direct expenses - Closing stock$; net purchases deduct purchase returns (and goods withdrawn/free samples if included).",
+      "Profit and loss account finds net profit by adding indirect incomes to gross profit and deducting indirect expenses.",
+      "Carriage inward, wages, freight inward and import duty go to the trading account; carriage outward, salaries, rent, advertisement and depreciation go to the profit and loss account.",
+      "Balance sheet shows closing capital, adjusted assets and liabilities at year-end; assets = liabilities + closing capital.",
+      "Closing capital = Opening capital + Additional capital + Net profit − Drawings − Net loss.",
+      "Closing stock: when not yet recorded, credit the trading account and show it as a current asset; when already in the trial balance, show it only in the balance sheet.",
+      "Outstanding expenses are added to the expense and shown as a liability; prepaid expenses are deducted from the expense and shown as an asset.",
+      "Accrued income is added to income and shown as an asset; income received in advance is deducted from income and shown as a liability.",
+      "Goods withdrawn by the owner at cost are drawings, not sales and not an expense; free samples are an advertisement expense.",
+      "Provision for doubtful debts is charged to P&L and deducted from debtors; it is not a liability.",
+      "Each adjustment has two effects; if the balance sheet does not tally, check for an adjustment recorded only once or closing stock counted twice."
     ],
     "ncertHighlights": [
-      "Trap: carriage outward is indirect selling expense, carriage inward is direct expense",
-      "Trap: if closing stock is already in trial balance, do not credit trading account again",
-      "Trap: provision for doubtful debts reduces debtors in balance sheet and is charged to profit and loss",
-      "Trap: capital expenditure such as new machinery goes to balance sheet, not trading account"
+      "The trading account determines gross profit or gross loss; the profit and loss account determines net profit or net loss; the balance sheet shows the financial position at a point in time.",
+      "Every adjustment has a dual effect: one effect in the trading/profit and loss account and one in the balance sheet.",
+      "Closing stock is credited to the trading account and shown as a current asset; if it is already in the trial balance, only the balance sheet effect remains.",
+      "Outstanding expenses are current liabilities and prepaid expenses are current assets; accrued income is an asset and unearned income is a liability.",
+      "Drawings, whether cash or goods, reduce capital and are never business expenses.",
+      "A provision for doubtful debts is an estimate of uncollectible amounts; it is charged to profit and loss and deducted from debtors."
+    ],
+    "mnemonics": [
+      "Final-account flow: “Trading → P&L → Balance Sheet”: Gross Profit → Net Profit → Position.",
+      "Placement rule: “Direct to Trading, Indirect to Profit and Loss, Everything unpaid or prepaid sits in the Balance Sheet.”",
+      "Debit/credit memory for adjustments: “Owe it? Add the expense, add the liability. Paid early? Cut the expense, add the asset.”",
+      "Capital bridge: “Start with opening, add capital and profit, subtract drawings and loss.”",
+      "Carriage clue: “Inward joins the goods (Trading); outward goes to the customer (P&L).”"
     ],
     "faqs": [
       {
         "question": "What is the difference between gross profit and net profit?",
-        "answer": "Gross profit is net sales minus cost of goods sold in the trading account. Net profit further deducts indirect expenses and adds indirect incomes in the profit and loss account."
+        "answer": "Gross profit is net sales minus cost of goods sold; it is calculated in the trading account and reflects the direct buying-and-selling result. Net profit is gross profit plus indirect incomes minus indirect expenses; it is calculated in the profit and loss account and is the final profit transferred to capital."
       },
       {
-        "question": "How does closing stock affect final accounts?",
-        "answer": "When given as an adjustment, closing stock is credited to the trading account, reducing cost of goods sold, and shown as a current asset in the balance sheet."
+        "question": "How does closing stock affect the final accounts?",
+        "answer": "Closing stock is unsold goods at the year-end. If it is given as an adjustment, credit it in the trading account (which reduces cost of goods sold and increases gross profit) and show it as a current asset in the balance sheet. If it is already included in the trial balance, the trading effect is already recorded, so show it only in the balance sheet."
       },
       {
         "question": "How is closing capital calculated in a sole proprietorship balance sheet?",
-        "answer": "Opening capital plus net profit and additional capital introduced, minus net loss and drawings including goods withdrawn at cost."
+        "answer": "Closing capital = opening capital + additional capital introduced + net profit − drawings − net loss. Drawings include cash withdrawn, goods taken for personal use (valued at cost) and personal expenses paid by the business. Net profit is added because it belongs to the proprietor."
+      },
+      {
+        "question": "Where is carriage outward shown and why?",
+        "answer": "Carriage outward is a selling and distribution expense incurred to deliver goods to customers. It is an indirect expense and is debited to the profit and loss account. It is not a trading expense because it is not incurred to bring goods in or make them ready for sale."
+      },
+      {
+        "question": "Why is a provision for doubtful debts deducted from debtors instead of shown as a liability?",
+        "answer": "A provision for doubtful debts is an estimate of the amount of debtors that may not be collected. It reduces the realisable value of the asset “debtors”, so it is shown as a deduction from debtors on the asset side. The expense is debited to the profit and loss account. It is not a present obligation to pay an outsider, so it is not a liability."
+      },
+      {
+        "question": "What happens if the balance sheet does not tally?",
+        "answer": "Check the common causes: an adjustment recorded in only one place; closing stock counted twice or omitted; a direct expense placed in the profit and loss account (or an indirect expense in the trading account); drawings not deducted from capital; bad debts or depreciation deducted from the asset but not charged to profit and loss; or a simple totaling error. Recompute closing capital and verify that assets = liabilities + closing capital."
+      },
+      {
+        "question": "What is deferred revenue expenditure?",
+        "answer": "It is a heavy revenue-type expense whose benefit lasts for several years, such as a large advertising campaign or preliminary expenses. Instead of charging it all to one year, it is written off over the period that benefits, and the unexpired part is shown as an asset under the NCERT treatment. Ordinary repairs remain revenue expenditure of the current year."
+      },
+      {
+        "question": "What is the difference between operating profit and net profit?",
+        "answer": "Operating profit (EBIT) = gross profit + operating income − operating expenses. It measures the result of normal operations before interest and tax. Net profit is what remains after interest, tax and non-operating items. A business can have a positive EBIT but a net loss if interest or other charges are large."
+      },
+      {
+        "question": "What are closing entries?",
+        "answer": "Closing entries transfer the year’s temporary balances to the trading and profit and loss account and then to capital. Revenue and expense accounts are closed, gross profit is carried to the profit and loss account, net profit or loss is carried to capital, and drawings are closed against capital. Afterwards those temporary accounts have zero balances for the next year."
       }
     ],
-    "updatedAt": "2026-12-10"
+    "flashcards": [
+      {
+        "front": "Trading account purpose",
+        "back": "Finds gross profit = net sales − cost of goods sold. Direct expenses and opening stock are debited; net sales and closing stock are credited.",
+        "tag": "Trading"
+      },
+      {
+        "front": "Cost of goods sold formula",
+        "back": "COGS = Opening stock + Net purchases + Direct expenses − Closing stock.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Net purchases",
+        "back": "Purchases − purchase returns (returns outward) − goods withdrawn/free samples if included at cost.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Net sales",
+        "back": "Sales − sales returns (returns inward).",
+        "tag": "Formula"
+      },
+      {
+        "front": "Direct vs indirect expense examples",
+        "back": "Direct: wages, carriage inward, freight inward, import duty (Trading). Indirect: carriage outward, salaries, rent, advertisement (P&L).",
+        "tag": "Placement"
+      },
+      {
+        "front": "Profit and loss account purpose",
+        "back": "Finds net profit = gross profit + indirect incomes − indirect expenses.",
+        "tag": "P&L"
+      },
+      {
+        "front": "Closing capital formula",
+        "back": "Opening capital + additional capital + net profit − drawings − net loss.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Closing stock: adjustment vs trial balance",
+        "back": "As an adjustment: credit trading account and show as current asset. Already in trial balance: show only in balance sheet.",
+        "tag": "Trap"
+      },
+      {
+        "front": "Outstanding expense: dual effect",
+        "back": "Add to the expense in the income statement; show as a current liability in the balance sheet.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Prepaid expense: dual effect",
+        "back": "Deduct from the expense; show as a current asset.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Accrued income and income received in advance",
+        "back": "Accrued income: add to income and show as an asset. Income received in advance: deduct from income and show as a liability.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Depreciation: dual effect",
+        "back": "Debit profit and loss account (or trading if production cost) and deduct from the asset value in the balance sheet.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Provision for doubtful debts",
+        "back": "Debit P&L and deduct from debtors on the asset side after deducting new bad debts. It is not a liability.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Goods withdrawn by the owner",
+        "back": "Valued at cost and treated as drawings: deduct from purchases and reduce capital. Not an expense and not sales.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Goods given as free samples",
+        "back": "Deduct at cost from purchases and debit advertisement expense in profit and loss.",
+        "tag": "Adjustment"
+      },
+      {
+        "front": "Balance sheet equation",
+        "back": "Assets = Liabilities + Closing capital. The balance sheet is a statement of position, not an account.",
+        "tag": "Balance sheet"
+      },
+      {
+        "front": "Capital vs revenue expenditure",
+        "back": "Capital: acquire/improve a fixed asset, show in balance sheet, depreciate. Revenue: day-to-day or maintain capacity, charge to trading or P&L. Deferred revenue: heavy revenue spend written off over several years.",
+        "tag": "Classification"
+      },
+      {
+        "front": "Operating profit (EBIT)",
+        "back": "Gross profit + operating income − operating expenses. Excludes interest, tax, asset-sale gains/losses and drawings.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Closing entries",
+        "back": "Close revenues and expenses to trading/P&L; transfer gross profit to P&L; net profit to capital; drawings to capital. Temporary accounts then have zero balances.",
+        "tag": "Process"
+      },
+      {
+        "front": "Marshalling vs grouping",
+        "back": "Marshalling = order of items (liquidity or permanence). Grouping = clubbing similar items under one head such as current assets or current liabilities.",
+        "tag": "Balance sheet"
+      }
+    ],
+    "checklist": [
+      "I can distinguish between trading account, profit and loss account and balance sheet.",
+      "I can classify items as direct expenses, indirect expenses, assets or liabilities.",
+      "I can calculate net sales, net purchases and cost of goods sold and prepare a trading account.",
+      "I can prepare a profit and loss account with indirect incomes and expenses.",
+      "I can calculate closing capital and prepare a balance sheet that tallies.",
+      "I can state both effects of closing stock, outstanding/prepaid expenses, accrued/advance income, depreciation, bad debts and provisions.",
+      "I can handle goods withdrawn at cost and goods given as free samples correctly.",
+      "I can classify capital and revenue expenditure and receipts, including deferred revenue expenditure.",
+      "I can calculate operating profit (EBIT) and explain what it excludes.",
+      "I can pass closing entries and an opening entry.",
+      "I can marshal and group balance-sheet items in a consistent order.",
+      "I can correct the standard traps: carriage outward, provision for doubtful debts, drawings and closing stock already in the trial balance.",
+      "I have worked through the solved examples and can solve numericals from a trial balance with adjustments.",
+      "I have attempted the chapter MCQs and important questions and reviewed the flashcards."
+    ],
+    "updatedAt": "2026-12-23"
   }
 ]

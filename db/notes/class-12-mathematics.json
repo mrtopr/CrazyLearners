@@ -383,7 +383,7 @@
           "When converting, one must ensure that the domain of the argument remains within the valid range for the resulting inverse function. For instance, if $x$ is in the domain of $\\tan^{-1}$, the argument $\\frac{x}{\\sqrt{1+x^2}}$ will always be in $[-1, 1]$, satisfying the domain requirement for $\\sin^{-1}$."
         ],
         "bullets": [
-          "$\\sin^{-1}(x) = \\cos^{-1}\\(\\sqrt{1-x^2}\\)$ for $x \\in [0, 1]$",
+          "$\\sin^{-1}(x) = \\cos^{-1}\\left(\\sqrt{1-x^2}\\right)$ for $x \\in [0, 1]$",
           "$\\tan^{-1}(x) = \\sin^{-1}\\left(\\frac{x}{\\sqrt{1+x^2}}\\right)$ for $x \\in \\mathbb{R}$",
           "$\\cot^{-1}(x) = \\tan^{-1}(1/x)$ for $x > 0$"
         ],
@@ -1120,7 +1120,7 @@
       },
       {
         "name": "Mean Value Theorem (MVT)",
-        "formula": "$ \\f(b) - \\f(a) = f'(c) (b - a) $ for $c \\in (a, b)$",
+        "formula": "$f(b) - f(a) = f'(c)(b - a)$ for $c \\in (a, b)$",
         "variablesAndUnits": "$a, b$: interval endpoints (m), $f(x)$: function value (m), $f'(c)$: slope (dimensionless).",
         "trapOrCondition": "Requires $f$ to be continuous on $[a, b]$ AND differentiable on $(a, b)$."
       }
@@ -1400,232 +1400,1113 @@
         "externalUrl": "https://ncert.nic.in/textbook/pdf/lemh201.pdf"
       }
     ],
-    "excerpt": "Master Class 12 Mathematics Integrals for CBSE, JEE Main & Advanced. Comprehensive notes covering integration techniques, definite integrals, and applications for top scores.",
-    "readTime": "11 min",
-    "keyTakeaway": "Integration is the inverse process of differentiation, fundamentally used to find the area under a curve. Mastering substitution, by parts, and partial fractions is crucial for solving complex definite and indefinite integrals.",
-    "sections": [
+    "schemaVersion": 2,
+    "excerpt": "Indefinite and definite integrals: standard results, substitution, integration by parts, partial fractions, the Fundamental Theorem of Calculus, properties of definite integrals, area under curves and volumes of revolution — with derivations, graphs, worked examples and exam traps.",
+    "readTime": "40 min",
+    "keyTakeaway": "Integration reverses differentiation. Every indefinite integral carries $+C$; a definite integral is evaluated as $F(b)-F(a)$ and gives net signed area. Choose a method by looking at the integrand: match a standard form first, then try substitution, integration by parts (ILATE) for a product, and partial fractions or completing the square for rational and quadratic forms. For geometric area or volume, split at roots or intersections and take absolute values so the final answer is non-negative.",
+    "overview": {
+      "introduction": "Integrals are the second major idea of calculus. Where differentiation measures how fast a quantity changes, integration adds up small contributions to recover a whole. Geometrically, a definite integral gives the signed area under a curve; in applications it gives total displacement from velocity, work from force and volume from cross-sections. This chapter builds the indefinite integral, develops the main techniques of integration, states and uses the Fundamental Theorem of Calculus, and applies definite integrals to areas and volumes of revolution. Each technique is linked to a recognisable pattern in the integrand so you can choose it deliberately instead of guessing.",
+      "learningObjectives": [
+        "Explain integration as the inverse of differentiation and write the general antiderivative with its constant of integration.",
+        "Use the standard integrals of algebraic, exponential, logarithmic and trigonometric functions.",
+        "Apply substitution (change of variable), including changing limits in a definite integral.",
+        "Use integration by parts, choosing factors with the ILATE priority, and evaluate repeated or cyclic cases.",
+        "Resolve rational functions into partial fractions and complete the square for quadratic denominators.",
+        "State and apply the Fundamental Theorem of Calculus, $\\int_a^b f(x)\\,dx = F(b)-F(a)$.",
+        "Use symmetry, King's rule and splitting properties to simplify definite integrals.",
+        "Calculate geometric area under and between curves and volumes of revolution by the disk, washer and shell methods."
+      ],
+      "prerequisites": [
+        "Derivatives, product rule and chain rule",
+        "Riemann-sum idea of area and the definition of a definite integral",
+        "Trigonometric identities and inverse trigonometric functions",
+        "Simple algebraic manipulation: factorisation, completing the square and partial fractions",
+        "Labelling axes and sketching standard curves such as lines, parabolas, circles and ellipses"
+      ],
+      "examRelevance": [
+        "CBSE board: standard integrals, substitution, by parts, partial fractions, evaluation of definite integrals and properties, area under simple curves and volumes of revolution as per the current syllabus.",
+        "JEE Main: definite-integral properties, King's rule, even/odd and periodic integrals, special integrals and area/volume set-ups.",
+        "JEE Advanced: algebraic manipulation before integration, functional equations with definite integrals, and area/volume problems requiring careful splitting."
+      ]
+    },
+    "quickSummary": [
+      "Indefinite integral: $\\int f(x)\\,dx = F(x) + C$, where $F'(x)=f(x)$. The constant $C$ is essential because it is lost during differentiation.",
+      "Standard power rule: $\\int x^n\\,dx = \\frac{x^{n+1}}{n+1}+C$ for $n\\neq -1$; the exceptional case is $\\int \\frac{1}{x}\\,dx = \\ln|x|+C$.",
+      "Substitution reverses the chain rule: if $u=g(x)$, then $\\int f(g(x))g'(x)\\,dx = \\int f(u)\\,du$. In a definite integral, change the limits too.",
+      "Integration by parts reverses the product rule: $\\int u\\,dv = uv - \\int v\\,du$. Choose $u$ using ILATE (Inverse trig, Logarithmic, Algebraic, Trigonometric, Exponential).",
+      "Partial fractions split a proper rational function into simpler pieces; if the numerator degree is at least the denominator degree, divide first.",
+      "Fundamental Theorem of Calculus: if $F'(x)=f(x)$, then $\\int_a^b f(x)\\,dx = F(b)-F(a)$. A definite integral is a number, not a family of functions.",
+      "Key definite-integral properties: $\\int_a^b f(x)\\,dx = \\int_a^b f(a+b-x)\\,dx$; $\\int_{-a}^a f(x)\\,dx = 2\\int_0^a f(x)\\,dx$ for an even function and $0$ for an odd function; and $\\int_a^b f = \\int_a^c f + \\int_c^b f$.",
+      "Geometric area is never negative: use $\\int_a^b |f(x)|\\,dx$ and split where the curve crosses the axis. Area between curves: $\\int_a^b |y_{\\text{upper}}-y_{\\text{lower}}|\\,dx$.",
+      "Volume about the x-axis: disk $V=\\pi\\int_a^b [f(x)]^2\\,dx$; washer $V=\\pi\\int_a^b (R^2-r^2)\\,dx$. About the y-axis: disk $V=\\pi\\int_c^d [g(y)]^2\\,dy$; shell $V=2\\pi\\int_a^b x\\,h(x)\\,dx$.",
+      "Always check an indefinite integral by differentiating the answer, and check a definite integral by estimating the sign of the signed area."
+    ],
+    "conceptNotes": [
       {
-        "heading": "1. Indefinite Integration: The Antiderivative Concept",
-        "paragraphs": [
-          "Indefinite integration, denoted as $\\int f(x) dx$, is the process of finding the antiderivative of a function $f(x)$. If $F(x)$ is an antiderivative of $f(x)$, then $F'(x) = f(x)$. Unlike differentiation, which yields a unique derivative, integration always requires the constant of integration, $C$, because the derivative of any constant is zero. Thus, $\\int f(x) dx = F(x) + C$. This concept forms the bedrock for all subsequent integration techniques.",
-          "The basic rules, such as $\\int k dx = kx + C$ and $\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$ (for $n \\neq -1$), must be memorized perfectly. For more complex functions, techniques like substitution ($u$-substitution), integration by parts, and partial fraction decomposition are employed to simplify the integrand into forms whose integrals are known."
-        ],
-        "bullets": [
-          "The constant of integration $C$ is essential for indefinite integrals.",
-          "Integration is the reverse operation of differentiation."
-        ],
-        "table": {
-          "caption": "Basic Integration Rules Summary",
-          "headers": [
-            "Function",
-            "Integral Form",
-            "Note"
-          ],
-          "rows": [
-            [
-              "Constant $k$",
-              "$kx + C$",
-              "Linearity applies"
+        "heading": "Indefinite Integrals and Standard Results",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Differentiation turns a function into its rate of change. Integration asks the reverse question: which function has a given derivative? Because the derivative of any constant is zero, every antiderivative is determined only up to an additive constant. This is why an indefinite integral represents a whole family of curves, all vertical shifts of one another."
+          },
+          {
+            "type": "definition",
+            "term": "Antiderivative and indefinite integral",
+            "text": "If $F'(x)=f(x)$ on an interval, then $F(x)$ is an antiderivative of $f(x)$. The indefinite integral of $f$ is the family of all antiderivatives: $\\int f(x)\\,dx = F(x)+C$, where $C$ is the constant of integration."
+          },
+          {
+            "type": "formula",
+            "name": "Linearity of the indefinite integral",
+            "expression": "$\\int [a f(x)+b g(x)]\\,dx = a\\int f(x)\\,dx + b\\int g(x)\\,dx$",
+            "note": "Here $a$ and $b$ are constants. The single constant $C$ is written once at the end, not separately for every term."
+          },
+          {
+            "type": "table",
+            "caption": "Standard integrals to recognise immediately",
+            "headers": [
+              "Integrand",
+              "Integral",
+              "Condition / note"
             ],
-            [
-              "Power $x^n$",
-              "$\\frac{x^{n+1}}{n+1} + C$",
-              "Valid for $n \\neq -1$"
-            ],
-            [
-              "Exponential $e^x$",
-              "$e^x + C$",
-              "Self-inverse property"
+            "rows": [
+              [
+                "$k$ (constant)",
+                "$\\int k\\,dx = kx+C$",
+                "Any real constant k"
+              ],
+              [
+                "$x^n$",
+                "$\\int x^n\\,dx = \\frac{x^{n+1}}{n+1}+C$",
+                "$n\\neq -1$"
+              ],
+              [
+                "$\\frac{1}{x}$",
+                "$\\int \\frac{dx}{x} = \\ln|x|+C$",
+                "$x\\neq 0$"
+              ],
+              [
+                "$e^x$",
+                "$\\int e^x\\,dx = e^x+C$",
+                "Self-derivative"
+              ],
+              [
+                "$a^x$",
+                "$\\int a^x\\,dx = \\frac{a^x}{\\ln a}+C$",
+                "$a>0,\\ a\\neq 1$"
+              ],
+              [
+                "$\\sin x,\\ \\cos x$",
+                "$\\int \\sin x\\,dx = -\\cos x+C,\\quad \\int \\cos x\\,dx = \\sin x+C$",
+                "Check signs by differentiating"
+              ],
+              [
+                "$\\sec^2 x,\\ \\csc^2 x$",
+                "$\\int \\sec^2 x\\,dx = \\tan x+C,\\quad \\int \\csc^2 x\\,dx = -\\cot x+C$",
+                "Pythagorean derivatives"
+              ],
+              [
+                "$\\sec x\\tan x,\\ \\csc x\\cot x$",
+                "$\\int \\sec x\\tan x\\,dx = \\sec x+C,\\quad \\int \\csc x\\cot x\\,dx = -\\csc x+C$",
+                "Check sign of cosecant pair"
+              ],
+              [
+                "$\\tan x,\\ \\cot x$",
+                "$\\int \\tan x\\,dx = \\ln|\\sec x|+C,\\quad \\int \\cot x\\,dx = \\ln|\\sin x|+C$",
+                "Use log form with absolute value"
+              ],
+              [
+                "$\\sec x,\\ \\csc x$",
+                "$\\int \\sec x\\,dx = \\ln|\\sec x+\\tan x|+C,\\quad \\int \\csc x\\,dx = \\ln|\\csc x-\\cot x|+C$",
+                "Standard log results"
+              ],
+              [
+                "$\\frac{1}{1+x^2},\\ \\frac{1}{\\sqrt{1-x^2}}$",
+                "$\\int \\frac{dx}{1+x^2} = \\tan^{-1}x+C,\\quad \\int \\frac{dx}{\\sqrt{1-x^2}} = \\sin^{-1}x+C$",
+                "Inverse-function links"
+              ],
+              [
+                "$f(ax+b)$",
+                "$\\int f(ax+b)\\,dx = \\frac{1}{a}F(ax+b)+C$",
+                "$a\\neq 0$; linear substitution"
+              ]
             ]
-          ]
-        }
+          },
+          {
+            "type": "steps",
+            "title": "How to integrate a term safely",
+            "items": [
+              "Rewrite radicals and fractions as powers: $\\sqrt{x}=x^{1/2}$ and $\\frac{1}{x^3}=x^{-3}$.",
+              "Check whether the exponent is $-1$: if yes, use $\\ln|x|$; otherwise use the power rule.",
+              "Integrate term by term using linearity, then add a single constant $C$.",
+              "Differentiate the result mentally to confirm you recover the integrand."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "The power rule $\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C$ fails for $n=-1$ because it would divide by zero. The correct integral is $\\ln|x|+C$. Also, omitting $C$ in an indefinite integral loses a mark even when the antiderivative is correct."
+          }
+        ]
       },
       {
-        "heading": "2. Definite Integration and the Fundamental Theorem of Calculus",
-        "paragraphs": [
-          "Definite integration, $\\int_a^b f(x) dx$, yields a numerical value representing the net signed area bounded by the function $f(x)$, the x-axis, and the vertical lines $x=a$ and $x=b$. The Fundamental Theorem of Calculus (FTC) provides the link between the two types of integrals. It states that if $F(x)$ is the antiderivative of $f(x)$, then $\\int_a^b f(x) dx = F(b) - F(a)$. Note that the constant $C$ cancels out in definite integration, so it is omitted.",
-          "When dealing with areas, if the function dips below the x-axis between $a$ and $b$, the integral calculates a negative area. To find the total geometric area, one must integrate the absolute value, $\\int_a^b |f(x)| dx$, which often requires splitting the integral at the roots of $f(x)$ within the interval $[a, b]$."
-        ],
-        "bullets": [
-          "FTC states: $\\int_a^b f(x) dx = F(b) - F(a)$.",
-          "The result of a definite integral is a pure number, not an expression with $C$."
-        ],
-        "table": {
-          "caption": "FTC Application Comparison",
-          "headers": [
-            "Type",
-            "Result Form",
-            "Key Difference"
-          ],
-          "rows": [
-            [
-              "Indefinite",
-              "$F(x) + C$",
-              "Requires constant of integration"
-            ],
-            [
-              "Definite",
-              "$F(b) - F(a)$",
-              "Constant $C$ cancels out"
+        "heading": "Integration by Substitution and Trigonometric Identities",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Substitution is the reverse of the chain rule. If an integrand contains an inner function $g(x)$ together with its derivative $g'(x)$ (up to a constant), replacing $g(x)$ by a new variable $u$ converts the integral into a simpler one. The same idea works for trigonometric integrals after rewriting them with identities."
+          },
+          {
+            "type": "formula",
+            "name": "Substitution (change of variable)",
+            "expression": "$\\int f(g(x))\\,g'(x)\\,dx = \\int f(u)\\,du,\\qquad u=g(x),\\quad du=g'(x)\\,dx$",
+            "note": "For a definite integral, also replace the limits: $x=a\\to u=g(a)$ and $x=b\\to u=g(b)$."
+          },
+          {
+            "type": "steps",
+            "title": "Substitution in five steps",
+            "items": [
+              "Choose $u$ as an inner expression whose derivative also appears (or nearly appears) outside.",
+              "Differentiate $u$ to get $du=g'(x)\\,dx$, then replace every $x$-occurrence including $dx$.",
+              "Adjust any leftover constant factor; do not leave a mixture of $x$ and $u$ in one integral.",
+              "Integrate in $u$ using a standard result.",
+              "Substitute back to $x$ for an indefinite integral, or evaluate using the new limits for a definite integral."
             ]
-          ]
-        }
-      },
-      {
-        "heading": "3. Integration Techniques: By Parts and Substitution",
-        "paragraphs": [
-          "Integration by Parts is derived from the product rule of differentiation: $\\frac{d}{dx}(uv) = u\\frac{dv}{dx} + v\\frac{du}{dx}$. Rearranging this yields the integration formula: $\\int u dv = uv - \\int v du$. The selection of $u$ and $dv$ is critical; the LIATE rule (Logarithmic, Inverse trigonometric, Algebraic, Trigonometric, Exponential) helps prioritize $u$.",
-          "Substitution ($u$-method) is used when the integrand contains a function and its derivative (or a multiple thereof). If we set $u = g(x)$, then $du = g'(x) dx$. The integral $\\int f(g(x)) g'(x) dx$ transforms into $\\int f(u) du$. This technique simplifies complex composite functions into basic forms, making it indispensable for JEE problems."
-        ],
-        "bullets": [
-          "Integration by Parts: $\\int u dv = uv - \\int v du$.",
-          "Substitution: $u = g(x) \\implies du = g'(x) dx$."
-        ],
-        "table": {
-          "caption": "Technique Selection Guide",
-          "headers": [
-            "Integrand Form",
-            "Recommended Method",
-            "Example Cue"
-          ],
-          "rows": [
-            [
-              "Product of dissimilar functions (e.g., $x\\sin x$)",
-              "Integration by Parts",
-              "Look for $\\int u dv$"
-            ],
-            [
-              "Composite function (e.g., $\\sin(2x)$)",
+          },
+          {
+            "type": "table",
+            "caption": "Useful trigonometric substitutions for quadratic radicals",
+            "headers": [
+              "Radical in the integrand",
               "Substitution",
-              "Look for $g'(x) dx$ present"
+              "Why it simplifies"
+            ],
+            "rows": [
+              [
+                "$\\sqrt{a^2-x^2}$",
+                "$x=a\\sin\\theta$ (or $a\\cos\\theta$)",
+                "$a^2-x^2=a^2\\cos^2\\theta$"
+              ],
+              [
+                "$\\sqrt{a^2+x^2}$",
+                "$x=a\\tan\\theta$",
+                "$a^2+x^2=a^2\\sec^2\\theta$"
+              ],
+              [
+                "$\\sqrt{x^2-a^2}$",
+                "$x=a\\sec\\theta$",
+                "$x^2-a^2=a^2\\tan^2\\theta$"
+              ]
             ]
-          ]
-        }
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Double-angle identities: $\\sin^2 x=\\frac{1-\\cos 2x}{2}$ and $\\cos^2 x=\\frac{1+\\cos 2x}{2}$.",
+              "Product-to-sum: $\\sin A\\cos B=\\frac{1}{2}[\\sin(A+B)+\\sin(A-B)]$; $\\sin A\\sin B=\\frac{1}{2}[\\cos(A-B)-\\cos(A+B)]$.",
+              "For odd powers of $\\sin x$ or $\\cos x$, split off one factor and convert the rest using $\\sin^2 x=1-\\cos^2 x$ or $\\cos^2 x=1-\\sin^2 x$.",
+              "For a quadratic denominator, complete the square first, then use a standard inverse-trigonometric or logarithmic integral."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "In a definite integral, changing the variable without changing the limits is the most common error. Either change the limits together with the variable, or substitute back to $x$ before applying the original limits. Both methods give the same value — never mix old limits with a new variable."
+          }
+        ]
       },
       {
-        "heading": "4. Applications of Integrals: Area and Volume",
-        "paragraphs": [
-          "Integrals are not just abstract calculations; they model physical reality. The area under a curve $y=f(x)$ from $x=a$ to $x=b$ is $\\int_a^b f(x) dx$. For volumes of revolution, we use the Disk/Washer method or the Shell method. If a region bounded by $y=f(x)$ and the x-axis is revolved around the x-axis, the volume $V$ is given by $V = \\pi \\int_a^b [f(x)]^2 dx$.",
-          "The Washer method is used when there is a hole, requiring the difference between the volumes generated by the outer radius $R(x)$ and the inner radius $r(x)$: $V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) dx$. These applications require careful visualization of the region in the Cartesian plane before setting up the integral limits and radii."
-        ],
-        "bullets": [
-          "Area under curve: $\\int_a^b f(x) dx$.",
-          "Volume (Disk): $V = \\pi \\int_a^b [f(x)]^2 dx$.",
-          "Volume (Washer): $V = \\pi \\int_a^b ([R(x)]^2 - [r(x)]^2) dx$."
-        ],
-        "table": {
-          "caption": "Volume of Revolution Formulas",
-          "headers": [
-            "Method",
-            "Axis of Revolution",
-            "Formula Snippet"
-          ],
-          "rows": [
-            [
-              "Disk/Washer",
-              "X-axis",
-              "$\\pi \\int [R^2 - r^2] dx$"
-            ],
-            [
-              "Shell",
-              "Y-axis",
-              "$\\2pi \\int x h(x) dx$"
+        "heading": "Integration by Parts and Special Integrals",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Integration by parts applies when the integrand is a product of two different types of functions, such as an algebraic factor times a logarithmic, inverse-trigonometric, trigonometric or exponential factor. It comes from reversing the product rule of differentiation."
+          },
+          {
+            "type": "formula",
+            "name": "Integration by parts",
+            "expression": "$\\int u\\,dv = uv - \\int v\\,du$",
+            "note": "In function notation: $\\int f(x)g'(x)\\,dx = f(x)g(x)-\\int f'(x)g(x)\\,dx$. For a definite integral, evaluate $[uv]_a^b$ and subtract $\\int_a^b v\\,du$."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Choose $u$ first using ILATE: Inverse trigonometric, Logarithmic, Algebraic, Trigonometric, Exponential. The factor appearing earlier in this list is normally taken as $u$.",
+              "The remaining factor together with $dx$ becomes $dv$; integrate it to get $v$.",
+              "Choose $u$ so that its derivative is simpler; choose $dv$ so that it can be integrated easily.",
+              "If the new integral is more complicated, swap the choices of $u$ and $dv$ and try again."
             ]
-          ]
-        }
+          },
+          {
+            "type": "equation",
+            "equation": "$\\int e^x\\big[f(x)+f'(x)\\big]\\,dx = e^x f(x)+C$",
+            "condition": "Use when one factor is exponential and the other is a function plus its derivative.",
+            "note": "Example: $\\int e^x(\\sin x+\\cos x)\\,dx = e^x\\sin x+C$."
+          },
+          {
+            "type": "steps",
+            "title": "Repeated and cyclic by-parts integrals",
+            "items": [
+              "Repeated case (for example $\\int x^2 e^x\\,dx$ or $\\int x^2\\sin x\\,dx$): apply parts more than once until the algebraic power disappears.",
+              "Cyclic case (for example $\\int e^x\\sin x\\,dx$): apply parts twice, and the original integral reappears on the right-hand side.",
+              "In the cyclic case, collect the original integral on the left (for instance $2I=e^x(\\sin x-\\cos x)$) and divide by the coefficient."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "shortcut",
+            "text": "If the integrand has the form $e^x[f(x)+f'(x)]$, do not start by parts — write the answer at once as $e^x f(x)+C$. Check mentally: differentiating $e^x f(x)$ gives $e^x f(x)+e^x f'(x)$."
+          }
+        ]
+      },
+      {
+        "heading": "Partial Fractions and Quadratic Forms",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A rational function has the form $\\frac{P(x)}{Q(x)}$ where $P$ and $Q$ are polynomials. If the degree of $P$ is at least the degree of $Q$, first perform polynomial division. The remaining proper fraction can be broken into simpler fractions whose integrals are standard logarithmic or inverse-trigonometric forms."
+          },
+          {
+            "type": "steps",
+            "title": "Decomposing a proper rational function",
+            "items": [
+              "Factor the denominator completely into linear and irreducible quadratic factors.",
+              "If the numerator degree is $\\geq$ denominator degree, divide first and keep the quotient polynomial separately.",
+              "Write the appropriate partial-fraction form for each factor, using unknown constants $A,B,C,\\ldots$.",
+              "Multiply by the denominator and compare coefficients or substitute convenient values of $x$ to find the constants.",
+              "Integrate each simpler fraction and combine logarithms where convenient."
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Partial-fraction forms",
+            "headers": [
+              "Denominator factor",
+              "Partial fraction form"
+            ],
+            "rows": [
+              [
+                "Distinct linear factors",
+                "$\\frac{px+q}{(x-a)(x-b)} = \\frac{A}{x-a}+\\frac{B}{x-b}$"
+              ],
+              [
+                "Repeated linear factor",
+                "$\\frac{px+q}{(x-a)^2} = \\frac{A}{x-a}+\\frac{B}{(x-a)^2}$"
+              ],
+              [
+                "Linear and irreducible quadratic",
+                "$\\frac{px^2+qx+r}{(x-a)(x^2+bx+c)} = \\frac{A}{x-a}+\\frac{Bx+C}{x^2+bx+c}$"
+              ],
+              [
+                "Repeated irreducible quadratic",
+                "$\\frac{px^2+qx+r}{(x^2+bx+c)^2} = \\frac{Ax+B}{x^2+bx+c}+\\frac{Cx+D}{(x^2+bx+c)^2}$"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Standard integrals after completing the square",
+            "headers": [
+              "Form",
+              "Integral",
+              "Result"
+            ],
+            "rows": [
+              [
+                "$\\frac{1}{x^2-a^2}$",
+                "$\\int \\frac{dx}{x^2-a^2}$",
+                "$\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$"
+              ],
+              [
+                "$\\frac{1}{a^2-x^2}$",
+                "$\\int \\frac{dx}{a^2-x^2}$",
+                "$\\frac{1}{2a}\\ln\\left|\\frac{a+x}{a-x}\\right|+C$"
+              ],
+              [
+                "$\\frac{1}{x^2+a^2}$",
+                "$\\int \\frac{dx}{x^2+a^2}$",
+                "$\\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C$"
+              ],
+              [
+                "$\\frac{1}{\\sqrt{a^2-x^2}}$",
+                "$\\int \\frac{dx}{\\sqrt{a^2-x^2}}$",
+                "$\\sin^{-1}\\frac{x}{a}+C$"
+              ],
+              [
+                "$\\frac{1}{\\sqrt{x^2+a^2}}$",
+                "$\\int \\frac{dx}{\\sqrt{x^2+a^2}}$",
+                "$\\ln\\left|x+\\sqrt{x^2+a^2}\\right|+C$"
+              ],
+              [
+                "$\\frac{1}{\\sqrt{x^2-a^2}}$",
+                "$\\int \\frac{dx}{\\sqrt{x^2-a^2}}$",
+                "$\\ln\\left|x+\\sqrt{x^2-a^2}\\right|+C$"
+              ],
+              [
+                "$\\sqrt{a^2-x^2}$",
+                "$\\int \\sqrt{a^2-x^2}\\,dx$",
+                "$\\frac{x}{2}\\sqrt{a^2-x^2}+\\frac{a^2}{2}\\sin^{-1}\\frac{x}{a}+C$"
+              ],
+              [
+                "$\\sqrt{x^2+a^2}$",
+                "$\\int \\sqrt{x^2+a^2}\\,dx$",
+                "$\\frac{x}{2}\\sqrt{x^2+a^2}+\\frac{a^2}{2}\\ln\\left|x+\\sqrt{x^2+a^2}\\right|+C$"
+              ],
+              [
+                "$\\sqrt{x^2-a^2}$",
+                "$\\int \\sqrt{x^2-a^2}\\,dx$",
+                "$\\frac{x}{2}\\sqrt{x^2-a^2}-\\frac{a^2}{2}\\ln\\left|x+\\sqrt{x^2-a^2}\\right|+C$"
+              ]
+            ]
+          },
+          {
+            "type": "formula",
+            "name": "Linear numerator over a quadratic",
+            "expression": "$\\int \\frac{px+q}{ax^2+bx+c}\\,dx$",
+            "note": "Write the numerator as $p x+q = A\\frac{d}{dx}(ax^2+bx+c)+B$. The $A$-part integrates to a logarithm and the $B$-part is completed into a square and integrated to an inverse tangent or logarithm. For a radical denominator, apply the same split with the corresponding radical standard forms."
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Partial fractions require a proper rational function. If the numerator degree is equal to or greater than the denominator degree, dividing first is mandatory. Also, the numerator of a repeated quadratic factor needs both a linear term and a constant term."
+          }
+        ]
+      },
+      {
+        "heading": "Definite Integrals, FTC and Key Properties",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A definite integral accumulates a quantity over an interval $[a,b]$. If $f(x)\\geq 0$ on the interval, $\\int_a^b f(x)\\,dx$ is the area between the graph and the x-axis. If $f$ is below the axis, the contribution is negative, so the definite integral represents net signed area. The Fundamental Theorem of Calculus connects this limiting sum with antiderivatives."
+          },
+          {
+            "type": "definition",
+            "term": "Fundamental Theorem of Calculus (evaluation form)",
+            "text": "If $f$ is continuous on $[a,b]$ and $F$ is any antiderivative of $f$ on $[a,b]$, then $\\int_a^b f(x)\\,dx = F(b)-F(a)$. The constant of integration cancels, so it is omitted in definite integrals."
+          },
+          {
+            "type": "steps",
+            "title": "Evaluating a definite integral",
+            "items": [
+              "Check that the integrand is defined and continuous on the whole interval; split at a discontinuity or a point where the integrand changes form.",
+              "Find an antiderivative $F(x)$ (using standard forms, substitution, partial fractions or by parts as needed).",
+              "Apply the limits: substitute the upper limit first, then subtract the value at the lower limit.",
+              "Simplify the number and check that its sign is consistent with the net area sketch."
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Properties of definite integrals",
+            "headers": [
+              "Property",
+              "Statement",
+              "Typical use"
+            ],
+            "rows": [
+              [
+                "Reversal of limits",
+                "$\\int_a^b f(x)\\,dx = -\\int_b^a f(x)\\,dx$",
+                "Swap limits by adding a minus sign"
+              ],
+              [
+                "Dummy variable",
+                "$\\int_a^b f(x)\\,dx = \\int_a^b f(t)\\,dt$",
+                "Only the value over the interval matters"
+              ],
+              [
+                "Additivity",
+                "$\\int_a^b f = \\int_a^c f + \\int_c^b f$",
+                "Split at roots or discontinuities"
+              ],
+              [
+                "King’s rule",
+                "$\\int_a^b f(x)\\,dx = \\int_a^b f(a+b-x)\\,dx$",
+                "Useful when the new integral adds simply to the original"
+              ],
+              [
+                "Zero-length interval",
+                "$\\int_a^a f(x)\\,dx = 0$",
+                "No area over an interval of zero width"
+              ],
+              [
+                "Even function",
+                "$\\int_{-a}^a f(x)\\,dx = 2\\int_0^a f(x)\\,dx$",
+                "When $f(-x)=f(x)$"
+              ],
+              [
+                "Odd function",
+                "$\\int_{-a}^a f(x)\\,dx = 0$",
+                "When $f(-x)=-f(x)$"
+              ],
+              [
+                "Half-interval symmetry",
+                "$\\int_0^{2a} f(x)\\,dx = \\int_0^a f(x)\\,dx + \\int_0^a f(2a-x)\\,dx$",
+                "Equals $2\\int_0^a f$ if $f(2a-x)=f(x)$ and $0$ if $f(2a-x)=-f(x)$"
+              ],
+              [
+                "Periodic function",
+                "$\\int_0^{nT} f(x)\\,dx = n\\int_0^T f(x)\\,dx$",
+                "If period is T and n is a positive integer"
+              ]
+            ]
+          },
+          {
+            "type": "formula",
+            "name": "King’s rule and a standard consequence",
+            "expression": "$\\int_0^a f(x)\\,dx = \\int_0^a f(a-x)\\,dx,\\qquad \\int_0^{\\pi/2}\\frac{\\sin^n x}{\\sin^n x+\\cos^n x}\\,dx=\\frac{\\pi}{4}$",
+            "note": "For the second result, let $I$ be the integral, apply $x\\mapsto\\frac{\\pi}{2}-x$, add the two expressions for $I$ to get $2I=\\int_0^{\\pi/2}1\\,dx=\\frac{\\pi}{2}$."
+          },
+          {
+            "type": "callout",
+            "variant": "shortcut",
+            "text": "Before doing long algebra on a definite integral, check: (i) Is the integrand odd or even on a symmetric interval $[-a,a]$? (ii) Does $f(a+b-x)$ combine nicely with $f(x)$? (iii) Is the integrand periodic? (iv) Can the interval be split at a root of $|f(x)|$?"
+          },
+          {
+            "type": "equation",
+            "equation": "$\\int_a^b f(x)\\,dx = \\lim_{n\\to\\infty} h\\sum_{r=1}^{n} f(a+rh),\\qquad h=\\frac{b-a}{n}$",
+            "condition": "Limit-of-a-sum form (useful for JEE); for [0,1] take a = 0, b = 1, h = 1/n.",
+            "note": "In particular, $\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^{n} f\\left(\\frac{r}{n}\\right)=\\int_0^1 f(x)\\,dx$."
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "A definite integral of a positive function over $[a,b]$ with $a<b$ is positive, and of a negative function is negative. If your answer to a geometric-area question is negative, you found the signed integral, not the area. Also, never add $+C$ to a definite integral."
+          }
+        ]
+      },
+      {
+        "heading": "Area Under Curves and Between Curves",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Integration lets you add up infinitely thin vertical strips of height $y$ and width $dx$ to obtain area. When the curve lies below the x-axis, the integral counts that region negatively. Geometric area is therefore the integral of the absolute value of the height, which may require splitting the interval at every zero of the height function."
+          },
+          {
+            "type": "formula",
+            "name": "Area under a curve and between two curves",
+            "expression": "$A=\\int_a^b |y|\\,dx,\\qquad A=\\int_a^b |y_{\\text{upper}}-y_{\\text{lower}}|\\,dx$",
+            "note": "If the curves cross inside $[a,b]$, split at the intersection points. If a boundary is given as $x=g(y)$, integrate with respect to $y$: $A=\\int_c^d |x_{\\text{right}}-x_{\\text{left}}|\\,dy$."
+          },
+          {
+            "type": "callout",
+            "variant": "important",
+            "text": "Syllabus note: area under curves is also treated in the separate Application of Integrals chapter and is included here because many problems combine integration with area. Volumes of revolution are additional JEE Advanced material, not part of the NCERT Integrals chapter."
+          },
+          {
+            "type": "steps",
+            "title": "Setting up an area problem",
+            "items": [
+              "Sketch the curves and identify the bounded region; find all intersection points algebraically.",
+              "Decide whether vertical strips (integrate in $x$) or horizontal strips (integrate in $y$) require fewer pieces.",
+              "For each piece, identify which curve is on top; write $\\int (y_{\\text{top}}-y_{\\text{bottom}})\\,dx$ and keep it positive.",
+              "If the region crosses the x-axis and you want total geometric area, split at the roots and change the sign of negative pieces.",
+              "Evaluate and attach square units."
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Common areas worth checking quickly",
+            "headers": [
+              "Region",
+              "Area"
+            ],
+            "rows": [
+              [
+                "Circle of radius a",
+                "$\\pi a^2$"
+              ],
+              [
+                "Ellipse $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$",
+                "$\\pi ab$"
+              ],
+              [
+                "Area under the upper branch of $y^2=4ax$, $0\\le x\\le a$",
+                "$\\frac{4}{3}a^2$"
+              ],
+              [
+                "Area between the two branches of $y^2=4ax$, $0\\le x\\le a$",
+                "$\\frac{8}{3}a^2$"
+              ],
+              [
+                "Area between two curves, upper minus lower",
+                "$\\int_a^b (y_{\\text{upper}}-y_{\\text{lower}})\\,dx$"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "The integral $\\int_0^2(x-1)\\,dx$ equals $0$ because the negative triangle from $x=0$ to $1$ cancels the positive triangle from $x=1$ to $2$. The total geometric area is $1$ square unit, obtained by splitting at $x=1$ and integrating $|x-1|$."
+          }
+        ]
+      },
+      {
+        "heading": "Volumes of Revolution and Method Selection",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "When a plane region is revolved about an axis, each thin strip sweeps out a solid slice. Slicing perpendicular to the axis gives a disk or washer; slicing parallel to the axis gives a cylindrical shell. The choice is a matter of convenience: use the method whose radii or heights are easiest to express from the given boundaries."
+          },
+          {
+            "type": "formula",
+            "name": "Disk and washer methods (slices perpendicular to the axis)",
+            "expression": "$V_{\\text{disk about x-axis}}=\\pi\\int_a^b [f(x)]^2\\,dx,\\qquad V_{\\text{washer about x-axis}}=\\pi\\int_a^b \\big([R(x)]^2-[r(x)]^2\\big)\\,dx$",
+            "note": "Here $R(x)$ is the outer radius and $r(x)$ the inner radius from the axis. About the y-axis, use the same formulas with $x=g(y)$ and $dy$: $V=\\pi\\int_c^d [g(y)]^2\\,dy$."
+          },
+          {
+            "type": "formula",
+            "name": "Shell method (cylindrical shells parallel to the axis)",
+            "expression": "$V_{\\text{about y-axis}}=2\\pi\\int_a^b x\\,h(x)\\,dx$",
+            "note": "Here $x$ is the radius of a shell and $h(x)$ is its height (upper curve minus lower curve). For revolution about the x-axis, the analogous formula is $V=2\\pi\\int_c^d y\\,w(y)\\,dy$."
+          },
+          {
+            "type": "steps",
+            "title": "Choosing a volume method",
+            "items": [
+              "Sketch the region and mark the axis of revolution.",
+              "If the region is bounded by $y=f(x)$ and a vertical axis of revolution is given, a horizontal slice has radius or height easy to read; decide between washer (perpendicular slices) and shell (parallel slices).",
+              "If the axis is horizontal (the x-axis), vertical strips give disks or washers; $V=\\pi\\int (R^2-r^2)\\,dx$.",
+              "If the axis is vertical (the y-axis) and the region is between two curves, shells often avoid solving for $x$: $V=2\\pi\\int x\\,(\\text{height})\\,dx$.",
+              "If the region touches or crosses the axis, check that the radius expression is non-negative; otherwise split the region.",
+              "Evaluate and attach cubic units."
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Method selector for volumes of revolution",
+            "headers": [
+              "Axis of revolution",
+              "Vertical strip leads to",
+              "Horizontal strip leads to"
+            ],
+            "rows": [
+              [
+                "x-axis",
+                "Disk / washer in x",
+                "Shell in y"
+              ],
+              [
+                "y-axis",
+                "Shell in x",
+                "Disk / washer in y"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "Write the radius explicitly before squaring. For a washer, a missing inner radius is a common error: subtract the square of the inner radius even if it is smaller than the outer radius. For the shell method, the integrand has a factor $2\\pi x$ (radius) multiplied by the height, not the square of anything."
+          }
+        ]
       }
     ],
-    "formulas": [
+    "subjectComponents": [
       {
-        "name": "Power Rule for Integration",
-        "formula": "$\\int x^n dx = \\frac{x^{n+1}}{n+1} + C$ (for $n \\neq -1$)",
-        "variablesAndUnits": "$x$: variable (unitless), $n$: real exponent (unitless), $C$: constant of integration (unitless)",
-        "trapOrCondition": "If $n=-1$, the integral is $\\int x^{-1} dx = \\ln|x| + C$, not $\\frac{x^0}{0} + C$."
+        "kind": "Derivation",
+        "title": "Integration by parts from the product rule",
+        "blocks": [
+          {
+            "type": "derivation",
+            "title": "Reversing the product rule",
+            "steps": [
+              "Let $u$ and $v$ be differentiable functions of $x$. The product rule says $\\frac{d}{dx}(uv)=u\\frac{dv}{dx}+v\\frac{du}{dx}$, or in differentials, $d(uv)=u\\,dv+v\\,du$.",
+              "Integrate both sides: $uv=\\int u\\,dv+\\int v\\,du$ (any constant is absorbed into the final $C$).",
+              "Rearrange to isolate the first integral: $\\int u\\,dv=uv-\\int v\\,du$.",
+              "In function notation, take $u=f(x)$ and $dv=g'(x)\\,dx$, so $v=g(x)$ and $du=f'(x)\\,dx$. Then $\\int f(x)g'(x)\\,dx=f(x)g(x)-\\int f'(x)g(x)\\,dx$.",
+              "For a definite integral, evaluate each term at the limits: $\\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du$."
+            ],
+            "result": "$\\int u\\,dv=uv-\\int v\\,du,\\qquad \\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du$"
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Do not forget to evaluate $uv$ at the limits in a definite integral. Also, after applying parts once, the new integral $\\int v\\,du$ must be simpler or eventually solvable; if it is worse, swap $u$ and $dv$."
+          }
+        ]
       },
       {
-        "name": "Integration by Parts Formula",
-        "formula": "$\\int u dv = uv - \\int v du$",
-        "variablesAndUnits": "$u, dv$: parts of the integrand, $v, du$: resulting parts",
-        "trapOrCondition": "Correctly identifying $u$ using LIATE is the primary step; do not guess."
+        "kind": "Theorem",
+        "title": "Fundamental Theorem of Calculus (evaluation form)",
+        "blocks": [
+          {
+            "type": "definition",
+            "term": "Statement",
+            "text": "If $f$ is continuous on $[a,b]$ and $F'(x)=f(x)$ for every $x\\in(a,b)$ (with one-sided continuity at the endpoints), then $\\int_a^b f(x)\\,dx=F(b)-F(a)$. Here $F$ is any antiderivative of $f$; the choice of $F$ does not matter because different antiderivatives differ by a constant that cancels in $F(b)-F(a)$."
+          },
+          {
+            "type": "text",
+            "text": "The theorem has two parts. The first part says that the area-accumulation function $A(x)=\\int_a^x f(t)\\,dt$ is differentiable and satisfies $A'(x)=f(x)$. The second part turns that into a practical evaluation rule: find one antiderivative and subtract its endpoint values. This avoids computing a Riemann sum for every problem."
+          },
+          {
+            "type": "formula",
+            "name": "FTC evaluation formula",
+            "expression": "$\\int_a^b f(x)\\,dx = F(b)-F(a)=\\Big[F(x)\\Big]_a^b$",
+            "note": "The constant $C$ is omitted because it cancels: $[F(x)+C]_a^b=[F(b)+C]-[F(a)+C]=F(b)-F(a)$."
+          },
+          {
+            "type": "steps",
+            "title": "Quick check on a polynomial",
+            "items": [
+              "Evaluate $\\int_1^2 x^2\\,dx$. An antiderivative of $x^2$ is $F(x)=\\frac{x^3}{3}$.",
+              "$F(2)=\\frac{8}{3}$ and $F(1)=\\frac{1}{3}$.",
+              "$F(2)-F(1)=\\frac{8}{3}-\\frac{1}{3}=\\frac{7}{3}$. Since $x^2>0$ on $[1,2]$, the positive result is consistent with the area sketch."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "The continuity condition matters. If the integrand has a discontinuity or changes expression inside $[a,b]$, split the integral at that point. A definite integral is a number; a function of $x$ would appear only in an area function with a variable upper limit, such as $A(x)=\\int_a^x f(t)\\,dt$."
+          }
+        ]
       },
       {
-        "name": "Definite Integral Evaluation (FTC)",
-        "formula": "$\\int_a^b f(x) dx = F(b) - F(a)$",
-        "variablesAndUnits": "$a, b$: limits of integration (unitless), $F(x)$: antiderivative of $f(x)$",
-        "trapOrCondition": "The constant $C$ must never be included when evaluating definite integrals."
+        "kind": "Alternative Approach",
+        "title": "Same integral by two valid routes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Many integrals can be evaluated by more than one correct method. Comparing two routes is a good way to verify your answer, because two correct antiderivatives of the same function can differ only by a constant. Here are two ways to evaluate $\\int \\sin 2x\\,dx$."
+          },
+          {
+            "type": "steps",
+            "title": "Route A — substitution",
+            "items": [
+              "Let $u=2x$, so $du=2\\,dx$ and $dx=\\frac{du}{2}$.",
+              "Then $\\int \\sin 2x\\,dx=\\frac{1}{2}\\int \\sin u\\,du=-\\frac{1}{2}\\cos u+C$.",
+              "Substitute back: $-\\frac{1}{2}\\cos 2x+C$."
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "Route B — double-angle identity",
+            "items": [
+              "Use $\\sin 2x=2\\sin x\\cos x$.",
+              "Let $u=\\sin x$, so $du=\\cos x\\,dx$. Then $\\int 2\\sin x\\cos x\\,dx=2\\int u\\,du=u^2+C_1$.",
+              "Substitute back: $\\sin^2 x+C_1$."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "important",
+            "text": "The two answers look different but are equivalent: $-\\frac{1}{2}\\cos 2x=-\\frac{1}{2}(1-2\\sin^2 x)=\\sin^2 x-\\frac{1}{2}$, which differs from $\\sin^2 x$ only by the constant $-\\frac{1}{2}$. Absorbing that into $C$ shows both are valid antiderivatives."
+          }
+        ]
       },
       {
-        "name": "Area Under Curve",
-        "formula": "$\\text{Area} = \\int_a^b |f(x)| dx$",
-        "variablesAndUnits": "$a, b$: limits, $f(x)$: function defining the curve",
-        "trapOrCondition": "If $f(x)$ changes sign in $[a, b]$, the integral must be split at the roots."
+        "kind": "Labelled Diagram",
+        "title": "Signed integral vs total geometric area",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Signed area and geometric area under a curve that crosses the x-axis",
+            "caption": "The definite integral adds the two regions above the axis (green) positively and the region below (amber) negatively. Total geometric area uses $|f(x)|$, so the negative piece is subtracted (its sign is reversed) after splitting at the crossings $c$ and $d$.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 300\" role=\"img\" aria-label=\"Area under a curve that crosses the x-axis, showing signed area and total geometric area\">\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Signed integral vs total geometric area</text>\n  <path d=\"M 80 138 C 118 100, 150 78, 190 82 C 225 86, 238 130, 250 180 C 268 226, 300 234, 345 232 C 385 230, 415 202, 430 180 C 450 142, 480 102, 520 108 C 552 113, 568 132, 585 148\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\"/>\n  <path d=\"M 80 138 C 118 100, 150 78, 190 82 C 225 86, 238 130, 250 180 L 80 180 Z\" fill=\"var(--sage)\" fill-opacity=\"0.22\"/>\n  <path d=\"M 250 180 C 268 226, 300 234, 345 232 C 385 230, 415 202, 430 180 L 250 180 Z\" fill=\"var(--amber)\" fill-opacity=\"0.24\"/>\n  <path d=\"M 430 180 C 450 142, 480 102, 520 108 C 552 113, 568 132, 585 148 L 585 180 Z\" fill=\"var(--sage)\" fill-opacity=\"0.22\"/>\n  <line x1=\"40\" y1=\"180\" x2=\"612\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <polygon points=\"612,180 602,176 602,184\" fill=\"currentColor\"/>\n  <line x1=\"60\" y1=\"268\" x2=\"60\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1.6\"/>\n  <polygon points=\"60,44 56,54 64,54\" fill=\"currentColor\"/>\n  <text x=\"616\" y=\"196\" font-size=\"12\" fill=\"currentColor\">x</text>\n  <text x=\"44\" y=\"46\" font-size=\"12\" fill=\"currentColor\">y</text>\n  <line x1=\"250\" y1=\"180\" x2=\"250\" y2=\"252\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-dasharray=\"4 4\"/>\n  <line x1=\"430\" y1=\"180\" x2=\"430\" y2=\"252\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-dasharray=\"4 4\"/>\n  <line x1=\"80\" y1=\"180\" x2=\"80\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <line x1=\"585\" y1=\"180\" x2=\"585\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"1.2\"/>\n  <text x=\"80\" y=\"216\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">a</text>\n  <text x=\"250\" y=\"216\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">c</text>\n  <text x=\"430\" y=\"216\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">d</text>\n  <text x=\"585\" y=\"216\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">b</text>\n  <text x=\"165\" y=\"66\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--sage)\">positive (+)</text>\n  <text x=\"340\" y=\"254\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">negative (−)</text>\n  <text x=\"508\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--sage)\">positive (+)</text>\n  <text x=\"470\" y=\"98\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\">y = f(x)</text>\n  <text x=\"320\" y=\"286\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">Integral = (positive areas) − (negative area); total geometric area uses |f(x)|</text>\n</svg>"
+          }
+        ]
       },
       {
-        "name": "Volume by Disk Method (around x-axis)",
-        "formula": "$\\text{Volume} = \\pi \\int_a^b [f(x)]^2 dx$",
-        "variablesAndUnits": "$a, b$: limits, $f(x)$: function defining the radius (length unit)",
-        "trapOrCondition": "Ensure the function is squared, not just multiplied by $\\pi$."
+        "kind": "Labelled Diagram",
+        "title": "Disk method for volume of revolution about the x-axis",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "A thin disk swept out by revolving a vertical strip about the x-axis",
+            "caption": "A vertical strip at position $x$ with height $f(x)$ revolves about the x-axis into a disk of radius $f(x)$ and thickness $dx$. Summing disk volumes gives $V=\\pi\\int_a^b [f(x)]^2\\,dx$.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 320\" role=\"img\" aria-label=\"Disk method for volume of revolution about the x-axis\">\n  <defs>\n    <marker id=\"m-disk-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"currentColor\"/>\n    </marker>\n    <marker id=\"m-disk-amber\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--amber)\"/>\n    </marker>\n  </defs>\n  <text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Disk method: V = π ∫ [f(x)]² dx</text>\n  <line x1=\"40\" y1=\"190\" x2=\"604\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#m-disk-arrow)\"/>\n  <line x1=\"70\" y1=\"296\" x2=\"70\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"1.6\" marker-end=\"url(#m-disk-arrow)\"/>\n  <text x=\"612\" y=\"194\" font-size=\"12\" fill=\"currentColor\">x</text>\n  <text x=\"54\" y=\"46\" font-size=\"12\" fill=\"currentColor\">y</text>\n  <text x=\"520\" y=\"182\" font-size=\"12\" fill=\"currentColor\">axis of revolution</text>\n  <path d=\"M 120 160 C 180 142, 250 112, 330 110 C 400 110, 460 138, 510 164\" fill=\"none\" stroke=\"var(--brand)\" stroke-width=\"2.8\"/>\n  <path d=\"M 120 160 C 180 142, 250 112, 330 110 C 400 110, 460 138, 510 164 L 510 190 L 120 190 Z\" fill=\"var(--brand)\" fill-opacity=\"0.16\"/>\n  <line x1=\"120\" y1=\"160\" x2=\"120\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <line x1=\"510\" y1=\"164\" x2=\"510\" y2=\"190\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n  <text x=\"120\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">a</text>\n  <text x=\"510\" y=\"208\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">b</text>\n  <text x=\"438\" y=\"122\" font-size=\"12\" font-style=\"italic\" fill=\"currentColor\">y = f(x)</text>\n  <text x=\"283\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">disk at x</text>\n  <ellipse cx=\"318\" cy=\"190\" rx=\"10\" ry=\"76\" fill=\"var(--amber)\" fill-opacity=\"0.2\" stroke=\"var(--amber)\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"342\" cy=\"190\" rx=\"10\" ry=\"76\" fill=\"var(--amber)\" fill-opacity=\"0.2\" stroke=\"var(--amber)\" stroke-width=\"1.8\"/>\n  <line x1=\"328\" y1=\"114\" x2=\"332\" y2=\"114\" stroke=\"var(--amber)\" stroke-width=\"1.8\"/>\n  <line x1=\"328\" y1=\"266\" x2=\"332\" y2=\"266\" stroke=\"var(--amber)\" stroke-width=\"1.8\"/>\n  <line x1=\"330\" y1=\"190\" x2=\"330\" y2=\"118\" stroke=\"var(--amber)\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\" marker-end=\"url(#m-disk-amber)\"/>\n  <text x=\"340\" y=\"154\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">radius = f(x)</text>\n  <line x1=\"318\" y1=\"274\" x2=\"342\" y2=\"274\" stroke=\"currentColor\" stroke-width=\"1.4\" marker-start=\"url(#m-disk-arrow)\" marker-end=\"url(#m-disk-arrow)\"/>\n  <text x=\"330\" y=\"292\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\">thickness dx</text>\n  <line x1=\"410\" y1=\"238\" x2=\"470\" y2=\"238\" stroke=\"currentColor\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n  <text x=\"476\" y=\"242\" font-size=\"12\" fill=\"currentColor\">slice volume ≈ π [f(x)]² dx</text>\n</svg>"
+          }
+        ]
+      },
+      {
+        "kind": "Problem-Solving",
+        "title": "Choosing the right integration technique",
+        "blocks": [
+          {
+            "type": "flow",
+            "title": "Decision flow for an indefinite integral",
+            "steps": [
+              {
+                "label": "Simplify first",
+                "detail": "Expand, divide, or use an identity to reveal a standard form."
+              },
+              {
+                "label": "Standard form?",
+                "detail": "Apply a table integral, including linear substitution f(ax + b)."
+              },
+              {
+                "label": "Inner derivative present?",
+                "detail": "Try u = g(x); look for g′(x) dx (up to a constant)."
+              },
+              {
+                "label": "Product of unlike types?",
+                "detail": "Try integration by parts; choose u by ILATE."
+              },
+              {
+                "label": "Rational or quadratic?",
+                "detail": "Use partial fractions, or complete the square for inverse trig/log forms."
+              },
+              {
+                "label": "Check",
+                "detail": "Differentiate the answer; for definite integrals, check sign and limits."
+              }
+            ],
+            "caption": "The order is a guide, not a rigid law. If an attempt becomes messier, return to the previous step and try another route."
+          },
+          {
+            "type": "table",
+            "caption": "Integrand pattern to method map",
+            "headers": [
+              "Pattern you see",
+              "First method to try",
+              "Reason"
+            ],
+            "rows": [
+              [
+                "Power, exponential, basic trig, 1/x",
+                "Standard form (check n = −1 separately)",
+                "Direct antiderivative exists"
+              ],
+              [
+                "$f(g(x))g'(x)$",
+                "Substitution $u=g(x)$",
+                "Reverses the chain rule"
+              ],
+              [
+                "Product of algebraic and log/inverse trig/exponential/trig",
+                "Integration by parts (ILATE)",
+                "Reverses the product rule"
+              ],
+              [
+                "$\\frac{P(x)}{Q(x)}$ with factorable Q",
+                "Partial fractions (divide first if improper)",
+                "Splits into log/inverse-trig forms"
+              ],
+              [
+                "$\\sqrt{a^2\\pm x^2}$ or $\\sqrt{x^2-a^2}$",
+                "Trigonometric substitution or completing the square",
+                "Removes the radical via identity"
+              ],
+              [
+                "$e^x[f(x)+f'(x)]$",
+                "Recognise the derivative of $e^x f(x)$",
+                "Avoids unnecessary by-parts work"
+              ],
+              [
+                "Definite integral with symmetry or f(a+b−x)",
+                "Check even/odd or King’s rule before integrating",
+                "Can collapse the integral quickly"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "If you are stuck, write the integrand in a different notation or combine fractions; small algebra mistakes often hide a standard form. In definite integrals, also check whether the integrand is odd or even and whether the limits can be split or reversed usefully."
+          }
+        ]
+      }
+    ],
+    "formulaSheet": [
+      {
+        "kind": "formula",
+        "name": "Power rule and logarithmic exception",
+        "expression": "$\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C\\ (n\\neq-1),\\qquad \\int \\frac{dx}{x}=\\ln|x|+C$",
+        "variables": "$x$: variable; $n$: real exponent; $C$: constant of integration.",
+        "conditions": "Power rule fails at n = −1; use the logarithm there. Include the modulus inside ln.",
+        "examNote": "Differentiating your answer catches sign and coefficient slips in seconds."
+      },
+      {
+        "kind": "formula",
+        "name": "Standard exponential and trigonometric integrals",
+        "expression": "$\\int e^x dx=e^x+C,\\quad \\int a^x dx=\\frac{a^x}{\\ln a}+C,\\quad \\int \\sin x\\,dx=-\\cos x+C,\\quad \\int \\cos x\\,dx=\\sin x+C$",
+        "variables": "$a>0,\\ a\\neq1$; $C$: constant of integration.",
+        "conditions": "Angles are in radians for calculus formulas.",
+        "examNote": "Remember signs: derivative of $\\cos x$ is $-\\sin x$, so the integral of $\\sin x$ carries a minus sign."
+      },
+      {
+        "kind": "formula",
+        "name": "Integration by substitution",
+        "expression": "$\\int f(g(x))\\,g'(x)\\,dx=\\int f(u)\\,du,\\qquad u=g(x),\\quad du=g'(x)\\,dx$",
+        "variables": "$u$: new variable; change limits $x=a\\mapsto u=g(a)$, $x=b\\mapsto u=g(b)$ in a definite integral.",
+        "conditions": "The derivative of the inner function (or a constant multiple) must appear in the integrand.",
+        "examNote": "Never mix original limits with the substituted variable."
+      },
+      {
+        "kind": "formula",
+        "name": "Integration by parts",
+        "expression": "$\\int u\\,dv=uv-\\int v\\,du,\\qquad \\int_a^b u\\,dv=[uv]_a^b-\\int_a^b v\\,du$",
+        "variables": "$u$: chosen by ILATE; $dv$: remaining factor times $dx$; $v$: antiderivative of $dv$.",
+        "conditions": "Use for a product of different types of functions; for definite integrals evaluate uv at the limits.",
+        "examNote": "ILATE order: Inverse trig, Logarithmic, Algebraic, Trigonometric, Exponential."
+      },
+      {
+        "kind": "formula",
+        "name": "Special exponential form",
+        "expression": "$\\int e^x\\big[f(x)+f'(x)\\big]\\,dx=e^x f(x)+C$",
+        "variables": "$f(x)$: any differentiable function; $f'(x)$: its derivative.",
+        "conditions": "The bracket must be exactly the function plus its derivative.",
+        "examNote": "Example: $\\int e^x(\\tan x+\\sec^2 x)\\,dx=e^x\\tan x+C$."
+      },
+      {
+        "kind": "formula",
+        "name": "Quadratic denominator standard integrals",
+        "expression": "$\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C,\\qquad \\int\\frac{dx}{x^2+a^2}=\\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C$",
+        "variables": "$a>0$; complete the square first if the denominator is $x^2+bx+c$.",
+        "conditions": "For $\\frac{1}{a^2-x^2}$ use $\\frac{1}{2a}\\ln\\left|\\frac{a+x}{a-x}\\right|+C$.",
+        "examNote": "Keep the sign inside the logarithm positive by using absolute value."
+      },
+      {
+        "kind": "theorem",
+        "name": "Fundamental Theorem of Calculus (evaluation form)",
+        "expression": "$\\int_a^b f(x)\\,dx=F(b)-F(a)=\\Big[F(x)\\Big]_a^b,\\qquad F'(x)=f(x)$",
+        "variables": "$f$: continuous integrand on $[a,b]$; $F$: any antiderivative of $f$.",
+        "conditions": "Continuity on [a, b]; split the interval if the integrand changes formula or has a discontinuity.",
+        "examNote": "Do not add +C to a definite integral; the constant cancels."
+      },
+      {
+        "kind": "rule",
+        "name": "Symmetry and King’s rule for definite integrals",
+        "expression": "$\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx,\\qquad \\int_{-a}^a f(x)\\,dx=2\\int_0^a f(x)\\,dx,\\qquad \\int_{-a}^a f(x)\\,dx=0$",
+        "variables": "Second result when $f$ is even, third when $f$ is odd.",
+        "conditions": "Use the symmetric interval $[-a,a]$ only for even/odd checks.",
+        "examNote": "Classic result: $\\int_0^{\\pi/2}\\frac{\\sin^n x}{\\sin^n x+\\cos^n x}\\,dx=\\frac{\\pi}{4}$."
+      },
+      {
+        "kind": "rule",
+        "name": "Area under a curve",
+        "expression": "$A=\\int_a^b |y|\\,dx$",
+        "variables": "$y=f(x)$: curve height above the x-axis; limits are the interval endpoints.",
+        "conditions": "Split at zeros of y; integrate in y if the boundary is x = g(y).",
+        "examNote": "Signed integral $\\int_a^b y\\,dx$ may cancel positive and negative areas; geometric area cannot be negative."
+      },
+      {
+        "kind": "formula",
+        "name": "Area between two curves",
+        "expression": "$A=\\int_a^b |y_{\\text{upper}}-y_{\\text{lower}}|\\,dx$",
+        "variables": "$y_{\\text{upper}},y_{\\text{lower}}$: curves bounding the region; integrate in y for x-right minus x-left.",
+        "conditions": "Find intersection points first and split the integral where the upper curve changes.",
+        "examNote": "Sketch before integrating; wrong top/bottom choice gives a negative result."
+      },
+      {
+        "kind": "formula",
+        "name": "Volume of revolution — disk and washer methods",
+        "expression": "$V_{\\text{disk}}=\\pi\\int_a^b [f(x)]^2\\,dx,\\qquad V_{\\text{washer}}=\\pi\\int_a^b \\big([R(x)]^2-[r(x)]^2\\big)\\,dx$",
+        "variables": "$R(x)$: outer radius; $r(x)$: inner radius; axis is the x-axis.",
+        "conditions": "About the y-axis, use $x=g(y)$ with limits in y and integrate dy.",
+        "examNote": "Square the radius before integrating; for a washer subtract both squared radii."
+      },
+      {
+        "kind": "formula",
+        "name": "Volume of revolution — cylindrical shells",
+        "expression": "$V=2\\pi\\int_a^b x\\,h(x)\\,dx$",
+        "variables": "$x$: shell radius; $h(x)$: shell height (upper curve minus lower curve); axis is the y-axis.",
+        "conditions": "The region lies on one side of the axis and x is the radius; for rotation about x-axis use 2π∫ y w(y) dy.",
+        "examNote": "Shells need only one integral when the region is given as y = f(x) and rotated about the y-axis."
+      },
+      {
+        "kind": "theorem",
+        "name": "Definite integral as a limit of a sum",
+        "expression": "$\\lim_{n\\to\\infty}\\frac{1}{n}\\sum_{r=1}^{n} f\\!\\left(\\frac{r}{n}\\right)=\\int_0^1 f(x)\\,dx$",
+        "variables": "$n$: number of equal subintervals; $r/n$: sample point with width $1/n$.",
+        "conditions": "General form: $h=\\frac{b-a}{n}$ and $\\int_a^b f(x)\\,dx=\\lim_{n\\to\\infty}h\\sum_{r=1}^n f(a+rh)$.",
+        "examNote": "Useful for JEE limit-of-sum problems; replace r/n by x and 1/n by dx."
       }
     ],
     "solvedExamples": [
       {
-        "title": "Illustrative Example 1 — Integration by Parts",
-        "problem": "Evaluate the integral $\\int x \\cos(2x) dx$.",
+        "title": "Example 1 — Integration by parts: $\\int x\\cos 2x\\,dx$",
+        "problem": "Evaluate $\\int x\\cos 2x\\,dx$.",
         "solutionSteps": [
-          "Choose $u=x$ (Algebraic) and $dv=\\cos(2x) dx$ (Trigonometric) based on LIATE.",
-          "Differentiate $u$: $du = dx$. Integrate $dv$: $v = \\frac{1}{2}\\sin(2x)$.",
-          "Apply the formula: $\\int x \\cos(2x) dx = x\\left(\\frac{1}{2}\\sin(2x)\\right) - \\int \\frac{1}{2}\\sin(2x) dx = \\frac{1}{2}x\\sin(2x) - \\frac{1}{2}\\left(-\\frac{1}{2}\\cos(2x)\\right) + C$."
+          "Choose $u=x$ (algebraic) and $dv=\\cos 2x\\,dx$ (trigonometric), following ILATE. Then $du=dx$ and $v=\\frac{1}{2}\\sin 2x$.",
+          "Apply the by-parts formula: $\\int x\\cos 2x\\,dx = x\\left(\\frac{1}{2}\\sin 2x\\right)-\\int \\frac{1}{2}\\sin 2x\\,dx$.",
+          "Integrate the remaining term: $\\int \\sin 2x\\,dx=-\\frac{1}{2}\\cos 2x$, so $-\\frac{1}{2}\\int\\sin 2x\\,dx=+\\frac{1}{4}\\cos 2x$.",
+          "Check by differentiating: $\\frac{d}{dx}\\left[\\frac{1}{2}x\\sin 2x+\\frac{1}{4}\\cos 2x\\right]=\\frac{1}{2}\\sin 2x+x\\cos 2x-\\frac{1}{2}\\sin 2x=x\\cos 2x$."
         ],
-        "finalAnswer": "$\\frac{1}{2}x\\sin(2x) + \\frac{1}{4}\\cos(2x) + C$"
+        "finalAnswer": "$\\frac{1}{2}x\\sin 2x+\\frac{1}{4}\\cos 2x+C$"
       },
       {
-        "title": "Illustrative Example 2 — Definite Integral (Area)",
-        "problem": "Find the area bounded by $f(x) = x - 1$ and the x-axis between $x=0$ and $x=2$.",
+        "title": "Example 2 — Signed integral vs geometric area",
+        "problem": "Find the total geometric area bounded by $f(x)=x-1$ and the x-axis between $x=0$ and $x=2$. Also evaluate the signed integral over the same interval.",
         "solutionSteps": [
-          "Note that $f(x)$ is negative for $x<1$ and positive for $x>1$. The area requires splitting the integral: $\\text{Area} = \\int_0^1 |x-1| dx + \\int_1^2 |x-1| dx$.",
-          "$\\text{Area} = \\-\\int_0^1 (x-1) dx + \\int_1^2 (x-1) dx$.",
-          "Evaluate: $\\text{Area} = \\left[-\\frac{x^2}{2} + x\\right]_0^1 + \\left[\\frac{x^2}{2} - x\\right]_1^2 = (-\\frac{1}{2} + 1) + ((2-2) - (\\frac{1}{2}-1)) = \\frac{1}{2} + \\frac{1}{2}$."
+          "Sketch the line: it cuts the x-axis at $x=1$. For $0\\le x<1$, $f(x)<0$; for $1<x\\le2$, $f(x)>0$.",
+          "Signed integral: $\\int_0^2(x-1)\\,dx=\\left[\\frac{x^2}{2}-x\\right]_0^2=(2-2)-0=0$. The two signed areas cancel.",
+          "Total geometric area splits at $x=1$: $A=\\int_0^1|x-1|\\,dx+\\int_1^2|x-1|\\,dx=\\int_0^1(1-x)\\,dx+\\int_1^2(x-1)\\,dx$.",
+          "First triangle: $\\int_0^1(1-x)\\,dx=\\left[x-\\frac{x^2}{2}\\right]_0^1=\\frac{1}{2}$. Second triangle: $\\int_1^2(x-1)\\,dx=\\left[\\frac{x^2}{2}-x\\right]_1^2=0-\\left(\\frac{1}{2}-1\\right)=\\frac{1}{2}$.",
+          "Add the two positive areas: $A=\\frac{1}{2}+\\frac{1}{2}=1$."
         ],
-        "finalAnswer": "1$ \\text{ square units}$"
+        "finalAnswer": "Total geometric area $=1$ square unit; the signed integral is $0$."
+      },
+      {
+        "title": "Example 3 — Partial fractions: $\\int \\frac{x+1}{(x-1)(x+2)}\\,dx$",
+        "problem": "Evaluate $\\int \\frac{x+1}{(x-1)(x+2)}\\,dx$.",
+        "solutionSteps": [
+          "The fraction is proper and the denominator has distinct linear factors. Write $\\frac{x+1}{(x-1)(x+2)}=\\frac{A}{x-1}+\\frac{B}{x+2}$.",
+          "Multiply by $(x-1)(x+2)$: $x+1=A(x+2)+B(x-1)$.",
+          "Put $x=1$: $2=3A$, so $A=\\frac{2}{3}$. Put $x=-2$: $-1=-3B$, so $B=\\frac{1}{3}$.",
+          "Integrate the two simple fractions: $\\int\\left(\\frac{2/3}{x-1}+\\frac{1/3}{x+2}\\right)dx=\\frac{2}{3}\\ln|x-1|+\\frac{1}{3}\\ln|x+2|+C$.",
+          "Check by differentiating: $\\frac{2}{3(x-1)}+\\frac{1}{3(x+2)}=\\frac{2(x+2)+(x-1)}{3(x-1)(x+2)}=\\frac{3x+3}{3(x-1)(x+2)}=\\frac{x+1}{(x-1)(x+2)}$."
+        ],
+        "finalAnswer": "$\\frac{2}{3}\\ln|x-1|+\\frac{1}{3}\\ln|x+2|+C$"
+      },
+      {
+        "title": "Example 4 — King’s rule: $\\int_0^{\\pi/2}\\frac{\\sin^7 x}{\\sin^7 x+\\cos^7 x}\\,dx$",
+        "problem": "Evaluate $I=\\int_0^{\\pi/2}\\frac{\\sin^7 x}{\\sin^7 x+\\cos^7 x}\\,dx$.",
+        "solutionSteps": [
+          "Apply the property $\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$ with $a=\\frac{\\pi}{2}$ and $x\\mapsto\\frac{\\pi}{2}-x$. Since $\\sin\\left(\\frac{\\pi}{2}-x\\right)=\\cos x$ and $\\cos\\left(\\frac{\\pi}{2}-x\\right)=\\sin x$, $I=\\int_0^{\\pi/2}\\frac{\\cos^7 x}{\\cos^7 x+\\sin^7 x}\\,dx$.",
+          "Add the two equal expressions for $I$: $2I=\\int_0^{\\pi/2}\\frac{\\sin^7 x+\\cos^7 x}{\\sin^7 x+\\cos^7 x}\\,dx$.",
+          "The numerator equals the denominator, so the integrand is $1$: $2I=\\int_0^{\\pi/2}1\\,dx=\\frac{\\pi}{2}$.",
+          "Divide by 2: $I=\\frac{\\pi}{4}$. The result is independent of the exponent 7 as long as both powers are equal."
+        ],
+        "finalAnswer": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "title": "Example 5 — Volume of revolution: disk and shell methods",
+        "problem": "The region bounded by $y=\\sqrt{x}$, the x-axis, $x=0$ and $x=4$ is revolved (a) about the x-axis and (b) about the y-axis. Find the volume in each case.",
+        "solutionSteps": [
+          "(a) About the x-axis (disk method): the radius at $x$ is $f(x)=\\sqrt{x}$, so $V=\\pi\\int_0^4(\\sqrt{x})^2\\,dx=\\pi\\int_0^4 x\\,dx=\\pi\\left[\\frac{x^2}{2}\\right]_0^4=\\pi\\cdot 8=8\\pi$.",
+          "(b) About the y-axis (shell method): at distance $x$ from the y-axis the shell radius is $x$ and the shell height is $y=\\sqrt{x}$ (from the x-axis up to the curve). Do not solve for $x$ in terms of $y$.",
+          "$V=2\\pi\\int_0^4 x\\cdot x^{1/2}\\,dx=2\\pi\\int_0^4 x^{3/2}\\,dx=2\\pi\\left[\\frac{2}{5}x^{5/2}\\right]_0^4$.",
+          "At $x=4$, $x^{5/2}=(\\sqrt{4})^5=2^5=32$; so $V=2\\pi\\cdot\\frac{2}{5}\\cdot 32=\\frac{128\\pi}{5}$.",
+          "Check units: the integrand in (a) has length$^2$, so multiplying by $dx$ and $\\pi$ gives cubic units; both results are positive."
+        ],
+        "finalAnswer": "(a) $V=8\\pi$ cubic units; (b) $V=\\frac{128\\pi}{5}$ cubic units."
       }
     ],
     "rapidRevision": [
-      "Indefinite integral always requires the constant $C$.",
-      "FTC links definite integral to antiderivative evaluation: $F(b) - F(a)$.",
-      "LIATE rule guides selection for Integration by Parts ($u$ first).",
-      "Total geometric area demands $\\int |f(x)| dx$, not just $\\int f(x) dx$.",
-      "Disk method volume uses $\\pi \\int R^2 dx$; Washer uses $\\pi \\int (R^2 - r^2) dx$.",
-      "Substitution simplifies composite functions by matching $du$ with the derivative of the inner function."
-    ],
-    "mnemonics": [
-      "LIATE: Logarithmic, Inverse trig, Algebraic, Trig, Exponential (Order for $u$).",
-      "FTC: Find the Antiderivative, then Evaluate at Upper minus Lower."
+      "$\\int f(x)\\,dx=F(x)+C$ with $F'=f$; the indefinite integral always needs $C$, while a definite integral is a number.",
+      "Power rule: $\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C$ for $n\\neq-1$; for $n=-1$, $\\int\\frac{dx}{x}=\\ln|x|+C$.",
+      "Substitution: set $u=g(x)$, replace $g'(x)\\,dx$ by $du$; in a definite integral change the limits $x=a,b$ to $u=g(a),g(b)$.",
+      "By parts: $\\int u\\,dv=uv-\\int v\\,du$. Choose $u$ using ILATE; for definite integrals evaluate $[uv]_a^b$.",
+      "Special form: $\\int e^x[f(x)+f'(x)]\\,dx=e^x f(x)+C$.",
+      "Partial fractions need a proper rational function; divide first if the numerator degree is at least the denominator degree.",
+      "FTC: $\\int_a^b f(x)\\,dx=F(b)-F(a)$ for continuous $f$ and any antiderivative $F$. Omit $C$.",
+      "King’s rule $\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$; even function on $[-a,a]$ doubles, odd function gives zero.",
+      "Total area: $\\int_a^b|y|\\,dx$; between curves: $\\int_a^b|y_{\\text{upper}}-y_{\\text{lower}}|\\,dx$; split at crossings.",
+      "Volumes: disk about x-axis $\\pi\\int y^2\\,dx$; washer $\\pi\\int(R^2-r^2)\\,dx$; shell about y-axis $2\\pi\\int x\\,h(x)\\,dx$.",
+      "Sign check: a geometric area or volume must be non-negative; differentiate an indefinite integral to verify it."
     ],
     "ncertHighlights": [
-      "NCERT emphasizes the distinction between net signed area (definite integral) and total geometric area (integral of absolute value).",
-      "The substitution method must be applied correctly to the limits of integration if the variable changes from $x$ to $u$.",
-      "The case $n=-1$ ($\\int \\frac{1}{x} dx = \\ln|x| + C$) is a critical exception to the power rule.",
-      "Volume calculations require precise identification of outer radius $R$ and inner radius $r$ based on the axis of revolution."
+      "The constant of integration is essential for indefinite integrals; the derivative of the family $F(x)+C$ is the same for every $C$.",
+      "The power rule has exactly one exception, $n=-1$, which produces $\\ln|x|+C$.",
+      "The Fundamental Theorem of Calculus links the two branches of calculus: differentiation and integration are inverse operations in the sense $\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)$.",
+      "When evaluating a definite integral by substitution, the limits must be changed to the new variable, or the antiderivative must be converted back before substituting the original limits.",
+      "Definite integrals produce signed area; for total geometric area between a curve and the x-axis, integrate the absolute value and split the interval wherever the curve crosses the axis.",
+      "For volumes of revolution, identify the radius (distance from the axis) before squaring; in the washer method, subtract the square of the inner radius from the square of the outer radius."
+    ],
+    "mnemonics": [
+      "ILATE for choosing u in integration by parts: Inverse trigonometric, Logarithmic, Algebraic, Trigonometric, Exponential.",
+      "“Plus C for indefinite, no C for definite”: an indefinite answer is a family, a definite answer is a number.",
+      "“Split at the root, absolute for area”: when the height changes sign, split the interval; total area uses |height|.",
+      "For shell about y-axis: “2π x h dx” — radius times height times thickness. For disk about x-axis: “π y² dx” — no 2, no x."
     ],
     "faqs": [
       {
-        "question": "When should I use substitution versus integration by parts?",
-        "answer": "Use substitution when the integrand contains a function and its derivative (e.g., $\\sin(2x)$). Use integration by parts when the integrand is a product of two dissimilar functions (e.g., $x\\ln x$) and substitution fails."
+        "question": "Why is the constant of integration $C$ needed in an indefinite integral but not in a definite integral?",
+        "answer": "An indefinite integral lists every antiderivative of the integrand. Since all antiderivatives differ by a constant, we write $F(x)+C$. In a definite integral we compute $F(b)-F(a)$; the constant appears in both endpoint values and cancels: $(F(b)+C)-(F(a)+C)=F(b)-F(a)$."
       },
       {
-        "question": "What is the difference between indefinite and definite integrals?",
-        "answer": "Indefinite integrals yield a family of functions ($F(x) + C$), representing the antiderivative. Definite integrals yield a single numerical value, representing the net area under the curve between specified limits $a$ and $b$."
+        "question": "How do I decide between substitution and integration by parts?",
+        "answer": "Look at the structure of the integrand. If you can see an inner function whose derivative (up to a constant) is also present, substitution is natural—for example $\\int 2x\\cos(x^2)\\,dx$ with $u=x^2$. If the integrand is a product of two different types of functions where no such inner derivative exists—for example $\\int x\\cos 2x\\,dx$—integration by parts is the usual choice."
       },
       {
-        "question": "Does the constant C matter in definite integrals?",
-        "answer": "No, the constant $C$ cancels out during the evaluation $F(b) - F(a)$. Therefore, it is omitted when calculating definite integrals."
+        "question": "Can a definite integral be negative?",
+        "answer": "Yes. A definite integral measures net signed area: regions below the x-axis contribute negatively. For example, $\\int_0^1(x-1)\\,dx=-\\frac{1}{2}$. If a question asks for geometric area, the answer must be non-negative, so split the interval at the roots and integrate the absolute value."
       },
       {
-        "question": "How do I find the volume when revolving around the y-axis?",
-        "answer": "If revolving around the y-axis, the Shell Method is often easier, requiring $\\2pi \\int x h(x) dx$. If using the Washer method, integration must be performed with respect to $y$ ($\\int dy$)."
+        "question": "Why is my area integration giving a negative answer?",
+        "answer": "You probably integrated a curve that lies below the axis or subtracted the upper curve from the lower one. Sketch the region, identify the top and bottom curves, and integrate (top − bottom). For total area relative to the x-axis, integrate $|f(x)|$ after splitting at all zeros."
+      },
+      {
+        "question": "What is the difference between the disk/washer method and the shell method?",
+        "answer": "The disk or washer method slices the solid perpendicular to the axis of revolution. About the x-axis, a vertical strip of height $f(x)$ gives a disk of radius $f(x)$ and volume element $\\pi[f(x)]^2\\,dx$; with a hole, subtract the inner radius squared. The shell method slices parallel to the axis: about the y-axis, a vertical strip at distance $x$ with height $h(x)$ sweeps a cylindrical shell of volume element $2\\pi x\\,h(x)\\,dx$. Choose the method that makes the radius and height easiest to express."
+      },
+      {
+        "question": "How does the Fundamental Theorem of Calculus work if the integrand has a discontinuity inside the interval?",
+        "answer": "Split the interval at the discontinuity or at the point where the formula changes. Evaluate each piece separately using antiderivatives valid on that piece. For instance, $\\int_{-1}^{1}\\frac{1}{x^2}\\,dx$ cannot be evaluated by a single antiderivative across $x=0$; the improper integral diverges, showing why continuity matters."
       }
     ],
-    "updatedAt": "2026-12-06"
+    "flashcards": [
+      {
+        "front": "Indefinite integral definition",
+        "back": "$\\int f(x)\\,dx=F(x)+C$, where $F'(x)=f(x)$. Always include $C$.",
+        "tag": "Definition"
+      },
+      {
+        "front": "Power rule (and its exception)",
+        "back": "$\\int x^n dx=\\frac{x^{n+1}}{n+1}+C$ for $n\\neq-1$; $\\int\\frac{dx}{x}=\\ln|x|+C$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Standard integral of tan x",
+        "back": "$\\int \\tan x\\,dx=\\ln|\\sec x|+C=-\\ln|\\cos x|+C$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Substitution formula",
+        "back": "$\\int f(g(x))g'(x)\\,dx=\\int f(u)\\,du$ with $u=g(x)$; change limits in definite integrals.",
+        "tag": "Method"
+      },
+      {
+        "front": "Integration by parts formula",
+        "back": "$\\int u\\,dv=uv-\\int v\\,du$; choose $u$ by ILATE.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Special exponential-differential form",
+        "back": "$\\int e^x[f(x)+f'(x)]\\,dx=e^x f(x)+C$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Fundamental Theorem of Calculus",
+        "back": "$\\int_a^b f(x)\\,dx=F(b)-F(a)$ where $F'=f$ and $f$ is continuous. No $+C$.",
+        "tag": "Theorem"
+      },
+      {
+        "front": "King’s rule",
+        "back": "$\\int_a^b f(x)\\,dx=\\int_a^b f(a+b-x)\\,dx$; for $[0,a]$, $\\int_0^a f(x)\\,dx=\\int_0^a f(a-x)\\,dx$.",
+        "tag": "Property"
+      },
+      {
+        "front": "Even and odd integrals on $[-a,a]$",
+        "back": "Even: $2\\int_0^a f(x)\\,dx$. Odd: $0$.",
+        "tag": "Property"
+      },
+      {
+        "front": "Area between curves",
+        "back": "$A=\\int_a^b |y_{\\text{upper}}-y_{\\text{lower}}|\\,dx$; split where the curves cross.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Disk and washer volumes about x-axis",
+        "back": "Disk: $\\pi\\int [f(x)]^2 dx$. Washer: $\\pi\\int (R^2-r^2)\\,dx$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Shell volume about y-axis",
+        "back": "$V=2\\pi\\int x\\,h(x)\\,dx$, where $x$ is the radius and $h(x)$ the height of the shell.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Standard quadratic form with log",
+        "back": "$\\int\\frac{dx}{x^2-a^2}=\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Area of ellipse by integration",
+        "back": "$\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$ encloses area $\\pi ab$.",
+        "tag": "Fact"
+      }
+    ],
+    "checklist": [
+      "I can state the definition of an indefinite integral and explain why $C$ is required.",
+      "I can recall the standard integrals and handle the $n=-1$ case correctly.",
+      "I can choose a substitution, differentiate it, and change limits correctly in a definite integral.",
+      "I can apply integration by parts with ILATE, including repeated or cyclic cases.",
+      "I can split a proper rational function into partial fractions and complete the square for quadratic denominators.",
+      "I can state the Fundamental Theorem of Calculus and evaluate a definite integral as $F(b)-F(a)$.",
+      "I can use King’s rule, even/odd symmetry and interval splitting to simplify definite integrals.",
+      "I can find area under a curve, area between curves, and volumes of revolution by disk, washer and shell methods.",
+      "I have worked through the solved examples, attempted all MCQs and important questions, and checked each answer."
+    ],
+    "updatedAt": "2026-12-23"
   },
   {
     "bundleKey": "class-12-mathematics",

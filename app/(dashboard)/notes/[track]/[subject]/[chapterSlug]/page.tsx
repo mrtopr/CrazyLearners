@@ -19,6 +19,7 @@ import {
   SubjectSlug,
 } from '@/lib/chapter-notes';
 import ChapterReaderClient from './ChapterReaderClient';
+import { MathText } from '@/app/components/MathText';
 
 export function generateStaticParams() {
   return getStaticChapterParams();
@@ -78,18 +79,44 @@ export async function generateMetadata({
   };
 }
 
+function collectStrings(value: unknown, out: string[]): void {
+  if (typeof value === 'string') {
+    out.push(value);
+  } else if (Array.isArray(value)) {
+    for (const item of value) collectStrings(item, out);
+  } else if (value && typeof value === 'object') {
+    for (const [key, item] of Object.entries(value)) {
+      if (key !== 'svg' && key !== 'type' && key !== 'kind') collectStrings(item, out);
+    }
+  }
+}
+
 function estimateWordCount(note: NonNullable<ReturnType<typeof getChapterNote>>['note']): number {
   if (!note) return 0;
-  const chunks = [
+  const chunks: string[] = [
     note.title,
     note.excerpt,
     note.keyTakeaway,
-    ...note.sections.flatMap((s) => [s.heading, ...s.paragraphs, ...(s.bullets || [])]),
-    ...note.formulas.flatMap((f) => [f.name, f.variablesAndUnits, f.trapOrCondition]),
-    ...note.rapidRevision,
-    ...note.ncertHighlights,
-    ...note.faqs.flatMap((q) => [q.question, q.answer]),
+    ...(note.quickSummary ?? []),
+    ...(note.rapidRevision ?? []),
+    ...(note.ncertHighlights ?? []),
+    ...(note.mnemonics ?? []),
+    ...(note.checklist ?? []),
+    ...(note.faqs ?? []).flatMap((q) => [q.question, q.answer]),
   ];
+  collectStrings(
+    [
+      note.overview,
+      note.sections,
+      note.conceptNotes,
+      note.subjectComponents,
+      note.formulaSheet,
+      note.formulas,
+      note.solvedExamples,
+      note.flashcards,
+    ],
+    chunks,
+  );
   return chunks.join(' ').trim().split(/\s+/).length;
 }
 
@@ -151,11 +178,11 @@ export default async function ChapterNotesPage({
   };
 
   const faqJsonLd =
-    note && note.faqs.length > 0
+    note && (note.faqs?.length ?? 0) > 0
       ? {
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
-          mainEntity: note.faqs.map((faq) => ({
+          mainEntity: (note.faqs ?? []).map((faq) => ({
             '@type': 'Question',
             name: faq.question,
             acceptedAnswer: { '@type': 'Answer', text: faq.answer },
@@ -183,7 +210,7 @@ export default async function ChapterNotesPage({
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <main className="lg:col-span-8 space-y-6">
-          <header className="space-y-3.5 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
+          <header className="chapter-header space-y-3.5 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
             <div className="flex flex-wrap items-center gap-2">
               <span className="badge badge-cobalt font-mono-tabular">
                 Class {meta.classGrade} · Ch {meta.chapterNumber}
@@ -204,7 +231,7 @@ export default async function ChapterNotesPage({
             {note && (
               <>
                 <p className="text-base leading-relaxed" style={{ color: 'var(--text-2)' }}>
-                  {note.excerpt}
+                  <MathText text={note.excerpt} />
                 </p>
                 <div className="flex flex-wrap items-center gap-4 text-xs font-mono-tabular pt-1" style={{ color: 'var(--text-3)' }}>
                   <span className="inline-flex items-center gap-1.5">
@@ -238,7 +265,7 @@ export default async function ChapterNotesPage({
                   Quick Summary · Key Takeaway
                 </p>
                 <p className="text-sm sm:text-base font-medium leading-relaxed">
-                  {note.keyTakeaway}
+                  <MathText text={note.keyTakeaway} />
                 </p>
               </div>
 
@@ -302,41 +329,70 @@ export default async function ChapterNotesPage({
               <h2 className="text-xs font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>
                 Chapter Sections
               </h2>
-              <ul className="space-y-2 text-sm">
-                {note.sections.map((section, i) => (
-                  <li key={i}>
-                    <a href={`#section-${i}`} className="block font-medium hover:underline" style={{ color: 'var(--text-2)' }}>
-                      {section.heading}
-                    </a>
-                  </li>
-                ))}
-                {note.formulas.length > 0 && (
-                  <li>
-                    <a href="#formula-sheet" className="block font-semibold hover:underline" style={{ color: 'var(--accent)' }}>
-                      → Important Formulas ({note.formulas.length})
-                    </a>
-                  </li>
-                )}
-                {(note.importantQuestions?.length ?? 0) > 0 && (
-                  <li>
-                    <a href="#important-questions" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
-                      → Important Questions ({note.importantQuestions?.length})
-                    </a>
-                  </li>
-                )}
-                {(note.mcqs?.length ?? 0) > 0 && (
-                  <li>
-                    <a href="#mcq-practice" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
-                      → MCQ Practice ({note.mcqs?.length})
-                    </a>
-                  </li>
-                )}
-                <li>
-                  <a href="#rapid-revision" className="block font-semibold hover:underline" style={{ color: 'var(--sage)' }}>
-                    → 5-Minute Rapid Revision
-                  </a>
-                </li>
-              </ul>
+              {(() => {
+                const outline =
+                  note.conceptNotes?.map((section) => section.heading) ??
+                  note.sections?.map((section) => section.heading) ??
+                  [];
+                const formulaCount = note.formulaSheet?.length ?? note.formulas?.length ?? 0;
+                const quickRevisionCount =
+                  (note.rapidRevision?.length ?? 0) +
+                  (note.ncertHighlights?.length ?? 0) +
+                  (note.mnemonics?.length ?? 0);
+                return (
+                  <ul className="space-y-2 text-sm">
+                    {outline.map((heading, i) => (
+                      <li key={i}>
+                        <a href={`#section-${i}`} className="block font-medium hover:underline" style={{ color: 'var(--text-2)' }}>
+                          <MathText text={heading} />
+                        </a>
+                      </li>
+                    ))}
+                    {outline.length > 0 && (
+                      <li>
+                        <a href="#detailed-notes" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+                          → Full Concept Notes
+                        </a>
+                      </li>
+                    )}
+                    {formulaCount > 0 && (
+                      <li>
+                        <a href="#formula-sheet" className="block font-semibold hover:underline" style={{ color: 'var(--accent)' }}>
+                          → Formulas, Rules &amp; Definitions ({formulaCount})
+                        </a>
+                      </li>
+                    )}
+                    {(note.importantQuestions?.length ?? 0) > 0 && (
+                      <li>
+                        <a href="#important-questions" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+                          → Important Questions ({note.importantQuestions?.length})
+                        </a>
+                      </li>
+                    )}
+                    {(note.mcqs?.length ?? 0) > 0 && (
+                      <li>
+                        <a href="#mcq-practice" className="block font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
+                          → MCQ Practice ({note.mcqs?.length})
+                        </a>
+                      </li>
+                    )}
+                    {quickRevisionCount > 0 && (
+                      <li>
+                        <a href="#rapid-revision" className="block font-semibold hover:underline" style={{ color: 'var(--sage)' }}>
+                          → Rapid Revision ({quickRevisionCount} points)
+                        </a>
+                      </li>
+                    )}
+                    {note.checklist && note.checklist.length > 0 && (
+                      <li>
+                        <a href="#chapter-checklist" className="block font-semibold hover:underline" style={{ color: 'var(--sage)' }}>
+                          → Chapter Checklist
+                        </a>
+                      </li>
+                    )}
+                  </ul>
+                );
+              })()}
             </div>
           )}
 

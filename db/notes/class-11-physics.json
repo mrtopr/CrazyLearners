@@ -2762,17 +2762,17 @@
           "rows": [
             [
               "Most Probable ($v_{mp}$)",
-              "$\\sqrt{\\frac{2RT}${M}}",
+              "$\\sqrt{\\frac{2RT}{M}}$",
               "Highest frequency of occurrence"
             ],
             [
               "Average ($\\bar{v}$)",
-              "$\\sqrt{\\frac{8RT}${π M}}",
+              "$\\sqrt{\\frac{8RT}{\\pi M}}$",
               "Arithmetic mean of speeds"
             ],
             [
               "RMS ($v_{rms}$)",
-              "$\\sqrt{\\frac{3RT}${M}}",
+              "$\\sqrt{\\frac{3RT}{M}}$",
               "Related to average kinetic energy"
             ]
           ]

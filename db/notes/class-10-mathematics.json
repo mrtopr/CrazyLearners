@@ -788,7 +788,7 @@
         "heading": "2. The Role of the Discriminant in Determining Roots",
         "paragraphs": [
           "The discriminant, denoted by $\\Delta$, is the expression found under the square root in the quadratic formula: $\\Delta = b^2 - 4ac$. This single value dictates the nature of the roots without needing to calculate the roots themselves. If $\\Delta > 0$, there are two distinct real roots. If $\\Delta = 0$, there is exactly one real root (or two equal real roots). If $\\Delta < 0$, the roots are a pair of complex conjugates, involving the imaginary unit $i$ where $i^2 = -1$.",
-          "Exam traps often involve questions asking for the condition on the coefficients ($a, b, c$) such that the roots are positive, negative, or have a specific relationship. For instance, if the sum of roots ($-\\b/a$) is negative and the product of roots ($c/a$) is positive, both roots must be negative."
+          "Exam traps often involve questions asking for the condition on the coefficients ($a, b, c$) such that the roots are positive, negative, or have a specific relationship. For instance, if the sum of roots ($-\\frac{b}{a}$) is negative and the product of roots ($c/a$) is positive, both roots must be negative."
         ],
         "bullets": [
           "$\\Delta > 0 \\implies$ Two distinct real roots.",
@@ -836,7 +836,7 @@
       {
         "heading": "4. Forming a Quadratic Equation from Given Roots",
         "paragraphs": [
-          "If the roots $\\alpha$ and $\\beta$ are known, the quadratic equation can be constructed directly using the relationship: $x^2 - (\\text{Sum of roots})x + (\\text{Product of roots}) = 0$. Substituting the coefficient relations, we get $x^2 - (-\\b/a)x + (c/a) = 0$, which simplifies to $x^2 + (b/a)x + (c/a) = 0$. Multiplying by $a$ yields the standard form $ax^2 + bx + c = 0$.",
+          "If the roots $\\alpha$ and $\\beta$ are known, the quadratic equation can be constructed directly using the relationship: $x^2 - (\\text{Sum of roots})x + (\\text{Product of roots}) = 0$. Substituting the coefficient relations, we get $x^2 - \\left(-\\frac{b}{a}\\right)x + \\frac{c}{a} = 0$, which simplifies to $x^2 + (b/a)x + (c/a) = 0$. Multiplying by $a$ yields the standard form $ax^2 + bx + c = 0$.",
           "This method is often faster than solving for the roots first, especially when the roots are complicated fractions or irrational numbers. Remember that the equation formed is unique only up to a constant multiple; for example, $x^2 - 3x + 2 = 0$ and $2x^2 - 6x + 4 = 0$ have the same roots."
         ],
         "bullets": [

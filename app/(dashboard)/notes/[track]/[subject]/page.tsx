@@ -142,7 +142,8 @@ export default async function SubjectNotesDirectoryPage({
                     <BookOpen className="w-3 h-3" style={{ color: 'var(--brand)' }} /> Notes
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    <Sigma className="w-3 h-3" style={{ color: 'var(--accent)' }} /> {note ? note.formulas.length : '—'} Formulas
+                    <Sigma className="w-3 h-3" style={{ color: 'var(--accent)' }} />{' '}
+                    {note ? (note.formulaSheet?.length ?? note.formulas?.length ?? 0) : '—'} Formulas
                   </span>
                   <span className="inline-flex items-center gap-1">
                     <Zap className="w-3 h-3" style={{ color: 'var(--sage)' }} /> 5-Min Rev

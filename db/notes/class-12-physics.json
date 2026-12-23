@@ -804,174 +804,686 @@
         "externalUrl": "https://ncert.nic.in/textbook/pdf/leph104.pdf"
       }
     ],
-    "excerpt": "Master Class 12 Physics Moving Charges and Magnetism: NCERT concepts, JEE/NEET formulas, detailed derivations, and rapid revision notes for top scores.",
-    "readTime": "12 min",
-    "keyTakeaway": "This chapter explores the magnetic force on moving charges and currents, governed by the Lorentz force law, and its consequences like circular/helical motion and magnetic field calculations using Biot-Savart and Ampere's Law. Understanding the relationship between current, magnetic field, and force is crucial for all advanced physics exams.",
-    "sections": [
+    "schemaVersion": 2,
+    "excerpt": "Magnetic force on moving charges and currents, circular and helical motion, Biot–Savart and Ampere laws, solenoids, torque on loops, and the moving-coil galvanometer — with derivations, labelled diagrams and exam traps.",
+    "readTime": "33 min",
+    "keyTakeaway": "A magnetic force is always perpendicular to velocity, so it changes direction without changing speed. This one idea explains circular and helical motion and the cyclotron frequency. Biot–Savart law gives the field of any current element; Ampere’s law gives quick results for symmetric distributions such as a straight wire, solenoid and toroid. Current loops and coils experience torque, which is the working principle of the moving-coil galvanometer and its conversion into an ammeter or voltmeter.",
+    "overview": {
+      "introduction": "In this chapter you move from electrostatics to magnetism produced by moving charges and currents. You will learn how a magnetic field exerts a force on a charge and on a current-carrying wire, how that force makes charges move in circles or helices, and how currents themselves produce magnetic fields. The chapter also introduces Ampere’s circuital law, the force between parallel currents, torque on a current loop, and the moving-coil galvanometer. These ideas are the foundation of electromagnets, motors, cyclotrons and measuring instruments.",
+      "learningObjectives": [
+        "Apply the magnetic Lorentz force $\\vec{F}=q(\\vec{v}\\times\\vec{B})$ and the force $d\\vec{F}=I\\,d\\vec{l}\\times\\vec{B}$ on a current element.",
+        "Derive and use the radius, period and cyclotron frequency of a charged particle moving perpendicular to a uniform magnetic field.",
+        "State the Biot–Savart law and use it for the field of a circular loop on its axis.",
+        "Apply Ampere’s circuital law to derive the field of a long straight wire and an ideal solenoid, and recall the toroid result.",
+        "Find the force between parallel currents and the torque on a current loop in a magnetic field.",
+        "Explain the moving-coil galvanometer, define its sensitivity, and convert it into an ammeter or voltmeter."
+      ],
+      "prerequisites": [
+        "Electric charges, electric field and potential difference",
+        "Cross product of vectors and right-hand rule",
+        "Uniform circular motion: centripetal force and angular speed",
+        "Current, drift velocity and Ohm’s law"
+      ],
+      "examRelevance": [
+        "CBSE board: derivations of straight-wire field, solenoid field and torque on a rectangular loop; numerical problems on radius, torque and galvanometer conversion.",
+        "JEE Main and NEET: direction of force, radius and frequency, force between parallel currents, torque on loops, shunt and series resistance calculations.",
+        "JEE Advanced: helical motion, combination of fields, and multi-step problems combining Ampere’s law with mechanics."
+      ]
+    },
+    "quickSummary": [
+      "Magnetic force on a charge is $\\vec{F}_m=q(\\vec{v}\\times\\vec{B})$. It is perpendicular to both $\\vec{v}$ and $\\vec{B}$ and does zero work on the charge.",
+      "For $\\vec{v}\\perp\\vec{B}$, the charge moves uniformly in a circle: $r=\\frac{mv}{qB}$ and $T=\\frac{2\\pi m}{qB}$. The cyclotron frequency $\\omega=\\frac{qB}{m}$ does not depend on speed.",
+      "Biot–Savart law: $d\\vec{B}=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$. Ampere’s law: $\\oint\\vec{B}\\cdot d\\vec{l}=\\mu_0 I_{\\text{enc}}$ for symmetric current distributions.",
+      "Standard fields: long straight wire $B=\\frac{\\mu_0 I}{2\\pi a}$; circular loop at centre $B=\\frac{\\mu_0 I}{2R}$; ideal solenoid $B=\\mu_0 nI$; toroid $B=\\frac{\\mu_0 NI}{2\\pi r}$.",
+      "Parallel currents attract when they flow in the same direction and repel when opposite: $\\frac{F}{L}=\\frac{\\mu_0 I_1 I_2}{2\\pi d}$.",
+      "Torque on a coil: $\\tau=NIAB\\sin\\theta$, where $\\theta$ is the angle between the area normal (magnetic moment) and $\\vec{B}$. In a galvanometer, $\\tau=NIAB$ is balanced by the spring torque $k\\phi$."
+    ],
+    "conceptNotes": [
       {
-        "heading": "1. What is the Magnetic Force on a Moving Charge and Current Element?",
-        "paragraphs": [
-          "The fundamental interaction between a charge and a magnetic field is described by the Lorentz force law, specifically the magnetic component: $F_m = q(\\vec{v} \\times \\vec{B})$. This force is always perpendicular to both the velocity vector $\\vec{v}$ of the charge and the magnetic field vector $\\vec{B}$. Because of this perpendicularity, the magnetic force does no work on the charge, meaning the kinetic energy of the charge remains constant, only its direction changes, leading to circular or helical motion.",
-          "For a current-carrying wire segment $d\\vec{l}$ placed in a magnetic field $\\vec{B}$, the magnetic force $d\\vec{F}$ is given by $d\\vec{F} = I (d\\vec{l} \\times \\vec{B})$. This forms the basis for calculating the force on a wire segment, which is essential when analyzing circuits like solenoids or loops in external fields. The direction is determined using the right-hand rule applied to the cross product."
-        ],
-        "bullets": [
-          "Magnetic force is always perpendicular to velocity ($\\vec{F} \\perp \\vec{v}$)",
-          "Magnetic force does no work ($W = \\int \\vec{F} \\cdot d\\vec{l} = 0$)"
-        ],
-        "table": {
-          "caption": "Comparison of Forces on Charge vs. Current",
-          "headers": [
-            "Concept / Case",
-            "Key Property / Relation",
-            "Exam Note"
-          ],
-          "rows": [
-            [
-              "Single Charge ($q$)",
-              "$F = qvB \\sin\\theta$",
-              "Motion is circular/helical; speed is constant."
-            ],
-            [
-              "Current Element ($I d\\vec{l}$)",
-              "$dF = I (d\\vec{l} \\times \\vec{B})$",
-              "Used for calculating total force on a wire loop."
+        "heading": "Magnetic Force on a Moving Charge and a Current Element",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A stationary charge does not feel a magnetic force. A charge moving in a magnetic field experiences the magnetic part of the Lorentz force. For a charge $q$ moving with velocity $\\vec{v}$ in a magnetic field $\\vec{B}$, the force is $\\vec{F}_m=q(\\vec{v}\\times\\vec{B})$. Its magnitude is $F=qvB\\sin\\theta$, where $\\theta$ is the angle between $\\vec{v}$ and $\\vec{B}$."
+          },
+          {
+            "type": "definition",
+            "term": "Magnetic Lorentz force",
+            "text": "The magnetic force on a charge $q$ moving with velocity $\\vec{v}$ in a magnetic field $\\vec{B}$ is $\\vec{F}_m=q(\\vec{v}\\times\\vec{B})$. For a negative charge such as an electron, the direction is opposite to that given by $\\vec{v}\\times\\vec{B}$."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "The force is zero when the charge moves parallel or antiparallel to $\\vec{B}$ ($\\theta=0^\\circ$ or $180^\\circ$).",
+              "The force is maximum when $\\vec{v}\\perp\\vec{B}$ ($\\theta=90^\\circ$): $F=qvB$.",
+              "Because $\\vec{F}\\perp\\vec{v}$ at every instant, the magnetic force does no work and the speed and kinetic energy remain constant.",
+              "The direction rule for a positive charge is given by the right-hand rule for $\\vec{v}\\times\\vec{B}$; reverse the direction for a negative charge."
             ]
-          ]
-        }
-      },
-      {
-        "heading": "2. How is the Magnetic Field Generated by Currents?",
-        "paragraphs": [
-          "The magnetic field is not just an external influence; it is generated by moving charges (currents). The Biot-Savart Law provides the differential magnetic field $d\\vec{B}$ produced by a small current element $I d\\vec{l}$ at a position vector $\\vec{r}$: $d\\vec{B} = \\frac{\\mu_0 I}{4\\pi} \\frac{d\\vec{l} \\times \\hat{r}}{r^2}$. Integrating this over the entire current distribution yields the total magnetic field $\\vec{B}$. This law is fundamental for calculating fields from wires, loops, and solenoids.",
-          "For highly symmetric distributions, Ampere's Circuital Law, $\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I_{enc}$, offers a much simpler path to finding $\\vec{B}$. This law is applicable only when the magnetic field exhibits sufficient symmetry (e.g., infinite straight wire, solenoid, toroid). It bypasses complex vector integration, making it a powerful tool for quick problem-solving in JEE/NEET."
-        ],
-        "bullets": [
-          "Biot-Savart Law: Differential field calculation.",
-          "Ampere's Law: Integral method for symmetric systems."
+          },
+          {
+            "type": "text",
+            "text": "A small current-carrying wire element $d\\vec{l}$ contains moving charges. Summing the magnetic forces on them gives the force on the element: $d\\vec{F}=I(d\\vec{l}\\times\\vec{B})$. For a straight wire of length $L$ making an angle $\\theta$ with a uniform field, $F=ILB\\sin\\theta$. If the wire is perpendicular to the field, $F=ILB$."
+          },
+          {
+            "type": "table",
+            "caption": "Force on a moving charge vs force on a current element",
+            "headers": [
+              "Situation",
+              "Magnitude",
+              "Direction and effect"
+            ],
+            "rows": [
+              [
+                "Charge $q$ moving with velocity $\\vec{v}$",
+                "$F=qvB\\sin\\theta$",
+                "Along $\\vec{v}\\times\\vec{B}$ for positive charge; changes direction of velocity, not speed"
+              ],
+              [
+                "Straight current element $I\\,d\\vec{l}$",
+                "$dF=I\\,dl\\,B\\sin\\theta$",
+                "Along $d\\vec{l}\\times\\vec{B}$; used to find force or torque on a wire or loop"
+              ],
+              [
+                "Charge at rest or $\\vec{v}\\parallel\\vec{B}$",
+                "$F=0$",
+                "No magnetic force acts"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Do not say that the magnetic force changes the speed of a charge. It only changes the direction of velocity. Speed and kinetic energy stay constant when only a magnetic force acts."
+          }
         ]
       },
       {
-        "heading": "3. What are the Key Magnetic Field Configurations and Their Formulas?",
-        "paragraphs": [
-          "The magnetic field around an infinitely long straight wire carrying current $I$ is found using Ampere's Law, resulting in a field magnitude $B = \\frac{\\mu_0 I}{2\\pi a}$, where $a$ is the perpendicular distance. For a circular loop of radius $R$ carrying current $I$, the field at the center is $B = \\frac{\\mu_0 I}{2R}$. A solenoid of length $L$ and $N$ turns, carrying current $I$, produces a nearly uniform field inside given by $B = \\mu_0 n I$, where $n = N/L$. These formulas are direct applications of the underlying principles.",
-          "The magnetic field inside a toroid of mean radius $R$ and $N$ turns is $B = \\frac{\\mu_0 N I}{2\\pi R}$. These configurations are standard in electromagnetism problems. Students must distinguish when to use Biot-Savart (arbitrary geometry) versus Ampere's Law (high symmetry) to optimize solution time."
-        ],
-        "bullets": [
-          "Straight wire field: $B \\propto 1/a$",
-          "Solenoid field: $B \\propto nI$ (uniform inside)"
+        "heading": "Motion of a Charged Particle in a Uniform Magnetic Field",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Suppose a charge $q$ of mass $m$ enters a uniform magnetic field $\\vec{B}$ with velocity $\\vec{v}$ perpendicular to $\\vec{B}$. The magnetic force has constant magnitude $qvB$ and always points toward the centre of a circular path. It therefore acts as the centripetal force."
+          },
+          {
+            "type": "formula",
+            "name": "Radius of the circular path ($\\vec{v}\\perp\\vec{B}$)",
+            "expression": "$r=\\frac{mv}{qB}=\\frac{p}{qB}=\\frac{\\sqrt{2mK}}{qB}$",
+            "note": "Here $p=mv$ is momentum and $K=\\frac{1}{2}mv^2$ is kinetic energy. Use the magnitude $|q|$ of the charge."
+          },
+          {
+            "type": "formula",
+            "name": "Time period and cyclotron frequency",
+            "expression": "$T=\\frac{2\\pi m}{qB},\\qquad f=\\frac{1}{T}=\\frac{qB}{2\\pi m},\\qquad \\omega=\\frac{qB}{m}$",
+            "note": "For a given particle and field, the period and frequency do not depend on speed or radius."
+          },
+          {
+            "type": "equation",
+            "equation": "$\\frac{mv^2}{r}=qvB\\quad\\Rightarrow\\quad r=\\frac{mv}{qB}$",
+            "condition": "Uniform $\\vec{B}$, $\\vec{v}\\perp\\vec{B}$, and no electric field or other force.",
+            "note": "If $\\vec{v}$ is not perpendicular to $\\vec{B}$, replace $v$ by the perpendicular component $v_\\perp=v\\sin\\theta$."
+          },
+          {
+            "type": "text",
+            "text": "If the velocity has both a component $v_\\parallel$ along $\\vec{B}$ and a component $v_\\perp$ perpendicular to $\\vec{B}$, the parallel component is unchanged while the perpendicular component produces circular motion. The two motions combine into a helix. Its radius is $r=\\frac{mv_\\perp}{qB}$ and the distance advanced along the field in one revolution (pitch) is $p=v_\\parallel T=\\frac{2\\pi m v_\\parallel}{qB}$."
+          },
+          {
+            "type": "callout",
+            "variant": "remember",
+            "text": "In a uniform magnetic field, a charged particle cannot gain speed. To accelerate it, an electric field or an oscillating voltage (as in a cyclotron) must do work. A cyclotron uses a perpendicular magnetic field to bend the path and an alternating electric field between the dees to boost speed each half-turn."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Cyclotron frequency depends only on $q/m$ and $B$; this is why it is called the cyclotron frequency.",
+              "The cyclotron is useful only while the particle remains non-relativistic and the oscillator frequency stays matched to $qB/(2\\pi m)$.",
+              "For an electron, use $|q|=e$ in magnitude calculations; the sense of rotation is opposite to that of a positive charge."
+            ]
+          }
         ]
       },
       {
-        "heading": "4. How is the Motion of a Charged Particle Determined in a Magnetic Field?",
-        "paragraphs": [
-          "When a charged particle enters a uniform magnetic field perpendicular to its velocity, the magnetic force provides the necessary centripetal force, $F_m = F_c$. This leads to uniform circular motion with angular frequency $\\omega = \\frac{qB}{m}$ and cyclotron frequency, which is independent of the particle's speed. If the velocity has components parallel and perpendicular to $\\vec{B}$, the motion is helical, consisting of uniform circular motion superimposed on uniform linear motion along the field lines.",
-          "The radius of the circular path is determined by equating the forces: $\\frac{mv^2}{r} = qvB$, yielding $r = \\frac{mv}{qB}$. This relationship is critical for calculating the radius of curvature in particle accelerators. Remember that the direction of motion is dictated by the Lorentz force direction, not just the magnitude."
-        ],
-        "bullets": [
-          "Circular motion condition: $qvB = mv^2/r$",
-          "Helical motion: Superposition of circular and linear motion."
+        "heading": "Magnetic Field Due to Currents: Biot–Savart Law",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Just as a charge produces an electric field, a current produces a magnetic field. The Biot–Savart law gives the contribution $d\\vec{B}$ of a small current element $I\\,d\\vec{l}$ at a point whose position vector from the element is $\\vec{r}$."
+          },
+          {
+            "type": "formula",
+            "name": "Biot–Savart law",
+            "expression": "$d\\vec{B}=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2},\\qquad dB=\\frac{\\mu_0}{4\\pi}\\frac{I\\,dl\\sin\\theta}{r^2}$",
+            "note": "Here $\\theta$ is the angle between $d\\vec{l}$ and $\\vec{r}$; $\\hat{r}$ points from the current element to the field point."
+          },
+          {
+            "type": "definition",
+            "term": "Permeability of free space",
+            "text": "The constant $\\mu_0=4\\pi\\times10^{-7}\\ \\text{T}\\cdot\\text{m}\\cdot\\text{A}^{-1}$ (exactly $4\\pi\\times10^{-7}$ in the older SI definition; in the current SI it is a measured constant with the same value to high accuracy). Thus $\\frac{\\mu_0}{4\\pi}=10^{-7}\\ \\text{T}\\cdot\\text{m}\\cdot\\text{A}^{-1}$."
+          },
+          {
+            "type": "text",
+            "text": "The total field is found by integrating over the whole current distribution: $\\vec{B}=\\int d\\vec{B}$. The direction of $d\\vec{B}$ is perpendicular to both $d\\vec{l}$ and $\\vec{r}$. For a circular loop of radius $R$ carrying current $I$, the field at the centre is $B=\\frac{\\mu_0 I}{2R}$. On the axis at distance $x$ from the centre, the field is directed along the axis and has magnitude $B=\\frac{\\mu_0 I R^2}{2(R^2+x^2)^{3/2}}$. For $x\\gg R$, this becomes $B\\approx\\frac{\\mu_0}{4\\pi}\\frac{2m}{x^3}$, where $m=NIA$ is the magnetic dipole moment of a coil with $N$ turns."
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "For a circular loop, the field at the centre is $\\frac{\\mu_0 I}{2R}$ (one factor of 2). For a long straight wire at distance $a$, it is $\\frac{\\mu_0 I}{2\\pi a}$. Mixing the two formulas is a common scoring loss."
+          }
+        ]
+      },
+      {
+        "heading": "Ampere’s Circuital Law and Standard Field Configurations",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "For current distributions with enough symmetry, Ampere’s circuital law gives the magnetic field much faster than integrating the Biot–Savart law over every element."
+          },
+          {
+            "type": "formula",
+            "name": "Ampere’s circuital law",
+            "expression": "$\\oint \\vec{B}\\cdot d\\vec{l}=\\mu_0 I_{\\text{enc}}$",
+            "note": "The closed path is called an Amperian loop. $I_{\\text{enc}}$ is the algebraic current passing through any surface bounded by the loop."
+          },
+          {
+            "type": "text",
+            "text": "Long straight wire. Choose a circular Amperian loop of radius $a$ centred on the wire. By cylindrical symmetry, $\\vec{B}$ is tangential and has the same magnitude at every point of the loop. Then $\\oint\\vec{B}\\cdot d\\vec{l}=B(2\\pi a)=\\mu_0 I$, so $B=\\frac{\\mu_0 I}{2\\pi a}$. The field circles the wire according to the right-hand grip rule."
+          },
+          {
+            "type": "text",
+            "text": "Ideal solenoid. A long solenoid has $N$ turns over length $L$, so $n=N/L$ turns per unit length. Choose a rectangular Amperian loop with one side of length $\\ell$ inside the solenoid parallel to the axis and the opposite side far outside. Contributions from the outside side and the two perpendicular sides are zero, so $B\\ell=\\mu_0(n\\ell)I$, giving $B=\\mu_0 nI$ inside. The field outside an ideal long solenoid is negligible."
+          },
+          {
+            "type": "text",
+            "text": "Toroid. A toroid is a solenoid bent into a closed ring of mean radius $r$ with $N$ turns. A circular Amperian loop of radius $r$ inside the core encloses all $N$ turns, so $B(2\\pi r)=\\mu_0 NI$ and $B=\\frac{\\mu_0 NI}{2\\pi r}$. The field is confined to the core and is not uniform across the cross-section because $r$ varies from the inner to the outer radius."
+          },
+          {
+            "type": "table",
+            "caption": "Standard magnetic-field results (magnitudes)",
+            "headers": [
+              "Source",
+              "Field expression",
+              "Where / direction"
+            ],
+            "rows": [
+              [
+                "Long straight wire",
+                "$B=\\frac{\\mu_0 I}{2\\pi a}$",
+                "At perpendicular distance $a$; tangential circles around wire"
+              ],
+              [
+                "Circular loop at centre",
+                "$B=\\frac{\\mu_0 I}{2R}$",
+                "At centre; along loop axis"
+              ],
+              [
+                "Circular loop on axis",
+                "$B=\\frac{\\mu_0 I R^2}{2(R^2+x^2)^{3/2}}$",
+                "At distance $x$ from centre along axis"
+              ],
+              [
+                "Ideal solenoid",
+                "$B=\\mu_0 nI$",
+                "Inside, away from ends; along axis"
+              ],
+              [
+                "Toroid",
+                "$B=\\frac{\\mu_0 NI}{2\\pi r}$",
+                "Inside core at mean radius $r$; tangential"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "shortcut",
+            "text": "Use Ampere’s law only when symmetry makes $B$ constant along the loop and parallel or perpendicular to each part of it. For arbitrary shapes, Biot–Savart law is the general tool."
+          }
+        ]
+      },
+      {
+        "heading": "Force Between Parallel Currents and Torque on a Current Loop",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Two long parallel wires carrying currents $I_1$ and $I_2$ separated by distance $d$ each lie in the other’s magnetic field. Wire 2 is in field $B_1=\\frac{\\mu_0 I_1}{2\\pi d}$ due to wire 1, so the force on length $L$ of wire 2 is $F=BI_2L$ perpendicular to the wire. The force per unit length is $\\frac{F}{L}=\\frac{\\mu_0 I_1I_2}{2\\pi d}$. Currents in the same direction attract; currents in opposite directions repel."
+          },
+          {
+            "type": "equation",
+            "equation": "$\\frac{F}{L}=\\frac{\\mu_0 I_1 I_2}{2\\pi d}$",
+            "condition": "Long parallel wires in free space; directions determine attraction or repulsion."
+          },
+          {
+            "type": "text",
+            "text": "Torque on a current loop. Consider a rectangular loop of $N$ turns, sides of length $l$ and $b$, carrying current $I$ in a uniform magnetic field $\\vec{B}$. The normal to the loop makes angle $\\theta$ with $\\vec{B}$. Forces on the two sides of length $b$ are equal, opposite and collinear, so they cancel and produce no torque. Forces on the two sides of length $l$ are equal and opposite and form a couple. Each force is $F=NIBl$. The perpendicular distance between their lines of action is $b\\sin\\theta$, so $\\tau=NIBl\\,b\\sin\\theta=NIAB\\sin\\theta$, where $A=lb$."
+          },
+          {
+            "type": "formula",
+            "name": "Torque on a current loop / magnetic dipole",
+            "expression": "$\\vec{\\tau}=NIA(\\hat{n}\\times\\vec{B})=\\vec{M}\\times\\vec{B},\\qquad \\tau=NIAB\\sin\\theta$",
+            "note": "$\\vec{M}=NIA\\hat{n}$ is the magnetic dipole moment; $\\theta$ is the angle between $\\hat{n}$ and $\\vec{B}$."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Stable equilibrium: $\\hat{n}$ parallel to $\\vec{B}$ ($\\theta=0$), $\\tau=0$ and potential energy is minimum.",
+              "Unstable equilibrium: $\\hat{n}$ antiparallel to $\\vec{B}$ ($\\theta=180^\\circ$), $\\tau=0$ but any small rotation produces torque away from equilibrium.",
+              "Maximum torque: $\\hat{n}\\perp\\vec{B}$ ($\\theta=90^\\circ$), $\\tau=NIAB$.",
+              "Potential energy of a magnetic dipole: $U=-\\vec{M}\\cdot\\vec{B}=-M B\\cos\\theta$. Work to rotate from $\\theta_1$ to $\\theta_2$ is $W=M B(\\cos\\theta_1-\\cos\\theta_2)$."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "real-life",
+            "text": "An electric motor uses the torque on a current-carrying coil in a magnetic field. A split-ring commutator reverses the current direction every half-turn so that the torque always turns the coil in the same sense."
+          }
+        ]
+      },
+      {
+        "heading": "Moving Coil Galvanometer, Ammeter and Voltmeter",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A moving-coil galvanometer detects or measures small currents. It consists of a coil of $N$ turns, area $A$, suspended or pivoted between curved magnet poles so that the field is radial and always in the plane of the coil. A spring provides a restoring torque $k\\phi$, where $k$ is the torsional constant and $\\phi$ is the deflection. When current $I$ passes, the magnetic torque is $NIAB$ (maximum and independent of coil position because the field is radial). At equilibrium $NIAB=k\\phi$, so $I=\\frac{k}{NAB}\\phi\\propto\\phi$."
+          },
+          {
+            "type": "formula",
+            "name": "Galvanometer current, current sensitivity and voltage sensitivity",
+            "expression": "$I=\\left(\\frac{k}{NAB}\\right)\\phi,\\qquad I_s=\\frac{\\phi}{I}=\\frac{NAB}{k},\\qquad V_s=\\frac{\\phi}{V}=\\frac{NAB}{kR}$",
+            "note": "Current sensitivity is deflection per unit current; voltage sensitivity is deflection per unit voltage, where $R$ is galvanometer resistance."
+          },
+          {
+            "type": "text",
+            "text": "A galvanometer alone has limited range and cannot measure large currents safely. To convert it into an ammeter, connect a small resistance (shunt) $S$ in parallel with the galvanometer. Most current bypasses through the shunt. If the galvanometer gives full-scale deflection for current $I_g$ and the resistance is $G$, the required shunt for maximum current $I$ is $S=\\frac{I_g G}{I-I_g}$. The effective resistance of the ammeter is $\\frac{GS}{G+S}$, which is very small so that the ammeter does not disturb the circuit. An ideal ammeter has zero resistance."
+          },
+          {
+            "type": "text",
+            "text": "To convert the galvanometer into a voltmeter, connect a large resistance $R_s$ in series. For full-scale voltage $V$ with full-scale current $I_g$, $V=I_g(G+R_s)$, so $R_s=\\frac{V}{I_g}-G$. The voltmeter resistance $G+R_s$ is very large so that it draws negligible current. An ideal voltmeter has infinite resistance."
+          },
+          {
+            "type": "table",
+            "caption": "Galvanometer conversion summary",
+            "headers": [
+              "Instrument",
+              "Connection",
+              "Required resistance",
+              "Ideal resistance"
+            ],
+            "rows": [
+              [
+                "Ammeter",
+                "Shunt $S$ in parallel with galvanometer $G$",
+                "$S=\\frac{I_gG}{I-I_g}$",
+                "Zero"
+              ],
+              [
+                "Voltmeter",
+                "Resistance $R_s$ in series with galvanometer $G$",
+                "$R_s=\\frac{V}{I_g}-G$",
+                "Infinite"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "A shunt is always connected in parallel and has a small value; a series multiplier in a voltmeter is large. Increasing $N$ or $A$ raises both current and voltage sensitivity, while increasing $R$ lowers only voltage sensitivity."
+          }
         ]
       }
     ],
-    "formulas": [
+    "subjectComponents": [
       {
-        "name": "Magnetic Force on Charge",
-        "formula": "$F_m = qvB \\sin\\theta$",
-        "variablesAndUnits": "F: Newtons (N), q: Charge (C), v: Velocity (m/s), B: Magnetic Field (T), θ: Angle between v and B (degrees)",
-        "trapOrCondition": "Force is zero if $\\theta = 0^\\circ$ or $180^\\circ$ (parallel/antiparallel)."
+        "kind": "Derivation",
+        "title": "Radius and time period of circular motion in a magnetic field",
+        "blocks": [
+          {
+            "type": "derivation",
+            "title": "Charged particle entering $\\vec{B}$ perpendicularly",
+            "steps": [
+              "The magnetic force has magnitude $F=qvB$ and is always perpendicular to velocity, so it provides centripetal force: $\\frac{mv^2}{r}=qvB$.",
+              "Cancel one factor of $v$ and solve for radius: $r=\\frac{mv}{qB}$. A faster or heavier particle bends less; a stronger field or larger charge bends more.",
+              "Speed is constant, so the time for one revolution is $T=\\frac{2\\pi r}{v}=\\frac{2\\pi m}{qB}$.",
+              "The angular frequency is $\\omega=\\frac{2\\pi}{T}=\\frac{qB}{m}$ and the cyclic frequency is $f=\\frac{qB}{2\\pi m}$."
+            ],
+            "result": "$r=\\frac{mv}{qB},\\quad T=\\frac{2\\pi m}{qB},\\quad f=\\frac{qB}{2\\pi m},\\quad \\omega=\\frac{qB}{m}$"
+          }
+        ]
       },
       {
-        "name": "Magnetic Force on Current Element",
-        "formula": "$dF = I (d\\vec{l} \\times \\vec{B})$",
-        "variablesAndUnits": "dF: N, I: Current (A), d$\\vec{l}$: Length vector (m), B: T",
-        "trapOrCondition": "Direction must be found using the Right-Hand Rule for cross product."
+        "kind": "Derivation",
+        "title": "Field inside an ideal solenoid using Ampere’s law",
+        "blocks": [
+          {
+            "type": "derivation",
+            "title": "Rectangular Amperian loop for a long solenoid",
+            "steps": [
+              "Let the solenoid have $n=N/L$ turns per unit length and carry current $I$. Take a rectangular loop $abcd$ with side $ab=\\ell$ inside along the axis and side $cd$ far outside.",
+              "Inside, $\\vec{B}$ is along the axis and uniform, so $\\int_a^b\\vec{B}\\cdot d\\vec{l}=B\\ell$. Along $bc$ and $da$, $\\vec{B}\\perp d\\vec{l}$, so the scalar product is zero. Outside, $B\\approx0$ for an ideal long solenoid, so $\\int_c^d=0$.",
+              "The current enclosed by the loop is the current in $n\\ell$ turns: $I_{\\text{enc}}=n\\ell I$.",
+              "Ampere’s law gives $B\\ell=\\mu_0 n\\ell I$, hence $B=\\mu_0 nI$ independent of position inside."
+            ],
+            "result": "$B=\\mu_0 nI=\\mu_0\\frac{N}{L}I$ (inside an ideal long solenoid)"
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "The formula uses turns per unit length $n=N/L$, not total turns $N$. If only $N$ and length $L$ are given, find $n$ first."
+          }
+        ]
       },
       {
-        "name": "Radius of Circular Motion",
-        "formula": "$r = \\frac{mv}{qB}$",
-        "variablesAndUnits": "r: Radius (m), m: Mass (kg), v: Speed (m/s), q: Charge (C), B: T",
-        "trapOrCondition": "This formula assumes $\\vec{v} \\perp \\vec{B}$. If $\\vec{v}$ is not perpendicular, use $v_{\\perp}$."
+        "kind": "Derivation",
+        "title": "Torque on a rectangular current loop in a uniform magnetic field",
+        "blocks": [
+          {
+            "type": "derivation",
+            "title": "Couple on opposite sides of a loop",
+            "steps": [
+              "Consider a loop of $N$ turns, sides $\\ell$ and $b$, carrying current $I$. Choose the orientation so the two sides of length $\\ell$ are perpendicular to uniform $\\vec{B}$; the normal $\\hat{n}$ makes angle $\\theta$ with $\\vec{B}$.",
+              "Each $\\ell$-side experiences a force of magnitude $F=NIB\\ell$. The two forces are equal, opposite and perpendicular to both the side and $\\vec{B}$; their lines of action are separated by perpendicular distance $b\\sin\\theta$, so they form a couple.",
+              "The other pair of sides (length $b$) makes an angle with $\\vec{B}$; their forces are equal and opposite and act along the same line (the coil axis), so they cancel and produce no torque. The net force on the whole loop is zero.",
+              "Torque $\\tau=F\\times(\\text{perpendicular separation})=NIB\\ell\\,b\\sin\\theta=NIAB\\sin\\theta$, where $A=\\ell b$. In vector form $\\vec{\\tau}=NIA(\\hat{n}\\times\\vec{B})$."
+            ],
+            "result": "$\\tau=NIAB\\sin\\theta,\\qquad \\vec{\\tau}=\\vec{M}\\times\\vec{B},\\qquad \\vec{M}=NIA\\hat{n}$"
+          }
+        ]
       },
       {
-        "name": "Cyclotron Frequency",
-        "formula": "$\\omega = \\frac{qB}{m}$",
-        "variablesAndUnits": "$\\omega$: Angular frequency (rad/s), q: C, B: T, m: kg",
-        "trapOrCondition": "Frequency is independent of the particle's speed, a key concept for accelerators."
+        "kind": "Labelled Diagram",
+        "title": "Circular and helical paths of a charged particle in a uniform field",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Circular and helical motion in a uniform magnetic field",
+            "caption": "Left: when $\\vec{v}\\perp\\vec{B}$, the magnetic force always points to the centre and provides centripetal force. Right: when $\\vec{v}$ has a component along $\\vec{B}$, the perpendicular component circles while the parallel component moves the particle along the field, giving a helix.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" role=\"img\" aria-label=\"Circular and helical motion of a charged particle in a magnetic field\">\n  <defs>\n    <marker id=\"ph1-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"currentColor\"/>\n    </marker>\n    <marker id=\"ph1-brand\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--brand)\"/>\n    </marker>\n    <marker id=\"ph1-amber\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--amber)\"/>\n    </marker>\n  </defs>\n  <rect x=\"16\" y=\"16\" width=\"292\" height=\"248\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n  <text x=\"162\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\">Circular path (v ⊥ B)</text>\n  <g fill=\"currentColor\" fill-opacity=\"0.45\">\n    <circle cx=\"62\" cy=\"86\" r=\"2.2\"/><circle cx=\"102\" cy=\"66\" r=\"2.2\"/><circle cx=\"150\" cy=\"56\" r=\"2.2\"/><circle cx=\"206\" cy=\"64\" r=\"2.2\"/><circle cx=\"256\" cy=\"84\" r=\"2.2\"/>\n    <circle cx=\"70\" cy=\"216\" r=\"2.2\"/><circle cx=\"122\" cy=\"240\" r=\"2.2\"/><circle cx=\"196\" cy=\"240\" r=\"2.2\"/><circle cx=\"252\" cy=\"214\" r=\"2.2\"/><circle cx=\"276\" cy=\"150\" r=\"2.2\"/>\n  </g>\n  <text x=\"272\" y=\"58\" text-anchor=\"end\" font-size=\"12\" fill=\"currentColor\" fill-opacity=\"0.75\">B out of page ⊙</text>\n  <circle cx=\"156\" cy=\"152\" r=\"68\" fill=\"none\" stroke=\"var(--brand)\" stroke-width=\"2.4\" stroke-dasharray=\"7 5\"/>\n  <circle cx=\"156\" cy=\"152\" r=\"3.5\" fill=\"var(--amber)\"/>\n  <text x=\"164\" y=\"148\" font-size=\"12\" fill=\"currentColor\" fill-opacity=\"0.8\">O</text>\n  <path d=\"M 156 152 L 214 110\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-dasharray=\"4 4\" marker-end=\"url(#ph1-arrow)\"/>\n  <text x=\"196\" y=\"128\" font-size=\"12\" font-style=\"italic\">r</text>\n  <circle cx=\"156\" cy=\"84\" r=\"7\" fill=\"var(--brand)\"/>\n  <text x=\"144\" y=\"76\" font-size=\"12\" font-weight=\"700\">q</text>\n  <path d=\"M 156 84 L 197 100\" stroke=\"currentColor\" stroke-width=\"2\" marker-end=\"url(#ph1-arrow)\"/>\n  <text x=\"200\" y=\"92\" font-size=\"12\" font-style=\"italic\">v</text>\n  <path d=\"M 156 84 L 156 130\" stroke=\"var(--amber)\" stroke-width=\"2.2\" marker-end=\"url(#ph1-amber)\"/>\n  <text x=\"166\" y=\"118\" font-size=\"12\" fill=\"var(--amber)\">F = qvB</text>\n  <text x=\"162\" y=\"252\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" fill-opacity=\"0.75\">force always points to centre</text>\n\n  <rect x=\"328\" y=\"16\" width=\"296\" height=\"248\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n  <text x=\"476\" y=\"42\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\">Helical path (v has v∥ and v⊥)</text>\n  <line x1=\"366\" y1=\"168\" x2=\"592\" y2=\"168\" stroke=\"currentColor\" stroke-opacity=\"0.4\" stroke-dasharray=\"3 5\"/>\n  <g stroke=\"var(--brand)\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ph1-brand)\">\n    <line x1=\"388\" y1=\"84\" x2=\"462\" y2=\"84\"/>\n    <line x1=\"430\" y1=\"116\" x2=\"506\" y2=\"116\"/>\n    <line x1=\"474\" y1=\"214\" x2=\"550\" y2=\"214\"/>\n  </g>\n  <text x=\"478\" y=\"76\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"var(--brand)\">B</text>\n  <path d=\"M 382 168 C 404 116, 428 116, 446 168 S 484 220, 502 168 S 536 116, 554 168 S 576 220, 588 168\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"2.6\"/>\n  <ellipse cx=\"446\" cy=\"168\" rx=\"18\" ry=\"52\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" opacity=\"0.55\"/>\n  <ellipse cx=\"554\" cy=\"168\" rx=\"18\" ry=\"52\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\" opacity=\"0.55\"/>\n  <circle cx=\"382\" cy=\"168\" r=\"5\" fill=\"var(--amber)\"/>\n  <path d=\"M 382 168 L 419 144\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ph1-arrow)\"/>\n  <text x=\"392\" y=\"139\" font-size=\"12\" font-style=\"italic\">v⊥</text>\n  <path d=\"M 382 168 L 426 168\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ph1-arrow)\"/>\n  <text x=\"408\" y=\"190\" font-size=\"12\" font-style=\"italic\">v∥</text>\n  <line x1=\"502\" y1=\"232\" x2=\"554\" y2=\"232\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#ph1-arrow)\" marker-end=\"url(#ph1-arrow)\"/>\n  <text x=\"528\" y=\"250\" text-anchor=\"middle\" font-size=\"12\">pitch = v∥T</text>\n</svg>"
+          }
+        ]
       },
       {
-        "name": "Straight Wire Magnetic Field",
-        "formula": "$B = \\frac{\\mu_0 I}{2\\pi a}$",
-        "variablesAndUnits": "$\\mu_0$: Permeability of free space ($4\\pi \\times 10^{-7} \\text{ T}\\cdot\\text{m/A}$), I: A, a: Distance (m)",
-        "trapOrCondition": "Field strength decreases as $1/a$ (inverse distance)."
+        "kind": "Labelled Diagram",
+        "title": "Ideal solenoid and the Amperian loop",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Side view of a long solenoid with a rectangular Amperian loop abcd",
+            "caption": "Inside the solenoid the field is uniform and directed from S to N along the axis. Only side $ab=\\ell$ inside contributes to $\\oint\\vec{B}\\cdot d\\vec{l}$; the enclosed current is $n\\ell I$, giving $B=\\mu_0 nI$.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" role=\"img\" aria-label=\"Ideal solenoid with rectangular Amperian loop\">\n  <defs>\n    <marker id=\"ph2-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"currentColor\"/>\n    </marker>\n    <marker id=\"ph2-brand\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--brand)\"/>\n    </marker>\n  </defs>\n  <text x=\"320\" y=\"28\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\">Ideal solenoid: uniform field inside</text>\n  <rect x=\"60\" y=\"84\" width=\"470\" height=\"112\" rx=\"56\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.25\" stroke-width=\"1.2\"/>\n  <g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <ellipse cx=\"92\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"130\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"168\" cy=\"140\" rx=\"13\" ry=\"58\"/>\n    <ellipse cx=\"206\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"244\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"282\" cy=\"140\" rx=\"13\" ry=\"58\"/>\n    <ellipse cx=\"320\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"358\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"396\" cy=\"140\" rx=\"13\" ry=\"58\"/>\n    <ellipse cx=\"434\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"472\" cy=\"140\" rx=\"13\" ry=\"58\"/><ellipse cx=\"510\" cy=\"140\" rx=\"13\" ry=\"58\"/>\n  </g>\n  <g fill=\"var(--brand)\">\n    <circle cx=\"92\" cy=\"82\" r=\"2.4\"/><circle cx=\"130\" cy=\"82\" r=\"2.4\"/><circle cx=\"168\" cy=\"82\" r=\"2.4\"/><circle cx=\"206\" cy=\"82\" r=\"2.4\"/><circle cx=\"244\" cy=\"82\" r=\"2.4\"/><circle cx=\"282\" cy=\"82\" r=\"2.4\"/><circle cx=\"320\" cy=\"82\" r=\"2.4\"/><circle cx=\"358\" cy=\"82\" r=\"2.4\"/><circle cx=\"396\" cy=\"82\" r=\"2.4\"/><circle cx=\"434\" cy=\"82\" r=\"2.4\"/><circle cx=\"472\" cy=\"82\" r=\"2.4\"/><circle cx=\"510\" cy=\"82\" r=\"2.4\"/>\n  </g>\n  <g stroke=\"var(--brand)\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#ph2-brand)\">\n    <line x1=\"245\" y1=\"124\" x2=\"335\" y2=\"124\"/>\n    <line x1=\"245\" y1=\"142\" x2=\"335\" y2=\"142\"/>\n    <line x1=\"245\" y1=\"160\" x2=\"335\" y2=\"160\"/>\n  </g>\n  <text x=\"290\" y=\"113\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--brand)\">B = μ₀ n I</text>\n  <rect x=\"230\" y=\"104\" width=\"160\" height=\"74\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n  <text x=\"220\" y=\"100\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">a</text>\n  <text x=\"392\" y=\"100\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">b</text>\n  <text x=\"392\" y=\"190\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">c</text>\n  <text x=\"220\" y=\"190\" font-size=\"12\" font-weight=\"700\" fill=\"var(--amber)\">d</text>\n  <text x=\"310\" y=\"198\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--amber)\">Amperian loop: side ab = ℓ</text>\n  <line x1=\"230\" y1=\"220\" x2=\"390\" y2=\"220\" stroke=\"currentColor\" stroke-width=\"1.2\" marker-start=\"url(#ph2-arrow)\" marker-end=\"url(#ph2-arrow)\"/>\n  <text x=\"310\" y=\"240\" text-anchor=\"middle\" font-size=\"12\">ℓ</text>\n  <text x=\"565\" y=\"112\" font-size=\"12\">N turns over</text>\n  <text x=\"565\" y=\"130\" font-size=\"12\">length L</text>\n  <text x=\"60\" y=\"176\" font-size=\"12\" fill=\"currentColor\" fill-opacity=\"0.75\">I</text>\n  <path d=\"M 72 184 L 72 160\" stroke=\"currentColor\" stroke-width=\"1.8\" marker-end=\"url(#ph2-arrow)\"/>\n</svg>"
+          }
+        ]
       },
       {
-        "name": "Solenoid Field (Ideal)",
-        "formula": "$B = \\mu_0 n I$",
-        "variablesAndUnits": "n: Turns per unit length ($N/L$, m$^{-1}$), I: A, $\\mu_0$: T$\\cdot$m/A",
-        "trapOrCondition": "This formula is valid only inside an infinitely long solenoid; fringing effects exist at ends."
+        "kind": "Labelled Diagram",
+        "title": "Moving-coil galvanometer (radial field)",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Essential parts of a moving-coil galvanometer",
+            "caption": "Curved pole pieces make the field radial, so the coil sides are always perpendicular to $\\vec{B}$ and the magnetic torque is $NIAB$ at every deflection. The spring balances it with torque $k\\phi$.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" role=\"img\" aria-label=\"Moving coil galvanometer schematic\">\n  <defs>\n    <marker id=\"ph3-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"currentColor\"/>\n    </marker>\n  </defs>\n  <text x=\"320\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\">Moving-coil galvanometer</text>\n  <path d=\"M 86 64 Q 168 64 168 140 Q 168 216 86 216 Q 126 140 86 64 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/>\n  <path d=\"M 554 64 Q 472 64 472 140 Q 472 216 554 216 Q 514 140 554 64 Z\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\"/>\n  <text x=\"90\" y=\"146\" font-size=\"18\" font-weight=\"700\" fill=\"var(--brand)\">N</text>\n  <text x=\"530\" y=\"146\" font-size=\"18\" font-weight=\"700\" fill=\"var(--brand)\">S</text>\n  <g stroke=\"var(--brand)\" stroke-width=\"1.8\" fill=\"none\" marker-end=\"url(#ph2-arrow)\">\n    <line x1=\"156\" y1=\"118\" x2=\"236\" y2=\"126\"/>\n    <line x1=\"166\" y1=\"140\" x2=\"232\" y2=\"140\"/>\n    <line x1=\"156\" y1=\"162\" x2=\"236\" y2=\"154\"/>\n    <line x1=\"404\" y1=\"126\" x2=\"484\" y2=\"118\"/>\n    <line x1=\"408\" y1=\"140\" x2=\"474\" y2=\"140\"/>\n    <line x1=\"404\" y1=\"154\" x2=\"484\" y2=\"162\"/>\n  </g>\n  <text x=\"320\" y=\"92\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--brand)\">radial magnetic field B</text>\n  <rect x=\"268\" y=\"116\" width=\"104\" height=\"58\" rx=\"5\" transform=\"rotate(-8 320 145)\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"2.6\"/>\n  <g stroke=\"var(--amber)\" stroke-width=\"1.2\">\n    <line x1=\"286\" y1=\"114\" x2=\"282\" y2=\"173\"/><line x1=\"302\" y1=\"113\" x2=\"298\" y2=\"172\"/><line x1=\"318\" y1=\"112\" x2=\"314\" y2=\"171\"/><line x1=\"334\" y1=\"111\" x2=\"330\" y2=\"170\"/><line x1=\"350\" y1=\"110\" x2=\"346\" y2=\"169\"/>\n  </g>\n  <text x=\"320\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" fill=\"var(--amber)\">coil: N turns, area A, current I</text>\n  <line x1=\"320\" y1=\"145\" x2=\"320\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"2.4\"/>\n  <polygon points=\"320,50 316,60 324,60\" fill=\"currentColor\"/>\n  <text x=\"336\" y=\"58\" font-size=\"12\">pointer</text>\n  <path d=\"M 320 145 Q 348 154 362 186\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-dasharray=\"4 3\"/>\n  <text x=\"370\" y=\"192\" font-size=\"12\">spring (torque kφ)</text>\n  <path d=\"M 236 236 Q 320 264 404 236\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.4\"/>\n  <text x=\"320\" y=\"270\" text-anchor=\"middle\" font-size=\"12\" fill=\"currentColor\" fill-opacity=\"0.8\">scale reading φ:  NIAB = kφ</text>\n</svg>"
+          }
+        ]
+      },
+      {
+        "kind": "Problem-Solving",
+        "title": "Direction and sign checklist for magnetic-force problems",
+        "blocks": [
+          {
+            "type": "steps",
+            "title": "Before substituting numbers",
+            "items": [
+              "Identify whether the moving object is a free charge ($\\vec{F}=q\\vec{v}\\times\\vec{B}$) or a current-carrying wire ($\\vec{F}=I\\vec{L}\\times\\vec{B}$).",
+              "Use the right-hand rule for a positive charge or conventional current; reverse the direction for an electron or negative ion.",
+              "For circular motion, use the speed and the component perpendicular to $\\vec{B}$. If $\\vec{v}\\parallel\\vec{B}$, the force is zero and motion is straight.",
+              "Check units: $r$ in metres, $B$ in tesla, $q$ in coulomb, $m$ in kilogram. Convert $\\mu_0$ factors carefully.",
+              "For a loop or galvanometer, decide whether the question asks for force (vector sum, often zero), torque (depends on orientation), or equilibrium deflection (magnetic torque = spring torque)."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "In $\\vec{F}=q\\vec{v}\\times\\vec{B}$, $\\theta$ is the angle between velocity and field, not the angle with the normal to the plane. In $\\tau=NIAB\\sin\\theta$, $\\theta$ is the angle between the area normal (magnetic moment) and the field."
+          }
+        ]
+      }
+    ],
+    "formulaSheet": [
+      {
+        "kind": "formula",
+        "name": "Magnetic Lorentz force on a charge",
+        "expression": "$\\vec{F}_m=q(\\vec{v}\\times\\vec{B}),\\qquad F=qvB\\sin\\theta$",
+        "variables": "$q$: charge (C); $v$: speed (m/s); $B$: magnetic field (T); $\\theta$: angle between $\\vec{v}$ and $\\vec{B}$.",
+        "conditions": "Force is zero when $\\vec{v}$ is parallel or antiparallel to $\\vec{B}$. Does no work.",
+        "examNote": "Direction: $\\vec{v}\\times\\vec{B}$ for positive charge; reverse for negative charge."
+      },
+      {
+        "kind": "formula",
+        "name": "Force on a current-carrying element",
+        "expression": "$d\\vec{F}=I(d\\vec{l}\\times\\vec{B}),\\qquad F=ILB\\sin\\theta$",
+        "variables": "$I$: current (A); $L$: length (m); $B$: field (T); $\\theta$: angle between $\\vec{L}$ and $\\vec{B}$.",
+        "conditions": "Uniform field; for a straight segment use its vector length $\\vec{L}$.",
+        "examNote": "Net force on a closed loop in a uniform field is zero, but torque may be non-zero."
+      },
+      {
+        "kind": "formula",
+        "name": "Radius of circular path and cyclotron frequency",
+        "expression": "$r=\\frac{mv}{qB},\\quad T=\\frac{2\\pi m}{qB},\\quad \\omega=\\frac{qB}{m}$",
+        "variables": "$m$: mass (kg); $v$: speed (m/s); $q$: charge magnitude (C); $B$: field (T).",
+        "conditions": "$\\vec{v}\\perp\\vec{B}$ and only magnetic force acts.",
+        "examNote": "$T$ and $\\omega$ are independent of speed; $r\\propto v$."
+      },
+      {
+        "kind": "formula",
+        "name": "Biot–Savart law",
+        "expression": "$d\\vec{B}=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$",
+        "variables": "$\\mu_0=4\\pi\\times10^{-7}\\ \\text{T}\\cdot\\text{m A}^{-1}$; $\\hat{r}$: unit vector from element to point.",
+        "conditions": "General current element in free space; integrate over the whole conductor.",
+        "examNote": "Direction of $d\\vec{B}$ is perpendicular to both $d\\vec{l}$ and $\\vec{r}$."
+      },
+      {
+        "kind": "formula",
+        "name": "Field of a circular loop",
+        "expression": "$B_{\\text{centre}}=\\frac{\\mu_0 I}{2R},\\qquad B_{\\text{axis}}=\\frac{\\mu_0 I R^2}{2(R^2+x^2)^{3/2}}$",
+        "variables": "$R$: loop radius (m); $x$: distance along axis from centre (m); $I$: current (A).",
+        "conditions": "Single turn; multiply by $N$ for $N$ turns.",
+        "examNote": "At large $x$, $B\\approx\\frac{\\mu_0}{4\\pi}\\frac{2m}{x^3}$ with $m=NIA$."
+      },
+      {
+        "kind": "formula",
+        "name": "Ampere’s circuital law",
+        "expression": "$\\oint\\vec{B}\\cdot d\\vec{l}=\\mu_0 I_{\\text{enc}}$",
+        "variables": "$I_{\\text{enc}}$: net current enclosed by the Amperian loop (A).",
+        "conditions": "Use only for highly symmetric current distributions or where the integral can be evaluated.",
+        "examNote": "Currents in opposite senses are counted with opposite signs."
+      },
+      {
+        "kind": "formula",
+        "name": "Standard fields: straight wire, solenoid, toroid",
+        "expression": "$B_{\\text{wire}}=\\frac{\\mu_0 I}{2\\pi a},\\quad B_{\\text{solenoid}}=\\mu_0 nI,\\quad B_{\\text{toroid}}=\\frac{\\mu_0 NI}{2\\pi r}$",
+        "variables": "$a$: perpendicular distance; $n=N/L$: turns per unit length; $r$: mean radius inside toroid.",
+        "conditions": "Long straight wire; ideal long solenoid away from ends; toroid loop inside the core.",
+        "examNote": "Solenoid uses $nI$; toroid uses $NI$ with $2\\pi r$. Do not interchange."
+      },
+      {
+        "kind": "formula",
+        "name": "Force between parallel currents",
+        "expression": "$\\frac{F}{L}=\\frac{\\mu_0 I_1 I_2}{2\\pi d}$",
+        "variables": "$d$: separation between wires (m); $I_1,I_2$: currents (A).",
+        "conditions": "Long parallel wires in free space.",
+        "examNote": "Same direction → attract; opposite directions → repel."
+      },
+      {
+        "kind": "formula",
+        "name": "Torque and potential energy of a magnetic dipole",
+        "expression": "$\\vec{\\tau}=\\vec{M}\\times\\vec{B},\\quad \\tau=NIAB\\sin\\theta,\\quad U=-\\vec{M}\\cdot\\vec{B}$",
+        "variables": "$N$: turns; $A$: area ($\\text{m}^2$); $\\vec{M}=NIA\\hat{n}$: magnetic moment ($\\text{A m}^2$).",
+        "conditions": "$\\theta$ is angle between $\\hat{n}$ and $\\vec{B}$; uniform field.",
+        "examNote": "Stable equilibrium at $\\theta=0$; unstable at $\\theta=180^\\circ$; maximum torque at $90^\\circ$."
+      },
+      {
+        "kind": "formula",
+        "name": "Galvanometer conversion to ammeter and voltmeter",
+        "expression": "$S=\\frac{I_gG}{I-I_g},\\qquad R_s=\\frac{V}{I_g}-G$",
+        "variables": "$I_g$: full-scale current; $G$: galvanometer resistance; $I$: ammeter range; $V$: voltmeter range.",
+        "conditions": "Ammeter: shunt $S$ in parallel. Voltmeter: multiplier $R_s$ in series.",
+        "examNote": "Ammeter resistance $\\frac{GS}{G+S}$ is small; voltmeter resistance $G+R_s$ is large."
       }
     ],
     "solvedExamples": [
       {
-        "title": "Example 1 — Particle in Perpendicular Field",
-        "problem": "An electron (mass $9.1 \\times 10^{-31}$ kg, charge $-1.6 \\times 10^{-19}$ C) enters a uniform magnetic field of $0.5$ T perpendicular to its velocity at $3.0 \\times 10^6$ m/s. Calculate the radius of its trajectory.",
+        "title": "Example 1 — Radius of an electron’s circular path",
+        "problem": "An electron (mass $9.1\\times10^{-31}\\ \\text{kg}$, charge magnitude $1.6\\times10^{-19}\\ \\text{C}$) enters a uniform magnetic field of $0.5\\ \\text{T}$ perpendicular to its velocity of $3.0\\times10^6\\ \\text{m s}^{-1}$. Calculate the radius of its circular trajectory.",
         "solutionSteps": [
-          "Step 1: Identify the force balance: $qvB = mv^2/r$.",
-          "Step 2: Rearrange for radius: $r = mv/|q|B$.",
-          "Step 3: Substitute values: $r = (9.1 \\times 10^{-31} \\text{ kg})(3.0 \\times 10^6 \\text{ m/s}) / (1.6 \\times 10^{-19} \\text{ C})(0.5 \\text{ T})$.",
-          "Step 4: Calculate the result."
+          "Perpendicular entry means the magnetic force supplies the centripetal force: $qvB=\\frac{mv^2}{r}$, so $r=\\frac{mv}{qB}$.",
+          "Substitute values: $r=\\frac{(9.1\\times10^{-31})(3.0\\times10^6)}{(1.6\\times10^{-19})(0.5)}$.",
+          "Numerator $=2.73\\times10^{-24}$; denominator $=8.0\\times10^{-20}$. Hence $r=3.41\\times10^{-5}\\ \\text{m}$.",
+          "Check: the radius is about $0.034\\ \\text{mm}$, a typical laboratory electron-beam scale; using $|q|$ avoids a sign error."
         ],
-        "finalAnswer": "Radius $r = 1.08 \\times 10^{-2} \\text{ m}$"
+        "finalAnswer": "Radius $r\\approx3.4\\times10^{-5}\\ \\text{m}$ (about $34\\ \\mu\\text{m}$)."
       },
       {
-        "title": "Example 2 — Force on a Current Loop",
-        "problem": "A square loop of side $L$ carries current $I$. If the loop is placed in a uniform magnetic field $\\vec{B}$ perpendicular to the plane of the loop, what is the net magnetic force on the loop?",
+        "title": "Example 2 — Net force on a closed square loop",
+        "problem": "A square loop of side $L$ carrying current $I$ is placed in a uniform magnetic field $\\vec{B}$ perpendicular to the plane of the loop. Find the net magnetic force on the loop.",
         "solutionSteps": [
-          "Step 1: Analyze the forces on adjacent sides. For sides parallel to $\\vec{B}$, the force is zero.",
-          "Step 2: For the two sides perpendicular to $\\vec{B}$, the forces are equal in magnitude: $F = ILB$.",
-          "Step 3: Determine the direction using the Right-Hand Rule. The forces on opposite sides are equal and opposite.",
-          "Step 4: Calculate the net force by vector addition."
+          "Label the four sides. For the two sides parallel to a chosen in-plane axis, the current is perpendicular to $\\vec{B}$, so each side feels a force of magnitude $ILB$ in the plane.",
+          "Opposite sides carry current in opposite directions, so the forces on them are equal in magnitude and opposite in direction.",
+          "The other two sides, viewed with the same geometry, also form an equal and opposite pair (each magnitude $ILB$).",
+          "Adding the four force vectors pairwise gives zero net force. The loop may still experience zero torque here because the area normal is parallel to $\\vec{B}$; if the loop were tilted, the net force would still be zero but the torque would not."
         ],
-        "finalAnswer": "Net magnetic force on the closed loop is zero ($\\vec{F}_{net} = 0$)."
+        "finalAnswer": "Net magnetic force $\\vec{F}_{\\text{net}}=\\vec{0}$. (The loop does not accelerate translationally, though it can rotate in a non-parallel orientation.)"
+      },
+      {
+        "title": "Example 3 — Converting a galvanometer into an ammeter",
+        "problem": "A galvanometer has resistance $G=50\\ \\Omega$ and gives full-scale deflection at $I_g=1.0\\ \\text{mA}$. What shunt resistance is needed to convert it into an ammeter reading up to $1.0\\ \\text{A}$? What is the effective ammeter resistance?",
+        "solutionSteps": [
+          "The shunt carries the excess current: $I_s=I-I_g=1.0-0.001=0.999\\ \\text{A}$.",
+          "Since shunt and galvanometer are in parallel, their p.d. values are equal: $I_gG=I_sS$.",
+          "So $S=\\frac{I_gG}{I-I_g}=\\frac{(1.0\\times10^{-3})(50)}{0.999}\\approx0.05005\\ \\Omega$.",
+          "Effective resistance $R_A=\\frac{GS}{G+S}\\approx\\frac{50\\times0.05005}{50.05005}\\approx0.050\\ \\Omega$, which is very small."
+        ],
+        "finalAnswer": "$S\\approx0.050\\ \\Omega$ in parallel; effective ammeter resistance $\\approx0.050\\ \\Omega$ (nearly an ideal ammeter)."
       }
     ],
     "rapidRevision": [
-      "Magnetic force is always perpendicular to velocity, hence no work is done.",
-      "Ampere's Law requires high symmetry; Biot-Savart is general.",
-      "Cyclotron frequency $\\omega = qB/m$ is independent of speed $v$.",
-      "For a straight wire, $B \\propto 1/a$.",
-      "In a solenoid, $B$ is uniform inside, $B = \\mu_0 n I$.",
-      "The direction of $\\vec{F}$ is given by $\\vec{v} \\times \\vec{B}$ (or $d\\vec{l} \\times \\vec{B}$)."
-    ],
-    "mnemonics": [
-      "RHR for $\\vec{F} = q(\\vec{v} \\times \\vec{B})$: Fingers point in $\\vec{v}$ direction, curl towards $\\vec{B}$, thumb points in $\\vec{F}$ direction.",
-      "Solenoid: $n$ (turns/length) is the key parameter, not just total turns $N$."
+      "Magnetic force $\\vec{F}=q(\\vec{v}\\times\\vec{B})$ is always perpendicular to velocity, so it does no work and speed stays constant.",
+      "For $\\vec{v}\\perp\\vec{B}$: $r=\\frac{mv}{qB}$, $T=\\frac{2\\pi m}{qB}$, $f=\\frac{qB}{2\\pi m}$ and $\\omega=\\frac{qB}{m}$; frequency is speed-independent.",
+      "Velocity with both parallel and perpendicular components gives a helix; pitch $=v_\\parallel T$.",
+      "Biot–Savart law: $d\\vec{B}=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$; Ampere’s law: $\\oint\\vec{B}\\cdot d\\vec{l}=\\mu_0 I_{\\text{enc}}$.",
+      "Fields to remember: wire $\\frac{\\mu_0 I}{2\\pi a}$; loop centre $\\frac{\\mu_0 I}{2R}$; solenoid $\\mu_0 nI$; toroid $\\frac{\\mu_0 NI}{2\\pi r}$.",
+      "Parallel currents in the same direction attract; opposite currents repel, with $\\frac{F}{L}=\\frac{\\mu_0 I_1I_2}{2\\pi d}$.",
+      "Torque on a coil: $\\tau=NIAB\\sin\\theta$; magnetic moment $M=NIA$; stable equilibrium at $\\theta=0$.",
+      "Galvanometer: $NIAB=k\\phi$; current sensitivity $\\frac{NAB}{k}$; voltage sensitivity $\\frac{NAB}{kR}$.",
+      "Ammeter: small shunt in parallel, $S=\\frac{I_gG}{I-I_g}$; voltmeter: large resistance in series, $R_s=\\frac{V}{I_g}-G$.",
+      "Use right-hand rule for positive charge or conventional current; reverse direction for electrons."
     ],
     "ncertHighlights": [
-      "The concept of magnetic force being perpendicular to velocity is crucial; it only changes direction, not speed.",
-      "The derivation of the magnetic field for a circular loop at its center using Biot-Savart is a standard NCERT exercise.",
-      "Ampere's Law is strictly an integral law, not a simple algebraic substitution for all cases.",
-      "The distinction between the force on a charge ($qvB$) and a current element ($ILB$) must be clear."
+      "The magnetic force does no work. NCERT repeatedly uses this to prove that a charged particle’s speed remains constant in a uniform magnetic field.",
+      "The derivation of the field on the axis of a circular current loop using Biot–Savart law is a standard board derivation; remember the factor $\\frac{\\mu_0 I R^2}{2(R^2+x^2)^{3/2}}$.",
+      "Ampere’s law is used only where symmetry makes the line integral easy; for an ideal solenoid, the enclosed current for a loop side $\\ell$ is $n\\ell I$, not $NI$.",
+      "The galvanometer’s radial field is essential: it keeps the plane of the coil parallel to $\\vec{B}$ so that $\\tau=NIAB$ is the same at every deflection."
+    ],
+    "mnemonics": [
+      "Right-hand rule for force: “Velocity fingers, field palm, force thumb” for a positive charge; flip for an electron.",
+      "Field formulas: “Wire has $2\\pi$, loop has $2$, solenoid has neither $\\pi$ nor $2$, toroid has $2\\pi r$.”",
+      "Ammeter = Parallel small shunt; Voltmeter = Series large multiplier (A–P, V–S)."
     ],
     "faqs": [
       {
         "question": "Does the magnetic force depend on the speed of the charge?",
-        "answer": "Yes, the magnitude of the magnetic force $F_m = qvB \\sin\\theta$ is directly proportional to the speed $v$. However, the frequency of circular motion ($\\omega = qB/m$) is independent of $v$."
+        "answer": "Yes, the magnitude $F=qvB\\sin\\theta$ is proportional to speed $v$. However, for circular motion in a fixed field, the time period $T=\\frac{2\\pi m}{qB}$ and cyclotron frequency $\\omega=\\frac{qB}{m}$ are independent of speed. Doubling speed doubles the radius but leaves the time for one circle unchanged."
       },
       {
-        "question": "When is Ampere's Law applicable?",
-        "answer": "Ampere's Law ($\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I_{enc}$) is only valid for systems possessing high geometric symmetry, such as infinite wires, solenoids, or toroids."
+        "question": "When can we use Ampere’s circuital law?",
+        "answer": "Ampere’s law $\\oint\\vec{B}\\cdot d\\vec{l}=\\mu_0 I_{\\text{enc}}$ is always valid in magnetostatics, but it is useful for calculating $\\vec{B}$ only when the current distribution has enough symmetry — for example, a long straight wire, an ideal long solenoid, or a toroid — so that $\\vec{B}$ is constant in magnitude and parallel to $d\\vec{l}$ on the chosen loop."
       },
       {
-        "question": "What is the direction of the magnetic force on a positive charge?",
-        "answer": "The direction is determined by the Right-Hand Rule applied to the cross product $\\vec{v} \\times \\vec{B}$. For a negative charge (like an electron), the force direction is opposite to that predicted by the RHR."
+        "question": "What is the direction of the magnetic force on a negative charge?",
+        "answer": "For a positive charge, $\\vec{F}=q(\\vec{v}\\times\\vec{B})$ points along $\\vec{v}\\times\\vec{B}$ by the right-hand rule. For an electron or any negative charge, reverse that direction. In circular motion, the force still points to the centre of the path; only the sense of revolution reverses."
       },
       {
-        "question": "How does the magnetic field inside a toroid differ from a solenoid?",
-        "answer": "A solenoid has a nearly uniform field inside, $B = \\mu_0 n I$. A toroid confines the magnetic field entirely within its core, and its field strength depends on the turns per unit radius, $B = \\frac{\\mu_0 N I}{2\\pi R}$."
+        "question": "How does the field inside a toroid differ from that of a solenoid?",
+        "answer": "An ideal long solenoid has a uniform field $B=\\mu_0 nI$ inside and nearly zero outside. A toroid confines the field to its core, with $B=\\frac{\\mu_0 NI}{2\\pi r}$ at distance $r$ from the centre. Because $r$ varies across the core, the toroid’s field is not perfectly uniform."
+      },
+      {
+        "question": "Why is a shunt used in an ammeter and a series resistance in a voltmeter?",
+        "answer": "An ammeter is inserted in series in a circuit and should have very low resistance so it does not reduce the current. A small shunt in parallel bypasses most of the current around the galvanometer. A voltmeter is connected in parallel and should draw negligible current, so a large series resistance makes its total resistance very high."
+      },
+      {
+        "question": "A closed loop in a uniform magnetic field has zero net force. Why can it still rotate?",
+        "answer": "The forces on opposite sides cancel as vectors, so the net force is zero. But if the loop’s area normal is not parallel to the field, the equal and opposite forces act along different lines, forming a couple. This couple produces torque $\\vec{\\tau}=\\vec{M}\\times\\vec{B}$ and can rotate the loop."
       }
     ],
-    "updatedAt": "2026-12-06"
+    "flashcards": [
+      {
+        "front": "Magnetic force on a moving charge",
+        "back": "$\\vec{F}_m=q(\\vec{v}\\times\\vec{B})$, magnitude $qvB\\sin\\theta$. Perpendicular to velocity; does zero work.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Radius of circular motion in a magnetic field",
+        "back": "$r=\\frac{mv}{qB}=\\frac{\\sqrt{2mK}}{qB}$ for perpendicular entry.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Time period and cyclotron frequency",
+        "back": "$T=\\frac{2\\pi m}{qB}$, $f=\\frac{qB}{2\\pi m}$, $\\omega=\\frac{qB}{m}$. Independent of speed.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Pitch of a helical path",
+        "back": "Distance advanced along $\\vec{B}$ in one revolution: pitch $=v_\\parallel T=\\frac{2\\pi m v_\\parallel}{qB}$.",
+        "tag": "Concept"
+      },
+      {
+        "front": "Biot–Savart law",
+        "back": "$d\\vec{B}=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\hat{r}}{r^2}$; direction perpendicular to both $d\\vec{l}$ and $\\vec{r}$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Ampere’s circuital law",
+        "back": "$\\oint\\vec{B}\\cdot d\\vec{l}=\\mu_0 I_{\\text{enc}}$; useful for symmetric distributions.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Magnetic field of a long straight wire",
+        "back": "$B=\\frac{\\mu_0 I}{2\\pi a}$ at perpendicular distance $a$, circulating around the wire.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Field inside an ideal solenoid",
+        "back": "$B=\\mu_0 nI$, where $n=N/L$ is turns per unit length.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Field inside a toroid",
+        "back": "$B=\\frac{\\mu_0 NI}{2\\pi r}$ at radius $r$ inside the core; tangential and confined.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Force between parallel currents",
+        "back": "$\\frac{F}{L}=\\frac{\\mu_0 I_1I_2}{2\\pi d}$; same direction attracts, opposite repels.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Torque on a current loop",
+        "back": "$\\vec{\\tau}=NIA(\\hat{n}\\times\\vec{B})$, magnitude $NIAB\\sin\\theta$; stable when $\\hat{n}\\parallel\\vec{B}$.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Galvanometer conversion formulas",
+        "back": "Ammeter shunt $S=\\frac{I_gG}{I-I_g}$ (parallel); voltmeter multiplier $R_s=\\frac{V}{I_g}-G$ (series).",
+        "tag": "Formula"
+      }
+    ],
+    "checklist": [
+      "I can state the magnetic Lorentz force, find its direction with the right-hand rule, and explain why it does no work.",
+      "I can derive $r=\\frac{mv}{qB}$, $T=\\frac{2\\pi m}{qB}$ and $\\omega=\\frac{qB}{m}$, and explain circular vs helical motion.",
+      "I can write and apply the Biot–Savart law for a current element and a circular loop on its axis.",
+      "I can derive the field of a long straight wire and an ideal solenoid using Ampere’s law, and recall the toroid result.",
+      "I can calculate the force per unit length between parallel currents and state the attraction/repulsion rule.",
+      "I can derive and apply the torque $\\tau=NIAB\\sin\\theta$ on a current loop and identify stable/unstable equilibrium.",
+      "I can explain the moving-coil galvanometer, define current and voltage sensitivity, and convert it into an ammeter or voltmeter.",
+      "I have solved the worked examples and attempted the MCQ and important-question sets without looking at the answers."
+    ],
+    "updatedAt": "2026-12-23"
   },
   {
     "bundleKey": "class-12-physics",

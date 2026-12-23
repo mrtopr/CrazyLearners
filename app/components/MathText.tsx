@@ -18,15 +18,17 @@ export function MathText({ text, className = '' }: { text: string; className?: s
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;');
 
-    // Match $$...$$, \[...\], \(...\), or $...$
-    const pattern = /(\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$[^$\n]+?\$)/g;
+    // Match $$...$$, \[...\], \(...\), or $...$. A backslash-escaped \$ is
+    // literal currency, never a math delimiter.
+    const pattern =
+      /(\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|(?<!\\)\$[^$\n]+?(?<!\\)\$)/g;
     let out = '';
     let lastIdx = 0;
 
     for (const match of text.matchAll(pattern)) {
       const idx = match.index ?? 0;
       if (idx > lastIdx) {
-        out += escapeHtml(text.slice(lastIdx, idx));
+        out += escapeHtml(text.slice(lastIdx, idx).replace(/\\\$/g, '$'));
       }
 
       const rawToken = match[0];
@@ -59,7 +61,7 @@ export function MathText({ text, className = '' }: { text: string; className?: s
     }
 
     if (lastIdx < text.length) {
-      out += escapeHtml(text.slice(lastIdx));
+      out += escapeHtml(text.slice(lastIdx).replace(/\\\$/g, '$'));
     }
 
     return out;

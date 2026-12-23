@@ -757,234 +757,1157 @@
         "externalUrl": "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
       }
     ],
-    "excerpt": "Master Class 12 Biology Principles of Inheritance and Variation notes for CBSE & NEET. Comprehensive laws, Mendelian genetics, linkage, and molecular basis.",
-    "readTime": "12 min",
-    "keyTakeaway": "Mendel's laws (Segregation and Independent Assortment) form the foundation of classical genetics, explaining how traits are inherited predictably. Deviations like linkage and non-Mendelian inheritance (e.g., co-dominance) expand this understanding.",
-    "sections": [
+    "schemaVersion": 2,
+    "excerpt": "Mendel’s laws, monohybrid and dihybrid crosses, incomplete dominance, co-dominance, multiple alleles, linkage and recombination, sex determination, mutation, genetic disorders, pedigree analysis and the Hardy–Weinberg extension — with Punnett squares, pedigrees, tables and NEET-style examples.",
+    "readTime": "50 min",
+    "keyTakeaway": "Genes are particulate factors that pass from parents to offspring through gametes. Mendel’s laws explain why monohybrid crosses give a $3:1$ phenotype ratio and dihybrid crosses give $9:3:3:1$ when genes assort independently. Incomplete dominance and co-dominance modify the phenotype without blending alleles; linkage keeps genes on the same chromosome together unless crossing over separates them. Sex-linked traits, chromosomal non-disjunction and mutations explain many human disorders. Always identify the gene, the alleles, the cross and the expected ratio before calculating.",
+    "overview": {
+      "introduction": "Why do children resemble their parents, yet never become exact copies? The answer lies in inheritance: genes carry information in discrete units, and meiosis shuffles those units into gametes. Gregor Mendel was the first to work out the quantitative rules of this process using garden peas. In this chapter you will follow Mendel’s reasoning, learn how to predict offspring ratios from crosses, and then see how later work extended his laws. You will meet incomplete dominance, co-dominance and multiple alleles, discover how genes on the same chromosome are linked, study how sex is determined in different organisms, and examine mutations and genetic disorders in humans. Pedigree analysis brings these ideas together as a practical tool for tracing traits in families.",
+      "learningObjectives": [
+        "Describe Mendel’s experiments with garden peas and state the Law of Dominance, Law of Segregation and Law of Independent Assortment.",
+        "Set up and solve monohybrid and dihybrid crosses using Punnett squares, test crosses and probability.",
+        "Distinguish incomplete dominance, co-dominance, multiple alleles, pleiotropy and polygenic inheritance with examples.",
+        "Explain linkage and recombination, and calculate recombination frequency and map distance.",
+        "Compare sex-determination systems: XX–XY, XX–XO, ZZ–ZW and haplodiploidy in honeybees.",
+        "Classify mutations and describe the genetic basis of sickle-cell anaemia, thalassaemia, phenylketonuria, haemophilia and colour blindness.",
+        "Explain Down’s syndrome, Klinefelter’s syndrome and Turner’s syndrome as chromosomal disorders.",
+        "Analyse simple pedigrees to decide whether a trait is dominant or recessive and autosomal or sex-linked.",
+        "Apply the Hardy–Weinberg equation as a population-genetics extension and explain its assumptions."
+      ],
+      "prerequisites": [
+        "Structure of chromosomes, DNA and genes",
+        "Meiosis, homologous chromosomes, gamete formation and fertilisation",
+        "Basic Mendelian terms: allele, dominant, recessive, homozygous and heterozygous",
+        "Simple probability: ratio, fraction and the product rule for independent events"
+      ],
+      "examRelevance": [
+        "CBSE board: definitions of Mendel’s laws, monohybrid and dihybrid crosses, incomplete dominance and co-dominance, sex determination, genetic disorders and pedigree-based reasoning.",
+        "NEET UG: numerical problems on blood groups, test crosses, linkage and recombination frequency, Hardy–Weinberg calculations, and identifying inheritance patterns from pedigrees.",
+        "Common reasoning traps: confusing co-dominance with incomplete dominance, forgetting that fathers pass only their X chromosome to daughters, and treating recombination frequency as directly proportional to distance for very large distances."
+      ]
+    },
+    "quickSummary": [
+      "Mendel worked with 7 pairs of contrasting traits in garden peas and used large samples of true-breeding lines.",
+      "Law of Dominance: in a heterozygote, the dominant allele is expressed in the phenotype. Law of Segregation: the two alleles of a gene separate during gamete formation, so each gamete carries only one allele.",
+      "Monohybrid F1 cross between true-breeding tall and dwarf plants gives all tall plants; selfing F1 gives $3:1$ tall:dwarf phenotypically and $1:2:1$ genotypically (homozygous dominant : heterozygous : homozygous recessive).",
+      "Law of Independent Assortment: alleles of two different genes assort independently if the genes are on different chromosomes (or far apart on the same chromosome). A dihybrid cross gives $9:3:3:1$ in F2 and a dihybrid test cross gives $1:1:1:1$.",
+      "Test cross: cross an individual showing the dominant phenotype with a homozygous recessive individual. A $1:1$ ratio in the offspring shows that the dominant parent was heterozygous.",
+      "Incomplete dominance gives an intermediate F1 phenotype (e.g., pink flowers in snapdragon); F2 phenotypic and genotypic ratio is $1:2:1$. Co-dominance expresses both alleles fully (blood group AB, genotype $I^AI^B$).",
+      "ABO blood group has three alleles ($I^A$, $I^B$, $i$): $I^A$ and $I^B$ are co-dominant, and both are dominant over $i$. There are 4 phenotypes and 6 genotypes.",
+      "Linkage: genes on the same chromosome tend to be inherited together; crossing over during prophase I produces recombinants. Recombination frequency (%) is roughly the map distance in centimorgans (cM) for small distances only, and never exceeds 50%.",
+      "Sex determination: humans and Drosophila are XX–XY (male heterogametic); grasshoppers are XX–XO; birds are ZZ–ZW (female heterogametic); honeybee males are haploid and develop from unfertilised eggs.",
+      "Mendelian disorders include haemophilia and colour blindness (X-linked recessive), sickle-cell anaemia, thalassaemia and phenylketonuria (autosomal recessive). Chromosomal disorders include Down’s syndrome (trisomy 21), Klinefelter’s syndrome ($47,XXY$) and Turner’s syndrome ($45,X0$).",
+      "Pedigree analysis: an affected child from unaffected parents suggests recessive inheritance; for X-linked recessive traits an affected female must have an affected father.",
+      "Hardy–Weinberg extension: in a large, randomly mating population with no mutation, migration or selection, allele frequencies stay constant; $p+q=1$ and $p^2+2pq+q^2=1$ after random mating."
+    ],
+    "conceptNotes": [
       {
-        "heading": "1. What are the Fundamental Principles of Inheritance established by Mendel?",
-        "paragraphs": [
-          "Gregor Mendel, through his meticulous experiments on garden peas, established the basic laws of inheritance, which form the bedrock of modern genetics. His work demonstrated that traits are governed by discrete hereditary units, which we now call genes, rather than by the blending of parental characteristics. The Law of Segregation dictates that during gamete formation, the two alleles for a heritable character separate from each other, so that each gamete receives only one allele.",
-          "The Law of Independent Assortment extends this concept to multiple traits, stating that the alleles of two (or more) different genes get sorted into gametes independently of one another, provided the genes are located on different chromosomes or are far apart on the same chromosome. These principles allow for the quantitative prediction of phenotypic ratios in crosses, such as the classic $3:1$ or $9:3:3:1$ ratios."
-        ],
-        "bullets": [
-          "Genes are particulate factors, not blending fluids.",
-          "Segregation occurs during meiosis (gamete formation).",
-          "Independent assortment requires genes on different homologous pairs."
-        ],
-        "table": {
-          "caption": "Comparison of Mendelian Laws",
-          "headers": [
-            "Law",
-            "Core Concept",
-            "Example Ratio"
-          ],
-          "rows": [
-            [
-              "Law of Segregation",
-              "Alleles separate during gamete formation.",
-              "1:2:1 (Homozygous to Heterozygous)"
+        "heading": "Mendel’s Experiments and the Law of Dominance",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Gregor Johann Mendel (1822–1884), an Austrian monk, carried out breeding experiments on garden pea (Pisum sativum). He chose pea plants because they are easy to grow, have a short life cycle, produce many seeds and possess clear contrasting traits. Pea flowers are bisexual and normally self-pollinate, which allowed Mendel to maintain pure-breeding (true-breeding) lines. To make a controlled cross, he removed the stamens of one flower (emasculation) before they matured, transferred pollen from another plant onto its stigma, and covered the flower to prevent unwanted pollination."
+          },
+          {
+            "type": "table",
+            "caption": "Seven pairs of contrasting characters studied by Mendel in garden pea",
+            "headers": [
+              "Character",
+              "Dominant trait",
+              "Recessive trait"
             ],
-            [
-              "Law of Independent Assortment",
-              "Alleles of different genes assort independently.",
-              "9:3:3:1 (Dihybrid Cross)"
+            "rows": [
+              [
+                "Seed shape",
+                "Round",
+                "Wrinkled"
+              ],
+              [
+                "Seed colour",
+                "Yellow",
+                "Green"
+              ],
+              [
+                "Flower colour",
+                "Violet",
+                "White"
+              ],
+              [
+                "Pod shape",
+                "Inflated (full)",
+                "Constricted"
+              ],
+              [
+                "Pod colour",
+                "Green",
+                "Yellow"
+              ],
+              [
+                "Flower position",
+                "Axial (on the stem)",
+                "Terminal (at the tip)"
+              ],
+              [
+                "Stem height",
+                "Tall",
+                "Dwarf"
+              ]
             ]
-          ]
-        }
+          },
+          {
+            "type": "text",
+            "text": "Mendel first crossed true-breeding tall plants with true-breeding dwarf plants. The first filial generation (F1) contained only tall plants, showing that the tall trait was dominant. When F1 plants were self-pollinated, the second generation (F2) showed both tall and dwarf plants in a ratio of roughly 3:1. The dwarf trait had disappeared in F1 but reappeared unchanged in F2, proving that hereditary factors behave as discrete particles rather than mixing like fluids."
+          },
+          {
+            "type": "definition",
+            "term": "Gene, allele and phenotype",
+            "text": "A gene is a unit of inheritance carrying information for a particular character; its alternative forms are alleles. In Mendel’s tall/dwarf peas, the gene is represented by the letter T, with allele T for tall and t for dwarf. Genotype is the allele combination (TT, Tt or tt); phenotype is the observable trait (tall or dwarf)."
+          },
+          {
+            "type": "formula",
+            "name": "Law of Dominance",
+            "expression": "$\\text{Heterozygous pair } Tt \\;\\Rightarrow\\; \\text{tall phenotype in } F_1$",
+            "note": "In a pair of dissimilar alleles, the dominant allele is expressed in the heterozygote; the recessive allele remains hidden. This rule applies to the characters Mendel studied, but it is not a universal law — incomplete dominance and co-dominance are exceptions."
+          },
+          {
+            "type": "table",
+            "caption": "Monohybrid cross: tall (TT) × dwarf (tt)",
+            "headers": [
+              "Generation",
+              "Genotypes",
+              "Phenotypes",
+              "Ratio"
+            ],
+            "rows": [
+              [
+                "P (parents)",
+                "$TT \\times tt$",
+                "Tall × dwarf",
+                "—"
+              ],
+              [
+                "F1",
+                "$Tt$",
+                "All tall",
+                "100% tall"
+              ],
+              [
+                "F2 (selfing F1)",
+                "$TT : Tt : tt$",
+                "Tall : Dwarf",
+                "$3:1$ (phenotype), $1:2:1$ (genotype)"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Dominant does not mean “stronger”, “better” or “more common”. It only means that the dominant allele determines the phenotype in a heterozygote. In many human populations a recessive allele can be common, and a dominant allele can be harmful (for example, some dominant genetic disorders)."
+          }
+        ]
       },
       {
-        "heading": "2. How do Genes on the Same Chromosome Affect Inheritance (Linkage)?",
-        "paragraphs": [
-          "When genes are located close together on the same chromosome, they tend to be inherited together, a phenomenon known as genetic linkage. This violates the Law of Independent Assortment. The frequency of recombination between linked genes is directly proportional to the physical distance separating them on the chromosome, measured in map units or centimorgans (cM).",
-          "Crossing over during Prophase I of meiosis allows for the exchange of genetic material, breaking the linkage and producing recombinant gametes. The map distance is calculated based on the percentage of recombinant offspring observed in a test cross. For example, if 10% of offspring are recombinant, the genes are 10 cM apart."
-        ],
-        "bullets": [
-          "Linkage occurs when genes are on the same chromosome.",
-          "Recombination frequency $\\propto$ Map Distance (cM).",
-          "Crossing over is the mechanism that breaks linkage."
-        ],
-        "table": {
-          "caption": "Linkage vs. Independent Assortment",
-          "headers": [
-            "Feature",
-            "Independent Assortment",
-            "Linkage"
-          ],
-          "rows": [
-            [
-              "Gene Location",
-              "Different Chromosomes",
-              "Same Chromosome"
+        "heading": "Law of Segregation, Test Cross and Probability",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "During gamete formation, the two alleles of a gene separate so that each gamete receives only one of them. This is Mendel’s Law of Segregation (also called the law of purity of gametes). It is explained physically by the separation of homologous chromosomes during meiosis I. When a heterozygote Tt forms gametes, half carry T and half carry t, and random fertilisation gives the F2 ratios."
+          },
+          {
+            "type": "formula",
+            "name": "Law of Segregation",
+            "expression": "$\\text{Gametes from } Tt:\\; T \\text{ or } t \\text{ in equal numbers}$",
+            "note": "A gamete carries only one allele of each gene, never both. Random union of male and female gametes restores the diploid pair in the zygote."
+          },
+          {
+            "type": "definition",
+            "term": "Test cross and back cross",
+            "text": "A test cross crosses an individual showing the dominant phenotype with a homozygous recessive individual. If the dominant-looking parent is homozygous (TT), all offspring are tall; if it is heterozygous (Tt), the offspring are tall and dwarf in roughly equal numbers. A back cross is a cross of an F1 individual with either parent; a test cross is a special back cross with the homozygous recessive parent."
+          },
+          {
+            "type": "table",
+            "caption": "Test cross of a tall plant: predicting the unknown genotype",
+            "headers": [
+              "Unknown tall plant",
+              "Crossed with dwarf tt",
+              "Offspring",
+              "Conclusion"
             ],
-            [
-              "Assortment",
-              "Independent",
-              "Linked (Non-independent)"
-            ],
-            [
-              "Recombination",
-              "Expected 50%",
-              "Less than 50%"
+            "rows": [
+              [
+                "$TT$",
+                "$TT \\times tt$",
+                "All Tt (tall)",
+                "Homozygous tall"
+              ],
+              [
+                "$Tt$",
+                "$Tt \\times tt$",
+                "Tt tall : tt dwarf",
+                "Heterozygous tall (about 1:1)"
+              ]
             ]
-          ]
-        }
+          },
+          {
+            "type": "formula",
+            "name": "Probability product rule for independent events",
+            "expression": "$P(\\text{genotype } AaBb) = P(Aa)\\times P(Bb)$",
+            "note": "For unlinked genes, find the probability of each single-gene outcome and multiply. For example, in $Tt \\times Tt$, $P(\\text{tall})=\\frac{3}{4}$ and $P(\\text{dwarf})=\\frac{1}{4}$."
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "In ratio questions, always check the sample size. A true F2 family need not be exactly 3:1 for a small number of offspring; 3:1 is the expected ratio for large populations. Conversely, if a question asks for “probability”, give the expected fraction (such as 1/4 or 25%) rather than an exact count."
+          }
+        ]
       },
       {
-        "heading": "3. What are Non-Mendelian Inheritance Patterns?",
-        "paragraphs": [
-          "Not all inheritance follows simple Mendelian ratios. Co-dominance, where both alleles are fully and simultaneously expressed in the phenotype (e.g., human ABO blood group $I^A I^B$), and incomplete dominance, where the heterozygous phenotype is an intermediate blend of the two homozygous phenotypes (e.g., red and white flowers yielding pink), are key deviations. These patterns require analyzing phenotypic ratios rather than just genotypic ratios.",
-          "Multiple alleles, such as the $I^A, I^B, i$ alleles for blood group, illustrate that more than two alleles can exist for a single gene within a population. Pleiotropy, where one gene influences two or more seemingly unrelated phenotypic traits, and polygenic inheritance, where multiple genes contribute to a single quantitative trait (like height), further diversify inheritance patterns beyond simple dihybrid crosses."
-        ],
-        "bullets": [
-          "Co-dominance: Both traits visible (e.g., AB blood).",
-          "Incomplete Dominance: Blended intermediate phenotype.",
-          "Polygenic traits show continuous variation, not discrete classes."
-        ],
-        "table": {
-          "caption": "Non-Mendelian Inheritance Summary",
-          "headers": [
-            "Pattern",
-            "Expression",
-            "Example"
-          ],
-          "rows": [
-            [
-              "Co-dominance",
-              "Both alleles expressed fully",
-              "Blood Group AB"
+        "heading": "Dihybrid Cross and Law of Independent Assortment",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Mendel also followed two character pairs together: seed shape (round R, wrinkled r) and seed colour (yellow Y, green y). A dihybrid cross starts with true-breeding round-yellow (RRYY) and wrinkled-green (rryy) plants. F1 plants are all round-yellow (RrYy), showing dominance for both characters. Selfing F1 gives F2 plants in the ratio 9 round-yellow : 3 round-green : 3 wrinkled-yellow : 1 wrinkled-green."
+          },
+          {
+            "type": "table",
+            "caption": "Dihybrid F2 phenotypes (round R dominant over wrinkled r; yellow Y dominant over green y)",
+            "headers": [
+              "F2 phenotype",
+              "Common genotypes",
+              "Out of 16"
             ],
-            [
-              "Incomplete Dominance",
-              "Intermediate phenotype",
-              "Pink flowers from Red x White"
+            "rows": [
+              [
+                "Round, yellow",
+                "$RRYY,\\ RRYy,\\ RrYY,\\ RrYy$",
+                "$9$"
+              ],
+              [
+                "Round, green",
+                "$RRyy,\\ Rryy$",
+                "$3$"
+              ],
+              [
+                "Wrinkled, yellow",
+                "$rrYY,\\ rrYy$",
+                "$3$"
+              ],
+              [
+                "Wrinkled, green",
+                "$rryy$",
+                "$1$"
+              ]
             ]
-          ]
-        }
+          },
+          {
+            "type": "formula",
+            "name": "Law of Independent Assortment",
+            "expression": "$RrYy \\;\\rightarrow\\; \\text{gametes } RY,\\ Ry,\\ rY,\\ ry \\;\\text{in }1:1:1:1$",
+            "note": "Alleles of two different genes assort independently during gamete formation. This holds when the genes are located on different homologous chromosomes; genes far apart on the same chromosome also behave nearly independently because crossing over is frequent."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "The 4 types of gametes from RrYy arise because each gamete receives one allele of R/r and one of Y/y, and the choices are independent.",
+              "The expected F2 phenotypic ratio is $9:3:3:1$. The expected dihybrid test-cross ratio (RrYy × rryy) is $1:1:1:1$.",
+              "Using the product rule: $P(\\text{round,yellow})=\\frac{3}{4}\\times\\frac{3}{4}=\\frac{9}{16}$; $P(\\text{wrinkled,green})=\\frac{1}{4}\\times\\frac{1}{4}=\\frac{1}{16}$.",
+              "Independent assortment is violated when two genes are linked on the same chromosome and crossing over is infrequent."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "The ratio 9:3:3:1 does not prove that genes are unlinked in every population; it is the expectation when the genes assort independently. If two genes are linked, the F2 ratio deviates and recombinant types are fewer than expected. Also remember that the 16 combinations come from random fertilisation of 4 male gametes with 4 female gametes."
+          }
+        ]
       },
       {
-        "heading": "4. How is Genetic Variation Generated and Studied?",
-        "paragraphs": [
-          "Genetic variation, the raw material for evolution, arises primarily through random mutation (changes in DNA sequence) and genetic recombination (crossing over and independent assortment). Mutation can be point mutations or chromosomal aberrations. Variation is studied by analyzing phenotypic diversity within a population and tracking how allele frequencies change over generations under different selective pressures, as described by population genetics principles.",
-          "The Hardy-Weinberg Principle provides a null hypothesis for a non-evolving population, stating that allele and genotype frequencies remain constant across generations in the absence of evolutionary forces (selection, drift, migration, mutation). The relationship is defined as $p^2 + 2pq + q^2 = 1$, where $p$ and $q$ are the frequencies of dominant and recessive alleles, respectively."
-        ],
-        "bullets": [
-          "Mutation is the ultimate source of new alleles.",
-          "Hardy-Weinberg equilibrium requires no evolutionary forces.",
-          "Evolutionary forces change allele frequencies over time."
-        ],
-        "table": {
-          "caption": "Hardy-Weinberg Conditions",
-          "headers": [
-            "Condition",
-            "Implication",
-            "Violation leads to"
-          ],
-          "rows": [
-            [
-              "No Selection",
-              "Equal survival rates",
-              "Evolution"
+        "heading": "Non-Mendelian Inheritance: Incomplete Dominance, Co-dominance, Multiple Alleles and Polygenic Traits",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Mendel’s seven characters happened to show complete dominance, but dominance is not always complete. In incomplete dominance, the heterozygote has a phenotype intermediate between the two homozygotes. In snapdragon (Antirrhinum sp.), a cross between true-breeding red-flowered (RR) and white-flowered (rr) plants gives pink F1 plants (Rr). Selfing the F1 plants gives red : pink : white in a 1:2:1 ratio — both the phenotypic and genotypic ratios are 1:2:1. This is not blending inheritance, because the red and white alleles remain intact and reappear in later generations."
+          },
+          {
+            "type": "text",
+            "text": "In co-dominance, both alleles are expressed fully and simultaneously in the heterozygote. The classic human example is the ABO blood group: allele $I^A$ produces antigen A, allele $I^B$ produces antigen B, and allele $i$ produces neither. $I^A$ and $I^B$ are co-dominant, while $i$ is recessive to both. Thus an $I^AI^B$ individual has blood group AB, with both antigens present."
+          },
+          {
+            "type": "table",
+            "caption": "ABO blood group: genotypes and phenotypes",
+            "headers": [
+              "Blood group (phenotype)",
+              "Possible genotype(s)",
+              "Antigen present"
             ],
-            [
-              "Random Mating",
-              "No mating bias",
-              "Evolution"
-            ],
-            [
-              "No Gene Flow",
-              "Closed population",
-              "Evolution"
+            "rows": [
+              [
+                "A",
+                "$I^AI^A$ or $I^Ai$",
+                "A"
+              ],
+              [
+                "B",
+                "$I^BI^B$ or $I^Bi$",
+                "B"
+              ],
+              [
+                "AB",
+                "$I^AI^B$",
+                "A and B (co-dominant)"
+              ],
+              [
+                "O",
+                "$ii$",
+                "Neither A nor B"
+              ]
             ]
-          ]
-        }
+          },
+          {
+            "type": "text",
+            "text": "Multiple alleles means that a gene has more than two alleles in a population, although any one individual still has only two alleles. The ABO gene has three alleles ($I^A$, $I^B$, $i$) in the human population. Other extensions of Mendelian inheritance include pleiotropy — one gene influences several seemingly unrelated phenotypic traits (for example, phenylketonuria affects phenylalanine metabolism and also causes mental retardation and reduced pigmentation) — and polygenic inheritance, in which a trait is controlled by several genes with additive effects, giving continuous variation such as height and skin colour in humans."
+          },
+          {
+            "type": "table",
+            "caption": "Comparing non-Mendelian patterns",
+            "headers": [
+              "Pattern",
+              "Key feature",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Incomplete dominance",
+                "Heterozygote has an intermediate phenotype; F2 $1:2:1$",
+                "Pink snapdragon flowers (RR red, Rr pink, rr white)"
+              ],
+              [
+                "Co-dominance",
+                "Both alleles expressed fully in the heterozygote",
+                "AB blood group ($I^AI^B$)"
+              ],
+              [
+                "Multiple alleles",
+                "More than two alleles of a gene exist in a population",
+                "ABO blood group alleles IA, IB, i"
+              ],
+              [
+                "Pleiotropy",
+                "One gene affects multiple traits",
+                "Phenylketonuria (PKU)"
+              ],
+              [
+                "Polygenic inheritance",
+                "Many genes contribute additively; continuous variation",
+                "Human height and skin colour"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Incomplete dominance and co-dominance are not the same. In incomplete dominance the heterozygote shows a new intermediate phenotype (pink), whereas in co-dominance both parental phenotypes appear at once (AB blood group has both A and B antigens). Also, the ABO system is an example of multiple alleles in the population plus co-dominance in the AB heterozygote; it is not an example of incomplete dominance."
+          }
+        ]
+      },
+      {
+        "heading": "Chromosomal Theory of Inheritance, Linkage and Recombination",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Mendel’s laws described the behaviour of hereditary factors without knowing where they were physically located. In 1902, Walter Sutton and Theodor Boveri proposed the chromosomal theory of inheritance: genes are located on chromosomes, homologous chromosomes pair and separate during meiosis, and the behaviour of chromosomes explains the segregation and independent assortment of genes. Later, Thomas Hunt Morgan worked with the fruit fly Drosophila melanogaster and showed that genes are arranged in a linear order on chromosomes."
+          },
+          {
+            "type": "definition",
+            "term": "Linkage and recombination",
+            "text": "Genes located on the same chromosome are linked: they tend to be inherited together because they travel as part of the same chromosome during meiosis. Crossing over between homologous chromosomes during prophase I of meiosis can break the linkage and produce new combinations of alleles, called recombinants. Recombination frequency is the proportion of recombinant offspring in a test cross."
+          },
+          {
+            "type": "formula",
+            "name": "Recombination frequency and map distance",
+            "expression": "$RF=\\frac{\\text{Number of recombinant offspring}}{\\text{Total number of offspring}}\\times 100\\%,\\qquad 1\\%\\ RF \\equiv 1\\ \\text{cM (for small distances)}$",
+            "note": "For closely linked genes (small map distances), map distance in centimorgans is approximately numerically equal to RF in per cent. RF cannot exceed 50% because at large distances the genes behave independently."
+          },
+          {
+            "type": "table",
+            "caption": "Independent assortment vs linkage",
+            "headers": [
+              "Feature",
+              "Genes on different chromosomes",
+              "Closely linked genes on the same chromosome"
+            ],
+            "rows": [
+              [
+                "Location",
+                "Different chromosome pairs",
+                "Same chromosome, close together"
+              ],
+              [
+                "Behaviour in meiosis",
+                "Assort independently at metaphase I",
+                "Usually inherited together"
+              ],
+              [
+                "Typical RF",
+                "$50\\%$",
+                "Much less than $50\\%$; smaller when genes are closer"
+              ],
+              [
+                "Dihybrid test-cross ratio",
+                "$1:1:1:1$",
+                "Parental classes far outnumber recombinant classes"
+              ]
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "Calculating map distance and interpreting it",
+            "items": [
+              "Identify parental and recombinant classes from a test cross; recombinants are the less frequent, new allele combinations.",
+              "Add all offspring to get the total, count the recombinants, and compute $RF=\\frac{\\text{recombinants}}{\\text{total}}\\times 100\\%$.",
+              "For small distances, quote the map distance as RF in centimorgans (cM), also called map units.",
+              "If the calculated RF is close to 50%, conclude that the genes are far apart or unlinked. Do not claim a precise map distance from an RF near 50%.",
+              "For genes on the same chromosome, physical map distance is only approximately proportional to RF: for long distances, double crossovers produce parental-type combinations among the offspring and RF underestimates the true distance."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Do not write “recombination frequency is directly proportional to physical distance” as a universal statement. It is an approximation valid for short distances. Double crossovers, crossover interference and the 50% ceiling mean long-distance mapping requires a mapping function or multiple cross experiments. A recombination frequency of 0% in a small sample does not prove a physical distance of zero; it may mean the genes are very close or that fewer recombinants were observed by chance."
+          }
+        ]
+      },
+      {
+        "heading": "Sex Determination",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "In many organisms, sex is determined by specific chromosomes called sex chromosomes, while the remaining chromosomes are autosomes. Humans have 23 pairs of chromosomes: 22 pairs of autosomes and one pair of sex chromosomes. Females have two X chromosomes (XX) and males have one X and one Y chromosome (XY). Human females are therefore homogametic (all eggs carry an X), while males are heterogametic (sperm carry either X or Y). The sex of the child is determined by the father’s sperm: an X-bearing sperm gives XX (female), and a Y-bearing sperm gives XY (male)."
+          },
+          {
+            "type": "table",
+            "caption": "Sex-determination systems in different organisms",
+            "headers": [
+              "Organism",
+              "Female",
+              "Male",
+              "Heterogametic sex"
+            ],
+            "rows": [
+              [
+                "Human, Drosophila",
+                "XX",
+                "XY",
+                "Male"
+              ],
+              [
+                "Grasshopper and some insects",
+                "XX",
+                "XO",
+                "Male"
+              ],
+              [
+                "Birds",
+                "ZW",
+                "ZZ",
+                "Female"
+              ],
+              [
+                "Honeybee",
+                "Diploid (fertilised egg)",
+                "Haploid (unfertilised egg)",
+                "Haploid males; no sex chromosomes"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "In the XX–XO system found in grasshoppers and some other insects, females have two X chromosomes and males have only one X; males produce two types of sperm, one with X and one without a sex chromosome. In birds, males have two Z chromosomes (ZZ) and females have ZW, so the female is the heterogametic sex. In honeybees, fertilised eggs develop into diploid females (queens or workers) and unfertilised eggs develop parthenogenetically into haploid males (drones)."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Sex chromosomes do not necessarily look alike: X and Y differ in size and gene content.",
+              "In humans, the Y chromosome carries a male-determining region (the SRY gene); its presence usually directs male development.",
+              "Sex-determining mechanisms vary among animals, plants and fungi; some organisms are hermaphrodites or show sex reversal under environmental cues."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "Remember the heterogametic sex in each system: male in XX–XY and XX–XO systems, female in ZZ–ZW birds. In honeybees, males are produced from unfertilised eggs and are haploid, so they have no father and cannot produce haploid sperm by meiosis; they produce sperm by mitosis. This is a common NEET trap."
+          }
+        ]
+      },
+      {
+        "heading": "Mutation and Genetic Disorders",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A mutation is a sudden, heritable change in the DNA sequence or chromosome structure. Mutations are the ultimate source of new alleles and therefore of genetic variation. Point mutations involve a change in a single base pair (substitution) or a small insertion/deletion; insertion or deletion that changes the reading frame is a frameshift mutation. Chromosomal aberrations include deletion, duplication, inversion and translocation. Changes in chromosome number are called aneuploidy (one or a few chromosomes gained or lost) or polyploidy (whole sets of chromosomes gained)."
+          },
+          {
+            "type": "table",
+            "caption": "Important genetic disorders: Mendelian inheritance",
+            "headers": [
+              "Disorder",
+              "Inheritance",
+              "Basic defect / features"
+            ],
+            "rows": [
+              [
+                "Haemophilia",
+                "X-linked recessive",
+                "Missing or defective clotting factor; blood fails to clot normally; males are mostly affected because they have one X chromosome"
+              ],
+              [
+                "Colour blindness (red–green)",
+                "X-linked recessive",
+                "Dysfunction of red or green cone pigments; more common in males; affected female needs an affected father and a carrier/affected mother"
+              ],
+              [
+                "Sickle-cell anaemia",
+                "Autosomal recessive; point mutation",
+                "Glu $\\to$ Val at the 6th position of the $\\beta$-globin chain (HbA $\\to$ HbS); under low oxygen, HbS polymerises and red blood cells become sickle-shaped"
+              ],
+              [
+                "Thalassaemia",
+                "Autosomal recessive",
+                "Reduced synthesis of one or more globin chains (α or β); anaemia needing repeated blood transfusions and iron-chelation therapy"
+              ],
+              [
+                "Phenylketonuria (PKU)",
+                "Autosomal recessive",
+                "Deficiency of phenylalanine hydroxylase; phenylalanine accumulates and its products damage the brain, causing mental retardation; also reduced pigmentation"
+              ]
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Chromosomal disorders",
+            "headers": [
+              "Disorder",
+              "Karyotype",
+              "Key features"
+            ],
+            "rows": [
+              [
+                "Down’s syndrome",
+                "Trisomy 21 (47 chromosomes: an extra chromosome 21)",
+                "Short stature, small round head, furrowed tongue, partially open mouth, broad palm with characteristic palm crease, retarded physical and mental development; congenital heart defect may be present. Risk increases with maternal age."
+              ],
+              [
+                "Klinefelter’s syndrome",
+                "$47,XXY$",
+                "Overall masculine development but with feminine features such as gynaecomastia; individuals are generally sterile."
+              ],
+              [
+                "Turner’s syndrome",
+                "$45,X0$",
+                "Females with rudimentary ovaries, lack of secondary sexual characters, short stature; sterile."
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "For X-linked recessive disorders, the cross below shows why males are affected more often. A carrier female has one normal allele and one disease allele; she is usually unaffected because the normal allele is dominant. An affected male transmits the disease allele on his X chromosome to all his daughters (who become carriers if the mother is normal) and to none of his sons (who receive his Y chromosome)."
+          },
+          {
+            "type": "table",
+            "caption": "X-linked recessive cross: carrier mother × unaffected father",
+            "headers": [
+              "Parent genotypes",
+              "Gametes",
+              "Offspring possibilities",
+              "Outcome"
+            ],
+            "rows": [
+              [
+                "Mother $X^AX^a$ × Father $X^AY$",
+                "$X^A, X^a$ and $X^A, Y$",
+                "$X^AX^A$ (normal female), $X^AX^a$ (carrier female), $X^AY$ (normal male), $X^aY$ (affected male)",
+                "Half of the sons are affected; all daughters are unaffected, and half of the daughters are carriers."
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "Keep the two categories of disorders separate: Mendelian disorders are caused by mutation in a single gene (haemophilia, sickle-cell anaemia, thalassaemia, PKU), while chromosomal disorders involve a visible chromosomal abnormality (Down’s, Klinefelter’s, Turner’s). Sickle-cell anaemia is also a pleiotropic condition and an example of a point mutation."
+          }
+        ]
+      },
+      {
+        "heading": "Pedigree Analysis",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Pedigree analysis is the study of inheritance of a trait across several generations of a family, using standard symbols. It is used in human genetics because controlled crosses are impossible and families are small. By looking at which individuals are affected, how the trait skips generations and whether males and females are affected differently, you can often deduce the mode of inheritance."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Square = male; circle = female; shaded = affected; open = unaffected; a horizontal line between two symbols = mating; a vertical line leading to offspring = descent.",
+              "Autosomal dominant: every affected person usually has an affected parent; both sexes affected; trait appears in every generation when fully penetrant.",
+              "Autosomal recessive: affected child can be born to unaffected carrier parents; both sexes affected; trait often skips generations.",
+              "X-linked recessive: more males affected; an affected female must have an affected father and a carrier/affected mother; carrier mothers can pass the trait to sons.",
+              "X-linked dominant: an affected male passes the trait to all daughters and no sons; affected females pass it to about half their children of either sex.",
+              "Y-linked (holandric): only males affected; an affected father passes it to all sons and no daughters.",
+              "Mitochondrial (maternal) inheritance: transmitted from mother to all children; affected father does not transmit the trait."
+            ]
+          },
+          {
+            "type": "steps",
+            "title": "A reliable pedigree checklist",
+            "items": [
+              "Mark affected/unaffected and note the sex of each person; label generations I, II, III and individuals 1, 2, 3 from left to right.",
+              "Ask whether the trait can skip generations: unaffected parents with an affected child strongly suggests recessive inheritance.",
+              "For a suspected recessive trait, test whether it is X-linked: an affected daughter of an unaffected father rules out X-linked recessive inheritance.",
+              "For a suspected dominant trait, check whether every affected child has an affected parent and whether the pattern fits sex-linked transmission.",
+              "For X-linked traits, check father-to-son transmission: a father never passes an X-linked trait to his son (he gives the Y chromosome).",
+              "Use genotype symbols to verify the candidate pattern across every mating in the pedigree before concluding."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "A pedigree shows observed phenotypes, not proof of genotype. Small families can produce misleading ratios by chance, and incomplete penetrance, new mutations, non-paternity and sex-limited expression can complicate interpretation. For exam questions, choose the mode that fits all affected individuals and is most parsimonious."
+          }
+        ]
+      },
+      {
+        "heading": "Population-Genetics Extension: Hardy–Weinberg Principle",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The principles in this chapter connect to population genetics and evolution through the Hardy–Weinberg principle. In a large, randomly mating population with no mutation, no migration and no natural selection, allele frequencies remain constant from generation to generation; this state is called Hardy–Weinberg equilibrium. The principle is a null model: it states what would happen if no evolutionary forces were acting, so deviations can reveal that evolution is occurring. It is commonly studied with the Evolution chapter and tested in NEET."
+          },
+          {
+            "type": "formula",
+            "name": "Hardy–Weinberg equations for two alleles",
+            "expression": "$p+q=1,\\qquad p^2+2pq+q^2=1$",
+            "note": "$p$ is the frequency of the dominant allele and $q$ that of the recessive allele. After one generation of random mating, the expected genotype frequencies are $AA=p^2$, $Aa=2pq$ and $aa=q^2$."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "If the frequency of a recessive phenotype is known, take its square root to get $q$ (assuming the trait is at Hardy–Weinberg equilibrium). Then $p=1-q$ and the carrier frequency is $2pq$.",
+              "Hardy–Weinberg assumptions: large population (negligible genetic drift), random mating, no mutation, no gene flow (migration) and no selection.",
+              "Evolutionary mechanisms that change allele frequencies include natural selection, genetic drift, mutation, migration and non-random mating.",
+              "Random mating alone does not change allele frequencies; it changes genotype frequencies until equilibrium is reached."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Do not apply $p^2+2pq+q^2=1$ to every real population without checking the assumptions. It is a theoretical null model for a locus with two alleles; for genes with multiple alleles or populations under selection, the simple two-allele formulas need modification. Also, $q=\\sqrt{(\\text{frequency of recessive phenotype})}$ is valid only when the recessive phenotype frequency represents $q^2$ at equilibrium."
+          }
+        ]
       }
     ],
-    "formulas": [
+    "subjectComponents": [
       {
-        "name": "Hardy-Weinberg Equilibrium",
-        "formula": "$p^2 + 2pq + q^2 = 1$",
-        "variablesAndUnits": "$p$: frequency of dominant allele; $q$: frequency of recessive allele; Unitless ratio.",
-        "trapOrCondition": "This equation only applies to large, randomly mating, non-evolving populations."
+        "kind": "Punnett Square",
+        "title": "Monohybrid cross Tt × Tt (F1 selfing)",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "A Punnett square lists the gametes of one parent along the top and the gametes of the other parent down the side. Every cell shows one possible zygote formed by the union of those two gametes."
+          },
+          {
+            "type": "table",
+            "caption": "Punnett square for Tt × Tt",
+            "headers": [
+              "Gametes",
+              "T",
+              "t"
+            ],
+            "rows": [
+              [
+                "T",
+                "$TT$ (tall)",
+                "$Tt$ (tall)"
+              ],
+              [
+                "t",
+                "$Tt$ (tall)",
+                "$tt$ (dwarf)"
+              ]
+            ]
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Count the cells: 3 tall (TT, Tt, Tt) and 1 dwarf (tt), giving the $3:1$ F2 phenotypic ratio.",
+              "Genotype counts are $1\\,TT : 2\\,Tt : 1\\,tt$, the $1:2:1$ genotypic ratio.",
+              "The ratio is a probability expectation; actual numbers in a small family may deviate by chance."
+            ]
+          }
+        ]
       },
       {
-        "name": "Recombination Frequency (Map Distance)",
-        "formula": "$RF = \\frac{\\text{Number of Recombinant Offspring}}{\\text{Total Offspring}} \\times 100$",
-        "variablesAndUnits": "$RF$: percentage; Unit: centimorgans (cM).",
-        "trapOrCondition": "RF is directly proportional to physical distance; 1 cM = 1% recombination."
+        "kind": "Flowchart",
+        "title": "Dihybrid cross and dihybrid test cross",
+        "blocks": [
+          {
+            "type": "flow",
+            "title": "From parents to F2: shape and colour in peas",
+            "steps": [
+              {
+                "label": "P generation",
+                "detail": "Round-yellow $RRYY$ × wrinkled-green $rryy$ (both true-breeding)."
+              },
+              {
+                "label": "F1 generation",
+                "detail": "All $RrYy$ — round and yellow, because R and Y are dominant."
+              },
+              {
+                "label": "F1 gametes",
+                "detail": "$RY,\\ Ry,\\ rY,\\ ry$ in equal proportions (1:1:1:1)."
+              },
+              {
+                "label": "F2 selfing",
+                "detail": "9 round-yellow : 3 round-green : 3 wrinkled-yellow : 1 wrinkled-green (16 parts)."
+              },
+              {
+                "label": "Test cross",
+                "detail": "$RrYy \\times rryy$ gives round-yellow : round-green : wrinkled-yellow : wrinkled-green = 1:1:1:1."
+              }
+            ],
+            "caption": "The 9:3:3:1 ratio is the product (3:1) × (3:1) and assumes independent assortment of the two genes."
+          }
+        ]
       },
       {
-        "name": "Allele Frequency Calculation (from Homozygous Recessive)",
-        "formula": "$q = \\sqrt{q^2}$",
-        "variablesAndUnits": "$q^2$: frequency of homozygous recessive individuals; $q$: frequency of recessive allele.",
-        "trapOrCondition": "Always calculate $q$ first from the observed recessive phenotype frequency."
+        "kind": "Labelled Diagram",
+        "title": "Pedigree symbols and an autosomal recessive family",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Unaffected parents with an affected daughter: pedigree analysis",
+            "caption": "An affected child born to unaffected parents indicates recessive inheritance. Because the affected child is a daughter and her father is unaffected, X-linked recessive inheritance is ruled out: an $X^aX^a$ daughter would need an affected father $X^aY$. The pattern therefore fits an autosomal recessive trait, with both parents heterozygous carriers.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 330\" role=\"img\" aria-label=\"Pedigree chart showing unaffected carrier parents and an affected daughter, with a symbol legend\">\n  <text x=\"340\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"currentColor\">Pedigree chart: unaffected parents, affected daughter</text>\n  <rect x=\"16\" y=\"44\" width=\"196\" height=\"256\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n  <text x=\"114\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Key / symbols</text>\n  <rect x=\"38\" y=\"84\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"72\" y=\"98\" font-size=\"11\" fill=\"currentColor\">Male (unaffected)</text>\n  <circle cx=\"48\" cy=\"130\" r=\"10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"72\" y=\"134\" font-size=\"11\" fill=\"currentColor\">Female (unaffected)</text>\n  <rect x=\"38\" y=\"158\" width=\"20\" height=\"20\" fill=\"currentColor\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"72\" y=\"172\" font-size=\"11\" fill=\"currentColor\">Affected male</text>\n  <circle cx=\"48\" cy=\"206\" r=\"10\" fill=\"currentColor\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"72\" y=\"210\" font-size=\"11\" fill=\"currentColor\">Affected female</text>\n  <line x1=\"36\" y1=\"238\" x2=\"192\" y2=\"238\" stroke=\"currentColor\" stroke-opacity=\"0.2\"/>\n  <text x=\"114\" y=\"256\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Open symbol = unaffected</text>\n  <text x=\"114\" y=\"272\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Shaded = affected</text>\n  <text x=\"114\" y=\"288\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"currentColor\">Horizontal line = mating</text>\n\n  <rect x=\"228\" y=\"44\" width=\"436\" height=\"256\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n  <text x=\"446\" y=\"68\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">Autosomal recessive inheritance</text>\n  <text x=\"252\" y=\"106\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">I</text>\n  <text x=\"252\" y=\"170\" font-size=\"12\" font-weight=\"700\" fill=\"currentColor\">II</text>\n  <rect x=\"372\" y=\"90\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <circle cx=\"500\" cy=\"101\" r=\"11\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <line x1=\"394\" y1=\"101\" x2=\"489\" y2=\"101\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"445\" y1=\"101\" x2=\"445\" y2=\"131\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"380\" y1=\"131\" x2=\"540\" y2=\"131\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"380\" y1=\"131\" x2=\"380\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"445\" y1=\"131\" x2=\"445\" y2=\"151\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <line x1=\"540\" y1=\"131\" x2=\"540\" y2=\"150\" stroke=\"currentColor\" stroke-width=\"1.8\"/>\n  <rect x=\"369\" y=\"150\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <circle cx=\"445\" cy=\"162\" r=\"11\" fill=\"currentColor\" fill-opacity=\"0.75\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <rect x=\"529\" y=\"150\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"380\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">II-1</text>\n  <text x=\"445\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\">II-2</text>\n  <text x=\"540\" y=\"188\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">II-3</text>\n  <text x=\"446\" y=\"222\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Both unaffected parents are heterozygous carriers (Aa).</text>\n  <text x=\"446\" y=\"242\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">Affected daughter (aa) from unaffected parents ⇒ recessive.</text>\n  <text x=\"446\" y=\"262\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">An affected daughter with an unaffected father rules out</text>\n  <text x=\"446\" y=\"280\" text-anchor=\"middle\" font-size=\"11\" fill=\"currentColor\">X-linked recessive inheritance.</text>\n</svg>"
+          }
+        ]
       },
       {
-        "name": "Dihybrid Cross Ratio (Mendel)",
-        "formula": "$9:3:3:1$",
-        "variablesAndUnits": "Ratio of phenotypes in F2 generation.",
-        "trapOrCondition": "This ratio holds only if genes assort independently (not linked)."
+        "kind": "Flowchart",
+        "title": "Sex determination in humans and in honeybees",
+        "blocks": [
+          {
+            "type": "flow",
+            "title": "Humans: father’s sperm determines the sex of the child",
+            "steps": [
+              {
+                "label": "Mother (XX)",
+                "detail": "All eggs carry one X chromosome: 22 + X."
+              },
+              {
+                "label": "Father (XY)",
+                "detail": "Sperm are of two kinds: 22 + X and 22 + Y, in roughly equal numbers."
+              },
+              {
+                "label": "Fertilisation",
+                "detail": "X-bearing sperm + egg → XX daughter; Y-bearing sperm + egg → XY son."
+              },
+              {
+                "label": "Ratio",
+                "detail": "Expected 1 : 1 daughters : sons; each pregnancy has about a 50% chance of either sex."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "title": "Honeybee: haplodiploid sex determination",
+            "steps": [
+              {
+                "label": "Queen lays eggs",
+                "detail": "She can lay fertilised eggs (2n, from stored sperm) and unfertilised eggs (n)."
+              },
+              {
+                "label": "Fertilised eggs",
+                "detail": "Develop into diploid females — queens (if fed royal jelly) or workers."
+              },
+              {
+                "label": "Unfertilised eggs",
+                "detail": "Develop parthenogenetically into haploid males (drones)."
+              },
+              {
+                "label": "Drone gametes",
+                "detail": "A haploid drone produces sperm by mitosis, so all its sperm carry the same genome."
+              }
+            ],
+            "caption": "In honeybees, males have no father and cannot produce haploid gametes by meiosis."
+          }
+        ]
+      },
+      {
+        "kind": "Problem-Solving",
+        "title": "Solving genetics numericals without mixing ratios",
+        "blocks": [
+          {
+            "type": "steps",
+            "title": "Five-step method for a cross",
+            "items": [
+              "Write down the character, the allele symbols and which allele is dominant (or whether the pattern is incomplete/co-dominant).",
+              "Write the genotypes of the parents and the gametes each can produce. For two unlinked genes, use the product rule.",
+              "Construct a Punnett square or multiply single-gene probabilities; list the offspring genotypes with their fractions.",
+              "Translate genotypes into phenotypes using the dominance rule; state whether the question asks for phenotype or genotype ratio.",
+              "For linkage or pedigree problems, use recombination frequency or inheritance-pattern rules instead of assuming independent assortment."
+            ]
+          },
+          {
+            "type": "table",
+            "caption": "Useful ratios to recall",
+            "headers": [
+              "Cross",
+              "Expected outcome"
+            ],
+            "rows": [
+              [
+                "$Tt \\times Tt$",
+                "$3:1$ tall:dwarf; genotype $1:2:1$"
+              ],
+              [
+                "$Tt \\times tt$ (test cross)",
+                "$1:1$ tall:dwarf"
+              ],
+              [
+                "$RrYy \\times RrYy$ (unlinked)",
+                "$9:3:3:1$ phenotypes"
+              ],
+              [
+                "$RrYy \\times rryy$ (unlinked)",
+                "$1:1:1:1$ phenotypes"
+              ],
+              [
+                "$RR \\times rr$ (incomplete dominance)",
+                "All intermediate $Rr$"
+              ],
+              [
+                "$I^AI^B \\times ii$",
+                "$1:1$ blood group A : blood group B"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "In dihybrid crosses, do not count 16 squares and then forget to simplify or to check which phenotype each genotype produces. In test-cross questions, remember that the recessive parent contributes only recessive alleles, so the offspring phenotype directly reveals the gametes of the unknown parent."
+          }
+        ]
+      }
+    ],
+    "formulaSheet": [
+      {
+        "kind": "rule",
+        "name": "Law of Dominance",
+        "expression": "$\\text{In a heterozygote, the dominant allele is expressed: } Tt \\Rightarrow \\text{tall}$",
+        "conditions": "Applies when one allele completely dominates the other; exceptions include incomplete dominance and co-dominance.",
+        "examNote": "Dominant does not mean more common or beneficial; it only describes expression in the heterozygote."
+      },
+      {
+        "kind": "rule",
+        "name": "Law of Segregation",
+        "expression": "$\\text{Two alleles of a gene separate during gamete formation; each gamete gets one allele.}$",
+        "conditions": "Explained by separation of homologous chromosomes in meiosis I.",
+        "examNote": "A heterozygote $Tt$ makes $T$ and $t$ gametes in equal numbers."
+      },
+      {
+        "kind": "rule",
+        "name": "Law of Independent Assortment",
+        "expression": "$\\text{Alleles of different genes assort independently during gamete formation.}$",
+        "conditions": "Valid for genes on different chromosomes (or very far apart on the same chromosome); violated by linkage.",
+        "examNote": "Test cross with $RrYy$ gives $RY:Ry:rY:ry=1:1:1:1$ gametes when genes are unlinked."
+      },
+      {
+        "kind": "formula",
+        "name": "Monohybrid cross ratios",
+        "expression": "$F_1: \\text{all } Tt \\text{ (tall)};\\qquad F_2: 3:1\\ \\text{(phenotype)},\\quad 1:2:1\\ \\text{(genotype)}$",
+        "conditions": "Cross $TT \\times tt$ followed by selfing of $F_1$; complete dominance.",
+        "examNote": "Test cross $Tt \\times tt$ gives $1:1$; $TT \\times tt$ gives all tall."
+      },
+      {
+        "kind": "formula",
+        "name": "Dihybrid cross ratios (independent assortment)",
+        "expression": "$F_2: 9:3:3:1;\\qquad RrYy \\times rryy: 1:1:1:1$",
+        "conditions": "Two genes on different chromosomes; complete dominance for both; large sample.",
+        "examNote": "$9:3:3:1 = (3:1)\\times(3:1)$; use single-gene probabilities to check."
+      },
+      {
+        "kind": "formula",
+        "name": "Incomplete dominance F2 ratio",
+        "expression": "$RR \\times rr \\to Rr\\ (\\text{intermediate});\\qquad F_2 = 1:2:1\\ \\text{phenotype and genotype}$",
+        "conditions": "Example: red RR × white rr snapdragon gives pink Rr; selfing F1 gives red:pink:white = 1:2:1.",
+        "examNote": "The heterozygote phenotype is distinct; alleles do not blend permanently."
+      },
+      {
+        "kind": "rule",
+        "name": "ABO blood group inheritance",
+        "expression": "$I^A=I^B > i;\\qquad A: I^AI^A, I^Ai;\\ \\ B: I^BI^B, I^Bi;\\ \\ AB: I^AI^B;\\ \\ O: ii$",
+        "conditions": "Three alleles in the population; an individual carries only two.",
+        "examNote": "AB is co-dominant; O is recessive. AB × O parents can have A or B children, never AB or O."
+      },
+      {
+        "kind": "formula",
+        "name": "Recombination frequency and map distance",
+        "expression": "$RF=\\frac{\\text{recombinant offspring}}{\\text{total offspring}}\\times 100\\%,\\qquad 1\\%\\ RF \\approx 1\\ \\text{cM for short distances}$",
+        "conditions": "Use a test cross to reveal recombinant phenotypes; RF never exceeds 50%.",
+        "examNote": "For long distances, double crossovers make RF an underestimate of physical distance."
+      },
+      {
+        "kind": "rule",
+        "name": "X-linked recessive inheritance",
+        "expression": "$X^AX^a \\times X^AY \\Rightarrow \\text{half of sons } X^aY \\text{ affected; daughters unaffected (half carriers)}$",
+        "conditions": "Affected female requires an affected father and a carrier/affected mother; no father-to-son transmission.",
+        "examNote": "Examples: haemophilia and red–green colour blindness."
+      },
+      {
+        "kind": "rule",
+        "name": "Sex determination systems",
+        "expression": "$\\text{Human/Drosophila: XX–XY};\\quad \\text{grasshopper: XX–XO};\\quad \\text{birds: ZZ–ZW};\\quad \\text{honeybee: haplodiploidy}$",
+        "conditions": "Heterogametic sex: male in XX–XY and XX–XO; female in ZZ–ZW.",
+        "examNote": "Honeybee males are haploid and arise from unfertilised eggs; they produce sperm by mitosis."
+      },
+      {
+        "kind": "formula",
+        "name": "Hardy–Weinberg principle (population-genetics extension)",
+        "expression": "$p+q=1,\\qquad p^2+2pq+q^2=1$",
+        "conditions": "Large population, random mating, no mutation, no migration and no selection (null model).",
+        "examNote": "$p^2$ = homozygous dominant frequency, $2pq$ = carrier frequency, $q^2$ = homozygous recessive frequency at equilibrium."
+      },
+      {
+        "kind": "definition",
+        "name": "Chromosomal disorders quick list",
+        "expression": "$\\text{Down’s: trisomy 21 }(47);\\quad \\text{Klinefelter’s: }47,XXY;\\quad \\text{Turner’s: }45,X0$",
+        "conditions": "Caused by chromosomal non-disjunction or chromosome loss; distinct from single-gene Mendelian disorders.",
+        "examNote": "Down’s risk increases with maternal age; Turner’s individuals are female and sterile; Klinefelter’s individuals are male and generally sterile."
+      },
+      {
+        "kind": "rule",
+        "name": "Pedigree pattern clues",
+        "expression": "$\\text{Unaffected parents + affected child} \\Rightarrow \\text{recessive};\\quad \\text{affected female + unaffected father} \\not\\Rightarrow X\\text{-linked recessive}$",
+        "conditions": "For X-linked recessive, an affected daughter needs an affected father because she inherits one X from each parent.",
+        "examNote": "Y-linked traits pass only from father to son; mitochondrial traits pass from mother to all children."
       }
     ],
     "solvedExamples": [
       {
-        "title": "Example 1 — Calculating Allele Frequencies",
-        "problem": "In a population, 16% of individuals exhibit the recessive phenotype for a specific trait. Calculate the frequency of the recessive allele ($q$) and the dominant allele ($p$).",
+        "title": "Example 1 — Using a test cross to find an unknown genotype",
+        "problem": "A tall pea plant is crossed with a dwarf pea plant. In a large progeny, about half the plants are tall and half are dwarf. (a) What is the genotype of the tall parent? (b) What are the genotypes of the offspring?",
         "solutionSteps": [
-          "The frequency of the homozygous recessive genotype ($q^2$) is 0.16.",
-          "Calculate $q$: $q = \\sqrt{0.16} = 0.4$.",
-          "Calculate $p$: $p = 1 - q = 1 - 0.4 = 0.6$."
+          "Dwarf plants must be homozygous recessive, $tt$; they produce only $t$ gametes.",
+          "If the tall parent were $TT$, every offspring would receive $T$ and be tall ($Tt$). That contradicts the 50% dwarf offspring.",
+          "Therefore the tall parent is heterozygous $Tt$: its gametes are $T$ and $t$ in equal numbers.",
+          "Cross $Tt \\times tt$: the offspring are $Tt$ (tall) and $tt$ (dwarf) in a 1:1 ratio."
         ],
-        "finalAnswer": "Recessive allele frequency ($q$) = 0.4; Dominant allele frequency ($p$) = 0.6"
+        "finalAnswer": "(a) Tall parent: $Tt$ (heterozygous). (b) Offspring: $Tt$ tall and $tt$ dwarf, expected 1:1."
       },
       {
-        "title": "Example 2 — Determining Linkage Distance",
-        "problem": "In a dihybrid cross involving two linked genes, 12% of the progeny show recombinant phenotypes. What is the map distance between the two genes?",
+        "title": "Example 2 — Probabilities in a dihybrid F2",
+        "problem": "In a dihybrid cross $RrYy \\times RrYy$ (round R, yellow Y dominant; genes unlinked), find the fractions of F2 progeny that are (a) round and yellow, (b) wrinkled and green, (c) heterozygous for both genes ($RrYy$).",
         "solutionSteps": [
-          "The recombination frequency (RF) is given as 12%.",
-          "The map distance in cM is numerically equal to the RF percentage.",
-          "Therefore, the distance is 12 cM."
+          "For the R/r gene, $Rr \\times Rr$ gives round : wrinkled = 3:1, so $P(\\text{round})=\\frac{3}{4}$ and $P(\\text{wrinkled})=\\frac{1}{4}$.",
+          "For the Y/y gene independently, $P(\\text{yellow})=\\frac{3}{4}$ and $P(\\text{green})=\\frac{1}{4}$.",
+          "(a) $P(\\text{round and yellow})=\\frac{3}{4}\\times\\frac{3}{4}=\\frac{9}{16}$.",
+          "(b) $P(\\text{wrinkled and green})=\\frac{1}{4}\\times\\frac{1}{4}=\\frac{1}{16}$.",
+          "(c) $P(Rr)=\\frac{1}{2}$ and $P(Yy)=\\frac{1}{2}$, so $P(RrYy)=\\frac{1}{2}\\times\\frac{1}{2}=\\frac{1}{4}=\\frac{4}{16}$."
         ],
-        "finalAnswer": "Map Distance = 12 cM"
+        "finalAnswer": "(a) $\\frac{9}{16}$; (b) $\\frac{1}{16}$; (c) $\\frac{1}{4}$ (4 out of 16)."
+      },
+      {
+        "title": "Example 3 — Recombination frequency and map distance",
+        "problem": "In a test cross, 1000 offspring are counted: 120 show new combinations of two traits and the remaining 880 have the parental combinations. (a) Find the recombination frequency. (b) Estimate the map distance. (c) Explain why the map distance might underestimate the true physical distance between genes that are very far apart.",
+        "solutionSteps": [
+          "Recombinant offspring are the new combinations: 120 out of 1000.",
+          "$RF=\\frac{120}{1000}\\times 100\\%=12\\%$.",
+          "Because 12% is well below 50%, the genes are linked and the distance is small enough for the linear approximation. Map distance $\\approx 12\\ \\text{cM}$ (12 map units).",
+          "For very large distances, double crossovers (and other multiple exchanges) can restore parental allele combinations, so the observed RF is less than the total crossover frequency. Also, RF cannot exceed 50%, so it underestimates long physical distances."
+        ],
+        "finalAnswer": "(a) $RF=12\\%$; (b) about $12\\ \\text{cM}$; (c) multiple crossovers hide recombinants and RF is capped at 50%."
+      },
+      {
+        "title": "Example 4 — ABO blood groups in a family",
+        "problem": "A man with blood group AB marries a woman with blood group O. What blood groups are possible among their children? Could they have a child with blood group AB or O?",
+        "solutionSteps": [
+          "Blood group AB has genotype $I^AI^B$; blood group O has genotype $ii$.",
+          "The man produces $I^A$ and $I^B$ gametes in equal proportions; the woman produces only $i$ gametes.",
+          "Possible combinations: $I^Ai$ (blood group A) and $I^Bi$ (blood group B), each 1/2.",
+          "Neither AB ($I^AI^B$) nor O ($ii$) is possible because the father has no $i$ allele and the mother has no $I^A$ or $I^B$ allele."
+        ],
+        "finalAnswer": "Children can be blood group A ($I^Ai$) or B ($I^Bi$) in a 1:1 ratio; blood groups AB and O are not possible."
+      },
+      {
+        "title": "Example 5 — Deducing inheritance from a pedigree",
+        "problem": "Two unaffected parents have three children: two unaffected sons and one affected daughter. Deduce whether the trait is dominant or recessive, and whether it is most likely autosomal or X-linked.",
+        "solutionSteps": [
+          "Both parents are unaffected but they have an affected child, so the trait skipped a generation. This is the hallmark of a recessive trait: both parents must be heterozygous carriers.",
+          "Test X-linked recessive inheritance: an affected daughter would need two copies of the recessive allele ($X^aX^a$). Her father is unaffected, so he has only $X^A$ on his single X chromosome; he cannot give $X^a$ to a daughter.",
+          "Therefore X-linked recessive inheritance is ruled out by an unaffected father of an affected daughter (barring rare events such as new mutation).",
+          "Autosomal recessive inheritance fits: both parents are $Aa$, the affected daughter is $aa$, and each child has a 1/4 chance of being affected regardless of sex."
+        ],
+        "finalAnswer": "Recessive, most likely autosomal recessive (parents Aa; affected daughter aa). X-linked recessive is ruled out because the father is unaffected."
+      },
+      {
+        "title": "Example 6 — Hardy–Weinberg extension: allele and carrier frequencies",
+        "problem": "In a large population at Hardy–Weinberg equilibrium, 16% of individuals show a recessive phenotype. Calculate the frequency of the recessive allele, the dominant allele and the heterozygous carriers.",
+        "solutionSteps": [
+          "The recessive phenotype corresponds to genotype $aa$, whose frequency is $q^2=0.16$.",
+          "Take the positive square root: $q=\\sqrt{0.16}=0.4$.",
+          "Since $p+q=1$, $p=1-0.4=0.6$.",
+          "Carrier frequency $=2pq=2(0.6)(0.4)=0.48$, i.e. 48%. As a check, $p^2+2pq+q^2=0.36+0.48+0.16=1$."
+        ],
+        "finalAnswer": "$q=0.4$, $p=0.6$, heterozygous carriers $2pq=0.48$ (48%)."
       }
     ],
     "rapidRevision": [
-      "Mendel's laws apply to discrete, particulate inheritance.",
-      "Linkage violates the Law of Independent Assortment.",
-      "Hardy-Weinberg assumes no evolutionary forces are acting.",
-      "Co-dominance means both parental alleles are fully expressed simultaneously.",
-      "Recombination frequency is the measure of genetic distance in cM.",
-      "Polygenic traits show continuous variation, not discrete classes."
-    ],
-    "mnemonics": [
-      "SIA: Segregation, Independent Assortment (Mendel's core laws).",
-      "HWC: Hardy-Weinberg requires No Selection, Random Mating, and no Gene Flow."
+      "Mendel used garden peas and studied 7 pairs of contrasting traits; emasculation prevents self-pollination in controlled crosses.",
+      "Law of Dominance: in a heterozygote, the dominant allele determines the phenotype. Law of Segregation: alleles separate during gamete formation so each gamete carries one allele.",
+      "Monohybrid cross: F1 all tall; F2 phenotype $3:1$, genotype $1:2:1$. Test cross of a dominant phenotype with the recessive homozygote: $1:1$ means the unknown was heterozygous.",
+      "Law of Independent Assortment: unlinked genes produce $9:3:3:1$ in F2 and $1:1:1:1$ in a dihybrid test cross; genes on the same chromosome violate this unless they are far apart.",
+      "Incomplete dominance: intermediate heterozygote (pink snapdragon), F2 $1:2:1$. Co-dominance: both alleles expressed fully (AB blood group).",
+      "ABO blood group has multiple alleles $I^A,I^B,i$: A = $I^AI^A$ or $I^Ai$, B = $I^BI^B$ or $I^Bi$, AB = $I^AI^B$, O = $ii$.",
+      "Pleiotropy: one gene affects multiple traits (PKU). Polygenic inheritance: many genes give continuous variation (height, skin colour).",
+      "Linkage: genes on the same chromosome stay together; crossing over during prophase I produces recombinants. $RF=\\frac{\\text{recombinants}}{\\text{total}}\\times100\\%$; for short distances, $1\\%\\,RF\\approx1\\ \\text{cM}$; RF never exceeds 50%.",
+      "Sex determination: human/Drosophila XX–XY (male heterogametic); grasshopper XX–XO; birds ZZ–ZW (female heterogametic); honeybee haplodiploid (males from unfertilised eggs).",
+      "Mendelian disorders: haemophilia and colour blindness (X-linked recessive), sickle-cell anaemia, thalassaemia and PKU (autosomal recessive). Sickle-cell anaemia is caused by a point mutation (Glu → Val at position 6 of β-globin).",
+      "Chromosomal disorders: Down’s = trisomy 21; Klinefelter’s = $47,XXY$; Turner’s = $45,X0$.",
+      "Pedigree rules: recessive if unaffected parents have an affected child; an affected daughter with an unaffected father rules out X-linked recessive; Y-linked traits pass from father to son only; mitochondrial traits pass from mother to all children.",
+      "Hardy–Weinberg extension: $p+q=1$ and $p^2+2pq+q^2=1$ after random mating in a large population with no mutation, migration or selection."
     ],
     "ncertHighlights": [
-      "The ABO blood group system is a classic example of co-dominance involving multiple alleles ($I^A, I^B, i$).",
-      "Genetic linkage is observed when genes are physically located on the same chromosome.",
-      "The Hardy-Weinberg equation $p^2 + 2pq + q^2 = 1$ is a null hypothesis, not a description of all natural populations.",
-      "Crossing over during Prophase I is the primary mechanism that breaks down linkage."
+      "Mendel chose pea because it has clear contrasting traits, a short life cycle, many seeds per cross and naturally self-pollinating bisexual flowers.",
+      "The Law of Segregation is explained by the separation of homologous chromosomes during meiosis; the two alleles of a gene go to different gametes.",
+      "Incomplete dominance in snapdragon gives a 1:2:1 F2 ratio because the heterozygote has a distinct intermediate phenotype; ABO blood group illustrates co-dominance and multiple alleles.",
+      "The ABO system is a standard example of both multiple alleles (in the population) and co-dominance (in the AB heterozygote).",
+      "Sickle-cell anaemia is a classic molecular-genetic example: a single base substitution changes glutamic acid to valine at position 6 of the β-globin chain, altering haemoglobin HbA to HbS.",
+      "Down’s syndrome is caused by an extra copy of chromosome 21 (trisomy); Klinefelter’s and Turner’s syndromes result from abnormal numbers of sex chromosomes.",
+      "The Hardy–Weinberg principle is a null model from population genetics: changes in allele frequencies indicate that evolutionary forces are acting."
+    ],
+    "mnemonics": [
+      "Mendel’s two core laws: “Segregation separates the pair; Independent Assortment does not care.” (Assortment applies to different genes.)",
+      "Monohybrid ratios: “3 tall for every 1 dwarf; genotypes 1 TT, 2 Tt, 1 tt.”",
+      "Blood groups: “A and B are co-stars (co-dominant); O is the zero that hides behind both.”",
+      "Sex determination: “Birds are the opposite of people — lady birds are ZW, gents are ZZ.”",
+      "Pedigree clue: “Unaffected pair, affected kid ⇒ recessive; affected lass with normal dad ⇒ not X-linked recessive.”"
     ],
     "faqs": [
       {
         "question": "What is the difference between incomplete dominance and co-dominance?",
-        "answer": "Incomplete dominance results in a blended, intermediate phenotype (e.g., pink), whereas co-dominance results in both parental phenotypes being fully and simultaneously visible (e.g., AB blood group)."
+        "answer": "In incomplete dominance the heterozygote shows a phenotype that is intermediate between the two homozygotes — for example, RR red × rr white snapdragons give Rr pink flowers. In co-dominance both alleles are expressed fully and independently in the heterozygote — for example, $I^AI^B$ individuals have blood group AB with both A and B antigens."
       },
       {
-        "question": "When is the Law of Independent Assortment applicable?",
-        "answer": "It is applicable only when the genes under consideration are located on different homologous chromosomes or are sufficiently far apart on the same chromosome such that crossing over occurs frequently."
+        "question": "When is the Law of Independent Assortment not followed?",
+        "answer": "The law breaks down when two genes are linked on the same chromosome and crossing over between them is infrequent. Such genes tend to be inherited together, and the F2 or test-cross ratios deviate from the expected independent-assortment ratios. Genes on different chromosomes, or far apart on the same chromosome, behave nearly independently."
       },
       {
-        "question": "What does a recombination frequency of 0% imply?",
-        "answer": "A 0% recombination frequency implies that the two genes are completely linked and never undergo crossing over, meaning they are physically very close on the same chromosome."
+        "question": "Why are males affected more often by X-linked recessive disorders such as haemophilia?",
+        "answer": "Males have only one X chromosome (XY), so a single recessive allele on that X causes the disorder. Females have two X chromosomes; a female with one disease allele is usually a carrier protected by the normal allele on her other X. An affected female must inherit the disease allele from both parents, which is much rarer."
       },
       {
-        "question": "What is the significance of the Hardy-Weinberg Principle in NEET?",
-        "answer": "It allows calculation of allele and genotype frequencies in a theoretical, non-evolving population, enabling students to test for evolutionary change when observed frequencies deviate from the expected $p^2, 2pq, q^2$."
+        "question": "Can two normal parents have a child with a recessive disorder?",
+        "answer": "Yes, if both parents are heterozygous carriers (Aa). Each parent passes the recessive allele a with probability 1/2, so each child has a 1/4 chance of being aa and affected, regardless of sex if the gene is autosomal. The parents are phenotypically normal because they each carry one dominant allele."
+      },
+      {
+        "question": "What does a recombination frequency of 50% mean?",
+        "answer": "An RF of 50% means that recombinant and parental combinations appear equally often, which is what independent assortment predicts. This happens for genes on different chromosomes, or for genes so far apart on the same chromosome that crossovers between them occur frequently enough to make them behave as if unlinked. RF can never exceed 50%."
+      },
+      {
+        "question": "Why is the Hardy–Weinberg principle included with inheritance and variation?",
+        "answer": "Hardy–Weinberg connects Mendelian inheritance to populations. It describes the genotype frequencies expected when Mendelian segregation and random mating occur in a large population with no evolutionary forces. It is a null model used in the Evolution chapter (and NEET questions) to detect selection, drift, mutation, migration or non-random mating."
       }
     ],
-    "updatedAt": "2026-12-06"
+    "flashcards": [
+      {
+        "front": "Law of Dominance",
+        "back": "In a heterozygote, the dominant allele determines the phenotype; e.g., Tt is tall.",
+        "tag": "Mendel"
+      },
+      {
+        "front": "Law of Segregation",
+        "back": "The two alleles of a gene separate during gamete formation, so each gamete carries one allele; explained by meiosis I.",
+        "tag": "Mendel"
+      },
+      {
+        "front": "Law of Independent Assortment",
+        "back": "Alleles of two different genes assort independently if the genes are on different chromosomes (or far apart on the same chromosome).",
+        "tag": "Mendel"
+      },
+      {
+        "front": "Monohybrid F2 ratios",
+        "back": "Phenotype $3:1$ (tall:dwarf); genotype $1:2:1$ (TT : Tt : tt).",
+        "tag": "Ratio"
+      },
+      {
+        "front": "Dihybrid F2 ratio",
+        "back": "$9:3:3:1$ for unlinked genes with complete dominance; dihybrid test cross $1:1:1:1$.",
+        "tag": "Ratio"
+      },
+      {
+        "front": "Test cross",
+        "back": "Cross a dominant-phenotype individual with a homozygous recessive individual. All tall offspring? The parent may be TT; 1:1 tall:dwarf means Tt.",
+        "tag": "Method"
+      },
+      {
+        "front": "Incomplete dominance vs co-dominance",
+        "back": "Incomplete: intermediate phenotype (pink Rr snapdragon), F2 1:2:1. Co-dominance: both alleles fully expressed (AB blood group).",
+        "tag": "Compare"
+      },
+      {
+        "front": "ABO blood groups",
+        "back": "$I^AI^B$ = AB; $I^AI^A$ or $I^Ai$ = A; $I^BI^B$ or $I^Bi$ = B; $ii$ = O. Three alleles, six genotypes.",
+        "tag": "Fact"
+      },
+      {
+        "front": "Recombination frequency formula",
+        "back": "$RF=\\frac{\\text{recombinants}}{\\text{total}}\\times100\\%$; RF never exceeds 50%; 1% RF ≈ 1 cM for short distances.",
+        "tag": "Formula"
+      },
+      {
+        "front": "Sex determination in birds",
+        "back": "Male ZZ (homogametic), female ZW (heterogametic); female is the heterogametic sex.",
+        "tag": "Sex"
+      },
+      {
+        "front": "Honeybee sex determination",
+        "back": "Females are diploid from fertilised eggs; males (drones) are haploid from unfertilised eggs; drones make sperm by mitosis.",
+        "tag": "Sex"
+      },
+      {
+        "front": "Sickle-cell anaemia mutation",
+        "back": "Autosomal recessive point mutation: Glu $\\to$ Val at the 6th position of the $\\beta$-globin chain (HbA $\\to$ HbS).",
+        "tag": "Disorder"
+      },
+      {
+        "front": "X-linked recessive cross: carrier mother × normal father",
+        "back": "Half of sons affected; daughters unaffected, half carriers. An affected female needs an affected father.",
+        "tag": "Pedigree"
+      },
+      {
+        "front": "Chromosomal disorders",
+        "back": "Down’s: trisomy 21; Klinefelter’s: $47,XXY$; Turner’s: $45,X0$.",
+        "tag": "Disorder"
+      },
+      {
+        "front": "Hardy–Weinberg equations",
+        "back": "$p+q=1$, $p^2+2pq+q^2=1$; needs large population, random mating, no mutation, no migration, no selection.",
+        "tag": "Extension"
+      }
+    ],
+    "checklist": [
+      "I can state and explain Mendel’s three laws and describe his pea-plant experiments.",
+      "I can set up Punnett squares for monohybrid and dihybrid crosses and use test crosses to identify unknown genotypes.",
+      "I can calculate phenotype and genotype ratios and use the product rule for probabilities.",
+      "I can distinguish incomplete dominance, co-dominance and multiple alleles with examples, and explain pleiotropy and polygenic inheritance.",
+      "I can define linkage and recombination, calculate RF and explain the limits of using RF as map distance.",
+      "I can compare sex determination in humans, Drosophila, grasshoppers, birds and honeybees.",
+      "I can describe the mutations behind sickle-cell anaemia, thalassaemia, PKU, haemophilia and colour blindness.",
+      "I can identify Down’s, Klinefelter’s and Turner’s syndromes from their karyotypes and key features.",
+      "I can analyse a pedigree using recessive/dominant and autosomal/X-linked rules.",
+      "I can apply the Hardy–Weinberg equation and list its assumptions.",
+      "I have solved the worked examples, attempted the MCQ and important-question banks and checked every explanation."
+    ],
+    "updatedAt": "2026-12-23"
   },
   {
     "bundleKey": "class-12-biology",

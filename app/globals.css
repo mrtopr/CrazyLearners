@@ -897,6 +897,46 @@
 .badge-danger     { background-color: var(--danger-soft); color: var(--danger); border-color: rgba(220, 38, 38, 0.25); }
 .badge-neutral    { background-color: var(--surface-inset); color: var(--text-2); border-color: var(--border-1); }
 
+/* ── Notes v2 typed blocks ── */
+.note-diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 560px;
+  margin: 0 auto;
+  color: var(--text-2);
+}
+.note-diagram text { fill: var(--text-2); }
+/* Long inline formulas must not widen the page on a phone: each formula
+   scrolls inside its own box instead. */
+.notes-print-area .katex {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: baseline;
+}
+.notes-print-area .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.notes-print-area .katex-display > .katex {
+  display: inline;
+  max-width: none;
+  overflow: visible;
+}
+.note-formula-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.note-formula-display .katex { font-size: 1.05em; }
+.note-formula-display .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 0.25rem 0;
+}
+
 /* ── Editorial Prose (Read Mode) ── */
 .prose-editorial {
   font-family: var(--font-lora), Georgia, serif;
@@ -1279,27 +1319,86 @@
   }
 }
 
-/* ---- Print: formula handout sheet ---- */
+/* ---- Print: full chapter notes / Save as PDF ---- */
 @media print {
-  header,
+  /* Always print on a light theme, even when the student is in dark mode. */
+  :root,
+  .dark {
+    --surface-bg: #ffffff;
+    --surface-card: #ffffff;
+    --surface-inset: #f4f4f5;
+    --surface-input: #ffffff;
+    --surface-nav: #ffffff;
+    --surface-hover: rgba(24, 24, 27, 0.04);
+    --surface-overlay: rgba(24, 24, 27, 0.4);
+    --text-1: #18181b;
+    --text-2: #3f3f46;
+    --text-3: #71717a;
+    --text-4: #a1a1aa;
+    --border-1: #e4e4e7;
+    --border-2: #d4d4d8;
+    --brand: #059669;
+    --brand-hover: #047857;
+    --brand-soft: rgba(5, 150, 105, 0.08);
+    --brand-contrast: #ffffff;
+    --accent: #059669;
+    --accent-soft: rgba(5, 150, 105, 0.08);
+    --sage: #16a34a;
+    --sage-soft: rgba(22, 163, 74, 0.08);
+    --amber: #b45309;
+    --amber-soft: rgba(180, 83, 9, 0.08);
+    --danger: #dc2626;
+    --danger-soft: rgba(220, 38, 38, 0.08);
+    --shadow-card: none;
+    --shadow-pop: none;
+    --app-bg: #ffffff;
+  }
+  header:not(.chapter-header),
   footer,
   nav,
   aside,
   .no-print {
     display: none !important;
   }
+  header.chapter-header {
+    display: block !important;
+  }
   body {
     background: #fff !important;
   }
-  /* Printing yields the formula handout only */
-  #detailed-notes,
-  #rapid-revision {
-    display: none !important;
+  .paper-bg {
+    background: #fff !important;
+    padding: 0 !important;
+  }
+  .surface-card,
+  .surface-inset {
+    box-shadow: none !important;
   }
   .formula-cutout {
     break-inside: avoid;
     transform: none !important;
     box-shadow: none !important;
+  }
+  .notes-print-area {
+    break-inside: auto;
+  }
+  /* Callouts are semantic <aside>s but belong to the notes, so keep them in print. */
+  .notes-print-area aside {
+    display: block !important;
+  }
+  .notes-print-area section,
+  .notes-print-area article,
+  .notes-print-area figure,
+  .notes-print-area table,
+  .notes-print-area .break-avoid {
+    break-inside: avoid;
+  }
+  .notes-print-area h2,
+  .notes-print-area h3 {
+    break-after: avoid;
+  }
+  .note-diagram svg {
+    max-width: 100%;
   }
 }
 

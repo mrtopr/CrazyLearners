@@ -2549,8 +2549,7 @@
               "Time Delay",
               "$t$",
               "s",
-              "Must be $> 0.1 \\text{ s}$",
-              "Distance to Reflector,$d$,m,Calculated as $d = \\frac{v t}{2}$"
+              "Must be $> 0.1\\ \\text{s}$; distance to reflector $d = \\frac{vt}{2}$"
             ]
           ]
         }

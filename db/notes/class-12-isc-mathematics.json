@@ -905,7 +905,7 @@
       },
       {
         "name": "Triangle and Parallelogram Area",
-        "formula": "$\\text{Area}_{\\triangle}=\\frac{1}{2}|a\\times b|, \\quad \\text{Area}_{\\parallelogram}=|a\\times b|$",
+        "formula": "$\\text{Area}_{\\triangle}=\\frac{1}{2}|a\\times b|, \\quad \\text{Area}_{\\text{parallelogram}}=|a\\times b|$",
         "variablesAndUnits": "a and b are adjacent side vectors from a common vertex.",
         "trapOrCondition": "The factor 1/2 belongs to the triangle only."
       }

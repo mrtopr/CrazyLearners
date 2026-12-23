@@ -12777,7 +12777,7 @@
         "Law of Independent Assortment; recombination frequency in percent equals map distance in centimorgans"
       ],
       "correctIndex": 3,
-      "explanation": "Linked genes do not assort independently because they are on the same chromosome. Recombination frequency is proportional to physical distance, with 1% recombination equalling 1 cM.",
+      "explanation": "Linked genes do not assort independently because they are on the same chromosome. For short distances, recombination frequency is approximately proportional to physical distance, with 1% recombination taken as 1 cM; at long distances double crossovers make RF an underestimate.",
       "tag": "NEET"
     },
     {

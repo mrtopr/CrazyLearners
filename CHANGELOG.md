@@ -3,6 +3,26 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.3.0 — Complete study guides for six chapters (24 Dec 2026)
+
+- **Six chapters are now complete study guides:** Moving Charges and
+  Magnetism, Haloalkanes and Haloarenes, Integrals, Principles of Inheritance
+  and Variation, A Letter to God, and Financial Statements of Sole
+  Proprietorship. Each has detailed concept notes, subject-specific tools,
+  formula sheets, worked examples, important questions, MCQs, rapid revision,
+  flashcards, FAQs and a chapter checklist.
+- **Clearer explanations and corrected errors:** haloarene resonance, net
+  debtors and the old provision, recombination-frequency limits, the
+  postmaster’s role in “A Letter to God”, and a blood-group typo.
+- **Better mobile and print reading:** long formulas scroll inside their own
+  box instead of widening the page; Print / Save PDF keeps the chapter header
+  and callouts, prints in a light theme, and opens closed answers while
+  printing.
+- **Accountancy now covers the full chapter flow:** capital vs revenue items,
+  deferred revenue expenditure, operating profit, stakeholders, closing
+  entries, opening entry, and marshalling/grouping.
+- The other 571 chapters still render as before.
+
 ## v1.2.5 — Exam switch updates Practice & Tests everywhere (23 Dec 2026)
 
 - **Switching JEE ↔ NEET now changes the question bank too:** Practice and

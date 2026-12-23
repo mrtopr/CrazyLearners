@@ -59,6 +59,71 @@ export interface ChapterFAQ {
   answer: string;
 }
 
+/* ------------------------------------------------------------------ */
+/* Notes schema v2 — universal chapter structure (A–M).                */
+/* Legacy fields remain supported so all 577 existing chapters render  */
+/* unchanged while they are migrated chapter by chapter.               */
+/* ------------------------------------------------------------------ */
+
+export type CalloutVariant =
+  | 'important'
+  | 'remember'
+  | 'exam-tip'
+  | 'common-mistake'
+  | 'shortcut'
+  | 'real-life';
+
+export type NoteBlock =
+  | { type: 'text'; text: string }
+  | { type: 'bullets'; items: string[]; ordered?: boolean }
+  | { type: 'definition'; term: string; text: string }
+  | { type: 'formula'; name?: string; expression: string; note?: string }
+  | { type: 'callout'; variant: CalloutVariant; title?: string; text: string }
+  | { type: 'table'; caption?: string; headers: string[]; rows: string[][] }
+  | { type: 'steps'; title?: string; items: string[] }
+  | { type: 'derivation'; title: string; steps: string[]; result: string }
+  | { type: 'equation'; equation: string; condition?: string; note?: string }
+  | { type: 'mechanism'; title: string; steps: string[]; note?: string }
+  | { type: 'flow'; title?: string; steps: { label: string; detail?: string }[]; caption?: string }
+  | { type: 'diagram'; title: string; svg: string; caption?: string };
+
+export interface ConceptSectionV2 {
+  heading: string;
+  blocks: NoteBlock[];
+}
+
+export interface SubjectComponentV2 {
+  /** Short category label, e.g. "Derivation", "Mechanism", "Labelled diagram", "Proforma", "Timeline". */
+  kind: string;
+  title: string;
+  blocks: NoteBlock[];
+}
+
+export type FormulaSheetKind = 'formula' | 'rule' | 'definition' | 'theorem' | 'equation';
+
+export interface FormulaSheetItemV2 {
+  kind: FormulaSheetKind;
+  name: string;
+  /** Display expression using the site's $...$ KaTeX syntax. */
+  expression: string;
+  variables?: string;
+  conditions?: string;
+  examNote?: string;
+}
+
+export interface ChapterOverviewV2 {
+  introduction: string;
+  learningObjectives: string[];
+  prerequisites?: string[];
+  examRelevance?: string[];
+}
+
+export interface FlashcardV2 {
+  front: string;
+  back: string;
+  tag?: string;
+}
+
 export interface ImportantQuestion {
   question: string;
   answer: string;
@@ -101,21 +166,37 @@ export interface ManifestChapterMeta {
 }
 
 export interface ChapterNoteEntry extends ManifestChapterMeta {
+  /** 2 = universal typed-block schema. Legacy entries omit it (treated as v1). */
+  schemaVersion?: number;
   excerpt: string;
   readTime: string;
   keyTakeaway: string;
-  sections: ChapterNoteSection[];
-  formulas: ChapterFormulaItem[];
+  /* Legacy v1 fields (still authored for un-migrated chapters). */
+  sections?: ChapterNoteSection[];
+  formulas?: ChapterFormulaItem[];
   solvedExamples: ChapterSolvedExample[];
   rapidRevision: string[];
-  mnemonics: string[];
-  ncertHighlights: string[];
+  mnemonics?: string[];
+  ncertHighlights?: string[];
   faqs: ChapterFAQ[];
   updatedAt: string;
+  /* Universal schema v2 fields (A–M structure). */
+  overview?: ChapterOverviewV2;
+  quickSummary?: string[];
+  conceptNotes?: ConceptSectionV2[];
+  subjectComponents?: SubjectComponentV2[];
+  formulaSheet?: FormulaSheetItemV2[];
+  flashcards?: FlashcardV2[];
+  checklist?: string[];
   /** Exam-pattern questions with worked answers (from db/important-questions.json). */
   importantQuestions?: ImportantQuestion[];
   /** JEE/NEET-pattern MCQs with options + explanations (from db/chapter-mcqs.json). */
   mcqs?: ChapterMcq[];
+}
+
+/** True when a chapter uses the universal v2 structure and has at least one concept section. */
+export function isV2Note(note: ChapterNoteEntry): boolean {
+  return Array.isArray(note.conceptNotes) && note.conceptNotes.length > 0;
 }
 
 export interface TrackConfigItem {

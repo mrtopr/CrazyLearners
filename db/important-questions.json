@@ -678,7 +678,7 @@
   "c10-english-1-a-letter-to-god": [
     {
       "question": "Explain the irony in the ending of 'A Letter to God' with reference to Lencho's faith and the people who helped him.",
-      "answer": "The humour and pathos arise from a sharp contrast. Lencho trusts an unseen God completely and believes help must come exactly as requested, so when only seventy pesos arrive he assumes human beings must have taken the rest. In reality, the postmaster and his staff had quietly collected contributions and sent him most of the sum, making personal sacrifices without seeking thanks. The irony is that the helpers Lencho distrusts are actually his benefactors, while his innocence prevents him from recognising ordinary human kindness. The ending therefore praises hidden generosity and gently mocks literal, unquestioning belief.",
+      "answer": "The humour and pathos arise from a sharp contrast. Lencho trusts an unseen God completely and believes help must come exactly as requested, so when only seventy pesos arrive he assumes human beings must have taken the rest. In reality, the postmaster and his staff had quietly collected contributions and sent him most of the sum, making personal sacrifices without seeking thanks. The irony is that the helpers Lencho distrusts are actually his benefactors, while his innocence prevents him from recognising ordinary human kindness. The ending therefore praises hidden generosity while viewing Lencho's literal faith with gentle irony, not contempt.",
       "marks": 5,
       "tag": "Board"
     },
@@ -8750,7 +8750,7 @@
     },
     {
       "question": "In a test cross, $12\\%$ progeny are recombinant for two linked genes. What is map distance and formula used?",
-      "answer": "$RF=(\\text{recombinant offspring}/\\text{total offspring})\\times100=12\\%$. Recombination frequency is directly proportional to physical distance, and $1\\ \\text{cM}=1\\%$ recombination. Hence map distance $=12\\ \\text{cM}$. Crossing over during prophase I produces recombinants and breaks linkage. The formula is $RF=(\\text{recombinant offspring}/\\text{total offspring})\\times100$, and numerically RF percent equals map distance in centimorgans for linked genes.",
+      "answer": "$RF=(\\text{recombinant offspring}/\\text{total offspring})\\times100=12\\%$. For short distances, recombination frequency is approximately proportional to physical distance, so $1\\ \\text{cM}=1\\%$ recombination. Hence map distance $=12\\ \\text{cM}$. Crossing over during prophase I produces recombinants and breaks linkage. The formula is $RF=(\\text{recombinant offspring}/\\text{total offspring})\\times100$, and numerically RF percent equals map distance in centimorgans for linked genes; for long distances, double crossovers make RF an underestimate.",
       "marks": 2,
       "tag": "Board"
     },
@@ -11493,7 +11493,7 @@
   ],
   "c12-physics-4-moving-charges-and-magnetism": [
     {
-      "question": "Charge $q$, mass $m$, enters uniform $B$ perpendicular to $v$. Derive radius and cyclotron frequency; why speed constant?",
+      "question": "Charge $q$, mass $m$, enters uniform $B$ perpendicular to $v$. Derive radius and cyclotron angular frequency; why speed constant?",
       "answer": "Magnetic part of Lorentz force is $\\vec{F}_m=q(\\vec{v}\\times\\vec{B})$, magnitude $qvB\\sin90^\\circ=qvB$ for perpendicular entry. Crucially, this force is always perpendicular to velocity at every instant. Therefore work done over any displacement is zero because force and displacement are perpendicular, kinetic energy remains constant, and speed magnitude does not change. Only direction of velocity rotates continuously, producing uniform circular motion. Perpendicular magnetic force provides necessary centripetal force, so $qvB=mv^2/r$. Cancelling one factor of speed gives path radius $r=mv/(qB)$, measured in metre. Angular speed in circular motion satisfies $v=\\omega r$, hence $\\omega=v/r=qB/m$, measured in radian per second. This cyclotron angular frequency depends only on charge, mass and field strength, and is independent of particle speed or radius for fixed $q,m,B$. If velocity has component parallel to field, perpendicular component still circles while parallel component drifts, giving helical motion. Sign of charge reverses sense of circulation, but radius formula uses magnitudes.",
       "marks": 5,
       "tag": "Board"
@@ -14313,7 +14313,7 @@
       "tag": "Board"
     },
     {
-      "question": "Reactants of mass $10\\ \\text{g}$ and $5\\ \\text{g} form products of mass $9\\ \\text{g}$ and an unknown mass. Find the unknown mass using the Law of Conservation of Mass.",
+      "question": "Reactants of mass $10\\ \\text{g}$ and $5\\ \\text{g}$ form products of mass $9\\ \\text{g}$ and an unknown mass. Find the unknown mass using the Law of Conservation of Mass.",
       "answer": "Total reactant mass $=10+5=15\\ \\text{g}$. Mass is neither created nor destroyed, so total product mass is $15\\ \\text{g}$. Unknown mass $=15-9=6\\ \\text{g}$. Mass can neither be created nor destroyed in a chemical reaction, so total mass of reactants equals total mass of products. Add the reactant masses, then subtract the known product mass to find the unknown product mass.",
       "marks": 2,
       "tag": "Board"

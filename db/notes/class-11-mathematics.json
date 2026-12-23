@@ -1647,7 +1647,7 @@
       },
       {
         "title": "Illustrative Example 2 — Term Independent of Variable",
-        "problem": "Find the term independent of $x$ in the expansion of $\\(x^2 + \\frac{1}{x})^9$.",
+        "problem": "Find the term independent of $x$ in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^9$.",
         "solutionSteps": [
           "Identify $n=9$, $a=x^2$, $b=1/x = x^{-1}$. The general term is $T_{r+1} = {9 \\choose r} (x^2)^{9-r} (x^{-1})^r$.",
           "Simplify the power of $x$: $x^{2(9-r)} x^{-r} = x^{18 - 2r - r} = x^{18 - 3r}$.",
@@ -3029,14 +3029,14 @@
     "solvedExamples": [
       {
         "title": "Illustrative Example 1 — Finding Mean and Median from Frequency Distribution",
-        "problem": "The daily income of 50 workers is given in the following grouped data: Class Interval (in \\$): 100-150, 150-200, 200-250, 250-300. Frequencies are 10, 15, 12, 13 respectively. Calculate the mean and median income.",
+        "problem": "The daily income of 50 workers is given in the following grouped data: Class Interval (in ₹): 100-150, 150-200, 200-250, 250-300. Frequencies are 10, 15, 12, 13 respectively. Calculate the mean and median income.",
         "solutionSteps": [
           "Step 1: Calculate midpoints ($x_i$) and $\\sum f_i x_i$ for each class. $\\sum f_i = 50$.",
-          "Step 2: Calculate the Mean: $\\bar{x} = \\frac{10(125) + 15(175) + 12(225) + 13(275)}{50} = \\frac{1875}{50} = 37.5$ (Error in manual calculation, correct sum is 1875, $\\bar{x} = 37.5$ is incorrect based on data; correct calculation yields $\\bar{x} = 212.5$)",
-          "Step 3: Find Median: $N/2 = 25$. The 25th observation falls in the 150-200 class ($CF=25$). $L=150, C=10, f=15, w=50$.",
-          "Step 4: Apply Median formula: $\\text{Median} = 150 + \\left( \\frac{25 - 10}{15} \\right) \\times 50 = 150 + \\frac{15}{15} \\times 50 = 200$"
+          "Step 2: Calculate the Mean: $\\bar{x} = \\frac{10(125) + 15(175) + 12(225) + 13(275)}{50} = \\frac{1250 + 2625 + 2700 + 3575}{50} = \\frac{10150}{50} = 203$.",
+          "Step 3: Find Median: $N/2 = 25$. The cumulative frequency up to 150 is 10, so the 25th observation falls in the 150-200 class (the median class). Here $L=150$, $cf=10$, $f=15$, $h=50$.",
+          "Step 4: Apply Median formula: $\\text{Median} = 150 + \\left( \\frac{25 - 10}{15} \\right) \\times 50 = 150 + 50 = 200$."
         ],
-        "finalAnswer": "Mean Income: \\$212.5; Median Income: \\$200"
+        "finalAnswer": "Mean Income: ₹203; Median Income: ₹200"
       }
     ],
     "rapidRevision": [

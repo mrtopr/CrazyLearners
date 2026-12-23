@@ -831,7 +831,7 @@
       {
         "heading": "3. What is the significance of Molecular Orbital Theory (MOT) in bonding?",
         "paragraphs": [
-          "MOT describes bonding by combining atomic orbitals (AOs) linearly to form new molecular orbitals (MOs) which can be bonding ($\\sigma, \\pi$) or antibonding ($\\sigma^, \\pi^$). The relative stability of the molecule is determined by the filling of these MOs according to the Aufbau principle, Hund's rule, and Pauli's exclusion principle. The bond order (BO) quantifies the net bonding strength.",
+          "MOT describes bonding by combining atomic orbitals (AOs) linearly to form new molecular orbitals (MOs) which can be bonding ($\\sigma, \\pi$) or antibonding ($\\sigma^*, \\pi^*$). The relative stability of the molecule is determined by the filling of these MOs according to the Aufbau principle, Hund's rule, and Pauli's exclusion principle. The bond order (BO) quantifies the net bonding strength.",
           "The bond order is calculated using the formula $\\text{BO} = \\frac{1}{2} (\\text{Number of electrons in bonding MOs} - \\text{Number of electrons in antibonding MOs})$. A $\\text{BO} > 0$ indicates a stable molecule; $\\text{BO} = 0$ means no stable molecule can exist (e.g., $\\text{He}_2$). MOT successfully explains paramagnetism in $\\text{O}_2$ (two unpaired electrons), which simple Lewis structures fail to do."
         ],
         "bullets": [

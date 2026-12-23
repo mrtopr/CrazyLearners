@@ -1257,166 +1257,824 @@
         "externalUrl": "https://ncert.nic.in/textbook/pdf/lech201.pdf"
       }
     ],
-    "excerpt": "Master Class 12 Chemistry Haloalkanes and Haloarenes: NCERT concepts, JEE/NEET formulas, detailed reactions, and rapid revision notes for top scores.",
-    "readTime": "11 min",
-    "keyTakeaway": "Haloalkanes undergo nucleophilic substitution ($S_N1, S_N2$) and elimination reactions, while haloarenes are generally unreactive towards substitution due to resonance stabilization. Understanding the structure-reactivity relationship is crucial for competitive exams.",
-    "sections": [
+    "schemaVersion": 2,
+    "excerpt": "Classification, preparation, SN1/SN2 substitution, elimination, metal reactions and haloarene chemistry — with mechanisms, named reactions, structures, environmental notes and exam traps.",
+    "readTime": "36 min",
+    "keyTakeaway": "Haloalkanes are polar because the C–X bond is polarised, and their reactions are decided mainly by the carbon skeleton, the leaving group and the reagent. Primary substrates with strong nucleophiles favour SN2 with inversion; tertiary substrates in polar protic solvents favour SN1 through a carbocation and give racemisation. Alcoholic KOH causes β-elimination (Zaitsev’s rule). Haloarenes are far less reactive towards nucleophilic substitution because resonance gives partial double-bond character to C–X and destabilises the phenyl cation; they prefer electrophilic substitution and need harsh conditions or o/p-nitro activation for nucleophilic attack.",
+    "overview": {
+      "introduction": "Haloalkanes and haloarenes are organic compounds in which one or more hydrogen atoms of an alkane or arene are replaced by halogen atoms. You will study how they are named and classified, how they are prepared from alcohols and hydrocarbons, and why their reactions depend on the position of the halogen and the solvent. The chapter gives a comparative mechanistic picture of SN1, SN2 and elimination reactions, then explains why chlorobenzene behaves very differently from chloroethane. You will also meet important polyhalogen compounds such as chloroform, carbon tetrachloride, freons and DDT.",
+      "learningObjectives": [
+        "Classify haloalkanes and haloarenes as primary, secondary, tertiary, geminal, vicinal, allylic, benzylic, vinylic or aryl halides and name them by IUPAC rules.",
+        "Explain how C–X bond polarity, bond strength and molecular mass affect physical properties and reactivity.",
+        "Describe preparation from alcohols, alkenes/arenes and halogen-exchange reactions.",
+        "Distinguish SN1 and SN2 by mechanism, rate law, substrate order, solvent, stereochemistry and carbocation stability.",
+        "Predict elimination products using Zaitsev’s and Hofmann’s rules, and write reactions with metals such as Wurtz and Grignard formation.",
+        "Explain the structure, reactivity, electrophilic substitution and unusual nucleophilic substitution of haloarenes.",
+        "State the preparation, properties, uses and hazards of chloroform, carbon tetrachloride, freons and DDT."
+      ],
+      "prerequisites": [
+        "IUPAC naming and isomerism of alkanes, alkenes and benzene",
+        "Electronegativity, dipole moment and bond enthalpy",
+        "Carbocation stability and inductive, resonance and hyperconjugation effects",
+        "Basics of nucleophilic substitution and elimination from Class 11 Organic Chemistry"
+      ],
+      "examRelevance": [
+        "CBSE board: reasoning questions on SN1/SN2, stereochemical inversion vs racemisation, haloarene reactivity, chloroform preparation and environmental effects.",
+        "NEET: substrate/reagent matching, major elimination products, relative boiling points and C–X bond strength.",
+        "JEE Main: carbocation rearrangements, ambident nucleophiles, SNAr activation by nitro groups, Wurtz and Grignard stoichiometry."
+      ]
+    },
+    "quickSummary": [
+      "Haloalkanes: carbon bearing halogen is $sp^3$; classified $1^\\circ,2^\\circ,3^\\circ$, geminal/vicinal, allylic/benzylic. Haloarenes: halogen attached directly to an $sp^2$ aromatic carbon.",
+      "C–X bond is polar: $\\delta^+$ on carbon, $\\delta^-$ on halogen. Bond strength order $\\mathrm{C{-}F>C{-}Cl>C{-}Br>C{-}I}$; reactivity towards breaking C–X follows the reverse order.",
+      "SN2: one-step, bimolecular, rate $=k[\\mathrm{RX}][\\mathrm{Nu}^-]$, backside attack gives inversion; favoured by $1^\\circ$ substrate, strong nucleophile and polar aprotic solvent.",
+      "SN1: two-step, unimolecular, rate $=k[\\mathrm{RX}]$, carbocation intermediate gives racemisation; favoured by $3^\\circ$ substrate, weak nucleophile and polar protic solvent.",
+      "Alcoholic KOH gives β-elimination; Zaitsev’s rule gives the more substituted alkene, while a bulky base gives the Hofmann (less substituted) product.",
+      "Haloarenes are much less reactive to nucleophilic substitution due to resonance, $sp^2$ carbon and unstable phenyl cation. They undergo electrophilic substitution; o/p $\\mathrm{{-}NO_2}$ activates SNAr.",
+      "Chloroform is prepared from ethanol or acetone with bleaching powder, oxidised by air/light to phosgene, and stored in a dark bottle with ethanol."
+    ],
+    "conceptNotes": [
       {
-        "heading": "1. Structure, Nomenclature, and Classification of Haloalkanes",
-        "paragraphs": [
-          "Haloalkanes are organic compounds derived from alkanes where one or more hydrogen atoms are replaced by halogen atoms (F, Cl, Br, I). Nomenclature follows IUPAC rules, treating the halogen as a substituent (e.g., chloroethane). Classification depends on the number of halogen atoms (mono-, di-, trihaloalkanes) and the carbon atom to which the halogen is attached (primary $1^\\circ$, secondary $2^\\circ$, tertiary $3^\\circ$).",
-          "The physical properties, such as boiling points, generally increase with increasing molecular mass of the halogen due to stronger London dispersion forces, although polarity also plays a role in intermolecular forces. The C-X bond strength decreases in the order C-F > C-Cl > C-Br > C-I, influencing reactivity."
-        ],
-        "bullets": [
-          "Halogens are electron-withdrawing groups, polarizing the C-X bond.",
-          "Primary, secondary, and tertiary structures dictate reaction mechanisms ($S_N2$ favors $1^\\circ$, $S_N1$ favors $3^\\circ$)."
-        ],
-        "table": {
-          "caption": "Comparison of Haloalkane Reactivity",
-          "headers": [
-            "Structure Type",
-            "Favored Mechanism",
-            "Rate Determinant"
-          ],
-          "rows": [
-            [
-              "Primary ($1^\\circ$)",
-              "$S_N2$",
-              "Steric hindrance (low)"
+        "heading": "Classification, Nomenclature and Structure of Haloalkanes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Haloalkanes are formed by replacing one or more hydrogen atoms of an alkane with halogen atoms (F, Cl, Br, I). The general formula of a monohaloalkane is $\\mathrm{R{-}X}$. If the halogen is attached directly to an $sp^2$ carbon of an aromatic ring, the compound is a haloarene (aryl halide), such as chlorobenzene, $\\mathrm{C_6H_5Cl}$."
+          },
+          {
+            "type": "definition",
+            "term": "Classification by carbon and by halogen position",
+            "text": "A primary ($1^\\circ$), secondary ($2^\\circ$) or tertiary ($3^\\circ$) haloalkane has the halogen on a carbon attached to one, two or three other carbon atoms. Geminal dihalides have both halogens on the same carbon (e.g. $\\mathrm{CH_3CHCl_2}$); vicinal dihalides have halogens on adjacent carbons (e.g. $\\mathrm{ClCH_2CH_2Cl}$). Allylic halides have X on an $sp^3$ carbon next to a C=C bond; benzylic halides have X on an $sp^3$ carbon next to a benzene ring; vinylic halides have X directly on an alkene carbon; aryl halides have X on an aromatic ring."
+          },
+          {
+            "type": "table",
+            "caption": "Structural types of halogen-containing organic compounds",
+            "headers": [
+              "Type",
+              "General feature",
+              "Example and IUPAC name"
             ],
-            [
-              "Tertiary ($3^\\circ$)",
-              "$S_N1$",
-              "Carbocation stability (high)"
+            "rows": [
+              [
+                "Primary haloalkane",
+                "X on $1^\\circ$ carbon",
+                "$\\mathrm{CH_3CH_2Cl}$ — chloroethane"
+              ],
+              [
+                "Secondary haloalkane",
+                "X on $2^\\circ$ carbon",
+                "$\\mathrm{CH_3CHClCH_3}$ — 2-chloropropane"
+              ],
+              [
+                "Tertiary haloalkane",
+                "X on $3^\\circ$ carbon",
+                "$\\mathrm{(CH_3)_3CCl}$ — 2-chloro-2-methylpropane"
+              ],
+              [
+                "Geminal dihalide",
+                "Both X on same carbon",
+                "$\\mathrm{CH_3CHCl_2}$ — 1,1-dichloroethane"
+              ],
+              [
+                "Vicinal dihalide",
+                "X on adjacent carbons",
+                "$\\mathrm{ClCH_2CH_2Cl}$ — 1,2-dichloroethane"
+              ],
+              [
+                "Allylic halide",
+                "X on carbon next to C=C",
+                "$\\mathrm{CH_2{=}CHCH_2Cl}$ — 3-chloroprop-1-ene"
+              ],
+              [
+                "Benzylic halide",
+                "X on carbon next to arene",
+                "$\\mathrm{C_6H_5CH_2Cl}$ — (chloromethyl)benzene"
+              ],
+              [
+                "Vinylic halide",
+                "X directly on C=C carbon",
+                "$\\mathrm{CH_2{=}CHCl}$ — chloroethene"
+              ],
+              [
+                "Aryl halide (haloarene)",
+                "X directly on aromatic carbon",
+                "$\\mathrm{C_6H_5Cl}$ — chlorobenzene"
+              ]
             ]
-          ]
-        }
-      },
-      {
-        "heading": "2. Nucleophilic Substitution Reactions ($S_N1$ vs $S_N2$)",
-        "paragraphs": [
-          "Nucleophilic substitution reactions involve the replacement of the halogen atom by a nucleophile ($Nu^-$). The mechanism is governed by the substrate structure and the nature of the nucleophile/solvent. $S_N2$ is a concerted, single-step reaction with backside attack, leading to inversion of configuration. $S_N1$ is a two-step process involving a carbocation intermediate, leading to racemization if the starting material is chiral.",
-          "The choice between $S_N1$ and $S_N2$ is critical: $S_N2$ is favored by strong nucleophiles and less sterically hindered substrates (e.g., $1^\\circ$), while $S_N1$ is favored by weak nucleophiles and stable carbocations (e.g., $3^\\circ$) in polar protic solvents like water or ethanol."
-        ],
-        "bullets": [
-          "Stereochemistry: $S_N2$ = Inversion; $S_N1$ = Racemization.",
-          "Solvent effect: Polar protic solvents stabilize carbocations ($S_N1$); Polar aprotic solvents favor $S_N2$ (e.g., Acetone)."
+          },
+          {
+            "type": "text",
+            "text": "Nomenclature follows IUPAC rules: the halogen is a substituent named fluoro-, chloro-, bromo- or iodo-, and the longest chain containing the maximum number of principal functional groups is selected. For example, $\\mathrm{CH_3CH_2CH_2Br}$ is 1-bromopropane and $\\mathrm{CH_3CHBrCH_2CH_3}$ is 2-bromobutane. The C–X bond in haloalkanes is polar because halogen is more electronegative than carbon: carbon carries a partial positive charge ($\\delta^+$) and halogen a partial negative charge ($\\delta^-$). This polarity makes the carbon electrophilic and allows nucleophiles to attack."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "Bond strength decreases down the halogen group: $\\mathrm{C{-}F>C{-}Cl>C{-}Br>C{-}I}$. C–I is the weakest and breaks most easily in heterolysis; C–F is the strongest.",
+              "For the same alkyl group and different halogens, boiling point increases in the order $\\mathrm{R{-}F<R{-}Cl<R{-}Br<R{-}I}$ because molecular mass and London dispersion forces increase.",
+              "For isomeric haloalkanes, boiling point decreases with branching: a more compact branched molecule has less surface contact and weaker dispersion forces.",
+              "Density also increases from fluoride to iodide, while branching generally lowers boiling point and density."
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "Bond strength and reactivity are opposite trends. C–I is the weakest bond, so RI gives the fastest $S_N1$ or $S_N2$ reaction when substrate structure is kept the same. C–F is strongest and least reactive towards breaking, although it gives a strong dipole."
+          }
         ]
       },
       {
-        "heading": "3. Elimination Reactions (Dehydrohalogenation)",
-        "paragraphs": [
-          "Haloalkanes can undergo elimination reactions, typically using a strong base like alcoholic KOH, to form alkenes. This is known as dehydrohalogenation. The reaction follows Zaitsev's rule, which states that the major product will be the more substituted (more stable) alkene. Hofmann's rule applies when a bulky base is used, favoring the less substituted alkene.",
-          "The general reaction involves the removal of a hydrogen atom and the halogen atom from adjacent carbons ($\\beta$-elimination). The reaction conditions (heat, strong base) drive the equilibrium towards the alkene product, often favoring $E2$ over $E1$ under controlled conditions."
-        ],
-        "bullets": [
-          "Zaitsev's Rule: More substituted alkene is major product.",
-          "Hofmann's Rule: Less substituted alkene is major product (bulky base)."
+        "heading": "Preparation of Haloalkanes",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The main laboratory routes start from alcohols or hydrocarbons. From alcohols, the OH group is replaced by halogen using hydrogen halide, phosphorus halides or thionyl chloride. From hydrocarbons, alkenes undergo addition of HX or X2, and arenes or allylic/benzylic positions undergo substitution under suitable conditions."
+          },
+          {
+            "type": "bullets",
+            "items": [
+              "From alcohols with HX: $\\mathrm{ROH+HX\\rightarrow RX+H_2O}$. Order of reactivity of HX is $\\mathrm{HI>HBr>HCl}$. HCl needs anhydrous $\\mathrm{ZnCl_2}$ (Lucas reagent); $1^\\circ$ alcohols need heat, $3^\\circ$ react readily at room temperature.",
+              "With phosphorus halides: $\\mathrm{3ROH+PCl_3\\rightarrow 3RX+H_3PO_3}$; $\\mathrm{ROH+PCl_5\\rightarrow RX+POCl_3+HCl}$. PCl5 converts even $1^\\circ$ alcohols readily.",
+              "With thionyl chloride (best laboratory method): $\\mathrm{ROH+SOCl_2\\rightarrow RCl+SO_2\\uparrow+HCl\\uparrow}$. Both by-products are gases, so the haloalkane is easy to purify.",
+              "From alkenes: addition of HX follows Markovnikov’s rule (H adds to carbon with more hydrogens). In the presence of peroxide, HBr adds anti-Markovnikov (peroxide effect is observed only with HBr).",
+              "Allylic and benzylic halogenation: $\\mathrm{CH_3CH{=}CH_2+Cl_2\\xrightarrow{h\\nu,\\,773\\,K} ClCH_2CH{=}CH_2+HCl}$ (allylic substitution); benzylic substitution similarly occurs with boiling toluene and Cl2 under light.",
+              "Halogen exchange: Finkelstein reaction converts alkyl chloride or bromide to alkyl iodide using NaI in dry acetone ($\\mathrm{RX+NaI\\xrightarrow{dry\\,acetone} RI+NaX}$). Swarts reaction prepares alkyl fluorides using AgF, $\\mathrm{SbF_3}$ or $\\mathrm{Hg_2F_2}$."
+            ]
+          },
+          {
+            "type": "equation",
+            "equation": "$\\mathrm{CH_3CH_2OH + SOCl_2 \\longrightarrow CH_3CH_2Cl + SO_2\\uparrow + HCl\\uparrow}$",
+            "condition": "Thionyl chloride route; gaseous by-products make purification easy.",
+            "note": "This is preferred over PCl5 for preparing chloroalkanes in the laboratory."
+          },
+          {
+            "type": "callout",
+            "variant": "remember",
+            "text": "Markovnikov addition of HX to an alkene puts H on the carbon with more hydrogens (more stable carbocation pathway). The peroxide effect (anti-Markovnikov) is shown by HBr, not by HCl or HI."
+          }
         ]
       },
       {
-        "heading": "4. Reactivity of Haloarenes",
-        "paragraphs": [
-          "Haloarenes (e.g., chlorobenzene) are significantly less reactive towards nucleophilic substitution compared to haloalkanes. This reduced reactivity stems from the resonance stabilization provided by the benzene ring, which delocalizes the partial positive charge on the carbon bearing the halogen, making it less electrophilic.",
-          "Substitution reactions on haloarenes usually require harsh conditions (high temperature, high pressure) or proceed via specialized mechanisms like nucleophilic aromatic substitution ($S_NAr$), which is facilitated by strong electron-withdrawing groups (like $-\\text{NO}_2$) ortho or para to the halogen, activating the ring."
-        ],
-        "bullets": [
-          "Resonance stabilization decreases electrophilicity at the halogen site.",
-          "Activation for $S_NAr$ requires electron-withdrawing groups on the ring."
+        "heading": "Nucleophilic Substitution: SN1 vs SN2 Mechanisms",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "The characteristic reaction of haloalkanes is nucleophilic substitution, in which a nucleophile replaces the halide ion: $\\mathrm{R{-}X+Nu^-\\rightarrow R{-}Nu+X^-}$. The halogen leaves as $\\mathrm{X^-}$ (a good leaving group). Whether the reaction follows the SN2 or SN1 pathway depends on the substrate, nucleophile, solvent and leaving group."
+          },
+          {
+            "type": "definition",
+            "term": "SN2 reaction",
+            "text": "A bimolecular nucleophilic substitution in which the nucleophile attacks the carbon from the side opposite the leaving group in a single concerted step. The transition state has both Nu and X partially bonded to carbon. Rate $=k[\\mathrm{RX}][\\mathrm{Nu}^-]$, and a chiral substrate gives inversion of configuration (Walden inversion)."
+          },
+          {
+            "type": "definition",
+            "term": "SN1 reaction",
+            "text": "A unimolecular nucleophilic substitution that proceeds in two steps: slow heterolysis of C–X gives a planar carbocation, then fast attack of the nucleophile. Rate $=k[\\mathrm{RX}]$. A chiral substrate gives racemisation because the planar carbocation can be attacked from either face."
+          },
+          {
+            "type": "table",
+            "caption": "SN1 vs SN2: mechanism and conditions",
+            "headers": [
+              "Feature",
+              "SN1",
+              "SN2"
+            ],
+            "rows": [
+              [
+                "Molecularity and steps",
+                "Unimolecular; two steps",
+                "Bimolecular; one concerted step"
+              ],
+              [
+                "Rate law",
+                "$\\text{Rate}=k[\\mathrm{RX}]$",
+                "$\\text{Rate}=k[\\mathrm{RX}][\\mathrm{Nu}^-]$"
+              ],
+              [
+                "Substrate order",
+                "$3^\\circ>2^\\circ>1^\\circ$ (carbocation stability)",
+                "$1^\\circ>2^\\circ>3^\\circ$ (steric hindrance)"
+              ],
+              [
+                "Nucleophile",
+                "Weak nucleophile is enough; often the solvent",
+                "Strong nucleophile needed"
+              ],
+              [
+                "Solvent",
+                "Polar protic (water, ethanol) stabilises carbocation",
+                "Polar aprotic (acetone, DMSO, DMF) keeps nucleophile reactive"
+              ],
+              [
+                "Intermediate",
+                "Carbocation (may rearrange)",
+                "No intermediate; one transition state"
+              ],
+              [
+                "Stereochemistry",
+                "Racemisation of a chiral substrate",
+                "Inversion of configuration"
+              ],
+              [
+                "Leaving group",
+                "Better leaving group speeds both pathways",
+                "Better leaving group speeds the reaction"
+              ]
+            ]
+          },
+          {
+            "type": "text",
+            "text": "Carbocation stability follows $3^\\circ>2^\\circ>1^\\circ>\\mathrm{CH_3^+}$ because alkyl groups donate electron density by inductive effect and stabilise the positive charge through hyperconjugation. Allylic and benzylic carbocations are also stabilised by resonance. Vinylic and aryl cations are much less stable because the positive charge sits on an $sp^2$ carbon with greater s-character."
+          },
+          {
+            "type": "text",
+            "text": "The nature of the nucleophile matters. Strong nucleophiles such as $\\mathrm{CN^-}$, $\\mathrm{OH^-}$, $\\mathrm{RO^-}$ and $\\mathrm{I^-}$ favour SN2. Weak nucleophiles such as $\\mathrm{H_2O}$ and $\\mathrm{CH_3OH}$ favour SN1, especially with tertiary substrates. Polar protic solvents hydrogen-bond to anions and stabilise carbocations; polar aprotic solvents do not solvate anions strongly and leave nucleophiles more reactive."
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Do not write “SN1 always gives exactly 50:50 racemate”. In practice some ion-pair shielding may favour one side, so the product is racemic or nearly racemic. For exam answers, say “racemisation” for a simple chiral substrate. Also remember SN2 gives inversion, not retention."
+          }
+        ]
+      },
+      {
+        "heading": "Elimination, Metal Reactions and Other Conversions",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Haloalkanes with a β-hydrogen undergo β-elimination when treated with a strong base in alcoholic solution, forming an alkene. This is dehydrohalogenation: the halogen leaves from the α-carbon and a hydrogen from the β-carbon, and the base removes that hydrogen. With alcoholic KOH and heat the E2 pathway usually dominates."
+          },
+          {
+            "type": "formula",
+            "name": "Zaitsev vs Hofmann elimination",
+            "expression": "$\\text{Zaitsev: more substituted alkene (major)} \\qquad \\text{Hofmann: less substituted alkene (bulky base)}$",
+            "note": "Zaitsev’s rule applies when the base is small (e.g. $\\mathrm{KOH}$); bulky bases such as potassium tert-butoxide favour Hofmann product."
+          },
+          {
+            "type": "text",
+            "text": "Elimination is favoured by high temperature, strong bulky bases and tertiary substrates. Substitution is favoured by aqueous KOH (OH− acts as nucleophile), while alcoholic KOH (alkoxide-like conditions) favours elimination. A strong base such as $\\mathrm{C_2H_5O^-}$ in ethanol is also a good nucleophile: with tertiary substrates elimination dominates, while primary substrates often give substitution, so the substrate and conditions must be read together."
+          },
+          {
+            "type": "text",
+            "text": "Reactions with metals. Haloalkanes react with magnesium in dry ether to form Grignard reagents, $\\mathrm{R{-}Mg{-}X}$. The reaction must be kept completely dry because Grignard reagents are destroyed by water, alcohols or acids: $\\mathrm{R{-}Mg{-}X+H_2O\\rightarrow R{-}H+Mg(OH)X}$. With sodium in dry ether, two molecules of RX couple (Wurtz reaction): $\\mathrm{2R{-}X+2Na\\xrightarrow{dry\\,ether} R{-}R+2NaX}$. Wurtz is best for symmetrical alkanes; side products such as alkenes and coupling at other positions make it less useful for unsymmetrical alkanes. Haloarenes can couple with alkyl halides under Wurtz–Fittig conditions to give alkylbenzenes."
+          },
+          {
+            "type": "text",
+            "text": "Haloalkanes also undergo Friedel–Crafts alkylation with benzene in the presence of anhydrous $\\mathrm{AlCl_3}$: $\\mathrm{C_6H_6+R{-}X\\xrightarrow{AlCl_3} C_6H_5{-}R+HX}$. The electrophile is a carbocation or polarised complex, so rearranged products can form, and polyalkylation is a problem."
+          },
+          {
+            "type": "table",
+            "caption": "Reagent-to-product map for R–X",
+            "headers": [
+              "Reagent / conditions",
+              "Main product",
+              "Key point"
+            ],
+            "rows": [
+              [
+                "Aq. KOH, heat",
+                "$\\mathrm{ROH}$",
+                "Nucleophilic substitution"
+              ],
+              [
+                "Alc. KOH, heat",
+                "Alkene",
+                "β-elimination; Zaitsev major"
+              ],
+              [
+                "NaCN / KCN",
+                "$\\mathrm{RCN}$",
+                "Cyanide, C–C bond formation"
+              ],
+              [
+                "AgCN",
+                "$\\mathrm{RNC}$",
+                "Isocyanide (ambident nucleophile)"
+              ],
+              [
+                "$\\mathrm{NaOR}$",
+                "Ether $\\mathrm{ROR}$",
+                "Williamson ether synthesis"
+              ],
+              [
+                "$\\mathrm{NH_3}$",
+                "$\\mathrm{RNH_2}$",
+                "Amine formation (excess NH3 limits multiple alkylation)"
+              ],
+              [
+                "Mg, dry ether",
+                "$\\mathrm{RMgX}$",
+                "Grignard reagent; moisture-free"
+              ],
+              [
+                "Na, dry ether",
+                "$\\mathrm{R{-}R}$",
+                "Wurtz coupling (symmetrical alkane)"
+              ],
+              [
+                "AgNO2",
+                "$\\mathrm{RNO_2}$ (nitroalkane)",
+                "AgCN/AgNO2 favour N-attack; NaNO2 gives alkyl nitrite"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "exam-tip",
+            "text": "Read the solvent in the reagent: “aq. KOH” means substitution to alcohol; “alc. KOH” means elimination to alkene. With a tertiary halide, remember that E2 can compete with SN1 even in protic solvent, so warming favours elimination."
+          }
+        ]
+      },
+      {
+        "heading": "Haloarenes: Structure, Reactivity and Reactions",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Chlorobenzene is prepared by electrophilic chlorination of benzene with chlorine in the presence of anhydrous $\\mathrm{FeCl_3}$ (or $\\mathrm{AlCl_3}$); bromobenzene is prepared similarly with bromine and $\\mathrm{FeBr_3}$. In chlorobenzene the C–Cl bond is shorter and stronger than in chloroethane because one lone pair on Cl is delocalised into the benzene ring, giving partial double-bond character."
+          },
+          {
+            "type": "text",
+            "text": "In chlorobenzene the chlorine lone pair donates into the ring by resonance, so the C–Cl bond gains partial double-bond character: chlorine carries partial positive character while the ortho and para ring carbons gain electron density. The inductive pull of chlorine still leaves the halogen-bearing carbon electron-poor, but the strengthened C–Cl bond makes it much less electrophilic than in a haloalkane. Additional reasons for low reactivity of haloarenes towards nucleophilic substitution: (i) the carbon is $sp^2$ hybridised and more tightly holds electrons; (ii) backside attack by a nucleophile is blocked by the ring; (iii) the phenyl cation formed by C–Cl heterolysis is very unstable; (iv) the electron-rich ring repels incoming nucleophiles."
+          },
+          {
+            "type": "formula",
+            "name": "Partial double-bond character of aryl C–X",
+            "expression": "$\\mathrm{C_6H_5{-}Cl \\;\\longleftrightarrow\\; C_6H_5^-{-}Cl^+}$ (representative resonance contributors)",
+            "note": "The chlorine lone pair donates into the ring, strengthening C–X and placing negative charge at the ortho/para positions. This resonance stabilisation is different from heterolysis into a phenyl cation."
+          },
+          {
+            "type": "text",
+            "text": "Electrophilic substitution. Halogen is ortho/para directing because its lone pair donates electron density to the ring by resonance, although it is overall slightly deactivating by inductive withdrawal. Chlorobenzene gives mainly o- and p-chloronitrobenzene on nitration with conc. $\\mathrm{HNO_3}$/conc. $\\mathrm{H_2SO_4}$, o- and p-chlorobenzenesulphonic acid on sulphonation, and o/p-chloroalkylbenzenes or acylbenzenes in Friedel–Crafts reactions. The halogen remains attached to the ring."
+          },
+          {
+            "type": "text",
+            "text": "Nucleophilic substitution of haloarenes. Under harsh conditions, chlorobenzene reacts with NaOH at about 623 K and 300 atm to give sodium phenoxide, which gives phenol on acidification (Dow process). Aryl chlorides also react with Mg in dry ether to give Grignard reagents and with Na in dry ether to give biphenyl? Aryl halide + 2Na + aryl? Under Wurtz–Fittig reaction, chlorobenzene + 2Na + $\\mathrm{CH_3Cl}$ gives toluene; with chlorobenzene alone, biphenyl is formed."
+          },
+          {
+            "type": "text",
+            "text": "Nucleophilic aromatic substitution (SNAr) becomes much easier when strongly electron-withdrawing groups such as $\\mathrm{{-}NO_2}$ are present at the ortho or para position. For example, p-nitrochlorobenzene reacts with aqueous NaOH at about 443 K under pressure to give p-nitrophenol. The o/p-nitro group stabilises the negative charge in the Meisenheimer intermediate by resonance; a meta-nitro group cannot stabilise this intermediate as effectively, so p-nitrochlorobenzene is much more reactive than m-nitrochlorobenzene or chlorobenzene."
+          },
+          {
+            "type": "table",
+            "caption": "Haloalkane vs haloarene reactivity",
+            "headers": [
+              "Property / reaction",
+              "Haloalkane (e.g. $\\mathrm{C_2H_5Cl}$)",
+              "Haloarene (e.g. $\\mathrm{C_6H_5Cl}$)"
+            ],
+            "rows": [
+              [
+                "Carbon hybridisation",
+                "$sp^3$",
+                "$sp^2$"
+              ],
+              [
+                "C–X bond",
+                "Longer, weaker, more polar",
+                "Shorter, stronger due to partial double bond"
+              ],
+              [
+                "Nucleophilic substitution",
+                "Readily with aq. KOH/AgNO2 etc.",
+                "Very slow; harsh conditions or o/p-NO2 needed"
+              ],
+              [
+                "Electrophilic substitution",
+                "Not typical",
+                "Yes; halogen is o/p directing"
+              ],
+              [
+                "Typical mechanism",
+                "SN1 or SN2",
+                "SNAr with strong activation; otherwise no reaction"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "common-mistake",
+            "text": "Chlorobenzene is less reactive than chloroethane towards nucleophilic substitution, but it is not completely inert. It reacts with NaOH at 623 K/300 atm, and activated nitrochlorobenzenes undergo SNAr under milder conditions."
+          }
+        ]
+      },
+      {
+        "heading": "Polyhalogen Compounds and Environmental Effects",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Polyhalogen compounds contain more than one halogen atom per molecule and have many industrial uses, but several are hazardous or persistent pollutants. Chloroform ($\\mathrm{CHCl_3}$) is prepared industrially by distilling ethanol or acetone with bleaching powder (which provides $\\mathrm{Cl_2}$ and alkali), followed by washing and drying. In the laboratory it is a colourless, sweet-smelling heavy liquid, formerly used as an anaesthetic but now avoided because it damages liver and other organs."
+          },
+          {
+            "type": "text",
+            "text": "Chloroform is slowly oxidised by air and light to phosgene, a very poisonous gas: $\\mathrm{2CHCl_3+O_2\\xrightarrow{light} 2COCl_2+2HCl}$. For this reason it is stored in dark-coloured bottles, kept completely filled, and a small amount of ethanol is added to convert any phosgene formed into harmless diethyl carbonate. The ethanol is a stabiliser: it converts phosgene into diethyl carbonate as it forms, rather than preventing oxidation completely. Carbon tetrachloride ($\\mathrm{CCl_4}$) is a non-polar solvent used for dry cleaning and in fire extinguishers, but it is toxic and contributes to ozone depletion; it is no longer recommended for common use."
+          },
+          {
+            "type": "text",
+            "text": "Freons are chlorofluorocarbons (CFCs) such as $\\mathrm{CCl_2F_2}$ and $\\mathrm{CCl_3F}$. They are unreactive, non-toxic and used as refrigerants and propellants, but in the stratosphere UV light releases chlorine radicals that destroy ozone molecules. DDT (p,p′-dichlorodiphenyltrichloroethane) is an insecticide that is effective against malaria-carrying mosquitoes but is non-biodegradable, accumulates in fatty tissues and biomagnifies through food chains; its use is now banned or severely restricted in many countries."
+          },
+          {
+            "type": "table",
+            "caption": "Important polyhalogen compounds: uses and hazards",
+            "headers": [
+              "Compound",
+              "Key preparation/feature",
+              "Important uses",
+              "Hazard / note"
+            ],
+            "rows": [
+              [
+                "Chloroform $\\mathrm{CHCl_3}$",
+                "Ethanol/acetone + bleaching powder; stored with ethanol in dark bottle",
+                "Former anaesthetic, solvent",
+                "Liver toxicity; oxidises to phosgene in air/light"
+              ],
+              [
+                "Carbon tetrachloride $\\mathrm{CCl_4}$",
+                "Chlorination of methane; non-polar tetrahedral molecule",
+                "Dry cleaning, fire extinguisher (older use)",
+                "Toxic; ozone-depleting; restricted"
+              ],
+              [
+                "Freons (CFCs)",
+                "Chlorofluorocarbons, e.g. $\\mathrm{CCl_2F_2}$",
+                "Refrigerants, propellants",
+                "Ozone depletion by Cl radicals"
+              ],
+              [
+                "DDT",
+                "Organochlorine insecticide",
+                "Malaria control (historically)",
+                "Non-biodegradable; biomagnification; restricted"
+              ]
+            ]
+          },
+          {
+            "type": "callout",
+            "variant": "real-life",
+            "text": "The CFC–ozone story shows why a chemically inert compound can still be an environmental problem. CFCs survive in the lower atmosphere long enough to reach the stratosphere, where UV light breaks them into chlorine radicals that catalytically destroy ozone."
+          }
         ]
       }
     ],
-    "formulas": [
+    "subjectComponents": [
       {
-        "name": "General Substitution Reaction",
-        "formula": "$R-X + Nu^- \\rightarrow R-Nu + X^-$",
-        "variablesAndUnits": "R: Alkyl group; X: Halogen; Nu-: Nucleophile; Units are molecular/stoichiometric.",
-        "trapOrCondition": "The rate depends on the mechanism ($S_N1$ rate $\\propto$ Carbocation stability; $S_N2$ rate $\\propto$ Nucleophile strength and steric hindrance)."
+        "kind": "Mechanism",
+        "title": "SN2 mechanism — concerted backside attack",
+        "blocks": [
+          {
+            "type": "mechanism",
+            "title": "One-step bimolecular substitution",
+            "steps": [
+              "The nucleophile approaches the electrophilic carbon from the side opposite the C–X bond (backside attack).",
+              "Simultaneously, the C–Nu bond begins to form while the C–X bond begins to break. There is a single pentacoordinate transition state with Nu and X partially bonded and three groups roughly planar.",
+              "The C–X bond breaks completely and X− leaves; the three non-reacting groups invert like an umbrella, so the configuration at carbon inverts (Walden inversion).",
+              "Rate $=k[\\mathrm{RX}][\\mathrm{Nu}^-]$. Both species appear in the rate law, which is why the mechanism is bimolecular."
+            ],
+            "note": "Favoured by $1^\\circ$ substrates, strong nucleophiles and polar aprotic solvents. A chiral substrate gives an inverted configuration, not a racemate."
+          }
+        ]
       },
       {
-        "name": "Zaitsev's Rule Application",
-        "formula": "$Major Product = Most Substituted Alkene$",
-        "variablesAndUnits": "N/A (Conceptual Rule)",
-        "trapOrCondition": "Confuse Zaitsev (thermodynamic control) with Hofmann (kinetic control using bulky bases)."
+        "kind": "Mechanism",
+        "title": "SN1 mechanism — carbocation intermediate",
+        "blocks": [
+          {
+            "type": "mechanism",
+            "title": "Two-step unimolecular substitution",
+            "steps": [
+              "Slow heterolysis of the C–X bond gives a carbocation and a halide ion. This is the rate-determining step: rate $=k[\\mathrm{RX}]$.",
+              "The carbocation is planar ($sp^2$) with an empty p orbital, so a nucleophile can attack from either face with equal probability.",
+              "Fast attack of the nucleophile (often the solvent) gives the substitution product. Attack from both faces leads to racemisation if the starting halide was chiral.",
+              "If a more stable carbocation can form by a 1,2-hydride or methyl shift, rearrangement may occur before nucleophilic attack."
+            ],
+            "note": "Favoured by $3^\\circ$ and benzylic/allylic substrates, weak nucleophiles and polar protic solvents. Reactivity order $3^\\circ>2^\\circ>1^\\circ$."
+          }
+        ]
       },
       {
-        "name": "C-X Bond Strength Order",
-        "formula": "$C-F > C-Cl > C-Br > C-I$",
-        "variablesAndUnits": "Bond Dissociation Energy (kJ/mol)",
-        "trapOrCondition": "Bond strength dictates ease of heterolysis; weaker bonds (C-I) react faster in $S_N1$."
+        "kind": "Mechanism",
+        "title": "Electrophilic chlorination of benzene",
+        "blocks": [
+          {
+            "type": "mechanism",
+            "title": "Formation of chlorobenzene with anhydrous FeCl3",
+            "steps": [
+              "Chlorine reacts with the Lewis acid $\\mathrm{FeCl_3}$ to generate a strongly electrophilic chloronium species ($\\mathrm{Cl^+}$ equivalent).",
+              "The benzene π electron cloud attacks the electrophile, forming a non-aromatic carbocation intermediate (arenium ion) with the positive charge delocalised over the ring.",
+              "A chloride ion from $\\mathrm{FeCl_4^-}$ removes the proton from the carbon bearing both H and Cl, restoring aromaticity.",
+              "The products are chlorobenzene and HCl; $\\mathrm{FeCl_3}$ is regenerated. The halogen is ortho/para directing in later substitutions."
+            ],
+            "note": "The rate of electrophilic substitution is accelerated by electron-donating groups and slowed by strong electron-withdrawing groups."
+          }
+        ]
       },
       {
-        "name": "SN2 Stereochemical Outcome",
-        "formula": "$Configuration Inversion$",
-        "variablesAndUnits": "N/A (Stereochemical descriptor)",
-        "trapOrCondition": "Always backside attack; never racemization."
+        "kind": "Labelled Diagram",
+        "title": "SN2 backside attack vs SN1 planar carbocation",
+        "blocks": [
+          {
+            "type": "diagram",
+            "title": "Stereochemical outcome of SN2 and SN1 substitution",
+            "caption": "Left: SN2 is a one-step backside attack; the three groups invert like an umbrella and a chiral substrate gives inversion. Right: SN1 goes through a planar carbocation, so nucleophilic attack from either face gives racemisation.",
+            "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 290\" role=\"img\" aria-label=\"SN2 backside attack and SN1 planar carbocation\">\n  <defs>\n    <marker id=\"ch1-arrow\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"currentColor\"/>\n    </marker>\n    <marker id=\"ch1-brand\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"var(--brand)\"/>\n    </marker>\n  </defs>\n  <rect x=\"14\" y=\"14\" width=\"322\" height=\"262\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n  <text x=\"175\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\">SN2: one-step backside attack</text>\n  <text x=\"72\" y=\"128\" font-size=\"15\" font-weight=\"700\" fill=\"var(--brand)\">Nu⁻</text>\n  <path d=\"M 105 124 L 166 124\" stroke=\"var(--brand)\" stroke-width=\"2.4\" marker-end=\"url(#ch1-brand)\"/>\n  <text x=\"175\" y=\"132\" font-size=\"16\" font-weight=\"700\">C</text>\n  <line x1=\"188\" y1=\"125\" x2=\"234\" y2=\"125\" stroke=\"currentColor\" stroke-width=\"3.2\"/>\n  <text x=\"243\" y=\"132\" font-size=\"15\" font-weight=\"700\" fill=\"var(--amber)\">X</text>\n  <line x1=\"175\" y1=\"116\" x2=\"175\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"175\" y=\"75\" text-anchor=\"middle\" font-size=\"12\">CH₃</text>\n  <line x1=\"164\" y1=\"139\" x2=\"138\" y2=\"166\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"124\" y=\"180\" font-size=\"12\">H</text>\n  <line x1=\"186\" y1=\"139\" x2=\"212\" y2=\"166\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"218\" y=\"180\" font-size=\"12\">H</text>\n  <path d=\"M 204 94 Q 254 118 224 158\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/>\n  <text x=\"264\" y=\"158\" font-size=\"11\" fill=\"var(--amber)\">leaving</text>\n  <text x=\"264\" y=\"173\" font-size=\"11\" fill=\"var(--amber)\">group</text>\n  <path d=\"M 120 216 Q 176 246 232 216\" fill=\"none\" stroke=\"var(--brand)\" stroke-width=\"2\" marker-end=\"url(#ch1-brand)\"/>\n  <text x=\"176\" y=\"262\" text-anchor=\"middle\" font-size=\"12\">umbrella-like inversion at carbon</text>\n  <text x=\"176\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--brand)\">Configuration inverts</text>\n\n  <rect x=\"350\" y=\"14\" width=\"296\" height=\"262\" rx=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.18\"/>\n  <text x=\"498\" y=\"40\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\">SN1: planar carbocation</text>\n  <text x=\"472\" y=\"117\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\">C⁺</text>\n  <line x1=\"462\" y1=\"128\" x2=\"424\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"410\" y=\"174\" font-size=\"12\">R¹</text>\n  <line x1=\"482\" y1=\"128\" x2=\"520\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"524\" y=\"174\" font-size=\"12\">R²</text>\n  <line x1=\"472\" y1=\"106\" x2=\"472\" y2=\"78\" stroke=\"currentColor\" stroke-width=\"2\"/>\n  <text x=\"472\" y=\"70\" text-anchor=\"middle\" font-size=\"12\">R³</text>\n  <ellipse cx=\"472\" cy=\"118\" rx=\"52\" ry=\"17\" fill=\"none\" stroke=\"var(--amber)\" stroke-width=\"1.4\" stroke-dasharray=\"4 3\"/>\n  <text x=\"472\" y=\"148\" text-anchor=\"middle\" font-size=\"11\" fill=\"var(--amber)\">empty p orbital</text>\n  <path d=\"M 472 188 L 472 138\" stroke=\"var(--brand)\" stroke-width=\"2.2\" marker-end=\"url(#ch1-brand)\"/>\n  <text x=\"472\" y=\"206\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"var(--brand)\">Nu⁻ attacks either face</text>\n  <text x=\"472\" y=\"232\" text-anchor=\"middle\" font-size=\"12\">→ racemisation</text>\n</svg>"
+          }
+        ]
       },
       {
-        "name": "SN1 Stereochemical Outcome",
-        "formula": "$Racemization$",
-        "variablesAndUnits": "N/A (Stereochemical descriptor)",
-        "trapOrCondition": "Occurs via planar carbocation intermediate."
+        "kind": "Reaction Map",
+        "title": "Reagent-to-product quick map",
+        "blocks": [
+          {
+            "type": "table",
+            "caption": "Quick decision table for R–X reactions",
+            "headers": [
+              "Desired conversion",
+              "Best reagent",
+              "Mechanism / note"
+            ],
+            "rows": [
+              [
+                "R–X → R–OH",
+                "Aqueous KOH, heat",
+                "SN2 for $1^\\circ$; SN1 for $3^\\circ$"
+              ],
+              [
+                "R–X → alkene",
+                "Alcoholic KOH, heat",
+                "β-elimination (E2); Zaitsev major"
+              ],
+              [
+                "R–X → R–CN",
+                "KCN/NaCN in ethanol-water",
+                "SN2; adds one carbon"
+              ],
+              [
+                "R–X → R–NC",
+                "AgCN",
+                "Ambident nucleophile; N-attack"
+              ],
+              [
+                "R–X → R–NO2",
+                "AgNO2",
+                "N-attack; NaNO2 gives alkyl nitrite (O-attack)"
+              ],
+              [
+                "R–X → R–H",
+                "Zn/HCl or LiAlH4",
+                "Reduction of C–X to C–H"
+              ],
+              [
+                "R–X → R–MgX",
+                "Mg metal in dry ether",
+                "Grignard formation; no moisture"
+              ],
+              [
+                "R–X → R–R",
+                "Na in dry ether",
+                "Wurtz; symmetrical alkane"
+              ],
+              [
+                "Arene → Ar–Cl",
+                "$\\mathrm{Cl_2}$ + anhydrous $\\mathrm{FeCl_3}$",
+                "Electrophilic aromatic chlorination"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "formulaSheet": [
+      {
+        "kind": "equation",
+        "name": "General nucleophilic substitution",
+        "expression": "$\\mathrm{R{-}X + Nu^{-} \\longrightarrow R{-}Nu + X^{-}}$",
+        "variables": "$\\mathrm{R}$: alkyl group; $\\mathrm{X}$: halogen; $\\mathrm{Nu^-}$: nucleophile.",
+        "conditions": "Nucleophile attacks the electrophilic carbon; halide is the leaving group.",
+        "examNote": "For SN2, rate $=k[\\mathrm{RX}][\\mathrm{Nu}^-]$; for SN1, rate $=k[\\mathrm{RX}]$."
+      },
+      {
+        "kind": "equation",
+        "name": "Elimination (dehydrohalogenation)",
+        "expression": "$\\mathrm{R{-}CH_2{-}CH_2{-}X + KOH(alc.) \\xrightarrow{\\Delta} R{-}CH{=}CH_2 + KX + H_2O}$",
+        "variables": "Alcoholic KOH supplies base; heat favours elimination.",
+        "conditions": "A β-hydrogen must be present on the carbon adjacent to the halogen-bearing carbon.",
+        "examNote": "Zaitsev: more substituted alkene major. Bulky base: Hofmann, less substituted alkene major."
+      },
+      {
+        "kind": "equation",
+        "name": "Preparation using thionyl chloride",
+        "expression": "$\\mathrm{ROH + SOCl_2 \\longrightarrow RCl + SO_2\\uparrow + HCl\\uparrow}$",
+        "variables": "ROH: alcohol; $\\mathrm{SOCl_2}$: thionyl chloride.",
+        "conditions": "Both by-products are gases, so product isolation is easy.",
+        "examNote": "Preferred laboratory route to chloroalkanes; HCl gas and SO2 escape."
+      },
+      {
+        "kind": "formula",
+        "name": "SN1 / SN2 rate laws",
+        "expression": "$\\text{SN2: Rate}=k[\\mathrm{RX}][\\mathrm{Nu}^{-}],\\qquad \\text{SN1: Rate}=k[\\mathrm{RX}]$",
+        "variables": "$k$: rate constant; concentrations in mol L$^{-1}$.",
+        "conditions": "SN2 is bimolecular and concerted; SN1 is unimolecular with carbocation intermediate.",
+        "examNote": "Only SN2 rate depends on nucleophile concentration; only SN1 rate gives first-order kinetics."
+      },
+      {
+        "kind": "equation",
+        "name": "Wurtz reaction",
+        "expression": "$\\mathrm{2R{-}X + 2Na \\xrightarrow{dry\\ ether} R{-}R + 2NaX}$",
+        "variables": "$\\mathrm{R{-}X}$: alkyl halide; dry ether excludes water.",
+        "conditions": "Best for symmetrical alkanes; unsymmetrical cases give mixtures.",
+        "examNote": "Do not use Na/dry ether for aryl halides alone to make phenol or benzene; it couples to biphenyl."
+      },
+      {
+        "kind": "equation",
+        "name": "Grignard reagent formation and destruction by water",
+        "expression": "$\\mathrm{R{-}X + Mg \\xrightarrow{dry\\ ether} R{-}Mg{-}X}$",
+        "variables": "$\\mathrm{R{-}Mg{-}X}$: alkylmagnesium halide (Grignard reagent).",
+        "conditions": "All apparatus and solvent must be dry.",
+        "examNote": "$\\mathrm{RMgX + H_2O \\rightarrow RH + Mg(OH)X}$; Grignard reagents are strong bases and nucleophiles."
+      },
+      {
+        "kind": "equation",
+        "name": "Chlorination of benzene and chlorobenzene hydrolysis",
+        "expression": "$\\mathrm{C_6H_6 + Cl_2 \\xrightarrow{FeCl_3} C_6H_5Cl + HCl}$",
+        "variables": "Benzene + chlorine with Lewis acid catalyst.",
+        "conditions": "Anhydrous $\\mathrm{FeCl_3}$ or $\\mathrm{AlCl_3}$; electrophilic aromatic substitution.",
+        "examNote": "Chlorobenzene + NaOH (623 K, 300 atm) gives sodium phenoxide; acidification gives phenol."
+      },
+      {
+        "kind": "equation",
+        "name": "Chloroform oxidation to phosgene",
+        "expression": "$\\mathrm{2CHCl_3 + O_2 \\xrightarrow{light} 2COCl_2 + 2HCl}$",
+        "variables": "$\\mathrm{COCl_2}$: phosgene, a poisonous gas.",
+        "conditions": "Slow oxidation in air and light; inhibited by storing in dark bottle with ethanol.",
+        "examNote": "Ethanol converts phosgene to harmless diethyl carbonate."
+      },
+      {
+        "kind": "rule",
+        "name": "Bond strength and boiling point trends",
+        "expression": "$\\mathrm{C{-}F>C{-}Cl>C{-}Br>C{-}I};\\qquad \\mathrm{R{-}I>R{-}Br>R{-}Cl>R{-}F}\\ \\text{(b.p.)}$",
+        "variables": "For the same alkyl group; boiling point also decreases with branching.",
+        "conditions": "Bond strength falls as halogen size increases; dispersion forces rise with molar mass.",
+        "examNote": "Weakest bond (C–I) is most reactive towards cleavage; C–F is strongest but most polar."
       }
     ],
     "solvedExamples": [
       {
-        "title": "Illustrative Example 1 — Mechanism Determination",
-        "problem": "Which reaction, $1^\\circ$ bromoalkane reacting with $\\text{CN}^-$ in ethanol or $3^\\circ$ bromoalkane reacting with $\\text{CN}^-$ in ethanol, is likely to proceed via $S_N2$ and $S_N1$ respectively?",
+        "title": "Example 1 — Predicting SN1 vs SN2 from substrate and reagent",
+        "problem": "A $1^\\circ$ bromoalkane and a $3^\\circ$ bromoalkane are each treated separately with $\\mathrm{CN^-}$ in ethanol. Predict which substitution mechanism operates in each case, and account for the stereochemical outcome if the substrate is chiral.",
         "solutionSteps": [
-          "For $1^\\circ$ substrate and strong nucleophile ($\\text{CN}^-$) in protic solvent (ethanol), $S_N2$ is favored due to low steric hindrance.",
-          "For $3^\\circ$ substrate, the formation of a stable tertiary carbocation is facile, favoring the $S_N1$ pathway.",
-          "The rate-determining step for $S_N1$ is carbocation formation, while for $S_N2$ it is the bimolecular attack."
+          "For the $1^\\circ$ substrate, the carbon bearing Br has little steric hindrance. The strong nucleophile $\\mathrm{CN^-}$ attacks from the backside in a single step: SN2.",
+          "For the $3^\\circ$ substrate, backside attack is blocked by three alkyl groups. In polar protic ethanol, heterolysis to a stabilised tertiary carbocation is feasible, so substitution follows SN1 (some elimination may compete on heating).",
+          "In the SN2 case a chiral $1^\\circ$ halide would give inversion of configuration (though a typical $1^\\circ$ carbon with two identical H is achiral). In the SN1 case a planar carbocation allows attack from both faces, giving racemisation.",
+          "Rank the rate laws: SN2 depends on both $[\\mathrm{RX}]$ and $[\\mathrm{Nu}^-]$; SN1 depends only on $[\\mathrm{RX}]$."
         ],
-        "finalAnswer": "The $1^\\circ$ reaction favors $S_N2$, and the $3^\\circ$ reaction favors $S_N1$."
+        "finalAnswer": "$1^\\circ$ bromoalkane → SN2; $3^\\circ$ bromoalkane → SN1 (substitution, with possible competing elimination). SN2 gives inversion; SN1 gives racemisation."
       },
       {
-        "title": "Illustrative Example 2 — Elimination Product Prediction",
-        "problem": "Propyl bromide undergoes dehydrohalogenation with alcoholic KOH. Predict the major alkene product based on Zaitsev's rule.",
+        "title": "Example 2 — Dehydrohalogenation of 1-bromopropane",
+        "problem": "1-Bromopropane is heated with alcoholic KOH. Predict the alkene formed and explain why the product is unique.",
         "solutionSteps": [
-          "Propyl bromide ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br}$) can eliminate to form propene ($\\text{CH}_3\\text{CH}=\\text{CH}_2$).",
-          "Since propene is the only possible alkene product from a primary haloalkane, Zaitsev's rule is trivially satisfied.",
-          "The reaction yields propene under these conditions."
+          "Write the structure: $\\mathrm{CH_3{-}CH_2{-}CH_2{-}Br}$. The halogen is on C1; the only β-carbon is C2, which bears hydrogens.",
+          "Alcoholic KOH removes a β-hydrogen from C2 while Br leaves from C1, forming a double bond between C1 and C2.",
+          "The product is propene, $\\mathrm{CH_3CH{=}CH_2}$. There is no alternative β-carbon with hydrogen, so Zaitsev’s and Hofmann’s rules both give the same product here."
         ],
-        "finalAnswer": "Propene ($\\text{CH}_3\\text{CH}=\\text{CH}_2$)"
+        "finalAnswer": "Propene, $\\mathrm{CH_3CH{=}CH_2}$ (only possible alkene from 1-bromopropane; KBr and water are by-products)."
+      },
+      {
+        "title": "Example 3 — Zaitsev vs Hofmann product for a tertiary halide",
+        "problem": "2-Bromo-2-methylbutane is heated with alcoholic KOH. Identify the major alkene. What happens if a bulky base such as potassium tert-butoxide is used instead?",
+        "solutionSteps": [
+          "Structure: $\\mathrm{CH_3{-}C(Br)(CH_3){-}CH_2{-}CH_3}$. There are two types of β-hydrogen: those on the $\\mathrm{CH_3}$ groups attached to C2, and those on the $\\mathrm{CH_2}$ (C3).",
+          "Removing a β-H from the $\\mathrm{CH_3}$ gives 2-methylbut-2-ene, $\\mathrm{(CH_3)_2C{=}CH{-}CH_3}$, a trisubstituted alkene.",
+          "Removing a β-H from C3 gives 2-methylbut-1-ene, $\\mathrm{CH_2{=}C(CH_3){-}CH_2{-}CH_3}$, a disubstituted terminal alkene.",
+          "With small KOH, Zaitsev’s rule favours the more substituted, more stable alkene: 2-methylbut-2-ene is major.",
+          "A bulky base reaches the less hindered β-hydrogen at C3 more easily, so Hofmann elimination makes 2-methylbut-1-ene the major product."
+        ],
+        "finalAnswer": "Alcoholic KOH → 2-methylbut-2-ene (major, Zaitsev). Potassium tert-butoxide (bulky base) → 2-methylbut-1-ene (major, Hofmann)."
       }
     ],
     "rapidRevision": [
-      "Haloalkane reactivity order ($S_N2$): $1^\\circ > 2^\\circ > 3^\\circ$.",
-      "Haloalkane reactivity ($S_N1$): $3^\\circ > 2^\\circ > 1^\\circ$.",
-      "Haloarenes are inert to $S_N$ reactions unless activated (e.g., by $-\\text{NO}_2$).",
-      "Alcoholic KOH promotes elimination (alkene formation) via $\\beta$-elimination.",
-      "Polar aprotic solvents (e.g., DMSO) enhance $S_N2$ rates.",
-      "C-I bond is the weakest, leading to the fastest heterolysis."
-    ],
-    "mnemonics": [
-      "SN2: Strong Nucleophile, Small Substrate (1 degree)",
-      "SN1: Stable Carbocation, Slow Step (3 degree)"
+      "C–X bond strength: C–F > C–Cl > C–Br > C–I; reactivity to bond cleavage is the reverse. Boiling point for the same alkyl group: R–I > R–Br > R–Cl > R–F.",
+      "SN2: one step, backside attack, inversion, rate $=k[\\mathrm{RX}][\\mathrm{Nu}^-]$, favoured by $1^\\circ$ substrate + strong nucleophile + polar aprotic solvent.",
+      "SN1: two steps via carbocation, racemisation, rate $=k[\\mathrm{RX}]$, favoured by $3^\\circ$ substrate + weak nucleophile + polar protic solvent.",
+      "Alcoholic KOH + heat → elimination; aqueous KOH → substitution to alcohol. Zaitsev gives more substituted alkene; bulky base gives Hofmann product.",
+      "Wurtz: 2RX + 2Na (dry ether) → R–R; Grignard: RX + Mg (dry ether) → RMgX, destroyed by water.",
+      "Haloarenes: resonance gives partial double-bond character to C–X, so SN reactions need harsh conditions (NaOH 623 K, 300 atm) or o/p-NO2 activation (SNAr).",
+      "Haloarenes undergo electrophilic substitution (nitration, sulphonation, Friedel–Crafts) with halogen as o/p director.",
+      "Chloroform: ethanol/acetone + bleaching powder; oxidises to phosgene in light/air; stored in dark bottle with ethanol; CCl4, freons and DDT are environmental hazards.",
+      "Ambident nucleophiles: KCN gives R–CN (cyanide); AgCN gives R–NC (isocyanide); AgNO2 gives R–NO2 (nitro)."
     ],
     "ncertHighlights": [
-      "The C-X bond polarization is key; the electronegativity difference drives the reaction.",
-      "Haloarenes undergo electrophilic substitution (like benzene) but not facile nucleophilic substitution.",
-      "The use of alcoholic KOH is specifically for dehydrohalogenation, not simple substitution.",
-      "The stability order of carbocations is $3^\\circ > 2^\\circ > 1^\\circ$ due to hyperconjugation."
+      "C–X bond polarity drives nucleophilic attack, but bond strength determines how easily halogen leaves: C–I is weakest, so RI is most reactive when the carbon skeleton is the same.",
+      "The SN2 transition state has partial bonds to both Nu and X; the three other groups become planar and then invert. This is why the configuration inverts.",
+      "In SN1, the carbocation is planar and can be attacked from both sides; this explains racemisation. Stability order $3^\\circ>2^\\circ>1^\\circ$ is due to hyperconjugation and inductive donation.",
+      "Chlorobenzene is less reactive than chloroethane towards nucleophilic substitution because resonance stabilises the C–Cl bond and the phenyl cation is unstable; it still undergoes electrophilic substitution readily.",
+      "Chloroform must never be exposed to air and light for long periods; phosgene formation is prevented by keeping a little ethanol in a dark, filled bottle."
+    ],
+    "mnemonics": [
+      "SN2 = “2 things in the rate law, 2 molecules collide”: backside attack, inversion, one step.",
+      "SN1 = “1 molecule in the rate law, 1 carbocation”: planar, racemisation, two steps.",
+      "For elimination: “Zaitsev loves more substitution; bulky base pushes Hofmann to the edge.”",
+      "Haloarene reactivity: “Resonance holds on, sp² blocks backside, phenyl cation too unstable — so harsh conditions or nitro power.”"
     ],
     "faqs": [
       {
-        "question": "Why are haloarenes less reactive than haloalkanes?",
-        "answer": "The benzene ring stabilizes the partial positive charge on the carbon bearing the halogen through resonance, making it less susceptible to nucleophilic attack."
+        "question": "Why are haloarenes less reactive than haloalkanes towards nucleophilic substitution?",
+        "answer": "In chlorobenzene, one lone pair of chlorine is delocalised into the benzene ring, giving the C–Cl bond partial double-bond character and making it shorter and stronger. The carbon bearing Cl is $sp^2$ hybridised and less electrophilic, backside attack is sterically blocked by the ring, and the phenyl cation that would form by simple heterolysis is unstable. Resonance also delocalises positive charge into the ring. Together these factors make ordinary SN1 and SN2 very slow; harsh conditions or ortho/para electron-withdrawing nitro groups are needed."
       },
       {
-        "question": "What is the difference between polar protic and polar aprotic solvents in $S_N2$?",
-        "answer": "Polar protic solvents (like $\\text{H}_2\\text{O}$) solvate the nucleophile strongly, reducing its reactivity. Polar aprotic solvents (like Acetone) do not solvate anions well, leaving the nucleophile highly reactive."
+        "question": "What is the difference between polar protic and polar aprotic solvents in SN2?",
+        "answer": "Polar protic solvents such as water, ethanol and methanol have O–H or N–H bonds and strongly solvate anions through hydrogen bonding. This lowers the reactivity of the nucleophile and favours carbocation formation, so they support SN1. Polar aprotic solvents such as acetone, DMF and DMSO do not have acidic hydrogen atoms; they dissolve salts but leave anions relatively “naked” and reactive, so they speed up SN2."
       },
       {
-        "question": "When does Zaitsev's rule apply in elimination?",
-        "answer": "Zaitsev's rule applies when the reaction is under thermodynamic control, typically using weaker bases or allowing equilibrium to be reached."
+        "question": "When does Zaitsev’s rule apply, and when does Hofmann’s rule apply?",
+        "answer": "Zaitsev’s rule applies to β-elimination with a small base such as alcoholic KOH: the more substituted, more stable alkene is the major product. Hofmann’s rule applies when a bulky base such as potassium tert-butoxide is used: it cannot easily reach hindered β-hydrogens, so the less substituted terminal alkene becomes major. In both cases, a β-hydrogen must be present on a carbon adjacent to the halogen-bearing carbon."
       },
       {
-        "question": "Can haloarenes undergo $S_N2$ reaction?",
-        "answer": "Generally, no, because the $sp^2$ hybridized carbon in the ring has limited backside accessibility for the nucleophile, and resonance stabilizes the ring against attack."
+        "question": "Can haloarenes undergo SN2 reactions?",
+        "answer": "Ordinary SN2 is not observed for haloarenes. The carbon bearing halogen is $sp^2$ hybridised, the C–X bond has partial double-bond character due to resonance, and the ring blocks backside approach of the nucleophile. Haloarenes instead react by electrophilic substitution; activated nitrohalobenzenes can undergo nucleophilic aromatic substitution (SNAr) through an addition–elimination mechanism, not by simple SN2. Chlorobenzene can also be hydrolysed under very harsh conditions (NaOH, 623 K, 300 atm)."
+      },
+      {
+        "question": "Why is chloroform stored in a dark bottle with a little ethanol?",
+        "answer": "In air and light, chloroform is slowly oxidised to phosgene ($\\mathrm{COCl_2}$), a highly poisonous gas, and HCl. A dark, completely filled bottle reduces exposure to light and air. The small amount of ethanol added converts any phosgene formed into harmless diethyl carbonate, so it acts as a stabiliser and preservative."
+      },
+      {
+        "question": "What is the peroxide effect and why is it seen only with HBr?",
+        "answer": "In the presence of organic peroxides, HBr adds to an alkene anti-Markovnikov: Br adds to the carbon with more hydrogens and H to the carbon with fewer hydrogens. Peroxides generate bromine radicals; the chain mechanism is favourable for HBr. The corresponding steps with HCl or HI are not favourable (HCl bond too strong to initiate the chain; HI tends to give ionic Markovnikov addition), so the peroxide effect is essentially limited to HBr."
       }
     ],
-    "updatedAt": "2026-12-06"
+    "flashcards": [
+      {
+        "front": "C–X bond strength order",
+        "back": "C–F > C–Cl > C–Br > C–I. C–I is weakest and breaks fastest in heterolysis; C–F is strongest.",
+        "tag": "Trend"
+      },
+      {
+        "front": "SN2 characteristics",
+        "back": "One step, bimolecular, rate = k[RX][Nu⁻], backside attack, inversion of configuration; favoured by 1° substrate, strong Nu⁻, polar aprotic solvent.",
+        "tag": "Mechanism"
+      },
+      {
+        "front": "SN1 characteristics",
+        "back": "Two steps via carbocation, unimolecular, rate = k[RX], racemisation; favoured by 3° substrate, weak Nu⁻, polar protic solvent.",
+        "tag": "Mechanism"
+      },
+      {
+        "front": "Carbocation stability order",
+        "back": "3° > 2° > 1° > CH₃⁺; allylic/benzylic also stabilised by resonance.",
+        "tag": "Order"
+      },
+      {
+        "front": "Alcoholic vs aqueous KOH",
+        "back": "Alcoholic KOH + heat → β-elimination to alkene (Zaitsev major). Aqueous KOH → substitution to alcohol.",
+        "tag": "Reagent"
+      },
+      {
+        "front": "Zaitsev vs Hofmann rule",
+        "back": "Zaitsev: more substituted alkene (small base, e.g. KOH/EtOH). Hofmann: less substituted alkene (bulky base, e.g. t-BuOK).",
+        "tag": "Rule"
+      },
+      {
+        "front": "Wurtz reaction",
+        "back": "2R–X + 2Na → R–R + 2NaX in dry ether; best for symmetrical alkanes.",
+        "tag": "Reaction"
+      },
+      {
+        "front": "Grignard reagent preparation and water sensitivity",
+        "back": "R–X + Mg → RMgX in dry ether. RMgX + H₂O → RH + Mg(OH)X. All apparatus must be dry.",
+        "tag": "Reaction"
+      },
+      {
+        "front": "Why haloarenes resist nucleophilic substitution",
+        "back": "Partial double-bond C–X by resonance, sp² carbon, blocked backside attack, unstable phenyl cation; harsh conditions or o/p-NO₂ needed.",
+        "tag": "Reasoning"
+      },
+      {
+        "front": "Activation of SNAr",
+        "back": "o/p-NO₂ groups stabilise the Meisenheimer intermediate; p-nitrochlorobenzene + aq. NaOH at 443 K gives p-nitrophenol.",
+        "tag": "Mechanism"
+      },
+      {
+        "front": "Chloroform preparation and storage",
+        "back": "Ethanol/acetone + bleaching powder; oxidises to phosgene in air/light; stored in dark bottle with ethanol.",
+        "tag": "Practical"
+      },
+      {
+        "front": "Ambident nucleophile products",
+        "back": "KCN → R–CN (cyanide); AgCN → R–NC (isocyanide); AgNO₂ → R–NO₂ (nitroalkane).",
+        "tag": "Reagent"
+      }
+    ],
+    "checklist": [
+      "I can classify and name haloalkanes and haloarenes, including geminal, vicinal, allylic, benzylic and vinylic examples.",
+      "I can explain C–X bond polarity and use bond strength/boiling point trends without mixing them up.",
+      "I can describe preparation from alcohols using HX, PCl3, PCl5 and SOCl2, and from alkenes/arenes with the correct conditions.",
+      "I can write the SN2 and SN1 mechanisms step by step, including rate laws, stereochemistry and solvent effects.",
+      "I can choose between substitution and elimination for a given haloalkane and reagent, and apply Zaitsev/Hofmann rules.",
+      "I can write Wurtz, Grignard and Friedel–Crafts reactions with correct conditions and limitations.",
+      "I can explain why haloarenes are unreactive towards ordinary nucleophilic substitution and describe SNAr activation by o/p-nitro groups.",
+      "I can describe preparation, properties, uses and hazards of chloroform, carbon tetrachloride, freons and DDT.",
+      "I have attempted the MCQ and important-question banks and checked every mechanistic explanation."
+    ],
+    "updatedAt": "2026-12-23"
   },
   {
     "bundleKey": "class-12-chemistry",
