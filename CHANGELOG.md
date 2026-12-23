@@ -3,6 +3,12 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.2.2 — Clean console on first load (23 Dec 2026)
+
+- **No more false "hydration mismatch" console errors** on load for users with
+  browser extensions that inject extra attributes into the page; the app now
+  cleans those extension markers before React starts, so the console stays clean.
+
 ## v1.2.1 — Sign out button + cleaner sign-in (23 Dec 2026)
 
 - **Sign out is now easy to find:** a clear "Sign out" button lives in the

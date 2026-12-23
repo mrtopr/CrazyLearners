@@ -97,6 +97,14 @@ export default function RootLayout({
               "try{if(sessionStorage.getItem('cl-splash-shown')==='1')document.documentElement.classList.add('cl-splash-seen')}catch(e){}",
           }}
         />
+        {/* Strip marker attributes injected by browser extensions before React
+            hydrates, so they don't trigger false hydration-mismatch errors. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "(function(){try{var A=['bis_skin_checked','bis_register'];function s(n){if(n.nodeType===1){for(var i=0;i<A.length;i++)n.removeAttribute(A[i]);}if(n.querySelectorAll){var e=n.querySelectorAll('[bis_skin_checked],[bis_register]');for(var j=0;j<e.length;j++)for(var k=0;k<A.length;k++)e[j].removeAttribute(A[k]);}}s(document);new MutationObserver(function(m){for(var i=0;i<m.length;i++){var x=m[i];if(x.type==='attributes'){x.target.removeAttribute(x.attributeName);}else{for(var j=0;j<x.addedNodes.length;j++)s(x.addedNodes[j]);}}}).observe(document.documentElement,{subtree:true,childList:true,attributes:true,attributeFilter:A});}catch(e){}})();",
+          }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
