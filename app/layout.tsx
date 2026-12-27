@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://crazy-learners.pages.dev"),
+  metadataBase: new URL("https://crazy-learners.pages.dev"),  verification: { google: "ooO1mCApKu4F9H6XqTzv1oGGV_ffKrsGvhd2Cv6o8bg" },
   title: {
     default: "CrazyLearners — Free JEE, NEET & Class 9–12 Study Command Center",
     template: "%s — CrazyLearners",
