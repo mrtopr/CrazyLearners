@@ -37,3 +37,10 @@ for (const mod of nodeModules) {
 }
 writeFileSync(dest, bundled);
 console.log("Normalized bare Node imports to node: specifiers");
+// Second pass for spaced / single-quoted forms: from "async_hooks", require('buffer')
+bundled = readFileSync(dest, "utf8");
+for (const mod of nodeModules) {
+  bundled = bundled.replace(new RegExp(`\\b(from|import|require\\()\\s*(["'])${mod}\\2`, "g"), `$1$2node:${mod}$2`);
+}
+writeFileSync(dest, bundled);
+console.log("Normalized spaced/single-quoted Node imports");
