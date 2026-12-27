@@ -1,0 +1,26 @@
+// Adapt the OpenNext Workers bundle for Cloudflare Pages Advanced Mode:
+// Pages serves .open-next/assets and runs assets/_worker.js as the function.
+// Wrangler's dry-run bundle (.open-next/bundled) is a single self-contained
+// worker (plus a sourcemap), so copy it in as _worker.js.
+import { copyFileSync, existsSync, rmSync } from "node:fs";
+
+const src = ".open-next/bundled/worker.js";
+const dest = ".open-next/assets/_worker.js";
+if (!existsSync(src)) {
+  console.error(`Missing ${src} — run wrangler deploy --dry-run first`);
+  process.exit(1);
+}
+copyFileSync(src, dest);
+// Pages rejects sourcemap references it cannot serve; strip the comment.
+import { readFileSync, writeFileSync } from "node:fs";
+const code = readFileSync(dest, "utf8").replace(/\/\/# sourceMappingURL=.*$/m, "");
+writeFileSync(dest, code);
+// _routes.json must live in the output dir (it is copied from public/ by
+// OpenNext, but ensure it exists so static assets bypass the function).
+if (!existsSync(".open-next/assets/_routes.json")) {
+  writeFileSync(
+    ".open-next/assets/_routes.json",
+    JSON.stringify({ version: 1, include: ["/*"], exclude: ["/_next/static/*", "/favicon.ico"] }, null, 2),
+  );
+}
+console.log("Pages bundle ready:", dest);
