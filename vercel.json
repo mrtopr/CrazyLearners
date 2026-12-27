@@ -3,5 +3,5 @@
   "framework": "nextjs",
   "installCommand": "npm install",
   "buildCommand": "python3 scripts/export_pyqs.py && npm run build",
-  "regions": ["bom1"], "redirects": [{ "source": "/:path*", "destination": "https://crazy-learners.pages.dev/:path*", "permanent": true }]
+  "regions": ["bom1"], "redirects": [{ "source": "/", "destination": "https://crazy-learners.pages.dev/", "permanent": true }, { "source": "/:path*", "destination": "https://crazy-learners.pages.dev/:path*", "permanent": true }]
 }
