@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://crazylearners.in"),
+  metadataBase: new URL("https://crazy-learners.pages.dev"),
   title: {
     default: "CrazyLearners — Free JEE, NEET & Class 9–12 Study Command Center",
     template: "%s — CrazyLearners",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     "NCERT books PDF", "JEE Main PYQ", "NEET PYQ", "CBT mock test JEE",
     "JEE Main chapter weightage", "CrazyLearners",
   ],
-  authors: [{ name: "Sachin Kumar — CrazyLearners", url: "https://crazylearners.in" }],
+  authors: [{ name: "Sachin Kumar — CrazyLearners", url: "https://crazy-learners.pages.dev" }],
   creator: "CrazyLearners",
   manifest: "/manifest.json",
   appleWebApp: {
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://crazylearners.in",
+    url: "https://crazy-learners.pages.dev",
     siteName: "CrazyLearners",
     title: "CrazyLearners — Free JEE, NEET & Class 9–12 Study Command Center",
     description: "Free JEE & NEET study resources — NCERT books, PYQs, CBT simulator, study guides, and live NTA notices.",
@@ -130,9 +130,9 @@ export default function RootLayout({
                 "@context": "https://schema.org",
                 "@type": "EducationalOrganization",
                 "name": "CrazyLearners",
-                "url": "https://crazylearners.in",
+                "url": "https://crazy-learners.pages.dev",
                 "description": "Free JEE, NEET, and Class 9-12 preparation platform including PYQs, NCERT books, CBT simulator, and curated study resources.",
-                "logo": "https://crazylearners.in/logo.png",
+                "logo": "https://crazy-learners.pages.dev/logo.png",
                 "sameAs": [
                   "https://t.me/xCrazyLearners",
                 "https://t.me/RoyalBenchers",

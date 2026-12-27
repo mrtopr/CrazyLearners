@@ -25,7 +25,7 @@ export async function generateMetadata({
   const subLabel = NOTES_SUBJECT_LABELS[subject as SubjectSlug];
   if (!cfg || !subLabel) return { title: 'Subject Not Found' };
 
-  const canonical = `https://crazylearners.in/notes/${cfg.slug}/${subject}`;
+  const canonical = `https://crazy-learners.pages.dev/notes/${cfg.slug}/${subject}`;
   return {
     title: `${cfg.shortTitle} ${subLabel} Chapter-Wise Notes, Formulas & Rapid Revision`,
     description: `Read every ${cfg.shortTitle} ${subLabel} NCERT chapter online: detailed text notes, KaTeX formula sheets, solved examples, and rapid revision summaries.`,
@@ -60,10 +60,10 @@ export default async function SubjectNotesDirectoryPage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazylearners.in' },
-      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazylearners.in/notes' },
-      { '@type': 'ListItem', position: 3, name: cfg.shortTitle, item: `https://crazylearners.in/notes/${cfg.slug}` },
-      { '@type': 'ListItem', position: 4, name: subLabel, item: `https://crazylearners.in/notes/${cfg.slug}/${subject}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazy-learners.pages.dev' },
+      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazy-learners.pages.dev/notes' },
+      { '@type': 'ListItem', position: 3, name: cfg.shortTitle, item: `https://crazy-learners.pages.dev/notes/${cfg.slug}` },
+      { '@type': 'ListItem', position: 4, name: subLabel, item: `https://crazy-learners.pages.dev/notes/${cfg.slug}/${subject}` },
     ],
   };
 

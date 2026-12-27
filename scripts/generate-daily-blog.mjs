@@ -301,7 +301,7 @@ async function callOpenRouter(prompt) {
         headers: {
           Authorization: `Bearer ${OPENROUTER_API_KEY}`,
           'Content-Type': 'application/json',
-          'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL || 'https://crazylearners.in',
+          'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL || 'https://crazy-learners.pages.dev',
           'X-Title': 'CrazyLearners Auto Blog',
         },
         body: JSON.stringify({

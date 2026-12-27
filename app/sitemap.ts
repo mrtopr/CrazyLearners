@@ -8,7 +8,7 @@ import {
 } from '@/lib/chapter-notes';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://crazylearners.in';
+  const baseUrl = 'https://crazy-learners.pages.dev';
 
   const staticRoutes = [
     '',

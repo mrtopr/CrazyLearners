@@ -16,13 +16,13 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   if (!post) return { title: 'Article Not Found' };
-  const canonicalUrl = `https://crazylearners.in/blog/${post.slug}`;
+  const canonicalUrl = `https://crazy-learners.pages.dev/blog/${post.slug}`;
 
   return {
     title: `${post.title} | CrazyLearners Study Journal`,
     description: post.excerpt,
     keywords: post.tags,
-    authors: [{ name: 'Sachin Kumar', url: 'https://crazylearners.in' }],
+    authors: [{ name: 'Sachin Kumar', url: 'https://crazy-learners.pages.dev' }],
     alternates: {
       canonical: canonicalUrl,
     },
@@ -88,7 +88,7 @@ export default async function BlogArticlePage({
     .filter((p) => p.slug !== post.slug && (p.category === post.category || p.featured))
     .slice(0, 3);
 
-  const canonicalUrl = `https://crazylearners.in/blog/${post.slug}`;
+  const canonicalUrl = `https://crazy-learners.pages.dev/blog/${post.slug}`;
   const wordCount = estimateWordCount(post);
 
   const formattedDate = new Date(post.date).toLocaleDateString('en-IN', {
@@ -115,15 +115,15 @@ export default async function BlogArticlePage({
     author: {
       '@type': 'Person',
       name: 'Sachin Kumar',
-      url: 'https://crazylearners.in',
+      url: 'https://crazy-learners.pages.dev',
     },
     publisher: {
       '@type': 'Organization',
       name: 'CrazyLearners',
-      url: 'https://crazylearners.in',
+      url: 'https://crazy-learners.pages.dev',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://crazylearners.in/logo.png',
+        url: 'https://crazy-learners.pages.dev/logo.png',
       },
     },
     about: [
@@ -137,8 +137,8 @@ export default async function BlogArticlePage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazylearners.in' },
-      { '@type': 'ListItem', position: 2, name: 'Study Journal', item: 'https://crazylearners.in/blog' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazy-learners.pages.dev' },
+      { '@type': 'ListItem', position: 2, name: 'Study Journal', item: 'https://crazy-learners.pages.dev/blog' },
       { '@type': 'ListItem', position: 3, name: post.title, item: canonicalUrl },
     ],
   };

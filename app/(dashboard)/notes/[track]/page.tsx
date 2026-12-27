@@ -23,7 +23,7 @@ export async function generateMetadata({
   const cfg = getTrackConfig(track);
   if (!cfg) return { title: 'Track Not Found' };
 
-  const canonical = `https://crazylearners.in/notes/${cfg.slug}`;
+  const canonical = `https://crazy-learners.pages.dev/notes/${cfg.slug}`;
   return {
     title: `${cfg.title} Chapter-Wise Notes, Formulas & Rapid Revision`,
     description: cfg.description,
@@ -51,9 +51,9 @@ export default async function TrackNotesPage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazylearners.in' },
-      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazylearners.in/notes' },
-      { '@type': 'ListItem', position: 3, name: cfg.title, item: `https://crazylearners.in/notes/${cfg.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazy-learners.pages.dev' },
+      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazy-learners.pages.dev/notes' },
+      { '@type': 'ListItem', position: 3, name: cfg.title, item: `https://crazy-learners.pages.dev/notes/${cfg.slug}` },
     ],
   };
 

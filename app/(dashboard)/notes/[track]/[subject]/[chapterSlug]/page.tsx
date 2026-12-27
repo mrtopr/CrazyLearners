@@ -38,7 +38,7 @@ export async function generateMetadata({
   if (!cfg || !subLabel || !res) return { title: 'Chapter Not Found' };
   const { meta, note } = res;
 
-  const canonicalUrl = `https://crazylearners.in${getCanonicalChapterPath(meta)}`;
+  const canonicalUrl = `https://crazy-learners.pages.dev${getCanonicalChapterPath(meta)}`;
   const title = `${meta.title} Class ${meta.classGrade} ${subLabel} Notes, Formulas & Rapid Revision | CrazyLearners`;
   const description =
     note?.excerpt ||
@@ -54,13 +54,13 @@ export async function generateMetadata({
       `${meta.title} rapid revision`,
       ...meta.examTags,
     ],
-    authors: [{ name: 'Sachin Kumar', url: 'https://crazylearners.in' }],
+    authors: [{ name: 'Sachin Kumar', url: 'https://crazy-learners.pages.dev' }],
     alternates: {
       canonical: canonicalUrl,
     },
     openGraph: {
       type: 'article',
-      url: `https://crazylearners.in/notes/${cfg.slug}/${subject}/${meta.slug}`,
+      url: `https://crazy-learners.pages.dev/notes/${cfg.slug}/${subject}/${meta.slug}`,
       siteName: 'CrazyLearners',
       locale: 'en_IN',
       title,
@@ -139,7 +139,7 @@ export default async function ChapterNotesPage({
   const nextChapter = currentIdx < allSubjectChapters.length - 1 ? allSubjectChapters[currentIdx + 1] : null;
 
   const currentPath = `/notes/${cfg.slug}/${subject}/${meta.slug}`;
-  const canonicalUrl = `https://crazylearners.in${getCanonicalChapterPath(meta)}`;
+  const canonicalUrl = `https://crazy-learners.pages.dev${getCanonicalChapterPath(meta)}`;
   const wordCount = estimateWordCount(note);
 
   const learningResourceJsonLd = {
@@ -156,12 +156,12 @@ export default async function ChapterNotesPage({
     ...(wordCount > 0 ? { wordCount } : {}),
     datePublished: note?.updatedAt || '2026-12-06',
     dateModified: note?.updatedAt || '2026-12-06',
-    author: { '@type': 'Person', name: 'Sachin Kumar', url: 'https://crazylearners.in' },
+    author: { '@type': 'Person', name: 'Sachin Kumar', url: 'https://crazy-learners.pages.dev' },
     publisher: {
       '@type': 'Organization',
       name: 'CrazyLearners',
-      url: 'https://crazylearners.in',
-      logo: { '@type': 'ImageObject', url: 'https://crazylearners.in/logo.png' },
+      url: 'https://crazy-learners.pages.dev',
+      logo: { '@type': 'ImageObject', url: 'https://crazy-learners.pages.dev/logo.png' },
     },
   };
 
@@ -169,11 +169,11 @@ export default async function ChapterNotesPage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazylearners.in' },
-      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazylearners.in/notes' },
-      { '@type': 'ListItem', position: 3, name: cfg.shortTitle, item: `https://crazylearners.in/notes/${cfg.slug}` },
-      { '@type': 'ListItem', position: 4, name: subLabel, item: `https://crazylearners.in/notes/${cfg.slug}/${subject}` },
-      { '@type': 'ListItem', position: 5, name: meta.title, item: `https://crazylearners.in${currentPath}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazy-learners.pages.dev' },
+      { '@type': 'ListItem', position: 2, name: 'Notes Hub', item: 'https://crazy-learners.pages.dev/notes' },
+      { '@type': 'ListItem', position: 3, name: cfg.shortTitle, item: `https://crazy-learners.pages.dev/notes/${cfg.slug}` },
+      { '@type': 'ListItem', position: 4, name: subLabel, item: `https://crazy-learners.pages.dev/notes/${cfg.slug}/${subject}` },
+      { '@type': 'ListItem', position: 5, name: meta.title, item: `https://crazy-learners.pages.dev${currentPath}` },
     ],
   };
 

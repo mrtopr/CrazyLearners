@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     'board exam revision plan',
   ],
   alternates: {
-    canonical: 'https://crazylearners.in/blog',
+    canonical: 'https://crazy-learners.pages.dev/blog',
   },
   openGraph: {
     type: 'website',
-    url: 'https://crazylearners.in/blog',
+    url: 'https://crazy-learners.pages.dev/blog',
     siteName: 'CrazyLearners',
     locale: 'en_IN',
     title: 'JEE, NEET & Class 9–12 Study Journal — CrazyLearners',
@@ -57,7 +57,7 @@ export default function BlogPage() {
       '@type': 'ListItem',
       position: i + 1,
       name: p.title,
-      url: `https://crazylearners.in/blog/${p.slug}`,
+      url: `https://crazy-learners.pages.dev/blog/${p.slug}`,
     })),
   };
 

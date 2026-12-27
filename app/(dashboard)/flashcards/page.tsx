@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     'active recall NCERT flashcards',
     'formula revision cards',
   ],
-  alternates: { canonical: 'https://crazylearners.in/flashcards' },
+  alternates: { canonical: 'https://crazy-learners.pages.dev/flashcards' },
 };
 
 const TRACKS = NOTES_TRACKS.map((t) => t.slug);

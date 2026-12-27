@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/settings/', '/profile/', '/dashboard/'],
     },
-    sitemap: 'https://crazylearners.in/sitemap.xml',
+    sitemap: 'https://crazy-learners.pages.dev/sitemap.xml',
   }
 }

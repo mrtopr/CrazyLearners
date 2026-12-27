@@ -15,10 +15,10 @@ export const metadata: Metadata = {
     'MHT CET pattern',
     'IOQM olympiad preparation',
   ],
-  alternates: { canonical: 'https://crazylearners.in/exams' },
+  alternates: { canonical: 'https://crazy-learners.pages.dev/exams' },
   openGraph: {
     type: 'website',
-    url: 'https://crazylearners.in/exams',
+    url: 'https://crazy-learners.pages.dev/exams',
     siteName: 'CrazyLearners',
     locale: 'en_IN',
     title: 'Exam Corners — JEE, NEET, CUET, Boards, Olympiads & State Entrances',
@@ -41,7 +41,7 @@ export default function ExamsHubPage() {
       '@type': 'ListItem',
       position: i + 1,
       name: `${e.name} — ${e.tagline}`,
-      url: `https://crazylearners.in/exams/${e.slug}`,
+      url: `https://crazy-learners.pages.dev/exams/${e.slug}`,
     })),
   };
 

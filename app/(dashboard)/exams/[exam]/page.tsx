@@ -19,7 +19,7 @@ export async function generateMetadata({
 
   const title = `${corner.name} 2026: Pattern, Marking Scheme, Syllabus & Free PYQs | CrazyLearners`;
   const description = `${corner.name} (${corner.tagline}) — official pattern and marking scheme, most-searched preparation topics, and free notes, PYQs, flashcards and CBT mocks. Conducted by ${corner.conductingBody}.`;
-  const canonicalUrl = `https://crazylearners.in/exams/${corner.slug}`;
+  const canonicalUrl = `https://crazy-learners.pages.dev/exams/${corner.slug}`;
 
   return {
     title,
@@ -84,9 +84,9 @@ export default async function ExamCornerPage({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazylearners.in' },
-      { '@type': 'ListItem', position: 2, name: 'Exam Corners', item: 'https://crazylearners.in/exams' },
-      { '@type': 'ListItem', position: 3, name: corner.name, item: `https://crazylearners.in/exams/${corner.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://crazy-learners.pages.dev' },
+      { '@type': 'ListItem', position: 2, name: 'Exam Corners', item: 'https://crazy-learners.pages.dev/exams' },
+      { '@type': 'ListItem', position: 3, name: corner.name, item: `https://crazy-learners.pages.dev/exams/${corner.slug}` },
     ],
   };
 

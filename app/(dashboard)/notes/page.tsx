@@ -32,10 +32,10 @@ export const metadata: Metadata = {
     'Class 12 Chemistry Rapid Revision',
     'NEET Biology NCERT Text Notes',
   ],
-  alternates: { canonical: 'https://crazylearners.in/notes' },
+  alternates: { canonical: 'https://crazy-learners.pages.dev/notes' },
   openGraph: {
     type: 'website',
-    url: 'https://crazylearners.in/notes',
+    url: 'https://crazy-learners.pages.dev/notes',
     siteName: 'CrazyLearners',
     locale: 'en_IN',
     title: 'Chapter-Wise Readable Notes, Formulas & Rapid Revision | CrazyLearners',
