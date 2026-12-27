@@ -1,4 +1,6 @@
-﻿import type { Metadata, Viewport } from "next";
+import Script from "next/script";
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-7VKQ5E80ET";
+import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import { AuthProvider } from "@/lib/auth-context";
@@ -91,14 +93,16 @@ export default function RootLayout({
       className={`${jakarta.variable} h-full`}
     >
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${GA_ID}');`}
+        </Script>
         <script
           dangerouslySetInnerHTML={{
             __html:
               "try{if(sessionStorage.getItem('cl-splash-shown')==='1')document.documentElement.classList.add('cl-splash-seen')}catch(e){}",
           }}
         />
-        {/* Strip marker attributes injected by browser extensions before React
-            hydrates, so they don't trigger false hydration-mismatch errors. */}
         <script
           dangerouslySetInnerHTML={{
             __html:
@@ -146,4 +150,3 @@ export default function RootLayout({
     </html>
   );
 }
-
