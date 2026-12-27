@@ -24,3 +24,16 @@ if (!existsSync(".open-next/assets/_routes.json")) {
   );
 }
 console.log("Pages bundle ready:", dest);
+// Pages' function bundler only recognizes node:-prefixed builtins, so
+// normalize bare imports (e.g. from"buffer") in the bundled worker.
+const nodeModules = ["assert", "async_hooks", "buffer", "child_process", "cluster", "crypto", "dgram", "diagnostics_channel", "dns", "domain", "events", "fs", "http", "https", "inspector", "module", "net", "os", "path", "perf_hooks", "process", "querystring", "readline", "repl", "stream", "string_decoder", "timers", "tls", "tty", "url", "util", "v8", "vm", "wasi", "worker_threads", "zlib"];
+let bundled = readFileSync(dest, "utf8");
+for (const mod of nodeModules) {
+  bundled = bundled
+    .replaceAll(`from"${mod}"`, `from"node:${mod}"`)
+    .replaceAll(`from'${mod}'`, `from'node:${mod}'`)
+    .replaceAll(`import"${mod}"`, `import"node:${mod}"`)
+    .replaceAll(`require("${mod}")`, `require("node:${mod}")`);
+}
+writeFileSync(dest, bundled);
+console.log("Normalized bare Node imports to node: specifiers");
