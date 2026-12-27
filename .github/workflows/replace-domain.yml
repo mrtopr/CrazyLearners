@@ -1,0 +1,23 @@
+name: Replace canonical domain
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace crazylearners.in with crazy-learners.pages.dev
+        run: |
+          git grep -rl 'crazylearners\.in' -- ':!.github/workflows/replace-domain.yml' | while read -r f; do
+            sed -i 's|https://www\.crazylearners\.in|https://crazy-learners.pages.dev|g; s|https://crazylearners\.in|https://crazy-learners.pages.dev|g; s|http://www\.crazylearners\.in|https://crazy-learners.pages.dev|g; s|http://crazylearners\.in|https://crazy-learners.pages.dev|g' "$f"
+          done
+          git diff --stat
+      - name: Commit and push
+        run: |
+          git config user.name 'Sachin Kumar'
+          git config user.email 'krsachin7488@gmail.com'
+          git add -A
+          git commit -m 'Point canonical URLs to crazy-learners.pages.dev' || echo 'No changes'
+          git push
