@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
-import { BarChart3, Target, Clock, AlertTriangle, TrendingUp } from 'lucide-react';
+import { BarChart3, Target, Clock, AlertTriangle, TrendingUp, TrendingDown } from 'lucide-react';
 import { useStudyStore } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 
@@ -13,7 +13,24 @@ const CbtTrendChart = dynamic(() => import('./CbtTrendChart'), {
 });
 
 export function AnalysisClient() {
-  const { mounted, cbtHistory, bookmarks, completedChapters, doubts } = useStudyStore();
+  const { mounted, profile, cbtHistory, bookmarks, completedChapters, doubts } = useStudyStore();
+
+  const allowedSubjects =
+    profile.stream === 'NEET' ? ['Physics', 'Chemistry', 'Biology']
+    : profile.stream === 'Both' ? ['Physics', 'Chemistry', 'Maths', 'Mathematics', 'Biology']
+    : profile.stream === 'Foundation' ? ['Science', 'Maths', 'Mathematics', 'English', 'Social Science', 'Hindi', 'Sanskrit']
+    : ['Physics', 'Chemistry', 'Maths', 'Mathematics'];
+  const byClass = SYLLABUS_CHAPTERS.filter((ch) => ch.classGrade === Number(profile.classGrade));
+  const byStream = byClass.filter((ch) => allowedSubjects.includes(ch.subject));
+  const streamChapters = byStream.length > 0 ? byStream : byClass;
+  const streamDone = streamChapters.filter((ch) => completedChapters.includes(ch.id)).length;
+  const subjectProgress = allowedSubjects
+    .map((s) => {
+      const chapters = streamChapters.filter((ch) => ch.subject === s);
+      const done = chapters.filter((ch) => completedChapters.includes(ch.id)).length;
+      return { subject: s, total: chapters.length, done, pct: chapters.length ? Math.round((done / chapters.length) * 100) : 0 };
+    })
+    .filter((g) => g.total > 0);
 
   if (!mounted) {
     return <div className="page-container py-8"><div className="h-24 rounded-2xl animate-pulse" style={{ backgroundColor: 'var(--surface-inset)' }} /></div>;
@@ -48,10 +65,11 @@ export function AnalysisClient() {
         </div>
       ) : (
         <>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+          <div className="grid grid-cols-2 lg:grid-cols-5 gap-3">
             <StatCard icon={Target} label="Avg accuracy" value={totalTests > 0 ? `${avgAccuracy}%` : '—'} />
             <StatCard icon={TrendingUp} label="Tests taken" value={String(totalTests)} />
             <StatCard icon={AlertTriangle} label="Wrong answers" value={String(totalMistakes)} />
+            <StatCard icon={TrendingDown} label="Lost to negative" value={totalMistakes > 0 ? `−${totalMistakes}` : '—'} />
             <StatCard icon={Clock} label="Avg time / Q" value={avgTime > 0 ? `${avgTime}s` : '—'} />
           </div>
 
@@ -76,11 +94,26 @@ export function AnalysisClient() {
             <section className="surface-card p-5">
               <h2 className="text-base font-semibold" style={{ color: 'var(--text-1)' }}>Syllabus progress</h2>
               <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>
-                {completedChapters.length} of {SYLLABUS_CHAPTERS.length} chapters marked complete.
+                {streamDone} of {streamChapters.length} chapters marked complete for {profile.stream} · Class {profile.classGrade}.
               </p>
               <div className="mt-4 h-2 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
-                <div className="h-full rounded-full" style={{ width: `${SYLLABUS_CHAPTERS.length ? Math.round((completedChapters.length / SYLLABUS_CHAPTERS.length) * 100) : 0}%`, backgroundColor: 'var(--brand)' }} />
+                <div className="h-full rounded-full" style={{ width: `${streamChapters.length ? Math.round((streamDone / streamChapters.length) * 100) : 0}%`, backgroundColor: 'var(--brand)' }} />
               </div>
+              {subjectProgress.length > 1 && (
+                <div className="mt-4 space-y-2.5">
+                  {subjectProgress.map((g) => (
+                    <div key={g.subject}>
+                      <div className="flex items-baseline justify-between gap-2">
+                        <span className="text-xs font-bold" style={{ color: 'var(--text-1)' }}>{g.subject === 'Mathematics' ? 'Maths' : g.subject}</span>
+                        <span className="text-[11px] font-mono-tabular" style={{ color: 'var(--text-3)' }}>{g.done}/{g.total} · {g.pct}%</span>
+                      </div>
+                      <div className="h-1.5 rounded-full overflow-hidden mt-1" style={{ backgroundColor: 'var(--surface-inset)' }}>
+                        <div className="h-full rounded-full" style={{ width: `${g.pct}%`, backgroundColor: 'var(--brand)' }} />
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
               <Link href="/planner" className="inline-block mt-4 text-sm font-medium" style={{ color: 'var(--brand)' }}>Open planner</Link>
             </section>
 
@@ -107,7 +140,7 @@ export function AnalysisClient() {
                   <div key={item.id} className="py-3 flex items-center justify-between gap-4">
                     <div className="min-w-0">
                       <p className="text-sm font-medium truncate" style={{ color: 'var(--text-1)' }}>{item.paperTitle}</p>
-                      <p className="text-xs" style={{ color: 'var(--text-3)' }}>{item.completedAt} · {item.correct} correct · {item.wrong} wrong</p>
+                      <p className="text-xs" style={{ color: 'var(--text-3)' }}>{item.completedAt} · {item.correct} correct · {item.wrong} wrong · {item.avgSecondsPerQ}s/Q · <span style={{ color: 'var(--danger)' }}>−{item.wrong} negative</span></p>
                     </div>
                     <p className="text-sm font-semibold tabular-nums" style={{ color: 'var(--text-1)' }}>{item.score}/{item.maxScore}</p>
                   </div>

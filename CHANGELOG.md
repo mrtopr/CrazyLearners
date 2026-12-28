@@ -3,6 +3,26 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.6.0 — Weak chapters, mistake notebook and exam countdown (29 Dec 2026)
+
+- **For students: see exactly where marks leak.** After every mock, the
+  report now shows marks lost to negative marking alongside score,
+  accuracy and pace — and the Analysis page adds a negative-marks total
+  plus pace per question on every past test.
+- **For students: your Mistake Vault is real.** Wrong and skipped
+  questions from mocks and practice are collected automatically. Tag each
+  one — concept gap, calculation slip, or time pressure — practise the
+  chapter again from the vault, and mark it understood when it sticks.
+  The Notebooks mistakes tab now shows the same live list.
+- **For students: weak chapters, named.** Once a chapter has 10+ attempts,
+  Home shows your three lowest-accuracy chapters for your exam with a
+  Practise button that opens practice preselected to that chapter.
+- **For students: subject progress, countdown and pace.** Syllabus
+  progress is split per subject (Physics/Chemistry/Maths or Biology by
+  exam) on Home and Analysis, with an exam countdown (expected window for
+  your target year), the chapters-per-week needed to finish in time, and
+  your focus sessions this week.
+
 ## v1.5.0 — Daily study plan on Home (29 Dec 2026)
 
 - **For students: Home now opens with today's plan.** The study queue sits

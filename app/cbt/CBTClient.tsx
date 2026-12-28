@@ -211,7 +211,7 @@ function CBTInner() {
   const matchedPaper = PYQ_PAPERS.find((p) => p.id === paperId);
   const matchedShift = JEEHUB_SHIFT_PAPERS.find((s) => s.slug === sqpSlug);
 
-  const { profile, recordCBTAttempt, togglePaperAttempted, attemptedPapers } = useStudyStore();
+  const { profile, recordCBTAttempt, recordAttempts, recordMistakes, togglePaperAttempted, attemptedPapers } = useStudyStore();
   const stream = profile.stream;
   const streamMode = streamDefaultMode(stream);
   const streamSprintModes = modesForStream(stream);
@@ -491,6 +491,32 @@ function CBTInner() {
     if (matchedPaper && !attemptedPapers.includes(matchedPaper.id)) {
       togglePaperAttempted(matchedPaper.id);
     }
+
+    // Phase 3: question-level attempts + auto-collected mistakes.
+    const stripHtml = (s: string) => s.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+    recordAttempts(
+      built.outcomes.map((o, idx) => ({
+        questionId: questions[idx]?.id,
+        subject: o.subject,
+        chapter: o.chapter,
+        correct: o.status === 'correct' ? true : o.status === 'wrong' ? false : null,
+      })),
+    );
+    recordMistakes(
+      built.outcomes
+        .map((o, idx) => ({ o, q: questions[idx] }))
+        .filter(({ o }) => o.status !== 'correct')
+        .map(({ o, q }) => ({
+          questionId: q?.id ?? `cbt-q-${o.n}`,
+          question: q ? stripHtml(q.text).slice(0, 280) : `Question ${o.n}`,
+          subject: o.subject,
+          chapter: o.chapter,
+          source: 'CBT' as const,
+          result: o.status === 'wrong' ? 'wrong' : 'skipped',
+          yourAnswer: o.yourAnswer,
+          correctAnswer: o.correctAnswer,
+        })),
+    );
 
     // Persist to local test history (this device only).
     const recordId = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
@@ -1298,6 +1324,9 @@ function CBTInner() {
               <span className="text-xs font-semibold" style={{ color: 'var(--text-3)' }}>NTA Net Score (+4 / -1)</span>
               <p className="font-mono-tabular text-3xl font-bold" style={{ color: 'var(--brand)' }}>
                 {score} <span className="text-sm font-medium" style={{ color: 'var(--text-3)' }}>/ {maxScore}</span>
+              </p>
+              <p className="text-xs font-mono-tabular font-semibold" style={{ color: wrong > 0 ? 'var(--danger)' : 'var(--text-3)' }}>
+                {wrong > 0 ? `−${wrong} marks lost to negative marking` : 'No negative marking lost'}
               </p>
             </div>
             <div className="surface-card p-5 space-y-1">

@@ -112,7 +112,6 @@ app/admin/AdminClient.tsx
 app/(dashboard)/bookmarks/
 app/(dashboard)/challenges/
 app/(dashboard)/resources/
-app/(dashboard)/review-mistakes/
 lib/admin-guard.ts
 lib/llm-guard.ts
 lib/sanitize-html.ts

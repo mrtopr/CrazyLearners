@@ -10,7 +10,7 @@ import {
 import { useStudyStore, StreamType, ClassGrade, TaskKind } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 import { useAuth } from '@/lib/auth-context';
-import { FocusTimer, useFocusTimer } from '@/app/components/FocusTimer';
+import { FocusTimer, useFocusTimer, loadFocusHistory } from '@/app/components/FocusTimer';
 
 /** Subjects that belong to each exam stream (Phase 1 trust fix). */
 const SUBJECTS_BY_STREAM: Record<StreamType, string[]> = {
@@ -45,7 +45,7 @@ export default function DashboardClient() {
   const timer = useFocusTimer();
   const {
     profile, updateProfile, tasks, toggleTask, addTask, updateTask, deleteTask,
-    bookmarks, completedChapters, cbtHistory, doubts,
+    bookmarks, completedChapters, cbtHistory, doubts, attemptLog,
   } = useStudyStore();
 
   const [newTaskTitle, setNewTaskTitle] = useState('');
@@ -131,6 +131,84 @@ export default function DashboardClient() {
   const streamBookmarks = bookmarks.filter((b) => allowedSubjects.includes(b.subject));
   const streamDoubts = doubts.filter((d) => allowedSubjects.includes(d.subject));
   const isNewStudent = tasks.length === 0 && streamCBT.length === 0 && streamCompleted === 0;
+
+  /* ── Phase 3: weak chapters (≥10 attempted), per-subject progress, countdown ── */
+  const weakChapters = (() => {
+    const map = new Map<string, { subject: string; chapter: string; attempted: number; correct: number }>();
+    for (const a of attemptLog) {
+      if (a.correct === null || !a.chapter || a.chapter.startsWith('Question ')) continue;
+      const key = `${a.subject}::${a.chapter}`;
+      const cur = map.get(key) ?? { subject: a.subject, chapter: a.chapter, attempted: 0, correct: 0 };
+      cur.attempted += 1;
+      if (a.correct) cur.correct += 1;
+      map.set(key, cur);
+    }
+    return [...map.values()]
+      .filter((c) => c.attempted >= 10)
+      .map((c) => ({ ...c, accuracy: Math.round((c.correct / c.attempted) * 100) }))
+      .sort((x, y) => x.accuracy - y.accuracy || y.attempted - x.attempted)
+      .slice(0, 3);
+  })();
+
+  const practiceHrefFor = (subject: string, chapterTitle: string) => {
+    const slugMap: Record<string, string> = {
+      Physics: 'physics', Chemistry: 'chemistry', Maths: 'mathematics',
+      Mathematics: 'mathematics', Biology: 'biology', Science: 'science',
+    };
+    const ch = streamChapters.find((c) => c.title === chapterTitle);
+    const params = new URLSearchParams();
+    const subj = ch?.subjectSlug ?? slugMap[subject] ?? '';
+    if (subj) params.set('subject', subj);
+    if (ch?.slug) params.set('chapter', ch.slug);
+    const qs = params.toString();
+    return qs ? `/pyqs?${qs}` : '/pyqs';
+  };
+
+  const subjectProgress = allowedSubjects
+    .map((s) => {
+      const chapters = streamChapters.filter((ch) => ch.subject === s);
+      const done = chapters.filter((ch) => completedChapters.includes(ch.id)).length;
+      return { subject: s, total: chapters.length, done, pct: chapters.length ? Math.round((done / chapters.length) * 100) : 0 };
+    })
+    .filter((g) => g.total > 0);
+
+  const examCountdown = (() => {
+    const yr = Number(profile.targetYear) || new Date().getFullYear() + 1;
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const firstSundayMay = (y: number) => {
+      const d = new Date(y, 4, 1);
+      return new Date(y, 4, 1 + ((7 - d.getDay()) % 7));
+    };
+    const isNeet = profile.stream === 'NEET';
+    const candidates = isNeet
+      ? [firstSundayMay(yr), firstSundayMay(yr + 1)]
+      : [new Date(yr, 0, 24), new Date(yr, 3, 6), new Date(yr + 1, 0, 24)];
+    const next = candidates.find((d) => d.getTime() >= today.getTime()) ?? candidates[candidates.length - 1];
+    const days = Math.max(0, Math.ceil((next.getTime() - today.getTime()) / 86400000));
+    return {
+      days,
+      label: isNeet ? 'NEET (expected)' : profile.stream === 'Foundation' ? 'Board exams (expected)' : 'JEE Main (expected)',
+      dateLabel: next.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }),
+    };
+  })();
+  const weeksLeft = Math.max(1, Math.ceil(examCountdown.days / 7));
+  const chaptersPerWeek = Math.max(0, Math.ceil((streamChapters.length - streamCompleted) / weeksLeft));
+
+  const [weekSessions, setWeekSessions] = useState<number | null>(null);
+  useEffect(() => {
+    const t = window.setTimeout(() => {
+      const hist = loadFocusHistory();
+      let sum = 0;
+      for (let i = 0; i < 7; i++) {
+        const d = new Date();
+        d.setDate(d.getDate() - i);
+        sum += hist[d.toISOString().slice(0, 10)] ?? 0;
+      }
+      setWeekSessions(sum);
+    }, 0);
+    return () => window.clearTimeout(t);
+  }, []);
   const taskSubjectValue = allowedSubjects.includes(newTaskSubject) ? newTaskSubject : allowedSubjects[0];
 
   const todayLabel = new Date().toLocaleDateString('en-IN', {
@@ -706,6 +784,36 @@ export default function DashboardClient() {
 
       {continueCard}
 
+      {/* Weak chapters — only once a chapter has 10+ attempts behind it */}
+      {weakChapters.length > 0 && (
+        <section className="surface-card p-5 sm:p-6 space-y-3" aria-label="Weak chapters">
+          <div className="flex items-center justify-between gap-3 flex-wrap">
+            <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Weak chapters to fix</h2>
+            <span className="text-[11px]" style={{ color: 'var(--text-3)' }}>Lowest accuracy first · 10+ attempts each</span>
+          </div>
+          <div className="grid md:grid-cols-3 gap-3">
+            {weakChapters.map((w) => (
+              <div key={`${w.subject}::${w.chapter}`} className="surface-inset p-4 space-y-2.5">
+                <div className="flex items-center gap-1.5 flex-wrap">
+                  <span className="badge badge-cobalt">{w.subject}</span>
+                  <span className="text-[11px] font-mono-tabular ml-auto" style={{ color: 'var(--text-3)' }}>
+                    {w.correct}/{w.attempted} correct
+                  </span>
+                </div>
+                <p className="text-sm font-bold leading-snug line-clamp-2" style={{ color: 'var(--text-1)' }}>{w.chapter}</p>
+                <div className="h-1.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-card)' }}>
+                  <div className="h-full rounded-full" style={{ width: `${w.accuracy}%`, backgroundColor: w.accuracy >= 60 ? 'var(--sage)' : w.accuracy >= 40 ? 'var(--amber)' : 'var(--danger)' }} />
+                </div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-mono-tabular text-sm font-bold" style={{ color: w.accuracy >= 60 ? 'var(--sage)' : w.accuracy >= 40 ? 'var(--amber)' : 'var(--danger)' }}>{w.accuracy}% accuracy</span>
+                  <Link href={practiceHrefFor(w.subject, w.chapter)} className="btn btn-primary text-[11px] px-3 py-1.5">Practise</Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Quick access tiles (desktop) — only shortcuts not already in the sidebar */}
       <div className="hidden md:grid grid-cols-3 lg:grid-cols-5 gap-3">
         {[
@@ -796,6 +904,41 @@ export default function DashboardClient() {
                 ? 'Full syllabus covered. Shift focus to revision and mocks.'
                 : 'Keep the streak going — open the planner to pick the next high-weightage chapter.'}
           </p>
+
+          {/* Per-subject progress */}
+          {subjectProgress.length > 1 && (
+            <div className="pt-3 mt-1 border-t space-y-2.5" style={{ borderColor: 'var(--border-1)' }}>
+              {subjectProgress.map((g) => (
+                <div key={g.subject}>
+                  <div className="flex items-baseline justify-between gap-2">
+                    <span className="text-xs font-bold" style={{ color: 'var(--text-1)' }}>{g.subject === 'Mathematics' ? 'Maths' : g.subject}</span>
+                    <span className="text-[11px] font-mono-tabular" style={{ color: 'var(--text-3)' }}>{g.done}/{g.total} · {g.pct}%</span>
+                  </div>
+                  <div className="h-1.5 rounded-full overflow-hidden mt-1" style={{ backgroundColor: 'var(--surface-inset)' }}>
+                    <div className="h-full rounded-full transition-all" style={{ width: `${g.pct}%`, backgroundColor: 'var(--brand)' }} />
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {/* Exam countdown + weekly pace */}
+          <div className="grid grid-cols-2 gap-3 pt-1">
+            <div className="surface-inset rounded-xl p-3 text-center">
+              <p className="font-mono-tabular text-xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>{examCountdown.days}</p>
+              <p className="text-[11px] mt-1.5 leading-snug" style={{ color: 'var(--text-3)' }}>
+                days to {examCountdown.label}<br />{examCountdown.dateLabel}
+              </p>
+            </div>
+            <div className="surface-inset rounded-xl p-3 text-center">
+              <p className="font-mono-tabular text-xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+                {chaptersPerWeek}<span className="text-xs font-semibold" style={{ color: 'var(--text-3)' }}>/week</span>
+              </p>
+              <p className="text-[11px] mt-1.5 leading-snug" style={{ color: 'var(--text-3)' }}>
+                chapters needed{weekSessions !== null ? <><br />{weekSessions} focus session{weekSessions === 1 ? '' : 's'} this week</> : null}
+              </p>
+            </div>
+          </div>
         </section>
       </div>
     </div>

@@ -8,7 +8,8 @@ import { useStudyStore } from '@/lib/study-store';
 type Tab = 'bookmarks' | 'mistakes';
 
 export function NotebooksClient() {
-  const { mounted, bookmarks } = useStudyStore();
+  const { mounted, bookmarks, mistakes } = useStudyStore();
+  const TAG_LABELS: Record<string, string> = { concept: 'Concept gap', calculation: 'Calculation slip', time: 'Time pressure' };
   const [tab, setTab] = useState<Tab>('bookmarks');
 
   const sorted = useMemo(() => [...bookmarks].sort((a, b) => (b.savedAt || '').localeCompare(a.savedAt || '')), [bookmarks]);
@@ -66,14 +67,34 @@ export function NotebooksClient() {
               ))}
             </div>
           )
-        ) : (
+        ) : mistakes.length === 0 ? (
           <div className="surface-card p-8 text-center max-w-xl">
             <AlertTriangle className="w-8 h-8 mx-auto mb-3" style={{ color: 'var(--text-4)' }} />
-            <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>Mistake review</h2>
+            <h2 className="text-lg font-semibold" style={{ color: 'var(--text-1)' }}>No mistakes collected yet</h2>
+            <p className="mt-2 text-sm" style={{ color: 'var(--text-3)' }}>Wrong and skipped questions from mocks and practice appear here automatically.</p>
             <div className="mt-5 flex items-center justify-center gap-3">
               <Link href="/pyqs" className="btn btn-primary">Start practice</Link>
-              <Link href="/pyqs" className="btn btn-secondary">Open PYQs</Link>
+              <Link href="/cbt" className="btn btn-secondary">Take a mock</Link>
             </div>
+          </div>
+        ) : (
+          <div className="space-y-3 max-w-4xl">
+            <div className="flex items-center justify-between gap-3 flex-wrap">
+              <p className="text-sm" style={{ color: 'var(--text-3)' }}>
+                {mistakes.filter((m) => !m.resolved).length} open · {mistakes.filter((m) => m.tag).length} tagged
+              </p>
+              <Link href="/review-mistakes" className="text-sm font-semibold hover:underline" style={{ color: 'var(--brand)' }}>Open Mistake Vault →</Link>
+            </div>
+            {mistakes.slice(0, 8).map((m) => (
+              <div key={m.id} className="surface-card p-4 space-y-1.5" style={m.resolved ? { opacity: 0.75 } : undefined}>
+                <p className="text-sm leading-relaxed whitespace-pre-wrap break-words line-clamp-3" style={{ color: 'var(--text-1)' }}>{m.question}</p>
+                <p className="text-xs" style={{ color: 'var(--text-3)' }}>
+                  {m.subject} · {m.chapter} · {m.source} · {m.result === 'wrong' ? 'Wrong' : 'Skipped'}
+                  {m.tag ? ` · ${TAG_LABELS[m.tag]}` : ' · Untagged'}
+                  {m.resolved ? ' · Understood' : ''}
+                </p>
+              </div>
+            ))}
           </div>
         )}
       </div>

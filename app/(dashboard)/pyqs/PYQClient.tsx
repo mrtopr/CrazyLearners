@@ -121,6 +121,28 @@ function PyqSetup({ meta, stream }: { meta: DatasetMeta; stream: StreamType }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [subjectMeta, chapter, metaReady]);
 
+  // Deep links (e.g. weak-chapter Practise buttons): ?subject=physics&chapter=kinematics
+  useEffect(() => {
+    const t = window.setTimeout(() => {
+      const params = new URLSearchParams(window.location.search);
+      const s = params.get("subject");
+      if (s && availableSubjects.includes(s as SubjectId)) setScope(s as CbtScope);
+      const c = params.get("chapter");
+      if (c) setChapter(c);
+    }, 0);
+    return () => window.clearTimeout(t);
+    // run once on mount
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Drop a deep-linked chapter that doesn't exist for the chosen subject.
+  useEffect(() => {
+    if (!metaReady || !subjectMeta || !chapter) return;
+    if (chapterOptions.some((item) => item.id === chapter)) return;
+    const t = window.setTimeout(() => setChapter(""), 0);
+    return () => window.clearTimeout(t);
+  }, [metaReady, subjectMeta, chapter, chapterOptions]);
+
   const buildParams = (subjectId: SubjectId, limit: string) => {
     const params = new URLSearchParams({ subject: subjectId, page: "0", limit });
     if (examKey !== "all") params.set("exam", examKey);

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { RichContent } from "./RichContent";
 import type { Question } from "@/lib/types";
+import { useStudyStore } from "@/lib/study-store";
 
 export interface PracticeWindowProps {
   questions: Question[];
@@ -66,6 +67,7 @@ export function PracticeWindow({
   const [showSummary, setShowSummary] = useState(false);
   const [reviewingAfterTimeout, setReviewingAfterTimeout] = useState(false);
   const [remaining, setRemaining] = useState<number | null>(durationSeconds);
+  const { recordAttempts, recordMistakes } = useStudyStore();
 
   useEffect(() => {
     if (durationSeconds === null) return;
@@ -101,6 +103,26 @@ export function PracticeWindow({
     }));
   };
 
+  /* Phase 3: every checked answer feeds weak-chapter analysis + mistake notebook. */
+  const recordResult = (correct: boolean | null, yourAnswer: string) => {
+    if (!question) return;
+    const subject = prettyLabel(String(question.subject));
+    const chapter = question.chapterGroup || prettyLabel(question.chapter);
+    recordAttempts([{ questionId: question.id, subject, chapter, correct }]);
+    if (correct === false) {
+      recordMistakes([{
+        questionId: question.id,
+        question: question.question.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 280),
+        subject,
+        chapter,
+        source: "Practice",
+        result: "wrong",
+        yourAnswer,
+        correctAnswer: question.correct.join(", "),
+      }]);
+    }
+  };
+
   const checkQuestion = () => {
     if (!question) return;
     if (isNumeric) {
@@ -111,14 +133,17 @@ export function PracticeWindow({
         ? question.correct.some((value) => value.trim() === trimmed)
         : null;
       setAnswer({ numeric: trimmed, checked: true, correct });
+      if (correct !== null) recordResult(correct, trimmed);
       return;
     }
 
     if (answer.selected.length === 0) return;
+    const ok = sameSet(answer.selected, question.correct);
     setAnswer({
       checked: true,
-      correct: sameSet(answer.selected, question.correct),
+      correct: ok,
     });
+    recordResult(ok, answer.selected.join(", "));
   };
 
   const pickOption = (optionId: string) => {
@@ -496,7 +521,7 @@ export function PracticeWindow({
                   <div className="flex flex-wrap gap-2">
                     <button
                       type="button"
-                      onClick={() => setAnswer({ correct: true })}
+                      onClick={() => { setAnswer({ correct: true }); recordResult(true, answer.numeric); }}
                       className="rounded-lg px-3 py-1.5 text-xs font-semibold text-white"
                       style={{ backgroundColor: "#16a34a" }}
                     >
@@ -504,7 +529,7 @@ export function PracticeWindow({
                     </button>
                     <button
                       type="button"
-                      onClick={() => setAnswer({ correct: false })}
+                      onClick={() => { setAnswer({ correct: false }); recordResult(false, answer.numeric); }}
                       className="rounded-lg px-3 py-1.5 text-xs font-semibold text-white"
                       style={{ backgroundColor: "#e11d48" }}
                     >

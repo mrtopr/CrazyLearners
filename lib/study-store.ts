@@ -58,6 +58,33 @@ export interface CBTAttempt {
   completedAt: string;
 }
 
+export type MistakeTag = 'concept' | 'calculation' | 'time';
+
+export interface MistakeEntry {
+  id: string;
+  questionId: string;
+  question: string;
+  subject: string;
+  chapter: string;
+  source: 'CBT' | 'Practice';
+  result: 'wrong' | 'skipped';
+  yourAnswer?: string;
+  correctAnswer?: string;
+  tag?: MistakeTag;
+  resolved?: boolean;
+  createdAt: string;
+}
+
+export interface AttemptEntry {
+  id: string;
+  questionId?: string;
+  subject: string;
+  chapter: string;
+  /** true = correct, false = wrong, null = skipped / self-check pending. */
+  correct: boolean | null;
+  at: string;
+}
+
 export interface DoubtEntry {
   id: string;
   question: string;
@@ -79,6 +106,8 @@ export interface StudyState {
   attemptedPapers: string[];
   cbtHistory: CBTAttempt[];
   doubts: DoubtEntry[];
+  mistakes: MistakeEntry[];
+  attemptLog: AttemptEntry[];
 }
 
 const STORAGE_KEY = 'cl-study-state-v1';
@@ -101,6 +130,8 @@ const DEFAULT_STATE: StudyState = {
   attemptedPapers: [],
   cbtHistory: [],
   doubts: [],
+  mistakes: [],
+  attemptLog: [],
 };
 
 /** Earliest sensible target year for a class (Class 12 → next exam cycle). */
@@ -184,6 +215,8 @@ function readStoredState(): StudyState {
         : [],
       cbtHistory: withoutSeeds(parsed.cbtHistory),
       doubts: withoutSeeds(parsed.doubts),
+      mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes : [],
+      attemptLog: Array.isArray(parsed.attemptLog) ? parsed.attemptLog : [],
     };
   } catch {
     return DEFAULT_STATE;
@@ -404,6 +437,67 @@ export function useStudyStore() {
     [updateState]
   );
 
+  /** Append question-level attempts (practice + CBT) for weak-chapter analysis. */
+  const recordAttempts = useCallback(
+    (entries: Array<Omit<AttemptEntry, 'id' | 'at'>>) => {
+      if (entries.length === 0) return;
+      const at = new Date().toISOString();
+      updateState((prev) => ({
+        ...prev,
+        attemptLog: [
+          ...prev.attemptLog,
+          ...entries.map((e, i) => ({ ...e, id: `att-${Date.now()}-${i}`, at })),
+        ].slice(-5000),
+      }));
+    },
+    [updateState]
+  );
+
+  /** Auto-collect wrong/skipped questions; newest attempt of a question wins. */
+  const recordMistakes = useCallback(
+    (entries: Array<Omit<MistakeEntry, 'id' | 'createdAt'>>) => {
+      if (entries.length === 0) return;
+      const createdAt = new Date().toISOString().slice(0, 10);
+      updateState((prev) => {
+        const freshKeys = new Set(entries.map((e) => `${e.source}:${e.questionId}`));
+        const kept = prev.mistakes.filter((m) => !freshKeys.has(`${m.source}:${m.questionId}`));
+        const fresh = entries.map((e, i) => ({ ...e, id: `mis-${Date.now()}-${i}`, createdAt }));
+        return { ...prev, mistakes: [...fresh, ...kept].slice(0, 500) };
+      });
+    },
+    [updateState]
+  );
+
+  const setMistakeTag = useCallback(
+    (id: string, tag: MistakeTag | undefined) => {
+      updateState((prev) => ({
+        ...prev,
+        mistakes: prev.mistakes.map((m) => (m.id === id ? { ...m, tag } : m)),
+      }));
+    },
+    [updateState]
+  );
+
+  const resolveMistake = useCallback(
+    (id: string) => {
+      updateState((prev) => ({
+        ...prev,
+        mistakes: prev.mistakes.map((m) => (m.id === id ? { ...m, resolved: true } : m)),
+      }));
+    },
+    [updateState]
+  );
+
+  const reopenMistake = useCallback(
+    (id: string) => {
+      updateState((prev) => ({
+        ...prev,
+        mistakes: prev.mistakes.map((m) => (m.id === id ? { ...m, resolved: false } : m)),
+      }));
+    },
+    [updateState]
+  );
+
   const resetAllData = useCallback(() => {
     if (typeof window !== 'undefined') {
       localStorage.removeItem(STORAGE_KEY);
@@ -425,6 +519,11 @@ export function useStudyStore() {
     togglePaperAttempted,
     recordCBTAttempt,
     addDoubt,
+    recordAttempts,
+    recordMistakes,
+    setMistakeTag,
+    resolveMistake,
+    reopenMistake,
     resetAllData,
   };
 }
