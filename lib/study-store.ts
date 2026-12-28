@@ -93,6 +93,17 @@ const DEFAULT_STATE: StudyState = {
   doubts: [],
 };
 
+/** Earliest sensible target year for a class (Class 12 → next exam cycle). */
+export function minTargetYear(grade: ClassGrade): number {
+  return new Date().getFullYear() + Math.max(1, 13 - Number(grade));
+}
+
+function normalizeTargetYear(grade: ClassGrade, targetYear: string): string {
+  const y = parseInt(targetYear, 10);
+  const min = minTargetYear(grade);
+  return String(Number.isFinite(y) ? Math.max(y, min) : min);
+}
+
 // IDs of the demo data that shipped in earlier versions. Strip them from
 // any already-saved browser state so existing users keep their own real
 // tasks/bookmarks/history, but lose the fake seeded entries.
@@ -137,6 +148,9 @@ function readStoredState(): StudyState {
           ? storedProfile.onboardingComplete
           : Boolean(storedProfile.name && storedProfile.name !== 'Student'),
     };
+    // A stored target year from before this rule existed (e.g. Class 12 →
+    // 2030) is corrected so every screen shows a believable exam year.
+    mergedProfile.targetYear = normalizeTargetYear(mergedProfile.classGrade, mergedProfile.targetYear);
     return {
       profile: mergedProfile,
       bookmarks: withoutSeeds(parsed.bookmarks),
@@ -232,10 +246,12 @@ export function useStudyStore() {
 
   const updateProfile = useCallback(
     (patch: Partial<StudentProfile>) => {
-      updateState((prev) => ({
-        ...prev,
-        profile: { ...prev.profile, ...patch },
-      }));
+      updateState((prev) => {
+        const profile = { ...prev.profile, ...patch };
+        // Keep class and target year consistent whatever screen sets them.
+        profile.targetYear = normalizeTargetYear(profile.classGrade, profile.targetYear);
+        return { ...prev, profile };
+      });
     },
     [updateState]
   );

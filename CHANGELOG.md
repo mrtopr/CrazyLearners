@@ -3,6 +3,22 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.4.1 — Dashboard trust fixes (29 Dec 2026)
+
+- **For students: the dashboard now matches your exam.** Syllabus progress,
+  latest mock accuracy, bookmarks and doubts are filtered to your selected
+  exam and class — JEE students no longer see Biology items (and vice
+  versa), and task subjects follow your exam too.
+- **For students: believable class and target year.** A Class 12 student's
+  target can no longer show as 2030 — it is corrected to the next exam
+  cycle automatically, everywhere it appears.
+- **For students: one clear first step.** New students see a single
+  "Take your first mock" action instead of a row of zeros, and the focus
+  timer now reads Ready (Paused while paused) instead of pretending to be
+  running. Duplicate exam selectors, greetings and Sign out buttons are
+  removed, small grey text is easier to read, and book titles wrap instead
+  of being cut off.
+
 ## v1.4.0 — Subject discussion chatrooms with CrazyGuard bot (29 Dec 2026)
 
 - **For students: real subject chatrooms are live.** One simple text-only

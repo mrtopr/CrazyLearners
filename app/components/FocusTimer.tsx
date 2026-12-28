@@ -345,6 +345,7 @@ export function FocusTimer() {
     presetIdx,
     phase,
     running,
+    engaged,
     remainingSec,
     sessions,
     justFinished,
@@ -352,6 +353,9 @@ export function FocusTimer() {
     toggleRun,
     resetTimer,
   } = useFocusTimer();
+  const statusLabel = running
+    ? phase === 'focus' ? 'Focusing' : 'Break'
+    : engaged ? 'Paused' : 'Ready';
 
   const totalSec = phaseTotal(phase, presetIdx);
   const progress = totalSec === 0 ? 0 : 1 - remainingSec / totalSec;
@@ -407,7 +411,7 @@ export function FocusTimer() {
               {formatFocusTime(remainingSec)}
             </span>
             <span className="text-[10px] font-bold uppercase tracking-wider mt-1" style={{ color: 'var(--text-3)' }}>
-              {phase === 'focus' ? 'Focusing' : 'Break'}
+              {statusLabel}
             </span>
           </div>
         </div>

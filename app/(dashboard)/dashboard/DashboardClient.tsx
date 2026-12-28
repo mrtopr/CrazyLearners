@@ -26,6 +26,14 @@ import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 import { useAuth } from '@/lib/auth-context';
 import { FocusTimer } from '@/app/components/FocusTimer';
 
+/** Subjects that belong to each exam stream (Phase 1 trust fix: no cross-exam items). */
+const SUBJECTS_BY_STREAM: Record<StreamType, string[]> = {
+  JEE: ['Physics', 'Chemistry', 'Maths', 'Mathematics'],
+  NEET: ['Physics', 'Chemistry', 'Biology'],
+  Both: ['Physics', 'Chemistry', 'Maths', 'Mathematics', 'Biology'],
+  Foundation: ['Science', 'Maths', 'Mathematics', 'English', 'Social Science', 'Hindi', 'Sanskrit'],
+};
+
 export default function DashboardClient() {
   const { user, profile: authProfile } = useAuth();
   const {
@@ -49,8 +57,24 @@ export default function DashboardClient() {
   const doneTasks = tasks.filter((t) => t.done).length;
   const pendingTasks = tasks.filter((t) => !t.done);
   const completedTasks = tasks.filter((t) => t.done);
-  const syllabusPct = Math.round((completedChapters.length / SYLLABUS_CHAPTERS.length) * 100);
-  const latestCBT = cbtHistory[0];
+  // Everything on this page is filtered to the selected exam + class.
+  const allowedSubjects = SUBJECTS_BY_STREAM[profile.stream];
+  const byClass = SYLLABUS_CHAPTERS.filter((ch) => ch.classGrade === Number(profile.classGrade));
+  const byStream = byClass.filter((ch) => allowedSubjects.includes(ch.subject));
+  const streamChapters = byStream.length > 0 ? byStream : byClass;
+  const streamCompleted = streamChapters.filter((ch) => completedChapters.includes(ch.id)).length;
+  const syllabusPct = streamChapters.length ? Math.round((streamCompleted / streamChapters.length) * 100) : 0;
+  const matchesSelectedExam = (examType: string, title: string) => {
+    if (profile.stream === 'Both' || profile.stream === 'Foundation') return true;
+    const hay = `${examType} ${title}`.toLowerCase();
+    return profile.stream === 'JEE' ? hay.includes('jee') : hay.includes('neet');
+  };
+  const streamCBT = cbtHistory.filter((a) => matchesSelectedExam(a.examType, a.paperTitle));
+  const latestCBT = streamCBT[0];
+  const streamBookmarks = bookmarks.filter((b) => allowedSubjects.includes(b.subject));
+  const streamDoubts = doubts.filter((d) => allowedSubjects.includes(d.subject));
+  const isNewStudent = tasks.length === 0 && streamCBT.length === 0 && streamCompleted === 0;
+  const taskSubjectValue = allowedSubjects.includes(newTaskSubject) ? newTaskSubject : allowedSubjects[0];
   const todayLabel = new Date().toLocaleDateString('en-IN', {
     weekday: 'long',
     day: 'numeric',
@@ -60,7 +84,7 @@ export default function DashboardClient() {
   const handleAddTask = (e: React.FormEvent) => {
     e.preventDefault();
     if (!newTaskTitle.trim()) return;
-    addTask(newTaskTitle, newTaskSubject, 45);
+    addTask(newTaskTitle, taskSubjectValue, 45);
     setNewTaskTitle('');
   };
 
@@ -104,6 +128,26 @@ export default function DashboardClient() {
   const targetPct = tasks.length ? Math.round((doneTasks / tasks.length) * 100) : 0;
   const heroName = !authProfile && !user && profile.name === 'Student' ? 'there' : displayName;
 
+  /* New students see one clear first action instead of a row of zeros. */
+  const firstActionCard = (
+    <div className="surface-card p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
+      <div className="min-w-0">
+        <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Start with your first mock</h2>
+        <p className="text-sm mt-1 leading-relaxed" style={{ color: 'var(--text-3)' }}>
+          Attempt one full {profile.stream === 'Foundation' ? 'practice' : profile.stream} CBT — your accuracy, weak chapters and progress will appear here automatically.
+        </p>
+      </div>
+      <div className="flex gap-2 shrink-0 flex-wrap">
+        <Link href="/cbt" className="btn btn-primary text-xs px-4 py-2.5">
+          <MonitorCheck className="w-4 h-4" /> Take your first mock
+        </Link>
+        <Link href="/planner" className="btn btn-secondary text-xs px-4 py-2.5">
+          Add today&apos;s first target
+        </Link>
+      </div>
+    </div>
+  );
+
   return (
     <div className="page-container pt-5 pb-8 md:py-10 space-y-5 md:space-y-7">
       {/* Mobile hero */}
@@ -119,7 +163,10 @@ export default function DashboardClient() {
         </p>
       </div>
 
-      {/* Mobile pastel stat cards */}
+      {/* Mobile pastel stat cards — or the first action for a new student */}
+      {isNewStudent ? (
+        <div className="md:hidden">{firstActionCard}</div>
+      ) : (
       <div className="md:hidden grid grid-cols-2 gap-3">
         <Link
           href="/planner"
@@ -195,8 +242,9 @@ export default function DashboardClient() {
           </div>
         </Link>
       </div>
+      )}
 
-      {/* Desk Header + Inline Stream/Class Controls (desktop) */}
+      {/* Desk Header + Inline Class Control (desktop) — the exam selector lives once, in the top bar */}
       <div className="hidden md:flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-5 md:pb-6 border-b" style={{ borderColor: 'var(--border-1)' }}>
         <div className="space-y-1.5">
           <h1 className="font-display text-[26px] leading-[1.2] font-bold tracking-tight sm:text-4xl" style={{ color: 'var(--text-1)' }}>
@@ -208,18 +256,6 @@ export default function DashboardClient() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          <select
-            value={profile.stream}
-            onChange={(e) => updateProfile({ stream: e.target.value as StreamType })}
-            className="input-base w-auto text-xs font-semibold py-2"
-            aria-label="Select exam stream"
-          >
-            <option value="JEE">JEE Main &amp; Adv</option>
-            <option value="NEET">NEET UG</option>
-            <option value="Both">JEE + NEET (PCMB)</option>
-            <option value="Foundation">Class 9–10 Foundation</option>
-          </select>
-
           <select
             value={profile.classGrade}
             onChange={(e) => updateProfile({ classGrade: e.target.value as ClassGrade })}
@@ -239,7 +275,10 @@ export default function DashboardClient() {
         </div>
       </div>
 
-      {/* Slim progress strip (desktop) */}
+      {/* Slim progress strip (desktop) — or the first action for a new student */}
+      {isNewStudent ? (
+        <div className="hidden md:block">{firstActionCard}</div>
+      ) : (
       <div className="hidden md:grid surface-card px-2 py-4 grid-cols-2 lg:grid-cols-4">
         <div className="px-4 py-1">
           <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
@@ -252,26 +291,27 @@ export default function DashboardClient() {
             {syllabusPct}%
           </p>
           <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-            Syllabus · {completedChapters.length}/{SYLLABUS_CHAPTERS.length} chapters
+            Syllabus · {streamCompleted}/{streamChapters.length} chapters
           </p>
         </div>
         <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
           <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
             {latestCBT ? `${latestCBT.accuracy}%` : '—'}
           </p>
-          <p className="text-xs mt-0.5 truncate" style={{ color: 'var(--text-3)' }}>
+          <p className="text-xs mt-0.5 leading-snug line-clamp-2" style={{ color: 'var(--text-3)' }}>
             Latest CBT accuracy{latestCBT ? ` · ${latestCBT.paperTitle}` : ''}
           </p>
         </div>
         <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
           <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
-            {bookmarks.length + doubts.length}
+            {streamBookmarks.length + streamDoubts.length}
           </p>
           <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-            {bookmarks.length} bookmarks · {doubts.length} doubts
+            {streamBookmarks.length} bookmarks · {streamDoubts.length} doubts
           </p>
         </div>
       </div>
+      )}
 
       {/* Mobile quick access — pastel icon cards + list */}
       <div className="md:hidden space-y-3">
@@ -388,15 +428,14 @@ export default function DashboardClient() {
                 aria-label="New study task"
               />
               <select
-                value={newTaskSubject}
+                value={taskSubjectValue}
                 onChange={(e) => setNewTaskSubject(e.target.value)}
                 className="input-base sm:w-32 text-xs"
                 aria-label="Subject for task"
               >
-                <option value="Physics">Physics</option>
-                <option value="Chemistry">Chemistry</option>
-                <option value="Maths">Maths</option>
-                <option value="Biology">Biology</option>
+                {allowedSubjects.map((s) => (
+                  <option key={s} value={s}>{s === 'Mathematics' ? 'Maths' : s}</option>
+                ))}
                 <option value="Wellbeing">Break</option>
               </select>
               <button type="submit" className="btn btn-primary text-xs px-4 shrink-0">
@@ -454,24 +493,26 @@ export default function DashboardClient() {
                 Saved Revision Shelf
               </h2>
               <span className="font-mono-tabular text-xs font-semibold" style={{ color: 'var(--text-3)' }}>
-                {bookmarks.length}
+                {streamBookmarks.length}
               </span>
             </div>
 
-            {bookmarks.length === 0 ? (
-              <div className="surface-inset p-5 text-center text-xs" style={{ color: 'var(--text-3)' }}>
-                Bookmark any NCERT volume, library book, or blog guide to keep it pinned here.
+            {streamBookmarks.length === 0 ? (
+              <div className="surface-inset p-5 text-center text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                {bookmarks.length > 0
+                  ? `No saved items for ${profile.stream === 'Both' ? 'your exams' : profile.stream} yet — saves for another exam are hidden while it is selected.`
+                  : 'Bookmark any NCERT volume, library book, or blog guide to keep it pinned here.'}
               </div>
             ) : (
               <div className="space-y-2">
-                {bookmarks.slice(0, 6).map((b) => (
+                {streamBookmarks.slice(0, 6).map((b) => (
                   <Link
                     key={b.id}
                     href={b.href}
                     className="surface-inset px-3.5 py-2.5 flex items-center justify-between gap-3 hover:border-[var(--brand)] transition-colors"
                   >
                     <div className="min-w-0">
-                      <p className="text-xs font-bold truncate" style={{ color: 'var(--text-1)' }}>
+                      <p className="text-xs font-bold leading-snug line-clamp-2 break-words" style={{ color: 'var(--text-1)' }}>
                         {b.title}
                       </p>
                       <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>
@@ -500,7 +541,7 @@ export default function DashboardClient() {
                 {syllabusPct}%
               </span>
               <span className="text-xs pb-0.5" style={{ color: 'var(--text-3)' }}>
-                {completedChapters.length} of {SYLLABUS_CHAPTERS.length} chapters done
+                {streamCompleted} of {streamChapters.length} chapters done
               </span>
             </div>
             <div className="h-2.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>

@@ -255,9 +255,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               <div className="min-w-0 flex items-center gap-3">
                 <div className="min-w-0">
                   <p className="text-base font-semibold truncate" style={{ color: 'var(--text-1)' }}>
-                    Hi, {displayName}
-                  </p>
-                  <p className="text-xs truncate" style={{ color: 'var(--text-3)' }}>
                     {pageLabel}
                   </p>
                 </div>
@@ -290,17 +287,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 )}
                 <NotificationBell toastVariant="desktop" />
                 <ThemeToggle />
-                {user && (
-                  <button
-                    type="button"
-                    onClick={handleSignOut}
-                    className="inline-flex items-center justify-center gap-1.5 btn btn-secondary text-xs py-2 px-3"
-                    aria-label="Sign out"
-                  >
-                    <LogOut className="w-3.5 h-3.5" />
-                    <span>Sign out</span>
-                  </button>
-                )}
+                {/* Sign out lives once — in the sidebar on desktop (top bar icon on mobile). */}
               </div>
             </div>
           </header>
