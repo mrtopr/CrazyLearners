@@ -166,6 +166,29 @@ const SEED_IDS = new Set([
   'math-quad',
 ]);
 
+let idSeq = 0;
+/** Unique ids even when several records are created in the same millisecond
+ *  (e.g. the dashboard's "build my first plan" creates 3 tasks at once). */
+function nextId(prefix: string): string {
+  idSeq += 1;
+  return `${prefix}-${Date.now()}-${idSeq.toString(36)}${Math.random().toString(36).slice(2, 6)}`;
+}
+
+/** Repair any already-saved duplicate task ids (the pre-fix timestamp bug). */
+function fixTaskIds(tasks: StudyTask[]): StudyTask[] {
+  const seen = new Set<string>();
+  return tasks.map((t, i) => {
+    if (t.id && !seen.has(t.id)) {
+      seen.add(t.id);
+      return t;
+    }
+    let id = `${t.id || 't'}-fix${i}`;
+    while (seen.has(id)) id += 'x';
+    seen.add(id);
+    return { ...t, id };
+  });
+}
+
 function withoutSeeds<T extends { id: string }>(items: T[] | undefined): T[] {
   if (!Array.isArray(items)) return [];
   return items.filter((item) => !SEED_IDS.has(item.id));
@@ -195,12 +218,12 @@ function readStoredState(): StudyState {
     return {
       profile: mergedProfile,
       bookmarks: withoutSeeds(parsed.bookmarks),
-      tasks: withoutSeeds(parsed.tasks).map((t) => ({
+      tasks: fixTaskIds(withoutSeeds(parsed.tasks).map((t) => ({
         ...t,
         kind: t.kind === 'practise' || t.kind === 'revise' ? t.kind : ('learn' as TaskKind),
         spentMin: typeof t.spentMin === 'number' && t.spentMin > 0 ? t.spentMin : 0,
         skipped: Boolean(t.skipped),
-      })),
+      }))),
       completedChapters: Array.isArray(parsed.completedChapters)
         ? [
             ...new Set(
@@ -336,7 +359,7 @@ export function useStudyStore() {
         ...prev,
         tasks: [
           {
-            id: `t-${Date.now()}`,
+            id: nextId('t'),
             title: title.trim(),
             subject,
             durationMin: Math.max(1, Math.round(durationMin) || 25),
@@ -410,7 +433,7 @@ export function useStudyStore() {
         cbtHistory: [
           {
             ...attempt,
-            id: `cbt-${Date.now()}`,
+            id: nextId('cbt'),
             completedAt: new Date().toISOString().slice(0, 10),
           },
           ...prev.cbtHistory,
@@ -427,7 +450,7 @@ export function useStudyStore() {
         doubts: [
           {
             ...doubt,
-            id: `d-${Date.now()}`,
+            id: nextId('d'),
             createdAt: new Date().toISOString().slice(0, 10),
           },
           ...prev.doubts,
@@ -446,7 +469,7 @@ export function useStudyStore() {
         ...prev,
         attemptLog: [
           ...prev.attemptLog,
-          ...entries.map((e, i) => ({ ...e, id: `att-${Date.now()}-${i}`, at })),
+          ...entries.map((e) => ({ ...e, id: nextId('att'), at })),
         ].slice(-5000),
       }));
     },
@@ -461,7 +484,7 @@ export function useStudyStore() {
       updateState((prev) => {
         const freshKeys = new Set(entries.map((e) => `${e.source}:${e.questionId}`));
         const kept = prev.mistakes.filter((m) => !freshKeys.has(`${m.source}:${m.questionId}`));
-        const fresh = entries.map((e, i) => ({ ...e, id: `mis-${Date.now()}-${i}`, createdAt }));
+        const fresh = entries.map((e) => ({ ...e, id: nextId('mis'), createdAt }));
         return { ...prev, mistakes: [...fresh, ...kept].slice(0, 500) };
       });
     },

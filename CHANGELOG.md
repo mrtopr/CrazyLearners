@@ -3,6 +3,15 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.6.1 — Duplicate task ID fix (29 Dec 2026)
+
+- **For students: dashboard tasks no longer collide.** Creating a plan
+  (learn + practise + revise in one tap) could stamp all tasks with the
+  same ID, causing a React duplicate-key console error and making
+  toggle/delete act on the wrong task. Task, attempt and mistake IDs are
+  now always unique, and any already-saved duplicates are repaired
+  automatically on load.
+
 ## v1.6.0 — Weak chapters, mistake notebook and exam countdown (29 Dec 2026)
 
 - **For students: see exactly where marks leak.** After every mock, the
