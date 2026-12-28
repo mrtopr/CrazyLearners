@@ -3,6 +3,28 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.4.0 — Subject discussion chatrooms with CrazyGuard bot (29 Dec 2026)
+
+- **For students: real subject chatrooms are live.** One simple text-only
+  room per subject (Physics, Chemistry, Mathematics, Biology, General) for
+  signed-in students — ask doubts, share revision tips, and learn from
+  peers and mentors without leaving CrazyLearners. Messages are saved on
+  the server and appear for everyone within seconds.
+- **For students: rooms stay clean and distraction-free.** The CrazyGuard
+  bot auto-deletes vulgar language, external links, phone numbers, spam
+  floods and ALL-CAPS shouting; repeat offenders collect strikes and are
+  auto-muted. Students can report messages, post anonymously, and insert
+  science/maths symbols from a one-tap row.
+- **For students: trusted members can moderate.** The owner can promote
+  any member to Moderator or Admin from Manage; staff can mute, warn,
+  kick and ban troublemakers, clear spam, and adjust protection settings
+  (filters and slow mode) — all enforced on the server.
+- **For students: announcement popups no longer repeat.** A notice toast
+  now shows only once ever on a device; clearing it (✕) or marking notices
+  read in the bell panel (new Mark all as read / Clear read controls)
+  marks them read everywhere and they never pop up again. If a toast
+  auto-hides unread, the bell badge stays so the notice is not lost.
+
 ## v1.3.0 — Complete study guides for six chapters (24 Dec 2026)
 
 - **Six chapters are now complete study guides:** Moving Charges and

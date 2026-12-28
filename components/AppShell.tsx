@@ -221,7 +221,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     <LogIn className="w-4 h-4" />
                   </Link>
                 )}
-                <NotificationBell />
+                <NotificationBell toastVariant="mobile" />
                 <ThemeToggle />
                 <Link
                   href="/profile"
@@ -288,7 +288,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                     Sign in
                   </Link>
                 )}
-                <NotificationBell />
+                <NotificationBell toastVariant="desktop" />
                 <ThemeToggle />
                 {user && (
                   <button

@@ -42,6 +42,11 @@ function loadSeenIds(): string[] | null {
 function saveSeenIds(ids: string[]) {
   try {
     window.localStorage.setItem(SEEN_NOTICES_KEY, JSON.stringify(ids.slice(-200)));
+    // Tell any mounted notification bell right away: these are read now,
+    // so its toast/badge must clear instead of popping up again.
+    ids.slice(-200).forEach((id) => {
+      window.dispatchEvent(new CustomEvent('cl-notices-update', { detail: { id, source: 'announcements-page' } }));
+    });
   } catch {
     // storage unavailable — new-arrival badges simply won't persist
   }
