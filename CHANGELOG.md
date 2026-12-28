@@ -3,6 +3,25 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.5.0 — Daily study plan on Home (29 Dec 2026)
+
+- **For students: Home now opens with today's plan.** The study queue sits
+  right below the welcome heading with the focus timer beside it, so the
+  first thing on the page is what to do today — not statistics.
+- **For students: three suggested tasks every day.** Home suggests one
+  Learn, one Practise and one Revise task matched to your exam, class and
+  progress. Add any of them in one tap, dismiss the ones you don't want
+  (remembered for the day), and edit title, subject, type or minutes on
+  any task — or skip it for today and undo the skip anytime.
+- **For students: Start means start.** Tapping Start on a task launches
+  the focus timer and records the focused minutes against that task's
+  chapter; finishing the task saves the time spent. New students can pick
+  a chapter and get a ready-made learn + practise + revise plan for it.
+- **For students: pick up where you left off.** A continue card resurfaces
+  your latest mock (or last finished chapter), the shortcut tiles are
+  trimmed to ones not already in the sidebar, and the first-mock card is
+  now a slim banner at the top.
+
 ## v1.4.1 — Dashboard trust fixes (29 Dec 2026)
 
 - **For students: the dashboard now matches your exam.** Syllabus progress,

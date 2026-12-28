@@ -25,12 +25,22 @@ export interface BookmarkItem {
   savedAt: string;
 }
 
+export type TaskKind = 'learn' | 'practise' | 'revise';
+
 export interface StudyTask {
   id: string;
   title: string;
   subject: string;
   durationMin: number;
   done: boolean;
+  /** Daily-plan category (defaults to 'learn' for older saved tasks). */
+  kind: TaskKind;
+  /** Syllabus chapter id this task belongs to, when created from a chapter. */
+  chapter?: string;
+  /** Focus minutes actually spent on this task (recorded via Start → timer). */
+  spentMin?: number;
+  /** Skipped from today's plan without deleting the task. */
+  skipped?: boolean;
 }
 
 export interface CBTAttempt {
@@ -154,7 +164,12 @@ function readStoredState(): StudyState {
     return {
       profile: mergedProfile,
       bookmarks: withoutSeeds(parsed.bookmarks),
-      tasks: withoutSeeds(parsed.tasks),
+      tasks: withoutSeeds(parsed.tasks).map((t) => ({
+        ...t,
+        kind: t.kind === 'practise' || t.kind === 'revise' ? t.kind : ('learn' as TaskKind),
+        spentMin: typeof t.spentMin === 'number' && t.spentMin > 0 ? t.spentMin : 0,
+        skipped: Boolean(t.skipped),
+      })),
       completedChapters: Array.isArray(parsed.completedChapters)
         ? [
             ...new Set(
@@ -282,7 +297,7 @@ export function useStudyStore() {
   );
 
   const addTask = useCallback(
-    (title: string, subject: string, durationMin: number) => {
+    (title: string, subject: string, durationMin: number, kind: TaskKind = 'learn', chapter?: string) => {
       if (!title.trim()) return;
       updateState((prev) => ({
         ...prev,
@@ -291,11 +306,25 @@ export function useStudyStore() {
             id: `t-${Date.now()}`,
             title: title.trim(),
             subject,
-            durationMin,
+            durationMin: Math.max(1, Math.round(durationMin) || 25),
             done: false,
+            kind,
+            chapter,
+            spentMin: 0,
+            skipped: false,
           },
           ...prev.tasks,
         ],
+      }));
+    },
+    [updateState]
+  );
+
+  const updateTask = useCallback(
+    (id: string, patch: Partial<Pick<StudyTask, 'title' | 'subject' | 'durationMin' | 'kind' | 'chapter' | 'spentMin' | 'skipped'>>) => {
+      updateState((prev) => ({
+        ...prev,
+        tasks: prev.tasks.map((t) => (t.id === id ? { ...t, ...patch } : t)),
       }));
     },
     [updateState]
@@ -390,6 +419,7 @@ export function useStudyStore() {
     toggleBookmark,
     toggleTask,
     addTask,
+    updateTask,
     deleteTask,
     toggleChapter,
     togglePaperAttempted,

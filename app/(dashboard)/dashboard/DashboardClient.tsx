@@ -1,32 +1,18 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import {
-  CheckCircle2,
-  Circle,
-  Plus,
-  Trash2,
-  Bookmark,
-  MonitorCheck,
-  BookOpenCheck,
-  FileText,
-  BookOpen,
-  CalendarCheck,
-  ArrowRight,
-  BookMarked,
-  ChevronDown,
-  ChevronUp,
-  ChevronRight,
-  Layers,
-  GraduationCap,
+  CheckCircle2, Circle, Plus, Trash2, Bookmark, MonitorCheck, BookOpenCheck,
+  FileText, BookOpen, CalendarCheck, ArrowRight, BookMarked, ChevronDown,
+  ChevronUp, ChevronRight, Layers, GraduationCap, Play, Pencil, Sparkles, X,
 } from 'lucide-react';
-import { useStudyStore, StreamType, ClassGrade } from '@/lib/study-store';
+import { useStudyStore, StreamType, ClassGrade, TaskKind } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
 import { useAuth } from '@/lib/auth-context';
-import { FocusTimer } from '@/app/components/FocusTimer';
+import { FocusTimer, useFocusTimer } from '@/app/components/FocusTimer';
 
-/** Subjects that belong to each exam stream (Phase 1 trust fix: no cross-exam items). */
+/** Subjects that belong to each exam stream (Phase 1 trust fix). */
 const SUBJECTS_BY_STREAM: Record<StreamType, string[]> = {
   JEE: ['Physics', 'Chemistry', 'Maths', 'Mathematics'],
   NEET: ['Physics', 'Chemistry', 'Biology'],
@@ -34,29 +20,100 @@ const SUBJECTS_BY_STREAM: Record<StreamType, string[]> = {
   Foundation: ['Science', 'Maths', 'Mathematics', 'English', 'Social Science', 'Hindi', 'Sanskrit'],
 };
 
+const KIND_LABEL: Record<TaskKind, string> = { learn: 'Learn', practise: 'Practise', revise: 'Revise' };
+const KIND_STYLE: Record<TaskKind, { bg: string; fg: string }> = {
+  learn: { bg: 'var(--brand-soft)', fg: 'var(--brand)' },
+  practise: { bg: 'var(--amber-soft)', fg: 'var(--amber)' },
+  revise: { bg: 'var(--sage-soft)', fg: 'var(--sage)' },
+};
+
+const DISMISSED_KEY = 'cl-dashboard-suggested-dismissed-v1';
+const ACTIVE_TASK_KEY = 'cl-dashboard-active-task-v1';
+const stamp = () => Date.now();
+
+interface Suggestion {
+  key: string;
+  kind: TaskKind;
+  title: string;
+  subject: string;
+  chapter: string;
+  minutes: number;
+}
+
 export default function DashboardClient() {
   const { user, profile: authProfile } = useAuth();
+  const timer = useFocusTimer();
   const {
-    profile,
-    updateProfile,
-    tasks,
-    toggleTask,
-    addTask,
-    deleteTask,
-    bookmarks,
-    completedChapters,
-    cbtHistory,
-    doubts,
+    profile, updateProfile, tasks, toggleTask, addTask, updateTask, deleteTask,
+    bookmarks, completedChapters, cbtHistory, doubts,
   } = useStudyStore();
 
   const [newTaskTitle, setNewTaskTitle] = useState('');
   const [newTaskSubject, setNewTaskSubject] = useState('Physics');
+  const [newTaskKind, setNewTaskKind] = useState<TaskKind>('learn');
   const [showCompleted, setShowCompleted] = useState(false);
+  const [editingId, setEditingId] = useState<string | null>(null);
+  const [editTitle, setEditTitle] = useState('');
+  const [editSubject, setEditSubject] = useState('Physics');
+  const [editKind, setEditKind] = useState<TaskKind>('learn');
+  const [editMinutes, setEditMinutes] = useState(30);
+  const [dismissedSug, setDismissedSug] = useState<string[]>([]);
+  const [activeFocus, setActiveFocus] = useState<{ id: string; startedAt: number } | null>(null);
+  const [nowTick, setNowTick] = useState(0);
+  const [pickChapterId, setPickChapterId] = useState('');
+
+  /* dismissed suggestions for today (device-only) */
+  useEffect(() => {
+    const t = window.setTimeout(() => {
+      try {
+        const raw = window.localStorage.getItem(DISMISSED_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw) as { date?: string; keys?: string[] };
+        if (parsed.date === new Date().toISOString().slice(0, 10) && Array.isArray(parsed.keys)) {
+          setDismissedSug(parsed.keys);
+        }
+      } catch { /* ignore */ }
+    }, 0);
+    return () => window.clearTimeout(t);
+  }, []);
+
+  const dismissSuggestion = (key: string) => {
+    const next = [...new Set([...dismissedSug, key])];
+    setDismissedSug(next);
+    try {
+      window.localStorage.setItem(DISMISSED_KEY, JSON.stringify({ date: new Date().toISOString().slice(0, 10), keys: next }));
+    } catch { /* ignore */ }
+  };
+
+  /* restore the task that was linked to the timer */
+  useEffect(() => {
+    const t = window.setTimeout(() => {
+      try {
+        const raw = window.localStorage.getItem(ACTIVE_TASK_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw) as { id?: string; startedAt?: number };
+        if (parsed.id && typeof parsed.startedAt === 'number') {
+          setActiveFocus({ id: parsed.id, startedAt: parsed.startedAt });
+          setNowTick(stamp());
+        }
+      } catch { /* ignore */ }
+    }, 0);
+    return () => window.clearTimeout(t);
+  }, []);
+
+  /* ticking clock while a task is being timed */
+  useEffect(() => {
+    if (!activeFocus) return;
+    const id = window.setInterval(() => setNowTick(stamp()), 15000);
+    return () => window.clearInterval(id);
+  }, [activeFocus]);
 
   const displayName = authProfile?.full_name?.split(' ')[0] || user?.email?.split('@')[0] || profile.name;
   const doneTasks = tasks.filter((t) => t.done).length;
-  const pendingTasks = tasks.filter((t) => !t.done);
+  const pendingTasks = tasks.filter((t) => !t.done && !t.skipped);
   const completedTasks = tasks.filter((t) => t.done);
+  const skippedTasks = tasks.filter((t) => !t.done && t.skipped);
+
   // Everything on this page is filtered to the selected exam + class.
   const allowedSubjects = SUBJECTS_BY_STREAM[profile.stream];
   const byClass = SYLLABUS_CHAPTERS.filter((ch) => ch.classGrade === Number(profile.classGrade));
@@ -75,68 +132,220 @@ export default function DashboardClient() {
   const streamDoubts = doubts.filter((d) => allowedSubjects.includes(d.subject));
   const isNewStudent = tasks.length === 0 && streamCBT.length === 0 && streamCompleted === 0;
   const taskSubjectValue = allowedSubjects.includes(newTaskSubject) ? newTaskSubject : allowedSubjects[0];
+
   const todayLabel = new Date().toLocaleDateString('en-IN', {
-    weekday: 'long',
-    day: 'numeric',
-    month: 'long',
+    weekday: 'long', day: 'numeric', month: 'long',
   });
+
+  /* ── Phase 2: suggested daily tasks (learn / practise / revise) ── */
+  const weightRank = { High: 0, Medium: 1, Foundation: 2 } as const;
+  const orderedChapters = [...streamChapters].sort((a, b) => weightRank[a.weightage] - weightRank[b.weightage]);
+  const firstIncomplete = orderedChapters.find((ch) => !completedChapters.includes(ch.id));
+  const lastCompletedChapter = [...streamChapters].reverse().find((ch) => completedChapters.includes(ch.id));
+  const suggestions: Suggestion[] = (
+    [
+      firstIncomplete && {
+        key: `learn-${firstIncomplete.id}`, kind: 'learn' as TaskKind,
+        title: `Learn: ${firstIncomplete.title}`, subject: firstIncomplete.subject,
+        chapter: firstIncomplete.id, minutes: 45,
+      },
+      firstIncomplete && {
+        key: `practise-${firstIncomplete.id}`, kind: 'practise' as TaskKind,
+        title: `Practise PYQs: ${firstIncomplete.title}`, subject: firstIncomplete.subject,
+        chapter: firstIncomplete.id, minutes: 30,
+      },
+      (lastCompletedChapter || firstIncomplete) && {
+        key: `revise-${(lastCompletedChapter || firstIncomplete)!.id}`, kind: 'revise' as TaskKind,
+        title: `Revise: ${(lastCompletedChapter || firstIncomplete)!.title} notes & flashcards`,
+        subject: (lastCompletedChapter || firstIncomplete)!.subject,
+        chapter: (lastCompletedChapter || firstIncomplete)!.id, minutes: 20,
+      },
+    ].filter(Boolean) as Suggestion[]
+  ).filter(
+    (s) =>
+      !dismissedSug.includes(s.key) &&
+      !pendingTasks.some((t) => t.kind === s.kind && t.chapter === s.chapter),
+  );
+
+  const chapterTitle = (id?: string) => streamChapters.find((ch) => ch.id === id)?.title;
 
   const handleAddTask = (e: React.FormEvent) => {
     e.preventDefault();
     if (!newTaskTitle.trim()) return;
-    addTask(newTaskTitle, taskSubjectValue, 45);
+    addTask(newTaskTitle, taskSubjectValue, 45, newTaskKind);
     setNewTaskTitle('');
   };
 
-  const renderTask = (task: (typeof tasks)[number]) => (
-    <div key={task.id} className="py-3 flex items-center justify-between gap-3">
-      <button
-        type="button"
-        onClick={() => toggleTask(task.id)}
-        className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
-        aria-pressed={task.done}
-      >
-        {task.done ? (
-          <CheckCircle2 className="w-5 h-5 shrink-0" style={{ color: 'var(--sage)' }} />
-        ) : (
-          <Circle className="w-5 h-5 shrink-0" style={{ color: 'var(--text-4)' }} />
-        )}
-        <div className="min-w-0">
-          <p
-            className={`text-sm font-medium truncate ${task.done ? 'line-through' : ''}`}
-            style={{ color: task.done ? 'var(--text-3)' : 'var(--text-1)' }}
-          >
-            {task.title}
-          </p>
-          <p className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
-            {task.subject} · {task.durationMin} min
-          </p>
-        </div>
-      </button>
-      <button
-        type="button"
-        onClick={() => deleteTask(task.id)}
-        className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
-        style={{ color: 'var(--text-4)' }}
-        aria-label={`Delete ${task.title}`}
-      >
-        <Trash2 className="w-4 h-4" />
-      </button>
-    </div>
+  const buildPlanForChapter = (chapterId: string) => {
+    const ch = streamChapters.find((c) => c.id === chapterId);
+    if (!ch) return;
+    addTask(`Learn: ${ch.title}`, ch.subject, 45, 'learn', ch.id);
+    addTask(`Practise PYQs: ${ch.title}`, ch.subject, 30, 'practise', ch.id);
+    addTask(`Revise: ${ch.title} notes & flashcards`, ch.subject, 20, 'revise', ch.id);
+  };
+
+  const startTask = (taskId: string) => {
+    const startedAt = activeFocus?.id === taskId ? activeFocus.startedAt : stamp();
+    setActiveFocus({ id: taskId, startedAt });
+    setNowTick(stamp());
+    try {
+      window.localStorage.setItem(ACTIVE_TASK_KEY, JSON.stringify({ id: taskId, startedAt }));
+    } catch { /* ignore */ }
+    if (!timer.running) timer.toggleRun();
+    document.getElementById('focus-timer-card')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+
+  const handleToggleTask = (task: (typeof tasks)[number]) => {
+    if (!task.done && activeFocus?.id === task.id) {
+      const mins = Math.max(1, Math.round((stamp() - activeFocus.startedAt) / 60000));
+      updateTask(task.id, { spentMin: (task.spentMin ?? 0) + mins });
+      setActiveFocus(null);
+      try { window.localStorage.removeItem(ACTIVE_TASK_KEY); } catch { /* ignore */ }
+    }
+    toggleTask(task.id);
+  };
+
+  const beginEdit = (task: (typeof tasks)[number]) => {
+    setEditingId(task.id);
+    setEditTitle(task.title);
+    setEditSubject(task.subject);
+    setEditKind(task.kind ?? 'learn');
+    setEditMinutes(task.durationMin);
+  };
+
+  const saveEdit = (taskId: string) => {
+    updateTask(taskId, {
+      title: editTitle.trim() || undefined,
+      subject: allowedSubjects.includes(editSubject) ? editSubject : allowedSubjects[0],
+      kind: editKind,
+      durationMin: Math.min(240, Math.max(5, Math.round(editMinutes) || 25)),
+    });
+    setEditingId(null);
+  };
+
+  const activeElapsedMin = activeFocus && nowTick
+    ? Math.max(0, Math.round((nowTick - activeFocus.startedAt) / 60000))
+    : 0;
+
+  const kindBadge = (kind: TaskKind) => (
+    <span
+      className="rounded-md px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide shrink-0"
+      style={{ backgroundColor: KIND_STYLE[kind].bg, color: KIND_STYLE[kind].fg }}
+    >
+      {KIND_LABEL[kind]}
+    </span>
   );
+
+  const renderTask = (task: (typeof tasks)[number]) => {
+    if (editingId === task.id) {
+      return (
+        <form
+          key={task.id}
+          onSubmit={(e) => { e.preventDefault(); saveEdit(task.id); }}
+          className="py-3 flex flex-col gap-2"
+        >
+          <input
+            type="text" value={editTitle} onChange={(e) => setEditTitle(e.target.value)}
+            className="input-base text-sm" aria-label="Edit task title" autoFocus
+          />
+          <div className="flex flex-wrap items-center gap-2">
+            <select value={editSubject} onChange={(e) => setEditSubject(e.target.value)} className="input-base w-auto text-xs py-1.5" aria-label="Edit subject">
+              {allowedSubjects.map((s) => <option key={s} value={s}>{s === 'Mathematics' ? 'Maths' : s}</option>)}
+            </select>
+            <select value={editKind} onChange={(e) => setEditKind(e.target.value as TaskKind)} className="input-base w-auto text-xs py-1.5" aria-label="Edit task type">
+              <option value="learn">Learn</option>
+              <option value="practise">Practise</option>
+              <option value="revise">Revise</option>
+            </select>
+            <select value={editMinutes} onChange={(e) => setEditMinutes(parseInt(e.target.value, 10) || 25)} className="input-base w-auto text-xs py-1.5" aria-label="Edit duration">
+              {[15, 20, 25, 30, 45, 60, 90].map((m) => <option key={m} value={m}>{m} min</option>)}
+            </select>
+            <button type="submit" className="btn btn-primary text-xs px-3.5 py-1.5">Save</button>
+            <button type="button" onClick={() => setEditingId(null)} className="btn btn-secondary text-xs px-3.5 py-1.5">Cancel</button>
+          </div>
+        </form>
+      );
+    }
+    const isActive = activeFocus?.id === task.id;
+    const chTitle = chapterTitle(task.chapter);
+    return (
+      <div key={task.id} className="py-3 flex items-center justify-between gap-3">
+        <button
+          type="button"
+          onClick={() => handleToggleTask(task)}
+          className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
+          aria-pressed={task.done}
+        >
+          {task.done ? (
+            <CheckCircle2 className="w-5 h-5 shrink-0" style={{ color: 'var(--sage)' }} />
+          ) : (
+            <Circle className="w-5 h-5 shrink-0" style={{ color: 'var(--text-4)' }} />
+          )}
+          <div className="min-w-0">
+            <p className={`flex items-center gap-2 text-sm font-medium ${task.done ? 'line-through' : ''}`} style={{ color: task.done ? 'var(--text-3)' : 'var(--text-1)' }}>
+              <span className="truncate">{task.title}</span>
+              {kindBadge(task.kind ?? 'learn')}
+            </p>
+            <p className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
+              {task.subject} · {task.durationMin} min
+              {chTitle ? ` · ${chTitle}` : ''}
+              {(task.spentMin ?? 0) > 0 ? ` · ${task.spentMin} min focused` : ''}
+              {isActive ? <span className="font-bold" style={{ color: 'var(--brand)' }}> · Focusing {activeElapsedMin}m</span> : null}
+            </p>
+          </div>
+        </button>
+        <span className="flex items-center gap-1 shrink-0">
+          {!task.done && (
+            <button
+              type="button" onClick={() => startTask(task.id)}
+              className="btn btn-primary text-xs px-3 py-1.5 inline-flex items-center gap-1"
+              aria-label={`Start ${task.title} with focus timer`}
+            >
+              <Play className="w-3.5 h-3.5" /> Start
+            </button>
+          )}
+          <button
+            type="button" onClick={() => beginEdit(task)}
+            className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+            style={{ color: 'var(--text-3)' }}
+            aria-label={`Edit ${task.title}`}
+          >
+            <Pencil className="w-4 h-4" />
+          </button>
+          {!task.done && !task.skipped && (
+            <button
+              type="button" onClick={() => updateTask(task.id, { skipped: true })}
+              className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+              style={{ color: 'var(--text-3)' }}
+              aria-label={`Skip ${task.title} today`}
+              title="Skip today"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          )}
+          <button
+            type="button" onClick={() => deleteTask(task.id)}
+            className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+            style={{ color: 'var(--text-4)' }}
+            aria-label={`Delete ${task.title}`}
+          >
+            <Trash2 className="w-4 h-4" />
+          </button>
+        </span>
+      </div>
+    );
+  };
 
   const targetPct = tasks.length ? Math.round((doneTasks / tasks.length) * 100) : 0;
   const heroName = !authProfile && !user && profile.name === 'Student' ? 'there' : displayName;
 
   /* New students see one clear first action instead of a row of zeros. */
   const firstActionCard = (
-    <div className="surface-card p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4 justify-between">
-      <div className="min-w-0">
-        <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Start with your first mock</h2>
-        <p className="text-sm mt-1 leading-relaxed" style={{ color: 'var(--text-3)' }}>
-          Attempt one full {profile.stream === 'Foundation' ? 'practice' : profile.stream} CBT — your accuracy, weak chapters and progress will appear here automatically.
-        </p>
-      </div>
+    <div className="surface-card px-5 py-4 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
+      <p className="text-sm leading-relaxed min-w-0" style={{ color: 'var(--text-3)' }}>
+        <strong style={{ color: 'var(--text-1)' }}>Start with your first mock.</strong>{' '}
+        Attempt one full {profile.stream === 'Foundation' ? 'practice' : profile.stream} CBT — accuracy, weak chapters and progress appear here automatically.
+      </p>
       <div className="flex gap-2 shrink-0 flex-wrap">
         <Link href="/cbt" className="btn btn-primary text-xs px-4 py-2.5">
           <MonitorCheck className="w-4 h-4" /> Take your first mock
@@ -147,6 +356,32 @@ export default function DashboardClient() {
       </div>
     </div>
   );
+
+  const continueCard = latestCBT ? (
+    <div className="surface-card px-5 py-4 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
+      <div className="min-w-0">
+        <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>Continue where you left off</p>
+        <p className="text-sm font-bold truncate mt-0.5" style={{ color: 'var(--text-1)' }}>{latestCBT.paperTitle}</p>
+        <p className="text-xs mt-0.5 font-mono-tabular" style={{ color: 'var(--text-3)' }}>
+          {latestCBT.accuracy}% accuracy · {latestCBT.score}/{latestCBT.maxScore} marks · {latestCBT.completedAt}
+        </p>
+      </div>
+      <Link href="/cbt" className="btn btn-primary text-xs px-4 py-2.5 shrink-0">Resume mock</Link>
+    </div>
+  ) : lastCompletedChapter ? (
+    <div className="surface-card px-5 py-4 flex flex-col sm:flex-row sm:items-center gap-3 justify-between">
+      <div className="min-w-0">
+        <p className="text-[11px] font-bold uppercase tracking-wider" style={{ color: 'var(--text-3)' }}>Continue where you left off</p>
+        <p className="text-sm font-bold truncate mt-0.5" style={{ color: 'var(--text-1)' }}>Revisit: {lastCompletedChapter.title}</p>
+        <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>{lastCompletedChapter.subject} · Class {lastCompletedChapter.classGrade}</p>
+      </div>
+      <Link href="/planner" className="btn btn-primary text-xs px-4 py-2.5 shrink-0">Open planner</Link>
+    </div>
+  ) : null;
+
+  const pickerChapterId = pickChapterId && streamChapters.some((c) => c.id === pickChapterId)
+    ? pickChapterId
+    : (firstIncomplete?.id ?? streamChapters[0]?.id ?? '');
 
   return (
     <div className="page-container pt-5 pb-8 md:py-10 space-y-5 md:space-y-7">
@@ -167,81 +402,45 @@ export default function DashboardClient() {
       {isNewStudent ? (
         <div className="md:hidden">{firstActionCard}</div>
       ) : (
-      <div className="md:hidden grid grid-cols-2 gap-3">
-        <Link
-          href="/planner"
-          className="rounded-[22px] p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
-          style={{
-            backgroundColor: 'var(--pastel-blue)',
-            border: '1px solid color-mix(in srgb, var(--pastel-blue-ink) 12%, transparent)',
-          }}
-        >
-          <span
-            className="w-9 h-9 rounded-xl flex items-center justify-center"
-            style={{
-              backgroundColor: 'color-mix(in srgb, var(--pastel-blue-ink) 16%, transparent)',
-              color: 'var(--pastel-blue-ink)',
-            }}
+        <div className="md:hidden grid grid-cols-2 gap-3">
+          <Link
+            href="/planner"
+            className="rounded-[22px] p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
+            style={{ backgroundColor: 'var(--pastel-blue)', border: '1px solid color-mix(in srgb, var(--pastel-blue-ink) 12%, transparent)' }}
           >
-            <CheckCircle2 className="w-[18px] h-[18px]" />
-          </span>
-          <div>
-            <p className="font-mono-tabular text-2xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
-              {doneTasks}
-              <span className="text-sm font-semibold" style={{ color: 'var(--text-3)' }}>/{tasks.length}</span>
-            </p>
-            <p className="text-[11px] font-semibold mt-1.5" style={{ color: 'var(--text-2)' }}>
-              Targets done
-            </p>
-          </div>
-          <div
-            className="h-1.5 rounded-full overflow-hidden"
-            style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-blue-ink) 16%, transparent)' }}
-          >
-            <div
-              className="h-full rounded-full transition-all"
-              style={{ width: `${targetPct}%`, backgroundColor: 'var(--pastel-blue-ink)' }}
-            />
-          </div>
-        </Link>
+            <span className="w-9 h-9 rounded-xl flex items-center justify-center" style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-blue-ink) 16%, transparent)', color: 'var(--pastel-blue-ink)' }}>
+              <CheckCircle2 className="w-[18px] h-[18px]" />
+            </span>
+            <div>
+              <p className="font-mono-tabular text-2xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+                {doneTasks}<span className="text-sm font-semibold" style={{ color: 'var(--text-3)' }}>/{tasks.length}</span>
+              </p>
+              <p className="text-[11px] font-semibold mt-1.5" style={{ color: 'var(--text-2)' }}>Targets done</p>
+            </div>
+            <div className="h-1.5 rounded-full overflow-hidden" style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-blue-ink) 16%, transparent)' }}>
+              <div className="h-full rounded-full transition-all" style={{ width: `${targetPct}%`, backgroundColor: 'var(--pastel-blue-ink)' }} />
+            </div>
+          </Link>
 
-        <Link
-          href="/planner"
-          className="rounded-[22px] p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
-          style={{
-            backgroundColor: 'var(--pastel-orange)',
-            border: '1px solid color-mix(in srgb, var(--pastel-orange-ink) 12%, transparent)',
-          }}
-        >
-          <span
-            className="w-9 h-9 rounded-xl flex items-center justify-center"
-            style={{
-              backgroundColor: 'color-mix(in srgb, var(--pastel-orange-ink) 16%, transparent)',
-              color: 'var(--pastel-orange-ink)',
-            }}
+          <Link
+            href="/planner"
+            className="rounded-[22px] p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
+            style={{ backgroundColor: 'var(--pastel-orange)', border: '1px solid color-mix(in srgb, var(--pastel-orange-ink) 12%, transparent)' }}
           >
-            <CalendarCheck className="w-[18px] h-[18px]" />
-          </span>
-          <div>
-            <p className="font-mono-tabular text-2xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
-              {syllabusPct}
-              <span className="text-sm font-semibold" style={{ color: 'var(--text-3)' }}>%</span>
-            </p>
-            <p className="text-[11px] font-semibold mt-1.5" style={{ color: 'var(--text-2)' }}>
-              Syllabus covered
-            </p>
-          </div>
-          <div
-            className="h-1.5 rounded-full overflow-hidden"
-            style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-orange-ink) 16%, transparent)' }}
-          >
-            <div
-              className="h-full rounded-full transition-all"
-              style={{ width: `${syllabusPct}%`, backgroundColor: 'var(--pastel-orange-ink)' }}
-            />
-          </div>
-        </Link>
-      </div>
+            <span className="w-9 h-9 rounded-xl flex items-center justify-center" style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-orange-ink) 16%, transparent)', color: 'var(--pastel-orange-ink)' }}>
+              <CalendarCheck className="w-[18px] h-[18px]" />
+            </span>
+            <div>
+              <p className="font-mono-tabular text-2xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+                {syllabusPct}<span className="text-sm font-semibold" style={{ color: 'var(--text-3)' }}>%</span>
+              </p>
+              <p className="text-[11px] font-semibold mt-1.5" style={{ color: 'var(--text-2)' }}>Syllabus covered</p>
+            </div>
+            <div className="h-1.5 rounded-full overflow-hidden" style={{ backgroundColor: 'color-mix(in srgb, var(--pastel-orange-ink) 16%, transparent)' }}>
+              <div className="h-full rounded-full transition-all" style={{ width: `${syllabusPct}%`, backgroundColor: 'var(--pastel-orange-ink)' }} />
+            </div>
+          </Link>
+        </div>
       )}
 
       {/* Desk Header + Inline Class Control (desktop) — the exam selector lives once, in the top bar */}
@@ -275,49 +474,47 @@ export default function DashboardClient() {
         </div>
       </div>
 
-      {/* Slim progress strip (desktop) — or the first action for a new student */}
+      {/* Slim progress strip (desktop) — or the first action banner for a new student */}
       {isNewStudent ? (
         <div className="hidden md:block">{firstActionCard}</div>
       ) : (
-      <div className="hidden md:grid surface-card px-2 py-4 grid-cols-2 lg:grid-cols-4">
-        <div className="px-4 py-1">
-          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
-            {doneTasks}<span style={{ color: 'var(--text-4)' }}> / {tasks.length}</span>
-          </p>
-          <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>Today&apos;s targets done</p>
+        <div className="hidden md:grid surface-card px-2 py-4 grid-cols-2 lg:grid-cols-4">
+          <div className="px-4 py-1">
+            <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
+              {doneTasks}<span style={{ color: 'var(--text-4)' }}> / {tasks.length}</span>
+            </p>
+            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>Today&apos;s targets done</p>
+          </div>
+          <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
+            <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--brand)' }}>
+              {syllabusPct}%
+            </p>
+            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+              Syllabus · {streamCompleted}/{streamChapters.length} chapters
+            </p>
+          </div>
+          <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
+            <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
+              {latestCBT ? `${latestCBT.accuracy}%` : '—'}
+            </p>
+            <p className="text-xs mt-0.5 leading-snug line-clamp-2" style={{ color: 'var(--text-3)' }}>
+              Latest CBT accuracy{latestCBT ? ` · ${latestCBT.paperTitle}` : ''}
+            </p>
+          </div>
+          <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
+            <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
+              {streamBookmarks.length + streamDoubts.length}
+            </p>
+            <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
+              {streamBookmarks.length} bookmarks · {streamDoubts.length} doubts
+            </p>
+          </div>
         </div>
-        <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
-          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--brand)' }}>
-            {syllabusPct}%
-          </p>
-          <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-            Syllabus · {streamCompleted}/{streamChapters.length} chapters
-          </p>
-        </div>
-        <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
-          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
-            {latestCBT ? `${latestCBT.accuracy}%` : '—'}
-          </p>
-          <p className="text-xs mt-0.5 leading-snug line-clamp-2" style={{ color: 'var(--text-3)' }}>
-            Latest CBT accuracy{latestCBT ? ` · ${latestCBT.paperTitle}` : ''}
-          </p>
-        </div>
-        <div className="px-4 py-1 lg:border-l" style={{ borderColor: 'var(--border-1)' }}>
-          <p className="font-mono-tabular text-xl font-bold" style={{ color: 'var(--text-1)' }}>
-            {streamBookmarks.length + streamDoubts.length}
-          </p>
-          <p className="text-xs mt-0.5" style={{ color: 'var(--text-3)' }}>
-            {streamBookmarks.length} bookmarks · {streamDoubts.length} doubts
-          </p>
-        </div>
-      </div>
       )}
 
       {/* Mobile quick access — pastel icon cards + list */}
       <div className="md:hidden space-y-3">
-        <p className="text-[11px] font-bold uppercase tracking-wider px-1" style={{ color: 'var(--text-3)' }}>
-          Study
-        </p>
+        <p className="text-[11px] font-bold uppercase tracking-wider px-1" style={{ color: 'var(--text-3)' }}>Study</p>
         <div className="grid grid-cols-2 gap-3">
           {[
             { href: '/pyqs', label: 'PYQ Practice', sub: 'Previous year questions', icon: FileText, bg: 'var(--pastel-blue)', ink: 'var(--pastel-blue-ink)' },
@@ -325,15 +522,8 @@ export default function DashboardClient() {
             { href: '/flashcards', label: 'Flashcards', sub: 'Spaced repetition', icon: Layers, bg: 'var(--pastel-violet)', ink: 'var(--pastel-violet-ink)' },
             { href: '/notes', label: 'Notes', sub: 'Chapter summaries', icon: BookOpenCheck, bg: 'var(--pastel-green)', ink: 'var(--pastel-green-ink)' },
           ].map(({ href, label, sub, icon: Icon, bg, ink }) => (
-            <Link
-              key={href}
-              href={href}
-              className="surface-card p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]"
-            >
-              <span
-                className="w-10 h-10 rounded-xl flex items-center justify-center"
-                style={{ backgroundColor: bg, color: ink }}
-              >
+            <Link key={href} href={href} className="surface-card p-4 flex flex-col gap-3 transition-transform active:scale-[0.98]">
+              <span className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ backgroundColor: bg, color: ink }}>
                 <Icon className="w-5 h-5" />
               </span>
               <span>
@@ -352,15 +542,11 @@ export default function DashboardClient() {
             { href: '/blog', label: 'Study Guides', sub: 'Strategy & revision notes', icon: BookMarked, bg: 'var(--pastel-orange)', ink: 'var(--pastel-orange-ink)' },
           ].map(({ href, label, sub, icon: Icon, bg, ink }, idx) => (
             <Link
-              key={href}
-              href={href}
+              key={href} href={href}
               className="flex items-center gap-3 px-2.5 py-2.5 rounded-2xl transition-colors hover:bg-[var(--surface-hover)]"
               style={idx > 0 ? { borderTop: '1px solid var(--border-1)' } : undefined}
             >
-              <span
-                className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0"
-                style={{ backgroundColor: bg, color: ink }}
-              >
+              <span className="w-9 h-9 rounded-xl flex items-center justify-center shrink-0" style={{ backgroundColor: bg, color: ink }}>
                 <Icon className="w-[18px] h-[18px]" />
               </span>
               <span className="min-w-0 flex-1">
@@ -373,27 +559,167 @@ export default function DashboardClient() {
         </div>
       </div>
 
-      {/* Quick access tiles (desktop) */}
-      <div className="hidden md:grid grid-cols-4 lg:grid-cols-8 gap-3">
+      {/* ── Phase 2: daily plan — study queue first, focus timer beside it ── */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <section className="surface-card p-5 sm:p-6 space-y-4 lg:col-span-8 order-1" aria-label="Today's study queue">
+          <div className="flex items-center justify-between gap-2">
+            <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Today&apos;s Study Queue</h2>
+            <Link href="/planner" className="text-xs font-semibold hover:underline shrink-0" style={{ color: 'var(--brand)' }}>
+              Full Planner →
+            </Link>
+          </div>
+
+          {/* Suggested plan: learn + practise + revise (add or dismiss each) */}
+          {tasks.length > 0 && pendingTasks.length < 3 && suggestions.length > 0 && (
+            <div className="surface-inset p-4 space-y-2.5">
+              <p className="text-xs font-bold inline-flex items-center gap-1.5" style={{ color: 'var(--text-1)' }}>
+                <Sparkles className="w-3.5 h-3.5" style={{ color: 'var(--brand)' }} /> Suggested for today
+              </p>
+              <div className="space-y-2">
+                {suggestions.map((s) => (
+                  <div key={s.key} className="flex items-center gap-2.5 rounded-xl border px-3 py-2.5" style={{ backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)' }}>
+                    {kindBadge(s.kind)}
+                    <span className="flex-1 min-w-0">
+                      <span className="block text-[13px] font-semibold truncate" style={{ color: 'var(--text-1)' }}>{s.title}</span>
+                      <span className="block text-[11px] font-mono-tabular" style={{ color: 'var(--text-3)' }}>{s.subject} · {s.minutes} min</span>
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => { addTask(s.title, s.subject, s.minutes, s.kind, s.chapter); dismissSuggestion(s.key); }}
+                      className="btn btn-primary text-xs px-3 py-1.5 shrink-0"
+                    >
+                      <Plus className="w-3.5 h-3.5" /> Add
+                    </button>
+                    <button
+                      type="button" onClick={() => dismissSuggestion(s.key)}
+                      className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+                      style={{ color: 'var(--text-4)' }}
+                      aria-label={`Dismiss suggestion: ${s.title}`}
+                    >
+                      <X className="w-4 h-4" />
+                    </button>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <form onSubmit={handleAddTask} className="flex flex-col sm:flex-row gap-2">
+            <input
+              type="text" value={newTaskTitle} onChange={(e) => setNewTaskTitle(e.target.value)}
+              placeholder="Add a target (e.g., Electrostatics 20 PYQs)…"
+              className="input-base flex-1" aria-label="New study task"
+            />
+            <select value={newTaskKind} onChange={(e) => setNewTaskKind(e.target.value as TaskKind)} className="input-base sm:w-32 text-xs" aria-label="Task type">
+              <option value="learn">Learn</option>
+              <option value="practise">Practise</option>
+              <option value="revise">Revise</option>
+            </select>
+            <select value={taskSubjectValue} onChange={(e) => setNewTaskSubject(e.target.value)} className="input-base sm:w-32 text-xs" aria-label="Subject for task">
+              {allowedSubjects.map((s) => (
+                <option key={s} value={s}>{s === 'Mathematics' ? 'Maths' : s}</option>
+              ))}
+              <option value="Wellbeing">Break</option>
+            </select>
+            <button type="submit" className="btn btn-primary text-xs px-4 shrink-0">
+              <Plus className="w-4 h-4" /> Add
+            </button>
+          </form>
+
+          {tasks.length === 0 ? (
+            <div className="surface-inset p-5 space-y-3">
+              <p className="text-sm font-bold" style={{ color: 'var(--text-1)' }}>Pick a chapter to build your first plan</p>
+              <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+                We&apos;ll create three tasks for it — learn, practise and revise — ready to start with the timer.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-2">
+                <select
+                  value={pickerChapterId}
+                  onChange={(e) => setPickChapterId(e.target.value)}
+                  className="input-base flex-1 text-xs" aria-label="Pick a chapter for your first plan"
+                >
+                  {orderedChapters.slice(0, 24).map((ch) => (
+                    <option key={ch.id} value={ch.id}>{ch.subject} · {ch.title}</option>
+                  ))}
+                </select>
+                <button
+                  type="button" disabled={!pickerChapterId}
+                  onClick={() => buildPlanForChapter(pickerChapterId)}
+                  className="btn btn-primary text-xs px-4 py-2.5 shrink-0 disabled:opacity-50"
+                >
+                  Build my first plan
+                </button>
+              </div>
+            </div>
+          ) : (
+            <div>
+              <div className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
+                {pendingTasks.length === 0 ? (
+                  <p className="py-4 text-center text-sm font-medium" style={{ color: 'var(--sage)' }}>
+                    All caught up — every target for today is done.
+                  </p>
+                ) : (
+                  pendingTasks.map(renderTask)
+                )}
+              </div>
+
+              {skippedTasks.length > 0 && (
+                <p className="pt-3 mt-1 border-t text-xs flex items-center gap-2" style={{ borderColor: 'var(--border-1)', color: 'var(--text-3)' }}>
+                  {skippedTasks.length} skipped today
+                  <button
+                    type="button"
+                    onClick={() => skippedTasks.forEach((t) => updateTask(t.id, { skipped: false }))}
+                    className="font-bold hover:underline cursor-pointer"
+                    style={{ color: 'var(--brand)' }}
+                  >
+                    Undo skip
+                  </button>
+                </p>
+              )}
+
+              {completedTasks.length > 0 && (
+                <div className="pt-3 mt-1 border-t" style={{ borderColor: 'var(--border-1)' }}>
+                  <button
+                    type="button" onClick={() => setShowCompleted((v) => !v)}
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer hover:underline"
+                    style={{ color: 'var(--text-3)' }} aria-expanded={showCompleted}
+                  >
+                    {showCompleted ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
+                    {showCompleted ? 'Hide' : 'Show'} completed ({completedTasks.length})
+                  </button>
+                  {showCompleted && (
+                    <div className="divide-y opacity-70" style={{ borderColor: 'var(--border-1)' }}>
+                      {completedTasks.map(renderTask)}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+        </section>
+
+        {/* Focus timer beside the queue */}
+        <div className="lg:col-span-4 order-2" id="focus-timer-card">
+          <FocusTimer />
+        </div>
+      </div>
+
+      {continueCard}
+
+      {/* Quick access tiles (desktop) — only shortcuts not already in the sidebar */}
+      <div className="hidden md:grid grid-cols-3 lg:grid-cols-5 gap-3">
         {[
           { href: '/notes', label: 'Notes', icon: BookOpenCheck },
-          { href: '/ncert', label: 'NCERT', icon: BookOpen },
-          { href: '/pyqs', label: 'PYQ Bank', icon: FileText },
-          { href: '/cbt', label: 'CBT Mock', icon: MonitorCheck },
           { href: '/flashcards', label: 'Flashcards', icon: Layers },
           { href: '/planner', label: 'Planner', icon: CalendarCheck },
           { href: '/exams', label: 'Exam Corners', icon: GraduationCap },
           { href: '/blog', label: 'Guides', icon: BookMarked },
         ].map(({ href, label, icon: Icon }) => (
           <Link
-            key={href}
-            href={href}
+            key={href} href={href}
             className="surface-card p-4 flex flex-col items-center gap-2.5 text-center transition-colors hover:border-[var(--text-3)]"
           >
-            <span
-              className="flex h-10 w-10 items-center justify-center rounded-full"
-              style={{ backgroundColor: 'var(--surface-inset)', color: 'var(--text-1)' }}
-            >
+            <span className="flex h-10 h-10 w-10 items-center justify-center rounded-full" style={{ backgroundColor: 'var(--surface-inset)', color: 'var(--text-1)' }}>
               <Icon className="w-5 h-5" />
             </span>
             <span className="text-xs font-semibold" style={{ color: 'var(--text-1)' }}>{label}</span>
@@ -401,164 +727,76 @@ export default function DashboardClient() {
         ))}
       </div>
 
-      {/* Main Two-Column Workbench */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        {/* Left 8 cols: Focus Timer + Today's Study Queue + CBT Trend */}
-        <div className="lg:col-span-8 space-y-6">
-          <FocusTimer />
-          <section className="surface-card p-5 sm:p-6 space-y-4">
-            <div className="flex items-center justify-between gap-2">
-              <div>
-                <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>
-                  Today&apos;s Study Queue
-                </h2>
-              </div>
-              <Link href="/planner" className="text-xs font-semibold hover:underline" style={{ color: 'var(--brand)' }}>
-                Full Planner →
-              </Link>
+      {/* Bookmarks + syllabus progress */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+        <section className="surface-card p-5 sm:p-6 space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+              <Bookmark className="w-4 h-4" style={{ color: 'var(--brand)' }} />
+              Saved Revision Shelf
+            </h2>
+            <span className="font-mono-tabular text-xs font-semibold" style={{ color: 'var(--text-3)' }}>
+              {streamBookmarks.length}
+            </span>
+          </div>
+
+          {streamBookmarks.length === 0 ? (
+            <div className="surface-inset p-5 text-center text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+              {bookmarks.length > 0
+                ? `No saved items for ${profile.stream === 'Both' ? 'your exams' : profile.stream} yet — saves for another exam are hidden while it is selected.`
+                : 'Bookmark any NCERT volume, library book, or blog guide to keep it pinned here.'}
             </div>
-
-            <form onSubmit={handleAddTask} className="flex flex-col sm:flex-row gap-2">
-              <input
-                type="text"
-                value={newTaskTitle}
-                onChange={(e) => setNewTaskTitle(e.target.value)}
-                placeholder="Add a target (e.g., Electrostatics 20 PYQs)…"
-                className="input-base flex-1"
-                aria-label="New study task"
-              />
-              <select
-                value={taskSubjectValue}
-                onChange={(e) => setNewTaskSubject(e.target.value)}
-                className="input-base sm:w-32 text-xs"
-                aria-label="Subject for task"
-              >
-                {allowedSubjects.map((s) => (
-                  <option key={s} value={s}>{s === 'Mathematics' ? 'Maths' : s}</option>
-                ))}
-                <option value="Wellbeing">Break</option>
-              </select>
-              <button type="submit" className="btn btn-primary text-xs px-4 shrink-0">
-                <Plus className="w-4 h-4" />
-                Add
-              </button>
-            </form>
-
-            {tasks.length === 0 ? (
-              <p className="py-6 text-center text-sm" style={{ color: 'var(--text-3)' }}>
-                Your queue is clear. Add a focus block above to start.
-              </p>
-            ) : (
-              <div>
-                <div className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
-                  {pendingTasks.length === 0 ? (
-                    <p className="py-4 text-center text-sm font-medium" style={{ color: 'var(--sage)' }}>
-                      All caught up — every target for today is done.
+          ) : (
+            <div className="space-y-2">
+              {streamBookmarks.slice(0, 6).map((b) => (
+                <Link
+                  key={b.id} href={b.href}
+                  className="surface-inset px-3.5 py-2.5 flex items-center justify-between gap-3 hover:border-[var(--brand)] transition-colors"
+                >
+                  <div className="min-w-0">
+                    <p className="text-xs font-bold leading-snug line-clamp-2 break-words" style={{ color: 'var(--text-1)' }}>
+                      {b.title}
                     </p>
-                  ) : (
-                    pendingTasks.map(renderTask)
-                  )}
-                </div>
-
-                {completedTasks.length > 0 && (
-                  <div className="pt-3 mt-1 border-t" style={{ borderColor: 'var(--border-1)' }}>
-                    <button
-                      type="button"
-                      onClick={() => setShowCompleted((v) => !v)}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold cursor-pointer hover:underline"
-                      style={{ color: 'var(--text-3)' }}
-                      aria-expanded={showCompleted}
-                    >
-                      {showCompleted ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
-                      {showCompleted ? 'Hide' : 'Show'} completed ({completedTasks.length})
-                    </button>
-                    {showCompleted && (
-                      <div className="divide-y opacity-70" style={{ borderColor: 'var(--border-1)' }}>
-                        {completedTasks.map(renderTask)}
-                      </div>
-                    )}
+                    <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>
+                      {b.type} · {b.subject}
+                    </p>
                   </div>
-                )}
-              </div>
-            )}
-          </section>
-        </div>
+                  <ArrowRight className="w-3.5 h-3.5 shrink-0" style={{ color: 'var(--brand)' }} />
+                </Link>
+              ))}
+            </div>
+          )}
+        </section>
 
-        {/* Right 4 cols: Bookmarks + Syllabus Progress */}
-        <div className="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
-          <section className="surface-card p-5 sm:p-6 space-y-4">
-            <div className="flex items-center justify-between">
-              <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
-                <Bookmark className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                Saved Revision Shelf
-              </h2>
-              <span className="font-mono-tabular text-xs font-semibold" style={{ color: 'var(--text-3)' }}>
-                {streamBookmarks.length}
-              </span>
-            </div>
-
-            {streamBookmarks.length === 0 ? (
-              <div className="surface-inset p-5 text-center text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-                {bookmarks.length > 0
-                  ? `No saved items for ${profile.stream === 'Both' ? 'your exams' : profile.stream} yet — saves for another exam are hidden while it is selected.`
-                  : 'Bookmark any NCERT volume, library book, or blog guide to keep it pinned here.'}
-              </div>
-            ) : (
-              <div className="space-y-2">
-                {streamBookmarks.slice(0, 6).map((b) => (
-                  <Link
-                    key={b.id}
-                    href={b.href}
-                    className="surface-inset px-3.5 py-2.5 flex items-center justify-between gap-3 hover:border-[var(--brand)] transition-colors"
-                  >
-                    <div className="min-w-0">
-                      <p className="text-xs font-bold leading-snug line-clamp-2 break-words" style={{ color: 'var(--text-1)' }}>
-                        {b.title}
-                      </p>
-                      <p className="text-[11px]" style={{ color: 'var(--text-3)' }}>
-                        {b.type} · {b.subject}
-                      </p>
-                    </div>
-                    <ArrowRight className="w-3.5 h-3.5 shrink-0" style={{ color: 'var(--brand)' }} />
-                  </Link>
-                ))}
-              </div>
-            )}
-          </section>
-
-          <section className="surface-card p-5 sm:p-6 space-y-3.5">
-            <div className="flex items-center justify-between gap-3">
-              <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
-                <CalendarCheck className="w-4 h-4" style={{ color: 'var(--brand)' }} />
-                Syllabus Progress
-              </h2>
-              <Link href="/planner" aria-label="Open planner" className="text-xs font-semibold hover:underline shrink-0 whitespace-nowrap" style={{ color: 'var(--brand)' }}>
-                Planner →
-              </Link>
-            </div>
-            <div className="flex items-end gap-2">
-              <span className="font-mono-tabular text-3xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
-                {syllabusPct}%
-              </span>
-              <span className="text-xs pb-0.5" style={{ color: 'var(--text-3)' }}>
-                {streamCompleted} of {streamChapters.length} chapters done
-              </span>
-            </div>
-            <div className="h-2.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
-              <div
-                className="h-full rounded-full transition-all"
-                style={{ width: `${syllabusPct}%`, backgroundColor: 'var(--brand)' }}
-              />
-            </div>
-            <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
-              {syllabusPct === 0
-                ? 'Tick off chapters in the planner as you finish them — progress shows up here automatically.'
-                : syllabusPct >= 100
-                  ? 'Full syllabus covered. Shift focus to revision and mocks.'
-                  : 'Keep the streak going — open the planner to pick the next high-weightage chapter.'}
-            </p>
-          </section>
-        </div>
+        <section className="surface-card p-5 sm:p-6 space-y-3.5">
+          <div className="flex items-center justify-between gap-3">
+            <h2 className="text-base font-bold flex items-center gap-2" style={{ color: 'var(--text-1)' }}>
+              <CalendarCheck className="w-4 h-4" style={{ color: 'var(--brand)' }} />
+              Syllabus Progress
+            </h2>
+            <Link href="/planner" aria-label="Open planner" className="text-xs font-semibold hover:underline shrink-0 whitespace-nowrap" style={{ color: 'var(--brand)' }}>
+              Planner →
+            </Link>
+          </div>
+          <div className="flex items-end gap-2">
+            <span className="font-mono-tabular text-3xl font-bold leading-none" style={{ color: 'var(--text-1)' }}>
+              {syllabusPct}%
+            </span>
+            <span className="text-xs pb-0.5" style={{ color: 'var(--text-3)' }}>
+              {streamCompleted} of {streamChapters.length} chapters done
+            </span>
+          </div>
+          <div className="h-2.5 rounded-full overflow-hidden" style={{ backgroundColor: 'var(--surface-inset)' }}>
+            <div className="h-full rounded-full transition-all" style={{ width: `${syllabusPct}%`, backgroundColor: 'var(--brand)' }} />
+          </div>
+          <p className="text-xs leading-relaxed" style={{ color: 'var(--text-3)' }}>
+            {syllabusPct === 0
+              ? 'Tick off chapters in the planner as you finish them — progress shows up here automatically.'
+              : syllabusPct >= 100
+                ? 'Full syllabus covered. Shift focus to revision and mocks.'
+                : 'Keep the streak going — open the planner to pick the next high-weightage chapter.'}
+          </p>
+        </section>
       </div>
     </div>
   );
