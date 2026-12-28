@@ -3,6 +3,14 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.6.2 — Discussion chatroom now in navigation (29 Dec 2026)
+
+- **For students: find the chatrooms from the menu.** Discussion now appears
+  in the sidebar (desktop) and the mobile bottom bar, right after
+  Notebooks. Previously the rooms were reachable only by typing the
+  /discussion address directly. Sign-in is still required inside, and
+  students return to the room they came from after signing in.
+
 ## v1.6.1 — Duplicate task ID fix (29 Dec 2026)
 
 - **For students: dashboard tasks no longer collide.** Creating a plan

@@ -10,6 +10,7 @@ import {
   Home,
   Library,
   LogOut,
+  MessagesSquare,
   NotebookPen,
   PanelLeftClose,
   PanelLeftOpen,
@@ -40,6 +41,7 @@ const NAV_ITEMS: NavItem[] = [
   { label: 'Tests', href: '/cbt', icon: FlaskConical, match: (p) => p.startsWith('/cbt') },
   { label: 'Focus Room', href: '/focus', icon: Timer, match: (p) => p.startsWith('/focus') },
   { label: 'Notebooks', href: '/notebooks', icon: NotebookPen, match: (p) => p.startsWith('/notebooks') || p.startsWith('/bookmarks') || p.startsWith('/review-mistakes') },
+  { label: 'Discussion', href: '/discussion', icon: MessagesSquare, match: (p) => p.startsWith('/discussion') },
   { label: 'Resources', href: '/library', icon: Library, match: (p) => p.startsWith('/resources') || p.startsWith('/library') || p.startsWith('/ncert') },
   { label: 'Analysis', href: '/analysis', icon: BarChart3 },
   { label: 'Profile', href: '/profile', icon: User },
@@ -313,7 +315,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             boxShadow: '0 14px 34px -12px rgba(30, 41, 82, 0.28), 0 2px 6px rgba(30, 41, 82, 0.06)',
           }}
         >
-          {NAV_ITEMS.filter((i) => ['Home', 'Practice (PYQs)', 'Tests', 'Notebooks', 'Analysis'].includes(i.label)).map((item) => {
+          {NAV_ITEMS.filter((i) => ['Home', 'Practice (PYQs)', 'Tests', 'Notebooks', 'Discussion', 'Analysis'].includes(i.label)).map((item) => {
             const Icon = item.icon;
             const active = isActive(pathname, item);
             return (
@@ -329,7 +331,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               >
                 <Icon className="w-[21px] h-[21px]" strokeWidth={active ? 2.4 : 1.9} />
                 <span className="text-[10px] font-semibold leading-none">
-                  {item.label === 'Practice (PYQs)' ? 'Practice' : item.label}
+                  {item.label === 'Practice (PYQs)' ? 'Practice' : item.label === 'Discussion' ? 'Discuss' : item.label}
                 </span>
               </Link>
             );
