@@ -356,6 +356,7 @@ export function FocusTimer() {
   const statusLabel = running
     ? phase === 'focus' ? 'Focusing' : 'Break'
     : engaged ? 'Paused' : 'Ready';
+  const isLive = running;
 
   const totalSec = phaseTotal(phase, presetIdx);
   const progress = totalSec === 0 ? 0 : 1 - remainingSec / totalSec;
@@ -410,7 +411,8 @@ export function FocusTimer() {
             <span className="font-mono-tabular text-lg font-bold leading-none" style={{ color: 'var(--text-1)' }}>
               {formatFocusTime(remainingSec)}
             </span>
-            <span className="text-[10px] font-bold uppercase tracking-wider mt-1" style={{ color: 'var(--text-3)' }}>
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-wider mt-1.5" style={{ color: 'var(--text-3)' }}>
+              {isLive && <span className="cl-pulse-dot h-1.5 w-1.5 rounded-full" style={{ backgroundColor: phase === 'focus' ? 'var(--brand)' : 'var(--sage)' }} aria-hidden="true" />}
               {statusLabel}
             </span>
           </div>
@@ -467,18 +469,18 @@ export function FocusTimer() {
             <button
               type="button"
               onClick={toggleRun}
-              className="btn btn-primary text-xs py-2 px-4 inline-flex items-center gap-1.5"
+              className="btn btn-primary text-xs px-5 py-2.5 inline-flex items-center gap-1.5 min-h-11"
             >
-              {running ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+              {running ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
               {running ? 'Pause' : phase === 'focus' ? 'Start focus' : 'Start break'}
             </button>
             <button
               type="button"
               onClick={resetTimer}
-              className="btn btn-secondary text-xs py-2 px-3 inline-flex items-center gap-1.5"
+              className="btn btn-secondary text-xs px-4 py-2.5 inline-flex items-center gap-1.5 min-h-11"
               aria-label="Reset timer"
             >
-              <RotateCcw className="w-3.5 h-3.5" />
+              <RotateCcw className="w-4 h-4" />
               Reset
             </button>
           </div>

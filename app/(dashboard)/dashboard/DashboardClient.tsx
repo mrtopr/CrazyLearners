@@ -5,7 +5,7 @@ import Link from 'next/link';
 import {
   CheckCircle2, Circle, Plus, Trash2, Bookmark, MonitorCheck, BookOpenCheck,
   FileText, BookOpen, CalendarCheck, ArrowRight, BookMarked, ChevronDown,
-  ChevronUp, ChevronRight, Layers, GraduationCap, Play, Pencil, Sparkles, X,
+  ChevronUp, ChevronRight, Layers, GraduationCap, Play, Pencil, Sparkles, Timer, X,
 } from 'lucide-react';
 import { useStudyStore, StreamType, ClassGrade, TaskKind } from '@/lib/study-store';
 import { SYLLABUS_CHAPTERS } from '@/lib/catalog';
@@ -305,9 +305,16 @@ export default function DashboardClient() {
     ? Math.max(0, Math.round((nowTick - activeFocus.startedAt) / 60000))
     : 0;
 
+  /* Kind identity: a leading rail + label, so the plan scans at a glance. */
+  const KIND_RAIL: Record<TaskKind, string> = {
+    learn: 'var(--brand)',
+    practise: 'var(--amber)',
+    revise: 'var(--sage)',
+  };
+
   const kindBadge = (kind: TaskKind) => (
     <span
-      className="rounded-md px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide shrink-0"
+      className="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider shrink-0"
       style={{ backgroundColor: KIND_STYLE[kind].bg, color: KIND_STYLE[kind].fg }}
     >
       {KIND_LABEL[kind]}
@@ -320,7 +327,8 @@ export default function DashboardClient() {
         <form
           key={task.id}
           onSubmit={(e) => { e.preventDefault(); saveEdit(task.id); }}
-          className="py-3 flex flex-col gap-2"
+          className="rounded-2xl border p-4 flex flex-col gap-2.5"
+          style={{ borderColor: 'var(--border-2)', backgroundColor: 'var(--surface-inset)' }}
         >
           <input
             type="text" value={editTitle} onChange={(e) => setEditTitle(e.target.value)}
@@ -346,29 +354,47 @@ export default function DashboardClient() {
     }
     const isActive = activeFocus?.id === task.id;
     const chTitle = chapterTitle(task.chapter);
+    const kind = task.kind ?? 'learn';
     return (
-      <div key={task.id} className="py-3 flex items-center justify-between gap-3">
+      <div
+        key={task.id}
+        className="flex items-center justify-between gap-3 rounded-2xl border py-3 pl-4 pr-3 transition-shadow hover:shadow-[var(--shadow-card)]"
+        style={{
+          borderColor: isActive ? 'var(--brand)' : 'var(--border-1)',
+          borderLeft: `3px solid ${KIND_RAIL[kind]}`,
+          backgroundColor: isActive ? 'var(--brand-soft)' : 'var(--surface-card)',
+          opacity: task.done ? 0.72 : 1,
+        }}
+      >
         <button
           type="button"
           onClick={() => handleToggleTask(task)}
-          className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer"
+          className="flex items-center gap-3 text-left flex-1 min-w-0 cursor-pointer py-1"
           aria-pressed={task.done}
         >
           {task.done ? (
-            <CheckCircle2 className="w-5 h-5 shrink-0" style={{ color: 'var(--sage)' }} />
+            <CheckCircle2 className="w-6 h-6 shrink-0" style={{ color: 'var(--sage)' }} />
           ) : (
-            <Circle className="w-5 h-5 shrink-0" style={{ color: 'var(--text-4)' }} />
+            <Circle className="w-6 h-6 shrink-0" style={{ color: 'var(--text-4)' }} />
           )}
           <div className="min-w-0">
-            <p className={`flex items-center gap-2 text-sm font-medium ${task.done ? 'line-through' : ''}`} style={{ color: task.done ? 'var(--text-3)' : 'var(--text-1)' }}>
+            <p className={`flex items-center gap-2 text-[15px] font-semibold leading-snug ${task.done ? 'line-through' : ''}`} style={{ color: task.done ? 'var(--text-3)' : 'var(--text-1)' }}>
               <span className="truncate">{task.title}</span>
-              {kindBadge(task.kind ?? 'learn')}
+              {isActive && (
+                <span className="inline-flex items-center gap-1.5 shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider" style={{ backgroundColor: 'var(--brand)', color: 'var(--brand-contrast)' }}>
+                  <span className="cl-pulse-dot h-1.5 w-1.5 rounded-full" style={{ backgroundColor: 'var(--brand-contrast)' }} aria-hidden="true" />
+                  Focusing {activeElapsedMin}m
+                </span>
+              )}
             </p>
-            <p className="text-xs font-mono-tabular" style={{ color: 'var(--text-3)' }}>
-              {task.subject} · {task.durationMin} min
-              {chTitle ? ` · ${chTitle}` : ''}
-              {(task.spentMin ?? 0) > 0 ? ` · ${task.spentMin} min focused` : ''}
-              {isActive ? <span className="font-bold" style={{ color: 'var(--brand)' }}> · Focusing {activeElapsedMin}m</span> : null}
+            <p className="flex items-center flex-wrap gap-x-2 gap-y-1 text-xs mt-1" style={{ color: 'var(--text-3)' }}>
+              {kindBadge(kind)}
+              <span className="font-mono-tabular">{task.subject} · {task.durationMin} min{chTitle ? ` · ${chTitle}` : ''}</span>
+              {(task.spentMin ?? 0) > 0 && (
+                <span className="inline-flex items-center gap-1 font-semibold">
+                  <Timer className="w-3 h-3" /> {task.spentMin} min focused
+                </span>
+              )}
             </p>
           </div>
         </button>
@@ -376,24 +402,25 @@ export default function DashboardClient() {
           {!task.done && (
             <button
               type="button" onClick={() => startTask(task.id)}
-              className="btn btn-primary text-xs px-3 py-1.5 inline-flex items-center gap-1"
+              className="btn btn-primary text-xs px-3.5 py-2 inline-flex items-center gap-1 min-h-11"
               aria-label={`Start ${task.title} with focus timer`}
             >
-              <Play className="w-3.5 h-3.5" /> Start
+              <Play className="w-4 h-4" /> Start
             </button>
           )}
           <button
             type="button" onClick={() => beginEdit(task)}
-            className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+            className="w-11 h-11 rounded-xl inline-flex items-center justify-center hover:bg-[var(--surface-hover)] cursor-pointer shrink-0 transition-colors"
             style={{ color: 'var(--text-3)' }}
             aria-label={`Edit ${task.title}`}
+            title="Edit task"
           >
             <Pencil className="w-4 h-4" />
           </button>
           {!task.done && !task.skipped && (
             <button
               type="button" onClick={() => updateTask(task.id, { skipped: true })}
-              className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+              className="w-11 h-11 rounded-xl inline-flex items-center justify-center hover:bg-[var(--surface-hover)] cursor-pointer shrink-0 transition-colors"
               style={{ color: 'var(--text-3)' }}
               aria-label={`Skip ${task.title} today`}
               title="Skip today"
@@ -403,9 +430,10 @@ export default function DashboardClient() {
           )}
           <button
             type="button" onClick={() => deleteTask(task.id)}
-            className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+            className="w-11 h-11 rounded-xl inline-flex items-center justify-center hover:bg-[var(--surface-hover)] cursor-pointer shrink-0 transition-colors"
             style={{ color: 'var(--text-4)' }}
             aria-label={`Delete ${task.title}`}
+            title="Delete task"
           >
             <Trash2 className="w-4 h-4" />
           </button>
@@ -639,7 +667,7 @@ export default function DashboardClient() {
 
       {/* ── Phase 2: daily plan — study queue first, focus timer beside it ── */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        <section className="surface-card p-5 sm:p-6 space-y-4 lg:col-span-8 order-1" aria-label="Today's study queue">
+        <section className="surface-card p-5 sm:p-6 space-y-4 lg:col-span-8 order-1 cl-rise-in" aria-label="Today's study queue">
           <div className="flex items-center justify-between gap-2">
             <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Today&apos;s Study Queue</h2>
             <Link href="/planner" className="text-xs font-semibold hover:underline shrink-0" style={{ color: 'var(--brand)' }}>
@@ -655,7 +683,7 @@ export default function DashboardClient() {
               </p>
               <div className="space-y-2">
                 {suggestions.map((s) => (
-                  <div key={s.key} className="flex items-center gap-2.5 rounded-xl border px-3 py-2.5" style={{ backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)' }}>
+                  <div key={s.key} className="flex items-center gap-2.5 rounded-2xl border py-2.5 pl-4 pr-2.5" style={{ backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)', borderLeft: `3px solid ${KIND_RAIL[s.kind]}` }}>
                     {kindBadge(s.kind)}
                     <span className="flex-1 min-w-0">
                       <span className="block text-[13px] font-semibold truncate" style={{ color: 'var(--text-1)' }}>{s.title}</span>
@@ -664,15 +692,16 @@ export default function DashboardClient() {
                     <button
                       type="button"
                       onClick={() => { addTask(s.title, s.subject, s.minutes, s.kind, s.chapter); dismissSuggestion(s.key); }}
-                      className="btn btn-primary text-xs px-3 py-1.5 shrink-0"
+                      className="btn btn-primary text-xs px-3.5 py-2 shrink-0 min-h-11 inline-flex items-center gap-1"
                     >
                       <Plus className="w-3.5 h-3.5" /> Add
                     </button>
                     <button
                       type="button" onClick={() => dismissSuggestion(s.key)}
-                      className="p-1.5 rounded-lg hover:opacity-80 cursor-pointer shrink-0"
+                      className="w-11 h-11 rounded-xl inline-flex items-center justify-center hover:bg-[var(--surface-hover)] cursor-pointer shrink-0 transition-colors"
                       style={{ color: 'var(--text-4)' }}
                       aria-label={`Dismiss suggestion: ${s.title}`}
+                      title="Dismiss suggestion"
                     >
                       <X className="w-4 h-4" />
                     </button>
@@ -731,7 +760,7 @@ export default function DashboardClient() {
             </div>
           ) : (
             <div>
-              <div className="divide-y" style={{ borderColor: 'var(--border-1)' }}>
+              <div className="space-y-2.5">
                 {pendingTasks.length === 0 ? (
                   <p className="py-4 text-center text-sm font-medium" style={{ color: 'var(--sage)' }}>
                     All caught up — every target for today is done.
@@ -777,16 +806,16 @@ export default function DashboardClient() {
         </section>
 
         {/* Focus timer beside the queue */}
-        <div className="lg:col-span-4 order-2" id="focus-timer-card">
+        <div className="lg:col-span-4 order-2 cl-rise-in" id="focus-timer-card" style={{ animationDelay: '90ms' }}>
           <FocusTimer />
         </div>
       </div>
 
-      {continueCard}
+      <div className="cl-rise-in" style={{ animationDelay: '160ms' }}>{continueCard}</div>
 
       {/* Weak chapters — only once a chapter has 10+ attempts behind it */}
       {weakChapters.length > 0 && (
-        <section className="surface-card p-5 sm:p-6 space-y-3" aria-label="Weak chapters">
+        <section className="surface-card p-5 sm:p-6 space-y-3 cl-rise-in" style={{ animationDelay: '220ms' }} aria-label="Weak chapters">
           <div className="flex items-center justify-between gap-3 flex-wrap">
             <h2 className="text-base font-bold" style={{ color: 'var(--text-1)' }}>Weak chapters to fix</h2>
             <span className="text-[11px]" style={{ color: 'var(--text-3)' }}>Lowest accuracy first · 10+ attempts each</span>

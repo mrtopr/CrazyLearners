@@ -3,6 +3,22 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.6.3 — Cleaner, calmer Home UI (30 Dec 2026)
+
+- **For students: today's plan is easier to scan.** Each task is now a
+  distinct card with a colour rail for Learn (green), Practise (amber) and
+  Revise (sage), a pill type label, bigger readable titles, and focused
+  minutes shown with a timer icon. The task being timed gets a live
+  "Focusing · Nm" pill with a pulsing dot instead of text buried in a line.
+- **For students: easier to tap.** Start, Add, timer and icon actions are
+  now proper 44px touch targets with tooltips; the editing form sits in
+  its own inset panel so it never feels like part of the task list.
+- **For students: a calmer first screen.** The queue, timer, continue and
+  weak-chapter cards ease in with a gentle staggered entrance (respecting
+  reduced-motion settings), and the timer ring shows a live pulsing dot
+  while running — Home keeps its emerald identity, just more breathing
+  room and clearer boundaries between sections.
+
 ## v1.6.2 — Discussion chatroom now in navigation (29 Dec 2026)
 
 - **For students: find the chatrooms from the menu.** Discussion now appears
