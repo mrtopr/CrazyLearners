@@ -3,6 +3,25 @@
 User-facing changes only, newest first. Internal refactors are noted when
 they affect speed, reliability, or cost.
 
+## v1.6.4 — Style bug fix, loading progress, smoother UI (30 Dec 2026)
+
+- **For students: task cards stay perfectly styled.** Fixed a React
+  warning caused by mixing a border shorthand with a longhand colour on
+  the same element — the kind rail and active highlight now use separate
+  properties, so the design renders exactly as intended with a clean
+  console.
+- **For students: you always see loading progress.** The dashboard and
+  discussion rooms now have real skeleton screens while they load
+  (joining the existing page loader and top progress bar), chat shows a
+  "Syncing messages…" state while it refreshes in the background, a
+  spinner replaces the send icon while sending, and the practice runner
+  shows a skeleton while it loads.
+- **For students: lighter, smoother, responsive everywhere.** The heavy
+  practice window and charts now load only when needed (smaller initial
+  downloads), buttons lift gently on hover and press with a springy
+  scale, cards waft up on hover, and chat input sizing prevents the
+  iPhone zoom jump — all respecting reduced-motion settings.
+
 ## v1.6.3 — Cleaner, calmer Home UI (30 Dec 2026)
 
 - **For students: today's plan is easier to scan.** Each task is now a

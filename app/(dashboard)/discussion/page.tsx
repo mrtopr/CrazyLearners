@@ -15,6 +15,7 @@ import {
   anonIdFor, ROLE_LABEL, ROLE_RANK, DEFAULT_PROTECTION,
   type ChatRole, type ProtectionSettings,
 } from '@/lib/chat/bot';
+import { SkeletonBlock, Spinner } from '../../components/Loaders';
 
 interface ChatMessage {
   id: string;
@@ -89,8 +90,11 @@ export default function DiscussionPage() {
     noticeTimer.current = setTimeout(() => setLocalNotice(null), 6000);
   }, []);
 
+  const [fetching, setFetching] = useState(false);
+
   const loadRoom = useCallback(async (room: string, silent = false) => {
     if (!silent) setLoading(true);
+    else setFetching(true);
     try {
       const res = await fetch(`/api/chat?room=${encodeURIComponent(room)}`, { credentials: 'same-origin', cache: 'no-store' });
       const body = await res.json().catch(() => null);
@@ -106,7 +110,10 @@ export default function DiscussionPage() {
         setLoadError(e instanceof Error ? e.message : 'Could not load this room.');
       }
     } finally {
-      if (roomRef.current === room) setLoading(false);
+      if (roomRef.current === room) {
+        setLoading(false);
+        setFetching(false);
+      }
     }
   }, []);
 
@@ -371,7 +378,9 @@ export default function DiscussionPage() {
             <span className="w-9 h-9 rounded-full flex items-center justify-center shrink-0" style={{ backgroundColor: 'var(--brand-soft)', color: 'var(--brand)' }}><room.icon className="w-4.5 h-4.5" /></span>
             <div className="min-w-0 flex-1">
               <h2 className="text-sm font-bold leading-tight" style={{ color: 'var(--text-1)' }}>{room.label}</h2>
-              <p className="text-[11px] truncate" style={{ color: 'var(--text-4)' }}>{members.length} members · CrazyGuard on duty</p>
+              <p className="text-[11px] truncate" style={{ color: 'var(--text-4)' }}>
+                {fetching ? 'Syncing messages…' : `${members.length} members · CrazyGuard on duty`}
+              </p>
             </div>
             <button type="button" onClick={() => setManageOpen((s) => !s)} aria-expanded={manageOpen} aria-controls="discussion-manage-dialog" aria-label="Manage members and protection"
               className="inline-flex items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-bold cursor-pointer shrink-0 transition-all hover:border-[var(--brand)] hover:text-[var(--brand)] active:scale-95"
@@ -384,9 +393,16 @@ export default function DiscussionPage() {
             </button>
           </header>
 
-          <div ref={scrollRef} onScroll={onScroll} className="px-3.5 sm:px-5 py-5 space-y-4 overflow-y-auto" style={{ height: 'clamp(320px, calc(100dvh - 235px), 640px)', backgroundColor: 'var(--surface-inset)' }} aria-live="polite">
+          <div ref={scrollRef} onScroll={onScroll} className="px-3.5 sm:px-5 py-5 space-y-4 overflow-y-auto" style={{ height: 'clamp(300px, calc(100dvh - 250px), 640px)', backgroundColor: 'var(--surface-inset)' }} aria-live="polite">
             {loading && messages.length === 0 ? (
-              <p className="text-center text-sm py-16" style={{ color: 'var(--text-3)' }} role="status">Loading the {room.label} room…</p>
+              <div className="space-y-4 py-2" aria-busy="true" aria-label={`Loading the ${room.label} room`}>
+                <div className="flex justify-center pb-1"><Spinner size="sm" label={`Loading ${room.label} messages…`} /></div>
+                {[0, 1, 2].map((i) => (
+                  <div key={i} className={`flex ${i % 2 ? 'justify-end' : 'justify-start'}`}>
+                    <SkeletonBlock className="h-12 rounded-2xl" style={{ width: `${52 + i * 9}%`, maxWidth: 420 }} />
+                  </div>
+                ))}
+              </div>
             ) : loadError && messages.length === 0 ? (
               <div className="text-center py-16 space-y-3">
                 <p className="text-sm font-semibold" style={{ color: 'var(--danger)' }}>{loadError}</p>
@@ -443,12 +459,12 @@ export default function DiscussionPage() {
                 onChange={(e) => setDraft(e.target.value)}
                 onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); e.currentTarget.form?.requestSubmit(); } }}
                 placeholder={`Message ${room.label}…`}
-                className="flex-1 min-w-0 resize-none rounded-full border px-4 py-2.5 text-[15px] outline-none transition-shadow"
+                className="flex-1 min-w-0 resize-none rounded-full border px-4 py-2.5 text-base sm:text-[15px] outline-none transition-shadow"
                 style={{ backgroundColor: 'var(--surface-inset)', borderColor: 'var(--border-1)', color: 'var(--text-1)' }} />
               <button type="submit" disabled={!draft.trim() || sending} aria-label="Send message"
-                className="w-10 h-10 rounded-full flex items-center justify-center shrink-0 cursor-pointer disabled:opacity-40 transition-opacity"
+                className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 cursor-pointer disabled:opacity-40 transition-all hover:scale-105 active:scale-95"
                 style={{ backgroundColor: 'var(--brand)', color: 'var(--brand-contrast)' }}>
-                <Send className="w-4.5 h-4.5" />
+                {sending ? <Spinner size="xs" /> : <Send className="w-4.5 h-4.5" />}
               </button>
             </div>
             <div className="flex items-center justify-between flex-wrap gap-2 mt-2 px-1">

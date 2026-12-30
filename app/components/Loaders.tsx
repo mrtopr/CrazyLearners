@@ -41,8 +41,8 @@ export function Spinner({
   );
 }
 
-export function SkeletonBlock({ className = '' }: { className?: string }) {
-  return <div className={`skeleton ${className}`} aria-hidden="true" />;
+export function SkeletonBlock({ className = '', style }: { className?: string; style?: React.CSSProperties }) {
+  return <div className={`skeleton ${className}`} style={style} aria-hidden="true" />;
 }
 
 export function WorkspacePageSkeleton({ statusText }: { statusText?: string }) {

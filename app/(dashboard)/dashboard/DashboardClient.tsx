@@ -360,8 +360,12 @@ export default function DashboardClient() {
         key={task.id}
         className="flex items-center justify-between gap-3 rounded-2xl border py-3 pl-4 pr-3 transition-shadow hover:shadow-[var(--shadow-card)]"
         style={{
-          borderColor: isActive ? 'var(--brand)' : 'var(--border-1)',
-          borderLeft: `3px solid ${KIND_RAIL[kind]}`,
+          borderTopColor: isActive ? 'var(--brand)' : 'var(--border-1)',
+          borderRightColor: isActive ? 'var(--brand)' : 'var(--border-1)',
+          borderBottomColor: isActive ? 'var(--brand)' : 'var(--border-1)',
+          borderLeftWidth: 3,
+          borderLeftStyle: 'solid',
+          borderLeftColor: KIND_RAIL[kind],
           backgroundColor: isActive ? 'var(--brand-soft)' : 'var(--surface-card)',
           opacity: task.done ? 0.72 : 1,
         }}
@@ -683,7 +687,7 @@ export default function DashboardClient() {
               </p>
               <div className="space-y-2">
                 {suggestions.map((s) => (
-                  <div key={s.key} className="flex items-center gap-2.5 rounded-2xl border py-2.5 pl-4 pr-2.5" style={{ backgroundColor: 'var(--surface-card)', borderColor: 'var(--border-1)', borderLeft: `3px solid ${KIND_RAIL[s.kind]}` }}>
+                  <div key={s.key} className="flex items-center gap-2.5 rounded-2xl border py-2.5 pl-4 pr-2.5" style={{ backgroundColor: 'var(--surface-card)', borderTopColor: 'var(--border-1)', borderRightColor: 'var(--border-1)', borderBottomColor: 'var(--border-1)', borderLeftWidth: 3, borderLeftStyle: 'solid', borderLeftColor: KIND_RAIL[s.kind] }}>
                     {kindBadge(s.kind)}
                     <span className="flex-1 min-w-0">
                       <span className="block text-[13px] font-semibold truncate" style={{ color: 'var(--text-1)' }}>{s.title}</span>

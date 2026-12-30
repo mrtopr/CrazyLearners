@@ -1,7 +1,24 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { PracticeWindow } from "@/components/PracticeWindow";
+import dynamic from "next/dynamic";
+import { SkeletonBlock, Spinner } from "../../components/Loaders";
+
+// The practice runner (KaTeX-rich) only loads when a paper actually starts.
+const PracticeWindow = dynamic(
+  () => import("@/components/PracticeWindow").then((m) => m.PracticeWindow),
+  {
+    loading: () => (
+      <div className="surface-card p-6 space-y-4" aria-busy="true" aria-label="Loading practice">
+        <Spinner size="sm" label="Loading practice…" />
+        <SkeletonBlock className="h-5 w-3/4 rounded-md" />
+        <SkeletonBlock className="h-4 w-full rounded-md" />
+        <SkeletonBlock className="h-12 w-full rounded-xl" />
+        <SkeletonBlock className="h-12 w-full rounded-xl" />
+      </div>
+    ),
+  },
+);
 import { useStudyStore, type StreamType } from "@/lib/study-store";
 import type {
   DatasetMeta,
